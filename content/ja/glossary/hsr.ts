@@ -97,6 +97,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.akarui-mirai-heno-tenbou.name",
+    "ja": "明るい未来への展望",
+    "context": "glossary hsr term akarui-mirai-heno-tenbou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.akarui-mirai-heno-tenbou.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term akarui-mirai-heno-tenbou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.akarui-mirai-heno-tenbou.body",
+    "ja": "次の戦闘で味方全体の回復量を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term akarui-mirai-heno-tenbou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.subspace-asc-center.name",
     "ja": "亜空異容所",
     "context": "glossary hsr term subspace-asc-center: Japanese official term name",
@@ -127,6 +154,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.age-iwagurashigani.name",
+    "ja": "揚げイワグラシガニ",
+    "context": "glossary hsr term age-iwagurashigani: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.age-iwagurashigani.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term age-iwagurashigani: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.age-iwagurashigani.body",
+    "ja": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term age-iwagurashigani: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.dewlight-pavilion.name",
     "ja": "朝露の館",
     "context": "glossary hsr term dewlight-pavilion: Japanese official term name",
@@ -148,6 +202,33 @@ const block0: SourceText[] = [
     "id": "term.hsr.dewlight-pavilion.body",
     "ja": "ファミリーの各家系の代表が集まる施設。招待客以外の立ち入りは制限されている。",
     "context": "glossary hsr term dewlight-pavilion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.azayakanazan-u.name",
+    "ja": "鮮やかな残羽",
+    "context": "glossary hsr term azayakanazan-u: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.azayakanazan-u.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term azayakanazan-u: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.azayakanazan-u.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term azayakanazan-u: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -554,6 +635,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.an-itsu.name",
+    "ja": "安逸",
+    "context": "glossary hsr term an-itsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-itsu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term an-itsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-itsu.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term an-itsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.black-tides-corroded-axe.name",
     "ja": "暗黒の潮の斧",
     "context": "glossary hsr term black-tides-corroded-axe: Japanese official term name",
@@ -837,6 +945,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.ikari-no-guroobu.name",
+    "ja": "怒りのグローブ",
+    "context": "glossary hsr term ikari-no-guroobu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ikari-no-guroobu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term ikari-no-guroobu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ikari-no-guroobu.body",
+    "ja": "次の戦闘で味方全体の攻撃力を5%と170上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ikari-no-guroobu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.character-training-guide.name",
     "ja": "育成ガイド",
     "context": "glossary hsr term character-training-guide: Japanese official term name",
@@ -844,7 +979,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.hsr.character-training-guide.summary",
     "ja": "キャラクターの育成進度や素材を確認する機能。",
@@ -958,6 +1096,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.isoureika.name",
+    "ja": "位相霊火",
+    "context": "glossary hsr term isoureika: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.isoureika.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term isoureika: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.isoureika.body",
+    "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term isoureika: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.ichiji-no-jiyuu.name",
     "ja": "一時の自由",
     "context": "glossary hsr term ichiji-no-jiyuu: Japanese official term name",
@@ -992,10 +1157,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.hsr.a-trail-of-bygone-blood.summary",
     "ja": "「壊滅」の★4光円錐。",
@@ -1019,6 +1181,33 @@ const block1: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.ine-no-hana.name",
+    "ja": "稲の花",
+    "context": "glossary hsr term ine-no-hana: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ine-no-hana.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term ine-no-hana: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ine-no-hana.body",
+    "ja": "次の戦闘で味方全体の回復量を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ine-no-hana: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.b-ja-of-consciousness.name",
@@ -1323,6 +1512,33 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
+  },
+  {
+    "id": "term.hsr.intetsu.name",
+    "ja": "隕鉄",
+    "context": "glossary hsr term intetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.intetsu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term intetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.intetsu.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term intetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.meteoric-bullet.name",
@@ -1745,7 +1961,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.hsr.umai-sutikku.body",
     "ja": "次の戦闘で味方全体の最大HPを14%と360上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1975,10 +2194,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.hsr.firmament-note.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「[[the-reverie-dreamscape]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2573,6 +2789,33 @@ const block2: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.eiyuu-no-tsurugi.name",
+    "ja": "英雄の剣",
+    "context": "glossary hsr term eiyuu-no-tsurugi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eiyuu-no-tsurugi.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term eiyuu-no-tsurugi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eiyuu-no-tsurugi.body",
+    "ja": "次の戦闘で味方全体の攻撃力を190上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term eiyuu-no-tsurugi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.dark-sun-gryphon.name",
     "ja": "エクリプスグリフォン",
     "context": "glossary hsr term dark-sun-gryphon: Japanese official term name",
@@ -2658,6 +2901,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.enajiidorinku.name",
+    "ja": "エナジードリンク",
+    "context": "glossary hsr term enajiidorinku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.enajiidorinku.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term enajiidorinku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.enajiidorinku.body",
+    "ja": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term enajiidorinku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.enajii-dorinku-mutou.name",
     "ja": "エナジードリンク（無糖）",
     "context": "glossary hsr term enajii-dorinku-mutou: Japanese official term name",
@@ -2683,7 +2953,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.hsr.eyes-of-the-prey.name",
     "ja": "獲物の視線",
@@ -2745,6 +3018,60 @@ const block2: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.oishii-shuumai.name",
+    "ja": "美味しいシュウマイ",
+    "context": "glossary hsr term oishii-shuumai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oishii-shuumai.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term oishii-shuumai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oishii-shuumai.body",
+    "ja": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oishii-shuumai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ougon-ei-no-tsubo.name",
+    "ja": "黄金裔の壺",
+    "context": "glossary hsr term ougon-ei-no-tsubo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ougon-ei-no-tsubo.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term ougon-ei-no-tsubo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ougon-ei-no-tsubo.body",
+    "ja": "次の戦闘で味方全体の与ダメージを10%上げ、精霊スキルダメージをさらに10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ougon-ei-no-tsubo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.golden-theater.name",
@@ -2973,10 +3300,34 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[penacony|"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
+  {
+    "id": "term.hsr.ougon-no-haniikeeki.name",
+    "ja": "黄金のハニーケーキ",
+    "context": "glossary hsr term ougon-no-haniikeeki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ougon-no-haniikeeki.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term ougon-no-haniikeeki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ougon-no-haniikeeki.body",
+    "ja": "次の戦闘に入る時、味方全体のHPをそれぞれ最大HPの24%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ougon-no-haniikeeki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
   {
     "id": "term.hsr.outozai.name",
     "ja": "嘔吐剤",
@@ -3265,6 +3616,33 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.oronikusu-no-sekiban.name",
+    "ja": "オロニクスの石板",
+    "context": "glossary hsr term oronikusu-no-sekiban: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oronikusu-no-sekiban.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term oronikusu-no-sekiban: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oronikusu-no-sekiban.body",
+    "ja": "戦闘不能の味方1名を選び、最大HPの10%分を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oronikusu-no-sekiban: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.boundless-choreo.name",
     "ja": "終わりなき舞踏",
     "context": "glossary hsr term boundless-choreo: Japanese official term name",
@@ -3544,7 +3922,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.hsr.stargazer-navalia.summary",
     "ja": "仙舟「羅浮」の星槎製造に関わる港。",
@@ -3742,6 +4123,33 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kaitou-no-shokushu.name",
+    "ja": "怪盗の触手",
+    "context": "glossary hsr term kaitou-no-shokushu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaitou-no-shokushu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kaitou-no-shokushu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaitou-no-shokushu.body",
+    "ja": "次の戦闘で味方全体の速度を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kaitou-no-shokushu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.destruction.name",
     "ja": "壊滅",
     "context": "glossary hsr term destruction: Japanese official term name",
@@ -3770,6 +4178,33 @@ const block3: SourceText[] = [
       "[[light-cone|",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.kaimetsuishitsu.name",
+    "ja": "壊滅異質",
+    "context": "glossary hsr term kaimetsuishitsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsuishitsu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kaimetsuishitsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsuishitsu.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kaimetsuishitsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.counter.name",
@@ -3955,10 +4390,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.hsr.something-irreplaceable.summary",
     "ja": "「壊滅」の★5光円錐。",
@@ -4164,6 +4596,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kazenouzu.name",
+    "ja": "風の渦",
+    "context": "glossary hsr term kazenouzu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kazenouzu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kazenouzu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kazenouzu.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kazenouzu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.windspawn.name",
     "ja": "風の造物",
     "context": "glossary hsr term windspawn: Japanese official term name",
@@ -4282,6 +4741,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kasouryuushi.name",
+    "ja": "仮想粒子",
+    "context": "glossary hsr term kasouryuushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kasouryuushi.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kasouryuushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kasouryuushi.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kasouryuushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.when-she-decided-to-see.name",
     "ja": "彼女が視ると決めた時",
     "context": "glossary hsr term when-she-decided-to-see: Japanese official term name",
@@ -4375,6 +4861,33 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kaminarinome.name",
+    "ja": "雷の眼",
+    "context": "glossary hsr term kaminarinome: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaminarinome.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kaminarinome: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaminarinome.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kaminarinome: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.gods-moment-of-joy.name",
     "ja": "神の刹那の愉悦",
     "context": "glossary hsr term gods-moment-of-joy: Japanese official term name",
@@ -4391,7 +4904,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.hsr.gods-moment-of-joy.body",
     "ja": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[speed]]が6%上がる。条件を満たしたときに追加で得られる効果もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4484,6 +5000,141 @@ const block4: SourceText[] = [
     "id": "term.hsr.karipa.body",
     "ja": "次の戦闘で味方全体のランダムな属性の与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term karipa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kan-i-bougu.name",
+    "ja": "簡易防具",
+    "context": "glossary hsr term kan-i-bougu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kan-i-bougu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kan-i-bougu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kan-i-bougu.body",
+    "ja": "次の戦闘で味方全体の防御力を25%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kan-i-bougu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kan-iri-kakokaara.name",
+    "ja": "缶入りカコカーラ",
+    "context": "glossary hsr term kan-iri-kakokaara: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kan-iri-kakokaara.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kan-iri-kakokaara: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kan-iri-kakokaara.body",
+    "ja": "次の戦闘で味方全体の最大HPを10%と210上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kan-iri-kakokaara: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankyoujunoha.name",
+    "ja": "換境樹の葉",
+    "context": "glossary hsr term kankyoujunoha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankyoujunoha.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kankyoujunoha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankyoujunoha.body",
+    "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kankyoujunoha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kansou-kata-hijoutou.name",
+    "ja": "乾燥型非常灯",
+    "context": "glossary hsr term kansou-kata-hijoutou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kansou-kata-hijoutou.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kansou-kata-hijoutou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kansou-kata-hijoutou.body",
+    "ja": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kansou-kata-hijoutou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kansou-shita-kyouji-no-mi.name",
+    "ja": "乾燥した教示の実",
+    "context": "glossary hsr term kansou-shita-kyouji-no-mi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kansou-shita-kyouji-no-mi.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kansou-shita-kyouji-no-mi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kansou-shita-kyouji-no-mi.body",
+    "ja": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kansou-shita-kyouji-no-mi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -4898,6 +5549,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kiga.name",
+    "ja": "飢餓",
+    "context": "glossary hsr term kiga: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kiga.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kiga: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kiga.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kiga: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.robot-settlement.name",
     "ja": "機械集落",
     "context": "glossary hsr term robot-settlement: Japanese official term name",
@@ -4943,10 +5621,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.hsr.comediologist.body",
     "ja": "反物質レギオンに属する通常エネミー。弱点は物理・炎・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -5130,6 +5805,33 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kitairyuutai.name",
+    "ja": "気態流体",
+    "context": "glossary hsr term kitairyuutai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kitairyuutai.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kitairyuutai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kitairyuutai.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kitairyuutai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.radiant-feldspar.name",
     "ja": "暉長石号",
     "context": "glossary hsr term radiant-feldspar: Japanese official term name",
@@ -5157,7 +5859,10 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[penacony|"
     ]
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.hsr.ginen-no-anun.name",
     "ja": "疑念の暗雲",
@@ -5214,6 +5919,60 @@ const block5: SourceText[] = [
       "[[divergent-universe]]",
       "[[simulated-universe]]"
     ]
+  },
+  {
+    "id": "term.hsr.kihonshokuzai.name",
+    "ja": "基本食材",
+    "context": "glossary hsr term kihonshokuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kihonshokuzai.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kihonshokuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kihonshokuzai.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kihonshokuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kimyou-nao-kashi.name",
+    "ja": "奇妙なお菓子",
+    "context": "glossary hsr term kimyou-nao-kashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kimyou-nao-kashi.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kimyou-nao-kashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kimyou-nao-kashi.body",
+    "ja": "秘技PTを2回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kimyou-nao-kashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.character-ascension.name",
@@ -5856,6 +6615,33 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.gyokuchoutangen.name",
+    "ja": "玉兆単元",
+    "context": "glossary hsr term gyokuchoutangen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gyokuchoutangen.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term gyokuchoutangen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gyokuchoutangen.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term gyokuchoutangen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.void-cast-iron.name",
     "ja": "虚幻鋳鉄",
     "context": "glossary hsr term void-cast-iron: Japanese official term name",
@@ -5914,10 +6700,34 @@ const block5: SourceText[] = [
       "[[apocalyptic-shadow]]",
       "[[memory-of-chaos]]"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
+  {
+    "id": "term.hsr.kyosuunokareha.name",
+    "ja": "虚数の枯れ葉",
+    "context": "glossary hsr term kyosuunokareha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyosuunokareha.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kyosuunokareha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyosuunokareha.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kyosuunokareha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
   {
     "id": "term.hsr.imaginary-weaver.name",
     "ja": "虚数の葉を織る者",
@@ -5977,6 +6787,33 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kyomunokinzokuhen.name",
+    "ja": "虚無の金属片",
+    "context": "glossary hsr term kyomunokinzokuhen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyomunokinzokuhen.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kyomunokinzokuhen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyomunokinzokuhen.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kyomunokinzokuhen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.dazzled-by-a-flowery-world.name",
     "ja": "きらびやかな世界",
     "context": "glossary hsr term dazzled-by-a-flowery-world: Japanese official term name",
@@ -5984,7 +6821,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.hsr.dazzled-by-a-flowery-world.summary",
     "ja": "「愉悦」の★5光円錐。",
@@ -6275,6 +7115,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kinzoku.name",
+    "ja": "金属",
+    "context": "glossary hsr term kinzoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kinzoku.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kinzoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kinzoku.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kinzoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.celestial-section.name",
     "ja": "空際の小節",
     "context": "glossary hsr term celestial-section: Japanese official term name",
@@ -6364,6 +7231,33 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[relics]]"
     ]
+  },
+  {
+    "id": "term.hsr.kudaketayume.name",
+    "ja": "砕けた夢",
+    "context": "glossary hsr term kudaketayume: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kudaketayume.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kudaketayume: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kudaketayume.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kudaketayume: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.shards-of-desires.name",
@@ -6618,6 +7512,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kurokkupiza-1-piisu.name",
+    "ja": "クロックピザ（1ピース）",
+    "context": "glossary hsr term kurokkupiza-1-piisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kurokkupiza-1-piisu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kurokkupiza-1-piisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kurokkupiza-1-piisu.body",
+    "ja": "次の戦闘で味方全体の与ダメージを24%上げるが、速度を5%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kurokkupiza-1-piisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.kurokku-piza-ichi-hooru.name",
     "ja": "クロックピザ（1ホール）",
     "context": "glossary hsr term kurokku-piza-ichi-hooru: Japanese official term name",
@@ -6736,6 +7657,33 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.keeki-hoshizora-wo-aogu.name",
+    "ja": "ケーキ「星空を仰ぐ」",
+    "context": "glossary hsr term keeki-hoshizora-wo-aogu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.keeki-hoshizora-wo-aogu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term keeki-hoshizora-wo-aogu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.keeki-hoshizora-wo-aogu.body",
+    "ja": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term keeki-hoshizora-wo-aogu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.goethe-hotel.name",
     "ja": "ゲーテホテル",
     "context": "glossary hsr term goethe-hotel: Japanese official term name",
@@ -6846,7 +7794,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.hsr.field.body",
     "ja": "能力によって戦闘中に展開される効果。例えば千冶・刃の結界には敵が受けるダメージを増やす効果がある。継続条件や効果は能力ごとに異なる。",
@@ -6884,6 +7835,60 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kenki.name",
+    "ja": "嫌気",
+    "context": "glossary hsr term kenki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenki.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kenki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenki.body",
+    "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kenki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenkou-chaahan.name",
+    "ja": "健康チャーハン",
+    "context": "glossary hsr term kenkou-chaahan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenkou-chaahan.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kenkou-chaahan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenkou-chaahan.body",
+    "ja": "味方を1名選び、最大HPの28%と250を合わせた量のHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kenkou-chaahan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.sagacity.name",
     "ja": "見識",
     "context": "glossary hsr term sagacity: Japanese official term name",
@@ -6891,10 +7896,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.hsr.sagacity.summary",
     "ja": "「知恵」の★3光円錐。",
@@ -6918,6 +7920,33 @@ const block7: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.kenshinobousui.name",
+    "ja": "絹糸の紡錘",
+    "context": "glossary hsr term kenshinobousui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenshinobousui.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kenshinobousui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenshinobousui.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kenshinobousui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.izumo-gensei-and-takama-divine-realm.name",
@@ -7008,6 +8037,33 @@ const block7: SourceText[] = [
       "[[effect-hit-rate]]",
       "[[planar-ornaments|"
     ]
+  },
+  {
+    "id": "term.hsr.kensoutosoudou.name",
+    "ja": "喧噪と騒動",
+    "context": "glossary hsr term kensoutosoudou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kensoutosoudou.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kensoutosoudou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kensoutosoudou.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kensoutosoudou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.ambrosial-arbor.name",
@@ -7479,6 +8535,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kou-tsume-no-tanken.name",
+    "ja": "鋼爪の短剣",
+    "context": "glossary hsr term kou-tsume-no-tanken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kou-tsume-no-tanken.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kou-tsume-no-tanken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kou-tsume-no-tanken.body",
+    "ja": "次の戦闘で味方全体の攻撃力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kou-tsume-no-tanken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.action-order.name",
     "ja": "行動順",
     "context": "glossary hsr term action-order: Japanese official term name",
@@ -7599,6 +8682,60 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.koorinoshin.name",
+    "ja": "氷の芯",
+    "context": "glossary hsr term koorinoshin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.koorinoshin.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term koorinoshin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.koorinoshin.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term koorinoshin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gooruden-ne-banana.name",
+    "ja": "ゴールデン寝バナナ",
+    "context": "glossary hsr term gooruden-ne-banana: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gooruden-ne-banana.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term gooruden-ne-banana: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gooruden-ne-banana.body",
+    "ja": "次の戦闘で味方全体の攻撃力、会心率、会心ダメージ、速度をそれぞれ5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term gooruden-ne-banana: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.illwish-archlotus.name",
     "ja": "極楽顛倒・邪願蓮主",
     "context": "glossary hsr term illwish-archlotus: Japanese official term name",
@@ -7620,6 +8757,36 @@ const block7: SourceText[] = [
     "id": "term.hsr.illwish-archlotus.body",
     "ja": "幻造種の一種で、ボスとして登場する。弱点は物理・雷・虚数。炎・氷・風・量子属性への耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term illwish-archlotus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block9: SourceText[] = [
+  {
+    "id": "term.hsr.kokeijunsui.name",
+    "ja": "固形純水",
+    "context": "glossary hsr term kokeijunsui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kokeijunsui.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term kokeijunsui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kokeijunsui.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kokeijunsui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -7684,6 +8851,33 @@ const block7: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.kokoro-bana-hahodohodoni.name",
+    "ja": "心バナはほどほどに",
+    "context": "glossary hsr term kokoro-bana-hahodohodoni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kokoro-bana-hahodohodoni.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term kokoro-bana-hahodohodoni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kokoro-bana-hahodohodoni.body",
+    "ja": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kokoro-bana-hahodohodoni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.foxian.name",
@@ -7883,10 +9077,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.hsr.i-shall-be-my-own-sword.body",
     "ja": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。[[crit-dmg]]を上げ、味方の被弾や[[hp]]消費に応じて次の攻撃を強化する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -8315,6 +9506,33 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.sabitahaguruma.name",
+    "ja": "錆びた歯車",
+    "context": "glossary hsr term sabitahaguruma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sabitahaguruma.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term sabitahaguruma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sabitahaguruma.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sabitahaguruma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.relic-sub-stat.name",
     "ja": "サブステータス",
     "context": "glossary hsr term relic-sub-stat: Japanese official term name",
@@ -8522,6 +9740,36 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.shiinoeda.name",
+    "ja": "思惟の枝",
+    "context": "glossary hsr term shiinoeda: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block10: SourceText[] = [
+  {
+    "id": "term.hsr.shiinoeda.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term shiinoeda: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shiinoeda.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shiinoeda: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.gepard.name",
     "ja": "ジェパード",
     "context": "glossary hsr term gepard: Japanese official term name",
@@ -8543,6 +9791,33 @@ const block8: SourceText[] = [
     "id": "term.hsr.gepard.body",
     "ja": "シルバーメインの尉官で、ボスとして登場する。弱点は物理・雷・虚数。氷属性への耐性と行動制限系デバフへの抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term gepard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jiemutokage-no-kushiyaki.name",
+    "ja": "ジェムトカゲの串焼き",
+    "context": "glossary hsr term jiemutokage-no-kushiyaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jiemutokage-no-kushiyaki.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term jiemutokage-no-kushiyaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jiemutokage-no-kushiyaki.body",
+    "ja": "秘技PTを4回復する一方、味方全体のHPをそれぞれ最大HPの15%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jiemutokage-no-kushiyaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8881,10 +10156,7 @@ const block8: SourceText[] = [
       "[[weakness-break|",
       "[[wind-shear|"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.hsr.self-modeling-resin.name",
     "ja": "自塑樹脂",
@@ -9439,7 +10711,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.hsr.weakness-implant.body",
     "ja": "一部の能力は敵に新たな[[enemy-weakness|弱点属性]]を付与できる。[[toughness|靭性]]を削る際に関わるが、付与する属性や持続条件は能力によって異なる。",
@@ -9768,6 +11043,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.shushi.name",
+    "ja": "種子",
+    "context": "glossary hsr term shushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shushi.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term shushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shushi.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.arrow-of-the-beast-hunter.name",
     "ja": "狩獣の矢",
     "context": "glossary hsr term arrow-of-the-beast-hunter: Japanese official term name",
@@ -9839,10 +11141,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.hsr.master-control-zone.summary",
     "ja": "宇宙ステーションの中枢となる区域。",
@@ -9982,6 +11281,33 @@ const block10: SourceText[] = [
       "[[light-cone|",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.junshuseki.name",
+    "ja": "巡狩石",
+    "context": "glossary hsr term junshuseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.junshuseki.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term junshuseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.junshuseki.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term junshuseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.baptism-of-pure-thought.name",
@@ -10375,7 +11701,10 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[belobog|"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.hsr.silvermane-soldier.name",
     "ja": "シルバーメイン・近衛",
@@ -10639,6 +11968,33 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.shinzuigan-en.name",
+    "ja": "神髄岩塩",
+    "context": "glossary hsr term shinzuigan-en: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinzuigan-en.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term shinzuigan-en: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinzuigan-en.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shinzuigan-en: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.enigmatic-ectostella.name",
     "ja": "深邃な星外物質",
     "context": "glossary hsr term enigmatic-ectostella: Japanese official term name",
@@ -10786,6 +12142,33 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.shinbunshi.name",
+    "ja": "新聞紙",
+    "context": "glossary hsr term shinbunshi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinbunshi.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term shinbunshi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinbunshi.body",
+    "ja": "選んだ味方1名のHPを、最大HPの15%と150を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shinbunshi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.credit.name",
     "ja": "信用ポイント",
     "context": "glossary hsr term credit: Japanese official term name",
@@ -10832,10 +12215,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.hsr.shinrai-no-akashi.body",
     "ja": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11051,6 +12431,33 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.suuiito-doriimushiroppu.name",
+    "ja": "スウィート・ドリームシロップ",
+    "context": "glossary hsr term suuiito-doriimushiroppu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.suuiito-doriimushiroppu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term suuiito-doriimushiroppu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.suuiito-doriimushiroppu.body",
+    "ja": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term suuiito-doriimushiroppu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.horoguramu-chiketto.name",
     "ja": "スウィートドリーム・ホログラムチケット",
     "context": "glossary hsr term horoguramu-chiketto: Japanese official term name",
@@ -11247,6 +12654,36 @@ const block11: SourceText[] = [
     "id": "term.hsr.storm.body",
     "ja": "裂界造物の一種で、強敵。弱点は炎・氷・虚数。風属性への耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term storm: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.supana-nanko-konna-pasusarada.name",
+    "ja": "スパナ何個こんなパスサラダ",
+    "context": "glossary hsr term supana-nanko-konna-pasusarada: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block13: SourceText[] = [
+  {
+    "id": "term.hsr.supana-nanko-konna-pasusarada.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term supana-nanko-konna-pasusarada: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.supana-nanko-konna-pasusarada.body",
+    "ja": "味方全体のHPをそれぞれ最大HPの30%回復し、次の戦闘で防御力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term supana-nanko-konna-pasusarada: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -11823,10 +13260,7 @@ const block11: SourceText[] = [
       "[[interastral-peace-guide|",
       "[[stagnant-shadow|"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.hsr.endurance-of-bronze.name",
     "ja": "青銅の執着",
@@ -12173,6 +13607,60 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.semete-imako-no-ichiji-wo-tomoni.name",
+    "ja": "せめて今この一時を共に",
+    "context": "glossary hsr term semete-imako-no-ichiji-wo-tomoni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.semete-imako-no-ichiji-wo-tomoni.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term semete-imako-no-ichiji-wo-tomoni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.semete-imako-no-ichiji-wo-tomoni.body",
+    "ja": "味方全体のEPをそれぞれ最大EPの30%回復し、次の戦闘で攻撃力を16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term semete-imako-no-ichiji-wo-tomoni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zenjidou-shiki-yume-egaki-supuree.name",
+    "ja": "全自動式夢描きスプレー",
+    "context": "glossary hsr term zenjidou-shiki-yume-egaki-supuree: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zenjidou-shiki-yume-egaki-supuree.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term zenjidou-shiki-yume-egaki-supuree: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zenjidou-shiki-yume-egaki-supuree.body",
+    "ja": "次の戦闘で味方全体の防御力を25%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term zenjidou-shiki-yume-egaki-supuree: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.xianzhou-yuque.name",
     "ja": "仙舟「玉殿」",
     "context": "glossary hsr term xianzhou-yuque: Japanese official term name",
@@ -12189,7 +13677,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.hsr.xianzhou-yuque.body",
     "ja": "[[xianzhou-alliance]]を構成する仙舟の一つ。公式資料では玉闕にも[[divination-commission]]があるとされる。",
@@ -12826,10 +14317,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.hsr.resistance-penetration.summary",
     "ja": "攻撃時に対象の属性耐性を貫通する効果。",
@@ -12882,6 +14370,33 @@ const block13: SourceText[] = [
       "[[action-order]]",
       "[[relics]]"
     ]
+  },
+  {
+    "id": "term.hsr.sozou-na-nekutaaru.name",
+    "ja": "粗造なネクタール",
+    "context": "glossary hsr term sozou-na-nekutaaru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sozou-na-nekutaaru.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term sozou-na-nekutaaru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sozou-na-nekutaaru.body",
+    "ja": "次の戦闘で味方全体の最大HPを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sozou-na-nekutaaru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.an-instant-before-a-gaze.name",
@@ -12981,6 +14496,33 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.songonokenzai.name",
+    "ja": "存護の建材",
+    "context": "glossary hsr term songonokenzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.songonokenzai.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term songonokenzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.songonokenzai.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term songonokenzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.daiuchuu-chaahan.name",
     "ja": "大宇宙チャーハン",
     "context": "glossary hsr term daiuchuu-chaahan: Japanese official term name",
@@ -13002,6 +14544,33 @@ const block13: SourceText[] = [
     "id": "term.hsr.daiuchuu-chaahan.body",
     "ja": "指定した味方単体のHPを最大HPの24%と300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term daiuchuu-chaahan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.daikantan.name",
+    "ja": "大還丹",
+    "context": "glossary hsr term daikantan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.daikantan.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term daikantan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.daikantan.body",
+    "ja": "選んだ味方1名のHPを10回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term daikantan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13087,6 +14656,36 @@ const block13: SourceText[] = [
     "id": "term.hsr.daichijuu-suteeki.body",
     "ja": "次の戦闘で味方全体の持続ダメージを35%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term daichijuu-suteeki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block15: SourceText[] = [
+  {
+    "id": "term.hsr.daichi-suishou-no-kouseki.name",
+    "ja": "大地水晶の鉱石",
+    "context": "glossary hsr term daichi-suishou-no-kouseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.daichi-suishou-no-kouseki.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term daichi-suishou-no-kouseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.daichi-suishou-no-kouseki.body",
+    "ja": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term daichi-suishou-no-kouseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13579,6 +15178,33 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.tanpakumai.name",
+    "ja": "タンパク米",
+    "context": "glossary hsr term tanpakumai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tanpakumai.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term tanpakumai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tanpakumai.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tanpakumai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.shape-shifters-lightning-staff.name",
     "ja": "鍛錬者の雷枝",
     "context": "glossary hsr term shape-shifters-lightning-staff: Japanese official term name",
@@ -13664,6 +15290,33 @@ const block13: SourceText[] = [
       "[[light-cone|",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.chienojuhi.name",
+    "ja": "知恵の樹皮",
+    "context": "glossary hsr term chienojuhi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chienojuhi.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term chienojuhi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chienojuhi.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chienojuhi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.arrow-of-the-starchaser.name",
@@ -13831,10 +15484,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.hsr.chidou-mikangan.body",
     "ja": "指定した味方単体のHPを最大HPの40%と320回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14005,7 +15655,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.hsr.outgoing-healing-boost.summary",
     "ja": "HPを回復する効果の量。",
@@ -14026,6 +15679,60 @@ const block14: SourceText[] = [
       "[[healing|",
       "[[hp|"
     ]
+  },
+  {
+    "id": "term.hsr.choukai-enerugii.name",
+    "ja": "懲戒エネルギー",
+    "context": "glossary hsr term choukai-enerugii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.choukai-enerugii.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term choukai-enerugii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.choukai-enerugii.body",
+    "ja": "秘技PTを4回復する一方、味方全体のHPをそれぞれ最大HPの15%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term choukai-enerugii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.choukai-no-shokuryou.name",
+    "ja": "懲戒の食糧",
+    "context": "glossary hsr term choukai-no-shokuryou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.choukai-no-shokuryou.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term choukai-no-shokuryou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.choukai-no-shokuryou.body",
+    "ja": "秘技PTを2回復する一方、味方全体のHPをそれぞれ最大HPの15%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term choukai-no-shokuryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.choukyuu-buki-haou.name",
@@ -14178,6 +15885,33 @@ const block14: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.teitou-kiji.name",
+    "ja": "提灯記事",
+    "context": "glossary hsr term teitou-kiji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.teitou-kiji.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term teitou-kiji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.teitou-kiji.body",
+    "ja": "次の戦闘で味方全体の防御力を50%上げる。攻撃を受けると効果が解除される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term teitou-kiji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.long-road-leads-home.name",
@@ -14391,6 +16125,33 @@ const block14: SourceText[] = [
       "[[speed]]",
       "[[ultimate]]"
     ]
+  },
+  {
+    "id": "term.hsr.chouwanonen-eki.name",
+    "ja": "調和の粘液",
+    "context": "glossary hsr term chouwanonen-eki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chouwanonen-eki.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term chouwanonen-eki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chouwanonen-eki.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chouwanonen-eki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.harmonic-tune.name",
@@ -14839,10 +16600,7 @@ const block14: SourceText[] = [
       "[[light-cone]]",
       "[[traces]]"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.hsr.memorys-curtain-never-falls.name",
     "ja": "尽きぬ追憶",
@@ -14875,6 +16633,36 @@ const block15: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.tsudoi-to-wakare-ha-tokino-sadame.name",
+    "ja": "集いと別れは時の定め",
+    "context": "glossary hsr term tsudoi-to-wakare-ha-tokino-sadame: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tsudoi-to-wakare-ha-tokino-sadame.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term tsudoi-to-wakare-ha-tokino-sadame: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block17: SourceText[] = [
+  {
+    "id": "term.hsr.tsudoi-to-wakare-ha-tokino-sadame.body",
+    "ja": "次の戦闘で味方全体の撃破特効を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tsudoi-to-wakare-ha-tokino-sadame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.as-ive-written.name",
@@ -14991,6 +16779,87 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[interastral-peace-guide|"
     ]
+  },
+  {
+    "id": "term.hsr.teki-no-fushouji.name",
+    "ja": "敵の不祥事",
+    "context": "glossary hsr term teki-no-fushouji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.teki-no-fushouji.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term teki-no-fushouji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.teki-no-fushouji.body",
+    "ja": "次の戦闘では敵全体の受けるダメージを12%増やす。効果は5ターン続く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term teki-no-fushouji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tetsumado-bodisoopu.name",
+    "ja": "鉄窓ボディソープ",
+    "context": "glossary hsr term tetsumado-bodisoopu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tetsumado-bodisoopu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term tetsumado-bodisoopu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tetsumado-bodisoopu.body",
+    "ja": "次の戦闘で味方全体の効果抵抗を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tetsumado-bodisoopu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tetsumado-yakuou-dorinku.name",
+    "ja": "鉄窓薬王ドリンク",
+    "context": "glossary hsr term tetsumado-yakuou-dorinku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tetsumado-yakuou-dorinku.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term tetsumado-yakuou-dorinku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tetsumado-yakuou-dorinku.body",
+    "ja": "次の戦闘で味方全体の攻撃力を45%上げ、防御力を12%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tetsumado-yakuou-dorinku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.broken-teeth-of-iron-wolf.name",
@@ -15759,7 +17628,10 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.hsr.countertemporal-shot.name",
     "ja": "時に抗う一撃",
@@ -15827,10 +17699,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.hsr.hidden-shadow.summary",
     "ja": "「虚無」の★3光円錐。",
@@ -16727,7 +18596,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.hsr.natashas-clinic.summary",
     "ja": "ボルダータウンにある診療所。",
@@ -16794,10 +18666,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.hsr.nameless-glory.body",
     "ja": "ナナシの勲功の有料報酬枠。解放すると勲功レベルに応じて[[light-cone|光円錐]]などの追加報酬を受け取れる。内容や購入条件はゲーム内の案内を確認しよう。",
@@ -17208,6 +19077,33 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.nenso.name",
+    "ja": "燃素",
+    "context": "glossary hsr term nenso: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nenso.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term nenso: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nenso.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term nenso: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.fuel.name",
     "ja": "燃料",
     "context": "glossary hsr term fuel: Japanese official term name",
@@ -17237,6 +19133,33 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.paatsu.name",
+    "ja": "パーツ",
+    "context": "glossary hsr term paatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.paatsu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term paatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.paatsu.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term paatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.charmony-bananadvisor.name",
     "ja": "ハーモニーバナ師（バナ研）",
     "context": "glossary hsr term charmony-bananadvisor: Japanese official term name",
@@ -17258,6 +19181,33 @@ const block17: SourceText[] = [
     "id": "term.hsr.charmony-bananadvisor.body",
     "ja": "バナ研に属する強敵。弱点は炎・氷・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term charmony-bananadvisor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.haikisaretakikoubuhin.name",
+    "ja": "廃棄された機巧部品",
+    "context": "glossary hsr term haikisaretakikoubuhin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.haikisaretakikoubuhin.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term haikisaretakikoubuhin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.haikisaretakikoubuhin.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term haikisaretakikoubuhin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -17644,7 +19594,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.hsr.daybreak-squadron-azurewing.body",
     "ja": "幻造種の一種で、強敵。弱点は物理・炎・虚数。量子属性への高い耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17790,10 +19743,34 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
+  {
+    "id": "term.hsr.banana-ni-miwo-makase-ru.name",
+    "ja": "バナナに身を任せる",
+    "context": "glossary hsr term banana-ni-miwo-makase-ru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.banana-ni-miwo-makase-ru.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term banana-ni-miwo-makase-ru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.banana-ni-miwo-makase-ru.body",
+    "ja": "次の戦闘に入る時、味方それぞれの失ったHPの50%分を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term banana-ni-miwo-makase-ru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
   {
     "id": "term.hsr.the-flower-remembers.name",
     "ja": "花は忘れない",
@@ -17828,6 +19805,33 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.hanabi-sekizui-tsurugi.name",
+    "ja": "花火脊髄剣",
+    "context": "glossary hsr term hanabi-sekizui-tsurugi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hanabi-sekizui-tsurugi.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term hanabi-sekizui-tsurugi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hanabi-sekizui-tsurugi.body",
+    "ja": "次の戦闘で味方全体の攻撃力を100、会心ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hanabi-sekizui-tsurugi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.hanabi-korekusyon-ningyou.name",
     "ja": "「花火」の非数量限定版コレクション人形",
     "context": "glossary hsr term hanabi-korekusyon-ningyou: Japanese official term name",
@@ -17849,6 +19853,33 @@ const block18: SourceText[] = [
     "id": "term.hsr.hanabi-korekusyon-ningyou.body",
     "ja": "次の戦闘で味方全体の会心ダメージを36%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term hanabi-korekusyon-ningyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pamupamu-age-dori.name",
+    "ja": "パムパム揚げ鳥",
+    "context": "glossary hsr term pamupamu-age-dori: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pamupamu-age-dori.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term pamupamu-age-dori: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pamupamu-age-dori.body",
+    "ja": "次の戦闘で味方全体の炎属性ダメージを16%、攻撃力を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pamupamu-age-dori: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -18374,6 +20405,33 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.hiken-no-mokei.name",
+    "ja": "飛剣の模型",
+    "context": "glossary hsr term hiken-no-mokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hiken-no-mokei.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term hiken-no-mokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hiken-no-mokei.body",
+    "ja": "次の戦闘で味方全体の攻撃力を100上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hiken-no-mokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.shadow-of-feixiao.name",
     "ja": "「飛霄」の影",
     "context": "glossary hsr term shadow-of-feixiao: Japanese official term name",
@@ -18488,7 +20546,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.hsr.ultimate.name",
     "ja": "必殺技",
@@ -18518,6 +20579,33 @@ const block18: SourceText[] = [
       "[[action-order|",
       "[[energy|"
     ]
+  },
+  {
+    "id": "term.hsr.hitoriine.name",
+    "ja": "一人稲",
+    "context": "glossary hsr term hitoriine: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hitoriine.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term hitoriine: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hitoriine.body",
+    "ja": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hitoriine: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.first-genius-entelechy-zandar.name",
@@ -18632,6 +20720,33 @@ const block18: SourceText[] = [
     "protectedTokens": [
       "[[penacony|"
     ]
+  },
+  {
+    "id": "term.hsr.hinohane.name",
+    "ja": "火の羽根",
+    "context": "glossary hsr term hinohane: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hinohane.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term hinohane: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hinohane.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hinohane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.chordal-mirage.name",
@@ -18764,10 +20879,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.hsr.ancestral-hymn.summary",
     "ja": "軌跡や光円錐に使う★3の育成素材。",
@@ -19302,6 +21414,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.fuyuu-isoginchaku-no-abura-itame.name",
+    "ja": "浮遊イソギンチャクの油炒め",
+    "context": "glossary hsr term fuyuu-isoginchaku-no-abura-itame: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fuyuu-isoginchaku-no-abura-itame.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term fuyuu-isoginchaku-no-abura-itame: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fuyuu-isoginchaku-no-abura-itame.body",
+    "ja": "次の戦闘で味方全体の雷属性の与ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term fuyuu-isoginchaku-no-abura-itame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.furaido-poteto-sandee.name",
     "ja": "フライドポテトサンデー",
     "context": "glossary hsr term furaido-poteto-sandee: Japanese official term name",
@@ -19362,6 +21501,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.furubitadaikyuushi.name",
+    "ja": "古びた大臼歯",
+    "context": "glossary hsr term furubitadaikyuushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.furubitadaikyuushi.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term furubitadaikyuushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.furubitadaikyuushi.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term furubitadaikyuushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.into-the-unreachable-veil.name",
     "ja": "触れてはならぬ領域へ",
     "context": "glossary hsr term into-the-unreachable-veil: Japanese official term name",
@@ -19369,7 +21535,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.hsr.into-the-unreachable-veil.summary",
     "ja": "「知恵」の★5光円錐。",
@@ -19749,10 +21918,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.hsr.forgotten-hall.body",
     "ja": "編成を整えて複数のステージに挑戦するコンテンツ。[[memory-of-chaos|混沌の記憶]]は忘却の庭に含まれる挑戦のひとつ。ステージの条件や報酬はゲーム内で確認しよう。",
@@ -19972,6 +22138,33 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.houjoukoueki.name",
+    "ja": "豊穣香液",
+    "context": "glossary hsr term houjoukoueki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.houjoukoueki.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term houjoukoueki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.houjoukoueki.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term houjoukoueki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.abundant-ebon-deer.name",
     "ja": "豊穣の玄鹿",
     "context": "glossary hsr term abundant-ebon-deer: Japanese official term name",
@@ -20087,6 +22280,60 @@ const block20: SourceText[] = [
       "[[divergent-universe]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.hounetsugeru.name",
+    "ja": "放熱ゲル",
+    "context": "glossary hsr term hounetsugeru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hounetsugeru.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term hounetsugeru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hounetsugeru.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hounetsugeru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boubaku.name",
+    "ja": "茫漠",
+    "context": "glossary hsr term boubaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boubaku.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term boubaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boubaku.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term boubaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.storm-eye.name",
@@ -20252,7 +22499,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.hsr.hoshimeguru-navigator-shiken.body",
     "ja": "[[relics]]のセットの一つ。2セット効果は攻撃力に関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -20294,6 +22544,33 @@ const block20: SourceText[] = [
       "[[simulated-universe|",
       "[[trailblaze-power|"
     ]
+  },
+  {
+    "id": "term.hsr.poppukoon.name",
+    "ja": "ポップコーン",
+    "context": "glossary hsr term poppukoon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.poppukoon.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term poppukoon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.poppukoon.body",
+    "ja": "次の戦闘で味方全体の撃破特効を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term poppukoon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.the-reverie-reality.name",
@@ -20495,6 +22772,33 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[belobog|"
     ]
+  },
+  {
+    "id": "term.hsr.honke-suusa-mizu.name",
+    "ja": "本家スーサ水",
+    "context": "glossary hsr term honke-suusa-mizu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.honke-suusa-mizu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term honke-suusa-mizu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.honke-suusa-mizu.body",
+    "ja": "次の戦闘で味方全体の攻撃力を35%上げるが、防御力を8%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term honke-suusa-mizu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.mara-struck-soldier.name",
@@ -20730,10 +23034,7 @@ const block20: SourceText[] = [
       "[[light-cone]]",
       "[[traces]]"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.hsr.currency-wars.name",
     "ja": "マネーウォーズ",
@@ -20785,6 +23086,33 @@ const block21: SourceText[] = [
     "id": "term.hsr.magical-girl-troupe.body",
     "ja": "幻造種の一種で、通常エネミー。弱点は物理・炎・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term magical-girl-troupe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.manpuku-no-shokuryou.name",
+    "ja": "満腹の食糧",
+    "context": "glossary hsr term manpuku-no-shokuryou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.manpuku-no-shokuryou.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term manpuku-no-shokuryou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.manpuku-no-shokuryou.body",
+    "ja": "選んだ味方1名のHPを、最大HPの15%と150を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term manpuku-no-shokuryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -20851,6 +23179,33 @@ const block21: SourceText[] = [
       "[[fragmentum]]",
       "[[light-cone]]"
     ]
+  },
+  {
+    "id": "term.hsr.myutousukiipu.name",
+    "ja": "ミュトゥスキープ",
+    "context": "glossary hsr term myutousukiipu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.myutousukiipu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term myutousukiipu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.myutousukiipu.body",
+    "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term myutousukiipu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.tomorrow-together.name",
@@ -21121,6 +23476,36 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block24: SourceText[] = [
+  {
+    "id": "term.hsr.meisai-penki.name",
+    "ja": "迷彩ペンキ",
+    "context": "glossary hsr term meisai-penki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.meisai-penki.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term meisai-penki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.meisai-penki.body",
+    "ja": "75秒間、敵に発見される確率を下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term meisai-penki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.a-glass-of-the-besotted-era.name",
@@ -21211,6 +23596,33 @@ const block21: SourceText[] = [
       "[[relic-sub-stat|",
       "[[relics|"
     ]
+  },
+  {
+    "id": "term.hsr.mekakyuubu.name",
+    "ja": "メカキューブ",
+    "context": "glossary hsr term mekakyuubu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mekakyuubu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term mekakyuubu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mekakyuubu.body",
+    "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mekakyuubu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.meteor-eagle.name",
@@ -21574,6 +23986,60 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.yakuou-hiden-no-te.name",
+    "ja": "薬王秘伝の手",
+    "context": "glossary hsr term yakuou-hiden-no-te: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yakuou-hiden-no-te.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term yakuou-hiden-no-te: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yakuou-hiden-no-te.body",
+    "ja": "次の戦闘で味方全体の攻撃力を190上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yakuou-hiden-no-te: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yakusouchuushutsubutsu.name",
+    "ja": "薬草抽出物",
+    "context": "glossary hsr term yakusouchuushutsubutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yakusouchuushutsubutsu.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term yakusouchuushutsubutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yakusouchuushutsubutsu.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yakusouchuushutsubutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.dynamic-outlining.name",
     "ja": "躍動感のある線画",
     "context": "glossary hsr term dynamic-outlining: Japanese official term name",
@@ -21604,6 +24070,33 @@ const block21: SourceText[] = [
       "[[penacony-grand-theater]]",
       "[[traces]]"
     ]
+  },
+  {
+    "id": "term.hsr.yasai-tappuri-suupu.name",
+    "ja": "野菜たっぷりスープ",
+    "context": "glossary hsr term yasai-tappuri-suupu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yasai-tappuri-suupu.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term yasai-tappuri-suupu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yasai-tappuri-suupu.body",
+    "ja": "味方全体のHPをそれぞれ最大HPの15%分消費し、次の戦闘で攻撃力を200上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yasai-tappuri-suupu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.arrows.name",
@@ -21732,10 +24225,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.hsr.shackling-prison.summary",
     "ja": "仙舟にある罪人を収容する施設。",
@@ -21973,7 +24463,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.hsr.elation-brimming-with-blessings.summary",
     "ja": "「愉悦」の★5光円錐。",
@@ -22481,6 +24974,33 @@ const block22: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.yoeinoruiseki.name",
+    "ja": "余栄の涙石",
+    "context": "glossary hsr term yoeinoruiseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yoeinoruiseki.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term yoeinoruiseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yoeinoruiseki.body",
+    "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yoeinoruiseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.hey-over-here.name",
     "ja": "よぉ、ここにいるぜ",
     "context": "glossary hsr term hey-over-here: Japanese official term name",
@@ -22704,6 +25224,33 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.raifutoransumitta.name",
+    "ja": "ライフトランスミッタ",
+    "context": "glossary hsr term raifutoransumitta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.raifutoransumitta.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term raifutoransumitta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.raifutoransumitta.body",
+    "ja": "戦闘不能の味方を1名選び、そのキャラクターのHPを10%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term raifutoransumitta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.band-of-sizzling-thunder.name",
     "ja": "雷鳴轟くバンド",
     "context": "glossary hsr term band-of-sizzling-thunder: Japanese official term name",
@@ -22733,6 +25280,33 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.raimei-noyouna-shokuyoku.name",
+    "ja": "雷鳴のような食欲",
+    "context": "glossary hsr term raimei-noyouna-shokuyoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.raimei-noyouna-shokuyoku.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term raimei-noyouna-shokuyoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.raimei-noyouna-shokuyoku.body",
+    "ja": "選んだ味方1名のHPを、最大HPの24%と300を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term raimei-noyouna-shokuyoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.shattered-home.name",
     "ja": "楽壊",
     "context": "glossary hsr term shattered-home: Japanese official term name",
@@ -22749,10 +25323,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.hsr.shattered-home.body",
     "ja": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。テキストには「あるものを壊す力を持った存在こそ、そのものを真に掌握した支配者」と記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22890,7 +25461,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.hsr.rough-sketch.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「[[penacony-grand-theater]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -23239,6 +25813,114 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.ryuurinsango.name",
+    "ja": "龍鱗珊瑚",
+    "context": "glossary hsr term ryuurinsango: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryuurinsango.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term ryuurinsango: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryuurinsango.body",
+    "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ryuurinsango: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryoushinosazanami.name",
+    "ja": "量子のさざ波",
+    "context": "glossary hsr term ryoushinosazanami: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryoushinosazanami.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term ryoushinosazanami: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryoushinosazanami.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ryoushinosazanami: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryouran-ninpou-hyourou-maru.name",
+    "ja": "繚乱忍法兵糧丸",
+    "context": "glossary hsr term ryouran-ninpou-hyourou-maru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryouran-ninpou-hyourou-maru.summary",
+    "ja": "使用すると効果を得られる消耗品。",
+    "context": "glossary hsr term ryouran-ninpou-hyourou-maru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryouran-ninpou-hyourou-maru.body",
+    "ja": "次の戦闘で味方全体の攻撃力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ryouran-ninpou-hyourou-maru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rin-entenmondou.name",
+    "ja": "鱗淵天門冬",
+    "context": "glossary hsr term rin-entenmondou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rin-entenmondou.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term rin-entenmondou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rin-entenmondou.body",
+    "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term rin-entenmondou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.meshing-cogs.name",
     "ja": "輪契",
     "context": "glossary hsr term meshing-cogs: Japanese official term name",
@@ -23379,6 +26061,33 @@ const block23: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.reimeinotane.name",
+    "ja": "黎明の種",
+    "context": "glossary hsr term reimeinotane: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.reimeinotane.summary",
+    "ja": "消耗品などの合成に使う素材。",
+    "context": "glossary hsr term reimeinotane: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.reimeinotane.body",
+    "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term reimeinotane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.echo-of-war.name",
@@ -23734,7 +26443,7 @@ const block23: SourceText[] = [
   }
 ];
 
-const block24: SourceText[] = [
+const block27: SourceText[] = [
   {
     "id": "term.hsr.i-venture-forth-to-hunt.name",
     "ja": "我が征く巡狩の道",
@@ -23900,4 +26609,4 @@ const block24: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27];

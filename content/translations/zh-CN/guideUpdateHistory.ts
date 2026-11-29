@@ -1,5 +1,9 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261130.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261130.summary": {"text": "料理、合成素材、消耗品、レゾブレムに関する用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261130.change": {"text": "各ゲームに100件ずつ追加し、収録数はスターレイル905件、原神765件、ゼンレスゾーンゼロ748件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261130.rationale": {"text": "ゲーム中のアイテムや効果を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261129.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261129.summary": {"text": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261129.change": {"text": "各ゲームに100件ずつ追加し、収録数はスターレイル805件、原神665件、ゼンレスゾーンゼロ648件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},

@@ -55,6 +55,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.akarui-mirai-heno-tenbou.name": {
+    "text": "明るい未来への展望",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.akarui-mirai-heno-tenbou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.akarui-mirai-heno-tenbou.body": {
+    "text": "次の戦闘で味方全体の回復量を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.subspace-asc-center.name": {
     "text": "亜空異容所",
     "sourceHash": null,
@@ -73,6 +91,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.age-iwagurashigani.name": {
+    "text": "揚げイワグラシガニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.age-iwagurashigani.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.age-iwagurashigani.body": {
+    "text": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dewlight-pavilion.name": {
     "text": "朝露の館",
     "sourceHash": null,
@@ -87,6 +123,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dewlight-pavilion.body": {
     "text": "ファミリーの各家系の代表が集まる施設。招待客以外の立ち入りは制限されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.azayakanazan-u.name": {
+    "text": "鮮やかな残羽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.azayakanazan-u.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.azayakanazan-u.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -325,6 +379,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.an-itsu.name": {
+    "text": "安逸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-itsu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-itsu.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.black-tides-corroded-axe.name": {
     "text": "暗黒の潮の斧",
     "sourceHash": null,
@@ -505,6 +577,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ikari-no-guroobu.name": {
+    "text": "怒りのグローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ikari-no-guroobu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ikari-no-guroobu.body": {
+    "text": "次の戦闘で味方全体の攻撃力を5%と170上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.character-training-guide.name": {
     "text": "育成ガイド",
     "sourceHash": null,
@@ -577,6 +667,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.isoureika.name": {
+    "text": "位相霊火",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.isoureika.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.isoureika.body": {
+    "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ichiji-no-jiyuu.name": {
     "text": "一時の自由",
     "sourceHash": null,
@@ -609,6 +717,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.a-trail-of-bygone-blood.body": {
     "text": "[[light-cone]]の一つで、[[path|壊滅]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1058、[[attack]]529、[[defense]]330。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ine-no-hana.name": {
+    "text": "稲の花",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ine-no-hana.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ine-no-hana.body": {
+    "text": "次の戦闘で味方全体の回復量を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -789,6 +915,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.fragments-of-impression.body": {
     "text": "育成に使う★3素材。均衡Lv.2に達した後、記憶域ミームのドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.intetsu.name": {
+    "text": "隕鉄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.intetsu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.intetsu.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1549,6 +1693,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.eiyuu-no-tsurugi.name": {
+    "text": "英雄の剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eiyuu-no-tsurugi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eiyuu-no-tsurugi.body": {
+    "text": "次の戦闘で味方全体の攻撃力を190上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dark-sun-gryphon.name": {
     "text": "エクリプスグリフォン",
     "sourceHash": null,
@@ -1603,6 +1765,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.enajiidorinku.name": {
+    "text": "エナジードリンク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.enajiidorinku.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.enajiidorinku.body": {
+    "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.enajii-dorinku-mutou.name": {
     "text": "エナジードリンク（無糖）",
     "sourceHash": null,
@@ -1653,6 +1833,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.loop.body": {
     "text": "[[path|虚無]]のキャラクターが効果を発動できる[[light-cone]]。テキストでは、過去の幻影から逃れようとする逃亡者の苦しさが描かれている。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishii-shuumai.name": {
+    "text": "美味しいシュウマイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishii-shuumai.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishii-shuumai.body": {
+    "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ougon-ei-no-tsubo.name": {
+    "text": "黄金裔の壺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ougon-ei-no-tsubo.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ougon-ei-no-tsubo.body": {
+    "text": "次の戦闘で味方全体の与ダメージを10%上げ、精霊スキルダメージをさらに10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1797,6 +2013,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.golden-hour.body": {
     "text": "[[penacony|ピノコニー]]の夢境にある街。宴や音楽が絶えない繁華な場所。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ougon-no-haniikeeki.name": {
+    "text": "黄金のハニーケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ougon-no-haniikeeki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ougon-no-haniikeeki.body": {
+    "text": "次の戦闘に入る時、味方全体のHPをそれぞれ最大HPの24%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1977,6 +2211,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.broken-keel.body": {
     "text": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[effect-res]]が10%上がる。装備者の[[effect-res]]が30%以上なら、味方全体の[[crit-dmg]]も上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oronikusu-no-sekiban.name": {
+    "text": "オロニクスの石板",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oronikusu-no-sekiban.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oronikusu-no-sekiban.body": {
+    "text": "戦闘不能の味方1名を選び、最大HPの10%分を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2269,6 +2521,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kaitou-no-shokushu.name": {
+    "text": "怪盗の触手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaitou-no-shokushu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaitou-no-shokushu.body": {
+    "text": "次の戦闘で味方全体の速度を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.destruction.name": {
     "text": "壊滅",
     "sourceHash": null,
@@ -2283,6 +2553,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.destruction.body": {
     "text": "[[path|運命]]の一つ。壊滅の[[light-cone|光円錐]]のスキルは、装備者の運命が一致すると有効になる。攻撃を担うキャラクターもいるが、能力は各キャラクターで異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsuishitsu.name": {
+    "text": "壊滅異質",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsuishitsu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsuishitsu.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2521,6 +2809,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kazenouzu.name": {
+    "text": "風の渦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kazenouzu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kazenouzu.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.windspawn.name": {
     "text": "風の造物",
     "sourceHash": null,
@@ -2593,6 +2899,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kasouryuushi.name": {
+    "text": "仮想粒子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kasouryuushi.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kasouryuushi.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.when-she-decided-to-see.name": {
     "text": "彼女が視ると決めた時",
     "sourceHash": null,
@@ -2643,6 +2967,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.thunderspawn.body": {
     "text": "裂界造物の一種で、通常エネミー。弱点は物理・風。雷属性への耐性と感電への抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaminarinome.name": {
+    "text": "雷の眼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaminarinome.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaminarinome.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2715,6 +3057,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.karipa.body": {
     "text": "次の戦闘で味方全体のランダムな属性の与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-i-bougu.name": {
+    "text": "簡易防具",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-i-bougu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-i-bougu.body": {
+    "text": "次の戦闘で味方全体の防御力を25%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-iri-kakokaara.name": {
+    "text": "缶入りカコカーラ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-iri-kakokaara.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-iri-kakokaara.body": {
+    "text": "次の戦闘で味方全体の最大HPを10%と210上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankyoujunoha.name": {
+    "text": "換境樹の葉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankyoujunoha.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankyoujunoha.body": {
+    "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kansou-kata-hijoutou.name": {
+    "text": "乾燥型非常灯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kansou-kata-hijoutou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kansou-kata-hijoutou.body": {
+    "text": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kansou-shita-kyouji-no-mi.name": {
+    "text": "乾燥した教示の実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kansou-shita-kyouji-no-mi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kansou-shita-kyouji-no-mi.body": {
+    "text": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2971,6 +3403,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kiga.name": {
+    "text": "飢餓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kiga.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kiga.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.robot-settlement.name": {
     "text": "機械集落",
     "sourceHash": null,
@@ -3115,6 +3565,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kitairyuutai.name": {
+    "text": "気態流体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kitairyuutai.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kitairyuutai.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.radiant-feldspar.name": {
     "text": "暉長石号",
     "sourceHash": null,
@@ -3165,6 +3633,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.curio.body": {
     "text": "[[simulated-universe]]や[[divergent-universe]]の挑戦に影響する特殊なアイテム。効果はそれぞれ異なり、有利なものだけでなく扱いに注意が必要なものもある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kihonshokuzai.name": {
+    "text": "基本食材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kihonshokuzai.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kihonshokuzai.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kimyou-nao-kashi.name": {
+    "text": "奇妙なお菓子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kimyou-nao-kashi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kimyou-nao-kashi.body": {
+    "text": "秘技PTを2回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3565,6 +4069,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.gyokuchoutangen.name": {
+    "text": "玉兆単元",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gyokuchoutangen.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gyokuchoutangen.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.void-cast-iron.name": {
     "text": "虚幻鋳鉄",
     "sourceHash": null,
@@ -3601,6 +4123,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kyosuunokareha.name": {
+    "text": "虚数の枯れ葉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyosuunokareha.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyosuunokareha.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.imaginary-weaver.name": {
     "text": "虚数の葉を織る者",
     "sourceHash": null,
@@ -3633,6 +4173,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.nihility.body": {
     "text": "[[path|運命]]の一つ。虚無の[[light-cone|光円錐]]のスキルは、装備者の運命が一致すると有効になる。敵に[[debuff|デバフ]]を付与するキャラクターもいる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomunokinzokuhen.name": {
+    "text": "虚無の金属片",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomunokinzokuhen.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomunokinzokuhen.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3817,6 +4375,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kinzoku.name": {
+    "text": "金属",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kinzoku.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kinzoku.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.celestial-section.name": {
     "text": "空際の小節",
     "sourceHash": null,
@@ -3867,6 +4443,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.musketeer-of-wild-wheat.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は攻撃力に関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kudaketayume.name": {
+    "text": "砕けた夢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kudaketayume.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kudaketayume.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4033,6 +4627,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kurokkupiza-1-piisu.name": {
+    "text": "クロックピザ（1ピース）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurokkupiza-1-piisu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurokkupiza-1-piisu.body": {
+    "text": "次の戦闘で味方全体の与ダメージを24%上げるが、速度を5%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kurokku-piza-ichi-hooru.name": {
     "text": "クロックピザ（1ホール）",
     "sourceHash": null,
@@ -4101,6 +4713,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.key-of-knowledge.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「リベットタウン」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.keeki-hoshizora-wo-aogu.name": {
+    "text": "ケーキ「星空を仰ぐ」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.keeki-hoshizora-wo-aogu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.keeki-hoshizora-wo-aogu.body": {
+    "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4195,6 +4825,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kenki.name": {
+    "text": "嫌気",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenki.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenki.body": {
+    "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenkou-chaahan.name": {
+    "text": "健康チャーハン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenkou-chaahan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenkou-chaahan.body": {
+    "text": "味方を1名選び、最大HPの28%と250を合わせた量のHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sagacity.name": {
     "text": "見識",
     "sourceHash": null,
@@ -4209,6 +4875,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sagacity.body": {
     "text": "[[light-cone]]の一つで、[[path|知恵]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]740、[[attack]]370、[[defense]]264。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenshinobousui.name": {
+    "text": "絹糸の紡錘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenshinobousui.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenshinobousui.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4263,6 +4947,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.belobog-of-the-architects.body": {
     "text": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[defense]]が15%上がる。装備者の[[effect-hit-rate]]が50%以上なら、[[defense]]がさらに上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kensoutosoudou.name": {
+    "text": "喧噪と騒動",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kensoutosoudou.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kensoutosoudou.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4555,6 +5257,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kou-tsume-no-tanken.name": {
+    "text": "鋼爪の短剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kou-tsume-no-tanken.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kou-tsume-no-tanken.body": {
+    "text": "次の戦闘で味方全体の攻撃力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.action-order.name": {
     "text": "行動順",
     "sourceHash": null,
@@ -4627,6 +5347,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.koorinoshin.name": {
+    "text": "氷の芯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koorinoshin.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koorinoshin.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gooruden-ne-banana.name": {
+    "text": "ゴールデン寝バナナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gooruden-ne-banana.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gooruden-ne-banana.body": {
+    "text": "次の戦闘で味方全体の攻撃力、会心率、会心ダメージ、速度をそれぞれ5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.illwish-archlotus.name": {
     "text": "極楽顛倒・邪願蓮主",
     "sourceHash": null,
@@ -4641,6 +5397,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.illwish-archlotus.body": {
     "text": "幻造種の一種で、ボスとして登場する。弱点は物理・雷・虚数。炎・氷・風・量子属性への耐性を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kokeijunsui.name": {
+    "text": "固形純水",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kokeijunsui.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kokeijunsui.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4677,6 +5451,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.indelible-promise.body": {
     "text": "[[light-cone]]の一つで、[[path|壊滅]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]476、[[defense]]330。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kokoro-bana-hahodohodoni.name": {
+    "text": "心バナはほどほどに",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kokoro-bana-hahodohodoni.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kokoro-bana-hahodohodoni.body": {
+    "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5059,6 +5851,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sabitahaguruma.name": {
+    "text": "錆びた歯車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sabitahaguruma.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sabitahaguruma.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.relic-sub-stat.name": {
     "text": "サブステータス",
     "sourceHash": null,
@@ -5185,6 +5995,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shiinoeda.name": {
+    "text": "思惟の枝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shiinoeda.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shiinoeda.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.gepard.name": {
     "text": "ジェパード",
     "sourceHash": null,
@@ -5199,6 +6027,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.gepard.body": {
     "text": "シルバーメインの尉官で、ボスとして登場する。弱点は物理・雷・虚数。氷属性への耐性と行動制限系デバフへの抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiemutokage-no-kushiyaki.name": {
+    "text": "ジェムトカゲの串焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiemutokage-no-kushiyaki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiemutokage-no-kushiyaki.body": {
+    "text": "秘技PTを4回復する一方、味方全体のHPをそれぞれ最大HPの15%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5959,6 +6805,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shushi.name": {
+    "text": "種子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shushi.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shushi.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.arrow-of-the-beast-hunter.name": {
     "text": "狩獣の矢",
     "sourceHash": null,
@@ -6081,6 +6945,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.the-hunt.body": {
     "text": "[[path|運命]]の一つ。巡狩の[[light-cone|光円錐]]のスキルは、装備者の運命が一致すると有効になる。単体への攻撃を得意とするキャラクターもいる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.junshuseki.name": {
+    "text": "巡狩石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.junshuseki.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.junshuseki.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6481,6 +7363,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shinzuigan-en.name": {
+    "text": "神髄岩塩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinzuigan-en.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinzuigan-en.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.enigmatic-ectostella.name": {
     "text": "深邃な星外物質",
     "sourceHash": null,
@@ -6567,6 +7467,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shintenchi.body": {
     "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。テキストでは、助けが得られない日々は終わり、これからはカンパニーが皆と助け合っていくと記されている。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinbunshi.name": {
+    "text": "新聞紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinbunshi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinbunshi.body": {
+    "text": "選んだ味方1名のHPを、最大HPの15%と150を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6733,6 +7651,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.suuiito-doriimushiroppu.name": {
+    "text": "スウィート・ドリームシロップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suuiito-doriimushiroppu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suuiito-doriimushiroppu.body": {
+    "text": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.horoguramu-chiketto.name": {
     "text": "スウィートドリーム・ホログラムチケット",
     "sourceHash": null,
@@ -6855,6 +7791,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.storm.body": {
     "text": "裂界造物の一種で、強敵。弱点は炎・氷・虚数。風属性への耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.supana-nanko-konna-pasusarada.name": {
+    "text": "スパナ何個こんなパスサラダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.supana-nanko-konna-pasusarada.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.supana-nanko-konna-pasusarada.body": {
+    "text": "味方全体のHPをそれぞれ最大HPの30%回復し、次の戦闘で防御力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7399,6 +8353,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.semete-imako-no-ichiji-wo-tomoni.name": {
+    "text": "せめて今この一時を共に",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.semete-imako-no-ichiji-wo-tomoni.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.semete-imako-no-ichiji-wo-tomoni.body": {
+    "text": "味方全体のEPをそれぞれ最大EPの30%回復し、次の戦闘で攻撃力を16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zenjidou-shiki-yume-egaki-supuree.name": {
+    "text": "全自動式夢描きスプレー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zenjidou-shiki-yume-egaki-supuree.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zenjidou-shiki-yume-egaki-supuree.body": {
+    "text": "次の戦闘で味方全体の防御力を25%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.xianzhou-yuque.name": {
     "text": "仙舟「玉闕」",
     "sourceHash": null,
@@ -7831,6 +8821,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sozou-na-nekutaaru.name": {
+    "text": "粗造なネクタール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sozou-na-nekutaaru.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sozou-na-nekutaaru.body": {
+    "text": "次の戦闘で味方全体の最大HPを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.an-instant-before-a-gaze.name": {
     "text": "その一刻、目に焼き付けて",
     "sourceHash": null,
@@ -7885,6 +8893,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.songonokenzai.name": {
+    "text": "存護の建材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songonokenzai.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songonokenzai.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.daiuchuu-chaahan.name": {
     "text": "大宇宙チャーハン",
     "sourceHash": null,
@@ -7899,6 +8925,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daiuchuu-chaahan.body": {
     "text": "指定した味方単体のHPを最大HPの24%と300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikantan.name": {
+    "text": "大還丹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikantan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikantan.body": {
+    "text": "選んだ味方1名のHPを10回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7953,6 +8997,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daichijuu-suteeki.body": {
     "text": "次の戦闘で味方全体の持続ダメージを35%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daichi-suishou-no-kouseki.name": {
+    "text": "大地水晶の鉱石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daichi-suishou-no-kouseki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daichi-suishou-no-kouseki.body": {
+    "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8245,6 +9307,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tanpakumai.name": {
+    "text": "タンパク米",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tanpakumai.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tanpakumai.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shape-shifters-lightning-staff.name": {
     "text": "鍛錬者の雷枝",
     "sourceHash": null,
@@ -8295,6 +9375,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.erudition.body": {
     "text": "[[path|運命]]の一つ。知恵の[[light-cone|光円錐]]のスキルは、装備者の運命が一致すると有効になる。複数の敵への攻撃を得意とするキャラクターもいる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chienojuhi.name": {
+    "text": "知恵の樹皮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chienojuhi.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chienojuhi.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8515,6 +9613,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.choukai-enerugii.name": {
+    "text": "懲戒エネルギー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.choukai-enerugii.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.choukai-enerugii.body": {
+    "text": "秘技PTを4回復する一方、味方全体のHPをそれぞれ最大HPの15%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.choukai-no-shokuryou.name": {
+    "text": "懲戒の食糧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.choukai-no-shokuryou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.choukai-no-shokuryou.body": {
+    "text": "秘技PTを2回復する一方、味方全体のHPをそれぞれ最大HPの15%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.choukyuu-buki-haou.name": {
     "text": "超級武器覇王",
     "sourceHash": null,
@@ -8601,6 +9735,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.the-seriousness-of-breakfast.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。与ダメージを上げ、敵を倒すたびに上限まで攻撃力が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teitou-kiji.name": {
+    "text": "提灯記事",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teitou-kiji.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teitou-kiji.body": {
+    "text": "次の戦闘で味方全体の防御力を50%上げる。攻撃を受けると効果が解除される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8727,6 +9879,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.after-the-charmony-fall.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。[[break-effect]]が上がり、[[ultimate]]を発動した後は[[speed]]も上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chouwanonen-eki.name": {
+    "text": "調和の粘液",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chouwanonen-eki.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chouwanonen-eki.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9019,6 +10189,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tsudoi-to-wakare-ha-tokino-sadame.name": {
+    "text": "集いと別れは時の定め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsudoi-to-wakare-ha-tokino-sadame.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsudoi-to-wakare-ha-tokino-sadame.body": {
+    "text": "次の戦闘で味方全体の撃破特効を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.as-ive-written.name": {
     "text": "紡がれた物語",
     "sourceHash": null,
@@ -9087,6 +10275,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daily-training.body": {
     "text": "日々の目標に取り組み、条件を満たして報酬を受け取る仕組み。[[interastral-peace-guide|スターピースガイド]]から進捗を確認できる。目標や報酬はゲーム内で確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teki-no-fushouji.name": {
+    "text": "敵の不祥事",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teki-no-fushouji.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teki-no-fushouji.body": {
+    "text": "次の戦闘では敵全体の受けるダメージを12%増やす。効果は5ターン続く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tetsumado-bodisoopu.name": {
+    "text": "鉄窓ボディソープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tetsumado-bodisoopu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tetsumado-bodisoopu.body": {
+    "text": "次の戦闘で味方全体の効果抵抗を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tetsumado-yakuou-dorinku.name": {
+    "text": "鉄窓薬王ドリンク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tetsumado-yakuou-dorinku.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tetsumado-yakuou-dorinku.body": {
+    "text": "次の戦闘で味方全体の攻撃力を45%上げ、防御力を12%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10441,6 +11683,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nenso.name": {
+    "text": "燃素",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nenso.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nenso.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fuel.name": {
     "text": "燃料",
     "sourceHash": null,
@@ -10459,6 +11719,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.paatsu.name": {
+    "text": "パーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.paatsu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.paatsu.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.charmony-bananadvisor.name": {
     "text": "ハーモニーバナ師（バナ研）",
     "sourceHash": null,
@@ -10473,6 +11751,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.charmony-bananadvisor.body": {
     "text": "バナ研に属する強敵。弱点は炎・氷・虚数。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haikisaretakikoubuhin.name": {
+    "text": "廃棄された機巧部品",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haikisaretakikoubuhin.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haikisaretakikoubuhin.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10801,6 +12097,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.banana-ni-miwo-makase-ru.name": {
+    "text": "バナナに身を任せる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.banana-ni-miwo-makase-ru.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.banana-ni-miwo-makase-ru.body": {
+    "text": "次の戦闘に入る時、味方それぞれの失ったHPの50%分を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.the-flower-remembers.name": {
     "text": "花は忘れない",
     "sourceHash": null,
@@ -10819,6 +12133,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hanabi-sekizui-tsurugi.name": {
+    "text": "花火脊髄剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanabi-sekizui-tsurugi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanabi-sekizui-tsurugi.body": {
+    "text": "次の戦闘で味方全体の攻撃力を100、会心ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hanabi-korekusyon-ningyou.name": {
     "text": "「花火」の非数量限定版コレクション人形",
     "sourceHash": null,
@@ -10833,6 +12165,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hanabi-korekusyon-ningyou.body": {
     "text": "次の戦闘で味方全体の会心ダメージを36%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pamupamu-age-dori.name": {
+    "text": "パムパム揚げ鳥",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pamupamu-age-dori.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pamupamu-age-dori.body": {
+    "text": "次の戦闘で味方全体の炎属性ダメージを16%、攻撃力を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11161,6 +12511,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hiken-no-mokei.name": {
+    "text": "飛剣の模型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hiken-no-mokei.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hiken-no-mokei.body": {
+    "text": "次の戦闘で味方全体の攻撃力を100上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shadow-of-feixiao.name": {
     "text": "「飛霄」の影",
     "sourceHash": null,
@@ -11251,6 +12619,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hitoriine.name": {
+    "text": "一人稲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hitoriine.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hitoriine.body": {
+    "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.first-genius-entelechy-zandar.name": {
     "text": "一人目の天才、エンテレケイア、ザンダー",
     "sourceHash": null,
@@ -11319,6 +12705,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.penacony-grand-theater.body": {
     "text": "[[penacony|ピノコニー]]の大劇場。ファミリーが建設した、調和セレモニーの会場。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hinohane.name": {
+    "text": "火の羽根",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hinohane.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hinohane.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11719,6 +13123,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fuyuu-isoginchaku-no-abura-itame.name": {
+    "text": "浮遊イソギンチャクの油炒め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuyuu-isoginchaku-no-abura-itame.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuyuu-isoginchaku-no-abura-itame.body": {
+    "text": "次の戦闘で味方全体の雷属性の与ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.furaido-poteto-sandee.name": {
     "text": "フライドポテトサンデー",
     "sourceHash": null,
@@ -11751,6 +13173,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.incessant-rain.body": {
     "text": "[[path|虚無]]のキャラクターが効果を発動できる[[light-cone]]。[[effect-hit-rate]]を上げる。複数の[[debuff]]が付いた敵への[[crit-rate]]を上げ、敵に被ダメージを増やす効果も付けられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furubitadaikyuushi.name": {
+    "text": "古びた大臼歯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furubitadaikyuushi.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furubitadaikyuushi.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12133,6 +13573,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.houjoukoueki.name": {
+    "text": "豊穣香液",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjoukoueki.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjoukoueki.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.abundant-ebon-deer.name": {
     "text": "豊穣の玄鹿",
     "sourceHash": null,
@@ -12201,6 +13659,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.equation.body": {
     "text": "[[divergent-universe]]に登場する仕組み。指定された運命の[[blessing|祝福]]を組み合わせることで方程式を展開し、対応する効果を得られる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hounetsugeru.name": {
+    "text": "放熱ゲル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hounetsugeru.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hounetsugeru.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boubaku.name": {
+    "text": "茫漠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boubaku.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boubaku.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12331,6 +13825,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.poppukoon.name": {
+    "text": "ポップコーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.poppukoon.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.poppukoon.body": {
+    "text": "次の戦闘で味方全体の撃破特効を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.the-reverie-reality.name": {
     "text": "ホテル・レバリー-現実",
     "sourceHash": null,
@@ -12453,6 +13965,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.boulder-town.body": {
     "text": "[[belobog|ベロブルグ]]の地下にある鉱業の町。診療所やファイトクラブがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.honke-suusa-mizu.name": {
+    "text": "本家スーサ水",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.honke-suusa-mizu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.honke-suusa-mizu.body": {
+    "text": "次の戦闘で味方全体の攻撃力を35%上げるが、防御力を8%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12637,6 +14167,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.manpuku-no-shokuryou.name": {
+    "text": "満腹の食糧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.manpuku-no-shokuryou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.manpuku-no-shokuryou.body": {
+    "text": "選んだ味方1名のHPを、最大HPの15%と150を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.exquisite-colored-draft.name": {
     "text": "見事なカラー原画",
     "sourceHash": null,
@@ -12669,6 +14217,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.squirming-core.body": {
     "text": "育成に使う★4素材。均衡Lv.4に達した後、一部の[[fragmentum]]造物のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.myutousukiipu.name": {
+    "text": "ミュトゥスキープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.myutousukiipu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.myutousukiipu.body": {
+    "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12835,6 +14401,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.meisai-penki.name": {
+    "text": "迷彩ペンキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.meisai-penki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.meisai-penki.body": {
+    "text": "75秒間、敵に発見される確率を下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.a-glass-of-the-besotted-era.name": {
     "text": "酩酊する時代の一杯",
     "sourceHash": null,
@@ -12885,6 +14469,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.relic-main-stat.body": {
     "text": "[[relics|遺物]]に付く主なステータス。候補は装備する部位によって異なり、遺物の強化で数値が上がる。[[relic-sub-stat|サブステータス]]とは別に表示される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mekakyuubu.name": {
+    "text": "メカキューブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mekakyuubu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mekakyuubu.body": {
+    "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13105,6 +14707,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yakuou-hiden-no-te.name": {
+    "text": "薬王秘伝の手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakuou-hiden-no-te.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakuou-hiden-no-te.body": {
+    "text": "次の戦闘で味方全体の攻撃力を190上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakusouchuushutsubutsu.name": {
+    "text": "薬草抽出物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakusouchuushutsubutsu.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakusouchuushutsubutsu.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dynamic-outlining.name": {
     "text": "躍動感のある線画",
     "sourceHash": null,
@@ -13119,6 +14757,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dynamic-outlining.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「ピノコニー大劇場」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yasai-tappuri-suupu.name": {
+    "text": "野菜たっぷりスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yasai-tappuri-suupu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yasai-tappuri-suupu.body": {
+    "text": "味方全体のHPをそれぞれ最大HPの15%分消費し、次の戦闘で攻撃力を200上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13645,6 +15301,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yoeinoruiseki.name": {
+    "text": "余栄の涙石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yoeinoruiseki.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yoeinoruiseki.body": {
+    "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hey-over-here.name": {
     "text": "よぉ、ここにいるぜ",
     "sourceHash": null,
@@ -13771,6 +15445,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.raifutoransumitta.name": {
+    "text": "ライフトランスミッタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raifutoransumitta.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raifutoransumitta.body": {
+    "text": "戦闘不能の味方を1名選び、そのキャラクターのHPを10%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.band-of-sizzling-thunder.name": {
     "text": "雷鳴轟くバンド",
     "sourceHash": null,
@@ -13785,6 +15477,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.band-of-sizzling-thunder.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は雷属性ダメージに関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raimei-noyouna-shokuyoku.name": {
+    "text": "雷鳴のような食欲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raimei-noyouna-shokuyoku.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raimei-noyouna-shokuyoku.body": {
+    "text": "選んだ味方1名のHPを、最大HPの24%と300を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14095,6 +15805,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ryuurinsango.name": {
+    "text": "龍鱗珊瑚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryuurinsango.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryuurinsango.body": {
+    "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryoushinosazanami.name": {
+    "text": "量子のさざ波",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryoushinosazanami.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryoushinosazanami.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryouran-ninpou-hyourou-maru.name": {
+    "text": "繚乱忍法兵糧丸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryouran-ninpou-hyourou-maru.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryouran-ninpou-hyourou-maru.body": {
+    "text": "次の戦闘で味方全体の攻撃力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rin-entenmondou.name": {
+    "text": "鱗淵天門冬",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rin-entenmondou.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rin-entenmondou.body": {
+    "text": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.meshing-cogs.name": {
     "text": "輪契",
     "sourceHash": null,
@@ -14181,6 +15963,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.passkey.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。テキストには「知識は永遠にあの扉の後ろにある」と記されている。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reimeinotane.name": {
+    "text": "黎明の種",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reimeinotane.summary": {
+    "text": "消耗品などの合成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reimeinotane.body": {
+    "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
