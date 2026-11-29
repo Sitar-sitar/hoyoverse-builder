@@ -8,6 +8,7 @@ const block0: SourceText[] = [
   {"id": "guide.glossary.20261125.title", "ja": "3ゲームの用語集を大幅に拡充", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},
   {"id": "guide.glossary.20261125.summary", "ja": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261125.change", "ja": "スターレイル350件、原神350件、ゼンレスゾーンゼロ298件を追加し、収録数はそれぞれ705件、565件、548件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["298", "350", "548", "565", "705"]},
+  {"id": "guide.glossary.20261125.change2", "ja": "用語「炎心の桂冠」の本文の誤記を修正しました。", "context": "用語集の追加更新 change2", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261125.rationale", "ja": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "context": "用語集の追加更新 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
 
   {"id": "guide.glossary.20261124.title", "ja": "3ゲームの用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},
@@ -31,6 +32,30 @@ const block0: SourceText[] = [
   {"id": "guide.glossary.20261118.summary", "ja": "原神の戦闘・育成・探索に関する用語を追加しました。", "context": "用語集の更新履歴 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261118.change", "ja": "原神の用語を20件追加し、3ゲームの用語集を利用できます。", "context": "用語集の更新履歴 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["20"]},
   {"id": "guide.glossary.20261118.rationale", "ja": "ゲーム内の仕組みや育成情報を調べやすくするため。", "context": "用語集の更新履歴 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+
+  {"id": "guide.glossary.20261118a.title", "ja": "ゼンレスゾーンゼロと原神の用語集を公開", "context": "サイト更新履歴 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261118a.summary", "ja": "ゼンレスゾーンゼロと原神の用語集を追加し、崩壊：スターレイルの用語も増やしました。", "context": "サイト更新履歴 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261118a.change", "ja": "ゼンレスゾーンゼロの用語60件、原神の用語25件を収録しました。", "context": "サイト更新履歴 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["25", "60"]},
+  {"id": "guide.glossary.20261118a.change2", "ja": "スターレイルの用語を18件追加し、収録数は155件になりました。", "context": "サイト更新履歴 change2", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["18", "155"]},
+  {"id": "guide.glossary.20261118a.rationale", "ja": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "context": "サイト更新履歴 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+
+  {"id": "guide.glossary.20261117.title", "ja": "スターレイルの用語集を拡充", "context": "サイト更新履歴 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261117.summary", "ja": "崩壊：スターレイルの戦闘・育成・世界観に関する用語を追加しました。", "context": "サイト更新履歴 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261117.change", "ja": "スターレイルの用語を124件追加し、収録数は137件になりました。", "context": "サイト更新履歴 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["124", "137"]},
+  {"id": "guide.glossary.20261117.change2", "ja": "本文中の関連する用語どうしをリンクでつなぎました。", "context": "サイト更新履歴 change2", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261117.rationale", "ja": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "context": "サイト更新履歴 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+
+  {"id": "guide.glossary.20261115b.title", "ja": "用語集を公開", "context": "サイト更新履歴 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261115b.summary", "ja": "ゲーム内の用語を調べられる用語集ページを追加しました。", "context": "サイト更新履歴 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261115b.change", "ja": "崩壊：スターレイルの用語13件を収録しました。", "context": "サイト更新履歴 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["13"]},
+  {"id": "guide.glossary.20261115b.change2", "ja": "用語の本文から、関連する用語やキャラクター図鑑へ移動できます。", "context": "サイト更新履歴 change2", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261115b.rationale", "ja": "ゲーム内の用語や仕組みを調べやすくするため。", "context": "サイト更新履歴 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+
+  {"id": "guide.site.20261115.title", "ja": "崩壊：スターレイルのUID照会を修正", "context": "サイト更新履歴 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.site.20261115.summary", "ja": "UID照会で、星神★アッハの表示と戦闘外速度の算出を改善しました。", "context": "サイト更新履歴 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.site.20261115.change", "ja": "照会結果に星神★アッハが含まれない場合も、同じUIDの別経路のデータで補って表示します。", "context": "サイト更新履歴 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.site.20261115.change2", "ja": "Enka経由の戦闘外速度に、光円錐の基礎速度を反映しました。", "context": "サイト更新履歴 change2", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.site.20261115.rationale", "ja": "UID照会の結果を実際のステータスに近づけるため。", "context": "サイト更新履歴 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
 
   {
     "id": "guide.legacy.guideUpdateHistory.b00001",
