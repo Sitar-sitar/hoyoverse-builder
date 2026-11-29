@@ -145,6 +145,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.asudena-no-howaitoooku.name": {
+    "text": "アスデナのホワイトオーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asudena-no-howaitoooku.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asudena-no-howaitoooku.body": {
+    "text": "指定した味方単体のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.warmth-shortens-cold-nights.name": {
     "text": "暖かい夜は長くない",
     "sourceHash": null,
@@ -433,6 +451,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.anmin-hanmaa.name": {
+    "text": "安眠ハンマー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anmin-hanmaa.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anmin-hanmaa.body": {
+    "text": "次の戦闘で味方全体の被ダメージを18%減らす。戦闘開始時に強烈震とう状態になる可能性もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.energy.name": {
     "text": "EP",
     "sourceHash": null,
@@ -505,6 +541,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.izumo-miso.name": {
+    "text": "出雲味噌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.izumo-miso.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.izumo-miso.body": {
+    "text": "指定した味方単体のHPを最大HPの45%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.anomaly-arbitration.name": {
     "text": "異相の仲裁",
     "sourceHash": null,
@@ -519,6 +573,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.anomaly-arbitration.body": {
     "text": "Ver.3.6で追加された、定期的に更新される高難度の試練コンテンツ。「均衡」の仲裁官とのチェスの対局をモチーフに、3つの試練ステージと1つの最終ステージで構成される。試練ステージでは3つの編成を組んで挑み、すべてをクリアすると最終ステージに挑戦できる。解放には[[forgotten-hall|忘却の庭]]・[[memory-of-chaos|混沌の記憶]]など既存の高難度コンテンツのクリアが条件になる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ichiji-no-jiyuu.name": {
+    "text": "一時の自由",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ichiji-no-jiyuu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ichiji-no-jiyuu.body": {
+    "text": "次の戦闘で味方全体の最大HPを15%と100上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -663,6 +735,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.perfect-timing.body": {
     "text": "[[light-cone]]の一つで、[[path|豊穣]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]423、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iwayaki-chinmigushi.name": {
+    "text": "岩焼き珍味串",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iwayaki-chinmigushi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iwayaki-chinmigushi.body": {
+    "text": "次の戦闘で味方全体の最大HPを12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -933,6 +1023,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.poised-to-bloom.body": {
     "text": "[[light-cone]]の一つで、[[path|調和]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]423、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.umai-sutikku.name": {
+    "text": "うまいスティック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.umai-sutikku.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.umai-sutikku.body": {
+    "text": "次の戦闘で味方全体の最大HPを14%と360上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1675,6 +1783,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.origami-no-keeki.name": {
+    "text": "折り紙のケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.origami-no-keeki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.origami-no-keeki.body": {
+    "text": "次の戦闘で味方全体の速度を8%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.broken-keel.name": {
     "text": "折れた竜骨",
     "sourceHash": null,
@@ -2377,6 +2503,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.karipa.name": {
+    "text": "カリパ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.karipa.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.karipa.body": {
+    "text": "次の戦闘で味方全体のランダムな属性の与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.oath-of-steel.name": {
     "text": "寒鉄の誓い",
     "sourceHash": null,
@@ -2863,6 +3007,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kyouka-nankou-kaze.name": {
+    "text": "強化軟膏：風",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kaze.summary": {
+    "text": "風属性の与ダメージを強める消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kaze.body": {
+    "text": "使用すると、次の戦闘で味方全体の風属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kaminari.name": {
+    "text": "強化軟膏：雷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kaminari.summary": {
+    "text": "雷属性の与ダメージを強める消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kaminari.body": {
+    "text": "使用すると、次の戦闘で味方全体の雷属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kyosuu.name": {
+    "text": "強化軟膏：虚数",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kyosuu.summary": {
+    "text": "虚数属性の与ダメージを強める消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-kyosuu.body": {
+    "text": "使用すると、次の戦闘で味方全体の虚数属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-koori.name": {
+    "text": "強化軟膏：氷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-koori.summary": {
+    "text": "氷属性の与ダメージを強める消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-koori.body": {
+    "text": "使用すると、次の戦闘で味方全体の氷属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-butsuri.name": {
+    "text": "強化軟膏：物理",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-butsuri.summary": {
+    "text": "物理属性の与ダメージを強める消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-butsuri.body": {
+    "text": "使用すると、次の戦闘で味方全体の物理属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-honoo.name": {
+    "text": "強化軟膏：炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-honoo.summary": {
+    "text": "炎属性の与ダメージを強める消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-honoo.body": {
+    "text": "使用すると、次の戦闘で味方全体の炎属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-ryoushi.name": {
+    "text": "強化軟膏：量子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-ryoushi.summary": {
+    "text": "量子属性の与ダメージを強める消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyouka-nankou-ryoushi.body": {
+    "text": "使用すると、次の戦闘で味方全体の量子属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kyoukankaku-biikon.name": {
     "text": "共感覚ビーコン",
     "sourceHash": null,
@@ -3331,6 +3601,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.guddo-doriimu-sooda.name": {
+    "text": "グッドドリーム・ソーダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guddo-doriimu-sooda.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guddo-doriimu-sooda.body": {
+    "text": "次の戦闘で味方全体の被ダメージを10%減らす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.cyclonic-swarm-mother.name": {
     "text": "颶風の母",
     "sourceHash": null,
@@ -3385,6 +3673,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kurashikku-suraada.name": {
+    "text": "クラシックスラーダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurashikku-suraada.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurashikku-suraada.body": {
+    "text": "次の戦闘で味方全体の攻撃力を10%と120上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.qlipoth-fort.name": {
     "text": "クリフォト城",
     "sourceHash": null,
@@ -3399,6 +3705,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.qlipoth-fort.body": {
     "text": "[[belobog|ベロブルグ]]の大守護者の住居であり、指揮の拠点となる建物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuremunosu-no-taiken.name": {
+    "text": "クレムノスの大剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuremunosu-no-taiken.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuremunosu-no-taiken.body": {
+    "text": "次の戦闘で味方全体の会心率を8%、会心ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuremunosu-no-tate.name": {
+    "text": "クレムノスの盾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuremunosu-no-tate.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuremunosu-no-tate.body": {
+    "text": "次の戦闘で味方全体の防御力を15%、獲得するバリアの耐久値を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuropan-sooda-kakigoori.name": {
+    "text": "黒パンソーダかき氷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuropan-sooda-kakigoori.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuropan-sooda-kakigoori.body": {
+    "text": "指定した味方単体のHPを最大HPの15%と150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4141,6 +4501,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.gomi.name": {
+    "text": "ゴミ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gomi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gomi.body": {
+    "text": "指定した味方単体のHPを最大HPの15%消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gomi-sooda.name": {
+    "text": "ゴミソーダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gomi-sooda.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gomi-sooda.body": {
+    "text": "指定した味方単体のHPを最大HPの24%と300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.this-is-me.name": {
     "text": "これがウチだよ！",
     "sourceHash": null,
@@ -4263,6 +4659,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.toughness-reduction.body": {
     "text": "攻撃などが敵の[[toughness|靭性]]を削る量。攻撃や能力によって異なり、[[weakness-break-efficiency|弱点撃破効率]]などの影響を受ける。個々の条件は能力説明を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sakura.name": {
+    "text": "サクラ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sakura.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sakura.body": {
+    "text": "戦闘不能の味方1名を復帰させ、最大HPの10%を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4785,6 +5199,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.frostspawn.body": {
     "text": "裂界造物の一種で、通常エネミー。弱点は炎・風。氷属性への耐性と凍結への抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shimofuri-sakepan.name": {
+    "text": "霜降り鮭パン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shimofuri-sakepan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shimofuri-sakepan.body": {
+    "text": "次の戦闘で味方全体が受ける炎属性ダメージを16%減らす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5671,6 +6103,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shinrai-no-akashi.name": {
+    "text": "信頼の証",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinrai-no-akashi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinrai-no-akashi.body": {
+    "text": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.myriad-fruit.name": {
     "text": "森羅の果実",
     "sourceHash": null,
@@ -5757,6 +6207,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.wishful-resin.body": {
     "text": "かつて[[relic-synthesis|遺物合成]]時の[[relic-sub-stat|サブステータス]]指定に使われたアイテム。Ver.3.5で[[self-modeling-resin|自塑樹脂]]へ統合され、所持分も自動で変換された。現在の合成には自塑樹脂を使う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suiraikinoko.name": {
+    "text": "水雷キノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suiraikinoko.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suiraikinoko.body": {
+    "text": "次の戦闘で味方全体の攻撃力を5%と170上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6589,6 +7057,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sennin-soukai-cha.name": {
+    "text": "仙人爽快茶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sennin-soukai-cha.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sennin-soukai-cha.body": {
+    "text": "次の戦闘で味方全体の攻撃力を14%と230上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.treasure.name": {
     "text": "戦利品",
     "sourceHash": null,
@@ -6733,6 +7219,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sooda-toujuu.name": {
+    "text": "ソーダ豆汁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sooda-toujuu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sooda-toujuu.body": {
+    "text": "次の戦闘で味方全体の攻撃力を5%と170上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.element.name": {
     "text": "属性",
     "sourceHash": null,
@@ -6859,6 +7363,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.daiuchuu-chaahan.name": {
+    "text": "大宇宙チャーハン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daiuchuu-chaahan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daiuchuu-chaahan.body": {
+    "text": "指定した味方単体のHPを最大HPの24%と300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.great-mine.name": {
     "text": "大鉱区",
     "sourceHash": null,
@@ -6891,6 +7413,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.titan.body": {
     "text": "[[amphoreus|オンパロス]]の都市国家で信仰される存在。世を背負うものや、紛争、門と道を司るものなどがいる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daichijuu-suteeki.name": {
+    "text": "大地獣ステーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daichijuu-suteeki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daichijuu-suteeki.body": {
+    "text": "次の戦闘で味方全体の持続ダメージを35%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7759,6 +8299,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tsukaisute-douryoku-aamu.name": {
+    "text": "使い捨て動力アーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-douryoku-aamu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-douryoku-aamu.body": {
+    "text": "次の戦闘で味方全体の攻撃力を325、会心率を12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-douryoku-kyanon.name": {
+    "text": "使い捨て動力キャノン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-douryoku-kyanon.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-douryoku-kyanon.body": {
+    "text": "次の戦闘で味方全体の攻撃力を355、会心ダメージを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-bougoheki.name": {
+    "text": "使い捨て防護壁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-bougoheki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tsukaisute-bougoheki.body": {
+    "text": "次の戦闘で味方全体の防御力を15%、効果抵抗を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.the-unreachable-side.name": {
     "text": "着かない彼岸",
     "sourceHash": null,
@@ -7845,6 +8439,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.seven-arbiter-generals.body": {
     "text": "公式紹介では[[xianzhou-luofu]]の景元や[[xianzhou-yaoqing]]の飛霄が名を連ねる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teishitsu-bougu.name": {
+    "text": "低質防具",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teishitsu-bougu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teishitsu-bougu.body": {
+    "text": "味方全体のHPを最大HPの15%ずつ消費し、次の戦闘で防御力を15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8227,6 +8839,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.doukutsu-imori-no-shioyaki.name": {
+    "text": "洞窟イモリの塩焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.doukutsu-imori-no-shioyaki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.doukutsu-imori-no-shioyaki.body": {
+    "text": "戦闘不能の味方1名を復帰させ、最大HPの30%を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.frozen.name": {
     "text": "凍結",
     "sourceHash": null,
@@ -8349,6 +8979,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hidden-shadow.body": {
     "text": "[[light-cone]]の一つで、[[path|虚無]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]846、[[attack]]317、[[defense]]264。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tokotowa-no-hiseki.name": {
+    "text": "常冬の碑石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tokotowa-no-hiseki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tokotowa-no-hiseki.body": {
+    "text": "次の戦闘で味方全体が凍結に抵抗する確率を50%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9091,6 +9739,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.haiteku-bougu.name": {
+    "text": "ハイテク防具",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haiteku-bougu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haiteku-bougu.body": {
+    "text": "次の戦闘で味方全体の防御力を15%、獲得するバリアの耐久値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.a-little-getaway.name": {
     "text": "バカンスのひと時",
     "sourceHash": null,
@@ -9177,6 +9843,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.certified-banger.body": {
     "text": "[[path|愉悦の運命]]に関わる強化効果。[[aha-moment|アッハタイム]]終了後に得られるものなどがあり、内容や獲得条件はキャラクターごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bakumaki.name": {
+    "text": "獏巻き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bakumaki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bakumaki.body": {
+    "text": "指定した味方単体のHPを最大HPの20%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9361,6 +10045,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.banaketto.name": {
+    "text": "バナケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.banaketto.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.banaketto.body": {
+    "text": "指定した味方単体のHPを最大HPの24%と300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.the-flower-remembers.name": {
     "text": "花は忘れない",
     "sourceHash": null,
@@ -9501,6 +10203,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.antibaryon.body": {
     "text": "反物質レギオンに属する通常エネミー。弱点は物理・量子。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbusshitsu-rikiba-hasseisouchi.name": {
+    "text": "反物質力場発生装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbusshitsu-rikiba-hasseisouchi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbusshitsu-rikiba-hasseisouchi.body": {
+    "text": "次の戦闘で味方全体の攻撃力を260、会心率を8%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10171,6 +10891,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.furaido-poteto-sandee.name": {
+    "text": "フライドポテトサンデー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furaido-poteto-sandee.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furaido-poteto-sandee.body": {
+    "text": "次の戦闘で味方全体にランダムな効果を発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.incessant-rain.name": {
     "text": "降りやまぬ雨",
     "sourceHash": null,
@@ -10261,6 +10999,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.heisuto-funjin.name": {
+    "text": "ヘイスト粉塵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heisuto-funjin.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heisuto-funjin.body": {
+    "text": "次の戦闘で味方全体の速度を12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.base-zone.name": {
     "text": "ベース部分",
     "sourceHash": null,
@@ -10311,6 +11067,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.belobog.body": {
     "text": "[[jarilo-vi|ヤリーロ-VI]]で[[astral-express|星穹列車]]の仲間たちが訪れる都市。開拓の旅で人々と出会い、この世界の物語を体験する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.beroburugu-sooseeji.name": {
+    "text": "ベロブルグソーセージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.beroburugu-sooseeji.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.beroburugu-sooseeji.body": {
+    "text": "指定した味方単体のEPを50%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10621,6 +11395,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hoshiimo-puruppuru.name": {
+    "text": "星芋ぷるっぷる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hoshiimo-puruppuru.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hoshiimo-puruppuru.body": {
+    "text": "秘技PTを2回復し、味方全体のHPを最大HPの15%ずつ消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.genius-of-brilliant-stars.name": {
     "text": "星の如く輝く天才",
     "sourceHash": null,
@@ -10869,6 +11661,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.mara-struck.body": {
     "text": "[[xianzhou-alliance]]の歴史で言及される状態。長命とともに現れる問題として公式資料に記されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mazui-chaahan.name": {
+    "text": "不味いチャーハン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mazui-chaahan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mazui-chaahan.body": {
+    "text": "味方全体のHPを最大HPの15%ずつ消費し、次の戦闘で攻撃力を200上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11247,6 +12057,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.meteor-eagle.body": {
     "text": "晨昏の奇獣に属する通常エネミー。弱点は風・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mousou-tsumiki.name": {
+    "text": "妄想積み木",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mousou-tsumiki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mousou-tsumiki.body": {
+    "text": "次の戦闘で味方全体の会心率を18%上げ、速度を5%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11737,6 +12565,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yugou-supuree.name": {
+    "text": "癒合スプレー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yugou-supuree.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yugou-supuree.body": {
+    "text": "指定した味方単体のHPを最大HPの38%と400回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.whereabouts-should-dreams-rest.name": {
     "text": "夢が帰り着く場所",
     "sourceHash": null,
@@ -11895,6 +12741,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.brighter-than-the-sun.body": {
     "text": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。[[crit-rate]]を上げ、[[basic-attack]]によって[[attack]]と[[energy-regeneration-rate]]を強化できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.youshin-henkontan.name": {
+    "text": "養心返魂丹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.youshin-henkontan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.youshin-henkontan.body": {
+    "text": "秘技PTを2回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12385,6 +13249,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.rubii-karyuuzai.name": {
+    "text": "ルビー顆粒剤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rubii-karyuuzai.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rubii-karyuuzai.body": {
+    "text": "次の戦闘で味方全体の速度を8%、効果命中を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.frigid-prowler.name": {
     "text": "冷寒徘徊者",
     "sourceHash": null,
@@ -12525,6 +13407,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.reforged-in-hellfire.body": {
     "text": "[[light-cone]]の一つで、[[path|虚無]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1375、[[attack]]423、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.renkonmochi.name": {
+    "text": "蓮根餅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.renkonmochi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.renkonmochi.body": {
+    "text": "指定した味方単体のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
