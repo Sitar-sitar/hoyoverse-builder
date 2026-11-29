@@ -1009,6 +1009,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eeteru-denkaieki.name": {
+    "text": "エーテル電解液",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeteru-denkaieki.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeteru-denkaieki.body": {
+    "text": "[[bangboo]]のレベル上限を20まで引き上げるための最適化素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ether-battery.name": {
     "text": "エーテル電池",
     "sourceHash": null,
@@ -1077,6 +1095,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.energy-district.body": {
     "text": "[[roskhalifa]]で探索できるエリアの一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enerugii-junkaneki.name": {
+    "text": "エネルギー循環液",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enerugii-junkaneki.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enerugii-junkaneki.body": {
+    "text": "[[bangboo]]のレベル上限を40まで引き上げるための最適化素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1423,6 +1459,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.onshitsu-buusuto-genban.name": {
+    "text": "音質ブースト原盤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onshitsu-buusuto-genban.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onshitsu-buusuto-genban.body": {
+    "text": "CDショップでの初級調律に使う[[drive-disc|ドライバディスク]]調律素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.w-engine.name": {
     "text": "音動機",
     "sourceHash": null,
@@ -1527,6 +1581,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.w-engine-master-chip.body": {
     "text": "対象のS級[[w-engine]]との交換に使用できる。[[new-eridu-city-fund]]などから入手できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondouki-you-enerugii-mojuuru.name": {
+    "text": "音動機用エネルギーモジュール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondouki-you-enerugii-mojuuru.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondouki-you-enerugii-mojuuru.body": {
+    "text": "[[w-engine]]の経験値を3000Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondouki-you-chikudenchi.name": {
+    "text": "音動機用蓄電池",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondouki-you-chikudenchi.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondouki-you-chikudenchi.body": {
+    "text": "[[w-engine]]の経験値を100Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1729,6 +1819,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kaimetsu-no-tosshin.name": {
+    "text": "壊滅の突進",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaimetsu-no-tosshin.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaimetsu-no-tosshin.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。テューポーン・スラッガーの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kagayakeruchikaibirii.name": {
     "text": "輝ける誓い・ビリー",
     "sourceHash": null,
@@ -1837,6 +1945,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kassei-doraibu.name": {
+    "text": "活性ドライブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kassei-doraibu.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kassei-doraibu.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。未確認複合侵蝕体から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sharkboo.name": {
     "text": "ガブットボンプ",
     "sourceHash": null,
@@ -1909,6 +2035,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.garou-no-toge.name": {
+    "text": "餓狼の棘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.garou-no-toge.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.garou-no-toge.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。血狩りの掃除屋から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ganzoutai-wo-hanareshi-koa.name": {
+    "text": "贋造体を離れしコア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ganzoutai-wo-hanareshi-koa.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ganzoutai-wo-hanareshi-koa.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。クサリクから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shock.name": {
     "text": "感電",
     "sourceHash": null,
@@ -1945,6 +2107,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kikai-naru-dokujin.name": {
+    "text": "奇怪なる毒刃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikai-naru-dokujin.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikai-naru-dokujin.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。サクリファイス・ヘレティック・ジェスターの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.deadly-assault.name": {
     "text": "危局強襲戦",
     "sourceHash": null,
@@ -1959,6 +2139,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.deadly-assault.body": {
     "text": "[[agent]]を編成して強敵と戦うコンテンツ。挑戦内容や期間ごとの条件を確認して編成を組む。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kizamareshi-inochi-no-zankon.name": {
+    "text": "刻まれし命の残痕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kizamareshi-inochi-no-zankon.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kizamareshi-inochi-no-zankon.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。ギルタブルルから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1995,6 +2193,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kishusha.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kishuu-suru-miei.name": {
+    "text": "奇襲する魅影",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kishuu-suru-miei.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kishuu-suru-miei.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。ドッペルゲンガー・ジェーンの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2233,6 +2449,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyoukagataijoukitto.name": {
+    "text": "強化型異常キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagataijoukitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagataijoukitto.body": {
+    "text": "異常タイプの[[w-engine]]のレベル上限を40まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagataeigyokitto.name": {
+    "text": "強化型鋭御キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagataeigyokitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagataeigyokitto.body": {
+    "text": "鋭御タイプの[[w-engine]]のレベル上限を40まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kyoukagatakyoukoukitto.name": {
     "text": "強化型強攻キット",
     "sourceHash": null,
@@ -2269,6 +2521,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyoukagatashienkitto.name": {
+    "text": "強化型支援キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatashienkitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatashienkitto.body": {
+    "text": "支援タイプの[[w-engine]]のレベル上限を40まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatabougokitto.name": {
+    "text": "強化型防護キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatabougokitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatabougokitto.body": {
+    "text": "防護タイプの[[w-engine]]のレベル上限を40まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatameihakitto.name": {
+    "text": "強化型命破キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatameihakitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatameihakitto.body": {
+    "text": "命破タイプの[[w-engine]]のレベル上限を40まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ex-special-attack.name": {
     "text": "強化特殊スキル",
     "sourceHash": null,
@@ -2283,6 +2589,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ex-special-attack.body": {
     "text": "エネルギーなどの発動条件を満たすと使用できる[[agent]]固有のスキル。効果や必要な条件はエージェントごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukei-no-fuhou.name": {
+    "text": "凶刑の訃報",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukei-no-fuhou.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukei-no-fuhou.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。要警戒・デュラハンの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2355,6 +2679,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.abloom.body": {
     "text": "特定のエージェントの攻撃が[[attribute-anomaly|状態異常]]の敵に命中した時に発動する、追加の状態異常ダメージ。元の状態異常の属性に応じたダメージを与え、ブレイク状態の敵に対してはダメージ量が増える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushin-gajetto.name": {
+    "text": "共振ガジェット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushin-gajetto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushin-gajetto.body": {
+    "text": "高級調律時に[[drive-disc]]のサブステータスを指定できる調律補助素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushin-no-katamari.name": {
+    "text": "狂信の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushin-no-katamari.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushin-no-katamari.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。「サクリファイス」ブリンガーから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2953,6 +3313,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kesshouka-chindenbutsu.name": {
+    "text": "結晶化沈殿物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kesshouka-chindenbutsu.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kesshouka-chindenbutsu.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。巨獣「ソベク」から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.lunar-decrescent.name": {
     "text": "「月相」-晦",
     "sourceHash": null,
@@ -3313,6 +3691,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.koutetsu-no-akui.name": {
+    "text": "鋼鉄の悪意",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koutetsu-no-akui.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koutetsu-no-akui.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。ハンス・蓄エネ型の戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.identity-inflection.name": {
     "text": "「恒等式」-変格",
     "sourceHash": null,
@@ -3511,6 +3907,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kobushi-otsu.name": {
+    "text": "拳、墜つ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kobushi-otsu.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kobushi-otsu.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。剛力横暴者の戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.goblin.name": {
     "text": "ゴブリン",
     "sourceHash": null,
@@ -3655,6 +4069,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.saisou-no-ikaku.name": {
+    "text": "再創の遺殻",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saisou-no-ikaku.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saisou-no-ikaku.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。ミアズマの司祭から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shatter.name": {
     "text": "砕氷",
     "sourceHash": null,
@@ -3741,6 +4173,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sakurifaisuheretikkujesutaa.body": {
     "text": "「サクリファイス」に分類される[[enemies|敵対ターゲット]]。弱点は電気・物理。耐性はエーテル。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.satsuriku-wo-tsukamu-tenohira.name": {
+    "text": "殺戮を掴む掌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.satsuriku-wo-tsukamu-tenohira.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.satsuriku-wo-tsukamu-tenohira.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。デッドエンドブッチャーから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4317,6 +4767,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.juusouhouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性はエーテル。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuuha-henkan-ondouki-dengen.name": {
+    "text": "周波数変換型音動機電源",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuuha-henkan-ondouki-dengen.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuuha-henkan-ondouki-dengen.body": {
+    "text": "[[w-engine]]の経験値を600Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuumaku-no-dansu-shuuzu.name": {
+    "text": "終幕のダンスシューズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuumaku-no-dansu-shuuzu.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuumaku-no-dansu-shuuzu.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。マリオネット・ツインズから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5023,6 +5509,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shinku-no-shoushi.name": {
+    "text": "深紅の晶刺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinku-no-shoushi.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinku-no-shoushi.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。ワンダリングハンターから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinku-no-shinritsu.name": {
+    "text": "深紅の震慄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinku-no-shinritsu.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinku-no-shinritsu.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。元凶・札付き殴り屋の戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.red-moccus.name": {
     "text": "真紅のモックス",
     "sourceHash": null,
@@ -5163,6 +5685,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.swing-jazz.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果はエネルギー自動回復を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukaaretto-enjin.name": {
+    "text": "スカーレットエンジン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukaaretto-enjin.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukaaretto-enjin.body": {
+    "text": "[[agent]]の高等コアスキルを強化するための素材。覇者侵蝕体・ポンペイから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5361,6 +5901,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.excaliboo.body": {
     "text": "編成に加えられる[[bangboo]]。剣を使った物理攻撃を行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seishiki-chousain-no-kiroku.name": {
+    "text": "正式調査員の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seishiki-chousain-no-kiroku.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seishiki-chousain-no-kiroku.body": {
+    "text": "[[agent]]の経験値を600Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5995,6 +6553,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.chouritsu-chuunaa.name": {
+    "text": "調律チューナー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chouritsu-chuunaa.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chouritsu-chuunaa.body": {
+    "text": "高級調律時に[[drive-disc]]のメインステータスを指定できる調律補助素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tsuika-kougeki.name": {
     "text": "追加攻撃",
     "sourceHash": null,
@@ -6027,6 +6603,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.additional-ability.body": {
     "text": "[[core-skill]]のひとつ。チーム内の[[specialty|特性]]や陣営など、[[agent]]ごとに定められた条件を満たすと効果を発揮する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuishuu-no-gaiei.name": {
+    "text": "追襲の骸影",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuishuu-no-gaiei.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuishuu-no-gaiei.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。要警戒・アーマーハティの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6877,6 +7471,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tokkagataijoukitto.name": {
+    "text": "特化型異常キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagataijoukitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagataijoukitto.body": {
+    "text": "異常タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagataeigyokitto.name": {
+    "text": "特化型鋭御キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagataeigyokitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagataeigyokitto.body": {
+    "text": "鋭御タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatakyokoukitto.name": {
+    "text": "特化型強攻キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatakyokoukitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatakyokoukitto.body": {
+    "text": "強攻タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatagekihakitto.name": {
+    "text": "特化型撃破キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatagekihakitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatagekihakitto.body": {
+    "text": "撃破タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatashienkitto.name": {
+    "text": "特化型支援キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatashienkitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatashienkitto.body": {
+    "text": "支援タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatabougokitto.name": {
+    "text": "特化型防護キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatabougokitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatabougokitto.body": {
+    "text": "防護タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatameihakitto.name": {
+    "text": "特化型命破キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatameihakitto.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkagatameihakitto.body": {
+    "text": "命破タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tokkakandenchippu.name": {
     "text": "特化感電チップ",
     "sourceHash": null,
@@ -7327,6 +8047,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.noizu-teigen-genban.name": {
+    "text": "ノイズ低減原盤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.noizu-teigen-genban.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.noizu-teigen-genban.body": {
+    "text": "CDショップの中級調律に使う[[drive-disc|ドライバディスク]]調律素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.noushukugata-reikyakueki.name": {
+    "text": "濃縮型冷却液",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.noushukugata-reikyakueki.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.noushukugata-reikyakueki.body": {
+    "text": "[[bangboo]]のレベル上限を60まで引き上げるための最適化素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.flamemaker-shaker.name": {
     "text": "バーニング・シェイカー",
     "sourceHash": null,
@@ -7359,6 +8115,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.haishinsha.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性はエーテル。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hifi-genban.name": {
+    "text": "Hi-Fi原盤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hifi-genban.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hifi-genban.body": {
+    "text": "CDショップの高級調律に使う[[drive-disc|ドライバディスク]]調律素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7975,6 +8749,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hirameku-raikou.name": {
+    "text": "閃く雷光",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hirameku-raikou.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hirameku-raikou.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。トラキアンの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.electroboo.name": {
     "text": "ビリビリボンプ",
     "sourceHash": null,
@@ -8133,6 +8925,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.fossoruchikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukaku-mushibamareta-kairo.name": {
+    "text": "深く蝕まれた回路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukaku-mushibamareta-kairo.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukaku-mushibamareta-kairo.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。エアスペース・センティネルの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8709,6 +9519,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.thunder-metal.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果は電気属性ダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beteran-chousain-no-kiroku.name": {
+    "text": "ベテラン調査員の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beteran-chousain-no-kiroku.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beteran-chousain-no-kiroku.body": {
+    "text": "[[agent]]の経験値を3000Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9811,6 +10639,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.minarai-chousain-no-kiroku.name": {
+    "text": "見習い調査員の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.minarai-chousain-no-kiroku.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.minarai-chousain-no-kiroku.body": {
+    "text": "[[agent]]の経験値を100Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mimic-crab.name": {
     "text": "ミミック蟹",
     "sourceHash": null,
@@ -9825,6 +10671,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.mimic-crab.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mushibamareta-toge.name": {
+    "text": "蝕まれた刺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mushibamareta-toge.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mushibamareta-toge.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。ミアズマの歩者・ムクロサソリの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10045,6 +10909,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.mozou-koa.name": {
+    "text": "模造コア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mozou-koa.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mozou-koa.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。コンキスタドールの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mockingbird.name": {
     "text": "モッキンバード",
     "sourceHash": null,
@@ -10131,6 +11013,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.yumesugarikomanomanato.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は氷。耐性は物理。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yumehamu-zantetsu.name": {
+    "text": "夢蝕む残鉄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yumehamu-zantetsu.summary": {
+    "text": "エージェントや装備の育成に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yumehamu-zantetsu.body": {
+    "text": "[[agent]]のコアスキル強化に使う高次元データ。ミアズミック・ドッペルゲンガー・狛野真斗の戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
