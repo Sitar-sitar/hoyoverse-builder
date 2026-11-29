@@ -19,6 +19,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aarukoshari.name": {
+    "text": "アアルコシャリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aarukoshari.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aarukoshari.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　アアル村NPCアザライ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.maiden-beloved.name": {
     "text": "愛される少女",
     "sourceHash": null,
@@ -127,6 +145,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aisusuguri-no-aisukuriimu.name": {
+    "text": "アイススグリのアイスクリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri-no-aisukuriimu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri-no-aisukuriimu.body": {
+    "text": "星3の料理。レシピの入手方法として「「白樺の雪葬地」の精巧な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.staff-of-the-scarlet-sands.name": {
     "text": "赤砂の杖",
     "sourceHash": null,
@@ -177,6 +213,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-daybreak-chronicles.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akarajie.name": {
+    "text": "アカラジェ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akarajie.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akarajie.body": {
+    "text": "星3の料理。レシピの入手方法として「コアテペック山の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -235,6 +289,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ashapan.name": {
+    "text": "アシャパン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashapan.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashapan.body": {
+    "text": "星4の料理。レシピの入手方法として「「七色のびのび像」の豪華な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.appuru-saidaa.name": {
     "text": "アップルサイダー",
     "sourceHash": null,
@@ -249,6 +321,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.appuru-saidaa.body": {
     "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appurushutouruuderu.name": {
+    "text": "アップルシュトゥルーデル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appurushutouruuderu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appurushutouruuderu.body": {
+    "text": "星3の料理。レシピの入手方法として「モンド「鹿狩り」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -973,6 +1063,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.iru-furottanto.name": {
+    "text": "イル・フロッタント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iru-furottanto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iru-furottanto.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.geo-slime.name": {
     "text": "岩スライム",
     "sourceHash": null,
@@ -1117,6 +1225,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.udon.name": {
+    "text": "うどん",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.udon.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.udon.body": {
+    "text": "星2の料理。レシピの入手方法として「稲妻「志村屋」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sea-ganoderma.name": {
     "text": "ウミレイシ",
     "sourceHash": null,
@@ -1167,6 +1293,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.flute-of-ezpitzal.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで防御力を69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-kanappe.name": {
+    "text": "エビのポテトカナッペ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-kanappe.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-kanappe.body": {
+    "text": "星3の料理。レシピはモンドの「鹿狩り」で冒険ランク30以上になると購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1621,6 +1765,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.onigiri.name": {
+    "text": "おにぎり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onigiri.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onigiri.body": {
+    "text": "星2の料理。レシピは世界任務「全能グルメチーム・ディープダイバー」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.oniku-tsumitsumi.name": {
     "text": "「お肉ツミツミ」",
     "sourceHash": null,
@@ -1653,6 +1815,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.oniku-to-yasai-no-shichuu.body": {
     "text": "世界任務「あぁ、新鮮な肉！」でレシピを入手できる極寒対策の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omuraisu.name": {
+    "text": "オムライス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omuraisu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omuraisu.body": {
+    "text": "星3の料理。レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gaarikkubagetto.name": {
+    "text": "ガーリックバゲット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gaarikkubagetto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gaarikkubagetto.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1797,6 +1995,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fragment-of-harmonic-whimsy.body": {
     "text": "2セット効果で攻撃力が上がる。4セット効果は命の契約の数値が増減すると与ダメージが上がり、最大3層まで重ねられる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kausa.name": {
+    "text": "カウサ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kausa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kausa.body": {
+    "text": "星3の料理。レシピの入手方法として「硫晶の支脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1981,6 +2197,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kasure.name": {
+    "text": "カスレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kasure.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kasure.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.anemo-slime.name": {
     "text": "風スライム",
     "sourceHash": null,
@@ -2107,6 +2341,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.katsusando.name": {
+    "text": "カツサンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsusando.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsusando.body": {
+    "text": "星2の料理。レシピの入手方法として「稲妻　離島NPC涼子」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.katsuragikiri-nagamasa.name": {
     "text": "桂木斬長正",
     "sourceHash": null,
@@ -2121,6 +2373,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.katsuragikiri-nagamasa.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-doufu.name": {
+    "text": "かにみそ豆腐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-doufu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-doufu.body": {
+    "text": "星2の料理。レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2269,6 +2539,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.karafuruforesuto.name": {
+    "text": "カラフルフォレスト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafuruforesuto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafuruforesuto.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務:夜に帰す夜」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafurumakaron.name": {
+    "text": "カラフルマカロン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafurumakaron.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafurumakaron.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hunters-path.name": {
     "text": "狩人の道",
     "sourceHash": null,
@@ -2287,6 +2593,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.karikarikurowassan.name": {
+    "text": "カリカリクロワッサン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarikurowassan.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarikurowassan.body": {
+    "text": "星3の料理。レシピの入手方法として「2024/07/18メール配布」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarichikinbaagaa.name": {
+    "text": "カリカリチキンバーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarichikinbaagaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarichikinbaagaa.body": {
+    "text": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kalpalata-lotus.name": {
     "text": "カルパラタ蓮",
     "sourceHash": null,
@@ -2301,6 +2643,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kalpalata-lotus.body": {
     "text": "[[sumeru]]で採れる育成素材。森林地帯の崖に生える。ナヒーダやドリーの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kareeshurimupu.name": {
+    "text": "カレーシュリムプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kareeshurimupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kareeshurimupu.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2553,6 +2913,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kitain-cross-spear.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[elemental-mastery]]を110伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinokono-kuriimusuupu.name": {
+    "text": "きのこのクリームスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinokono-kuriimusuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinokono-kuriimusuupu.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2859,6 +3237,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-catch.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku-no-yakimen.name": {
+    "text": "魚肉の焼き麺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku-no-yakimen.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku-no-yakimen.body": {
+    "text": "星2の料理。レシピは璃月港の「新月軒」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kirakira-juerii.name": {
+    "text": "きらきらジュエリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kirakira-juerii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kirakira-juerii.body": {
+    "text": "星4の料理。レシピの入手方法として「「こだまの子」 Lv2」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3183,6 +3597,114 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.whirling-pyro-fungus.body": {
     "text": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。回転しながら体当たりしてくる。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinkappu.name": {
+    "text": "グレインカップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinkappu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinkappu.body": {
+    "text": "星1の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinsuteikku.name": {
+    "text": "グレインスティック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinsuteikku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinsuteikku.body": {
+    "text": "星2の料理。レシピの入手方法として「「豊穣の邦」でカモトリと会話」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinchippusu.name": {
+    "text": "グレインチップス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinchippusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinchippusu.body": {
+    "text": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurein-posore.name": {
+    "text": "グレイン・ポソレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurein-posore.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurein-posore.body": {
+    "text": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinrappu.name": {
+    "text": "グレインラップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinrappu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinrappu.body": {
+    "text": "星2の料理。レシピの入手方法として「テスカテペトン山脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kureemukureepushuzetto.name": {
+    "text": "クレームクレープシュゼット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kureemukureepushuzetto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kureemukureepushuzetto.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3781,6 +4303,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.koohiibabaroa.name": {
+    "text": "コーヒーババロア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koohiibabaroa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koohiibabaroa.body": {
+    "text": "星3の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.cryo-slime.name": {
     "text": "氷スライム",
     "sourceHash": null,
@@ -3831,6 +4371,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cryo-specter.body": {
     "text": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gooruden-appurupesutorii.name": {
+    "text": "ゴールデンアップルペストリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gooruden-appurupesutorii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gooruden-appurupesutorii.body": {
+    "text": "星4の料理。レシピの入手方法として「キャンペーン: マクドナルド × 原神  コラボ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4083,6 +4641,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.staff-of-homa.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。精錬効果で最大HPを増やし、装備者の最大HPをもとに攻撃力を加算する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konsomesuupu.name": {
+    "text": "コンソメスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konsomesuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konsomesuupu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4393,6 +4969,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.samosa.name": {
+    "text": "サモサ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samosa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samosa.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.prototype-rancour.name": {
     "text": "斬岩・試作",
     "sourceHash": null,
@@ -4533,6 +5127,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.parametric-transformer.body": {
     "text": "ドロップアイテムや採集物を投入し、物質変化によって育成アイテムなどを得る。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shierukyandi.name": {
+    "text": "シェルキャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shierukyandi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shierukyandi.body": {
+    "text": "星4の料理。レシピの入手方法として「イベント「 ハーモニック・ワルツ 」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jientoru-shiiburiizu.name": {
+    "text": "ジェントル・シーブリーズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jientoru-shiiburiizu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jientoru-shiiburiizu.body": {
+    "text": "星3の料理。レシピの入手方法として「ざぶざぶ湾のハヤルクの挑戦から入手」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4731,6 +5361,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.absolution.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shafurisabusushichuu.name": {
+    "text": "シャフリサブスシチュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shafurisabusushichuu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shafurisabusushichuu.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shawarumasando.name": {
+    "text": "シャワルマサンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shawarumasando.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shawarumasando.body": {
+    "text": "星2の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5167,6 +5833,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.suiito-aisukuriimusetto.name": {
+    "text": "スイート・アイスクリームセット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiito-aisukuriimusetto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiito-aisukuriimusetto.body": {
+    "text": "星4の料理。レシピの入手方法として「「原神×サーティーワン」コラボ(2026/09/08～10/06)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.suigyoku-fukubukuro.name": {
     "text": "翠玉福袋",
     "sourceHash": null,
@@ -5379,6 +6063,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.supaisu-hanii.body": {
     "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supearibu-no-roosuto.name": {
+    "text": "スペアリブのロースト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supearibu-no-roosuto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supearibu-no-roosuto.body": {
+    "text": "星2の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5959,6 +6661,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sebiche.name": {
+    "text": "セビチェ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sebiche.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sebiche.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務:とある竜マニアの平凡な暮らし」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.favonius-sword.name": {
     "text": "西風剣",
     "sourceHash": null,
@@ -6045,6 +6765,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.favonius-warbow.body": {
     "text": "Lv.90時の基礎攻撃力は454。同レベルで[[energy-recharge]]を61.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seraagaaden-sumookusooseeji.name": {
+    "text": "セラーガーデン・スモークソーセージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seraagaaden-sumookusooseeji.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seraagaaden-sumookusooseeji.body": {
+    "text": "星1の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6409,6 +7147,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.soba.name": {
+    "text": "そば",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soba.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soba.body": {
+    "text": "星1の料理。レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.alley-hunter.name": {
     "text": "ダークアレイの狩人",
     "sourceHash": null,
@@ -6535,6 +7291,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tatakosu.name": {
+    "text": "タタコス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatakosu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatakosu.body": {
+    "text": "星3の料理。レシピの入手方法として「ナタ「聖火闘技場」NPCチアンカと会話」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.resolution-of-sojourner.name": {
     "text": "旅人の心",
     "sourceHash": null,
@@ -6571,6 +7345,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tafuchiin.name": {
+    "text": "タフチーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tafuchiin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tafuchiin.body": {
+    "text": "星3の料理。レシピの入手方法として「スメール Lv.4」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tamayuratei-no-ohanashi.name": {
     "text": "玉響停の御噺",
     "sourceHash": null,
@@ -6585,6 +7377,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tamayuratei-no-ohanashi.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[energy-recharge]]を30.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tarutarutawaa.name": {
+    "text": "タルタルタワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tarutarutawaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tarutarutawaa.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ Lv1」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6675,6 +7485,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.subdetection-unit.body": {
     "text": "[[fontaine]]で採れる育成素材。フォンテーヌ科学院周辺などにいる機械の子機。リオセスリの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tandoriichikin.name": {
+    "text": "タンドリーチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tandoriichikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tandoriichikin.body": {
+    "text": "星4の料理。レシピの入手方法として「世界任務「全能グルメチーム・収束」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6895,6 +7723,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chupe-de-kamaronesu.name": {
+    "text": "チュペ・デ・カマロネス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chupe-de-kamaronesu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chupe-de-kamaronesu.body": {
+    "text": "星3の料理。レシピの入手方法として「のびのびマーケットの「魚たちの家」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.a-teaspoon-of-transcendence.name": {
     "text": "超越の鍵",
     "sourceHash": null,
@@ -6999,6 +7845,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.beyond-the-chrysalis.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokoreeto.name": {
+    "text": "チョコレート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokoreeto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokoreeto.body": {
+    "text": "星3の料理。レシピの入手方法として「「こだまの子」の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7183,6 +8047,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tsubutsubu-mirukupai.name": {
+    "text": "つぶつぶミルクパイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsubutsubu-mirukupai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsubutsubu-mirukupai.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fishing.name": {
     "text": "釣り",
     "sourceHash": null,
@@ -7305,6 +8187,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.teiwatto-fuu-medamayaki.body": {
     "text": "鳥の卵を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsunan.name": {
+    "text": "デーツナン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsunan.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsunan.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7759,6 +8659,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dokidokiponpon.name": {
+    "text": "ドキドキポンポン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dokidokiponpon.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dokidokiponpon.body": {
+    "text": "星4の料理。レシピの入手方法として「「懸木の民」 Lv2」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ibis-piercer.name": {
     "text": "トキの嘴",
     "sourceHash": null,
@@ -7957,6 +8875,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.torauto-amandiinu.name": {
+    "text": "トラウト・アマンディーヌ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torauto-amandiinu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torauto-amandiinu.body": {
+    "text": "星1の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dragonspine-spear.name": {
     "text": "ドラゴンスピア",
     "sourceHash": null,
@@ -8119,6 +9055,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.natsumeyashikyandi.name": {
+    "text": "ナツメヤシキャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.natsumeyashikyandi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.natsumeyashikyandi.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nod-krai.name": {
     "text": "ナド・クライ",
     "sourceHash": null,
@@ -8133,6 +9087,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nod-krai.body": {
     "text": "[[teyvat]]の地域の一つ。公式更新情報では鍛造武器や現地の人物が紹介されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nanazupainkeeki.name": {
+    "text": "ナナズパインケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nanazupainkeeki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nanazupainkeeki.body": {
+    "text": "星4の料理。レシピの入手方法として「伝説任務「 染夏！烈日？リゾート満喫！ 」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8169,6 +9141,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.waveriding-whirl.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narubonnu-no-tomatofarushi.name": {
+    "text": "ナルボンヌのトマトファルシ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narubonnu-no-tomatofarushi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narubonnu-no-tomatofarushi.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8223,6 +9213,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sunny-morning-sleep-in.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで[[elemental-mastery]]を265伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.noukou-masshupoteto.name": {
+    "text": "濃厚マッシュポテト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.noukou-masshupoteto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.noukou-masshupoteto.body": {
+    "text": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8295,6 +9303,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nobushi-hitsukeban.body": {
     "text": "稲妻を根城にする浪人集団「野伏衆」の一員。火の粉や爆薬を使った攻撃を行う。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.paato-dou-furyui.name": {
+    "text": "パート・ドゥ・フリュイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.paato-dou-furyui.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.paato-dou-furyui.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-buun.name": {
+    "text": "ハーベスト・ブーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-buun.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-buun.body": {
+    "text": "星4の料理。レシピの入手方法として「「豊穣の邦」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hagisu.name": {
+    "text": "ハギス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hagisu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hagisu.body": {
+    "text": "星4の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8425,6 +9487,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bakurava.name": {
+    "text": "バクラヴァ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakurava.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakurava.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakeeshonsaidaa.name": {
+    "text": "バケーションサイダー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakeeshonsaidaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakeeshonsaidaa.body": {
+    "text": "星3の料理。レシピの入手方法として「イベント「杯の中のバラッド」 モンド「エンジェルズシェア」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-first-great-magic.name": {
     "text": "始まりの大魔術",
     "sourceHash": null,
@@ -8439,6 +9537,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-first-great-magic.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pasuteru-de-haiba.name": {
+    "text": "パステル・デ・ハイバ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pasuteru-de-haiba.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pasuteru-de-haiba.body": {
+    "text": "星5の料理。レシピの入手方法として「ナタ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8493,6 +9609,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.bataa-sakanayaki.body": {
     "text": "伝説任務「旅人観察報告」でレシピを入手できるシールド強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataachikin.name": {
+    "text": "バターチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataachikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataachikin.body": {
+    "text": "星3の料理。レシピの入手方法として「スメール Lv.1」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8569,6 +9703,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pateisarapurin.name": {
+    "text": "パティサラプリン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pateisarapurin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pateisarapurin.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ballad-of-the-boundless-blue.name": {
     "text": "果てなき紺碧の唄",
     "sourceHash": null,
@@ -8641,6 +9793,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.haniitourunba.name": {
+    "text": "ハニートゥルンバ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haniitourunba.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haniitourunba.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.panipuri.name": {
+    "text": "パニプリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.panipuri.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.panipuri.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.bubble-orange.name": {
     "text": "バブルオレンジ",
     "sourceHash": null,
@@ -8655,6 +9843,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.bubble-orange.body": {
     "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburusufure.name": {
+    "text": "バブルスフレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburusufure.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburusufure.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8835,6 +10041,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.starsealed-edict.body": {
     "text": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pita.name": {
+    "text": "ピタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pita.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pita.body": {
+    "text": "星3の料理。レシピの入手方法として「魔神任務「沈黙する知の探求者」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9343,6 +10567,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fate.name": {
+    "text": "ファテ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fate.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fate.body": {
+    "text": "星2の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fatui-cryogunner.name": {
     "text": "ファデュイ先遣隊・重衛士・氷銃",
     "sourceHash": null,
@@ -9465,6 +10707,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.marechaussee-hunter.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は通常攻撃と重撃のダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshuandochippusu.name": {
+    "text": "フィッシュアンドチップス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshuandochippusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshuandochippusu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9595,6 +10855,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.foagura-dou-fonteenu.name": {
+    "text": "フォアグラ・ドゥ・フォンテーヌ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foagura-dou-fonteenu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foagura-dou-fonteenu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fokarorusu-notameni.name": {
+    "text": "フォカロルスのために",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fokarorusu-notameni.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fokarorusu-notameni.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fonta.name": {
     "text": "フォンタ",
     "sourceHash": null,
@@ -9681,6 +10977,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.floating-hydro-fungus.body": {
     "text": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。水の泡を吐いて攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukuaisukuriimu.name": {
+    "text": "プクプクアイスクリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukuaisukuriimu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukuaisukuriimu.body": {
+    "text": "星4の料理。レシピの入手方法として「2024/07/18メール配布」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukushuukuriimu.name": {
+    "text": "プクプクシュークリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukushuukuriimu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukushuukuriimu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9793,6 +11125,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.furikasse-dou-puure.name": {
+    "text": "フリカッセ・ドゥ・プーレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furikasse-dou-puure.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furikasse-dou-puure.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furuutsunekutaa.name": {
+    "text": "フルーツネクター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furuutsunekutaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furuutsunekutaa.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bureizu-miitoshichuu.name": {
+    "text": "ブレイズ・ミートシチュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bureizu-miitoshichuu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bureizu-miitoshichuu.body": {
+    "text": "星3の料理。レシピの入手方法として「ウィッツトリの丘の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.predator.name": {
     "text": "プレデター",
     "sourceHash": null,
@@ -9861,6 +11247,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jadefalls-splendor.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルでHPを49.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.besshiichikin.name": {
+    "text": "ベッシーチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.besshiichikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.besshiichikin.body": {
+    "text": "星4の料理。レシピの入手方法として「フォンテーヌ Lv6」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10315,6 +11719,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.potetobooto.name": {
+    "text": "ポテトボート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.potetobooto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.potetobooto.body": {
+    "text": "星3の料理。レシピの入手方法として「世界任務「全能グルメチーム・収束」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pyro-slime.name": {
     "text": "炎スライム",
     "sourceHash": null,
@@ -10365,6 +11787,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.philanemo-mushroom.body": {
     "text": "[[mondstadt]]で採れる育成素材。建物の壁や屋根の縁に生えるキノコ。バーバラやモナの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pomu-burakku-puteingu.name": {
+    "text": "ポム・ブラック・プティング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pomu-burakku-puteingu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pomu-burakku-puteingu.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10441,6 +11881,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.borushichi.name": {
+    "text": "ボルシチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borushichi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borushichi.body": {
+    "text": "星2の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.howaitosoosu-potofu.name": {
     "text": "ホワイトソースポトフ",
     "sourceHash": null,
@@ -10455,6 +11913,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.howaitosoosu-potofu.body": {
     "text": "モンドの「鹿狩り」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonshiifuudosuupu.name": {
+    "text": "ポワソンシーフードスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonshiifuudosuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonshiifuudosuupu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonchanteii-pai.name": {
+    "text": "ポワソンチャンティー・パイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonchanteii-pai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonchanteii-pai.body": {
+    "text": "星3の料理。レシピの入手方法として「アチーブメント:魚肉よ、魚肉を入れたの」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ponkoro-wakkaringu.name": {
+    "text": "ポンコロ・ワッカリング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ponkoro-wakkaringu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ponkoro-wakkaringu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10477,6 +11989,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.masarachiizubooru.name": {
+    "text": "マサラチーズボール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.masarachiizubooru.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.masarachiizubooru.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務「一炊の夢」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.god.name": {
     "text": "魔神",
     "sourceHash": null,
@@ -10491,6 +12021,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.god.body": {
     "text": "[[teyvat]]の歴史に登場する存在。公式の璃月紹介では岩の魔神に言及している。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makkuro-tamago.name": {
+    "text": "まっくろタマゴ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makkuro-tamago.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makkuro-tamago.body": {
+    "text": "星1の料理。レシピの入手方法として「アトクパンの大地でロント挑戦クリア」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10603,6 +12151,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.miitosoosurazania.name": {
+    "text": "ミートソースラザニア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitosoosurazania.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitosoosurazania.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitorabaafesuta.name": {
+    "text": "ミートラバーフェスタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitorabaafesuta.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitorabaafesuta.body": {
+    "text": "星4の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lightbearing-moonshard.name": {
     "text": "三日月の含光",
     "sourceHash": null,
@@ -10635,6 +12219,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hydro-slime.body": {
     "text": "水元素の[[element|元素]]生物スライムの一種。テイワット全域に生息する元素生物で、同じ元素の攻撃は無効になる。水辺の近くに現れることが多い。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.misuteriidorinku.name": {
+    "text": "ミステリードリンク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.misuteriidorinku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.misuteriidorinku.body": {
+    "text": "星4の料理。レシピの入手方法として「「謎煙の主」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10689,6 +12291,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fruitful-hook.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirukiikinokokurisuputawaa.name": {
+    "text": "ミルキーキノコクリスプタワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirukiikinokokurisuputawaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirukiikinokokurisuputawaa.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2022/08/29)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-zerii.name": {
+    "text": "ミントゼリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-zerii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-zerii.body": {
+    "text": "星1の料理。レシピはモンドの「鹿狩り」で冒険ランク15以上になると購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-ae-mono.name": {
+    "text": "ミントの和え物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-ae-mono.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-ae-mono.body": {
+    "text": "星2の料理。レシピの入手方法として「璃月港「万民堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintobiinsuupu.name": {
+    "text": "ミントビーンスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintobiinsuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintobiinsuupu.body": {
+    "text": "星1の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintofuruutsuteii.name": {
+    "text": "ミントフルーツティー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintofuruutsuteii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintofuruutsuteii.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2023/04/03)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10801,6 +12493,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.medoviku.name": {
+    "text": "メドヴィク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.medoviku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.medoviku.body": {
+    "text": "星3の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mouuns-moon.name": {
     "text": "曚雲の月",
     "sourceHash": null,
@@ -10869,6 +12579,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.moramiito.body": {
     "text": "獣肉と小麦粉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morusu.name": {
+    "text": "モルス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morusu.body": {
+    "text": "星3の料理。レシピの入手方法として「スネージナヤ・グラードの「クワスニク」より購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11305,6 +13033,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ratatouiyu-tassesu.name": {
+    "text": "ラタトゥイユ・タッセス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ratatouiyu-tassesu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ratatouiyu-tassesu.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務「花咲き誇る芝生にて」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.snare-hook.name": {
     "text": "羅網の針",
     "sourceHash": null,
@@ -11319,6 +13065,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.snare-hook.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで[[energy-recharge]]を61.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranbadofisshurooru.name": {
+    "text": "ランバドフィッシュロール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranbadofisshurooru.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranbadofisshurooru.body": {
+    "text": "星1の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11881,6 +13645,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.roozushurikando.name": {
+    "text": "ローズシュリカンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.roozushurikando.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.roozushurikando.body": {
+    "text": "星2の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.rokku-dango-gyuunyuu.name": {
     "text": "ロック団子牛乳",
     "sourceHash": null,
@@ -11967,6 +13749,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.primordial-jade-winged-spear.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで[[crit-rate]]を22.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wandaabokkusu.name": {
+    "text": "ワンダーボックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wandaabokkusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wandaabokkusu.body": {
+    "text": "星3の料理。レシピの入手方法として「2024/09/27Webイベント」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

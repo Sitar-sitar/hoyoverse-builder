@@ -73,6 +73,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.aisupakku.name": {
+    "text": "アイスパック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aisupakku.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aisupakku.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を凍結させると防御力を5%上げる。最大4重まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.avarusu.name": {
     "text": "アヴァルス",
     "sourceHash": null,
@@ -793,6 +811,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eakusshonsuniikaa.name": {
+    "text": "エアクッションスニーカー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eakusshonsuniikaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eakusshonsuniikaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は回避時に極限回避を発動しやすくする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.easupeesusenchineru.name": {
     "text": "エアスペース・センティネル",
     "sourceHash": null,
@@ -1045,6 +1081,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eeteruhannousouchi.name": {
+    "text": "エーテル反応装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeteruhannousouchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeteruhannousouchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援発動時にチーム全体の状態異常蓄積効率を10秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ether-veil.name": {
     "text": "エーテルベール",
     "sourceHash": null,
@@ -1171,6 +1225,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.erekisuetto.name": {
+    "text": "エレキスエット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.erekisuetto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.erekisuetto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は終結スキルを発動するとチーム全体のエネルギーを8Pt回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.radiowave-journey.name": {
     "text": "エレクトロウォーク",
     "sourceHash": null,
@@ -1279,6 +1351,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.oukyuukyoukasouchi.name": {
+    "text": "応急強化装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oukyuukyoukasouchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oukyuukyoukasouchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援時にチーム全体の会心ダメージを10秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ougonmajingiagorudo.name": {
     "text": "黄金魔神ギアゴルド",
     "sourceHash": null,
@@ -1369,6 +1459,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.oteseikugibatto.name": {
+    "text": "お手製釘バット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oteseikugibatto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oteseikugibatto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキル発動時にチーム全体が衝撃を1重獲得する。スキルが敵に命中するとブレイク弱体倍率が10%上昇し、最大30%まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.obol-squad.name": {
     "text": "オボルス小隊",
     "sourceHash": null,
@@ -1455,6 +1563,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.branch-blade-song.body": {
     "text": "Ver.1.4で追加された「モンスター・デュエット」に挑戦すると獲得できる[[drive-disc]]の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.orenjigoddo.name": {
+    "text": "オレンジゴッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.orenjigoddo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.orenjigoddo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限回避時にエネルギーを6Pt回復する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1711,6 +1837,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gaikokkakuaamaa.name": {
+    "text": "外骨格アーマー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaikokkakuaamaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaikokkakuaamaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はシールドスタイルの基本レゾブレム1枚につき防御力を3%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.cinder-cobalt.name": {
     "text": "「灰燼」-蒼藍",
     "sourceHash": null,
@@ -1837,6 +1981,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kaenbin.name": {
+    "text": "火炎瓶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaenbin.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaenbin.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの炎属性の状態異常蓄積効率を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kagayakeruchikaibirii.name": {
     "text": "輝ける誓い・ビリー",
     "sourceHash": null,
@@ -1851,6 +2013,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kagayakeruchikaibirii.body": {
     "text": "「機械」に分類される[[enemies|敵対ターゲット]]。弱点は炎・電気。耐性は物理。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakigooriki.name": {
+    "text": "かき氷機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakigooriki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakigooriki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を凍結させるとチーム全体の会心ダメージを15秒間40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakusei-taurin.name": {
+    "text": "覚醒タウリン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakusei-taurin.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakusei-taurin.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は終結スキルの与ダメージを30%、与えるブレイク値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1887,6 +2085,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kage-o-ou-shiroki-kiba.body": {
     "text": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加でエネルギー自動回復を60%伸ばせる。会心率が上がり、エネルギーをまとめて消費すると電気属性ダメージが敵の防御力を一部無視する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kajunomokutan.name": {
+    "text": "果樹の木炭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kajunomokutan.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kajunomokutan.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時にチーム全体が闘志を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasettokonro.name": {
+    "text": "カセットコンロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasettokonro.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasettokonro.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を熱傷にするとチーム全体が闘志を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1945,6 +2179,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kasseidentatsusouchi.name": {
+    "text": "活性伝達装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasseidentatsusouchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasseidentatsusouchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援時にチーム全体の与ダメージを10秒間15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kassei-doraibu.name": {
     "text": "活性ドライブ",
     "sourceHash": null,
@@ -1963,6 +2215,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kattaanaifu.name": {
+    "text": "カッターナイフ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kattaanaifu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kattaanaifu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃発動時に会心率を8%上げる。最大3重まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.katoriraketto.name": {
+    "text": "蚊取りラケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.katoriraketto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.katoriraketto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は電力1重につき電気属性の状態異常蓄積効率を2%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gatoringu-hou.name": {
+    "text": "ガトリング砲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gatoringu-hou.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gatoringu-hou.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限回避時にチーム全体が会心を1重獲得する。8秒に1回発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sharkboo.name": {
     "text": "ガブットボンプ",
     "sourceHash": null,
@@ -1977,6 +2283,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sharkboo.body": {
     "text": "編成に加えられる[[bangboo]]。追尾トラップを設置し、敵に氷ダメージを与えて[[attribute-anomaly]]蓄積を増やす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.garasuyouhanmaa.name": {
+    "text": "ガラス用ハンマー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.garasuyouhanmaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.garasuyouhanmaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時、物理属性ダメージの与えるブレイク値を15秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2049,6 +2373,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.garou-no-toge.body": {
     "text": "[[agent]]の高等コアスキルを強化するための素材。血狩りの掃除屋から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kei-yakana-furuure.name": {
+    "text": "軽やかなフルーレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kei-yakana-furuure.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kei-yakana-furuure.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は反撃状態の継続時間を5秒延長する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kawaiireikanpaddo.name": {
+    "text": "かわいい冷感パッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kawaiireikanpaddo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kawaiireikanpaddo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は氷属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kankyakusekinobenchi.name": {
+    "text": "観客席のベンチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kankyakusekinobenchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kankyakusekinobenchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵をブレイクするとデシベル値を10%獲得し、チーム全体が衝撃を2重獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2359,6 +2737,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kidoutai-herumetto.name": {
+    "text": "機動隊ヘルメット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kidoutai-herumetto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kidoutai-herumetto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時、チーム全体に自身の防御力150%分のシールドを生成する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.cannon-rotor.name": {
     "text": "キャノンローラー",
     "sourceHash": null,
@@ -2373,6 +2769,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.cannon-rotor.body": {
     "text": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で[[crit-rate]]を20%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyaputen-mou.name": {
+    "text": "キャプテン・モウ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyaputen-mou.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyaputen-mou.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントのデシベル値獲得効率を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2845,6 +3259,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kinyasuri.name": {
+    "text": "金ヤスリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinyasuri.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinyasuri.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援発動時、物理属性ダメージを15秒間30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kinran-no-kokoro.name": {
     "text": "金襴の心",
     "sourceHash": null,
@@ -2935,6 +3367,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kuukiatsu-purotekutaa.name": {
+    "text": "空気圧プロテクター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuukiatsu-purotekutaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuukiatsu-purotekutaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの防御力を15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.airspace-patrol-shieldguard.name": {
     "text": "空巡近衛兵",
     "sourceHash": null,
@@ -2985,6 +3435,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.airspace-patrol-spearguard.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・風。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuuraabokkusu.name": {
+    "text": "クーラーボックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuuraabokkusu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuuraabokkusu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は凍結の継続時間を2秒延長する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuginuki.name": {
+    "text": "釘抜き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuginuki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuginuki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃発動時に、対象へブレイク値上限の5%と100Ptを合わせた追加ブレイク値を与える。敵1体につき5秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3151,6 +3637,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gunyou-googuru.name": {
+    "text": "軍用ゴーグル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyou-googuru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyou-googuru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時にチーム全体が会心を2重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyoumasuku.name": {
+    "text": "軍用マスク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyoumasuku.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyoumasuku.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限回避時にHP上限の8%分のシールドを5秒間生成する。5秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.chaos-jazz.name": {
     "text": "ケイオス・ジャズ",
     "sourceHash": null,
@@ -3183,6 +3705,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.keisouryouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keitaiyouaisumeekaa.name": {
+    "text": "携帯用アイスメーカー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keitaiyouaisumeekaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keitaiyouaisumeekaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を凍結させるとチーム全体が氷痕を12重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keibou-kata-sutangan.name": {
+    "text": "警棒型スタンガン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keibou-kata-sutangan.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keibou-kata-sutangan.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はシールドがあると会心ダメージを25%、異常掌握を15Pt上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3529,6 +4087,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.koukyuuaisupeeru.name": {
+    "text": "高級アイスペール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuuaisupeeru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuuaisupeeru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルを発動すると氷痕を8重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.koukyuuijouninshoubajji.name": {
     "text": "高級異常認証バッジ",
     "sourceHash": null,
@@ -3673,6 +4249,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gousha-raitaa.name": {
+    "text": "豪奢ライター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gousha-raitaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gousha-raitaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの炎属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koushuuhatsuushinki.name": {
+    "text": "高周波通信機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koushuuhatsuushinki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koushuuhatsuushinki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援を発動するとデシベル値を5%獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.godatsusha.name": {
     "text": "強奪者",
     "sourceHash": null,
@@ -3705,6 +4317,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.koutetsu-no-akui.body": {
     "text": "[[agent]]のコアスキル強化に使う高次元データ。ハンス・蓄エネ型の戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koutetsunokogiri.name": {
+    "text": "鋼鉄ノコギリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koutetsunokogiri.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koutetsunokogiri.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃が発動すると対象の攻撃力を30秒間15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3799,6 +4429,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kogata-supana.name": {
+    "text": "小型スパナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kogata-supana.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kogata-supana.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃発動時に会心ダメージを8%上げる。最大3重まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.withered-domain.name": {
     "text": "枯渇の都",
     "sourceHash": null,
@@ -3871,6 +4519,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kokei-arukooru.name": {
+    "text": "固形アルコール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kokei-arukooru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kokei-arukooru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は熱傷効果の継続時間を2秒延ばす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.koko-saiun.name": {
     "text": "孤光彩雲",
     "sourceHash": null,
@@ -3903,6 +4569,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kosan.body": {
     "text": "編成に加えられる[[bangboo]]。応援で出場中のメンバーを回復し、[[angels-of-delusion]]との編成では攻撃力も支援できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goshinyoubureikugan.name": {
+    "text": "護身用ブレイクガン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goshinyoubureikugan.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goshinyoubureikugan.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を感電させるとチーム全体が電力を10重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4047,6 +4731,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.chaotic-metal.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果はエーテル属性ダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.konpenseitaa.name": {
+    "text": "コンペンセイター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.konpenseitaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.konpenseitaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵の背後から攻撃を命中させると、エージェントの会心ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4609,6 +5311,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shaapusumairu.name": {
+    "text": "シャープスマイル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shaapusumairu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shaapusumairu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は通常攻撃のエネルギー獲得効率を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shadow-crystal-data.name": {
     "text": "シャドウ結晶のデータ",
     "sourceHash": null,
@@ -4659,6 +5379,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.cunning-hares.body": {
     "text": "[[hollow]]の調査などの依頼を引き受ける。公式紹介ではニコやアンビーが所属している。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shaberu.name": {
+    "text": "シャベル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shaberu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shaberu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの物理属性ダメージを10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4875,6 +5613,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.junkairyouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は電気。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunkanreikyakusupuree.name": {
+    "text": "瞬間冷却スプレー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunkanreikyakusupuree.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunkanreikyakusupuree.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は氷痕の発動時に氷属性の状態異常蓄積効率を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5109,6 +5865,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.joukyuuryuumeichippu.body": {
     "text": "流明属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shougekifiidobakkusouchi.name": {
+    "text": "衝撃フィードバック装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shougekifiidobakkusouchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shougekifiidobakkusouchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援時にチーム全体が衝撃を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5379,6 +6153,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shoseinodeyurahan.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokkugan.name": {
+    "text": "ショックガン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokkugan.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokkugan.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を感電させるとチーム全体のエネルギーを10Pt回復する。15秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5707,6 +6499,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sukeetoshuuzu.name": {
+    "text": "スケートシューズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukeetoshuuzu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukeetoshuuzu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は回避反撃の与ダメージを35%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukeetoboodo.name": {
+    "text": "スケートボード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukeetoboodo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukeetoboodo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は反撃状態では状態異常蓄積効率を20%、会心ダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.scott-outpost.name": {
     "text": "スコット前哨基地",
     "sourceHash": null,
@@ -5815,6 +6643,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sunooboodo.name": {
+    "text": "スノーボード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sunooboodo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sunooboodo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は回避反撃を発動するとエージェントのエネルギーを5Pt回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.boollseye.name": {
     "text": "ズバットボンプ",
     "sourceHash": null,
@@ -5829,6 +6675,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.boollseye.body": {
     "text": "編成に加えられる[[bangboo]]。ダーツを投げて物理ダメージを与える。刺突タイプの味方と組むと連携攻撃が強化される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.supeashiirudoseiseiki.name": {
+    "text": "スペアシールド生成機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.supeashiirudoseiseiki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.supeashiirudoseiseiki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援時にHP上限の6%分のシールドを10秒間生成する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5869,6 +6733,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.supootsugooguru.name": {
+    "text": "スポーツゴーグル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.supootsugooguru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.supootsugooguru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は回避反撃の与ダメージを50%、与えるブレイク値を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sureddji-hanmaa.name": {
+    "text": "スレッジハンマー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sureddji-hanmaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sureddji-hanmaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はブレイク中の敵に攻撃を当てると、衝撃1重につき状態異常蓄積効率を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.original-transmorpher.name": {
     "text": "正規版変身装置",
     "sourceHash": null,
@@ -5901,6 +6801,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.excaliboo.body": {
     "text": "編成に加えられる[[bangboo]]。剣を使った物理攻撃を行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seisan-no-shisha.name": {
+    "text": "清算の使者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seisan-no-shisha.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seisan-no-shisha.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を倒すとチーム全体が会心を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6085,6 +7003,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sentei-basami.name": {
+    "text": "剪定ばさみ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sentei-basami.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sentei-basami.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.senpouryouhei.name": {
     "text": "先鋒猟兵",
     "sourceHash": null,
@@ -6157,6 +7093,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.zoufukuburesuretto.name": {
+    "text": "増幅ブレスレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zoufukuburesuretto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zoufukuburesuretto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は電力を所持していると電気属性ダメージを25%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.soul-rock.name": {
     "text": "ソウル・ロック",
     "sourceHash": null,
@@ -6171,6 +7125,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.soul-rock.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果は防御力を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soodooofu-shotto-gan.name": {
+    "text": "ソードオフショットガン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soodooofu-shotto-gan.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soodooofu-shotto-gan.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時にチーム全体が会心を1重獲得し、敵から攻撃を受けても会心の重数が減らなくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6247,6 +7219,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.daikunokanazuchi.name": {
+    "text": "大工の金槌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daikunokanazuchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daikunokanazuchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を異常状態にするとチーム全体が衝撃を1重獲得し、敵がブレイク状態でなければブレイク値が10%溜まる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.king-of-the-summit.name": {
     "text": "大山を統べる者",
     "sourceHash": null,
@@ -6279,6 +7269,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.cheesetopia.body": {
     "text": "[[blazewood]]にある施設。カリュドーンの子に関わる場所。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dainamikkukyaribureeta.name": {
+    "text": "ダイナミックキャリブレータ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dainamikkukyaribureeta.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dainamikkukyaribureeta.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援時にチーム全体が会心を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dainamojienereeta.name": {
+    "text": "ダイナモジェネレータ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dainamojienereeta.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dainamojienereeta.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援時にエネルギーを5Pt回復する。5秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6409,6 +7435,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tankaa-yakiniku-aji.name": {
+    "text": "タンカー・焼肉味",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tankaa-yakiniku-aji.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tankaa-yakiniku-aji.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキルを発動するとエージェントのエネルギーを5Pt回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.exploreboo.name": {
     "text": "タンケンボンプ",
     "sourceHash": null,
@@ -6423,6 +7467,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.exploreboo.body": {
     "text": "編成に加えられる[[bangboo]]。採掘結果に応じて、HP回復、シールド、エネルギー回復支援のいずれかを行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.danryokuseihizapaddo.name": {
+    "text": "弾力性膝パッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.danryokuseihizapaddo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.danryokuseihizapaddo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルが命中するとHP上限の10%分のシールドを生成する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6787,6 +7849,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tegoro-na-renga.name": {
+    "text": "手ごろなレンガ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tegoro-na-renga.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tegoro-na-renga.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキルの与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.decibels.name": {
     "text": "デシベル値",
     "sourceHash": null,
@@ -6823,6 +7903,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tenisuraketto.name": {
+    "text": "テニスラケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenisuraketto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenisuraketto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限回避で極限視界に入ると、回避後のダッシュ攻撃が回避反撃に変わる。最大4回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.demara-battery-mark-ii.name": {
     "text": "デマラ式電池Ⅱ型",
     "sourceHash": null,
@@ -6837,6 +7935,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.demara-battery-mark-ii.body": {
     "text": "「撃破」の[[specialty|特性]]に対応する[[w-engine]]。Ver.1.3の[[w-engine-channel]]で受信確率アップの対象になった。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.temawashijuudenki.name": {
+    "text": "手回し充電器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.temawashijuudenki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.temawashijuudenki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は感電中の敵を攻撃すると与ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6967,6 +8083,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.denkimuchi.name": {
+    "text": "電気ムチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.denkimuchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.denkimuchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は感電の継続時間を3秒延長する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.electrolip-gloss.name": {
     "text": "電撃リップグロス",
     "sourceHash": null,
@@ -6981,6 +8115,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.electrolip-gloss.body": {
     "text": "[[anomaly]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で[[anomaly-proficiency]]を75伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.denshi-toochi.name": {
+    "text": "電子トーチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.denshi-toochi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.denshi-toochi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は炎属性ダメージの会心ダメージを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7183,6 +8335,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.doudenkoiru.name": {
+    "text": "導電コイル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doudenkoiru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doudenkoiru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は電気属性ダメージを与えるとチーム全体が電力を1重獲得する。3秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.touyuranpu.name": {
+    "text": "灯油ランプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.touyuranpu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.touyuranpu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は闘志を所持していると炎属性ダメージの貫通率を15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.touryouhan.name": {
     "text": "盗猟犯",
     "sourceHash": null,
@@ -7197,6 +8385,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.touryouhan.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.do-honoo-houshaki.name": {
+    "text": "怒炎放射器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.do-honoo-houshaki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.do-honoo-houshaki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は熱傷によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7939,6 +9145,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tonfaa.name": {
+    "text": "トンファー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tonfaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tonfaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵のブレイク状態の継続時間を10%延ばす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.naguriya.name": {
     "text": "殴り屋",
     "sourceHash": null,
@@ -8007,6 +9231,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.inspector-mewmew.body": {
     "text": "各街区のノートを通じ、依頼やボンプ修理などの挑戦とメダルに関わる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nunchaku.name": {
+    "text": "ヌンチャク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nunchaku.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nunchaku.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルの与えるブレイク値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.neonkoora.name": {
+    "text": "ネオンコーラ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.neonkoora.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.neonkoora.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時、ランダムなエージェント1名のエネルギーを100%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8335,6 +9595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bassaiyouono.name": {
+    "text": "伐採用斧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bassaiyouono.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bassaiyouono.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃が発動するとエネルギーを5Pt回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.battery-charge.name": {
     "text": "バッテリー",
     "sourceHash": null,
@@ -8403,6 +9681,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hateichikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。耐性は電気。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.badominton.name": {
+    "text": "バドミントン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.badominton.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.badominton.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限回避で機敏を1重獲得し、4秒間極限視界に入る。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8479,6 +9775,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.panikku-dainamaito.name": {
+    "text": "パニックダイナマイト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.panikku-dainamaito.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.panikku-dainamaito.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの会心ダメージを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.puffer-electro.name": {
     "text": "パファー・エレクトロ",
     "sourceHash": null,
@@ -8551,6 +9865,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.parusutenkasouchi.name": {
+    "text": "パルス点火装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.parusutenkasouchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.parusutenkasouchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は熱傷状態の敵の攻撃力を15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ballet-twins.name": {
     "text": "バレエツインズ",
     "sourceHash": null,
@@ -8583,6 +9915,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bangaadoninshoubajji.body": {
     "text": "強攻タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pankunaberuto.name": {
+    "text": "パンクなベルト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pankunaberuto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pankunaberuto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はシールドがあると、6メートル以内の敵への与ダメージを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8713,6 +10063,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hissatsuraketto.name": {
+    "text": "必殺ラケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hissatsuraketto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hissatsuraketto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃を受けた直後の回避で受け身を取り、受けたダメージの50%分HPを回復する。6秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hitch-spiker.name": {
     "text": "ヒッチスパイカー",
     "sourceHash": null,
@@ -8727,6 +10095,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hitch-spiker.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pitchifooku.name": {
+    "text": "ピッチフォーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pitchifooku.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pitchifooku.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時に物理属性ダメージを12秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8947,6 +10333,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.buki-hako.name": {
+    "text": "武器箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buki-hako.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buki-hako.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は会心スタイルの基本レゾブレム1枚につき会心ダメージを5%上げる。上限は40%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.fusion-compiler.name": {
     "text": "複合コンパイラ",
     "sourceHash": null,
@@ -9123,6 +10527,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.burasutosupaidaachikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purazumahooru.name": {
+    "text": "プラズマホール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purazumahooru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purazumahooru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は感電中の敵に攻撃を命中させるとデシベル値を3%獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9541,6 +10963,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.benidanshakushiikuretto.name": {
+    "text": "紅男爵・シークレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.benidanshakushiikuretto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.benidanshakushiikuretto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルの発動時に与ダメージを10%上げる。最大5重で、各重は30秒続く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.benidanshakuraimu.name": {
+    "text": "紅男爵・ライム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.benidanshakuraimu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.benidanshakuraimu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルの与ダメージを20%、ブレイク値を5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bellum.name": {
     "text": "ベルラム",
     "sourceHash": null,
@@ -9685,6 +11143,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bougo-you-herumetto.name": {
+    "text": "防護用ヘルメット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bougo-you-herumetto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bougo-you-herumetto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は回避を発動するとエージェントの防御力を5秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houden-guroobu.name": {
+    "text": "放電グローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houden-guroobu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houden-guroobu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は感電によるダメージを50%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.boutokusha.name": {
     "text": "「冒涜者」",
     "sourceHash": null,
@@ -9717,6 +11211,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.port-elpis.body": {
     "text": "[[new-eridu]]のヤヌス区にある港。釣りスポットが点在し、エルピス最強釣り師決定戦の舞台にもなった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bokushingu-guroobu.name": {
+    "text": "ボクシンググローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bokushingu-guroobu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bokushingu-guroobu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキルを発動するとデシベル値を6%獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9937,6 +11449,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.horoguramudekoi.name": {
+    "text": "ホログラムデコイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoguramudekoi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoguramudekoi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は支援突撃が命中するとチーム全体の貫通率を15秒間10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.white-star-institute.name": {
     "text": "ホワイトスター学会",
     "sourceHash": null,
@@ -9951,6 +11481,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.white-star-institute.body": {
     "text": "エーテル物質や[[hollow|ホロウ]]、エーテリアスの研究を行っている組織。スコット前哨基地での零号ホロウ対応の統括なども担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitonnozendamakin.name": {
+    "text": "ホワイトンの善玉菌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitonnozendamakin.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitonnozendamakin.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時に会心ダメージを15秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10041,6 +11589,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.mercury.body": {
     "text": "編成に加えられる[[bangboo]]。乗り物を呼び、火炎放射で炎ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuri-you-no-gongu.name": {
+    "text": "祭り用のゴング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuri-you-no-gongu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuri-you-no-gongu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はブレイク状態から回復した敵の攻撃力を30秒間15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10675,6 +12241,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.miritariibuutsu.name": {
+    "text": "ミリタリーブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miritariibuutsu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miritariibuutsu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を倒すとチーム全体にHP上限の8%分のシールドを10秒間生成する。15秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mushibamareta-toge.name": {
     "text": "蝕まれた刺",
     "sourceHash": null,
@@ -10815,6 +12399,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.meme.body": {
     "text": "編成に加えられる[[bangboo]]。飛剣で物理攻撃を行う。葉瞬光と組むと「剣」に関わる追加効果を得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.merikensakku.name": {
+    "text": "メリケンサック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.merikensakku.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.merikensakku.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限回避時にエージェントの与えるブレイク値を5秒間15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10963,6 +12565,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.yakyuu-batto.name": {
+    "text": "野球バット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yakyuu-batto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yakyuu-batto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は通常攻撃の与えるブレイク値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuatsushikidanpaa.name": {
+    "text": "油圧式ダンパー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuatsushikidanpaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuatsushikidanpaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は支援突撃の与ダメージを70%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.elegant-vanity.name": {
     "text": "優美のヴァニティ",
     "sourceHash": null,
@@ -10995,6 +12633,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bunny-in-wonderland.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果はHPを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yubi-nuki-guroobu.name": {
+    "text": "指ぬきグローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yubi-nuki-guroobu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yubi-nuki-guroobu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はシールドがあると中断耐性を上げ、被ダメージを20%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11197,6 +12853,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.yogabooru.name": {
+    "text": "ヨガボール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yogabooru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yogabooru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は回避後のダッシュ攻撃が回避反撃に変わり、機敏を1重獲得する。5秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.reserve-battery.name": {
     "text": "予備バッテリー",
     "sourceHash": null,
@@ -11211,6 +12885,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.reserve-battery.body": {
     "text": "[[battery-charge]]が不足したときに補充へ使える。バッテリーが上限に達している間は時間とともに蓄積する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yobi-mashingan.name": {
+    "text": "予備マシンガン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yobi-mashingan.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yobi-mashingan.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃を命中させて会心が出ると、その敵の攻撃力を10秒間15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raiottoshiirudo.name": {
+    "text": "ライオットシールド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raiottoshiirudo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raiottoshiirudo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの被ダメージを10%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raigekisupia.name": {
+    "text": "雷撃スピア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raigekisupia.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raigekisupia.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルが命中するとチーム全体が電力を6重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11247,6 +12975,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.lost-void-license.body": {
     "text": "[[lost-void]]で上げることで、ボンプなどを獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raifuru-sukoopu.name": {
+    "text": "ライフルスコープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raifuru-sukoopu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.raifuru-sukoopu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は会心発生時に会心ダメージを4%上げ、最大10重まで重なる。効果は10秒続き、重ねると持続時間が更新される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11467,6 +13213,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.reezaasukoopu.name": {
+    "text": "レーザースコープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reezaasukoopu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reezaasukoopu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃命中時に会心が出なければ会心率を3%上げる。会心が出ると効果がリセットされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.resonaboo.name": {
     "text": "レゾナンボンプ",
     "sourceHash": null,
@@ -11503,6 +13267,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.reman.name": {
+    "text": "レマン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reman.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reman.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を倒すとチーム全体のエネルギーを8Pt回復する。発動は10秒に1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.chain-attack.name": {
     "text": "連携スキル",
     "sourceHash": null,
@@ -11535,6 +13317,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.rentatsuryouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は電気。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rooraabake.name": {
+    "text": "ローラー刷毛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rooraabake.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rooraabake.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強襲スタイルの基本レゾブレム1枚につき物理属性の状態異常蓄積効率を4%上げる。上限は32%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

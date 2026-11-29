@@ -29,6 +29,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.aarukoshari.name",
+    "ja": "アアルコシャリ",
+    "context": "glossary genshin term aarukoshari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aarukoshari.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term aarukoshari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aarukoshari.body",
+    "ja": "星2の料理。レシピの入手方法として「スメール　アアル村NPCアザライ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aarukoshari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.maiden-beloved.name",
     "ja": "愛される少女",
     "context": "glossary genshin term maiden-beloved: Japanese official term name",
@@ -191,6 +218,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.aisusuguri-no-aisukuriimu.name",
+    "ja": "アイススグリのアイスクリーム",
+    "context": "glossary genshin term aisusuguri-no-aisukuriimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisusuguri-no-aisukuriimu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term aisusuguri-no-aisukuriimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisusuguri-no-aisukuriimu.body",
+    "ja": "星3の料理。レシピの入手方法として「「白樺の雪葬地」の精巧な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aisusuguri-no-aisukuriimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.staff-of-the-scarlet-sands.name",
     "ja": "赤砂の杖",
     "context": "glossary genshin term staff-of-the-scarlet-sands: Japanese official term name",
@@ -270,6 +324,33 @@ const block0: SourceText[] = [
     "id": "term.genshin.the-daybreak-chronicles.body",
     "ja": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term the-daybreak-chronicles: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akarajie.name",
+    "ja": "アカラジェ",
+    "context": "glossary genshin term akarajie: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akarajie.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term akarajie: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akarajie.body",
+    "ja": "星3の料理。レシピの入手方法として「コアテペック山の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term akarajie: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -359,6 +440,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.ashapan.name",
+    "ja": "アシャパン",
+    "context": "glossary genshin term ashapan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ashapan.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term ashapan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ashapan.body",
+    "ja": "星4の料理。レシピの入手方法として「「七色のびのび像」の豪華な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ashapan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.appuru-saidaa.name",
     "ja": "アップルサイダー",
     "context": "glossary genshin term appuru-saidaa: Japanese official term name",
@@ -380,6 +488,33 @@ const block0: SourceText[] = [
     "id": "term.genshin.appuru-saidaa.body",
     "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term appuru-saidaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.appurushutouruuderu.name",
+    "ja": "アップルシュトゥルーデル",
+    "context": "glossary genshin term appurushutouruuderu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.appurushutouruuderu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term appurushutouruuderu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.appurushutouruuderu.body",
+    "ja": "星3の料理。レシピの入手方法として「モンド「鹿狩り」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term appurushutouruuderu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -773,7 +908,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.amezaiku-neferu.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -908,10 +1046,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.amezaiku-rauma.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -1493,6 +1628,33 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.iru-furottanto.name",
+    "ja": "イル・フロッタント",
+    "context": "glossary genshin term iru-furottanto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iru-furottanto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term iru-furottanto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iru-furottanto.body",
+    "ja": "星2の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iru-furottanto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.geo-slime.name",
     "ja": "岩スライム",
     "context": "glossary genshin term geo-slime: Japanese official term name",
@@ -1677,7 +1839,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.rainslasher.body",
     "ja": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
@@ -1717,6 +1882,33 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
+  },
+  {
+    "id": "term.genshin.udon.name",
+    "ja": "うどん",
+    "context": "glossary genshin term udon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.udon.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term udon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.udon.body",
+    "ja": "星2の料理。レシピの入手方法として「稲妻「志村屋」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term udon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.sea-ganoderma.name",
@@ -1802,6 +1994,33 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.ebi-no-poteto-kanappe.name",
+    "ja": "エビのポテトカナッペ",
+    "context": "glossary genshin term ebi-no-poteto-kanappe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ebi-no-poteto-kanappe.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term ebi-no-poteto-kanappe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ebi-no-poteto-kanappe.body",
+    "ja": "星3の料理。レシピはモンドの「鹿狩り」で冒険ランク30以上になると購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ebi-no-poteto-kanappe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ebi-no-poteto-tsutsumiage.name",
     "ja": "エビのポテト包み揚げ",
     "context": "glossary genshin term ebi-no-poteto-tsutsumiage: Japanese official term name",
@@ -1845,10 +2064,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.eremite-crossbow.body",
     "ja": "スメールの砂漠地帯を拠点とする傭兵集団「エルマイト旅団」の一員。遠距離からクロスボウで狙ってくる。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2502,6 +2718,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.onigiri.name",
+    "ja": "おにぎり",
+    "context": "glossary genshin term onigiri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.onigiri.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term onigiri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.onigiri.body",
+    "ja": "星2の料理。レシピは世界任務「全能グルメチーム・ディープダイバー」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term onigiri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.oniku-tsumitsumi.name",
     "ja": "「お肉ツミツミ」",
     "context": "glossary genshin term oniku-tsumitsumi: Japanese official term name",
@@ -2527,7 +2770,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.oniku-to-yasai-no-shichuu.name",
     "ja": "お肉と野菜のシチュー",
@@ -2550,6 +2796,60 @@ const block2: SourceText[] = [
     "id": "term.genshin.oniku-to-yasai-no-shichuu.body",
     "ja": "世界任務「あぁ、新鮮な肉！」でレシピを入手できる極寒対策の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term oniku-to-yasai-no-shichuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.omuraisu.name",
+    "ja": "オムライス",
+    "context": "glossary genshin term omuraisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.omuraisu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term omuraisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.omuraisu.body",
+    "ja": "星3の料理。レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term omuraisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gaarikkubagetto.name",
+    "ja": "ガーリックバゲット",
+    "context": "glossary genshin term gaarikkubagetto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gaarikkubagetto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gaarikkubagetto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gaarikkubagetto.body",
+    "ja": "星2の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gaarikkubagetto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -2779,10 +3079,34 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
+  {
+    "id": "term.genshin.kausa.name",
+    "ja": "カウサ",
+    "context": "glossary genshin term kausa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kausa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term kausa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kausa.body",
+    "ja": "星3の料理。レシピの入手方法として「硫晶の支脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kausa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
   {
     "id": "term.genshin.symphonist-of-scents.name",
     "ja": "香りのシンフォニスト",
@@ -3058,6 +3382,33 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.kasure.name",
+    "ja": "カスレ",
+    "context": "glossary genshin term kasure: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kasure.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term kasure: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kasure.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kasure: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.anemo-slime.name",
     "ja": "風スライム",
     "context": "glossary genshin term anemo-slime: Japanese official term name",
@@ -3249,6 +3600,33 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.katsusando.name",
+    "ja": "カツサンド",
+    "context": "glossary genshin term katsusando: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.katsusando.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term katsusando: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.katsusando.body",
+    "ja": "星2の料理。レシピの入手方法として「稲妻　離島NPC涼子」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term katsusando: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.katsuragikiri-nagamasa.name",
     "ja": "桂木斬長正",
     "context": "glossary genshin term katsuragikiri-nagamasa: Japanese official term name",
@@ -3278,6 +3656,33 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.kanimiso-doufu.name",
+    "ja": "かにみそ豆腐",
+    "context": "glossary genshin term kanimiso-doufu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanimiso-doufu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term kanimiso-doufu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanimiso-doufu.body",
+    "ja": "星2の料理。レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kanimiso-doufu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kanimiso-hamu-guriru-yasai.name",
     "ja": "かにみそとハムのグリル野菜",
     "context": "glossary genshin term kanimiso-hamu-guriru-yasai: Japanese official term name",
@@ -3285,7 +3690,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.kanimiso-hamu-guriru-yasai.summary",
     "ja": "食材を使って作る料理。",
@@ -3503,6 +3911,60 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.karafuruforesuto.name",
+    "ja": "カラフルフォレスト",
+    "context": "glossary genshin term karafuruforesuto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karafuruforesuto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term karafuruforesuto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karafuruforesuto.body",
+    "ja": "星2の料理。レシピの入手方法として「世界任務:夜に帰す夜」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term karafuruforesuto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karafurumakaron.name",
+    "ja": "カラフルマカロン",
+    "context": "glossary genshin term karafurumakaron: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karafurumakaron.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term karafurumakaron: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karafurumakaron.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term karafurumakaron: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.hunters-path.name",
     "ja": "狩人の道",
     "context": "glossary genshin term hunters-path: Japanese official term name",
@@ -3532,6 +3994,60 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.karikarikurowassan.name",
+    "ja": "カリカリクロワッサン",
+    "context": "glossary genshin term karikarikurowassan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karikarikurowassan.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term karikarikurowassan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karikarikurowassan.body",
+    "ja": "星3の料理。レシピの入手方法として「2024/07/18メール配布」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term karikarikurowassan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karikarichikinbaagaa.name",
+    "ja": "カリカリチキンバーガー",
+    "context": "glossary genshin term karikarichikinbaagaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karikarichikinbaagaa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term karikarichikinbaagaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karikarichikinbaagaa.body",
+    "ja": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term karikarichikinbaagaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kalpalata-lotus.name",
     "ja": "カルパラタ蓮",
     "context": "glossary genshin term kalpalata-lotus: Japanese official term name",
@@ -3559,6 +4075,33 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[sumeru]]"
     ]
+  },
+  {
+    "id": "term.genshin.kareeshurimupu.name",
+    "ja": "カレーシュリムプ",
+    "context": "glossary genshin term kareeshurimupu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kareeshurimupu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term kareeshurimupu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kareeshurimupu.body",
+    "ja": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kareeshurimupu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.withering-purpurbloom.name",
@@ -3707,10 +4250,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.iwa-hitomi-kyouseiseki.summary",
     "ja": "未取得の岩神の瞳を探す道具。",
@@ -3959,6 +4499,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.kinokono-kuriimusuupu.name",
+    "ja": "きのこのクリームスープ",
+    "context": "glossary genshin term kinokono-kuriimusuupu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kinokono-kuriimusuupu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term kinokono-kuriimusuupu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kinokono-kuriimusuupu.body",
+    "ja": "星2の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kinokono-kuriimusuupu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kinoko-piza.name",
     "ja": "キノコピザ",
     "context": "glossary genshin term kinoko-piza: Japanese official term name",
@@ -4058,7 +4625,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.character-card.body",
     "ja": "[[genius-invokation-tcg]]に登場するカード。キャラクターや敵などのカードがある。",
@@ -4426,6 +4996,60 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.gyoniku-no-yakimen.name",
+    "ja": "魚肉の焼き麺",
+    "context": "glossary genshin term gyoniku-no-yakimen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gyoniku-no-yakimen.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gyoniku-no-yakimen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gyoniku-no-yakimen.body",
+    "ja": "星2の料理。レシピは璃月港の「新月軒」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gyoniku-no-yakimen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kirakira-juerii.name",
+    "ja": "きらきらジュエリー",
+    "context": "glossary genshin term kirakira-juerii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kirakira-juerii.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term kirakira-juerii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kirakira-juerii.body",
+    "ja": "星4の料理。レシピの入手方法として「「こだまの子」 Lv2」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kirakira-juerii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.mistsplitter-reforged.name",
     "ja": "霧切の廻光",
     "context": "glossary genshin term mistsplitter-reforged: Japanese official term name",
@@ -4633,10 +5257,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.tome-of-the-eternal-flow.body",
     "ja": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4920,6 +5541,171 @@ const block5: SourceText[] = [
     "id": "term.genshin.whirling-pyro-fungus.body",
     "ja": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。回転しながら体当たりしてくる。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term whirling-pyro-fungus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block6: SourceText[] = [
+  {
+    "id": "term.genshin.gureinkappu.name",
+    "ja": "グレインカップ",
+    "context": "glossary genshin term gureinkappu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinkappu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gureinkappu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinkappu.body",
+    "ja": "星1の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gureinkappu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinsuteikku.name",
+    "ja": "グレインスティック",
+    "context": "glossary genshin term gureinsuteikku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinsuteikku.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gureinsuteikku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinsuteikku.body",
+    "ja": "星2の料理。レシピの入手方法として「「豊穣の邦」でカモトリと会話」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gureinsuteikku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinchippusu.name",
+    "ja": "グレインチップス",
+    "context": "glossary genshin term gureinchippusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinchippusu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gureinchippusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinchippusu.body",
+    "ja": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gureinchippusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gurein-posore.name",
+    "ja": "グレイン・ポソレ",
+    "context": "glossary genshin term gurein-posore: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gurein-posore.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gurein-posore: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gurein-posore.body",
+    "ja": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gurein-posore: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinrappu.name",
+    "ja": "グレインラップ",
+    "context": "glossary genshin term gureinrappu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinrappu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gureinrappu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinrappu.body",
+    "ja": "星2の料理。レシピの入手方法として「テスカテペトン山脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gureinrappu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kureemukureepushuzetto.name",
+    "ja": "クレームクレープシュゼット",
+    "context": "glossary genshin term kureemukureepushuzetto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kureemukureepushuzetto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term kureemukureepushuzetto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kureemukureepushuzetto.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kureemukureepushuzetto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -5585,10 +6371,7 @@ const block5: SourceText[] = [
       "[[energy]]",
       "[[talent]]"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.elemental-reaction.name",
     "ja": "元素反応",
@@ -5717,7 +6500,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.scarlet-proof.summary",
     "ja": "攻撃力が上がり、星拡散反応を伸ばせる聖遺物セット。",
@@ -5879,6 +6665,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.koohiibabaroa.name",
+    "ja": "コーヒーババロア",
+    "context": "glossary genshin term koohiibabaroa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.koohiibabaroa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term koohiibabaroa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.koohiibabaroa.body",
+    "ja": "星3の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term koohiibabaroa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.cryo-slime.name",
     "ja": "氷スライム",
     "context": "glossary genshin term cryo-slime: Japanese official term name",
@@ -5958,6 +6771,33 @@ const block6: SourceText[] = [
     "id": "term.genshin.cryo-specter.body",
     "ja": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term cryo-specter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gooruden-appurupesutorii.name",
+    "ja": "ゴールデンアップルペストリー",
+    "context": "glossary genshin term gooruden-appurupesutorii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gooruden-appurupesutorii.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term gooruden-appurupesutorii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gooruden-appurupesutorii.body",
+    "ja": "星4の料理。レシピの入手方法として「キャンペーン: マクドナルド × 原神  コラボ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gooruden-appurupesutorii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -6353,6 +7193,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.konsomesuupu.name",
+    "ja": "コンソメスープ",
+    "context": "glossary genshin term konsomesuupu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.konsomesuupu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term konsomesuupu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.konsomesuupu.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term konsomesuupu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.surfs-up.name",
     "ja": "サーフィンタイム",
     "context": "glossary genshin term surfs-up: Japanese official term name",
@@ -6532,10 +7399,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.xiphos-moonlight.summary",
     "ja": "元素熟知が上がる★4の片手剣。",
@@ -6573,7 +7437,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.sacrificial-sword.body",
     "ja": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。",
@@ -6846,6 +7713,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.samosa.name",
+    "ja": "サモサ",
+    "context": "glossary genshin term samosa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.samosa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term samosa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.samosa.body",
+    "ja": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term samosa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.prototype-rancour.name",
     "ja": "斬岩・試作",
     "context": "glossary genshin term prototype-rancour: Japanese official term name",
@@ -7060,6 +7954,60 @@ const block7: SourceText[] = [
     "id": "term.genshin.parametric-transformer.body",
     "ja": "ドロップアイテムや採集物を投入し、物質変化によって育成アイテムなどを得る。",
     "context": "glossary genshin term parametric-transformer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shierukyandi.name",
+    "ja": "シェルキャンディ",
+    "context": "glossary genshin term shierukyandi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shierukyandi.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term shierukyandi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shierukyandi.body",
+    "ja": "星4の料理。レシピの入手方法として「イベント「 ハーモニック・ワルツ 」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shierukyandi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.jientoru-shiiburiizu.name",
+    "ja": "ジェントル・シーブリーズ",
+    "context": "glossary genshin term jientoru-shiiburiizu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.jientoru-shiiburiizu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term jientoru-shiiburiizu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.jientoru-shiiburiizu.body",
+    "ja": "星3の料理。レシピの入手方法として「ざぶざぶ湾のハヤルクの挑戦から入手」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term jientoru-shiiburiizu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -7373,6 +8321,63 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.shafurisabusushichuu.name",
+    "ja": "シャフリサブスシチュー",
+    "context": "glossary genshin term shafurisabusushichuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shafurisabusushichuu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term shafurisabusushichuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shafurisabusushichuu.body",
+    "ja": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shafurisabusushichuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shawarumasando.name",
+    "ja": "シャワルマサンド",
+    "context": "glossary genshin term shawarumasando: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shawarumasando.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term shawarumasando: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shawarumasando.body",
+    "ja": "星2の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shawarumasando: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block9: SourceText[] = [
+  {
     "id": "term.genshin.elegy-for-the-end.name",
     "ja": "終焉を嘆く詩",
     "context": "glossary genshin term elegy-for-the-end: Japanese official term name",
@@ -7475,10 +8480,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.shuuren-point.body",
     "ja": "任務や探索、イベントなどで獲得し、一定量を集めると依頼任務の報酬枠を利用できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -8049,6 +9051,33 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.suiito-aisukuriimusetto.name",
+    "ja": "スイート・アイスクリームセット",
+    "context": "glossary genshin term suiito-aisukuriimusetto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suiito-aisukuriimusetto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term suiito-aisukuriimusetto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suiito-aisukuriimusetto.body",
+    "ja": "星4の料理。レシピの入手方法として「「原神×サーティーワン」コラボ(2026/09/08～10/06)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suiito-aisukuriimusetto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.suigyoku-fukubukuro.name",
     "ja": "翠玉福袋",
     "context": "glossary genshin term suigyoku-fukubukuro: Japanese official term name",
@@ -8276,7 +9305,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.sutorongu-tonikku.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -8379,6 +9411,33 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.supearibu-no-roosuto.name",
+    "ja": "スペアリブのロースト",
+    "context": "glossary genshin term supearibu-no-roosuto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supearibu-no-roosuto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term supearibu-no-roosuto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supearibu-no-roosuto.body",
+    "ja": "星2の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term supearibu-no-roosuto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sumeru.name",
     "ja": "スメール",
     "context": "glossary genshin term sumeru: Japanese official term name",
@@ -8406,10 +9465,7 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[teyvat]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.artifact-box.name",
     "ja": "聖遺箱",
@@ -9191,7 +10247,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.emblem-of-severed-fate.body",
     "ja": "[[artifact]]のセットの一つ。2セット効果は元素チャージ効率を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9287,6 +10346,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.sebiche.name",
+    "ja": "セビチェ",
+    "context": "glossary genshin term sebiche: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sebiche.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term sebiche: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sebiche.body",
+    "ja": "星2の料理。レシピの入手方法として「世界任務:とある竜マニアの平凡な暮らし」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sebiche: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.favonius-sword.name",
     "ja": "西風剣",
     "context": "glossary genshin term favonius-sword: Japanese official term name",
@@ -9352,10 +10438,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.favonius-lance.summary",
     "ja": "★4の長柄武器。",
@@ -9433,6 +10516,33 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
+  },
+  {
+    "id": "term.genshin.seraagaaden-sumookusooseeji.name",
+    "ja": "セラーガーデン・スモークソーセージ",
+    "context": "glossary genshin term seraagaaden-sumookusooseeji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seraagaaden-sumookusooseeji.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term seraagaaden-sumookusooseeji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seraagaaden-sumookusooseeji.body",
+    "ja": "星1の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seraagaaden-sumookusooseeji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.lithic-blade.name",
@@ -10001,6 +11111,33 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.soba.name",
+    "ja": "そば",
+    "context": "glossary genshin term soba: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.soba.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term soba: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.soba.body",
+    "ja": "星1の料理。レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term soba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.alley-hunter.name",
     "ja": "ダークアレイの狩人",
     "context": "glossary genshin term alley-hunter: Japanese official term name",
@@ -10055,7 +11192,10 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.the-alley-flash.name",
     "ja": "ダークアレイの閃光",
@@ -10196,6 +11336,33 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.tatakosu.name",
+    "ja": "タタコス",
+    "context": "glossary genshin term tatakosu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatakosu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term tatakosu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatakosu.body",
+    "ja": "星3の料理。レシピの入手方法として「ナタ「聖火闘技場」NPCチアンカと会話」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tatakosu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.resolution-of-sojourner.name",
     "ja": "旅人の心",
     "context": "glossary genshin term resolution-of-sojourner: Japanese official term name",
@@ -10250,6 +11417,33 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.tafuchiin.name",
+    "ja": "タフチーン",
+    "context": "glossary genshin term tafuchiin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tafuchiin.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term tafuchiin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tafuchiin.body",
+    "ja": "星3の料理。レシピの入手方法として「スメール Lv.4」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tafuchiin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.tamayuratei-no-ohanashi.name",
     "ja": "玉響停の御噺",
     "context": "glossary genshin term tamayuratei-no-ohanashi: Japanese official term name",
@@ -10279,6 +11473,33 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.tarutarutawaa.name",
+    "ja": "タルタルタワー",
+    "context": "glossary genshin term tarutarutawaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tarutarutawaa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term tarutarutawaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tarutarutawaa.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ Lv1」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tarutarutawaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.slingshot.name",
     "ja": "弾弓",
     "context": "glossary genshin term slingshot: Japanese official term name",
@@ -10295,10 +11516,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.slingshot.body",
     "ja": "Lv.90の基礎攻撃力は354。同レベルで[[crit-rate]]を31.2%伸ばせる。発射後すぐに[[normal-attack]]や[[charged-attack]]の矢が命中するとダメージが上がる。命中まで時間がかかった場合はダメージが下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10421,6 +11639,33 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[fontaine]]"
     ]
+  },
+  {
+    "id": "term.genshin.tandoriichikin.name",
+    "ja": "タンドリーチキン",
+    "context": "glossary genshin term tandoriichikin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tandoriichikin.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term tandoriichikin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tandoriichikin.body",
+    "ja": "星4の料理。レシピの入手方法として「世界任務「全能グルメチーム・収束」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tandoriichikin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.dandelion-seed.name",
@@ -10764,6 +12009,33 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.chupe-de-kamaronesu.name",
+    "ja": "チュペ・デ・カマロネス",
+    "context": "glossary genshin term chupe-de-kamaronesu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chupe-de-kamaronesu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term chupe-de-kamaronesu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chupe-de-kamaronesu.body",
+    "ja": "星3の料理。レシピの入手方法として「のびのびマーケットの「魚たちの家」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chupe-de-kamaronesu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.a-teaspoon-of-transcendence.name",
     "ja": "超越の鍵",
     "context": "glossary genshin term a-teaspoon-of-transcendence: Japanese official term name",
@@ -10857,7 +12129,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.furnishing.summary",
     "ja": "塵歌壺の洞天に配置できる家具など。",
@@ -10930,6 +12205,33 @@ const block11: SourceText[] = [
     "id": "term.genshin.beyond-the-chrysalis.body",
     "ja": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term beyond-the-chrysalis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chokoreeto.name",
+    "ja": "チョコレート",
+    "context": "glossary genshin term chokoreeto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chokoreeto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term chokoreeto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chokoreeto.body",
+    "ja": "星3の料理。レシピの入手方法として「「こだまの子」の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chokoreeto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -11220,6 +12522,33 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.tsubutsubu-mirukupai.name",
+    "ja": "つぶつぶミルクパイ",
+    "context": "glossary genshin term tsubutsubu-mirukupai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tsubutsubu-mirukupai.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term tsubutsubu-mirukupai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tsubutsubu-mirukupai.body",
+    "ja": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tsubutsubu-mirukupai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fishing.name",
     "ja": "釣り",
     "context": "glossary genshin term fishing: Japanese official term name",
@@ -11245,10 +12574,7 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.fishing-bait.name",
     "ja": "釣り餌",
@@ -11418,6 +12744,33 @@ const block12: SourceText[] = [
     "id": "term.genshin.teiwatto-fuu-medamayaki.body",
     "ja": "鳥の卵を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term teiwatto-fuu-medamayaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deetsunan.name",
+    "ja": "デーツナン",
+    "context": "glossary genshin term deetsunan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deetsunan.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term deetsunan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deetsunan.body",
+    "ja": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term deetsunan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -11721,7 +13074,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.skyward-blade.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで[[energy-recharge]]を55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12134,6 +13490,33 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.dokidokiponpon.name",
+    "ja": "ドキドキポンポン",
+    "context": "glossary genshin term dokidokiponpon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dokidokiponpon.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term dokidokiponpon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dokidokiponpon.body",
+    "ja": "星4の料理。レシピの入手方法として「「懸木の民」 Lv2」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dokidokiponpon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ibis-piercer.name",
     "ja": "トキの嘴",
     "context": "glossary genshin term ibis-piercer: Japanese official term name",
@@ -12195,10 +13578,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.unfinished-reverie.summary",
     "ja": "燃焼状態の敵の有無に関係する聖遺物セット。",
@@ -12438,6 +13818,33 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.torauto-amandiinu.name",
+    "ja": "トラウト・アマンディーヌ",
+    "context": "glossary genshin term torauto-amandiinu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.torauto-amandiinu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term torauto-amandiinu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.torauto-amandiinu.body",
+    "ja": "星1の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term torauto-amandiinu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.dragonspine-spear.name",
     "ja": "ドラゴンスピア",
     "context": "glossary genshin term dragonspine-spear: Japanese official term name",
@@ -12598,7 +14005,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.genshin.long-nights-oath.name",
     "ja": "長き夜の誓い",
@@ -12685,6 +14095,33 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.natsumeyashikyandi.name",
+    "ja": "ナツメヤシキャンディ",
+    "context": "glossary genshin term natsumeyashikyandi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.natsumeyashikyandi.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term natsumeyashikyandi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.natsumeyashikyandi.body",
+    "ja": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term natsumeyashikyandi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.nod-krai.name",
     "ja": "ナド・クライ",
     "context": "glossary genshin term nod-krai: Japanese official term name",
@@ -12712,6 +14149,33 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[teyvat]]"
     ]
+  },
+  {
+    "id": "term.genshin.nanazupainkeeki.name",
+    "ja": "ナナズパインケーキ",
+    "context": "glossary genshin term nanazupainkeeki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nanazupainkeeki.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term nanazupainkeeki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nanazupainkeeki.body",
+    "ja": "星4の料理。レシピの入手方法として「伝説任務「 染夏！烈日？リゾート満喫！ 」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nanazupainkeeki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.sprayfeather-gill.name",
@@ -12770,6 +14234,33 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.narubonnu-no-tomatofarushi.name",
+    "ja": "ナルボンヌのトマトファルシ",
+    "context": "glossary genshin term narubonnu-no-tomatofarushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.narubonnu-no-tomatofarushi.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term narubonnu-no-tomatofarushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.narubonnu-no-tomatofarushi.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term narubonnu-no-tomatofarushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.footprint-of-the-rainbow.name",
@@ -12853,6 +14344,33 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
+  },
+  {
+    "id": "term.genshin.noukou-masshupoteto.name",
+    "ja": "濃厚マッシュポテト",
+    "context": "glossary genshin term noukou-masshupoteto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.noukou-masshupoteto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term noukou-masshupoteto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.noukou-masshupoteto.body",
+    "ja": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term noukou-masshupoteto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.condensed-resin.name",
@@ -12961,6 +14479,87 @@ const block13: SourceText[] = [
     "id": "term.genshin.nobushi-hitsukeban.body",
     "ja": "稲妻を根城にする浪人集団「野伏衆」の一員。火の粉や爆薬を使った攻撃を行う。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term nobushi-hitsukeban: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.paato-dou-furyui.name",
+    "ja": "パート・ドゥ・フリュイ",
+    "context": "glossary genshin term paato-dou-furyui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.paato-dou-furyui.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term paato-dou-furyui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.paato-dou-furyui.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term paato-dou-furyui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.haabesuto-buun.name",
+    "ja": "ハーベスト・ブーン",
+    "context": "glossary genshin term haabesuto-buun: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.haabesuto-buun.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term haabesuto-buun: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.haabesuto-buun.body",
+    "ja": "星4の料理。レシピの入手方法として「「豊穣の邦」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term haabesuto-buun: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hagisu.name",
+    "ja": "ハギス",
+    "context": "glossary genshin term hagisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hagisu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term hagisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hagisu.body",
+    "ja": "星4の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hagisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13125,10 +14724,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.white-iron-greatsword.body",
     "ja": "Lv.90の基礎攻撃力は401。同レベルで防御力を43.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13166,6 +14762,60 @@ const block14: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.bakurava.name",
+    "ja": "バクラヴァ",
+    "context": "glossary genshin term bakurava: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bakurava.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term bakurava: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bakurava.body",
+    "ja": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bakurava: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bakeeshonsaidaa.name",
+    "ja": "バケーションサイダー",
+    "context": "glossary genshin term bakeeshonsaidaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bakeeshonsaidaa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term bakeeshonsaidaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bakeeshonsaidaa.body",
+    "ja": "星3の料理。レシピの入手方法として「イベント「杯の中のバラッド」 モンド「エンジェルズシェア」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bakeeshonsaidaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.the-first-great-magic.name",
     "ja": "始まりの大魔術",
     "context": "glossary genshin term the-first-great-magic: Japanese official term name",
@@ -13187,6 +14837,33 @@ const block14: SourceText[] = [
     "id": "term.genshin.the-first-great-magic.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term the-first-great-magic: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pasuteru-de-haiba.name",
+    "ja": "パステル・デ・ハイバ",
+    "context": "glossary genshin term pasuteru-de-haiba: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pasuteru-de-haiba.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term pasuteru-de-haiba: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pasuteru-de-haiba.body",
+    "ja": "星5の料理。レシピの入手方法として「ナタ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pasuteru-de-haiba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13254,7 +14931,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.bataa-sakanayaki.summary",
     "ja": "食材を使って作る料理。",
@@ -13268,6 +14948,33 @@ const block14: SourceText[] = [
     "id": "term.genshin.bataa-sakanayaki.body",
     "ja": "伝説任務「旅人観察報告」でレシピを入手できるシールド強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term bataa-sakanayaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bataachikin.name",
+    "ja": "バターチキン",
+    "context": "glossary genshin term bataachikin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bataachikin.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term bataachikin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bataachikin.body",
+    "ja": "星3の料理。レシピの入手方法として「スメール Lv.1」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bataachikin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13386,6 +15093,33 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.pateisarapurin.name",
+    "ja": "パティサラプリン",
+    "context": "glossary genshin term pateisarapurin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pateisarapurin.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term pateisarapurin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pateisarapurin.body",
+    "ja": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pateisarapurin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ballad-of-the-boundless-blue.name",
     "ja": "果てなき紺碧の唄",
     "context": "glossary genshin term ballad-of-the-boundless-blue: Japanese official term name",
@@ -13500,6 +15234,60 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.haniitourunba.name",
+    "ja": "ハニートゥルンバ",
+    "context": "glossary genshin term haniitourunba: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.haniitourunba.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term haniitourunba: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.haniitourunba.body",
+    "ja": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term haniitourunba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.panipuri.name",
+    "ja": "パニプリ",
+    "context": "glossary genshin term panipuri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.panipuri.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term panipuri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.panipuri.body",
+    "ja": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term panipuri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.bubble-orange.name",
     "ja": "バブルオレンジ",
     "context": "glossary genshin term bubble-orange: Japanese official term name",
@@ -13521,6 +15309,33 @@ const block14: SourceText[] = [
     "id": "term.genshin.bubble-orange.body",
     "ja": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term bubble-orange: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.baburusufure.name",
+    "ja": "バブルスフレ",
+    "context": "glossary genshin term baburusufure: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.baburusufure.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term baburusufure: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.baburusufure.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term baburusufure: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13819,6 +15634,33 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.pita.name",
+    "ja": "ピタ",
+    "context": "glossary genshin term pita: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pita.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term pita: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pita.body",
+    "ja": "星3の料理。レシピの入手方法として「魔神任務「沈黙する知の探求者」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pita: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.skyrider-greatsword.name",
     "ja": "飛天大御剣",
     "context": "glossary genshin term skyrider-greatsword: Japanese official term name",
@@ -14028,7 +15870,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.stonehide-lawachurl.body",
     "ja": "山のような巨躯を持つヒルチャールたちの王。使用する元素への耐性が高く、戦闘開始直後に元素エンチャント状態となって攻め立ててくる。岩シールドを展開し、岩スライムの投擲や衝撃波で攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14064,10 +15909,7 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.anemo-samachurl.name",
     "ja": "ヒルチャールシャーマン・風",
@@ -14582,6 +16424,33 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fate.name",
+    "ja": "ファテ",
+    "context": "glossary genshin term fate: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fate.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term fate: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fate.body",
+    "ja": "星2の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fatui-cryogunner.name",
     "ja": "ファデュイ先遣隊・重衛士・氷銃",
     "context": "glossary genshin term fatui-cryogunner: Japanese official term name",
@@ -14773,6 +16642,33 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.fisshuandochippusu.name",
+    "ja": "フィッシュアンドチップス",
+    "context": "glossary genshin term fisshuandochippusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fisshuandochippusu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term fisshuandochippusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fisshuandochippusu.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fisshuandochippusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ballad-of-the-fjords.name",
     "ja": "フィヨルドの歌",
     "context": "glossary genshin term ballad-of-the-fjords: Japanese official term name",
@@ -14883,7 +16779,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.genshin.fuujin-hyuttsupotto.name",
     "ja": "風神ヒュッツポット",
@@ -14968,6 +16867,60 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.foagura-dou-fonteenu.name",
+    "ja": "フォアグラ・ドゥ・フォンテーヌ",
+    "context": "glossary genshin term foagura-dou-fonteenu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.foagura-dou-fonteenu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term foagura-dou-fonteenu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.foagura-dou-fonteenu.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term foagura-dou-fonteenu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fokarorusu-notameni.name",
+    "ja": "フォカロルスのために",
+    "context": "glossary genshin term fokarorusu-notameni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fokarorusu-notameni.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term fokarorusu-notameni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fokarorusu-notameni.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fokarorusu-notameni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fonta.name",
     "ja": "フォンタ",
     "context": "glossary genshin term fonta: Japanese official term name",
@@ -14975,10 +16928,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.fonta.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -15102,6 +17052,60 @@ const block16: SourceText[] = [
     "id": "term.genshin.floating-hydro-fungus.body",
     "ja": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。水の泡を吐いて攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term floating-hydro-fungus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupukuaisukuriimu.name",
+    "ja": "プクプクアイスクリーム",
+    "context": "glossary genshin term pukupukuaisukuriimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupukuaisukuriimu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term pukupukuaisukuriimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupukuaisukuriimu.body",
+    "ja": "星4の料理。レシピの入手方法として「2024/07/18メール配布」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pukupukuaisukuriimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupukushuukuriimu.name",
+    "ja": "プクプクシュークリーム",
+    "context": "glossary genshin term pukupukushuukuriimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupukushuukuriimu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term pukupukushuukuriimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupukushuukuriimu.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pukupukushuukuriimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -15272,6 +17276,87 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.furikasse-dou-puure.name",
+    "ja": "フリカッセ・ドゥ・プーレ",
+    "context": "glossary genshin term furikasse-dou-puure: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furikasse-dou-puure.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term furikasse-dou-puure: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furikasse-dou-puure.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term furikasse-dou-puure: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furuutsunekutaa.name",
+    "ja": "フルーツネクター",
+    "context": "glossary genshin term furuutsunekutaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furuutsunekutaa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term furuutsunekutaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furuutsunekutaa.body",
+    "ja": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term furuutsunekutaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bureizu-miitoshichuu.name",
+    "ja": "ブレイズ・ミートシチュー",
+    "context": "glossary genshin term bureizu-miitoshichuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bureizu-miitoshichuu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term bureizu-miitoshichuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bureizu-miitoshichuu.body",
+    "ja": "星3の料理。レシピの入手方法として「ウィッツトリの丘の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bureizu-miitoshichuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.predator.name",
     "ja": "プレデター",
     "context": "glossary genshin term predator: Japanese official term name",
@@ -15376,6 +17461,33 @@ const block16: SourceText[] = [
     "id": "term.genshin.jadefalls-splendor.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルでHPを49.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term jadefalls-splendor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.besshiichikin.name",
+    "ja": "ベッシーチキン",
+    "context": "glossary genshin term besshiichikin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.besshiichikin.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term besshiichikin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.besshiichikin.body",
+    "ja": "星4の料理。レシピの入手方法として「フォンテーヌ Lv6」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term besshiichikin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -15583,7 +17695,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.treasure-hoarders-pugilist.summary",
     "ja": "拳で戦う宝盗団の一員。",
@@ -15889,10 +18004,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.hokuchi-ringo-niku-nikomi.body",
     "ja": "モンドの都市評判Lv.1報酬でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16067,6 +18179,33 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.potetobooto.name",
+    "ja": "ポテトボート",
+    "context": "glossary genshin term potetobooto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.potetobooto.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term potetobooto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.potetobooto.body",
+    "ja": "星3の料理。レシピの入手方法として「世界任務「全能グルメチーム・収束」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term potetobooto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.pyro-slime.name",
     "ja": "炎スライム",
     "context": "glossary genshin term pyro-slime: Japanese official term name",
@@ -16150,6 +18289,33 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt]]"
     ]
+  },
+  {
+    "id": "term.genshin.pomu-burakku-puteingu.name",
+    "ja": "ポム・ブラック・プティング",
+    "context": "glossary genshin term pomu-burakku-puteingu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pomu-burakku-puteingu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term pomu-burakku-puteingu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pomu-burakku-puteingu.body",
+    "ja": "星2の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pomu-burakku-puteingu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.stretchy-geo-fungus.name",
@@ -16260,6 +18426,33 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.borushichi.name",
+    "ja": "ボルシチ",
+    "context": "glossary genshin term borushichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.borushichi.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term borushichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.borushichi.body",
+    "ja": "星2の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term borushichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.howaitosoosu-potofu.name",
     "ja": "ホワイトソースポトフ",
     "context": "glossary genshin term howaitosoosu-potofu: Japanese official term name",
@@ -16281,6 +18474,87 @@ const block17: SourceText[] = [
     "id": "term.genshin.howaitosoosu-potofu.body",
     "ja": "モンドの「鹿狩り」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term howaitosoosu-potofu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.powasonshiifuudosuupu.name",
+    "ja": "ポワソンシーフードスープ",
+    "context": "glossary genshin term powasonshiifuudosuupu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.powasonshiifuudosuupu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term powasonshiifuudosuupu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.powasonshiifuudosuupu.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term powasonshiifuudosuupu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.powasonchanteii-pai.name",
+    "ja": "ポワソンチャンティー・パイ",
+    "context": "glossary genshin term powasonchanteii-pai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.powasonchanteii-pai.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term powasonchanteii-pai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.powasonchanteii-pai.body",
+    "ja": "星3の料理。レシピの入手方法として「アチーブメント:魚肉よ、魚肉を入れたの」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term powasonchanteii-pai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ponkoro-wakkaringu.name",
+    "ja": "ポンコロ・ワッカリング",
+    "context": "glossary genshin term ponkoro-wakkaringu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ponkoro-wakkaringu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term ponkoro-wakkaringu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ponkoro-wakkaringu.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ponkoro-wakkaringu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -16316,6 +18590,36 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.masarachiizubooru.name",
+    "ja": "マサラチーズボール",
+    "context": "glossary genshin term masarachiizubooru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.masarachiizubooru.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term masarachiizubooru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block20: SourceText[] = [
+  {
+    "id": "term.genshin.masarachiizubooru.body",
+    "ja": "星2の料理。レシピの入手方法として「世界任務「一炊の夢」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term masarachiizubooru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.god.name",
     "ja": "魔神",
     "context": "glossary genshin term god: Japanese official term name",
@@ -16344,6 +18648,33 @@ const block17: SourceText[] = [
       "[[liyue]]",
       "[[teyvat]]"
     ]
+  },
+  {
+    "id": "term.genshin.makkuro-tamago.name",
+    "ja": "まっくろタマゴ",
+    "context": "glossary genshin term makkuro-tamago: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.makkuro-tamago.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term makkuro-tamago: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.makkuro-tamago.body",
+    "ja": "星1の料理。レシピの入手方法として「アトクパンの大地でロント挑戦クリア」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term makkuro-tamago: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.matsutake-no-awabimodoki.name",
@@ -16512,6 +18843,60 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.miitosoosurazania.name",
+    "ja": "ミートソースラザニア",
+    "context": "glossary genshin term miitosoosurazania: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.miitosoosurazania.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term miitosoosurazania: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.miitosoosurazania.body",
+    "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term miitosoosurazania: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.miitorabaafesuta.name",
+    "ja": "ミートラバーフェスタ",
+    "context": "glossary genshin term miitorabaafesuta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.miitorabaafesuta.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term miitorabaafesuta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.miitorabaafesuta.body",
+    "ja": "星4の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term miitorabaafesuta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.lightbearing-moonshard.name",
     "ja": "三日月の含光",
     "context": "glossary genshin term lightbearing-moonshard: Japanese official term name",
@@ -16568,6 +18953,33 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[element|"
     ]
+  },
+  {
+    "id": "term.genshin.misuteriidorinku.name",
+    "ja": "ミステリードリンク",
+    "context": "glossary genshin term misuteriidorinku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.misuteriidorinku.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term misuteriidorinku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.misuteriidorinku.body",
+    "ja": "星4の料理。レシピの入手方法として「「謎煙の主」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term misuteriidorinku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.hydro-specter.name",
@@ -16651,6 +19063,141 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.mirukiikinokokurisuputawaa.name",
+    "ja": "ミルキーキノコクリスプタワー",
+    "context": "glossary genshin term mirukiikinokokurisuputawaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mirukiikinokokurisuputawaa.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term mirukiikinokokurisuputawaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mirukiikinokokurisuputawaa.body",
+    "ja": "星3の料理。レシピの入手方法として「メールにて配布(2022/08/29)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mirukiikinokokurisuputawaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-zerii.name",
+    "ja": "ミントゼリー",
+    "context": "glossary genshin term minto-zerii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-zerii.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term minto-zerii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-zerii.body",
+    "ja": "星1の料理。レシピはモンドの「鹿狩り」で冒険ランク15以上になると購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term minto-zerii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-no-ae-mono.name",
+    "ja": "ミントの和え物",
+    "context": "glossary genshin term minto-no-ae-mono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-no-ae-mono.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term minto-no-ae-mono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-no-ae-mono.body",
+    "ja": "星2の料理。レシピの入手方法として「璃月港「万民堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term minto-no-ae-mono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintobiinsuupu.name",
+    "ja": "ミントビーンスープ",
+    "context": "glossary genshin term mintobiinsuupu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintobiinsuupu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term mintobiinsuupu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintobiinsuupu.body",
+    "ja": "星1の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mintobiinsuupu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintofuruutsuteii.name",
+    "ja": "ミントフルーツティー",
+    "context": "glossary genshin term mintofuruutsuteii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintofuruutsuteii.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term mintofuruutsuteii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintofuruutsuteii.body",
+    "ja": "星3の料理。レシピの入手方法として「メールにて配布(2023/04/03)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mintofuruutsuteii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.mintoberii-juusu.name",
@@ -16815,10 +19362,34 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
+  {
+    "id": "term.genshin.medoviku.name",
+    "ja": "メドヴィク",
+    "context": "glossary genshin term medoviku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.medoviku.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term medoviku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.medoviku.body",
+    "ja": "星3の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term medoviku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
   {
     "id": "term.genshin.mouuns-moon.name",
     "ja": "曚雲の月",
@@ -16931,6 +19502,36 @@ const block18: SourceText[] = [
     "dependencies": [],
     "protectedTokens": []
   },
+  {
+    "id": "term.genshin.morusu.name",
+    "ja": "モルス",
+    "context": "glossary genshin term morusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.morusu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term morusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.morusu.body",
+    "ja": "星3の料理。レシピの入手方法として「スネージナヤ・グラードの「クワスニク」より購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term morusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.genshin.mondstadt.name",
     "ja": "モンド",
@@ -17609,6 +20210,33 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.ratatouiyu-tassesu.name",
+    "ja": "ラタトゥイユ・タッセス",
+    "context": "glossary genshin term ratatouiyu-tassesu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ratatouiyu-tassesu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term ratatouiyu-tassesu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ratatouiyu-tassesu.body",
+    "ja": "星2の料理。レシピの入手方法として「世界任務「花咲き誇る芝生にて」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ratatouiyu-tassesu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.snare-hook.name",
     "ja": "羅網の針",
     "context": "glossary genshin term snare-hook: Japanese official term name",
@@ -17636,6 +20264,33 @@ const block18: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
+  },
+  {
+    "id": "term.genshin.ranbadofisshurooru.name",
+    "ja": "ランバドフィッシュロール",
+    "context": "glossary genshin term ranbadofisshurooru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ranbadofisshurooru.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term ranbadofisshurooru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ranbadofisshurooru.body",
+    "ja": "星1の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ranbadofisshurooru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.liyue.name",
@@ -17759,10 +20414,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.crescent-pike.summary",
     "ja": "物理ダメージが上がる★4の長柄武器。",
@@ -17822,7 +20474,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.thrilling-tales-of-dragon-slayers.summary",
     "ja": "HPが上がる★3の法器。",
@@ -18521,6 +21176,33 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.roozushurikando.name",
+    "ja": "ローズシュリカンド",
+    "context": "glossary genshin term roozushurikando: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.roozushurikando.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term roozushurikando: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.roozushurikando.body",
+    "ja": "星2の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term roozushurikando: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.rokku-dango-gyuunyuu.name",
     "ja": "ロック団子牛乳",
     "context": "glossary genshin term rokku-dango-gyuunyuu: Japanese official term name",
@@ -18659,7 +21341,34 @@ const block19: SourceText[] = [
     "protectedTokens": [
       "[[crit-rate]]"
     ]
+  },
+  {
+    "id": "term.genshin.wandaabokkusu.name",
+    "ja": "ワンダーボックス",
+    "context": "glossary genshin term wandaabokkusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wandaabokkusu.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term wandaabokkusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wandaabokkusu.body",
+    "ja": "星3の料理。レシピの入手方法として「2024/09/27Webイベント」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wandaabokkusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22];
