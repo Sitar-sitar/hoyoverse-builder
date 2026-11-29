@@ -112,14 +112,15 @@ pnpm test
 
 用語集のデータは、main へマージすると GitHub Pages の自動公開に乗って本番へ出る。用語データだけの変更でも次の順で進める。
 
-1. 作業ブランチを切ってコミットする（`content/glossary/*.ts` と生成物を一緒に入れる。生成物が無いと CI の `content:check` が「生成物が入力と一致しません」で失敗する）。
-2. push して main 向けの PR を作り、CI（`validate`・CodeQL）が通るのを待つ。
-3. PR を main へマージする。マージで「Deploy HoYoverse Builder to GitHub Pages」が動くので、成功を確認する（GitHub の Actions 画面、または `gh run list --branch main --workflow deploy-pages.yml --limit 1`）。
-4. 本番で表示を確かめる: `https://sitar-sitar.github.io/hoyoverse-builder/app/glossary?game=<hsr|genshin|zzz>&term=<用語ID>` を開き、本文・リンク・関連キャラクター・出典が出ること。そのゲームの最初の 1 件を入れたときは、ヘッダーの「用語集」とゲーム切替にそのゲームが出ることも確かめる。
+1. 更新履歴を追加する（`content/historyRecords.ts` と日英中の `guideUpdateHistory.ts`。書き方はルート README の「データ更新と更新履歴」）。
+2. 作業ブランチを切ってコミットする（`content/glossary/*.ts`・更新履歴・生成物を一緒に入れる。生成物が無いと CI の `content:check` が「生成物が入力と一致しません」で失敗する）。
+3. push して main 向けの PR を作り、CI（`validate`・CodeQL）が通るのを待つ。
+4. PR を main へマージする。マージで「Deploy HoYoverse Builder to GitHub Pages」が動くので、成功を確認する（GitHub の Actions 画面、または `gh run list --branch main --workflow deploy-pages.yml --limit 1`）。
+5. 本番で表示を確かめる: `https://sitar-sitar.github.io/hoyoverse-builder/app/glossary?game=<hsr|genshin|zzz>&term=<用語ID>` を開き、本文・リンク・関連キャラクター・出典が出ること。そのゲームの最初の 1 件を入れたときは、ヘッダーの「用語集」とゲーム切替にそのゲームが出ることも確かめる。`/updates` の「サイト全体の変更」に今回の記録が出ることも確かめる。
 
 - 公開が失敗しても、それまでの本番はそのまま動き続ける。失敗した run のログを見て直し、もう一度マージする。
 - 新しい画面（ルート）を足したときは `scripts/pages.mjs` の `ROUTES` にも追加する（用語データの追加だけなら不要）。
-- 用語集の更新は更新履歴（`/updates`）に載せない（§6）。
+- 用語集の更新は、同じPRで更新履歴（`/updates`）にも記録する（[ルート README の「データ更新と更新履歴」](../../README.md#データ更新と更新履歴必須ルール)、2026-11-29 制定）。記録の無い用語集更新はマージしない。
 
 ## 6. 書き方の規則
 
@@ -135,7 +136,7 @@ pnpm test
   - ゲーム内での直接確認は基本的に行わない。公開済みの公式資料を優先し、確認できない箇所は未確認として扱う。注記と根拠・未確認箇所の記録をもって今回の確認を完了としてよい。今後の追加・更新にもこの方針を適用する。
   - HoYoWiki はプラットフォーム名やドメインだけで公式一次情報とみなさず、掲載内容と発信元を確認する。
   - `sources` には公式を先に、補助の Wiki を後に書く。
-- 用語集の更新は更新履歴（`/updates`）に載せない（初版の方針、設計書 §10 U-5）。
+- 用語集の更新は更新履歴（`/updates`）に必ず記録する（設計書 §10 U-5 を 2026-11-29 に変更）。追加件数と更新後の収録数を書く。
 
 ## 7. エラーが出たとき
 

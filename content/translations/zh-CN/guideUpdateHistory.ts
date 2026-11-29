@@ -1,5 +1,28 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261129.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261129.summary": {"text": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261129.change": {"text": "各ゲームに100件ずつ追加し、収録数はスターレイル805件、原神665件、ゼンレスゾーンゼロ648件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261129.rationale": {"text": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
+  "guide.glossary.20261125.title": {"text": "3ゲームの用語集を大幅に拡充", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261125.summary": {"text": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261125.change": {"text": "スターレイル350件、原神350件、ゼンレスゾーンゼロ298件を追加し、収録数はそれぞれ705件、565件、548件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261125.change2": {"text": "用語「炎心の桂冠」の本文の誤記を修正しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261125.rationale": {"text": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
+  "guide.glossary.20261124.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261124.summary": {"text": "装備や育成に関する用語を中心に追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261124.change": {"text": "各ゲームに80件ずつ追加し、収録数はスターレイル355件、原神215件、ゼンレスゾーンゼロ250件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261124.change2": {"text": "スターレイルの用語7件の内容を公式資料で確認しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261124.rationale": {"text": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
+  "guide.glossary.20261121.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261121.summary": {"text": "装備や育成に関する用語を中心に追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261121.change": {"text": "スターレイル90件、原神80件、ゼンレスゾーンゼロ80件を追加し、収録数はそれぞれ275件、135件、170件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261121.change2": {"text": "出典を確認できていない用語に、その旨の注記を付けました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261121.rationale": {"text": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
   "guide.glossary.20261118b.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261118b.summary": {"text": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261118b.change": {"text": "スターレイル30件、原神10件、ゼンレスゾーンゼロ30件を追加。", "sourceHash": null, "origin": "legacy", "review": "pending"},
@@ -9,6 +32,30 @@ export const records: Record<string, TranslationRecord> = {
   "guide.glossary.20261118.summary": {"text": "原神の戦闘・育成・探索に関する用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261118.change": {"text": "原神の用語を20件追加し、3ゲームの用語集を利用できます。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261118.rationale": {"text": "ゲーム内の仕組みや育成情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
+  "guide.glossary.20261118a.title": {"text": "ゼンレスゾーンゼロと原神の用語集を公開", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261118a.summary": {"text": "ゼンレスゾーンゼロと原神の用語集を追加し、崩壊：スターレイルの用語も増やしました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261118a.change": {"text": "ゼンレスゾーンゼロの用語60件、原神の用語25件を収録しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261118a.change2": {"text": "スターレイルの用語を18件追加し、収録数は155件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261118a.rationale": {"text": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
+  "guide.glossary.20261117.title": {"text": "スターレイルの用語集を拡充", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261117.summary": {"text": "崩壊：スターレイルの戦闘・育成・世界観に関する用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261117.change": {"text": "スターレイルの用語を124件追加し、収録数は137件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261117.change2": {"text": "本文中の関連する用語どうしをリンクでつなぎました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261117.rationale": {"text": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
+  "guide.glossary.20261115b.title": {"text": "用語集を公開", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261115b.summary": {"text": "ゲーム内の用語を調べられる用語集ページを追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261115b.change": {"text": "崩壊：スターレイルの用語13件を収録しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261115b.change2": {"text": "用語の本文から、関連する用語やキャラクター図鑑へ移動できます。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261115b.rationale": {"text": "ゲーム内の用語や仕組みを調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+
+  "guide.site.20261115.title": {"text": "崩壊：スターレイルのUID照会を修正", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.site.20261115.summary": {"text": "UID照会で、星神★アッハの表示と戦闘外速度の算出を改善しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.site.20261115.change": {"text": "照会結果に星神★アッハが含まれない場合も、同じUIDの別経路のデータで補って表示します。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.site.20261115.change2": {"text": "Enka経由の戦闘外速度に、光円錐の基礎速度を反映しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.site.20261115.rationale": {"text": "UID照会の結果を実際のステータスに近づけるため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
 
   "guide.batch29.b00244": {
   "text": "第29バッチ：新規キャラクター11名",

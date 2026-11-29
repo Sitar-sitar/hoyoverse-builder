@@ -25,6 +25,15 @@
 
 [環境変数例](.env.api.example)は本番APIの雛形です。productionではDATABASE_URLにqueryを付けず、DATABASE_SSL_CA_FILEが必須です（不備はHTTP受付前に起動を止めます）。資格情報はNorthflankの秘密設定で管理し、Gitへ保存しません。
 
+## データ更新と更新履歴（必須ルール）
+
+公開データ（キャラクターのビルド・凸・推奨PT、用語集など）を追加・更新したら、**同じPRで更新履歴（`/updates`）にも記録します**（2026-11-29 制定）。更新履歴の無いデータ更新はマージしません。
+
+- キャラクター単位の更新: `hoyoverse-character-update` の締め手順どおり、そのキャラクターの更新履歴とバッチ記録を追加します。
+- サイト全体の更新（用語集の追加など）: `content/historyRecords.ts` の先頭に `"scope": "site"` のレコードを1件追加し、文言を `content/ja/guides/guideUpdateHistory.ts`（日本語原文）と `content/translations/{en,zh-CN}/guideUpdateHistory.ts`（翻訳。未翻訳なら日本語原文を `legacy` / `pending` で置く）へ追加します。表示はファイルの記載順なので、新しいものを先頭に置きます。文言の数字は `protectedTokens` に入れます。
+- 同じ日に複数のPRで更新した場合は、1日1件にまとめてもかまいません。件数は追加件数と更新後の収録数を書きます。
+- 追加後は `pnpm content:generate` → `pnpm content:check` を実行し、`server/content/history.test.ts` の件数も合わせます。履歴が変わると `content/coverage/baseline.v1.json` の `history` digest も変わるため、差分が履歴だけであることを確かめてから baseline を作り直します（ファイルを削除 → `pnpm content:baseline snapshot` → `compare` が PASS）。
+
 ## デプロイ
 
 手順の正本は[本番運用ガイド](docs/northflank-production.md)です（現行運用・通常更新・migrationを伴う更新・切戻し）。
