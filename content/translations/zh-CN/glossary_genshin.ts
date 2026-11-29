@@ -217,6 +217,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.agezakana-amazu-ankake.name": {
+    "text": "揚げ魚の甘酢あんかけ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.agezakana-amazu-ankake.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.agezakana-amazu-ankake.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.appuru-saidaa.name": {
     "text": "アップルサイダー",
     "sourceHash": null,
@@ -685,6 +703,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.annin-doufu.name": {
+    "text": "杏仁豆腐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annin-doufu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annin-doufu.body": {
+    "text": "望舒旅館の調理場からレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.beacon-of-the-reed-sea.name": {
     "text": "葦海の標",
     "sourceHash": null,
@@ -1135,6 +1171,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ebi-no-poteto-tsutsumiage.name": {
+    "text": "エビのポテト包み揚げ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-tsutsumiage.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-tsutsumiage.body": {
+    "text": "璃月の都市評判Lv.1報酬でレシピを入手できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.eremite-crossbow.name": {
     "text": "エルマイト旅団・クロスボウ",
     "sourceHash": null,
@@ -1261,6 +1315,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.entokusen.name": {
+    "text": "腌篤鮮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entokusen.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entokusen.body": {
+    "text": "璃月の「望舒旅館」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.song-of-the-vigil.name": {
     "text": "遠望の歌",
     "sourceHash": null,
@@ -1275,6 +1347,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.song-of-the-vigil.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[elemental-mastery]]を110伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougon-gani.name": {
+    "text": "黄金ガニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougon-gani.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougon-gani.body": {
+    "text": "伝説任務「この世の星空の外」でレシピを入手できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1495,6 +1585,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.otabekudasai.name": {
+    "text": "お食べくだ菜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otabekudasai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otabekudasai.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.onikabuto.name": {
     "text": "オニカブトムシ",
     "sourceHash": null,
@@ -1509,6 +1617,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.onikabuto.body": {
     "text": "[[inazuma]]で採れる育成素材。木の幹や岩壁にとまっている昆虫。荒瀧一斗や鹿野院平蔵の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tsumitsumi.name": {
+    "text": "「お肉ツミツミ」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tsumitsumi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tsumitsumi.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-to-yasai-no-shichuu.name": {
+    "text": "お肉と野菜のシチュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-to-yasai-no-shichuu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-to-yasai-no-shichuu.body": {
+    "text": "世界任務「あぁ、新鮮な肉！」でレシピを入手できる極寒対策の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1981,6 +2125,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kanimiso-hamu-guriru-yasai.name": {
+    "text": "かにみそとハムのグリル野菜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-hamu-guriru-yasai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-hamu-guriru-yasai.body": {
+    "text": "依頼任務「出前サービス」でレシピを入手できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-bell.name": {
     "text": "鐘の剣",
     "sourceHash": null,
@@ -2179,6 +2341,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gankou-sansen.name": {
+    "text": "岩港三鮮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gankou-sansen.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gankou-sansen.body": {
+    "text": "璃月港の「琉璃亭」でレシピを購入できる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanjuku-tomato-miitosoosu.name": {
+    "text": "完熟トマトのミートソース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanjuku-tomato-miitosoosu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanjuku-tomato-miitosoosu.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ornamental-fish.name": {
     "text": "観賞魚",
     "sourceHash": null,
@@ -2355,6 +2553,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kitain-cross-spear.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[elemental-mastery]]を110伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko-piza.name": {
+    "text": "キノコピザ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko-piza.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko-piza.body": {
+    "text": "風龍廃墟の宝箱や伝説任務でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2971,6 +3187,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kurose-suzuki-tougarashi.name": {
+    "text": "黒背スズキの唐辛子煮込み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kurose-suzuki-tougarashi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kurose-suzuki-tougarashi.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kuwasu.name": {
     "text": "クワス",
     "sourceHash": null,
@@ -3021,6 +3255,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.glowing-hornshroom.body": {
     "text": "[[natlan]]で採れる育成素材。謎煙の主の集落周辺などに生える。オロルンの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keisaku-nouka-ryouri.name": {
+    "text": "軽策農家料理",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keisaku-nouka-ryouri.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keisaku-nouka-ryouri.body": {
+    "text": "璃月の軽策荘にいるNPC小白からレシピを購入できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3781,6 +4033,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gogo-no-pankeeki.name": {
+    "text": "午後のパンケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gogo-no-pankeeki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gogo-no-pankeeki.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sacrificial-jade.name": {
     "text": "古祠の瓏",
     "sourceHash": null,
@@ -4339,6 +4609,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shihou-heiwa.name": {
+    "text": "四方平和",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shihou-heiwa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shihou-heiwa.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.covenant-of-frost-and-snow.name": {
     "text": "霜雪の契",
     "sourceHash": null,
@@ -4371,6 +4659,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sharpshooters-oath.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルで会心ダメージを46.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jaojiao-chikin.name": {
+    "text": "椒椒鶏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jaojiao-chikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jaojiao-chikin.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4735,6 +5041,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shinju-hisui-hakugyokutou.name": {
+    "text": "真珠翡翠白玉湯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinju-hisui-hakugyokutou.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinju-hisui-hakugyokutou.body": {
+    "text": "魔神任務「留雲」でレシピを入手できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.forged-by-the-golden-melody.name": {
     "text": "シンフォニーの鋳影",
     "sourceHash": null,
@@ -4843,6 +5167,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.suigyoku-fukubukuro.name": {
+    "text": "翠玉福袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoku-fukubukuro.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoku-fukubukuro.body": {
+    "text": "伝説任務「モンド美食の旅」でレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.light-of-foliar-incision.name": {
     "text": "萃光の裁葉",
     "sourceHash": null,
@@ -4857,6 +5199,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.light-of-foliar-incision.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishou-ebi.name": {
+    "text": "水晶蝦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishou-ebi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishou-ebi.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5491,6 +5851,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.zetsuun-no-okoge.name": {
+    "text": "絶雲のお焦げ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zetsuun-no-okoge.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zetsuun-no-okoge.body": {
+    "text": "璃月の軽策荘にいるNPC小白からレシピを購入できる物理ダメージ強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.jueyun-chili.name": {
     "text": "絶雲の唐辛子",
     "sourceHash": null,
@@ -5775,6 +6153,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vial-of-adeptal-speed.body": {
     "text": "[[serenitea-pot]]の調度品製作で使用でき、製作中の品を受け取るために使う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senchoujou.name": {
+    "text": "仙跳牆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senchoujou.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senchoujou.body": {
+    "text": "慶雲頂の浮島でレシピを入手できる、★5の攻撃・会心率強化料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6067,6 +6463,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.daikon-iri-no-yasai-suupu.name": {
+    "text": "大根入りの野菜スープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-iri-no-yasai-suupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-iri-no-yasai-suupu.body": {
+    "text": "初期習得のレシピで作れる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-no-agedango.name": {
+    "text": "大根の揚げ団子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-no-agedango.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-no-agedango.body": {
+    "text": "初期習得のレシピで作れる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tidal-shadow.name": {
     "text": "タイダル・シャドー",
     "sourceHash": null,
@@ -6355,6 +6787,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chikogyo-yaki.name": {
+    "text": "チ虎魚焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chikogyo-yaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chikogyo-yaki.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.bloodsoaked-ruins.name": {
     "text": "血染めの荒れ地",
     "sourceHash": null,
@@ -6423,6 +6873,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ley-line-blossom.body": {
     "text": "[[original-resin]]を消費して報酬を受け取る。対象の花は[[condensed-resin]]でも活性化できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuugen-no-motsuyaki.name": {
+    "text": "中原のもつ焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuugen-no-motsuyaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuugen-no-motsuyaki.body": {
+    "text": "世界任務「懐かしい味」でレシピを入手できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7057,6 +7525,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tensuu-niku.name": {
+    "text": "天枢肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tensuu-niku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tensuu-niku.body": {
+    "text": "璃月の都市評判Lv.7報酬でレシピを入手できる物理ダメージ・会心率強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.story-quest.name": {
     "text": "伝説任務",
     "sourceHash": null,
@@ -7435,6 +7921,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dodorian-kaisen-suupu.name": {
+    "text": "ドドリアン海鮮スープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dodorian-kaisen-suupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dodorian-kaisen-suupu.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nocturnes-curtain-call.name": {
     "text": "帳の夜曲",
     "sourceHash": null,
@@ -7539,6 +8043,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.toriniku-yasei-kinoko-kushiyaki.body": {
     "text": "キノコと鳥肉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-suiitofurawaa-zuke.name": {
+    "text": "鳥肉のスイートフラワー漬け焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-suiitofurawaa-zuke.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-suiitofurawaa-zuke.body": {
+    "text": "初期習得のレシピで作れる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7665,6 +8187,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.footprint-of-the-rainbow.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで防御力を51.7%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin-oniku-haniisotee.name": {
+    "text": "ニンジンとお肉のハニーソテー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin-oniku-haniisotee.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin-oniku-haniisotee.body": {
+    "text": "依頼任務や伝説任務でレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7899,6 +8439,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-first-great-magic.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasu-no-hana-pai.name": {
+    "text": "ハスの花パイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasu-no-hana-pai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasu-no-hana-pai.body": {
+    "text": "璃月の都市評判Lv.4報酬でレシピを入手できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunomi-iri-chawanmushi.name": {
+    "text": "ハスの実入り茶碗蒸し",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunomi-iri-chawanmushi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunomi-iri-chawanmushi.body": {
+    "text": "璃月港の「不卜廬」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa-sakanayaki.name": {
+    "text": "バター魚焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa-sakanayaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa-sakanayaki.body": {
+    "text": "伝説任務「旅人観察報告」でレシピを入手できるシールド強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8947,6 +9541,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fuujin-hyuttsupotto.name": {
+    "text": "風神ヒュッツポット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuujin-hyuttsupotto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuujin-hyuttsupotto.body": {
+    "text": "モンドの「望風海角」で会話してレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.aquila-favonia.name": {
     "text": "風鷹剣",
     "sourceHash": null,
@@ -9105,6 +9717,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.martial-artist.body": {
     "text": "2セット効果で通常攻撃と重撃のダメージ+15%。4セット効果では、元素スキル発動後、通常攻撃と重撃のダメージがさらに+25%。継続時間8秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.butaniku-no-abura-itame.name": {
+    "text": "豚肉の油炒め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.butaniku-no-abura-itame.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.butaniku-no-abura-itame.body": {
+    "text": "明蘊町の宝箱などからレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9285,6 +9915,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.adventurer.body": {
     "text": "2セット効果でHP上限+1000。4セット効果では、宝箱を開けた後の5秒間、HPの30%を徐々に回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensha-eggu-baagaa.name": {
+    "text": "冒険者エッグバーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensha-eggu-baagaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensha-eggu-baagaa.body": {
+    "text": "モンドの都市評判Lv.4報酬でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9523,6 +10171,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hokuchi-no-sumookuchikin.name": {
+    "text": "北地のスモークチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-no-sumookuchikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-no-sumookuchikin.body": {
+    "text": "風龍廃墟の宝箱からレシピを入手できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-ringo-niku-nikomi.name": {
+    "text": "北地のリンゴと肉の煮込み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-ringo-niku-nikomi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-ringo-niku-nikomi.body": {
+    "text": "モンドの都市評判Lv.1報酬でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pocket-grimoire.name": {
     "text": "ポケット魔導書",
     "sourceHash": null,
@@ -9757,6 +10441,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.howaitosoosu-potofu.name": {
+    "text": "ホワイトソースポトフ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitosoosu-potofu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitosoosu-potofu.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.makhaira-aquamarine.name": {
     "text": "マカイラの水色",
     "sourceHash": null,
@@ -9793,6 +10495,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.matsutake-no-awabimodoki.name": {
+    "text": "松茸のアワビもどき",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-awabimodoki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-awabimodoki.body": {
+    "text": "璃月の「望舒旅館」でレシピを購入できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-nikumaki.name": {
+    "text": "松茸の肉巻き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-nikumaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-nikumaki.body": {
+    "text": "魔神任務「留雲」でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-bataayaki.name": {
+    "text": "松茸のバター焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-bataayaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-bataayaki.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.magic-guide.name": {
     "text": "魔導緒論",
     "sourceHash": null,
@@ -9825,6 +10581,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fruit-of-fulfillment.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.manzoku-sarada.name": {
+    "text": "満足サラダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.manzoku-sarada.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.manzoku-sarada.body": {
+    "text": "初期習得のレシピで作れる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9933,6 +10707,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mintoberii-juusu.body": {
     "text": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muun-pai.name": {
+    "text": "ムーンパイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muun-pai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muun-pai.body": {
+    "text": "モンドの都市評判Lv.7報酬でレシピを入手できるシールド・防御強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10099,6 +10891,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mondo-fuu-hasshudopoteto.name": {
+    "text": "モンド風ハッシュドポテト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-hasshudopoteto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-hasshudopoteto.body": {
+    "text": "秘境「北風の狼の神殿」でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-yakizakana.name": {
+    "text": "モンド風焼き魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-yakizakana.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-yakizakana.body": {
+    "text": "初期習得のレシピで作れる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.calamity-of-eshu.name": {
     "text": "厄水の災い",
     "sourceHash": null,
@@ -10203,6 +11031,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.noctilucous-jade.body": {
     "text": "[[liyue]]で採れる育成素材。明蘊町などで鉱石を割って集める。北斗や煙緋の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamasachi-no-men.name": {
+    "text": "山幸の麺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamasachi-no-men.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamasachi-no-men.body": {
+    "text": "璃月の軽策荘にいるNPC小白からレシピを購入できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10495,6 +11341,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.riiyue-sanshi.name": {
+    "text": "璃月三糸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riiyue-sanshi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riiyue-sanshi.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できるシールド強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.recurve-bow.name": {
     "text": "リカーブボウ",
     "sourceHash": null,
@@ -10581,6 +11445,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.thrilling-tales-of-dragon-slayers.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルでHPを35.2%伸ばせる。装備者から別のキャラクターに切り替えると、出場したキャラクターの攻撃力が一定時間上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryoushi-toosuto.name": {
+    "text": "漁師トースト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryoushi-toosuto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryoushi-toosuto.body": {
+    "text": "初期習得のレシピで作れる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10815,6 +11697,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cool-steel.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルで攻撃力を35.2%伸ばせる。水または氷の影響を受けている敵へのダメージを強化する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reisei-niku-moriawase.name": {
+    "text": "冷製肉盛り合わせ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reisei-niku-moriawase.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reisei-niku-moriawase.body": {
+    "text": "秘境「鷹の門」でレシピを入手できる物理ダメージ強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
