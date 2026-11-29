@@ -37,6 +37,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aisu-kuriimu-aryousha.name": {
+    "text": "アイスクリーム・アリョーシャ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-aryousha.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-aryousha.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vesuna.name": {
+    "text": "アイスクリーム・ヴェスナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vesuna.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vesuna.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vojanitsa.name": {
+    "text": "アイスクリーム・ヴォジャニーツァ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vojanitsa.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vojanitsa.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-odetto.name": {
+    "text": "アイスクリーム・オデット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-odetto.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-odetto.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-tsuujou.name": {
+    "text": "アイスクリーム・通常",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-tsuujou.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-tsuujou.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.staff-of-the-scarlet-sands.name": {
     "text": "赤砂の杖",
     "sourceHash": null,
@@ -123,6 +213,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.action-card.body": {
     "text": "[[genius-invokation-tcg]]の対戦で使うカード。さまざまな効果を持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appuru-saidaa.name": {
+    "text": "アップルサイダー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appuru-saidaa.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appuru-saidaa.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -231,6 +339,276 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.amenoma-kageuchi.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで攻撃力を55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-aino.name": {
+    "text": "飴細工・アイノ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-aino.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-aino.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-inefa.name": {
+    "text": "飴細工・イネファ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-inefa.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-inefa.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-iruuga.name": {
+    "text": "飴細工・イルーガ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-iruuga.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-iruuga.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-gaketsunomedori.name": {
+    "text": "飴細工・ガケツノメドリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-gaketsunomedori.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-gaketsunomedori.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-getsurei.name": {
+    "text": "飴細工・月霊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-getsurei.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-getsurei.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-koronbiina.name": {
+    "text": "飴細工・コロンビーナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-koronbiina.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-koronbiina.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-tsunoshika.name": {
+    "text": "飴細工・ツノシカ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-tsunoshika.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-tsunoshika.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-teruhatoki.name": {
+    "text": "飴細工・照羽トキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-teruhatoki.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-teruhatoki.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-neferu.name": {
+    "text": "飴細工・ネフェル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-neferu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-neferu.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furinzu.name": {
+    "text": "飴細工・フリンズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furinzu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furinzu.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furosutofin-iruka.name": {
+    "text": "飴細工・フロストフィンイルカ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furosutofin-iruka.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furosutofin-iruka.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-mosamosaanaguma.name": {
+    "text": "飴細工・モサモサアナグマ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-mosamosaanaguma.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-mosamosaanaguma.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-yafoda.name": {
+    "text": "飴細工・ヤフォダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-yafoda.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-yafoda.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rauma.name": {
+    "text": "飴細工・ラウマ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rauma.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rauma.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rinnea.name": {
+    "text": "飴細工・リンネア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rinnea.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rinnea.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1095,6 +1473,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wolfs-gravestone.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで攻撃力を49.6%伸ばせる。残りHPが少ない敵に命中すると、一定時間チーム全体の攻撃力が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oowan-no-ocha.name": {
+    "text": "大椀のお茶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oowan-no-ocha.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oowan-no-ocha.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2017,6 +2413,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.candle-cap.name": {
+    "text": "キャンドルキノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.candle-cap.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.candle-cap.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.royal-greatsword.name": {
     "text": "旧貴族大剣",
     "sourceHash": null,
@@ -2395,6 +2809,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gugupuramu-no-juusu.name": {
+    "text": "ググプラムのジュース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gugupuramu-no-juusu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gugupuramu-no-juusu.body": {
+    "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.spread.name": {
     "text": "草激化",
     "sourceHash": null,
@@ -2535,6 +2967,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.whirling-pyro-fungus.body": {
     "text": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。回転しながら体当たりしてくる。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuwasu.name": {
+    "text": "クワス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuwasu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuwasu.body": {
+    "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4087,6 +4537,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.junketsu-no-mizu.name": {
+    "text": "「純潔の水」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junketsu-no-mizu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junketsu-no-mizu.body": {
+    "text": "チーム全員の攻撃力と会心率を上げるが、受けるダメージも増える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.flowing-purity.name": {
     "text": "純水流華",
     "sourceHash": null,
@@ -4465,6 +4933,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.suteeki.name": {
+    "text": "ステーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suteeki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suteeki.body": {
+    "text": "獣肉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sutorongu-tonikku.name": {
+    "text": "「ストロングトニック」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sutorongu-tonikku.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sutorongu-tonikku.body": {
+    "text": "チーム全員の物理ダメージと会心率を上げるが、受けるダメージも増える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sturdy-bone.name": {
     "text": "ストロング・ボーン",
     "sourceHash": null,
@@ -4479,6 +4983,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sturdy-bone.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaakuringu-berii-juusu.name": {
+    "text": "スパークリングベリージュース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaakuringu-berii-juusu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaakuringu-berii-juusu.body": {
+    "text": "選択したキャラクターを復活させ、HPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaisu-hanii.name": {
+    "text": "スパイスハニー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaisu-hanii.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaisu-hanii.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4713,6 +5253,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.qingxin.body": {
     "text": "[[liyue]]で採れる育成素材。高い岩山の頂上などに生える。甘雨や魈の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seisui.name": {
+    "text": "聖水",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seisui.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seisui.body": {
+    "text": "使用するとHPが少しずつ回復する飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5635,6 +6193,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dango-gyuunyuu.name": {
+    "text": "団子牛乳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dango-gyuunyuu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dango-gyuunyuu.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tansakudo.name": {
     "text": "探索度",
     "sourceHash": null,
@@ -6247,6 +6823,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teiwatto-fuu-medamayaki.name": {
+    "text": "テイワット風目玉焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teiwatto-fuu-medamayaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teiwatto-fuu-medamayaki.body": {
+    "text": "鳥の卵を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ferrous-shadow.name": {
     "text": "鉄影段平",
     "sourceHash": null,
@@ -6697,6 +7291,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tokusei-kinoko-piza.name": {
+    "text": "特製キノコピザ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokusei-kinoko-piza.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokusei-kinoko-piza.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.unfinished-reverie.name": {
     "text": "遂げられなかった想い",
     "sourceHash": null,
@@ -6909,6 +7521,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.pyro-whopperflower.body": {
     "text": "花に擬態する魔物トリックフラワーの一種。地面に潜って身を隠し、近づく者を襲う。炎の弾を連続で吐いて攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-yasei-kinoko-kushiyaki.name": {
+    "text": "鳥肉と野生キノコの串焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-yasei-kinoko-kushiyaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-yasei-kinoko-kushiyaki.body": {
+    "text": "キノコと鳥肉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7417,6 +8047,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bubble-orange.name": {
+    "text": "バブルオレンジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bubble-orange.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bubble-orange.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hamayumi.name": {
     "text": "破魔の弓",
     "sourceHash": null,
@@ -7521,6 +8169,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sakura-bloom.body": {
     "text": "[[inazuma]]で採れる育成素材。鳴神島で舞う花びらに雷[[element]]を当てて採集する。神里綾華や神里綾人の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikarabita-hoshitake.name": {
+    "text": "ひからびた星茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikarabita-hoshitake.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikarabita-hoshitake.body": {
+    "text": "選択したキャラクターのHPを1回復する。スメールの星茸に炎元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7647,6 +8313,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.thundering-pulse.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida-no-yonakiuguisu.name": {
+    "text": "「ピラミダの夜鳴鶯」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida-no-yonakiuguisu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida-no-yonakiuguisu.body": {
+    "text": "選択したキャラクターのHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8299,6 +8983,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fonta.name": {
+    "text": "フォンタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fonta.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fonta.body": {
+    "text": "フォンテーヌで販売される飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fontaine.name": {
     "text": "フォンテーヌ",
     "sourceHash": null,
@@ -8479,6 +9181,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.furosuto-buryuu.name": {
+    "text": "フロストブリュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furosuto-buryuu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furosuto-buryuu.body": {
+    "text": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.prospectors-drill.name": {
     "text": "プロスペクタードリル",
     "sourceHash": null,
@@ -8511,6 +9231,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jadefalls-splendor.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルでHPを49.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-no-komichi.name": {
+    "text": "ベリーの小径",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-no-komichi.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-no-komichi.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyou-no-chi.name": {
+    "text": "辺境の地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyou-no-chi.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyou-no-chi.body": {
+    "text": "スタミナを80回復する飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8839,6 +9595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hoshitake.name": {
+    "text": "星茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoshitake.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoshitake.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.astral-vultures-crimson-plumage.name": {
     "text": "星鷲の紅き羽",
     "sourceHash": null,
@@ -9109,6 +9883,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.minagiru-hoshitake.name": {
+    "text": "みなぎる星茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minagiru-hoshitake.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minagiru-hoshitake.body": {
+    "text": "選択したキャラクターのHPを800回復する。スメールの星茸に雷元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fruitful-hook.name": {
     "text": "実りの鉤鉈",
     "sourceHash": null,
@@ -9123,6 +9915,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fruitful-hook.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintoberii-juusu.name": {
+    "text": "ミントベリージュース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintoberii-juusu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintoberii-juusu.body": {
+    "text": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9249,6 +10059,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.replica.body": {
     "text": "[[serenitea-pot]]の対象エリアの配置を記録する。番号を使い、条件を満たした別の洞天で配置を再現できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moramiito.name": {
+    "text": "モラミート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moramiito.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moramiito.body": {
+    "text": "獣肉と小麦粉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9411,6 +10239,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.archaic-petra.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は岩元素ダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-mi.name": {
+    "text": "夕暮れの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-mi.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-mi.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理や食材加工にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9753,6 +10599,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.compound-bow.body": {
     "text": "Lv.90時の基礎攻撃力は454。同レベルで物理ダメージを69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ringo.name": {
+    "text": "リンゴ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ringo.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ringo.body": {
+    "text": "選択したキャラクターのHPを300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10117,6 +10981,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.rokku-dango-gyuunyuu.name": {
+    "text": "ロック団子牛乳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokku-dango-gyuunyuu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokku-dango-gyuunyuu.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.romaritime-flower.name": {
     "text": "ロマリタイムフラワー",
     "sourceHash": null,
@@ -10149,6 +11031,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.aqua-simulacra.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。精錬効果でHPを上げ、近くに敵がいる間は装備者が控えにいても与ダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wani-no-hoshiniku.name": {
+    "text": "ワニの干し肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wani-no-hoshiniku.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wani-no-hoshiniku.body": {
+    "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

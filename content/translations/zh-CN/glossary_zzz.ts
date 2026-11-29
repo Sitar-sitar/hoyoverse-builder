@@ -1,6 +1,24 @@
 // 生成物（pnpm glossary:sync）。手で編集しない。入力は content/glossary/ にある。
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "term.zzz.aabitaaninshoubajji.name": {
+    "text": "アービター認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aabitaaninshoubajji.summary": {
+    "text": "命破のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aabitaaninshoubajji.body": {
+    "text": "命破タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.armored-hati.name": {
     "text": "アーマーハティ",
     "sourceHash": null,
@@ -33,6 +51,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.aamaahateichikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。耐性は電気。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aamaraaninshoubajji.name": {
+    "text": "アーマラー認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aamaraaninshoubajji.summary": {
+    "text": "鋭御のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aamaraaninshoubajji.body": {
+    "text": "鋭御タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -451,6 +487,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ijoukitto.name": {
+    "text": "異常キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ijoukitto.summary": {
+    "text": "異常の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ijoukitto.body": {
+    "text": "異常タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.anomaly-mastery.name": {
     "text": "異常掌握",
     "sourceHash": null,
@@ -789,6 +843,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.eigyo.body": {
     "text": "[[specialty|特性]]のひとつ。防御力を基準にダメージを計算するエージェントが属する。詳しい能力や使用するリソースは[[agent]]ごとに確認する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigyokitto.name": {
+    "text": "鋭御キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigyokitto.summary": {
+    "text": "鋭御の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigyokitto.body": {
+    "text": "鋭御タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1513,6 +1585,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gaadonaaninshoubajji.name": {
+    "text": "ガードナー認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaadonaaninshoubajji.summary": {
+    "text": "防護のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaadonaaninshoubajji.body": {
+    "text": "防護タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.outer-ring.name": {
     "text": "外環",
     "sourceHash": null,
@@ -1909,6 +1999,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kisoeeteruchippu.name": {
+    "text": "基礎エーテルチップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisoeeteruchippu.summary": {
+    "text": "エーテル属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisoeeteruchippu.body": {
+    "text": "エーテル属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisokandenchippu.name": {
+    "text": "基礎感電チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisokandenchippu.summary": {
+    "text": "電気属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisokandenchippu.body": {
+    "text": "電気属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.main-stat.name": {
     "text": "メインステータス",
     "sourceHash": null,
@@ -1923,6 +2049,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.main-stat.body": {
     "text": "[[drive-disc]]が持つ主なステータス。装備する部位により付く種類が異なり、ディスクを強化すると数値が上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisochakkachippu.name": {
+    "text": "基礎着火チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisochakkachippu.summary": {
+    "text": "炎属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisochakkachippu.body": {
+    "text": "炎属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisohyouketsuchippu.name": {
+    "text": "基礎氷結チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisohyouketsuchippu.summary": {
+    "text": "氷属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisohyouketsuchippu.body": {
+    "text": "氷属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisofuushokuchippu.name": {
+    "text": "基礎風食チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisofuushokuchippu.summary": {
+    "text": "風属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisofuushokuchippu.body": {
+    "text": "風属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisobutsurichippu.name": {
+    "text": "基礎物理チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisobutsurichippu.summary": {
+    "text": "物理属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisobutsurichippu.body": {
+    "text": "物理属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2035,6 +2233,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyoukagatakyoukoukitto.name": {
+    "text": "強化型強攻キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatakyoukoukitto.summary": {
+    "text": "強攻の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatakyoukoukitto.body": {
+    "text": "強攻タイプの[[w-engine]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatagekihakitto.name": {
+    "text": "強化型撃破キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatagekihakitto.summary": {
+    "text": "撃破の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukagatagekihakitto.body": {
+    "text": "撃破タイプの[[w-engine]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ex-special-attack.name": {
     "text": "強化特殊スキル",
     "sourceHash": null,
@@ -2085,6 +2319,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.attack.body": {
     "text": "[[specialty|特性]]のひとつ。攻撃によるダメージを得意とするエージェントが属する。具体的な戦い方は[[agent]]ごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukoukitto.name": {
+    "text": "強攻キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukoukitto.summary": {
+    "text": "強攻の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukoukitto.body": {
+    "text": "強攻タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2611,6 +2863,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gekihakitto.name": {
+    "text": "撃破キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekihakitto.summary": {
+    "text": "撃破の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekihakitto.body": {
+    "text": "撃破タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.vortex-hatchet.name": {
     "text": "「激流」-斧型",
     "sourceHash": null,
@@ -2881,6 +3151,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.koukyuuijouninshoubajji.name": {
+    "text": "高級異常認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuuijouninshoubajji.summary": {
+    "text": "異常のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuuijouninshoubajji.body": {
+    "text": "異常タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuueigyoninshoubajji.name": {
+    "text": "高級鋭御認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuueigyoninshoubajji.summary": {
+    "text": "鋭御のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuueigyoninshoubajji.body": {
+    "text": "鋭御タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuukyoukouninshoubajji.name": {
+    "text": "高級強攻認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuukyoukouninshoubajji.summary": {
+    "text": "強攻のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuukyoukouninshoubajji.body": {
+    "text": "強攻タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuugekihaninshoubajji.name": {
+    "text": "高級撃破認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuugekihaninshoubajji.summary": {
+    "text": "撃破のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuugekihaninshoubajji.body": {
+    "text": "撃破タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuushienninshoubajji.name": {
+    "text": "高級支援認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuushienninshoubajji.summary": {
+    "text": "支援のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuushienninshoubajji.body": {
+    "text": "支援タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuubougoninshoubajji.name": {
+    "text": "高級防護認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuubougoninshoubajji.summary": {
+    "text": "防護のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuubougoninshoubajji.body": {
+    "text": "防護タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuumeihaninshoubajji.name": {
+    "text": "高級命破認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuumeihaninshoubajji.summary": {
+    "text": "命破のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukyuumeihaninshoubajji.body": {
+    "text": "命破タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kouji.name": {
     "text": "輝磁",
     "sourceHash": null,
@@ -3147,6 +3543,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.goburinchikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。耐性は電気。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.komandaaninshoubajji.name": {
+    "text": "コマンダー認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.komandaaninshoubajji.summary": {
+    "text": "支援のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.komandaaninshoubajji.body": {
+    "text": "支援タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3619,6 +4033,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shienkitto.name": {
+    "text": "支援キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shienkitto.summary": {
+    "text": "支援の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shienkitto.body": {
+    "text": "支援タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.assist-follow-up.name": {
     "text": "支援突撃",
     "sourceHash": null,
@@ -4069,6 +4501,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.joukyuueeteruchippu.name": {
+    "text": "上級エーテルチップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuueeteruchippu.summary": {
+    "text": "エーテル属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuueeteruchippu.body": {
+    "text": "エーテル属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuukandenchippu.name": {
+    "text": "上級感電チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuukandenchippu.summary": {
+    "text": "電気属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuukandenchippu.body": {
+    "text": "電気属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuchakkachippu.name": {
+    "text": "上級着火チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuchakkachippu.summary": {
+    "text": "炎属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuchakkachippu.body": {
+    "text": "炎属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuhyouketsuchippu.name": {
+    "text": "上級氷結チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuhyouketsuchippu.summary": {
+    "text": "氷属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuhyouketsuchippu.body": {
+    "text": "氷属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuufuushokuchippu.name": {
+    "text": "上級風食チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuufuushokuchippu.summary": {
+    "text": "風属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuufuushokuchippu.body": {
+    "text": "風属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuubutsurichippu.name": {
+    "text": "上級物理チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuubutsurichippu.summary": {
+    "text": "物理属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuubutsurichippu.body": {
+    "text": "物理属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuryuumeichippu.name": {
+    "text": "上級流明チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuryuumeichippu.summary": {
+    "text": "流明属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukyuuryuumeichippu.body": {
+    "text": "流明属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.impact.name": {
     "text": "衝撃力",
     "sourceHash": null,
@@ -4173,6 +4731,132 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bounty-board.body": {
     "text": "[[proxy-network]]に参加した後、同じチャンネルのプロキシと代行依頼をやり取りできる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuuijouninshoubajji.name": {
+    "text": "初級異常認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuuijouninshoubajji.summary": {
+    "text": "異常のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuuijouninshoubajji.body": {
+    "text": "異常タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuueigyoninshoubajji.name": {
+    "text": "初級鋭御認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuueigyoninshoubajji.summary": {
+    "text": "鋭御のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuueigyoninshoubajji.body": {
+    "text": "鋭御タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuukyoukouninshoubajji.name": {
+    "text": "初級強攻認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuukyoukouninshoubajji.summary": {
+    "text": "強攻のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuukyoukouninshoubajji.body": {
+    "text": "強攻タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuugekihaninshoubajji.name": {
+    "text": "初級撃破認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuugekihaninshoubajji.summary": {
+    "text": "撃破のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuugekihaninshoubajji.body": {
+    "text": "撃破タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuushienninshoubajji.name": {
+    "text": "初級支援認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuushienninshoubajji.summary": {
+    "text": "支援のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuushienninshoubajji.body": {
+    "text": "支援タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuubougoninshoubajji.name": {
+    "text": "初級防護認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuubougoninshoubajji.summary": {
+    "text": "防護のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuubougoninshoubajji.body": {
+    "text": "防護タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuumeihaninshoubajji.name": {
+    "text": "初級命破認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuumeihaninshoubajji.summary": {
+    "text": "命破のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokyuumeihaninshoubajji.body": {
+    "text": "命破タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6175,6 +6859,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tokkaeeteruchippu.name": {
+    "text": "特化エーテルチップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkaeeteruchippu.summary": {
+    "text": "エーテル属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkaeeteruchippu.body": {
+    "text": "エーテル属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkakandenchippu.name": {
+    "text": "特化感電チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkakandenchippu.summary": {
+    "text": "電気属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkakandenchippu.body": {
+    "text": "電気属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkachakkachippu.name": {
+    "text": "特化着火チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkachakkachippu.summary": {
+    "text": "炎属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkachakkachippu.body": {
+    "text": "炎属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkahyouketsuchippu.name": {
+    "text": "特化氷結チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkahyouketsuchippu.summary": {
+    "text": "氷属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkahyouketsuchippu.body": {
+    "text": "氷属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkafuushokuchippu.name": {
+    "text": "特化風食チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkafuushokuchippu.summary": {
+    "text": "風属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkafuushokuchippu.body": {
+    "text": "風属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkabutsurichippu.name": {
+    "text": "特化物理チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkabutsurichippu.summary": {
+    "text": "物理属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkabutsurichippu.body": {
+    "text": "物理属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkaryuumeichippu.name": {
+    "text": "特化流明チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkaryuumeichippu.summary": {
+    "text": "流明属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkaryuumeichippu.body": {
+    "text": "流明属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.totsugekihouhei.name": {
     "text": "突撃砲兵",
     "sourceHash": null,
@@ -6985,6 +7795,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bangaadoninshoubajji.name": {
+    "text": "バンガード認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bangaadoninshoubajji.summary": {
+    "text": "強攻のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bangaadoninshoubajji.body": {
+    "text": "強攻タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hansu.name": {
     "text": "ハンス",
     "sourceHash": null,
@@ -7597,6 +8425,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bureikaaninshoubajji.name": {
+    "text": "ブレイカー認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bureikaaninshoubajji.summary": {
+    "text": "撃破のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bureikaaninshoubajji.body": {
+    "text": "撃破タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.stun.name": {
     "text": "ブレイク",
     "sourceHash": null,
@@ -7989,6 +8835,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.defense.body": {
     "text": "[[specialty|特性]]のひとつ。味方の生存を助ける能力などを持つエージェントが属する。効果は[[agent]]ごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bougokitto.name": {
+    "text": "防護キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bougokitto.summary": {
+    "text": "防護の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bougokitto.body": {
+    "text": "防護タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9001,6 +9865,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.meihakitto.name": {
+    "text": "命破キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meihakitto.summary": {
+    "text": "命破の音動機用改造素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meihakitto.body": {
+    "text": "命破タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mezameshi-tsubasa-no-seika.name": {
     "text": "目覚めし翼の聖歌",
     "sourceHash": null,
@@ -9627,6 +10509,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.lumen.body": {
     "text": "Ver.3.1で追加された[[attribute|属性]]の一つ。編成した次のメンバーの属性に応じて、自身のダメージ属性が変化する。流明属性専用の反応として昇華がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ruuraaninshoubajji.name": {
+    "text": "ルーラー認証バッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ruuraaninshoubajji.summary": {
+    "text": "異常のエージェント用昇格素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ruuraaninshoubajji.body": {
+    "text": "異常タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

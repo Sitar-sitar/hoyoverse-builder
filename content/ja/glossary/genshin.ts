@@ -56,6 +56,141 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.aisu-kuriimu-aryousha.name",
+    "ja": "アイスクリーム・アリョーシャ",
+    "context": "glossary genshin term aisu-kuriimu-aryousha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-aryousha.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term aisu-kuriimu-aryousha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-aryousha.body",
+    "ja": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aisu-kuriimu-aryousha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-vesuna.name",
+    "ja": "アイスクリーム・ヴェスナ",
+    "context": "glossary genshin term aisu-kuriimu-vesuna: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-vesuna.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term aisu-kuriimu-vesuna: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-vesuna.body",
+    "ja": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aisu-kuriimu-vesuna: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-vojanitsa.name",
+    "ja": "アイスクリーム・ヴォジャニーツァ",
+    "context": "glossary genshin term aisu-kuriimu-vojanitsa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-vojanitsa.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term aisu-kuriimu-vojanitsa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-vojanitsa.body",
+    "ja": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aisu-kuriimu-vojanitsa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-odetto.name",
+    "ja": "アイスクリーム・オデット",
+    "context": "glossary genshin term aisu-kuriimu-odetto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-odetto.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term aisu-kuriimu-odetto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-odetto.body",
+    "ja": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aisu-kuriimu-odetto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-tsuujou.name",
+    "ja": "アイスクリーム・通常",
+    "context": "glossary genshin term aisu-kuriimu-tsuujou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-tsuujou.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term aisu-kuriimu-tsuujou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aisu-kuriimu-tsuujou.body",
+    "ja": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aisu-kuriimu-tsuujou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.staff-of-the-scarlet-sands.name",
     "ja": "赤砂の杖",
     "context": "glossary genshin term staff-of-the-scarlet-sands: Japanese official term name",
@@ -195,6 +330,33 @@ const block0: SourceText[] = [
     "protectedTokens": [
       "[[genius-invokation-tcg]]"
     ]
+  },
+  {
+    "id": "term.genshin.appuru-saidaa.name",
+    "ja": "アップルサイダー",
+    "context": "glossary genshin term appuru-saidaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.appuru-saidaa.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term appuru-saidaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.appuru-saidaa.body",
+    "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term appuru-saidaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.electro-abyss-mage.name",
@@ -355,6 +517,414 @@ const block0: SourceText[] = [
     "id": "term.genshin.amenoma-kageuchi.body",
     "ja": "Lv.90の基礎攻撃力は454。同レベルで攻撃力を55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term amenoma-kageuchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-aino.name",
+    "ja": "飴細工・アイノ",
+    "context": "glossary genshin term amezaiku-aino: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-aino.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-aino: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-aino.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-aino: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-inefa.name",
+    "ja": "飴細工・イネファ",
+    "context": "glossary genshin term amezaiku-inefa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-inefa.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-inefa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-inefa.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-inefa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-iruuga.name",
+    "ja": "飴細工・イルーガ",
+    "context": "glossary genshin term amezaiku-iruuga: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-iruuga.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-iruuga: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-iruuga.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-iruuga: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-gaketsunomedori.name",
+    "ja": "飴細工・ガケツノメドリ",
+    "context": "glossary genshin term amezaiku-gaketsunomedori: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-gaketsunomedori.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-gaketsunomedori: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-gaketsunomedori.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-gaketsunomedori: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-getsurei.name",
+    "ja": "飴細工・月霊",
+    "context": "glossary genshin term amezaiku-getsurei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-getsurei.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-getsurei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-getsurei.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-getsurei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-koronbiina.name",
+    "ja": "飴細工・コロンビーナ",
+    "context": "glossary genshin term amezaiku-koronbiina: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-koronbiina.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-koronbiina: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-koronbiina.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-koronbiina: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-tsunoshika.name",
+    "ja": "飴細工・ツノシカ",
+    "context": "glossary genshin term amezaiku-tsunoshika: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-tsunoshika.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-tsunoshika: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-tsunoshika.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-tsunoshika: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-teruhatoki.name",
+    "ja": "飴細工・照羽トキ",
+    "context": "glossary genshin term amezaiku-teruhatoki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-teruhatoki.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-teruhatoki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-teruhatoki.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-teruhatoki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-neferu.name",
+    "ja": "飴細工・ネフェル",
+    "context": "glossary genshin term amezaiku-neferu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-neferu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-neferu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-neferu.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-neferu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-furinzu.name",
+    "ja": "飴細工・フリンズ",
+    "context": "glossary genshin term amezaiku-furinzu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-furinzu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-furinzu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-furinzu.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-furinzu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-furosutofin-iruka.name",
+    "ja": "飴細工・フロストフィンイルカ",
+    "context": "glossary genshin term amezaiku-furosutofin-iruka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-furosutofin-iruka.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-furosutofin-iruka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-furosutofin-iruka.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-furosutofin-iruka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-mosamosaanaguma.name",
+    "ja": "飴細工・モサモサアナグマ",
+    "context": "glossary genshin term amezaiku-mosamosaanaguma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-mosamosaanaguma.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-mosamosaanaguma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-mosamosaanaguma.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-mosamosaanaguma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-yafoda.name",
+    "ja": "飴細工・ヤフォダ",
+    "context": "glossary genshin term amezaiku-yafoda: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-yafoda.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-yafoda: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-yafoda.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-yafoda: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-rauma.name",
+    "ja": "飴細工・ラウマ",
+    "context": "glossary genshin term amezaiku-rauma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-rauma.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-rauma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-rauma.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-rauma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-rinnea.name",
+    "ja": "飴細工・リンネア",
+    "context": "glossary genshin term amezaiku-rinnea: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block1: SourceText[] = [
+  {
+    "id": "term.genshin.amezaiku-rinnea.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term amezaiku-rinnea: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amezaiku-rinnea.body",
+    "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amezaiku-rinnea: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -932,10 +1502,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.geo-specter.summary",
     "ja": "岩元素のフライム。",
@@ -1278,7 +1845,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.eremite-stone-enchanter.body",
     "ja": "スメールの砂漠地帯を拠点とする傭兵集団「エルマイト旅団」の一員。岩元素の術を使い、霊獣を呼び出すことがある上位の傭兵。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1714,6 +2284,33 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.oowan-no-ocha.name",
+    "ja": "大椀のお茶",
+    "context": "glossary genshin term oowan-no-ocha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.oowan-no-ocha.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term oowan-no-ocha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.oowan-no-ocha.body",
+    "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term oowan-no-ocha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.onikabuto.name",
     "ja": "オニカブトムシ",
     "context": "glossary genshin term onikabuto: Japanese official term name",
@@ -1876,10 +2473,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.ocean-hued-clam.body",
     "ja": "2セット効果で与える治癒効果+15%。4セット効果では、回復量を記録する「海染の泡」が生成され、3秒後に破裂して記録量の90%分のダメージを周囲の敵に与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2187,7 +2781,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.kagotsurube-isshin.name",
     "ja": "籠釣瓶一心",
@@ -2804,10 +3401,7 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[fishing]]"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.genshin.iwa-hitomi-kyouseiseki.name",
     "ja": "岩神の瞳の共鳴石",
@@ -3128,7 +3722,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.character-card.summary",
     "ja": "七聖召喚の対戦で使用するカード。",
@@ -3148,6 +3745,33 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[genius-invokation-tcg]]"
     ]
+  },
+  {
+    "id": "term.genshin.candle-cap.name",
+    "ja": "キャンドルキノコ",
+    "context": "glossary genshin term candle-cap: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.candle-cap.summary",
+    "ja": "採集でき、食べるとHPを回復する食材。",
+    "context": "glossary genshin term candle-cap: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.candle-cap.body",
+    "ja": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term candle-cap: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.royal-greatsword.name",
@@ -3725,6 +4349,33 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.gugupuramu-no-juusu.name",
+    "ja": "ググプラムのジュース",
+    "context": "glossary genshin term gugupuramu-no-juusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gugupuramu-no-juusu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term gugupuramu-no-juusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gugupuramu-no-juusu.body",
+    "ja": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gugupuramu-no-juusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.spread.name",
     "ja": "草激化",
     "context": "glossary genshin term spread: Japanese official term name",
@@ -3732,10 +4383,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.spread.summary",
     "ja": "激化状態に草元素が作用して起こる元素反応。",
@@ -3951,6 +4599,33 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kuwasu.name",
+    "ja": "クワス",
+    "context": "glossary genshin term kuwasu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kuwasu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term kuwasu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kuwasu.body",
+    "ja": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kuwasu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.waster-greatsword.name",
     "ja": "訓練用大剣",
     "context": "glossary genshin term waster-greatsword: Japanese official term name",
@@ -3967,7 +4642,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.waster-greatsword.body",
     "ja": "最大レベル（Lv.70）の基礎攻撃力は185。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4694,10 +5372,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.rainbow-serpents-rain-bow.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4933,7 +5608,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.genshin.black-tassel.name",
     "ja": "黒纓槍",
@@ -5644,10 +6322,7 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[natlan]]"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.sand-grease-pupa.name",
     "ja": "砂脂蛹",
@@ -5882,7 +6557,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.summit-shaper.summary",
     "ja": "攻撃力が上がる★5の片手剣。",
@@ -6405,6 +7083,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.junketsu-no-mizu.name",
+    "ja": "「純潔の水」",
+    "context": "glossary genshin term junketsu-no-mizu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.junketsu-no-mizu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term junketsu-no-mizu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.junketsu-no-mizu.body",
+    "ja": "チーム全員の攻撃力と会心率を上げるが、受けるダメージも増える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term junketsu-no-mizu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.flowing-purity.name",
     "ja": "純水流華",
     "context": "glossary genshin term flowing-purity: Japanese official term name",
@@ -6582,10 +7287,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.serenitea-pot.summary",
     "ja": "洞天に調度品を配置して楽しむシステム。",
@@ -6789,7 +7491,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.deepwood-memories.body",
     "ja": "[[artifact]]のセットの一つ。2セット効果は草元素ダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -6997,6 +7702,60 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.suteeki.name",
+    "ja": "ステーキ",
+    "context": "glossary genshin term suteeki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suteeki.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term suteeki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suteeki.body",
+    "ja": "獣肉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suteeki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sutorongu-tonikku.name",
+    "ja": "「ストロングトニック」",
+    "context": "glossary genshin term sutorongu-tonikku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sutorongu-tonikku.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term sutorongu-tonikku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sutorongu-tonikku.body",
+    "ja": "チーム全員の物理ダメージと会心率を上げるが、受けるダメージも増える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sutorongu-tonikku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sturdy-bone.name",
     "ja": "ストロング・ボーン",
     "context": "glossary genshin term sturdy-bone: Japanese official term name",
@@ -7024,6 +7783,60 @@ const block7: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.supaakuringu-berii-juusu.name",
+    "ja": "スパークリングベリージュース",
+    "context": "glossary genshin term supaakuringu-berii-juusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supaakuringu-berii-juusu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term supaakuringu-berii-juusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supaakuringu-berii-juusu.body",
+    "ja": "選択したキャラクターを復活させ、HPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term supaakuringu-berii-juusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supaisu-hanii.name",
+    "ja": "スパイスハニー",
+    "context": "glossary genshin term supaisu-hanii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supaisu-hanii.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term supaisu-hanii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supaisu-hanii.body",
+    "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term supaisu-hanii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.sumeru.name",
@@ -7394,6 +8207,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.seisui.name",
+    "ja": "聖水",
+    "context": "glossary genshin term seisui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seisui.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term seisui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seisui.body",
+    "ja": "使用するとHPが少しずつ回復する飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seisui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.clearwater-jade.name",
     "ja": "清水玉",
     "context": "glossary genshin term clearwater-jade: Japanese official term name",
@@ -7524,10 +8364,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.exaiphanes-blade.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで[[crit-rate]]を33.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7594,7 +8431,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.genshin.world-level.name",
     "ja": "世界ランク",
@@ -8479,10 +9319,7 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[genius-invokation-tcg]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.ash-graven-drinking-horn.name",
     "ja": "蒼紋の角杯",
@@ -8547,7 +9384,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.calamity-queller.summary",
     "ja": "攻撃力が上がる★5の長柄武器。",
@@ -8843,6 +9683,33 @@ const block9: SourceText[] = [
     "id": "term.genshin.prototype-crescent.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで攻撃力を41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term prototype-crescent: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dango-gyuunyuu.name",
+    "ja": "団子牛乳",
+    "context": "glossary genshin term dango-gyuunyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dango-gyuunyuu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term dango-gyuunyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dango-gyuunyuu.body",
+    "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dango-gyuunyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -9427,10 +10294,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.angelos-heptades.summary",
     "ja": "攻撃力が上がる★5の法器。",
@@ -9466,7 +10330,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.serpent-spine.body",
     "ja": "Lv.90時の基礎攻撃力は510。同レベルで[[crit-rate]]を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9823,6 +10690,33 @@ const block10: SourceText[] = [
       "[[liyue]]",
       "[[mondstadt]]"
     ]
+  },
+  {
+    "id": "term.genshin.teiwatto-fuu-medamayaki.name",
+    "ja": "テイワット風目玉焼き",
+    "context": "glossary genshin term teiwatto-fuu-medamayaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.teiwatto-fuu-medamayaki.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term teiwatto-fuu-medamayaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.teiwatto-fuu-medamayaki.body",
+    "ja": "鳥の卵を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term teiwatto-fuu-medamayaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.ferrous-shadow.name",
@@ -10383,10 +11277,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.realm-layout.body",
     "ja": "[[serenitea-pot]]には複数の洞天形態があり、対応する道具を使って開放できるものもある。",
@@ -10397,7 +11288,10 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[serenitea-pot]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.realm-depot.name",
     "ja": "洞天百貨",
@@ -10532,6 +11426,33 @@ const block11: SourceText[] = [
     "id": "term.genshin.ibis-piercer.body",
     "ja": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term ibis-piercer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tokusei-kinoko-piza.name",
+    "ja": "特製キノコピザ",
+    "context": "glossary genshin term tokusei-kinoko-piza: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tokusei-kinoko-piza.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term tokusei-kinoko-piza: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tokusei-kinoko-piza.body",
+    "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tokusei-kinoko-piza: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -10860,6 +11781,33 @@ const block11: SourceText[] = [
     "id": "term.genshin.pyro-whopperflower.body",
     "ja": "花に擬態する魔物トリックフラワーの一種。地面に潜って身を隠し、近づく者を襲う。炎の弾を連続で吐いて攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term pyro-whopperflower: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.toriniku-yasei-kinoko-kushiyaki.name",
+    "ja": "鳥肉と野生キノコの串焼き",
+    "context": "glossary genshin term toriniku-yasei-kinoko-kushiyaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.toriniku-yasei-kinoko-kushiyaki.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term toriniku-yasei-kinoko-kushiyaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.toriniku-yasei-kinoko-kushiyaki.body",
+    "ja": "キノコと鳥肉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term toriniku-yasei-kinoko-kushiyaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -11267,7 +12215,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.whiteblind.summary",
     "ja": "防御力が上がる★4の両手剣。",
@@ -11317,10 +12268,7 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[crit-rate]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.hakushin-ring.name",
     "ja": "白辰の輪",
@@ -11658,6 +12606,33 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.bubble-orange.name",
+    "ja": "バブルオレンジ",
+    "context": "glossary genshin term bubble-orange: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bubble-orange.summary",
+    "ja": "採集でき、食べるとHPを回復する食材。",
+    "context": "glossary genshin term bubble-orange: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bubble-orange.body",
+    "ja": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bubble-orange: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.hamayumi.name",
     "ja": "破魔の弓",
     "context": "glossary genshin term hamayumi: Japanese official term name",
@@ -11833,6 +12808,33 @@ const block12: SourceText[] = [
       "[[element]]",
       "[[inazuma]]"
     ]
+  },
+  {
+    "id": "term.genshin.hikarabita-hoshitake.name",
+    "ja": "ひからびた星茸",
+    "context": "glossary genshin term hikarabita-hoshitake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hikarabita-hoshitake.summary",
+    "ja": "採集でき、食べるとHPを回復する食材。",
+    "context": "glossary genshin term hikarabita-hoshitake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hikarabita-hoshitake.body",
+    "ja": "選択したキャラクターのHPを1回復する。スメールの星茸に炎元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hikarabita-hoshitake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.domain.name",
@@ -12035,6 +13037,33 @@ const block12: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.piramida-no-yonakiuguisu.name",
+    "ja": "「ピラミダの夜鳴鶯」",
+    "context": "glossary genshin term piramida-no-yonakiuguisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piramida-no-yonakiuguisu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term piramida-no-yonakiuguisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piramida-no-yonakiuguisu.body",
+    "ja": "選択したキャラクターのHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term piramida-no-yonakiuguisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.hilichurl.name",
     "ja": "ヒルチャール",
     "context": "glossary genshin term hilichurl: Japanese official term name",
@@ -12132,7 +13161,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.geo-samachurl.body",
     "ja": "杖を持ち、元素力を扱う老齢のヒルチャール。後方からの支援や妨害を得意とする。岩柱を立てて周囲の敵を上に乗せ、地面の突き上げによる岩元素攻撃を行う。主に璃月に出現する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12258,10 +13290,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.hydro-samachurl.summary",
     "ja": "水元素を扱い、仲間を回復するヒルチャールシャーマン。",
@@ -13018,6 +14047,36 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.fonta.name",
+    "ja": "フォンタ",
+    "context": "glossary genshin term fonta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fonta.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term fonta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fonta.body",
+    "ja": "フォンテーヌで販売される飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fonta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block15: SourceText[] = [
+  {
     "id": "term.genshin.fontaine.name",
     "ja": "フォンテーヌ",
     "context": "glossary genshin term fontaine: Japanese official term name",
@@ -13173,10 +14232,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.martial-artist.body",
     "ja": "2セット効果で通常攻撃と重撃のダメージ+15%。4セット効果では、元素スキル発動後、通常攻撃と重撃のダメージがさらに+25%。継続時間8秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13295,6 +14351,33 @@ const block14: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.furosuto-buryuu.name",
+    "ja": "フロストブリュー",
+    "context": "glossary genshin term furosuto-buryuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furosuto-buryuu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term furosuto-buryuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furosuto-buryuu.body",
+    "ja": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term furosuto-buryuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.prospectors-drill.name",
     "ja": "プロスペクタードリル",
     "context": "glossary genshin term prospectors-drill: Japanese official term name",
@@ -13345,6 +14428,60 @@ const block14: SourceText[] = [
     "id": "term.genshin.jadefalls-splendor.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルでHPを49.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term jadefalls-splendor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.berii-no-komichi.name",
+    "ja": "ベリーの小径",
+    "context": "glossary genshin term berii-no-komichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.berii-no-komichi.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term berii-no-komichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.berii-no-komichi.body",
+    "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term berii-no-komichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.henkyou-no-chi.name",
+    "ja": "辺境の地",
+    "context": "glossary genshin term henkyou-no-chi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.henkyou-no-chi.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term henkyou-no-chi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.henkyou-no-chi.body",
+    "ja": "スタミナを80回復する飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term henkyou-no-chi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13842,6 +14979,36 @@ const block14: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.hoshitake.name",
+    "ja": "星茸",
+    "context": "glossary genshin term hoshitake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block16: SourceText[] = [
+  {
+    "id": "term.genshin.hoshitake.summary",
+    "ja": "採集でき、食べるとHPを回復する食材。",
+    "context": "glossary genshin term hoshitake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hoshitake.body",
+    "ja": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hoshitake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.astral-vultures-crimson-plumage.name",
     "ja": "星鷲の紅き羽",
     "context": "glossary genshin term astral-vultures-crimson-plumage: Japanese official term name",
@@ -14091,10 +15258,7 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.god.name",
     "ja": "魔神",
@@ -14269,6 +15433,33 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.minagiru-hoshitake.name",
+    "ja": "みなぎる星茸",
+    "context": "glossary genshin term minagiru-hoshitake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minagiru-hoshitake.summary",
+    "ja": "採集でき、食べるとHPを回復する食材。",
+    "context": "glossary genshin term minagiru-hoshitake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minagiru-hoshitake.body",
+    "ja": "選択したキャラクターのHPを800回復する。スメールの星茸に雷元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term minagiru-hoshitake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fruitful-hook.name",
     "ja": "実りの鉤鉈",
     "context": "glossary genshin term fruitful-hook: Japanese official term name",
@@ -14296,6 +15487,33 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.mintoberii-juusu.name",
+    "ja": "ミントベリージュース",
+    "context": "glossary genshin term mintoberii-juusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintoberii-juusu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term mintoberii-juusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mintoberii-juusu.body",
+    "ja": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mintoberii-juusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.moonpiercer.name",
@@ -14493,6 +15711,33 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.moramiito.name",
+    "ja": "モラミート",
+    "context": "glossary genshin term moramiito: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moramiito.summary",
+    "ja": "食材を使って作る料理。",
+    "context": "glossary genshin term moramiito: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moramiito.body",
+    "ja": "獣肉と小麦粉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term moramiito: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.mondstadt.name",
     "ja": "モンド",
     "context": "glossary genshin term mondstadt: Japanese official term name",
@@ -14682,7 +15927,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.noctilucous-jade.body",
     "ja": "[[liyue]]で採れる育成素材。明蘊町などで鉱石を割って集める。北斗や煙緋の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14751,6 +15999,33 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
+  },
+  {
+    "id": "term.genshin.yuugure-no-mi.name",
+    "ja": "夕暮れの実",
+    "context": "glossary genshin term yuugure-no-mi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugure-no-mi.summary",
+    "ja": "採集でき、食べるとHPを回復する食材。",
+    "context": "glossary genshin term yuugure-no-mi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugure-no-mi.body",
+    "ja": "選択したキャラクターのHPを300回復する。料理や食材加工にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yuugure-no-mi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.brave-heart.name",
@@ -15040,10 +16315,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.fading-twilight.summary",
     "ja": "元素チャージ効率が上がる★4の弓。",
@@ -15289,6 +16561,33 @@ const block16: SourceText[] = [
     "id": "term.genshin.compound-bow.body",
     "ja": "Lv.90時の基礎攻撃力は454。同レベルで物理ダメージを69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term compound-bow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ringo.name",
+    "ja": "リンゴ",
+    "context": "glossary genshin term ringo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ringo.summary",
+    "ja": "採集でき、食べるとHPを回復する食材。",
+    "context": "glossary genshin term ringo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ringo.body",
+    "ja": "選択したキャラクターのHPを300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ringo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -15582,7 +16881,10 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[ornamental-fish]]"
     ]
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.genshin.cool-steel.name",
     "ja": "冷刃",
@@ -15866,6 +17168,33 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.rokku-dango-gyuunyuu.name",
+    "ja": "ロック団子牛乳",
+    "context": "glossary genshin term rokku-dango-gyuunyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rokku-dango-gyuunyuu.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term rokku-dango-gyuunyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rokku-dango-gyuunyuu.body",
+    "ja": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rokku-dango-gyuunyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.romaritime-flower.name",
     "ja": "ロマリタイムフラワー",
     "context": "glossary genshin term romaritime-flower: Japanese official term name",
@@ -15923,6 +17252,33 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.wani-no-hoshiniku.name",
+    "ja": "ワニの干し肉",
+    "context": "glossary genshin term wani-no-hoshiniku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wani-no-hoshiniku.summary",
+    "ja": "使用できる食べ物・飲み物。",
+    "context": "glossary genshin term wani-no-hoshiniku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wani-no-hoshiniku.body",
+    "ja": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wani-no-hoshiniku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.primordial-jade-winged-spear.name",
     "ja": "和璞鳶",
     "context": "glossary genshin term primordial-jade-winged-spear: Japanese official term name",
@@ -15953,4 +17309,4 @@ const block16: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18];

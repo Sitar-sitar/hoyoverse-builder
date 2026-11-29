@@ -2,6 +2,35 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
   {
+    "id": "term.zzz.aabitaaninshoubajji.name",
+    "ja": "アービター認証バッジ",
+    "context": "glossary zzz term aabitaaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aabitaaninshoubajji.summary",
+    "ja": "命破のエージェント用昇格素材。",
+    "context": "glossary zzz term aabitaaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aabitaaninshoubajji.body",
+    "ja": "命破タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term aabitaaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.armored-hati.name",
     "ja": "アーマーハティ",
     "context": "glossary zzz term armored-hati: Japanese official term name",
@@ -59,6 +88,35 @@ const block0: SourceText[] = [
     "protectedTokens": [
       "[[enemies|",
       "[[ethereal]]"
+    ]
+  },
+  {
+    "id": "term.zzz.aamaraaninshoubajji.name",
+    "ja": "アーマラー認証バッジ",
+    "context": "glossary zzz term aamaraaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aamaraaninshoubajji.summary",
+    "ja": "鋭御のエージェント用昇格素材。",
+    "context": "glossary zzz term aamaraaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aamaraaninshoubajji.body",
+    "ja": "鋭御タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term aamaraaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
     ]
   },
   {
@@ -747,6 +805,35 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.ijoukitto.name",
+    "ja": "異常キット",
+    "context": "glossary zzz term ijoukitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ijoukitto.summary",
+    "ja": "異常の音動機用改造素材。",
+    "context": "glossary zzz term ijoukitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ijoukitto.body",
+    "ja": "異常タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ijoukitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
+    ]
+  },
+  {
     "id": "term.zzz.anomaly-mastery.name",
     "ja": "異常掌握",
     "context": "glossary zzz term anomaly-mastery: Japanese official term name",
@@ -897,7 +984,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.zzz.ukaavarusu.summary",
     "ja": "物理・風が弱点のボス。",
@@ -986,10 +1076,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.zzz.ukatarasukumikisaa.summary",
     "ja": "氷・物理が弱点の精鋭エネミー。",
@@ -1303,6 +1390,35 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[agent]]",
       "[[specialty|"
+    ]
+  },
+  {
+    "id": "term.zzz.eigyokitto.name",
+    "ja": "鋭御キット",
+    "context": "glossary zzz term eigyokitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eigyokitto.summary",
+    "ja": "鋭御の音動機用改造素材。",
+    "context": "glossary zzz term eigyokitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eigyokitto.body",
+    "ja": "鋭御タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eigyokitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
     ]
   },
   {
@@ -1843,7 +1959,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.zzz.engokuwoyukumono.body",
     "ja": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は氷・風。耐性は物理。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1961,10 +2080,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.zzz.oda-bogyakusha.body",
     "ja": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は氷・物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2463,6 +2579,35 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gaadonaaninshoubajji.name",
+    "ja": "ガードナー認証バッジ",
+    "context": "glossary zzz term gaadonaaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaadonaaninshoubajji.summary",
+    "ja": "防護のエージェント用昇格素材。",
+    "context": "glossary zzz term gaadonaaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaadonaaninshoubajji.body",
+    "ja": "防護タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gaadonaaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.outer-ring.name",
     "ja": "外環",
     "context": "glossary zzz term outer-ring: Japanese official term name",
@@ -2782,7 +2927,10 @@ const block2: SourceText[] = [
       "[[drive-disc]]",
       "[[routine-cleanup]]"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.zzz.baddieboo.name",
     "ja": "カチコミボンプ",
@@ -2931,10 +3079,7 @@ const block2: SourceText[] = [
       "[[attribute-anomaly]]",
       "[[bangboo]]"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.zzz.sons-of-calydon.name",
     "ja": "カリュドーンの子",
@@ -3110,6 +3255,64 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kisoeeteruchippu.name",
+    "ja": "基礎エーテルチップ",
+    "context": "glossary zzz term kisoeeteruchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisoeeteruchippu.summary",
+    "ja": "エーテル属性のスキル育成素材。",
+    "context": "glossary zzz term kisoeeteruchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisoeeteruchippu.body",
+    "ja": "エーテル属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kisoeeteruchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kisokandenchippu.name",
+    "ja": "基礎感電チップ",
+    "context": "glossary zzz term kisokandenchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisokandenchippu.summary",
+    "ja": "電気属性のスキル育成素材。",
+    "context": "glossary zzz term kisokandenchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisokandenchippu.body",
+    "ja": "電気属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kisokandenchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.main-stat.name",
     "ja": "基礎ステータス",
     "context": "glossary zzz term main-stat: Japanese official term name",
@@ -3136,6 +3339,122 @@ const block3: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[drive-disc]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kisochakkachippu.name",
+    "ja": "基礎着火チップ",
+    "context": "glossary zzz term kisochakkachippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisochakkachippu.summary",
+    "ja": "炎属性のスキル育成素材。",
+    "context": "glossary zzz term kisochakkachippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisochakkachippu.body",
+    "ja": "炎属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kisochakkachippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kisohyouketsuchippu.name",
+    "ja": "基礎氷結チップ",
+    "context": "glossary zzz term kisohyouketsuchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisohyouketsuchippu.summary",
+    "ja": "氷属性のスキル育成素材。",
+    "context": "glossary zzz term kisohyouketsuchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisohyouketsuchippu.body",
+    "ja": "氷属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kisohyouketsuchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kisofuushokuchippu.name",
+    "ja": "基礎風食チップ",
+    "context": "glossary zzz term kisofuushokuchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisofuushokuchippu.summary",
+    "ja": "風属性のスキル育成素材。",
+    "context": "glossary zzz term kisofuushokuchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisofuushokuchippu.body",
+    "ja": "風属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kisofuushokuchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kisobutsurichippu.name",
+    "ja": "基礎物理チップ",
+    "context": "glossary zzz term kisobutsurichippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisobutsurichippu.summary",
+    "ja": "物理属性のスキル育成素材。",
+    "context": "glossary zzz term kisobutsurichippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kisobutsurichippu.body",
+    "ja": "物理属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kisobutsurichippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
     ]
   },
   {
@@ -3319,6 +3638,64 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kyoukagatakyoukoukitto.name",
+    "ja": "強化型強攻キット",
+    "context": "glossary zzz term kyoukagatakyoukoukitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoukagatakyoukoukitto.summary",
+    "ja": "強攻の音動機用改造素材。",
+    "context": "glossary zzz term kyoukagatakyoukoukitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoukagatakyoukoukitto.body",
+    "ja": "強攻タイプの[[w-engine]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoukagatakyoukoukitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kyoukagatagekihakitto.name",
+    "ja": "強化型撃破キット",
+    "context": "glossary zzz term kyoukagatagekihakitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoukagatagekihakitto.summary",
+    "ja": "撃破の音動機用改造素材。",
+    "context": "glossary zzz term kyoukagatagekihakitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoukagatagekihakitto.body",
+    "ja": "撃破タイプの[[w-engine]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoukagatagekihakitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
+    ]
+  },
+  {
     "id": "term.zzz.ex-special-attack.name",
     "ja": "強化特殊スキル",
     "context": "glossary zzz term ex-special-attack: Japanese official term name",
@@ -3405,6 +3782,35 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[agent]]",
       "[[specialty|"
+    ]
+  },
+  {
+    "id": "term.zzz.kyoukoukitto.name",
+    "ja": "強攻キット",
+    "context": "glossary zzz term kyoukoukitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoukoukitto.summary",
+    "ja": "強攻の音動機用改造素材。",
+    "context": "glossary zzz term kyoukoukitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoukoukitto.body",
+    "ja": "強攻タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoukoukitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
     ]
   },
   {
@@ -3501,7 +3907,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.zzz.partner-archive.summary",
     "ja": "エージェントとの交流に関わる画面。",
@@ -3904,10 +4313,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.zzz.magnetiboo.summary",
     "ja": "戦闘に同行するA級ボンプ。",
@@ -4258,6 +4664,35 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gekihakitto.name",
+    "ja": "撃破キット",
+    "context": "glossary zzz term gekihakitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gekihakitto.summary",
+    "ja": "撃破の音動機用改造素材。",
+    "context": "glossary zzz term gekihakitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gekihakitto.body",
+    "ja": "撃破タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gekihakitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
+    ]
+  },
+  {
     "id": "term.zzz.vortex-hatchet.name",
     "ja": "「激流」-斧型",
     "context": "glossary zzz term vortex-hatchet: Japanese official term name",
@@ -4455,7 +4890,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.zzz.lunar-pleniluna.body",
     "ja": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が475で、攻撃力が20%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4705,6 +5143,209 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.koukyuuijouninshoubajji.name",
+    "ja": "高級異常認証バッジ",
+    "context": "glossary zzz term koukyuuijouninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuuijouninshoubajji.summary",
+    "ja": "異常のエージェント用昇格素材。",
+    "context": "glossary zzz term koukyuuijouninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuuijouninshoubajji.body",
+    "ja": "異常タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukyuuijouninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.koukyuueigyoninshoubajji.name",
+    "ja": "高級鋭御認証バッジ",
+    "context": "glossary zzz term koukyuueigyoninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuueigyoninshoubajji.summary",
+    "ja": "鋭御のエージェント用昇格素材。",
+    "context": "glossary zzz term koukyuueigyoninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuueigyoninshoubajji.body",
+    "ja": "鋭御タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukyuueigyoninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.koukyuukyoukouninshoubajji.name",
+    "ja": "高級強攻認証バッジ",
+    "context": "glossary zzz term koukyuukyoukouninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuukyoukouninshoubajji.summary",
+    "ja": "強攻のエージェント用昇格素材。",
+    "context": "glossary zzz term koukyuukyoukouninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuukyoukouninshoubajji.body",
+    "ja": "強攻タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukyuukyoukouninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.koukyuugekihaninshoubajji.name",
+    "ja": "高級撃破認証バッジ",
+    "context": "glossary zzz term koukyuugekihaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuugekihaninshoubajji.summary",
+    "ja": "撃破のエージェント用昇格素材。",
+    "context": "glossary zzz term koukyuugekihaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuugekihaninshoubajji.body",
+    "ja": "撃破タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukyuugekihaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.koukyuushienninshoubajji.name",
+    "ja": "高級支援認証バッジ",
+    "context": "glossary zzz term koukyuushienninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuushienninshoubajji.summary",
+    "ja": "支援のエージェント用昇格素材。",
+    "context": "glossary zzz term koukyuushienninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuushienninshoubajji.body",
+    "ja": "支援タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukyuushienninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.koukyuubougoninshoubajji.name",
+    "ja": "高級防護認証バッジ",
+    "context": "glossary zzz term koukyuubougoninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuubougoninshoubajji.summary",
+    "ja": "防護のエージェント用昇格素材。",
+    "context": "glossary zzz term koukyuubougoninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuubougoninshoubajji.body",
+    "ja": "防護タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukyuubougoninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.koukyuumeihaninshoubajji.name",
+    "ja": "高級命破認証バッジ",
+    "context": "glossary zzz term koukyuumeihaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuumeihaninshoubajji.summary",
+    "ja": "命破のエージェント用昇格素材。",
+    "context": "glossary zzz term koukyuumeihaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukyuumeihaninshoubajji.body",
+    "ja": "命破タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukyuumeihaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.kouji.name",
     "ja": "輝磁",
     "context": "glossary zzz term kouji: Japanese official term name",
@@ -4898,10 +5539,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.zzz.koureiseki.body",
     "ja": "衛非地区は輝嶺石の主要な産地で、輝磁製品の加工も行われている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -5147,6 +5785,35 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.komandaaninshoubajji.name",
+    "ja": "コマンダー認証バッジ",
+    "context": "glossary zzz term komandaaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.komandaaninshoubajji.summary",
+    "ja": "支援のエージェント用昇格素材。",
+    "context": "glossary zzz term komandaaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.komandaaninshoubajji.body",
+    "ja": "支援タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term komandaaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.konkisutadooru.name",
     "ja": "「コンキスタドール」",
     "context": "glossary zzz term konkisutadooru: Japanese official term name",
@@ -5204,7 +5871,10 @@ const block5: SourceText[] = [
       "[[rupture]]",
       "[[w-engine]]"
     ]
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.zzz.disorder.name",
     "ja": "混沌",
@@ -5885,10 +6555,7 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.zzz.support.name",
     "ja": "支援",
@@ -5917,6 +6584,35 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[agent]]",
       "[[specialty|"
+    ]
+  },
+  {
+    "id": "term.zzz.shienkitto.name",
+    "ja": "支援キット",
+    "context": "glossary zzz term shienkitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shienkitto.summary",
+    "ja": "支援の音動機用改造素材。",
+    "context": "glossary zzz term shienkitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shienkitto.body",
+    "ja": "支援タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shienkitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
     ]
   },
   {
@@ -6167,7 +6863,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.zzz.cunning-hares.summary",
     "ja": "ニコが率いる何でも屋。",
@@ -6657,6 +7356,209 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.joukyuueeteruchippu.name",
+    "ja": "上級エーテルチップ",
+    "context": "glossary zzz term joukyuueeteruchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuueeteruchippu.summary",
+    "ja": "エーテル属性のスキル育成素材。",
+    "context": "glossary zzz term joukyuueeteruchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuueeteruchippu.body",
+    "ja": "エーテル属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joukyuueeteruchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.joukyuukandenchippu.name",
+    "ja": "上級感電チップ",
+    "context": "glossary zzz term joukyuukandenchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuukandenchippu.summary",
+    "ja": "電気属性のスキル育成素材。",
+    "context": "glossary zzz term joukyuukandenchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuukandenchippu.body",
+    "ja": "電気属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joukyuukandenchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.joukyuuchakkachippu.name",
+    "ja": "上級着火チップ",
+    "context": "glossary zzz term joukyuuchakkachippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuuchakkachippu.summary",
+    "ja": "炎属性のスキル育成素材。",
+    "context": "glossary zzz term joukyuuchakkachippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuuchakkachippu.body",
+    "ja": "炎属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joukyuuchakkachippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.joukyuuhyouketsuchippu.name",
+    "ja": "上級氷結チップ",
+    "context": "glossary zzz term joukyuuhyouketsuchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuuhyouketsuchippu.summary",
+    "ja": "氷属性のスキル育成素材。",
+    "context": "glossary zzz term joukyuuhyouketsuchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuuhyouketsuchippu.body",
+    "ja": "氷属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joukyuuhyouketsuchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.joukyuufuushokuchippu.name",
+    "ja": "上級風食チップ",
+    "context": "glossary zzz term joukyuufuushokuchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuufuushokuchippu.summary",
+    "ja": "風属性のスキル育成素材。",
+    "context": "glossary zzz term joukyuufuushokuchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuufuushokuchippu.body",
+    "ja": "風属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joukyuufuushokuchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.joukyuubutsurichippu.name",
+    "ja": "上級物理チップ",
+    "context": "glossary zzz term joukyuubutsurichippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuubutsurichippu.summary",
+    "ja": "物理属性のスキル育成素材。",
+    "context": "glossary zzz term joukyuubutsurichippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuubutsurichippu.body",
+    "ja": "物理属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joukyuubutsurichippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.joukyuuryuumeichippu.name",
+    "ja": "上級流明チップ",
+    "context": "glossary zzz term joukyuuryuumeichippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuuryuumeichippu.summary",
+    "ja": "流明属性のスキル育成素材。",
+    "context": "glossary zzz term joukyuuryuumeichippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joukyuuryuumeichippu.body",
+    "ja": "流明属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joukyuuryuumeichippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.impact.name",
     "ja": "衝撃力",
     "context": "glossary zzz term impact: Japanese official term name",
@@ -6836,6 +7738,212 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.shokyuuijouninshoubajji.name",
+    "ja": "初級異常認証バッジ",
+    "context": "glossary zzz term shokyuuijouninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuuijouninshoubajji.summary",
+    "ja": "異常のエージェント用昇格素材。",
+    "context": "glossary zzz term shokyuuijouninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuuijouninshoubajji.body",
+    "ja": "異常タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shokyuuijouninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shokyuueigyoninshoubajji.name",
+    "ja": "初級鋭御認証バッジ",
+    "context": "glossary zzz term shokyuueigyoninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuueigyoninshoubajji.summary",
+    "ja": "鋭御のエージェント用昇格素材。",
+    "context": "glossary zzz term shokyuueigyoninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuueigyoninshoubajji.body",
+    "ja": "鋭御タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shokyuueigyoninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shokyuukyoukouninshoubajji.name",
+    "ja": "初級強攻認証バッジ",
+    "context": "glossary zzz term shokyuukyoukouninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuukyoukouninshoubajji.summary",
+    "ja": "強攻のエージェント用昇格素材。",
+    "context": "glossary zzz term shokyuukyoukouninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuukyoukouninshoubajji.body",
+    "ja": "強攻タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shokyuukyoukouninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shokyuugekihaninshoubajji.name",
+    "ja": "初級撃破認証バッジ",
+    "context": "glossary zzz term shokyuugekihaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuugekihaninshoubajji.summary",
+    "ja": "撃破のエージェント用昇格素材。",
+    "context": "glossary zzz term shokyuugekihaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block8: SourceText[] = [
+  {
+    "id": "term.zzz.shokyuugekihaninshoubajji.body",
+    "ja": "撃破タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shokyuugekihaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shokyuushienninshoubajji.name",
+    "ja": "初級支援認証バッジ",
+    "context": "glossary zzz term shokyuushienninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuushienninshoubajji.summary",
+    "ja": "支援のエージェント用昇格素材。",
+    "context": "glossary zzz term shokyuushienninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuushienninshoubajji.body",
+    "ja": "支援タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shokyuushienninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shokyuubougoninshoubajji.name",
+    "ja": "初級防護認証バッジ",
+    "context": "glossary zzz term shokyuubougoninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuubougoninshoubajji.summary",
+    "ja": "防護のエージェント用昇格素材。",
+    "context": "glossary zzz term shokyuubougoninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuubougoninshoubajji.body",
+    "ja": "防護タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shokyuubougoninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shokyuumeihaninshoubajji.name",
+    "ja": "初級命破認証バッジ",
+    "context": "glossary zzz term shokyuumeihaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuumeihaninshoubajji.summary",
+    "ja": "命破のエージェント用昇格素材。",
+    "context": "glossary zzz term shokyuumeihaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shokyuumeihaninshoubajji.body",
+    "ja": "命破タイプの[[agent]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shokyuumeihaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.shoseinodeddoendobucchaa.name",
     "ja": "初生のデッドエンドブッチャー",
     "context": "glossary zzz term shoseinodeddoendobucchaa: Japanese official term name",
@@ -6872,10 +7980,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.zzz.shoseinodeyurahan.summary",
     "ja": "エーテル・氷が弱点の精鋭エネミー。",
@@ -7714,7 +8819,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.zzz.seimei-no-torikago.name",
     "ja": "青溟の鳥籠",
@@ -7847,10 +8955,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.zzz.hollow-zero.body",
     "ja": "[[hollow]]の調査に挑むコンテンツ。調査を通してさまざまな戦闘や出来事に遭遇する。",
@@ -8686,7 +9791,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.zzz.tsuika-kougeki.summary",
     "ja": "条件を満たすと自動で発動する追加の攻撃。",
@@ -8826,10 +9934,7 @@ const block8: SourceText[] = [
       "[[w-engine-channel]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.zzz.deep-sea-visitor.name",
     "ja": "ディープシー・ビジター",
@@ -9677,7 +10782,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.zzz.touryouhan.body",
     "ja": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9818,10 +10926,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.zzz.tokusenshubiryouhei.summary",
     "ja": "電気が弱点の通常エネミー。",
@@ -10100,6 +11205,209 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkaeeteruchippu.name",
+    "ja": "特化エーテルチップ",
+    "context": "glossary zzz term tokkaeeteruchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkaeeteruchippu.summary",
+    "ja": "エーテル属性のスキル育成素材。",
+    "context": "glossary zzz term tokkaeeteruchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkaeeteruchippu.body",
+    "ja": "エーテル属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkaeeteruchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tokkakandenchippu.name",
+    "ja": "特化感電チップ",
+    "context": "glossary zzz term tokkakandenchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkakandenchippu.summary",
+    "ja": "電気属性のスキル育成素材。",
+    "context": "glossary zzz term tokkakandenchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkakandenchippu.body",
+    "ja": "電気属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkakandenchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tokkachakkachippu.name",
+    "ja": "特化着火チップ",
+    "context": "glossary zzz term tokkachakkachippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkachakkachippu.summary",
+    "ja": "炎属性のスキル育成素材。",
+    "context": "glossary zzz term tokkachakkachippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkachakkachippu.body",
+    "ja": "炎属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkachakkachippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tokkahyouketsuchippu.name",
+    "ja": "特化氷結チップ",
+    "context": "glossary zzz term tokkahyouketsuchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkahyouketsuchippu.summary",
+    "ja": "氷属性のスキル育成素材。",
+    "context": "glossary zzz term tokkahyouketsuchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkahyouketsuchippu.body",
+    "ja": "氷属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkahyouketsuchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tokkafuushokuchippu.name",
+    "ja": "特化風食チップ",
+    "context": "glossary zzz term tokkafuushokuchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkafuushokuchippu.summary",
+    "ja": "風属性のスキル育成素材。",
+    "context": "glossary zzz term tokkafuushokuchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkafuushokuchippu.body",
+    "ja": "風属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkafuushokuchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tokkabutsurichippu.name",
+    "ja": "特化物理チップ",
+    "context": "glossary zzz term tokkabutsurichippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkabutsurichippu.summary",
+    "ja": "物理属性のスキル育成素材。",
+    "context": "glossary zzz term tokkabutsurichippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkabutsurichippu.body",
+    "ja": "物理属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkabutsurichippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tokkaryuumeichippu.name",
+    "ja": "特化流明チップ",
+    "context": "glossary zzz term tokkaryuumeichippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkaryuumeichippu.summary",
+    "ja": "流明属性のスキル育成素材。",
+    "context": "glossary zzz term tokkaryuumeichippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkaryuumeichippu.body",
+    "ja": "流明属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkaryuumeichippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
   },
   {
     "id": "term.zzz.totsugekihouhei.name",
@@ -10459,7 +11767,10 @@ const block10: SourceText[] = [
       "[[w-engine-channel]]",
       "[[w-engine]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.zzz.boisterous-echoes.name",
     "ja": "ドンカツエコー",
@@ -10807,10 +12118,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.zzz.phaethon.body",
     "ja": "[[proxy|プロキシ]]として活動する主人公たちの名前。[[sixth-street]]のビデオ屋を拠点に、[[hdd]]などを使って[[hollow]]内の活動を案内する。",
@@ -11442,6 +12750,38 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.bangaadoninshoubajji.name",
+    "ja": "バンガード認証バッジ",
+    "context": "glossary zzz term bangaadoninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block13: SourceText[] = [
+  {
+    "id": "term.zzz.bangaadoninshoubajji.summary",
+    "ja": "強攻のエージェント用昇格素材。",
+    "context": "glossary zzz term bangaadoninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bangaadoninshoubajji.body",
+    "ja": "強攻タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bangaadoninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
+    ]
+  },
+  {
     "id": "term.zzz.hansu.name",
     "ja": "ハンス",
     "context": "glossary zzz term hansu: Japanese official term name",
@@ -11799,10 +13139,7 @@ const block11: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.zzz.faarubauteichikuenekata.name",
     "ja": "ファールバウティ・蓄エネ型",
@@ -12416,7 +13753,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.zzz.furintsu-koubou.body",
     "ja": "世界で唯一の合金「フリンツ合金」の製造技術を持ち、ロスカリファ全体の装備やハードウェア面の支援を担う。拠点は海上に浮かぶ離島ヴィルリウム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12453,6 +13793,35 @@ const block12: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.bureikaaninshoubajji.name",
+    "ja": "ブレイカー認証バッジ",
+    "context": "glossary zzz term bureikaaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bureikaaninshoubajji.summary",
+    "ja": "撃破のエージェント用昇格素材。",
+    "context": "glossary zzz term bureikaaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bureikaaninshoubajji.body",
+    "ja": "撃破タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bureikaaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
     ]
   },
   {
@@ -12781,10 +14150,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.zzz.fundoakki.summary",
     "ja": "炎が弱点の精鋭エネミー。",
@@ -13106,6 +14472,35 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.bougokitto.name",
+    "ja": "防護キット",
+    "context": "glossary zzz term bougokitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bougokitto.summary",
+    "ja": "防護の音動機用改造素材。",
+    "context": "glossary zzz term bougokitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bougokitto.body",
+    "ja": "防護タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bougokitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
+    ]
+  },
+  {
     "id": "term.zzz.boutokusha.name",
     "ja": "「冒涜者」",
     "context": "glossary zzz term boutokusha: Japanese official term name",
@@ -13339,7 +14734,10 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[signal-search]]"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.zzz.hormone-punk.name",
     "ja": "ホルモン・パンク",
@@ -13762,10 +15160,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.zzz.lost-void.body",
     "ja": "異なる武装やレゾブレムを使い、戦闘を進める。",
@@ -14312,7 +15707,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.zzz.miazumikkudopperugengaahaishinsha.summary",
     "ja": "物理・炎が弱点のボス。",
@@ -14751,10 +16149,36 @@ const block14: SourceText[] = [
       "[[agent]]",
       "[[specialty|"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
+  {
+    "id": "term.zzz.meihakitto.name",
+    "ja": "命破キット",
+    "context": "glossary zzz term meihakitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.meihakitto.summary",
+    "ja": "命破の音動機用改造素材。",
+    "context": "glossary zzz term meihakitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.meihakitto.body",
+    "ja": "命破タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term meihakitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine]]"
+    ]
+  },
   {
     "id": "term.zzz.mezameshi-tsubasa-no-seika.name",
     "ja": "目覚めし翼の聖歌",
@@ -15276,7 +16700,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.zzz.youkeikaitanatosu.body",
     "ja": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -15741,10 +17168,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.zzz.shining-aria.summary",
     "ja": "区域防衛で獲得できるドライバディスク。",
@@ -15793,6 +17217,35 @@ const block16: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[attribute|"
+    ]
+  },
+  {
+    "id": "term.zzz.ruuraaninshoubajji.name",
+    "ja": "ルーラー認証バッジ",
+    "context": "glossary zzz term ruuraaninshoubajji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ruuraaninshoubajji.summary",
+    "ja": "異常のエージェント用昇格素材。",
+    "context": "glossary zzz term ruuraaninshoubajji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ruuraaninshoubajji.body",
+    "ja": "異常タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ruuraaninshoubajji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent]]"
     ]
   },
   {
@@ -16177,4 +17630,4 @@ const block16: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17];
