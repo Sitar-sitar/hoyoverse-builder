@@ -22,12 +22,12 @@ describe("fixed history authoring", () => {
     const projected = staticHistoryEvents();
     expect(projected.siteEvents).toHaveLength(23);
     expect(projected.siteEvents.slice(0, 4).map(event => event.date)).toEqual([
-      "2026-11-29T14:12:00+09:00",
+      "2026-11-29T23:53:00+09:00",
       "2026-11-25T10:42:00+09:00",
       "2026-11-24T23:43:00+09:00",
       "2026-11-21T20:00:00+09:00",
     ]);
-    expect(projected.siteEvents[0]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"], changes: ["各ゲームに50件ずつ追加し、収録数はスターレイル755件、原神615件、ゼンレスゾーンゼロ598件になりました。"] });
+    expect(projected.siteEvents[0]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"], changes: ["各ゲームに100件ずつ追加し、収録数はスターレイル805件、原神665件、ゼンレスゾーンゼロ648件になりました。"] });
     expect(projected.siteEvents[4]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"] });
     expect(projected.siteEvents[5]).toMatchObject({ title: "用語集の収録内容を拡充", games: ["hsr", "genshin", "zzz"], changes: ["原神の用語を20件追加し、3ゲームの用語集を利用できます。"] });
     expect(

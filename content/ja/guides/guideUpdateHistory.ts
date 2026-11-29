@@ -2,7 +2,7 @@ import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
   {"id": "guide.glossary.20261129.title", "ja": "3ゲームの用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},
   {"id": "guide.glossary.20261129.summary", "ja": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
-  {"id": "guide.glossary.20261129.change", "ja": "各ゲームに50件ずつ追加し、収録数はスターレイル755件、原神615件、ゼンレスゾーンゼロ598件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["50", "598", "615", "755"]},
+  {"id": "guide.glossary.20261129.change", "ja": "各ゲームに100件ずつ追加し、収録数はスターレイル805件、原神665件、ゼンレスゾーンゼロ648件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["100", "648", "665", "805"]},
   {"id": "guide.glossary.20261129.rationale", "ja": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "context": "用語集の追加更新 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
 
   {"id": "guide.glossary.20261125.title", "ja": "3ゲームの用語集を大幅に拡充", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},

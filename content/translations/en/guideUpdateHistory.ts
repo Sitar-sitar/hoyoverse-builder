@@ -2,7 +2,7 @@ import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
   "guide.glossary.20261129.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261129.summary": {"text": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
-  "guide.glossary.20261129.change": {"text": "各ゲームに50件ずつ追加し、収録数はスターレイル755件、原神615件、ゼンレスゾーンゼロ598件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261129.change": {"text": "各ゲームに100件ずつ追加し、収録数はスターレイル805件、原神665件、ゼンレスゾーンゼロ648件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261129.rationale": {"text": "ゲームごとの世界観や育成・探索の情報を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
 
   "guide.glossary.20261125.title": {"text": "3ゲームの用語集を大幅に拡充", "sourceHash": null, "origin": "legacy", "review": "pending"},
