@@ -19218,7 +19218,7 @@ const block20: SourceText[] = [
   },
   {
     "id": "term.genshin.butaniku-no-abura-itame.body",
-    "ja": "明蘊町の宝箱などからレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "明蘊町の宝箱などからレシピを入手できる復活系の料理。倒れたキャラクターを復活させ、HPを50〜150回復する（品質による）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term butaniku-no-abura-itame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},

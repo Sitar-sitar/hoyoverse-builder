@@ -19335,7 +19335,7 @@ const block19: SourceText[] = [
   },
   {
     "id": "term.hsr.tokenai-rippoutai-pazuru.body",
-    "ja": "次の戦闘で最初の攻撃後、敵が失ったHPを回復する代わりに攻撃した味方がバリアを獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "次の戦闘で味方全体が最初の攻撃をした後、攻撃された敵はその攻撃で失ったHPを回復する。敵がこの方法でHPを1%回復するたびに、攻撃した味方は自身の最大HPの1%と同量の耐久値を持つバリアを獲得できる（バリアは自身の最大HPの100%を超えず、2ターン継続）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term tokenai-rippoutai-pazuru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
