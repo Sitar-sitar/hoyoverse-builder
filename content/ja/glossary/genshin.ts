@@ -245,6 +245,87 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.aoironosenryou.name",
+    "ja": "青色の染料",
+    "context": "glossary genshin term aoironosenryou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aoironosenryou.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term aoironosenryou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aoironosenryou.body",
+    "ja": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aoironosenryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aobunazai.name",
+    "ja": "青ブナ材",
+    "context": "glossary genshin term aobunazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aobunazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term aobunazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aobunazai.body",
+    "ja": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aobunazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akaironosenryou.name",
+    "ja": "赤色の染料",
+    "context": "glossary genshin term akaironosenryou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akaironosenryou.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term akaironosenryou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akaironosenryou.body",
+    "ja": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term akaironosenryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.staff-of-the-scarlet-sands.name",
     "ja": "赤砂の杖",
     "context": "glossary genshin term staff-of-the-scarlet-sands: Japanese official term name",
@@ -324,6 +405,33 @@ const block0: SourceText[] = [
     "id": "term.genshin.the-daybreak-chronicles.body",
     "ja": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term the-daybreak-chronicles: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akahikinikuesa.name",
+    "ja": "赤挽肉餌",
+    "context": "glossary genshin term akahikinikuesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akahikinikuesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term akahikinikuesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akahikinikuesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term akahikinikuesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -461,6 +569,33 @@ const block0: SourceText[] = [
     "id": "term.genshin.ashapan.body",
     "ja": "星4の料理。レシピの入手方法として「「七色のびのび像」の豪華な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term ashapan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.asshienroriniazai.name",
+    "ja": "アッシェンロリニア材",
+    "context": "glossary genshin term asshienroriniazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.asshienroriniazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term asshienroriniazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.asshienroriniazai.body",
+    "ja": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term asshienroriniazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -773,7 +908,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.amezaiku-gaketsunomedori.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -908,10 +1046,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.amezaiku-neferu.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -1700,7 +1835,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.geo-treasure-compass.body",
     "ja": "使用すると璃月で近くの宝箱の位置へ案内する。",
@@ -1796,6 +1934,33 @@ const block1: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.viparyasu.name",
+    "ja": "ヴィパリャス",
+    "context": "glossary genshin term viparyasu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.viparyasu.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term viparyasu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.viparyasu.body",
+    "ja": "ヴァナラーナなどで採集でき、アランナラに渡す用途がある植物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term viparyasu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.memory-of-dust.name",
     "ja": "浮世の錠",
     "context": "glossary genshin term memory-of-dust: Japanese official term name",
@@ -1839,10 +2004,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.rainslasher.body",
     "ja": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
@@ -2264,6 +2426,60 @@ const block2: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.enbaaesa.name",
+    "ja": "エンバー餌",
+    "context": "glossary genshin term enbaaesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.enbaaesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term enbaaesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.enbaaesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term enbaaesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.enbaakoafurawaa.name",
+    "ja": "エンバーコアフラワー",
+    "context": "glossary genshin term enbaakoafurawaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.enbaakoafurawaa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term enbaakoafurawaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.enbaakoafurawaa.body",
+    "ja": "野外で採集できる料理用の素材。聖火競技場のチントリからも購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term enbaakoafurawaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.song-of-the-vigil.name",
     "ja": "遠望の歌",
     "context": "glossary genshin term song-of-the-vigil: Japanese official term name",
@@ -2548,7 +2764,10 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[element|"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.large-hydro-slime.name",
     "ja": "大型水スライム",
@@ -2689,6 +2908,33 @@ const block2: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.otogizai.name",
+    "ja": "御伽材",
+    "context": "glossary genshin term otogizai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.otogizai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term otogizai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.otogizai.body",
+    "ja": "調度品の製作に使う木材。ヤシオリ島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term otogizai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.onikabuto.name",
     "ja": "オニカブトムシ",
     "context": "glossary genshin term onikabuto: Japanese official term name",
@@ -2770,10 +3016,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.genshin.oniku-to-yasai-no-shichuu.name",
     "ja": "お肉と野菜のシチュー",
@@ -3000,6 +3243,33 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kaisou.name",
+    "ja": "海草",
+    "context": "glossary genshin term kaisou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaisou.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kaisou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaisou.body",
+    "ja": "料理や製作に関係する素材。稲妻の海域で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaisou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kairagi-fiery-might.name",
     "ja": "海乱鬼・炎威",
     "context": "glossary genshin term kairagi-fiery-might: Japanese official term name",
@@ -3102,6 +3372,60 @@ const block3: SourceText[] = [
     "id": "term.genshin.kausa.body",
     "ja": "星3の料理。レシピの入手方法として「硫晶の支脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kausa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaedezai.name",
+    "ja": "楓材",
+    "context": "glossary genshin term kaedezai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaedezai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kaedezai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaedezai.body",
+    "ja": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaedezai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaeru.name",
+    "ja": "カエル",
+    "context": "glossary genshin term kaeru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaeru.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kaeru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaeru.body",
+    "ja": "淡水域で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaeru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -3360,7 +3684,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.windblume-ode.summary",
     "ja": "元素熟知が上がる★4の弓。",
@@ -3690,10 +4017,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.kanimiso-hamu-guriru-yasai.summary",
     "ja": "食材を使って作る料理。",
@@ -3734,6 +4058,33 @@ const block4: SourceText[] = [
     "id": "term.genshin.the-bell.body",
     "ja": "Lv.90時の基礎攻撃力は510。同レベルでHPを41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term the-bell: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kabazai.name",
+    "ja": "樺材",
+    "context": "glossary genshin term kabazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kabazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kabazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kabazai.body",
+    "ja": "調度品の製作に使う木材。蒼風の高地で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kabazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -3959,6 +4310,33 @@ const block4: SourceText[] = [
     "id": "term.genshin.karafurumakaron.body",
     "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term karafurumakaron: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karamatsuzai.name",
+    "ja": "カラマツ材",
+    "context": "glossary genshin term karamatsuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karamatsuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term karamatsuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.karamatsuzai.body",
+    "ja": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term karamatsuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -4230,7 +4608,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.ornamental-fish.body",
     "ja": "[[fishing]]で獲得できる魚の一種。霊沼雲池で飼育できる。",
@@ -4264,6 +4645,33 @@ const block4: SourceText[] = [
     "id": "term.genshin.iwa-hitomi-kyouseiseki.body",
     "ja": "使用すると璃月で未取得の岩神の瞳のおおよその位置を地図に表示する。",
     "context": "glossary genshin term iwa-hitomi-kyouseiseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanpaseki.name",
+    "ja": "寒波石",
+    "context": "glossary genshin term kanpaseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanpaseki.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kanpaseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanpaseki.body",
+    "ja": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kanpaseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -4326,6 +4734,60 @@ const block4: SourceText[] = [
     "protectedTokens": [
       "[[natlan]]"
     ]
+  },
+  {
+    "id": "term.genshin.kanroesa.name",
+    "ja": "甘露餌",
+    "context": "glossary genshin term kanroesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanroesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kanroesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanroesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kanroesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kiironosenryou.name",
+    "ja": "黄色の染料",
+    "context": "glossary genshin term kiironosenryou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kiironosenryou.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kiironosenryou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kiironosenryou.body",
+    "ja": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kiironosenryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.wish.name",
@@ -4409,6 +4871,33 @@ const block4: SourceText[] = [
     "protectedTokens": [
       "[[battle-pass]]"
     ]
+  },
+  {
+    "id": "term.genshin.kikouzai.name",
+    "ja": "輝光材",
+    "context": "glossary genshin term kikouzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kikouzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kikouzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kikouzai.body",
+    "ja": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kikouzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.sanctifying-elixir.name",
@@ -4499,6 +4988,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.kinoko.name",
+    "ja": "キノコ",
+    "context": "glossary genshin term kinoko: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kinoko.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kinoko: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kinoko.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kinoko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kinokono-kuriimusuupu.name",
     "ja": "きのこのクリームスープ",
     "context": "glossary genshin term kinokono-kuriimusuupu: Japanese official term name",
@@ -4582,6 +5098,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.kyakusazai.name",
+    "ja": "却砂材",
+    "context": "glossary genshin term kyakusazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kyakusazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kyakusazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kyakusazai.body",
+    "ja": "調度品の製作に使う木材。珉林で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kyakusazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.retracing-bolide.name",
     "ja": "逆飛びの流星",
     "context": "glossary genshin term retracing-bolide: Japanese official term name",
@@ -4609,6 +5152,33 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kyabetsu.name",
+    "ja": "キャベツ",
+    "context": "glossary genshin term kyabetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kyabetsu.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kyabetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kyabetsu.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kyabetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.character-card.name",
     "ja": "キャラカード",
     "context": "glossary genshin term character-card: Japanese official term name",
@@ -4625,10 +5195,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.character-card.body",
     "ja": "[[genius-invokation-tcg]]に登場するカード。キャラクターや敵などのカードがある。",
@@ -4965,7 +5532,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.genshin.the-catch.name",
     "ja": "漁獲",
@@ -5050,6 +5620,33 @@ const block5: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kiramekiesa.name",
+    "ja": "きらめき餌",
+    "context": "glossary genshin term kiramekiesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kiramekiesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kiramekiesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kiramekiesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kiramekiesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.mistsplitter-reforged.name",
     "ja": "霧切の廻光",
     "context": "glossary genshin term mistsplitter-reforged: Japanese official term name",
@@ -5071,6 +5668,33 @@ const block5: SourceText[] = [
     "id": "term.genshin.mistsplitter-reforged.body",
     "ja": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term mistsplitter-reforged: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kingyosou.name",
+    "ja": "キンギョソウ",
+    "context": "glossary genshin term kingyosou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kingyosou.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kingyosou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kingyosou.body",
+    "ja": "料理や製作に関係する素材。水辺で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kingyosou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -5439,6 +6063,33 @@ const block5: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kujakuzai.name",
+    "ja": "孔雀材",
+    "context": "glossary genshin term kujakuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kujakuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kujakuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kujakuzai.body",
+    "ja": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kujakuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fractured-halo.name",
     "ja": "砕け散る光輪",
     "context": "glossary genshin term fractured-halo: Japanese official term name",
@@ -5460,6 +6111,33 @@ const block5: SourceText[] = [
     "id": "term.genshin.fractured-halo.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term fractured-halo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kudamonoesa.name",
+    "ja": "果物餌",
+    "context": "glossary genshin term kudamonoesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kudamonoesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kudamonoesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kudamonoesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kudamonoesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -5545,10 +6223,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.gureinkappu.name",
     "ja": "グレインカップ",
@@ -5625,6 +6300,33 @@ const block6: SourceText[] = [
     "id": "term.genshin.gureinchippusu.body",
     "ja": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term gureinchippusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinnomi.name",
+    "ja": "グレインの実",
+    "context": "glossary genshin term gureinnomi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinnomi.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term gureinnomi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gureinnomi.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gureinnomi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -5746,7 +6448,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.kuwasu.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -6493,6 +7198,33 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.goukazai.name",
+    "ja": "業果材",
+    "context": "glossary genshin term goukazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.goukazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term goukazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.goukazai.body",
+    "ja": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term goukazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.scarlet-proof.name",
     "ja": "紅血の証",
     "context": "glossary genshin term scarlet-proof: Japanese official term name",
@@ -6500,10 +7232,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.scarlet-proof.summary",
     "ja": "攻撃力が上がり、星拡散反応を伸ばせる聖遺物セット。",
@@ -6638,6 +7367,33 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kouhakujuzai.name",
+    "ja": "コウハクジュ材",
+    "context": "glossary genshin term kouhakujuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kouhakujuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term kouhakujuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kouhakujuzai.body",
+    "ja": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kouhakujuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sword-of-descension.name",
     "ja": "降臨の剣",
     "context": "glossary genshin term sword-of-descension: Japanese official term name",
@@ -6654,7 +7410,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.sword-of-descension.body",
     "ja": "Lv.90の基礎攻撃力は440。同レベルで攻撃力を35.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7193,6 +7952,33 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.komugi.name",
+    "ja": "小麦",
+    "context": "glossary genshin term komugi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.komugi.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term komugi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.komugi.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term komugi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.konsomesuupu.name",
     "ja": "コンソメスープ",
     "context": "glossary genshin term konsomesuupu: Japanese official term name",
@@ -7392,6 +8178,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.zaitounmomo.name",
+    "ja": "ザイトゥン桃",
+    "context": "glossary genshin term zaitounmomo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.zaitounmomo.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term zaitounmomo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.zaitounmomo.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term zaitounmomo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.xiphos-moonlight.name",
     "ja": "サイフォスの月明かり",
     "context": "glossary genshin term xiphos-moonlight: Japanese official term name",
@@ -7437,10 +8250,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.sacrificial-sword.body",
     "ja": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。",
@@ -7539,7 +8349,10 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.genshin.nilotpala-lotus.name",
     "ja": "サウマラタ蓮",
@@ -7678,6 +8491,33 @@ const block8: SourceText[] = [
     "id": "term.genshin.dialogues-of-the-desert-sages.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルでHPを41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term dialogues-of-the-desert-sages: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.samaaookuzai.name",
+    "ja": "サマーオーク材",
+    "context": "glossary genshin term samaaookuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.samaaookuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term samaaookuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.samaaookuzai.body",
+    "ja": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term samaaookuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8373,10 +9213,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.elegy-for-the-end.name",
     "ja": "終焉を嘆く詩",
@@ -8444,7 +9281,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.juumin-request.summary",
     "ja": "住民の依頼を達成して評判を高める活動。",
@@ -8485,6 +9325,33 @@ const block9: SourceText[] = [
     "id": "term.genshin.shuuren-point.body",
     "ja": "任務や探索、イベントなどで獲得し、一定量を集めると依頼任務の報酬枠を利用できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term shuuren-point: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shukueika.name",
+    "ja": "宿影花",
+    "context": "glossary genshin term shukueika: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shukueika.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term shukueika: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shukueika.body",
+    "ja": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shukueika: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8628,6 +9495,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.shoukaku.name",
+    "ja": "晶核",
+    "context": "glossary genshin term shoukaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shoukaku.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term shoukaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shoukaku.body",
+    "ja": "晶蝶を捕まえることで入手でき、合成や鍛造に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shoukaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.crystal-marrow.name",
     "ja": "晶化骨髄",
     "context": "glossary genshin term crystal-marrow: Japanese official term name",
@@ -8655,6 +9549,33 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[inazuma]]"
     ]
+  },
+  {
+    "id": "term.genshin.shougozai.name",
+    "ja": "証悟材",
+    "context": "glossary genshin term shougozai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shougozai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term shougozai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shougozai.body",
+    "ja": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shougozai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.eye-of-perception.name",
@@ -8742,6 +9663,87 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[crit-rate]]"
     ]
+  },
+  {
+    "id": "term.genshin.shokoatourunotane.name",
+    "ja": "ショコアトゥルの種",
+    "context": "glossary genshin term shokoatourunotane: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shokoatourunotane.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term shokoatourunotane: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shokoatourunotane.body",
+    "ja": "野外で採集できる料理用の素材。聖火競技場のチントリからも購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shokoatourunotane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shirakabazai.name",
+    "ja": "白樺材",
+    "context": "glossary genshin term shirakabazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shirakabazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term shirakabazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shirakabazai.body",
+    "ja": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shirakabazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shirubaashidaazai.name",
+    "ja": "シルバーシダー材",
+    "context": "glossary genshin term shirubaashidaazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shirubaashidaazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term shirubaashidaazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shirubaashidaazai.body",
+    "ja": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shirubaashidaazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.serenitea-pot.name",
@@ -9078,6 +10080,60 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.suiitofurawaa.name",
+    "ja": "スイートフラワー",
+    "context": "glossary genshin term suiitofurawaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suiitofurawaa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term suiitofurawaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suiitofurawaa.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suiitofurawaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suikazai.name",
+    "ja": "萃華材",
+    "context": "glossary genshin term suikazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suikazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term suikazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suikazai.body",
+    "ja": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suikazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.suigyoku-fukubukuro.name",
     "ja": "翠玉福袋",
     "context": "glossary genshin term suigyoku-fukubukuro: Japanese official term name",
@@ -9105,6 +10161,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.suikouzai.name",
+    "ja": "垂香材",
+    "context": "glossary genshin term suikouzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suikouzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term suikouzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suikouzai.body",
+    "ja": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suikouzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.light-of-foliar-incision.name",
     "ja": "萃光の裁葉",
     "context": "glossary genshin term light-of-foliar-incision: Japanese official term name",
@@ -9121,7 +10204,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.light-of-foliar-incision.body",
     "ja": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9153,6 +10239,33 @@ const block9: SourceText[] = [
     "id": "term.genshin.suishou-ebi.body",
     "ja": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term suishou-ebi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suishounokatamari.name",
+    "ja": "水晶の塊",
+    "context": "glossary genshin term suishounokatamari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suishounokatamari.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term suishounokatamari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suishounokatamari.body",
+    "ja": "野外で採集でき、鍛造や合成に使う鉱石。風龍廃墟が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suishounokatamari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -9271,6 +10384,60 @@ const block9: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.sugizai.name",
+    "ja": "杉材",
+    "context": "glossary genshin term sugizai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sugizai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term sugizai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sugizai.body",
+    "ja": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sugizai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suppaiorenjinoesa.name",
+    "ja": "すっぱいオレンジの餌",
+    "context": "glossary genshin term suppaiorenjinoesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suppaiorenjinoesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term suppaiorenjinoesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suppaiorenjinoesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suppaiorenjinoesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.suteeki.name",
     "ja": "ステーキ",
     "context": "glossary genshin term suteeki: Japanese official term name",
@@ -9305,10 +10472,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.sutorongu-tonikku.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -9355,6 +10519,33 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.sunoopopurazai.name",
+    "ja": "スノーポプラ材",
+    "context": "glossary genshin term sunoopopurazai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sunoopopurazai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term sunoopopurazai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sunoopopurazai.body",
+    "ja": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sunoopopurazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.supaakuringu-berii-juusu.name",
@@ -9411,6 +10602,60 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.supinerugureinnoesa.name",
+    "ja": "スピネルグレインの餌",
+    "context": "glossary genshin term supinerugureinnoesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supinerugureinnoesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term supinerugureinnoesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supinerugureinnoesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term supinerugureinnoesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supinerunomi.name",
+    "ja": "スピネルの実",
+    "context": "glossary genshin term supinerunomi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supinerunomi.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term supinerunomi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.supinerunomi.body",
+    "ja": "料理や製作に関係する素材。液体燃素エリアで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term supinerunomi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.supearibu-no-roosuto.name",
     "ja": "スペアリブのロースト",
     "context": "glossary genshin term supearibu-no-roosuto: Japanese official term name",
@@ -9432,6 +10677,33 @@ const block10: SourceText[] = [
     "id": "term.genshin.supearibu-no-roosuto.body",
     "ja": "星2の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term supearibu-no-roosuto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sumireuri.name",
+    "ja": "スミレウリ",
+    "context": "glossary genshin term sumireuri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sumireuri.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term sumireuri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sumireuri.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sumireuri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -9465,6 +10737,33 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[teyvat]]"
     ]
+  },
+  {
+    "id": "term.genshin.sumeeruroozu.name",
+    "ja": "スメールローズ",
+    "context": "glossary genshin term sumeeruroozu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sumeeruroozu.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term sumeeruroozu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sumeeruroozu.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sumeeruroozu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.artifact-box.name",
@@ -9573,6 +10872,33 @@ const block10: SourceText[] = [
     "id": "term.genshin.rightful-reward.body",
     "ja": "Lv.90の基礎攻撃力は565。同レベルでHPを27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term rightful-reward: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seiginkouseki.name",
+    "ja": "星銀鉱石",
+    "context": "glossary genshin term seiginkouseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seiginkouseki.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term seiginkouseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seiginkouseki.body",
+    "ja": "ドラゴンスパインで採集でき、鍛造や木材変転に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seiginkouseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -9804,7 +11130,10 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[liyue]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.seisui.name",
     "ja": "聖水",
@@ -9912,6 +11241,33 @@ const block10: SourceText[] = [
     "id": "term.genshin.apprentices-notes.body",
     "ja": "最大レベル（Lv.70）の基礎攻撃力は185。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term apprentices-notes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seihakunoesa.name",
+    "ja": "清白の餌",
+    "context": "glossary genshin term seihakunoesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seihakunoesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term seihakunoesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seihakunoesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seihakunoesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -10247,10 +11603,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.emblem-of-severed-fate.body",
     "ja": "[[artifact]]のセットの一つ。2セット効果は元素チャージ効率を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10722,7 +12075,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.senchoujou.summary",
     "ja": "食材を使って作る料理。",
@@ -11138,6 +12494,33 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.somarunoesa.name",
+    "ja": "ソマルの餌",
+    "context": "glossary genshin term somarunoesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.somarunoesa.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term somarunoesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.somarunoesa.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term somarunoesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.alley-hunter.name",
     "ja": "ダークアレイの狩人",
     "context": "glossary genshin term alley-hunter: Japanese official term name",
@@ -11192,10 +12575,7 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.the-alley-flash.name",
     "ja": "ダークアレイの閃光",
@@ -11224,6 +12604,33 @@ const block12: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
+  },
+  {
+    "id": "term.genshin.daikon.name",
+    "ja": "ダイコン",
+    "context": "glossary genshin term daikon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.daikon.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term daikon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.daikon.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term daikon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.daikon-iri-no-yasai-suupu.name",
@@ -11334,6 +12741,60 @@ const block12: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
+  },
+  {
+    "id": "term.genshin.takezai.name",
+    "ja": "竹材",
+    "context": "glossary genshin term takezai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.takezai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term takezai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.takezai.body",
+    "ja": "調度品の製作に使う木材。碧水の原で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term takezai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.takenoko.name",
+    "ja": "タケノコ",
+    "context": "glossary genshin term takenoko: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.takenoko.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term takenoko: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.takenoko.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term takenoko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.tatakosu.name",
@@ -11473,6 +12934,33 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.tamarisukuzai.name",
+    "ja": "タマリスク材",
+    "context": "glossary genshin term tamarisukuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisukuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term tamarisukuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisukuzai.body",
+    "ja": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tamarisukuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.tarutarutawaa.name",
     "ja": "タルタルタワー",
     "context": "glossary genshin term tarutarutawaa: Japanese official term name",
@@ -11516,7 +13004,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.slingshot.body",
     "ja": "Lv.90の基礎攻撃力は354。同レベルで[[crit-rate]]を31.2%伸ばせる。発射後すぐに[[normal-attack]]や[[charged-attack]]の矢が命中するとダメージが上がる。命中まで時間がかかった場合はダメージが下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11982,6 +13473,141 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.chuuoutairikukatatekennogenkei.name",
+    "ja": "中央大陸片手剣の原型",
+    "context": "glossary genshin term chuuoutairikukatatekennogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikukatatekennogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term chuuoutairikukatatekennogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikukatatekennogenkei.body",
+    "ja": "片手剣の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chuuoutairikukatatekennogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikunagaebukinogenkei.name",
+    "ja": "中央大陸長柄武器の原型",
+    "context": "glossary genshin term chuuoutairikunagaebukinogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikunagaebukinogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term chuuoutairikunagaebukinogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikunagaebukinogenkei.body",
+    "ja": "長柄武器の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chuuoutairikunagaebukinogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuhoukinogenkei.name",
+    "ja": "中央大陸法器の原型",
+    "context": "glossary genshin term chuuoutairikuhoukinogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuhoukinogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term chuuoutairikuhoukinogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuhoukinogenkei.body",
+    "ja": "法器の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chuuoutairikuhoukinogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuyuminogenkei.name",
+    "ja": "中央大陸弓の原型",
+    "context": "glossary genshin term chuuoutairikuyuminogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuyuminogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term chuuoutairikuyuminogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuyuminogenkei.body",
+    "ja": "弓の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chuuoutairikuyuminogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuryoutekennogenkei.name",
+    "ja": "中央大陸両手剣の原型",
+    "context": "glossary genshin term chuuoutairikuryoutekennogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuryoutekennogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term chuuoutairikuryoutekennogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chuuoutairikuryoutekennogenkei.body",
+    "ja": "両手剣の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chuuoutairikuryoutekennogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.chuugen-no-motsuyaki.name",
     "ja": "中原のもつ焼き",
     "context": "glossary genshin term chuugen-no-motsuyaki: Japanese official term name",
@@ -12122,6 +13748,33 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.chouchounohane.name",
+    "ja": "蝶々の羽",
+    "context": "glossary genshin term chouchounohane: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chouchounohane.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term chouchounohane: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chouchounohane.body",
+    "ja": "野外で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chouchounohane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.furnishing.name",
     "ja": "調度品",
     "context": "glossary genshin term furnishing: Japanese official term name",
@@ -12129,10 +13782,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.furnishing.summary",
     "ja": "塵歌壺の洞天に配置できる家具など。",
@@ -12292,7 +13942,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.genshin.angelos-heptades.name",
     "ja": "塵と光の七つの誓約",
@@ -12750,6 +14403,33 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.deetsu.name",
+    "ja": "デーツ",
+    "context": "glossary genshin term deetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deetsu.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term deetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deetsu.body",
+    "ja": "料理や製作に関係する素材。スメールの砂漠のオアシスで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term deetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.deetsunan.name",
     "ja": "デーツナン",
     "context": "glossary genshin term deetsunan: Japanese official term name",
@@ -12860,6 +14540,33 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.tetsunokatamari.name",
+    "ja": "鉄の塊",
+    "context": "glossary genshin term tetsunokatamari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tetsunokatamari.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term tetsunokatamari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tetsunokatamari.body",
+    "ja": "野外で採集でき、鍛造や調度品の製作に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tetsunokatamari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.iron-sting.name",
     "ja": "鉄蜂の刺し",
     "context": "glossary genshin term iron-sting: Japanese official term name",
@@ -12911,6 +14618,33 @@ const block13: SourceText[] = [
     "id": "term.genshin.celestial-gift.body",
     "ja": "2セット効果で元素チャージ効率+20%。4セット効果では、「魔女の課題」をクリアしている場合、元素スキル発動で装備者の元素ダメージ+20%をチーム全員に20秒間付与する。魔導秘儀では最大40%まで強化される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term celestial-gift: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.denkisuishou.name",
+    "ja": "電気水晶",
+    "context": "glossary genshin term denkisuishou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.denkisuishou.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term denkisuishou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.denkisuishou.body",
+    "ja": "崖の下などで採集でき、鍛造や合成に使う素材。炎元素を付着させるなどして破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term denkisuishou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13074,10 +14808,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.skyward-blade.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで[[energy-recharge]]を55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13153,7 +14884,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.story-quest.summary",
     "ja": "キャラクターに焦点を当てた任務。",
@@ -13488,6 +15222,60 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[sumeru]]"
     ]
+  },
+  {
+    "id": "term.genshin.toochizai.name",
+    "ja": "トーチ材",
+    "context": "glossary genshin term toochizai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.toochizai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term toochizai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.toochizai.body",
+    "ja": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term toochizai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tokagenoshippo.name",
+    "ja": "トカゲのしっぽ",
+    "context": "glossary genshin term tokagenoshippo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tokagenoshippo.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term tokagenoshippo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tokagenoshippo.body",
+    "ja": "トカゲを捕まえることで入手でき、合成や鍛造に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tokagenoshippo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.dokidokiponpon.name",
@@ -14005,10 +15793,7 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.long-nights-oath.name",
     "ja": "長き夜の誓い",
@@ -14026,7 +15811,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.long-nights-oath.body",
     "ja": "2セット効果で落下攻撃ダメージが上昇する。4セット効果は落下攻撃、重撃または元素スキルが命中すると、落下攻撃を強化する効果を獲得する。",
@@ -14093,6 +15881,33 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[teyvat]]"
     ]
+  },
+  {
+    "id": "term.genshin.nattsu.name",
+    "ja": "ナッツ",
+    "context": "glossary genshin term nattsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nattsu.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term nattsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nattsu.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nattsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.natsumeyashikyandi.name",
@@ -14290,6 +16105,33 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.ninjin.name",
+    "ja": "ニンジン",
+    "context": "glossary genshin term ninjin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ninjin.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term ninjin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ninjin.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ninjin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ninjin-oniku-haniisotee.name",
     "ja": "ニンジンとお肉のハニーソテー",
     "context": "glossary genshin term ninjin-oniku-haniisotee: Japanese official term name",
@@ -14311,6 +16153,33 @@ const block15: SourceText[] = [
     "id": "term.genshin.ninjin-oniku-haniisotee.body",
     "ja": "依頼任務や伝説任務でレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term ninjin-oniku-haniisotee: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nunozai.name",
+    "ja": "布材",
+    "context": "glossary genshin term nunozai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nunozai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term nunozai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nunozai.body",
+    "ja": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nunozai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -14539,6 +16408,33 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.haenogijie.name",
+    "ja": "ハエの疑似餌",
+    "context": "glossary genshin term haenogijie: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.haenogijie.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term haenogijie: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.haenogijie.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term haenogijie: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.hagisu.name",
     "ja": "ハギス",
     "context": "glossary genshin term hagisu: Japanese official term name",
@@ -14708,6 +16604,33 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.hakutetsunokatamari.name",
+    "ja": "白鉄の塊",
+    "context": "glossary genshin term hakutetsunokatamari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hakutetsunokatamari.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hakutetsunokatamari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hakutetsunokatamari.body",
+    "ja": "野外で採集でき、鍛造や調度品の製作に使う鉱石。望風山地や奔狼領が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hakutetsunokatamari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.white-iron-greatsword.name",
     "ja": "白鉄の大剣",
     "context": "glossary genshin term white-iron-greatsword: Japanese official term name",
@@ -14814,7 +16737,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.genshin.the-first-great-magic.name",
     "ja": "始まりの大魔術",
@@ -14864,6 +16790,33 @@ const block15: SourceText[] = [
     "id": "term.genshin.pasuteru-de-haiba.body",
     "ja": "星5の料理。レシピの入手方法として「ナタ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term pasuteru-de-haiba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hasunokataku.name",
+    "ja": "ハスの花托",
+    "context": "glossary genshin term hasunokataku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hasunokataku.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hasunokataku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hasunokataku.body",
+    "ja": "料理や製作に関係する素材。水辺で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hasunokataku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -14931,10 +16884,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.bataa-sakanayaki.summary",
     "ja": "食材を使って作る料理。",
@@ -15035,6 +16985,33 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.hakkouzui.name",
+    "ja": "発光髄",
+    "context": "glossary genshin term hakkouzui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hakkouzui.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hakkouzui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hakkouzui.body",
+    "ja": "野外で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hakkouzui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.spring-of-the-first-dewdrop.name",
     "ja": "初露の源",
     "context": "glossary genshin term spring-of-the-first-dewdrop: Japanese official term name",
@@ -15062,6 +17039,33 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[fontaine]]"
     ]
+  },
+  {
+    "id": "term.genshin.harranomi.name",
+    "ja": "ハッラの実",
+    "context": "glossary genshin term harranomi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.harranomi.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term harranomi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.harranomi.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term harranomi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.padisarah.name",
@@ -15489,6 +17493,33 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.piichikokonattsuzai.name",
+    "ja": "ピーチココナッツ材",
+    "context": "glossary genshin term piichikokonattsuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piichikokonattsuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term piichikokonattsuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piichikokonattsuzai.body",
+    "ja": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term piichikokonattsuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sakura-bloom.name",
     "ja": "緋櫻毬",
     "context": "glossary genshin term sakura-bloom: Japanese official term name",
@@ -15641,7 +17672,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.pita.summary",
     "ja": "食材を使って作る料理。",
@@ -15870,10 +17904,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.stonehide-lawachurl.body",
     "ja": "山のような巨躯を持つヒルチャールたちの王。使用する元素への耐性が高く、戦闘開始直後に元素エンチャント状態となって攻め立ててくる。岩シールドを展開し、岩スライムの投擲や衝撃波で攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16548,7 +18579,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.genshin.fatui-electrohammer-vanguard.body",
     "ja": "スネージナヤの組織ファデュイの先遣隊員。元素の力を引き出すと反動で自身もダメージを受ける。雷元素をまとった大槌で近接攻撃を行う。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16779,10 +18813,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.genshin.fuujin-hyuttsupotto.name",
     "ja": "風神ヒュッツポット",
@@ -17303,6 +19334,33 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.puryuirootasu.name",
+    "ja": "プリュイロータス",
+    "context": "glossary genshin term puryuirootasu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.puryuirootasu.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term puryuirootasu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.puryuirootasu.body",
+    "ja": "水辺で採集できる植物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term puryuirootasu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.furuutsunekutaa.name",
     "ja": "フルーツネクター",
     "context": "glossary genshin term furuutsunekutaa: Japanese official term name",
@@ -17351,6 +19409,33 @@ const block18: SourceText[] = [
     "id": "term.genshin.bureizu-miitoshichuu.body",
     "ja": "星3の料理。レシピの入手方法として「ウィッツトリの丘の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term bureizu-miitoshichuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fureimubomuzai.name",
+    "ja": "フレイムボム材",
+    "context": "glossary genshin term fureimubomuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fureimubomuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term fureimubomuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fureimubomuzai.body",
+    "ja": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fureimubomuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -17409,7 +19494,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.genshin.prospectors-drill.name",
     "ja": "プロスペクタードリル",
@@ -17438,6 +19526,33 @@ const block18: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.heezerunattsuzai.name",
+    "ja": "ヘーゼルナッツ材",
+    "context": "glossary genshin term heezerunattsuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.heezerunattsuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term heezerunattsuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.heezerunattsuzai.body",
+    "ja": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term heezerunattsuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.jadefalls-splendor.name",
@@ -17695,10 +19810,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.treasure-hoarders-pugilist.summary",
     "ja": "拳で戦う宝盗団の一員。",
@@ -18015,6 +20127,141 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.hokurikukatatekennogenkei.name",
+    "ja": "北陸片手剣の原型",
+    "context": "glossary genshin term hokurikukatatekennogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikukatatekennogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hokurikukatatekennogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikukatatekennogenkei.body",
+    "ja": "片手剣の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hokurikukatatekennogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikunagaebukinogenkei.name",
+    "ja": "北陸長柄武器の原型",
+    "context": "glossary genshin term hokurikunagaebukinogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikunagaebukinogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hokurikunagaebukinogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikunagaebukinogenkei.body",
+    "ja": "長柄武器の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hokurikunagaebukinogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuhoukinogenkei.name",
+    "ja": "北陸法器の原型",
+    "context": "glossary genshin term hokurikuhoukinogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuhoukinogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hokurikuhoukinogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuhoukinogenkei.body",
+    "ja": "法器の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hokurikuhoukinogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuyuminogenkei.name",
+    "ja": "北陸弓の原型",
+    "context": "glossary genshin term hokurikuyuminogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuyuminogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hokurikuyuminogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuyuminogenkei.body",
+    "ja": "弓の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hokurikuyuminogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuryoutekennogenkei.name",
+    "ja": "北陸両手剣の原型",
+    "context": "glossary genshin term hokurikuryoutekennogenkei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuryoutekennogenkei.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term hokurikuryoutekennogenkei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hokurikuryoutekennogenkei.body",
+    "ja": "両手剣の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hokurikuryoutekennogenkei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.pocket-grimoire.name",
     "ja": "ポケット魔導書",
     "context": "glossary genshin term pocket-grimoire: Japanese official term name",
@@ -18157,7 +20404,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.astral-vultures-crimson-plumage.summary",
     "ja": "★5の弓。",
@@ -18177,6 +20427,33 @@ const block19: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.bodaijuzai.name",
+    "ja": "菩提樹材",
+    "context": "glossary genshin term bodaijuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bodaijuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term bodaijuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bodaijuzai.body",
+    "ja": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bodaijuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.potetobooto.name",
@@ -18453,6 +20730,60 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.howaitoasshuzai.name",
+    "ja": "ホワイトアッシュ材",
+    "context": "glossary genshin term howaitoasshuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.howaitoasshuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term howaitoasshuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.howaitoasshuzai.body",
+    "ja": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term howaitoasshuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.howaitoookuzai.name",
+    "ja": "ホワイトオーク材",
+    "context": "glossary genshin term howaitoookuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.howaitoookuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term howaitoookuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.howaitoookuzai.body",
+    "ja": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term howaitoookuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.howaitosoosu-potofu.name",
     "ja": "ホワイトソースポトフ",
     "context": "glossary genshin term howaitosoosu-potofu: Japanese official term name",
@@ -18606,14 +20937,38 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.genshin.masarachiizubooru.body",
     "ja": "星2の料理。レシピの入手方法として「世界任務「一炊の夢」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term masarachiizubooru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mashounokatamari.name",
+    "ja": "魔晶の塊",
+    "context": "glossary genshin term mashounokatamari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mashounokatamari.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term mashounokatamari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mashounokatamari.body",
+    "ja": "野外で採集でき、鍛造や木材変転に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mashounokatamari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -18671,6 +21026,60 @@ const block20: SourceText[] = [
     "id": "term.genshin.makkuro-tamago.body",
     "ja": "星1の料理。レシピの入手方法として「アトクパンの大地でロント挑戦クリア」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term makkuro-tamago: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.matsuzai.name",
+    "ja": "松材",
+    "context": "glossary genshin term matsuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.matsuzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term matsuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.matsuzai.body",
+    "ja": "調度品の製作に使う木材。ドラゴンスパインで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term matsuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.matsutake.name",
+    "ja": "松茸",
+    "context": "glossary genshin term matsutake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.matsutake.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term matsutake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.matsutake.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term matsutake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -18787,6 +21196,60 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.marukottosou.name",
+    "ja": "マルコット草",
+    "context": "glossary genshin term marukottosou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marukottosou.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term marukottosou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marukottosou.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term marukottosou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marouzai.name",
+    "ja": "マロウ材",
+    "context": "glossary genshin term marouzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marouzai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term marouzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marouzai.body",
+    "ja": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term marouzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fruit-of-fulfillment.name",
     "ja": "満悦の実",
     "context": "glossary genshin term fruit-of-fulfillment: Japanese official term name",
@@ -18859,7 +21322,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.genshin.miitosoosurazania.body",
     "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19036,6 +21502,33 @@ const block20: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.minebarizai.name",
+    "ja": "ミネバリ材",
+    "context": "glossary genshin term minebarizai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minebarizai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term minebarizai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minebarizai.body",
+    "ja": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term minebarizai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fruitful-hook.name",
     "ja": "実りの鉤鉈",
     "context": "glossary genshin term fruitful-hook: Japanese official term name",
@@ -19086,6 +21579,33 @@ const block20: SourceText[] = [
     "id": "term.genshin.mirukiikinokokurisuputawaa.body",
     "ja": "星3の料理。レシピの入手方法として「メールにて配布(2022/08/29)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term mirukiikinokokurisuputawaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto.name",
+    "ja": "ミント",
+    "context": "glossary genshin term minto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term minto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term minto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -19337,6 +21857,33 @@ const block20: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.murasakisuishounokatamari.name",
+    "ja": "紫水晶の塊",
+    "context": "glossary genshin term murasakisuishounokatamari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.murasakisuishounokatamari.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term murasakisuishounokatamari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.murasakisuishounokatamari.body",
+    "ja": "野外で採集でき、鍛造や合成に使う鉱石。鳴神島が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term murasakisuishounokatamari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.namecard.name",
     "ja": "名刺の飾り紋",
     "context": "glossary genshin term namecard: Japanese official term name",
@@ -19385,6 +21932,33 @@ const block20: SourceText[] = [
     "id": "term.genshin.medoviku.body",
     "ja": "星3の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term medoviku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mentemashinariinosenkoutsurie.name",
+    "ja": "メンテマシナリーの閃光釣り餌",
+    "context": "glossary genshin term mentemashinariinosenkoutsurie: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mentemashinariinosenkoutsurie.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term mentemashinariinosenkoutsurie: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mentemashinariinosenkoutsurie.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mentemashinariinosenkoutsurie: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -19528,10 +22102,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.genshin.mondstadt.name",
     "ja": "モンド",
@@ -19670,7 +22241,10 @@ const block21: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.genshin.nightsouls-blessing.name",
     "ja": "夜魂の加護",
@@ -19731,6 +22305,33 @@ const block21: SourceText[] = [
       "[[nightsouls-blessing|",
       "[[talent]]"
     ]
+  },
+  {
+    "id": "term.genshin.yashizai.name",
+    "ja": "ヤシ材",
+    "context": "glossary genshin term yashizai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yashizai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term yashizai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yashizai.body",
+    "ja": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yashizai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.ring-of-yaxche.name",
@@ -20040,6 +22641,33 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.yumemizai.name",
+    "ja": "夢見材",
+    "context": "glossary genshin term yumemizai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumemizai.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term yumemizai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumemizai.body",
+    "ja": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yumemizai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.melt.name",
     "ja": "溶解",
     "context": "glossary genshin term melt: Japanese official term name",
@@ -20152,6 +22780,33 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.raimugi.name",
+    "ja": "ライ麦",
+    "context": "glossary genshin term raimugi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.raimugi.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term raimugi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.raimugi.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term raimugi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.flower-of-paradise-lost.name",
     "ja": "楽園の絶花",
     "context": "glossary genshin term flower-of-paradise-lost: Japanese official term name",
@@ -20208,6 +22863,33 @@ const block21: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
+  },
+  {
+    "id": "term.genshin.razuberii.name",
+    "ja": "ラズベリー",
+    "context": "glossary genshin term razuberii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.razuberii.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term razuberii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.razuberii.body",
+    "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term razuberii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.ratatouiyu-tassesu.name",
@@ -20474,10 +23156,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.genshin.thrilling-tales-of-dragon-slayers.summary",
     "ja": "HPが上がる★3の法器。",
@@ -20504,7 +23183,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.genshin.ryoushi-toosuto.summary",
     "ja": "食材を使って作る料理。",
@@ -21260,6 +23942,33 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.waamunogijie.name",
+    "ja": "ワームの疑似餌",
+    "context": "glossary genshin term waamunogijie: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.waamunogijie.summary",
+    "ja": "探索や製作に関係するアイテム。",
+    "context": "glossary genshin term waamunogijie: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.waamunogijie.body",
+    "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term waamunogijie: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.aqua-simulacra.name",
     "ja": "若水",
     "context": "glossary genshin term aqua-simulacra: Japanese official term name",
@@ -21371,4 +24080,4 @@ const block22: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25];
