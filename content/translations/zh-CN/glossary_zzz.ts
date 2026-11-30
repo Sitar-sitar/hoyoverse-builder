@@ -73,6 +73,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.aarupiijiirokettodan.name": {
+    "text": "RPGロケット弾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aarupiijiirokettodan.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aarupiijiirokettodan.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は会心が出た時に与えるブレイク値を3秒間10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.aisupakku.name": {
     "text": "アイスパック",
     "sourceHash": null,
@@ -87,6 +105,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.aisupakku.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を凍結させると防御力を5%上げる。最大4重まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aisuboorumeekaa.name": {
+    "text": "アイスボールメーカー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aisuboorumeekaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aisuboorumeekaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は終結スキルの後、命中した敵へ氷属性ダメージを与えると氷痕を36重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -451,6 +487,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.iiemupiigureneedo.name": {
+    "text": "EMPグレネード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iiemupiigureneedo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iiemupiigureneedo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの電気属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ikareruotoko.name": {
     "text": "「怒れる男」",
     "sourceHash": null,
@@ -465,6 +519,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ikareruotoko.body": {
     "text": "「機械」に分類される[[enemies|敵対ターゲット]]。弱点は電気。耐性を持つ[[attribute|属性]]は物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikirukibounohonoo.name": {
+    "text": "生きる希望の炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikirukibounohonoo.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikirukibounohonoo.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は失ったHP10%につき与ダメージを5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -559,6 +631,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.inuyoufurisubii.name": {
+    "text": "犬用フリスビー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.inuyoufurisubii.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.inuyoufurisubii.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時にボンプの会心率を10秒間12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ingashuuseiki.name": {
+    "text": "「因果修正器」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ingashuuseiki.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ingashuuseiki.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。周囲のイベントを更新できる装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.proxy-level.name": {
     "text": "インターノットレベル",
     "sourceHash": null,
@@ -609,6 +717,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.vision-corporation.body": {
     "text": "比較的大手の建設会社。旧都地下鉄改修工事で住民を巻き込む爆破計画が明るみに出て頓挫した。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uehemukausakeme.name": {
+    "text": "上へ向かう裂け目",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uehemukausakeme.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uehemukausakeme.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。上層につながる裂け目。一度通ると引き返せない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uehemukautsuuro.name": {
+    "text": "上へ向かう通路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uehemukautsuuro.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uehemukautsuuro.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。上層につながる通路。通った後に引き返せる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -699,6 +843,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ukamukurosasori.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は電気・風。耐性は氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.usagisandaruma.name": {
+    "text": "ウサギさんだるま",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.usagisandaruma.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.usagisandaruma.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプのアクティブスキルの与ダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1045,6 +1207,150 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eeterukesshouonwa.name": {
+    "text": "エーテル結晶-温和",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouonwa.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouonwa.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。壊すとHPが回復する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshougiakoin.name": {
+    "text": "エーテル結晶-ギアコイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshougiakoin.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshougiakoin.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。壊すとギアコインを獲得できる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshougekika.name": {
+    "text": "エーテル結晶-激化",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshougekika.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshougekika.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。破壊すると爆発する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshoushinkunoshoushi.name": {
+    "text": "エーテル結晶-深紅の晶糸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshoushinkunoshoushi.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshoushinkunoshoushi.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。壊すと深紅の晶糸と爆弾を獲得できる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouchouonwa.name": {
+    "text": "エーテル結晶-超温和",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouchouonwa.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouchouonwa.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。壊すとチーム全体のHPが回復する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshounijuusei.name": {
+    "text": "エーテル結晶-二重性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshounijuusei.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshounijuusei.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。接触するとHPが減るが、破壊すると回復する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouhokyuubako.name": {
+    "text": "エーテル結晶-補給箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouhokyuubako.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshouhokyuubako.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。壊すと補給箱が現れる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshoubonpu.name": {
+    "text": "エーテル結晶-ボンプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshoubonpu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukesshoubonpu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。壊すとボンプが現れる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.eeteru-denkaieki.name": {
     "text": "エーテル電解液",
     "sourceHash": null,
@@ -1077,6 +1383,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ether-battery.body": {
     "text": "[[combat-simulation]]や区域防衛で使うと、戦闘を飛ばして対応する報酬を獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterunenryou.name": {
+    "text": "エーテル燃料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterunenryou.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterunenryou.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。発電機にエネルギーを供給できる燃料缶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2107,6 +2431,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kasukanihikariwohanatsukouseki.name": {
+    "text": "微かに光を放つ鉱石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasukanihikariwohanatsukouseki.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasukanihikariwohanatsukouseki.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。くるくる大将軍で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kasettokonro.name": {
     "text": "カセットコンロ",
     "sourceHash": null,
@@ -2143,6 +2485,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kasoubaanaa.name": {
+    "text": "火槍バーナー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasoubaanaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasoubaanaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は炎属性ダメージを与えるとチーム全体が闘志を1重獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kataikouseki.name": {
+    "text": "固い鉱石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kataikouseki.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kataikouseki.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。強力削岩機で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.baddieboo.name": {
     "text": "カチコミボンプ",
     "sourceHash": null,
@@ -2157,6 +2535,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.baddieboo.body": {
     "text": "編成に加えられる[[bangboo]]。ロケットランチャーや火炎瓶で炎ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachaeria.name": {
+    "text": "「ガチャ」エリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachaeria.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachaeria.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ランダムなエリアにつながる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2413,6 +2809,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kan-atsushikisuitchi.name": {
+    "text": "感圧式スイッチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kan-atsushikisuitchi.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kan-atsushikisuitchi.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。スイッチの上に留まっている間だけ有効な仕掛け。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kankyakusekinobenchi.name": {
     "text": "観客席のベンチ",
     "sourceHash": null,
@@ -2427,6 +2841,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kankyakusekinobenchi.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵をブレイクするとデシベル値を10%獲得し、チーム全体が衝撃を2重獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kansatsupointo.name": {
+    "text": "観察ポイント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kansatsupointo.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kansatsupointo.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。次に進む経路を観察できる場所。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2517,6 +2949,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.deadly-assault.body": {
     "text": "[[agent]]を編成して強敵と戦うコンテンツ。挑戦内容や期間ごとの条件を確認して編成を組む。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikennauehemukausakeme.name": {
+    "text": "危険な上へ向かう裂け目",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikennauehemukausakeme.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikennauehemukausakeme.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。上層につながる裂け目で、通るには戦闘のクリアが必要。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2751,6 +3201,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kidoutai-herumetto.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時、チーム全体に自身の防御力150%分のシールドを生成する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounaingashuuseiki.name": {
+    "text": "「奇妙な因果修正器」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounaingashuuseiki.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounaingashuuseiki.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ギアコインを消費してイベントをランダムに生成する装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounakiri.name": {
+    "text": "奇妙な霧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounakiri.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounakiri.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。危険なワープポイント。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3241,6 +3727,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kiretabatterii.name": {
+    "text": "切れたバッテリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kiretabatterii.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kiretabatterii.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテル属性の状態異常蓄積効率を15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkyuubotan.name": {
+    "text": "緊急ボタン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkyuubotan.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkyuubotan.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。踏むとランダムな効果を得るボタン。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kingyonokakurega.name": {
+    "text": "金魚の隠れ家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kingyonokakurega.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kingyonokakurega.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプ連携スキルの与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gilded-blossom.name": {
     "text": "金メッキの花信",
     "sourceHash": null,
@@ -3547,6 +4087,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gurugurumawashiguruma.name": {
+    "text": "グルグル回し車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurugurumawashiguruma.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurugurumawashiguruma.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの状態異常蓄積効率を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kururru.name": {
     "text": "クルッル",
     "sourceHash": null,
@@ -3651,6 +4209,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.gunyou-googuru.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時にチーム全体が会心を2重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyousuitou.name": {
+    "text": "軍用水筒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyousuitou.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyousuitou.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は終結スキルの発動時に失ったHPの20%分のシールドを獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4087,6 +4663,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kouatsuzetsuenbuutsu.name": {
+    "text": "高圧絶縁ブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouatsuzetsuenbuutsu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouatsuzetsuenbuutsu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は現在HPの割合が自分より高い敵への与ダメージを20%、低い敵への与ダメージを10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.koukyuuaisupeeru.name": {
     "text": "高級アイスペール",
     "sourceHash": null,
@@ -4393,6 +4987,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kouyanomappu.name": {
+    "text": "荒野のマップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanomappu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanomappu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵の攻撃を受けるか極限支援を発動するとエネルギーを5Pt回復する。チーム全体で7秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.goyoku-shashu.name": {
     "text": "強欲射手",
     "sourceHash": null,
@@ -4479,6 +5091,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.void-hunter.body": {
     "text": "ホロウ災害の鎮圧に大きな功績のあった傑物に与えられる称号。現在の称号保持者には星見雅や葉瞬光がおり、初代の虚狩りは七人とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gokigennataanteeburu.name": {
+    "text": "ご機嫌なターンテーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gokigennataanteeburu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gokigennataanteeburu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの貫通率を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4573,6 +5203,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.koshoushitachokinbako.name": {
+    "text": "故障した貯金箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koshoushitachokinbako.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koshoushitachokinbako.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ギアコインを預け入れたり引き出したりできるが、引き出しが失敗する場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.goshinyoubureikugan.name": {
     "text": "護身用ブレイクガン",
     "sourceHash": null,
@@ -4663,6 +5311,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kowarekakenoshougaibutsu.name": {
+    "text": "壊れかけの障害物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowarekakenoshougaibutsu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowarekakenoshougaibutsu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。繰り返しぶつかることで壊せる障害物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretaadaputaa.name": {
+    "text": "壊れたアダプター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretaadaputaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretaadaputaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテルスタイルの基本レゾブレム1枚につきエーテル属性の状態異常蓄積効率を4%上げる。上限は32%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretajamingusouchi.name": {
+    "text": "壊れたジャミング装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretajamingusouchi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretajamingusouchi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕状態の敵の攻撃力を15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.konkisutadooru.name": {
     "text": "「コンキスタドール」",
     "sourceHash": null,
@@ -4749,6 +5451,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.konpenseitaa.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵の背後から攻撃を命中させると、エージェントの会心ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saiketsuki.name": {
+    "text": "「採血器」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saiketsuki.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saiketsuki.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。HPを消費してギアコインと交換できる装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4933,6 +5653,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sabaibarukitto.name": {
+    "text": "サバイバルキット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabaibarukitto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabaibarukitto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時に失ったHPの10%分のシールドを獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.overtimeboo.name": {
     "text": "サビザンボンプ",
     "sourceHash": null,
@@ -4947,6 +5685,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.overtimeboo.body": {
     "text": "編成に加えられる[[bangboo]]。パソコンデスクをぶつけて物理ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabitaondouki.name": {
+    "text": "錆びた音動機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabitaondouki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabitaondouki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5275,6 +6031,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shitahemukausakeme.name": {
+    "text": "下へ向かう裂け目",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shitahemukausakeme.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shitahemukausakeme.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。深層につながる裂け目。一度通ると引き返せない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shitahemukautsuuro.name": {
+    "text": "下へ向かう通路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shitahemukautsuuro.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shitahemukautsuuro.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。深層につながる通路。通った後に引き返せる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.six-shooter.name": {
     "text": "シックスシューター",
     "sourceHash": null,
@@ -5559,6 +6351,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.practiced-perfection.body": {
     "text": "[[anomaly]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加で攻撃力を30%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shudoukakigooriki.name": {
+    "text": "手動かき氷機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shudoukakigooriki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shudoukakigooriki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は砕氷ダメージを50%上げる。砕氷後に攻撃を命中させると氷属性の状態異常蓄積効率を5秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6211,6 +7021,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.jiritsurobokagi.name": {
+    "text": "自律ロボ-鍵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobokagi.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobokagi.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。鍵を使い資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsuroboketsuekisanpuru.name": {
+    "text": "自律ロボ-血液サンプル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsuroboketsuekisanpuru.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsuroboketsuekisanpuru.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。チームのHPを消費して資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobobakudan.name": {
+    "text": "自律ロボ-爆弾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobobakudan.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobobakudan.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。爆弾を使い資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsuroborezoburemu.name": {
+    "text": "自律ロボ-レゾブレム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsuroborezoburemu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsuroborezoburemu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。レゾブレムを使い資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.new-eridu.name": {
     "text": "新エリー都",
     "sourceHash": null,
@@ -6477,6 +7359,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.swing-jazz.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果はエネルギー自動回復を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.suupaarandamueria.name": {
+    "text": "「スーパーランダム」エリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.suupaarandamueria.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.suupaarandamueria.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ランダムなエリアにつながる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6931,6 +7831,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sekyuriteidoa.name": {
+    "text": "セキュリティドア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sekyuriteidoa.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sekyuriteidoa.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。鍵で開ける施錠されたドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.select-store.name": {
     "text": "セレクトストア",
     "sourceHash": null,
@@ -6999,6 +7917,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.early-access.body": {
     "text": "条件を満たすと、一部メインストーリーをクイック体験できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.senjutsuyoutogewana.name": {
+    "text": "戦術用トゲ罠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.senjutsuyoutogewana.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.senjutsuyoutogewana.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。通るとHPが減少する罠。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7255,6 +8191,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.taisessouseitebukuro.name": {
+    "text": "耐切創性手袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.taisessouseitebukuro.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.taisessouseitebukuro.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援の発動時またはシールドがある時、与ダメージを20秒間15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.cheesetopia.name": {
     "text": "ダイナー「チートピア」",
     "sourceHash": null,
@@ -7359,6 +8313,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.spectral-gaze.body": {
     "text": "「[[stun-specialty]]」向けの[[w-engine]]。Ver.1.6の限定[[w-engine]]として告知された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dasshutonneru.name": {
+    "text": "ダッシュトンネル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dasshutonneru.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dasshutonneru.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの会心ダメージを24%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7611,6 +8583,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.investigation-points.body": {
     "text": "零号ホロウの調査で獲得するポイント。[[withered-domain]]に週間の獲得上限が設けられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousen-eria.name": {
+    "text": "「挑戦」エリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousen-eria.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousen-eria.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。挑戦エリアへ向かう通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8155,6 +9145,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tentoushiteiruraito.name": {
+    "text": "点灯しているライト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tentoushiteiruraito.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tentoushiteiruraito.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。点灯中のライト。悪意を持つ幽霊を追い払える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.denrikaradasetoria.name": {
     "text": "電離体・セトリア",
     "sourceHash": null,
@@ -8295,6 +9303,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ionized-doppelganger-jane.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は物理。耐性は氷。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doabureikaa.name": {
+    "text": "ドアブレイカー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doabureikaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doabureikaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は回避支援の極限視界を5秒まで延ばし、パリィ支援のブレイク値を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8587,6 +9613,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tokubetsuhokyuukoshou.name": {
+    "text": "特別補給-故障",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuukoshou.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuukoshou.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。物資をランダムに獲得する代わりにHPを失う補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuushinshoku.name": {
+    "text": "特別補給-侵蝕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuushinshoku.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuushinshoku.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。少量の物資を得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuusutandaado.name": {
+    "text": "特別補給-スタンダード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuusutandaado.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuusutandaado.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ランダムな物資を得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuutajuubako.name": {
+    "text": "特別補給-多重箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuutajuubako.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuutajuubako.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ランダムな物資を複数回得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuutorappu.name": {
+    "text": "特別補給-トラップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuutorappu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuutorappu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。開けると戦術用トゲ罠が放たれる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuupuraguin.name": {
+    "text": "特別補給-プラグイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuupuraguin.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuupuraguin.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ボンプのプラグインがランダムに入っている補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuurokkuchuu.name": {
+    "text": "特別補給-ロック中",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuurokkuchuu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokubetsuhokyuurokkuchuu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。開けるのに鍵が必要で、ランダムな物資を得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tokumugoei.name": {
     "text": "特務護衛",
     "sourceHash": null,
@@ -8637,6 +9789,132 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.thorned-rose.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果は防御力を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoaangoukakii.name": {
+    "text": "閉ざされたドア-暗号化キー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoaangoukakii.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoaangoukakii.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。特定の鍵でのみ開けられるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoakarakuri.name": {
+    "text": "閉ざされたドア-からくり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoakarakuri.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoakarakuri.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。通るには3つのからくりを揃える必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoazaisan.name": {
+    "text": "閉ざされたドア-財産",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoazaisan.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoazaisan.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。通るにはギアコインを支払う必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoashinshoku.name": {
+    "text": "閉ざされたドア-侵蝕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoashinshoku.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoashinshoku.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。無理に開けると侵蝕症状が増減するドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoazensen.name": {
+    "text": "閉ざされたドア-善戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoazensen.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoazensen.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。前回の戦いで好成績を収める必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoanazotoki.name": {
+    "text": "閉ざされたドア-謎解き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoanazotoki.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoanazotoki.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。通るにはギミックを作動させる必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoapasuwaado.name": {
+    "text": "閉ざされたドア-パスワード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoapasuwaado.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tozasaretadoapasuwaado.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。正しいパスワードの入力が必要なドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9055,6 +10333,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tomattataimaa.name": {
+    "text": "止まったタイマー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tomattataimaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tomattataimaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテル属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.drive-disc.name": {
     "text": "ドライバディスク",
     "sourceHash": null,
@@ -9163,6 +10459,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nagaihakinmotsu.name": {
+    "text": "長居は禁物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nagaihakinmotsu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nagaihakinmotsu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。現在の特殊エリアから離れる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.naguriya.name": {
     "text": "殴り屋",
     "sourceHash": null,
@@ -9177,6 +10491,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.naguriya.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は氷・物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.namigatanotsumetogi.name": {
+    "text": "波型の爪とぎ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.namigatanotsumetogi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.namigatanotsumetogi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの攻撃力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9289,6 +10621,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nettoranchaa.name": {
+    "text": "ネットランチャー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nettoranchaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nettoranchaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕中の敵に攻撃を当てると与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hellfire-gears.name": {
     "text": "燃獄ギア",
     "sourceHash": null,
@@ -9357,6 +10707,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.flamemaker-shaker.body": {
     "text": "「異常」の[[specialty|特性]]に対応する[[w-engine]]。Ver.1.2の[[w-engine-channel]]で期間限定で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikyotokashitatatemono.name": {
+    "text": "廃墟と化した建物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikyotokashitatatemono.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikyotokashitatatemono.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。爆弾で壊せる障害物。レゾブレムが現れる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9469,6 +10837,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hagatame.name": {
+    "text": "歯固め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hagatame.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hagatame.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの攻撃が敵に命中するとエージェントのその敵への与ダメージを10秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.steel-cushion.name": {
     "text": "鋼の肉球",
     "sourceHash": null,
@@ -9577,6 +10963,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hasonshitachippu.name": {
+    "text": "破損したチップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hasonshitachippu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hasonshitachippu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキルを発動するとチーム全体の異常マスタリーを15秒間25Pt上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bassaiki.name": {
     "text": "伐採機",
     "sourceHash": null,
@@ -9627,6 +11031,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.battery-charge.body": {
     "text": "[[combat-simulation]]などの挑戦に関係する資源。足りない場合は[[reserve-battery]]を使って補充できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatsudenkisoudenchuu.name": {
+    "text": "発電機-送電中",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatsudenkisoudenchuu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatsudenkisoudenchuu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。エーテル燃料が装填され、電力供給を回復した発電装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatsudenkiteishichuu.name": {
+    "text": "発電機-停止中",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatsudenkiteishichuu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatsudenkiteishichuu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。エーテル燃料が装填されていない発電装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9789,6 +11229,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.panikku-dainamaito.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの会心ダメージを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanenonekojarashi.name": {
+    "text": "羽の猫じゃらし",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanenonekojarashi.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanenonekojarashi.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプ連携スキルを発動するとボンプの与ダメージを30秒間40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10045,6 +11503,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hijouyoukaichuudentou.name": {
+    "text": "非常用懐中電灯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hijouyoukaichuudentou.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hijouyoukaichuudentou.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はHPが50%未満なら与ダメージを15%上げ、50%を超えるなら5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hizuki-no-ginkan.name": {
     "text": "緋月の銀棺",
     "sourceHash": null,
@@ -10135,6 +11611,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hyoushokuguroobu.name": {
+    "text": "氷触グローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyoushokuguroobu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyoushokuguroobu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は氷痕が発動すると氷属性ダメージを追加で40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyouchuujuu.name": {
+    "text": "氷柱銃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyouchuujuu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyouchuujuu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は砕氷の発動時、対象がブレイク中でなければ衝撃力の140%分のブレイク値を追加する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hirameku-raikou.name": {
     "text": "閃く雷光",
     "sourceHash": null,
@@ -10221,6 +11733,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.faarubauteichikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。耐性は電気。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaipiikinkyuubotan.name": {
+    "text": "VIP緊急ボタン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaipiikinkyuubotan.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaipiikinkyuubotan.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。踏むとランダムな効果を得るボタン。複数回踏める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaipiichokinbako.name": {
+    "text": "VIP貯金箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaipiichokinbako.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaipiichokinbako.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ギアコインを預け入れたり引き出したりできる設備。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10419,6 +11967,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.fudatsuki-naguriya.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性を持つ[[attribute|属性]]は氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.futsuunokouseki.name": {
+    "text": "普通の鉱石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.futsuunokouseki.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.futsuunokouseki.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。削岩機で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10653,6 +12219,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.purukura.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性は氷。資料上の陣営は「暴徒」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furubitazoufukuki.name": {
+    "text": "古びた増幅器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furubitazoufukuki.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furubitazoufukuki.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は異常マスタリー1Ptにつきエーテル属性ダメージを0.2%上げる。上限は30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11107,6 +12691,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.boukannebukuro.name": {
+    "text": "防寒寝袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boukannebukuro.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boukannebukuro.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントのHP上限を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boukanrisutogaado.name": {
+    "text": "防寒リストガード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boukanrisutogaado.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boukanrisutogaado.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃を受けた時にHPが25%以下ならHP上限の15%分のシールドを10秒間生成する。1戦闘につきエージェントごとに1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.defense.name": {
     "text": "防護",
     "sourceHash": null,
@@ -11121,6 +12741,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.defense.body": {
     "text": "[[specialty|特性]]のひとつ。味方の生存を助ける能力などを持つエージェントが属する。効果は[[agent]]ごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houkoutenkansouchi.name": {
+    "text": "方向転換装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houkoutenkansouchi.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houkoutenkansouchi.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。ギミックの向きを変更できる装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12169,6 +13807,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.michishirubenoakari.name": {
+    "text": "道しるべの灯り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.michishirubenoakari.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.michishirubenoakari.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は失ったHP10%につき会心ダメージを8%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mitsuryousha.name": {
     "text": "密猟者",
     "sourceHash": null,
@@ -12327,6 +13983,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.meihakitto.body": {
     "text": "命破タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meimu.name": {
+    "text": "迷霧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meimu.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meimu.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。安全にワープできる地点。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12709,6 +14383,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.youenguroobu.name": {
+    "text": "熔炎グローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.youenguroobu.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.youenguroobu.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は闘志を所持している時、敵を熱傷にすると熱傷ダメージの発生間隔を30%短縮する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.youkeikaiaamaahatei.name": {
     "text": "要警戒・アーマーハティ",
     "sourceHash": null,
@@ -12871,6 +14563,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.yokuseiburesuretto.name": {
+    "text": "抑制ブレスレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yokuseiburesuretto.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yokuseiburesuretto.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルの発動時、チーム全体が活性を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.reserve-battery.name": {
     "text": "予備バッテリー",
     "sourceHash": null,
@@ -12903,6 +14613,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.yobi-mashingan.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃を命中させて会心が出ると、その敵の攻撃力を10秒間15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yobirin.name": {
+    "text": "呼び鈴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yobirin.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yobirin.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は戦闘用またはサポートボンプ1匹につきボンプの攻撃力を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13087,6 +14815,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.risettobotan.name": {
+    "text": "リセットボタン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.risettobotan.summary": {
+    "text": "TVアレイモードで登場する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.risettobotan.body": {
+    "text": "ホロウのTVアレイモードに登場する要素。特定エリア内のギミックを復元できるボタン。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bangvolver.name": {
     "text": "リボルバボンプ",
     "sourceHash": null,
@@ -13231,6 +14977,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.reezaapointaa.name": {
+    "text": "レーザーポインター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reezaapointaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reezaapointaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はアクティブスキルまたはボンプ連携スキル発動時に出場中エージェントのエネルギーを10Pt回復する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.resonaboo.name": {
     "text": "レゾナンボンプ",
     "sourceHash": null,
@@ -13263,6 +15027,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.resonium.body": {
     "text": "[[lost-void]]では武装とともに特殊な効果をもたらし、エージェントの戦闘を助ける。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rekkashitafirutaa.name": {
+    "text": "劣化したフィルター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rekkashitafirutaa.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rekkashitafirutaa.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテル属性ダメージを与えるとチーム全体が活性を1重獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13443,6 +15225,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.waifei-peninsula.body": {
     "text": "[[new-eridu]]の西にある半島。澄輝坪や随変寺があり、近海にはレムニアンホロウが存在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waretadisuku.name": {
+    "text": "割れたディスク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waretadisuku.summary": {
+    "text": "枯渇の都で登場するレゾブレム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waretadisuku.body": {
+    "text": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕の継続時間を2秒延長する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

@@ -163,6 +163,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aoironosenryou.name": {
+    "text": "青色の染料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoironosenryou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoironosenryou.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aobunazai.name": {
+    "text": "青ブナ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aobunazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aobunazai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akaironosenryou.name": {
+    "text": "赤色の染料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akaironosenryou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akaironosenryou.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.staff-of-the-scarlet-sands.name": {
     "text": "赤砂の杖",
     "sourceHash": null,
@@ -213,6 +267,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-daybreak-chronicles.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akahikinikuesa.name": {
+    "text": "赤挽肉餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akahikinikuesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akahikinikuesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -303,6 +375,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ashapan.body": {
     "text": "星4の料理。レシピの入手方法として「「七色のびのび像」の豪華な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.asshienroriniazai.name": {
+    "text": "アッシェンロリニア材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.asshienroriniazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.asshienroriniazai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1171,6 +1261,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.viparyasu.name": {
+    "text": "ヴィパリャス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyasu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyasu.body": {
+    "text": "ヴァナラーナなどで採集でき、アランナラに渡す用途がある植物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.memory-of-dust.name": {
     "text": "浮世の錠",
     "sourceHash": null,
@@ -1477,6 +1585,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.enbaaesa.name": {
+    "text": "エンバー餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaaesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaaesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaakoafurawaa.name": {
+    "text": "エンバーコアフラワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaakoafurawaa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaakoafurawaa.body": {
+    "text": "野外で採集できる料理用の素材。聖火競技場のチントリからも購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.song-of-the-vigil.name": {
     "text": "遠望の歌",
     "sourceHash": null,
@@ -1747,6 +1891,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.otogizai.name": {
+    "text": "御伽材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otogizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otogizai.body": {
+    "text": "調度品の製作に使う木材。ヤシオリ島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.onikabuto.name": {
     "text": "オニカブトムシ",
     "sourceHash": null,
@@ -1945,6 +2107,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kaisou.name": {
+    "text": "海草",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaisou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaisou.body": {
+    "text": "料理や製作に関係する素材。稲妻の海域で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kairagi-fiery-might.name": {
     "text": "海乱鬼・炎威",
     "sourceHash": null,
@@ -2013,6 +2193,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kausa.body": {
     "text": "星3の料理。レシピの入手方法として「硫晶の支脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaedezai.name": {
+    "text": "楓材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaedezai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaedezai.body": {
+    "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaeru.name": {
+    "text": "カエル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaeru.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaeru.body": {
+    "text": "淡水域で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2431,6 +2647,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kabazai.name": {
+    "text": "樺材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kabazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kabazai.body": {
+    "text": "調度品の製作に使う木材。蒼風の高地で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.electro-slime.name": {
     "text": "雷スライム",
     "sourceHash": null,
@@ -2571,6 +2805,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.karafurumakaron.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karamatsuzai.name": {
+    "text": "カラマツ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karamatsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karamatsuzai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2773,6 +3025,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kanpaseki.name": {
+    "text": "寒波石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanpaseki.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanpaseki.body": {
+    "text": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.peak-patrol-song.name": {
     "text": "岩峰を巡る歌",
     "sourceHash": null,
@@ -2805,6 +3075,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.skysplit-gembloom.body": {
     "text": "[[natlan]]で採れる育成素材。豊穣の邦の周辺などで採集できる。ヴァレサの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanroesa.name": {
+    "text": "甘露餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanroesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanroesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiironosenryou.name": {
+    "text": "黄色の染料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiironosenryou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiironosenryou.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2863,6 +3169,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kikouzai.name": {
+    "text": "輝光材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kikouzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kikouzai.body": {
+    "text": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sanctifying-elixir.name": {
     "text": "祈聖のエリクシル",
     "sourceHash": null,
@@ -2913,6 +3237,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kitain-cross-spear.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[elemental-mastery]]を110伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko.name": {
+    "text": "キノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2971,6 +3313,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kyakusazai.name": {
+    "text": "却砂材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyakusazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyakusazai.body": {
+    "text": "調度品の製作に使う木材。珉林で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.retracing-bolide.name": {
     "text": "逆飛びの流星",
     "sourceHash": null,
@@ -2985,6 +3345,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.retracing-bolide.body": {
     "text": "2セット効果でシールド強化+35%。4セット効果では、シールド状態の時、通常攻撃と重撃のダメージ+40%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyabetsu.name": {
+    "text": "キャベツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyabetsu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyabetsu.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3277,6 +3655,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kiramekiesa.name": {
+    "text": "きらめき餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiramekiesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiramekiesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mistsplitter-reforged.name": {
     "text": "霧切の廻光",
     "sourceHash": null,
@@ -3291,6 +3687,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mistsplitter-reforged.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyosou.name": {
+    "text": "キンギョソウ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyosou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyosou.body": {
+    "text": "料理や製作に関係する素材。水辺で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3529,6 +3943,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kujakuzai.name": {
+    "text": "孔雀材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kujakuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kujakuzai.body": {
+    "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fractured-halo.name": {
     "text": "砕け散る光輪",
     "sourceHash": null,
@@ -3543,6 +3975,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fractured-halo.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kudamonoesa.name": {
+    "text": "果物餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kudamonoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kudamonoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3651,6 +4101,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gureinchippusu.body": {
     "text": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinnomi.name": {
+    "text": "グレインの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinnomi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinnomi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4195,6 +4663,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.goukazai.name": {
+    "text": "業果材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.goukazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.goukazai.body": {
+    "text": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.scarlet-proof.name": {
     "text": "紅血の証",
     "sourceHash": null,
@@ -4281,6 +4767,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lions-roar.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルで攻撃力を41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouhakujuzai.name": {
+    "text": "コウハクジュ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouhakujuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouhakujuzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4645,6 +5149,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.komugi.name": {
+    "text": "小麦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.konsomesuupu.name": {
     "text": "コンソメスープ",
     "sourceHash": null,
@@ -4767,6 +5289,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.verdict.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで[[crit-rate]]を22.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zaitounmomo.name": {
+    "text": "ザイトゥン桃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zaitounmomo.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zaitounmomo.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4947,6 +5487,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dialogues-of-the-desert-sages.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルでHPを41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samaaookuzai.name": {
+    "text": "サマーオーク材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samaaookuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samaaookuzai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5473,6 +6031,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shukueika.name": {
+    "text": "宿影花",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shukueika.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shukueika.body": {
+    "text": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.defenders-will.name": {
     "text": "守護の心",
     "sourceHash": null,
@@ -5563,6 +6139,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shoukaku.name": {
+    "text": "晶核",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoukaku.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoukaku.body": {
+    "text": "晶蝶を捕まえることで入手でき、合成や鍛造に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.crystal-marrow.name": {
     "text": "晶化骨髄",
     "sourceHash": null,
@@ -5577,6 +6171,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.crystal-marrow.body": {
     "text": "[[inazuma]]で採れる育成素材。ヤシオリ島の大蛇の骨の周辺などで採集できる。早柚やアーロイの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shougozai.name": {
+    "text": "証悟材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shougozai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shougozai.body": {
+    "text": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5631,6 +6243,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.clash-of-kings.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[crit-rate]]を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shokoatourunotane.name": {
+    "text": "ショコアトゥルの種",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shokoatourunotane.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shokoatourunotane.body": {
+    "text": "野外で採集できる料理用の素材。聖火競技場のチントリからも購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirakabazai.name": {
+    "text": "白樺材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirakabazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirakabazai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirubaashidaazai.name": {
+    "text": "シルバーシダー材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirubaashidaazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirubaashidaazai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5851,6 +6517,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.suiitofurawaa.name": {
+    "text": "スイートフラワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitofurawaa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitofurawaa.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikazai.name": {
+    "text": "萃華材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikazai.body": {
+    "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.suigyoku-fukubukuro.name": {
     "text": "翠玉福袋",
     "sourceHash": null,
@@ -5865,6 +6567,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.suigyoku-fukubukuro.body": {
     "text": "伝説任務「モンド美食の旅」でレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikouzai.name": {
+    "text": "垂香材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikouzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikouzai.body": {
+    "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5901,6 +6621,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.suishou-ebi.body": {
     "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishounokatamari.name": {
+    "text": "水晶の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishounokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishounokatamari.body": {
+    "text": "野外で採集でき、鍛造や合成に使う鉱石。風龍廃墟が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5977,6 +6715,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sugizai.name": {
+    "text": "杉材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sugizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sugizai.body": {
+    "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suppaiorenjinoesa.name": {
+    "text": "すっぱいオレンジの餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suppaiorenjinoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suppaiorenjinoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.suteeki.name": {
     "text": "ステーキ",
     "sourceHash": null,
@@ -6031,6 +6805,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sunoopopurazai.name": {
+    "text": "スノーポプラ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunoopopurazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunoopopurazai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.supaakuringu-berii-juusu.name": {
     "text": "スパークリングベリージュース",
     "sourceHash": null,
@@ -6067,6 +6859,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.supinerugureinnoesa.name": {
+    "text": "スピネルグレインの餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerugureinnoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerugureinnoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerunomi.name": {
+    "text": "スピネルの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerunomi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerunomi.body": {
+    "text": "料理や製作に関係する素材。液体燃素エリアで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.supearibu-no-roosuto.name": {
     "text": "スペアリブのロースト",
     "sourceHash": null,
@@ -6085,6 +6913,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sumireuri.name": {
+    "text": "スミレウリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumireuri.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumireuri.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sumeru.name": {
     "text": "スメール",
     "sourceHash": null,
@@ -6099,6 +6945,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sumeru.body": {
     "text": "[[teyvat]]の地域の一つ。雨林や砂漠のある国として紹介されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeeruroozu.name": {
+    "text": "スメールローズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeeruroozu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeeruroozu.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6171,6 +7035,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rightful-reward.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルでHPを27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiginkouseki.name": {
+    "text": "星銀鉱石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiginkouseki.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiginkouseki.body": {
+    "text": "ドラゴンスパインで採集でき、鍛造や木材変転に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6387,6 +7269,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.apprentices-notes.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は185。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seihakunoesa.name": {
+    "text": "清白の餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seihakunoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seihakunoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7165,6 +8065,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.somarunoesa.name": {
+    "text": "ソマルの餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.alley-hunter.name": {
     "text": "ダークアレイの狩人",
     "sourceHash": null,
@@ -7215,6 +8133,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-alley-flash.body": {
     "text": "Lv.90の基礎攻撃力は620。同レベルで[[elemental-mastery]]を55伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon.name": {
+    "text": "ダイコン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7287,6 +8223,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wanderers-troupe.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は元素熟知を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takezai.name": {
+    "text": "竹材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takezai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takezai.body": {
+    "text": "調度品の製作に使う木材。碧水の原で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takenoko.name": {
+    "text": "タケノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takenoko.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takenoko.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7377,6 +8349,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tamayuratei-no-ohanashi.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[energy-recharge]]を30.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisukuzai.name": {
+    "text": "タマリスク材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisukuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisukuzai.body": {
+    "text": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7705,6 +8695,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chuuoutairikukatatekennogenkei.name": {
+    "text": "中央大陸片手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikukatatekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikukatatekennogenkei.body": {
+    "text": "片手剣の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikunagaebukinogenkei.name": {
+    "text": "中央大陸長柄武器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikunagaebukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikunagaebukinogenkei.body": {
+    "text": "長柄武器の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuhoukinogenkei.name": {
+    "text": "中央大陸法器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuhoukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuhoukinogenkei.body": {
+    "text": "法器の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuyuminogenkei.name": {
+    "text": "中央大陸弓の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuyuminogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuyuminogenkei.body": {
+    "text": "弓の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuryoutekennogenkei.name": {
+    "text": "中央大陸両手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuryoutekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuryoutekennogenkei.body": {
+    "text": "両手剣の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.chuugen-no-motsuyaki.name": {
     "text": "中原のもつ焼き",
     "sourceHash": null,
@@ -7791,6 +8871,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.aggravate.body": {
     "text": "[[quicken|激化状態]]に雷が作用すると発生し、反応を起こした雷元素攻撃の基礎ダメージを増加させる。[[elemental-mastery]]も増加量に関わる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouchounohane.name": {
+    "text": "蝶々の羽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouchounohane.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouchounohane.body": {
+    "text": "野外で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8191,6 +9289,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.deetsu.name": {
+    "text": "デーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsu.body": {
+    "text": "料理や製作に関係する素材。スメールの砂漠のオアシスで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.deetsunan.name": {
     "text": "デーツナン",
     "sourceHash": null,
@@ -8263,6 +9379,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tetsunokatamari.name": {
+    "text": "鉄の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tetsunokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tetsunokatamari.body": {
+    "text": "野外で採集でき、鍛造や調度品の製作に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.iron-sting.name": {
     "text": "鉄蜂の刺し",
     "sourceHash": null,
@@ -8295,6 +9429,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.celestial-gift.body": {
     "text": "2セット効果で元素チャージ効率+20%。4セット効果では、「魔女の課題」をクリアしている場合、元素スキル発動で装備者の元素ダメージ+20%をチーム全員に20秒間付与する。魔導秘儀では最大40%まで強化される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denkisuishou.name": {
+    "text": "電気水晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denkisuishou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denkisuishou.body": {
+    "text": "崖の下などで採集でき、鍛造や合成に使う素材。炎元素を付着させるなどして破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8655,6 +9807,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mourning-flower.body": {
     "text": "[[sumeru]]で採れる育成素材。蒼漠の囿土の水辺などに咲く。カーヴェの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toochizai.name": {
+    "text": "トーチ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toochizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toochizai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokagenoshippo.name": {
+    "text": "トカゲのしっぽ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokagenoshippo.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokagenoshippo.body": {
+    "text": "トカゲを捕まえることで入手でき、合成や鍛造に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9055,6 +10243,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nattsu.name": {
+    "text": "ナッツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nattsu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nattsu.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.natsumeyashikyandi.name": {
     "text": "ナツメヤシキャンディ",
     "sourceHash": null,
@@ -9181,6 +10387,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ninjin.name": {
+    "text": "ニンジン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ninjin-oniku-haniisotee.name": {
     "text": "ニンジンとお肉のハニーソテー",
     "sourceHash": null,
@@ -9195,6 +10419,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ninjin-oniku-haniisotee.body": {
     "text": "依頼任務や伝説任務でレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nunozai.name": {
+    "text": "布材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nunozai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nunozai.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9343,6 +10585,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.haenogijie.name": {
+    "text": "ハエの疑似餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haenogijie.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haenogijie.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hagisu.name": {
     "text": "ハギス",
     "sourceHash": null,
@@ -9447,6 +10707,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hakushin-ring.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[energy-recharge]]を30.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakutetsunokatamari.name": {
+    "text": "白鉄の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakutetsunokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakutetsunokatamari.body": {
+    "text": "野外で採集でき、鍛造や調度品の製作に使う鉱石。望風山地や奔狼領が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9559,6 +10837,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hasunokataku.name": {
+    "text": "ハスの花托",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunokataku.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunokataku.body": {
+    "text": "料理や製作に関係する素材。水辺で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hasu-no-hana-pai.name": {
     "text": "ハスの花パイ",
     "sourceHash": null,
@@ -9667,6 +10963,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hakkouzui.name": {
+    "text": "発光髄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakkouzui.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakkouzui.body": {
+    "text": "野外で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.spring-of-the-first-dewdrop.name": {
     "text": "初露の源",
     "sourceHash": null,
@@ -9681,6 +10995,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.spring-of-the-first-dewdrop.body": {
     "text": "[[fontaine]]で採れる育成素材。モルテ地区の水中で集められる。ナヴィアの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harranomi.name": {
+    "text": "ハッラの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harranomi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harranomi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9951,6 +11283,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.master-key.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで[[energy-recharge]]を61.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piichikokonattsuzai.name": {
+    "text": "ピーチココナッツ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piichikokonattsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piichikokonattsuzai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11143,6 +12493,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.puryuirootasu.name": {
+    "text": "プリュイロータス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puryuirootasu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puryuirootasu.body": {
+    "text": "水辺で採集できる植物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furuutsunekutaa.name": {
     "text": "フルーツネクター",
     "sourceHash": null,
@@ -11175,6 +12543,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.bureizu-miitoshichuu.body": {
     "text": "星3の料理。レシピの入手方法として「ウィッツトリの丘の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fureimubomuzai.name": {
+    "text": "フレイムボム材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fureimubomuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fureimubomuzai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11229,6 +12615,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.prospectors-drill.body": {
     "text": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heezerunattsuzai.name": {
+    "text": "ヘーゼルナッツ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heezerunattsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heezerunattsuzai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11611,6 +13015,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hokurikukatatekennogenkei.name": {
+    "text": "北陸片手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikukatatekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikukatatekennogenkei.body": {
+    "text": "片手剣の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikunagaebukinogenkei.name": {
+    "text": "北陸長柄武器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikunagaebukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikunagaebukinogenkei.body": {
+    "text": "長柄武器の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuhoukinogenkei.name": {
+    "text": "北陸法器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuhoukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuhoukinogenkei.body": {
+    "text": "法器の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuyuminogenkei.name": {
+    "text": "北陸弓の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuyuminogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuyuminogenkei.body": {
+    "text": "弓の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuryoutekennogenkei.name": {
+    "text": "北陸両手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuryoutekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuryoutekennogenkei.body": {
+    "text": "両手剣の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pocket-grimoire.name": {
     "text": "ポケット魔導書",
     "sourceHash": null,
@@ -11715,6 +13209,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.astral-vultures-crimson-plumage.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。同祈願の軌定対象に選べる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bodaijuzai.name": {
+    "text": "菩提樹材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bodaijuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bodaijuzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11899,6 +13411,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.howaitoasshuzai.name": {
+    "text": "ホワイトアッシュ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoasshuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoasshuzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoookuzai.name": {
+    "text": "ホワイトオーク材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoookuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoookuzai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.howaitosoosu-potofu.name": {
     "text": "ホワイトソースポトフ",
     "sourceHash": null,
@@ -12007,6 +13555,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mashounokatamari.name": {
+    "text": "魔晶の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashounokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashounokatamari.body": {
+    "text": "野外で採集でき、鍛造や木材変転に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.god.name": {
     "text": "魔神",
     "sourceHash": null,
@@ -12039,6 +13605,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.makkuro-tamago.body": {
     "text": "星1の料理。レシピの入手方法として「アトクパンの大地でロント挑戦クリア」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsuzai.name": {
+    "text": "松材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsuzai.body": {
+    "text": "調度品の製作に使う木材。ドラゴンスパインで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake.name": {
+    "text": "松茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12111,6 +13713,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.magic-guide.body": {
     "text": "Lv.90の基礎攻撃力は354。同レベルで[[elemental-mastery]]を187伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marukottosou.name": {
+    "text": "マルコット草",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marukottosou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marukottosou.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marouzai.name": {
+    "text": "マロウ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marouzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marouzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12277,6 +13915,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.minebarizai.name": {
+    "text": "ミネバリ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minebarizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minebarizai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fruitful-hook.name": {
     "text": "実りの鉤鉈",
     "sourceHash": null,
@@ -12309,6 +13965,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mirukiikinokokurisuputawaa.body": {
     "text": "星3の料理。レシピの入手方法として「メールにて配布(2022/08/29)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto.name": {
+    "text": "ミント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12475,6 +14149,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.murasakisuishounokatamari.name": {
+    "text": "紫水晶の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.murasakisuishounokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.murasakisuishounokatamari.body": {
+    "text": "野外で採集でき、鍛造や合成に使う鉱石。鳴神島が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.namecard.name": {
     "text": "名刺の飾り紋",
     "sourceHash": null,
@@ -12507,6 +14199,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.medoviku.body": {
     "text": "星3の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mentemashinariinosenkoutsurie.name": {
+    "text": "メンテマシナリーの閃光釣り餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mentemashinariinosenkoutsurie.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mentemashinariinosenkoutsurie.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12727,6 +14437,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yashizai.name": {
+    "text": "ヤシ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yashizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yashizai.body": {
+    "text": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ring-of-yaxche.name": {
     "text": "ヤシュチェの環",
     "sourceHash": null,
@@ -12925,6 +14653,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yumemizai.name": {
+    "text": "夢見材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemizai.body": {
+    "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.melt.name": {
     "text": "溶解",
     "sourceHash": null,
@@ -12997,6 +14743,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.raimugi.name": {
+    "text": "ライ麦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimugi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimugi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.flower-of-paradise-lost.name": {
     "text": "楽園の絶花",
     "sourceHash": null,
@@ -13029,6 +14793,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fading-twilight.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[energy-recharge]]を30.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.razuberii.name": {
+    "text": "ラズベリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.razuberii.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.razuberii.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13695,6 +15477,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.romaritime-flower.body": {
     "text": "[[fontaine]]で採れる育成素材。地上で閉じている花には水[[element]]を当てると採集できる。フレミネやシグウィンの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.waamunogijie.name": {
+    "text": "ワームの疑似餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.waamunogijie.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.waamunogijie.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

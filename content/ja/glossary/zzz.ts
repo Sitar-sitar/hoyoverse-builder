@@ -120,6 +120,36 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.aarupiijiirokettodan.name",
+    "ja": "RPGロケット弾",
+    "context": "glossary zzz term aarupiijiirokettodan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aarupiijiirokettodan.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term aarupiijiirokettodan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aarupiijiirokettodan.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は会心が出た時に与えるブレイク値を3秒間10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term aarupiijiirokettodan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.aisupakku.name",
     "ja": "アイスパック",
     "context": "glossary zzz term aisupakku: Japanese official term name",
@@ -141,6 +171,36 @@ const block0: SourceText[] = [
     "id": "term.zzz.aisupakku.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を凍結させると防御力を5%上げる。最大4重まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term aisupakku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.aisuboorumeekaa.name",
+    "ja": "アイスボールメーカー",
+    "context": "glossary zzz term aisuboorumeekaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aisuboorumeekaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term aisuboorumeekaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aisuboorumeekaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は終結スキルの後、命中した敵へ氷属性ダメージを与えると氷痕を36重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term aisuboorumeekaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -744,6 +804,36 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.iiemupiigureneedo.name",
+    "ja": "EMPグレネード",
+    "context": "glossary zzz term iiemupiigureneedo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.iiemupiigureneedo.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term iiemupiigureneedo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.iiemupiigureneedo.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの電気属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term iiemupiigureneedo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.ikareruotoko.name",
     "ja": "「怒れる男」",
     "context": "glossary zzz term ikareruotoko: Japanese official term name",
@@ -771,6 +861,36 @@ const block0: SourceText[] = [
     "protectedTokens": [
       "[[attribute|",
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.ikirukibounohonoo.name",
+    "ja": "生きる希望の炎",
+    "context": "glossary zzz term ikirukibounohonoo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ikirukibounohonoo.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term ikirukibounohonoo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ikirukibounohonoo.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は失ったHP10%につき与ダメージを5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ikirukibounohonoo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -871,7 +991,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.zzz.anomaly-mastery.summary",
     "ja": "属性異常の蓄積効率に影響するステータス。",
@@ -922,6 +1045,63 @@ const block0: SourceText[] = [
       "[[anomaly-mastery]]",
       "[[attribute-anomaly|"
     ]
+  },
+  {
+    "id": "term.zzz.inuyoufurisubii.name",
+    "ja": "犬用フリスビー",
+    "context": "glossary zzz term inuyoufurisubii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.inuyoufurisubii.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term inuyoufurisubii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.inuyoufurisubii.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時にボンプの会心率を10秒間12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term inuyoufurisubii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.ingashuuseiki.name",
+    "ja": "「因果修正器」",
+    "context": "glossary zzz term ingashuuseiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ingashuuseiki.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term ingashuuseiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ingashuuseiki.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。周囲のイベントを更新できる装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ingashuuseiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.proxy-level.name",
@@ -987,10 +1167,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.zzz.vision-corporation.summary",
     "ja": "旧都地下鉄改修工事を請け負った建設会社。",
@@ -1004,6 +1181,60 @@ const block1: SourceText[] = [
     "id": "term.zzz.vision-corporation.body",
     "ja": "比較的大手の建設会社。旧都地下鉄改修工事で住民を巻き込む爆破計画が明るみに出て頓挫した。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term vision-corporation: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uehemukausakeme.name",
+    "ja": "上へ向かう裂け目",
+    "context": "glossary zzz term uehemukausakeme: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uehemukausakeme.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term uehemukausakeme: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uehemukausakeme.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。上層につながる裂け目。一度通ると引き返せない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term uehemukausakeme: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uehemukautsuuro.name",
+    "ja": "上へ向かう通路",
+    "context": "glossary zzz term uehemukautsuuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uehemukautsuuro.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term uehemukautsuuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uehemukautsuuro.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。上層につながる通路。通った後に引き返せる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term uehemukautsuuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -1156,6 +1387,36 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[enemies|",
       "[[ethereal]]"
+    ]
+  },
+  {
+    "id": "term.zzz.usagisandaruma.name",
+    "ja": "ウサギさんだるま",
+    "context": "glossary zzz term usagisandaruma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.usagisandaruma.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term usagisandaruma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.usagisandaruma.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプのアクティブスキルの与ダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term usagisandaruma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -1705,7 +1966,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.zzz.ethereal.body",
     "ja": "[[hollow]]内で遭遇する敵対的な存在。調査の際にはほかの敵とともに戦闘の対象となる。",
@@ -1716,6 +1980,222 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[hollow]]"
     ]
+  },
+  {
+    "id": "term.zzz.eeterukesshouonwa.name",
+    "ja": "エーテル結晶-温和",
+    "context": "glossary zzz term eeterukesshouonwa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouonwa.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshouonwa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouonwa.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。壊すとHPが回復する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshouonwa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshougiakoin.name",
+    "ja": "エーテル結晶-ギアコイン",
+    "context": "glossary zzz term eeterukesshougiakoin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshougiakoin.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshougiakoin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshougiakoin.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。壊すとギアコインを獲得できる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshougiakoin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshougekika.name",
+    "ja": "エーテル結晶-激化",
+    "context": "glossary zzz term eeterukesshougekika: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshougekika.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshougekika: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshougekika.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。破壊すると爆発する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshougekika: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshoushinkunoshoushi.name",
+    "ja": "エーテル結晶-深紅の晶糸",
+    "context": "glossary zzz term eeterukesshoushinkunoshoushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshoushinkunoshoushi.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshoushinkunoshoushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshoushinkunoshoushi.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。壊すと深紅の晶糸と爆弾を獲得できる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshoushinkunoshoushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouchouonwa.name",
+    "ja": "エーテル結晶-超温和",
+    "context": "glossary zzz term eeterukesshouchouonwa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouchouonwa.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshouchouonwa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouchouonwa.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。壊すとチーム全体のHPが回復する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshouchouonwa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshounijuusei.name",
+    "ja": "エーテル結晶-二重性",
+    "context": "glossary zzz term eeterukesshounijuusei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshounijuusei.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshounijuusei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshounijuusei.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。接触するとHPが減るが、破壊すると回復する結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshounijuusei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouhokyuubako.name",
+    "ja": "エーテル結晶-補給箱",
+    "context": "glossary zzz term eeterukesshouhokyuubako: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouhokyuubako.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshouhokyuubako: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshouhokyuubako.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。壊すと補給箱が現れる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshouhokyuubako: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshoubonpu.name",
+    "ja": "エーテル結晶-ボンプ",
+    "context": "glossary zzz term eeterukesshoubonpu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshoubonpu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterukesshoubonpu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukesshoubonpu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。壊すとボンプが現れる結晶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukesshoubonpu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.eeteru-denkaieki.name",
@@ -1774,6 +2254,33 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[combat-simulation]]"
     ]
+  },
+  {
+    "id": "term.zzz.eeterunenryou.name",
+    "ja": "エーテル燃料",
+    "context": "glossary zzz term eeterunenryou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterunenryou.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term eeterunenryou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterunenryou.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。発電機にエネルギーを供給できる燃料缶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterunenryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.eeteruhannousouchi.name",
@@ -1963,10 +2470,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.zzz.eridu-weekly.body",
     "ja": "毎週更新される任務の内容を確認できる。",
@@ -2415,7 +2919,10 @@ const block2: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.zzz.obol-squad.name",
     "ja": "オボルス小隊",
@@ -2932,10 +3439,7 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.zzz.gaadonaaninshoubajji.name",
     "ja": "ガードナー認証バッジ",
@@ -3383,7 +3887,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.zzz.kage-o-ou-shiroki-kiba.summary",
     "ja": "エネルギー自動回復が上がる強攻向けのS級音動機。",
@@ -3434,6 +3941,33 @@ const block3: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.kasukanihikariwohanatsukouseki.name",
+    "ja": "微かに光を放つ鉱石",
+    "context": "glossary zzz term kasukanihikariwohanatsukouseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kasukanihikariwohanatsukouseki.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kasukanihikariwohanatsukouseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kasukanihikariwohanatsukouseki.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。くるくる大将軍で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kasukanihikariwohanatsukouseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.kasettokonro.name",
@@ -3496,6 +4030,63 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kasoubaanaa.name",
+    "ja": "火槍バーナー",
+    "context": "glossary zzz term kasoubaanaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kasoubaanaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term kasoubaanaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kasoubaanaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は炎属性ダメージを与えるとチーム全体が闘志を1重獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kasoubaanaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kataikouseki.name",
+    "ja": "固い鉱石",
+    "context": "glossary zzz term kataikouseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kataikouseki.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kataikouseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kataikouseki.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。強力削岩機で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kataikouseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.baddieboo.name",
     "ja": "カチコミボンプ",
     "context": "glossary zzz term baddieboo: Japanese official term name",
@@ -3523,6 +4114,33 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[bangboo]]"
     ]
+  },
+  {
+    "id": "term.zzz.gachaeria.name",
+    "ja": "「ガチャ」エリア",
+    "context": "glossary zzz term gachaeria: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gachaeria.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term gachaeria: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gachaeria.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ランダムなエリアにつながる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gachaeria: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.snap.name",
@@ -3919,10 +4537,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.zzz.kawaiireikanpaddo.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -3943,6 +4558,33 @@ const block4: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.kan-atsushikisuitchi.name",
+    "ja": "感圧式スイッチ",
+    "context": "glossary zzz term kan-atsushikisuitchi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kan-atsushikisuitchi.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kan-atsushikisuitchi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kan-atsushikisuitchi.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。スイッチの上に留まっている間だけ有効な仕掛け。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kan-atsushikisuitchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.kankyakusekinobenchi.name",
@@ -3973,6 +4615,33 @@ const block4: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.kansatsupointo.name",
+    "ja": "観察ポイント",
+    "context": "glossary zzz term kansatsupointo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kansatsupointo.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kansatsupointo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kansatsupointo.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。次に進む経路を観察できる場所。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kansatsupointo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.ganzoutai-wo-hanareshi-koa.name",
@@ -4120,6 +4789,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kikennauehemukausakeme.name",
+    "ja": "危険な上へ向かう裂け目",
+    "context": "glossary zzz term kikennauehemukausakeme: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kikennauehemukausakeme.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kikennauehemukausakeme: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kikennauehemukausakeme.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。上層につながる裂け目で、通るには戦闘のクリアが必要。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kikennauehemukausakeme: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kizamareshi-inochi-no-zankon.name",
     "ja": "刻まれし命の残痕",
     "context": "glossary zzz term kizamareshi-inochi-no-zankon: Japanese official term name",
@@ -4165,7 +4861,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.zzz.knightboo.body",
     "ja": "編成に加えられる[[bangboo]]。ナイトスターを出し、触れたメンバーのエネルギーを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4498,6 +5197,60 @@ const block4: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.kimyounaingashuuseiki.name",
+    "ja": "「奇妙な因果修正器」",
+    "context": "glossary zzz term kimyounaingashuuseiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimyounaingashuuseiki.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kimyounaingashuuseiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimyounaingashuuseiki.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ギアコインを消費してイベントをランダムに生成する装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kimyounaingashuuseiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimyounakiri.name",
+    "ja": "奇妙な霧",
+    "context": "glossary zzz term kimyounakiri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimyounakiri.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kimyounakiri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimyounakiri.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。危険なワープポイント。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kimyounakiri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.cannon-rotor.name",
@@ -4898,10 +5651,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.zzz.ex-special-attack.body",
     "ja": "エネルギーなどの発動条件を満たすと使用できる[[agent]]固有のスキル。効果や必要な条件はエージェントごとに異なる。",
@@ -5088,7 +5838,10 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.zzz.kyoushin-no-katamari.name",
     "ja": "狂信の塊",
@@ -5289,6 +6042,93 @@ const block5: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.kiretabatterii.name",
+    "ja": "切れたバッテリー",
+    "context": "glossary zzz term kiretabatterii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kiretabatterii.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term kiretabatterii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kiretabatterii.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテル属性の状態異常蓄積効率を15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kiretabatterii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kinkyuubotan.name",
+    "ja": "緊急ボタン",
+    "context": "glossary zzz term kinkyuubotan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kinkyuubotan.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kinkyuubotan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kinkyuubotan.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。踏むとランダムな効果を得るボタン。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kinkyuubotan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kingyonokakurega.name",
+    "ja": "金魚の隠れ家",
+    "context": "glossary zzz term kingyonokakurega: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kingyonokakurega.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term kingyonokakurega: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kingyonokakurega.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプ連携スキルの与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kingyonokakurega: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -5788,6 +6628,36 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gurugurumawashiguruma.name",
+    "ja": "グルグル回し車",
+    "context": "glossary zzz term gurugurumawashiguruma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurugurumawashiguruma.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term gurugurumawashiguruma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurugurumawashiguruma.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの状態異常蓄積効率を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gurugurumawashiguruma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.kururru.name",
     "ja": "クルッル",
     "context": "glossary zzz term kururru: Japanese official term name",
@@ -5874,10 +6744,7 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.zzz.gureeteruchikuenekata.name",
     "ja": "グレーテル・蓄エネ型",
@@ -5946,7 +6813,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.zzz.gunyou-googuru.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -5960,6 +6830,36 @@ const block6: SourceText[] = [
     "id": "term.zzz.gunyou-googuru.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時にチーム全体が会心を2重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term gunyou-googuru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.gunyousuitou.name",
+    "ja": "軍用水筒",
+    "context": "glossary zzz term gunyousuitou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gunyousuitou.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term gunyousuitou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gunyousuitou.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は終結スキルの発動時に失ったHPの20%分のシールドを獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gunyousuitou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -6685,6 +7585,36 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kouatsuzetsuenbuutsu.name",
+    "ja": "高圧絶縁ブーツ",
+    "context": "glossary zzz term kouatsuzetsuenbuutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouatsuzetsuenbuutsu.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term kouatsuzetsuenbuutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouatsuzetsuenbuutsu.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は現在HPの割合が自分より高い敵への与ダメージを20%、低い敵への与ダメージを10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouatsuzetsuenbuutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.koukyuuaisupeeru.name",
     "ja": "高級アイスペール",
     "context": "glossary zzz term koukyuuaisupeeru: Japanese official term name",
@@ -6867,10 +7797,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.zzz.koukyuubougoninshoubajji.summary",
     "ja": "防護のエージェント用昇格素材。",
@@ -6879,7 +7806,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.zzz.koukyuubougoninshoubajji.body",
     "ja": "防護タイプの[[agent]]のレベル上限を40まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7187,6 +8117,36 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kouyanomappu.name",
+    "ja": "荒野のマップ",
+    "context": "glossary zzz term kouyanomappu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanomappu.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term kouyanomappu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanomappu.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は敵の攻撃を受けるか極限支援を発動するとエネルギーを5Pt回復する。チーム全体で7秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouyanomappu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.goyoku-shashu.name",
     "ja": "強欲射手",
     "context": "glossary zzz term goyoku-shashu: Japanese official term name",
@@ -7326,6 +8286,36 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gokigennataanteeburu.name",
+    "ja": "ご機嫌なターンテーブル",
+    "context": "glossary zzz term gokigennataanteeburu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gokigennataanteeburu.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term gokigennataanteeburu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gokigennataanteeburu.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの貫通率を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gokigennataanteeburu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
   },
   {
     "id": "term.zzz.notes-from-the-chained.name",
@@ -7479,6 +8469,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.koshoushitachokinbako.name",
+    "ja": "故障した貯金箱",
+    "context": "glossary zzz term koshoushitachokinbako: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koshoushitachokinbako.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term koshoushitachokinbako: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koshoushitachokinbako.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ギアコインを預け入れたり引き出したりできるが、引き出しが失敗する場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koshoushitachokinbako: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.goshinyoubureikugan.name",
     "ja": "護身用ブレイクガン",
     "context": "glossary zzz term goshinyoubureikugan: Japanese official term name",
@@ -7627,6 +8644,93 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kowarekakenoshougaibutsu.name",
+    "ja": "壊れかけの障害物",
+    "context": "glossary zzz term kowarekakenoshougaibutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowarekakenoshougaibutsu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term kowarekakenoshougaibutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowarekakenoshougaibutsu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。繰り返しぶつかることで壊せる障害物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kowarekakenoshougaibutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowaretaadaputaa.name",
+    "ja": "壊れたアダプター",
+    "context": "glossary zzz term kowaretaadaputaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowaretaadaputaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term kowaretaadaputaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowaretaadaputaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテルスタイルの基本レゾブレム1枚につきエーテル属性の状態異常蓄積効率を4%上げる。上限は32%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kowaretaadaputaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kowaretajamingusouchi.name",
+    "ja": "壊れたジャミング装置",
+    "context": "glossary zzz term kowaretajamingusouchi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowaretajamingusouchi.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term kowaretajamingusouchi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowaretajamingusouchi.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕状態の敵の攻撃力を15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kowaretajamingusouchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.konkisutadooru.name",
     "ja": "「コンキスタドール」",
     "context": "glossary zzz term konkisutadooru: Japanese official term name",
@@ -7684,7 +8788,10 @@ const block7: SourceText[] = [
       "[[rupture]]",
       "[[w-engine]]"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.zzz.disorder.name",
     "ja": "混沌",
@@ -7775,6 +8882,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.saiketsuki.name",
+    "ja": "「採血器」",
+    "context": "glossary zzz term saiketsuki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saiketsuki.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term saiketsuki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saiketsuki.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。HPを消費してギアコインと交換できる装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term saiketsuki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.slice-of-time.name",
     "ja": "歳月の薄片",
     "context": "glossary zzz term slice-of-time: Japanese official term name",
@@ -7851,10 +8985,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.zzz.shatter.body",
     "ja": "[[freeze]]に関連する氷属性ダメージ。敵が凍結から解放されたときなどに発生する。",
@@ -8074,6 +9205,36 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.sabaibarukitto.name",
+    "ja": "サバイバルキット",
+    "context": "glossary zzz term sabaibarukitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabaibarukitto.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term sabaibarukitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabaibarukitto.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時に失ったHPの10%分のシールドを獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sabaibarukitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.overtimeboo.name",
     "ja": "サビザンボンプ",
     "context": "glossary zzz term overtimeboo: Japanese official term name",
@@ -8100,6 +9261,36 @@ const block8: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[bangboo]]"
+    ]
+  },
+  {
+    "id": "term.zzz.sabitaondouki.name",
+    "ja": "錆びた音動機",
+    "context": "glossary zzz term sabitaondouki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabitaondouki.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term sabitaondouki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabitaondouki.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sabitaondouki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -8585,7 +9776,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.zzz.magnetic-storm-charlie.summary",
     "ja": "貫通率が上がる異常向けのB級音動機。",
@@ -8637,6 +9831,60 @@ const block8: SourceText[] = [
       "[[anomaly]]",
       "[[w-engine]]"
     ]
+  },
+  {
+    "id": "term.zzz.shitahemukausakeme.name",
+    "ja": "下へ向かう裂け目",
+    "context": "glossary zzz term shitahemukausakeme: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shitahemukausakeme.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term shitahemukausakeme: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shitahemukausakeme.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。深層につながる裂け目。一度通ると引き返せない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shitahemukausakeme: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shitahemukautsuuro.name",
+    "ja": "下へ向かう通路",
+    "context": "glossary zzz term shitahemukautsuuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shitahemukautsuuro.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term shitahemukautsuuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shitahemukautsuuro.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。深層につながる通路。通った後に引き返せる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shitahemukautsuuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.six-shooter.name",
@@ -8844,10 +10092,7 @@ const block8: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.zzz.fanged-metal.name",
     "ja": "獣牙のヘヴィメタル",
@@ -9109,6 +10354,36 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[anomaly]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shudoukakigooriki.name",
+    "ja": "手動かき氷機",
+    "context": "glossary zzz term shudoukakigooriki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shudoukakigooriki.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term shudoukakigooriki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shudoukakigooriki.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は砕氷ダメージを50%上げる。砕氷後に攻撃を命中させると氷属性の状態異常蓄積効率を5秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shudoukakigooriki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -9479,7 +10754,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.zzz.joukyuuchakkachippu.body",
     "ja": "炎属性の[[agent]]のスキルレベルを上げる素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9824,10 +11102,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.zzz.shokyuuijouninshoubajji.summary",
     "ja": "異常のエージェント用昇格素材。",
@@ -10168,6 +11443,114 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.jiritsurobokagi.name",
+    "ja": "自律ロボ-鍵",
+    "context": "glossary zzz term jiritsurobokagi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsurobokagi.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term jiritsurobokagi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsurobokagi.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。鍵を使い資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jiritsurobokagi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsuroboketsuekisanpuru.name",
+    "ja": "自律ロボ-血液サンプル",
+    "context": "glossary zzz term jiritsuroboketsuekisanpuru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsuroboketsuekisanpuru.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term jiritsuroboketsuekisanpuru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsuroboketsuekisanpuru.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。チームのHPを消費して資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jiritsuroboketsuekisanpuru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsurobobakudan.name",
+    "ja": "自律ロボ-爆弾",
+    "context": "glossary zzz term jiritsurobobakudan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsurobobakudan.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term jiritsurobobakudan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsurobobakudan.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。爆弾を使い資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jiritsurobobakudan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsuroborezoburemu.name",
+    "ja": "自律ロボ-レゾブレム",
+    "context": "glossary zzz term jiritsuroborezoburemu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsuroborezoburemu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term jiritsuroborezoburemu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiritsuroborezoburemu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。レゾブレムを使い資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jiritsuroborezoburemu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.new-eridu.name",
     "ja": "新エリー都",
     "context": "glossary zzz term new-eridu: Japanese official term name",
@@ -10339,7 +11722,10 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.zzz.shinku-no-shinritsu.name",
     "ja": "深紅の震慄",
@@ -10605,6 +11991,33 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.suupaarandamueria.name",
+    "ja": "「スーパーランダム」エリア",
+    "context": "glossary zzz term suupaarandamueria: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.suupaarandamueria.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term suupaarandamueria: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.suupaarandamueria.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ランダムなエリアにつながる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term suupaarandamueria: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.sukaaretto-enjin.name",
     "ja": "スカーレットエンジン",
     "context": "glossary zzz term sukaaretto-enjin: Japanese official term name",
@@ -10796,10 +12209,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.zzz.starlight-engine.body",
     "ja": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で攻撃力を25%伸ばせる。回避反撃や[[quick-assist]]の使用後に装備者の攻撃力が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11297,7 +12707,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.zzz.krakens-cradle.summary",
     "ja": "HPが上がる命破向けのS級音動機。",
@@ -11341,6 +12754,33 @@ const block11: SourceText[] = [
     "id": "term.zzz.sekigagumi.body",
     "ja": "十四分街を根城にする悪名高いギャング。元はカンバス通りの互助組織だったが、組長の死亡により組織としてはほぼ瓦解している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term sekigagumi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sekyuriteidoa.name",
+    "ja": "セキュリティドア",
+    "context": "glossary zzz term sekyuriteidoa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sekyuriteidoa.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term sekyuriteidoa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sekyuriteidoa.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。鍵で開ける施錠されたドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sekyuriteidoa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -11451,6 +12891,33 @@ const block11: SourceText[] = [
     "id": "term.zzz.early-access.body",
     "ja": "条件を満たすと、一部メインストーリーをクイック体験できる。",
     "context": "glossary zzz term early-access: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.senjutsuyoutogewana.name",
+    "ja": "戦術用トゲ罠",
+    "context": "glossary zzz term senjutsuyoutogewana: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.senjutsuyoutogewana.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term senjutsuyoutogewana: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.senjutsuyoutogewana.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。通るとHPが減少する罠。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term senjutsuyoutogewana: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -11784,10 +13251,7 @@ const block11: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.zzz.daato-kessha.name",
     "ja": "ダアト結社",
@@ -11872,6 +13336,36 @@ const block12: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[drive-disc]]"
+    ]
+  },
+  {
+    "id": "term.zzz.taisessouseitebukuro.name",
+    "ja": "耐切創性手袋",
+    "context": "glossary zzz term taisessouseitebukuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.taisessouseitebukuro.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term taisessouseitebukuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.taisessouseitebukuro.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援の発動時またはシールドがある時、与ダメージを20秒間15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term taisessouseitebukuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -12052,6 +13546,36 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.dasshutonneru.name",
+    "ja": "ダッシュトンネル",
+    "context": "glossary zzz term dasshutonneru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dasshutonneru.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term dasshutonneru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dasshutonneru.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの会心ダメージを24%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term dasshutonneru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.thanatos.name",
     "ja": "タナトス",
     "context": "glossary zzz term thanatos: Japanese official term name",
@@ -12158,7 +13682,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.zzz.tarasque-mixer.body",
     "ja": "「[[ethereal]]」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・電気。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12460,6 +13987,33 @@ const block12: SourceText[] = [
     "protectedTokens": [
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.chousen-eria.name",
+    "ja": "「挑戦」エリア",
+    "context": "glossary zzz term chousen-eria: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chousen-eria.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term chousen-eria: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chousen-eria.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。挑戦エリアへ向かう通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chousen-eria: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.chouritsu-chuunaa.name",
@@ -12767,10 +14321,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.zzz.teiruvinguchikuenekata.summary",
     "ja": "炎が弱点の通常エネミー。",
@@ -13113,7 +14664,10 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.zzz.dullahan.name",
     "ja": "デュラハン",
@@ -13355,6 +14909,33 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.tentoushiteiruraito.name",
+    "ja": "点灯しているライト",
+    "context": "glossary zzz term tentoushiteiruraito: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tentoushiteiruraito.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tentoushiteiruraito: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tentoushiteiruraito.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。点灯中のライト。悪意を持つ幽霊を追い払える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tentoushiteiruraito: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.denrikaradasetoria.name",
     "ja": "電離体・セトリア",
     "context": "glossary zzz term denrikaradasetoria: Japanese official term name",
@@ -13593,6 +15174,36 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.doabureikaa.name",
+    "ja": "ドアブレイカー",
+    "context": "glossary zzz term doabureikaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.doabureikaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term doabureikaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.doabureikaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は回避支援の極限視界を5秒まで延ばし、パリィ支援のブレイク値を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term doabureikaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.freeze.name",
     "ja": "凍結",
     "context": "glossary zzz term freeze: Japanese official term name",
@@ -13757,10 +15368,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.zzz.do-honoo-houshaki.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は熱傷によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14047,7 +15655,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.zzz.special-invitation.summary",
     "ja": "一部のS級エージェントの交換に使うアイテム。",
@@ -14067,6 +15678,195 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuukoshou.name",
+    "ja": "特別補給-故障",
+    "context": "glossary zzz term tokubetsuhokyuukoshou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuukoshou.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tokubetsuhokyuukoshou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuukoshou.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。物資をランダムに獲得する代わりにHPを失う補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokubetsuhokyuukoshou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuushinshoku.name",
+    "ja": "特別補給-侵蝕",
+    "context": "glossary zzz term tokubetsuhokyuushinshoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuushinshoku.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tokubetsuhokyuushinshoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuushinshoku.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。少量の物資を得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokubetsuhokyuushinshoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuusutandaado.name",
+    "ja": "特別補給-スタンダード",
+    "context": "glossary zzz term tokubetsuhokyuusutandaado: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuusutandaado.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tokubetsuhokyuusutandaado: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuusutandaado.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ランダムな物資を得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokubetsuhokyuusutandaado: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuutajuubako.name",
+    "ja": "特別補給-多重箱",
+    "context": "glossary zzz term tokubetsuhokyuutajuubako: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuutajuubako.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tokubetsuhokyuutajuubako: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuutajuubako.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ランダムな物資を複数回得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokubetsuhokyuutajuubako: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuutorappu.name",
+    "ja": "特別補給-トラップ",
+    "context": "glossary zzz term tokubetsuhokyuutorappu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuutorappu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tokubetsuhokyuutorappu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuutorappu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。開けると戦術用トゲ罠が放たれる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokubetsuhokyuutorappu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuupuraguin.name",
+    "ja": "特別補給-プラグイン",
+    "context": "glossary zzz term tokubetsuhokyuupuraguin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuupuraguin.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tokubetsuhokyuupuraguin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuupuraguin.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ボンプのプラグインがランダムに入っている補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokubetsuhokyuupuraguin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuurokkuchuu.name",
+    "ja": "特別補給-ロック中",
+    "context": "glossary zzz term tokubetsuhokyuurokkuchuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuurokkuchuu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tokubetsuhokyuurokkuchuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokubetsuhokyuurokkuchuu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。開けるのに鍵が必要で、ランダムな物資を得られる補給箱。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokubetsuhokyuurokkuchuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.tokumugoei.name",
@@ -14154,6 +15954,195 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
+  },
+  {
+    "id": "term.zzz.tozasaretadoaangoukakii.name",
+    "ja": "閉ざされたドア-暗号化キー",
+    "context": "glossary zzz term tozasaretadoaangoukakii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoaangoukakii.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tozasaretadoaangoukakii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoaangoukakii.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。特定の鍵でのみ開けられるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tozasaretadoaangoukakii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoakarakuri.name",
+    "ja": "閉ざされたドア-からくり",
+    "context": "glossary zzz term tozasaretadoakarakuri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoakarakuri.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tozasaretadoakarakuri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoakarakuri.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。通るには3つのからくりを揃える必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tozasaretadoakarakuri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoazaisan.name",
+    "ja": "閉ざされたドア-財産",
+    "context": "glossary zzz term tozasaretadoazaisan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoazaisan.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tozasaretadoazaisan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoazaisan.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。通るにはギアコインを支払う必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tozasaretadoazaisan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoashinshoku.name",
+    "ja": "閉ざされたドア-侵蝕",
+    "context": "glossary zzz term tozasaretadoashinshoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoashinshoku.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tozasaretadoashinshoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoashinshoku.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。無理に開けると侵蝕症状が増減するドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tozasaretadoashinshoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoazensen.name",
+    "ja": "閉ざされたドア-善戦",
+    "context": "glossary zzz term tozasaretadoazensen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoazensen.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tozasaretadoazensen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoazensen.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。前回の戦いで好成績を収める必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tozasaretadoazensen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoanazotoki.name",
+    "ja": "閉ざされたドア-謎解き",
+    "context": "glossary zzz term tozasaretadoanazotoki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoanazotoki.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tozasaretadoanazotoki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoanazotoki.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。通るにはギミックを作動させる必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tozasaretadoanazotoki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoapasuwaado.name",
+    "ja": "閉ざされたドア-パスワード",
+    "context": "glossary zzz term tozasaretadoapasuwaado: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoapasuwaado.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term tozasaretadoapasuwaado: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tozasaretadoapasuwaado.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。正しいパスワードの入力が必要なドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tozasaretadoapasuwaado: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.toshi-chitsujo-bu.name",
@@ -14605,7 +16594,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.zzz.totsugekihouhei.body",
     "ja": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は電気。耐性は炎。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14730,10 +16722,7 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.zzz.doppelganger-pulchra.name",
     "ja": "ドッペルゲンガー・プルクラ",
@@ -14825,6 +16814,36 @@ const block15: SourceText[] = [
       "[[attribute|",
       "[[enemies|",
       "[[ethereal]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tomattataimaa.name",
+    "ja": "止まったタイマー",
+    "context": "glossary zzz term tomattataimaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tomattataimaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term tomattataimaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tomattataimaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテル属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tomattataimaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -15012,6 +17031,33 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.nagaihakinmotsu.name",
+    "ja": "長居は禁物",
+    "context": "glossary zzz term nagaihakinmotsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nagaihakinmotsu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term nagaihakinmotsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nagaihakinmotsu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。現在の特殊エリアから離れる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nagaihakinmotsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.naguriya.name",
     "ja": "殴り屋",
     "context": "glossary zzz term naguriya: Japanese official term name",
@@ -15038,6 +17084,36 @@ const block15: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.namigatanotsumetogi.name",
+    "ja": "波型の爪とぎ",
+    "context": "glossary zzz term namigatanotsumetogi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.namigatanotsumetogi.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term namigatanotsumetogi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.namigatanotsumetogi.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの攻撃力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term namigatanotsumetogi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -15218,6 +17294,36 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.nettoranchaa.name",
+    "ja": "ネットランチャー",
+    "context": "glossary zzz term nettoranchaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nettoranchaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term nettoranchaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nettoranchaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕中の敵に攻撃を当てると与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nettoranchaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.hellfire-gears.name",
     "ja": "燃獄ギア",
     "context": "glossary zzz term hellfire-gears: Japanese official term name",
@@ -15339,6 +17445,33 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.haikyotokashitatatemono.name",
+    "ja": "廃墟と化した建物",
+    "context": "glossary zzz term haikyotokashitatatemono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haikyotokashitatatemono.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term haikyotokashitatatemono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haikyotokashitatatemono.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。爆弾で壊せる障害物。レゾブレムが現れる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term haikyotokashitatatemono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.haishinsha.name",
     "ja": "「背信者」",
     "context": "glossary zzz term haishinsha: Japanese official term name",
@@ -15456,7 +17589,10 @@ const block15: SourceText[] = [
       "[[w-engine-channel]]",
       "[[w-engine]]"
     ]
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.zzz.phaethon.name",
     "ja": "パエトーン",
@@ -15516,6 +17652,36 @@ const block15: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[drive-disc]]"
+    ]
+  },
+  {
+    "id": "term.zzz.hagatame.name",
+    "ja": "歯固め",
+    "context": "glossary zzz term hagatame: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hagatame.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term hagatame: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hagatame.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの攻撃が敵に命中するとエージェントのその敵への与ダメージを10秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hagatame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -15696,6 +17862,36 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hasonshitachippu.name",
+    "ja": "破損したチップ",
+    "context": "glossary zzz term hasonshitachippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hasonshitachippu.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term hasonshitachippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hasonshitachippu.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキルを発動するとチーム全体の異常マスタリーを15秒間25Pt上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hasonshitachippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.bassaiki.name",
     "ja": "伐採機",
     "context": "glossary zzz term bassaiki: Japanese official term name",
@@ -15732,10 +17928,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.zzz.bassaiyouono.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -15786,6 +17979,60 @@ const block16: SourceText[] = [
       "[[combat-simulation]]",
       "[[reserve-battery]]"
     ]
+  },
+  {
+    "id": "term.zzz.hatsudenkisoudenchuu.name",
+    "ja": "発電機-送電中",
+    "context": "glossary zzz term hatsudenkisoudenchuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hatsudenkisoudenchuu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term hatsudenkisoudenchuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hatsudenkisoudenchuu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。エーテル燃料が装填され、電力供給を回復した発電装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hatsudenkisoudenchuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hatsudenkiteishichuu.name",
+    "ja": "発電機-停止中",
+    "context": "glossary zzz term hatsudenkiteishichuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hatsudenkiteishichuu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term hatsudenkiteishichuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hatsudenkiteishichuu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。エーテル燃料が装填されていない発電装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hatsudenkiteishichuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.hati.name",
@@ -16055,6 +18302,36 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hanenonekojarashi.name",
+    "ja": "羽の猫じゃらし",
+    "context": "glossary zzz term hanenonekojarashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanenonekojarashi.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term hanenonekojarashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanenonekojarashi.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプ連携スキルを発動するとボンプの与ダメージを30秒間40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hanenonekojarashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.puffer-electro.name",
     "ja": "パファー・エレクトロ",
     "context": "glossary zzz term puffer-electro: Japanese official term name",
@@ -16295,7 +18572,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.zzz.hansu.summary",
     "ja": "電気が弱点のボス。",
@@ -16466,6 +18746,36 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hijouyoukaichuudentou.name",
+    "ja": "非常用懐中電灯",
+    "context": "glossary zzz term hijouyoukaichuudentou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hijouyoukaichuudentou.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term hijouyoukaichuudentou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hijouyoukaichuudentou.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はHPが50%未満なら与ダメージを15%上げ、50%を超えるなら5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hijouyoukaichuudentou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.hizuki-no-ginkan.name",
     "ja": "緋月の銀棺",
     "context": "glossary zzz term hizuki-no-ginkan: Japanese official term name",
@@ -16617,6 +18927,66 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hyoushokuguroobu.name",
+    "ja": "氷触グローブ",
+    "context": "glossary zzz term hyoushokuguroobu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hyoushokuguroobu.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term hyoushokuguroobu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hyoushokuguroobu.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は氷痕が発動すると氷属性ダメージを追加で40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hyoushokuguroobu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.hyouchuujuu.name",
+    "ja": "氷柱銃",
+    "context": "glossary zzz term hyouchuujuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hyouchuujuu.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term hyouchuujuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hyouchuujuu.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は砕氷の発動時、対象がブレイク中でなければ衝撃力の140%分のブレイク値を追加する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hyouchuujuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.hirameku-raikou.name",
     "ja": "閃く雷光",
     "context": "glossary zzz term hirameku-raikou: Japanese official term name",
@@ -16722,10 +19092,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.zzz.farbauti.body",
     "ja": "「[[ethereal]]」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16767,6 +19134,60 @@ const block17: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
+  },
+  {
+    "id": "term.zzz.buiaipiikinkyuubotan.name",
+    "ja": "VIP緊急ボタン",
+    "context": "glossary zzz term buiaipiikinkyuubotan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaipiikinkyuubotan.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term buiaipiikinkyuubotan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaipiikinkyuubotan.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。踏むとランダムな効果を得るボタン。複数回踏める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term buiaipiikinkyuubotan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaipiichokinbako.name",
+    "ja": "VIP貯金箱",
+    "context": "glossary zzz term buiaipiichokinbako: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaipiichokinbako.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term buiaipiichokinbako: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaipiichokinbako.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ギアコインを預け入れたり引き出したりできる設備。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term buiaipiichokinbako: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.wishful-finale-aria.name",
@@ -17098,6 +19519,33 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.futsuunokouseki.name",
+    "ja": "普通の鉱石",
+    "context": "glossary zzz term futsuunokouseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.futsuunokouseki.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term futsuunokouseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.futsuunokouseki.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。削岩機で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term futsuunokouseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.furaidee.name",
     "ja": "フライデー",
     "context": "glossary zzz term furaidee: Japanese official term name",
@@ -17114,7 +19562,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.zzz.furaidee.body",
     "ja": "「機械」に分類される[[enemies|敵対ターゲット]]。弱点は電気。耐性は物理。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17480,6 +19931,36 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.furubitazoufukuki.name",
+    "ja": "古びた増幅器",
+    "context": "glossary zzz term furubitazoufukuki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.furubitazoufukuki.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term furubitazoufukuki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.furubitazoufukuki.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は異常マスタリー1Ptにつきエーテル属性ダメージを0.2%上げる。上限は30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term furubitazoufukuki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.bureikaaninshoubajji.name",
     "ja": "ブレイカー認証バッジ",
     "context": "glossary zzz term bureikaaninshoubajji: Japanese official term name",
@@ -17709,10 +20190,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.zzz.proxy-network.name",
     "ja": "プロキシチャンネル",
@@ -18068,7 +20546,10 @@ const block18: SourceText[] = [
       "[[attribute|",
       "[[enemies|"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.zzz.hen-imukuroari.name",
     "ja": "変異ムクロアリ",
@@ -18218,6 +20699,66 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.boukannebukuro.name",
+    "ja": "防寒寝袋",
+    "context": "glossary zzz term boukannebukuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boukannebukuro.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term boukannebukuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boukannebukuro.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントのHP上限を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term boukannebukuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.boukanrisutogaado.name",
+    "ja": "防寒リストガード",
+    "context": "glossary zzz term boukanrisutogaado: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boukanrisutogaado.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term boukanrisutogaado: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boukanrisutogaado.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃を受けた時にHPが25%以下ならHP上限の15%分のシールドを10秒間生成する。1戦闘につきエージェントごとに1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term boukanrisutogaado: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.defense.name",
     "ja": "防護",
     "context": "glossary zzz term defense: Japanese official term name",
@@ -18246,6 +20787,33 @@ const block18: SourceText[] = [
       "[[agent]]",
       "[[specialty|"
     ]
+  },
+  {
+    "id": "term.zzz.houkoutenkansouchi.name",
+    "ja": "方向転換装置",
+    "context": "glossary zzz term houkoutenkansouchi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.houkoutenkansouchi.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term houkoutenkansouchi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.houkoutenkansouchi.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。ギミックの向きを変更できる装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term houkoutenkansouchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.bougokitto.name",
@@ -18697,10 +21265,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.zzz.hand.summary",
     "ja": "対ホロウ6課が所属する、ホロウ災害対応の組織。",
@@ -18959,7 +21524,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.zzz.interboo.summary",
     "ja": "ロスカリファの探索に関わるシステム。",
@@ -19672,10 +22240,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.zzz.miazumikkudopperugengaahaishinsha.body",
     "ja": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は物理・炎。耐性はエーテル。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19944,7 +22509,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.zzz.miss-esme.body",
     "ja": "編成に加えられる[[bangboo]]。メンバーが触れるとHPまたはエネルギーが回復するアイテムを生成する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19954,6 +22522,36 @@ const block20: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[bangboo]]"
+    ]
+  },
+  {
+    "id": "term.zzz.michishirubenoakari.name",
+    "ja": "道しるべの灯り",
+    "context": "glossary zzz term michishirubenoakari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.michishirubenoakari.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term michishirubenoakari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.michishirubenoakari.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は失ったHP10%につき会心ダメージを8%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term michishirubenoakari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -20222,6 +22820,33 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[w-engine]]"
     ]
+  },
+  {
+    "id": "term.zzz.meimu.name",
+    "ja": "迷霧",
+    "context": "glossary zzz term meimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.meimu.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term meimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.meimu.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。安全にワープできる地点。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term meimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.mezameshi-tsubasa-no-seika.name",
@@ -20670,10 +23295,7 @@ const block20: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.zzz.elegant-vanity.name",
     "ja": "優美のヴァニティ",
@@ -20851,6 +23473,39 @@ const block21: SourceText[] = [
       "[[routine-cleanup]]"
     ]
   },
+  {
+    "id": "term.zzz.youenguroobu.name",
+    "ja": "熔炎グローブ",
+    "context": "glossary zzz term youenguroobu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.youenguroobu.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term youenguroobu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.youenguroobu.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は闘志を所持している時、敵を熱傷にすると熱傷ダメージの発生間隔を30%短縮する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term youenguroobu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.zzz.youkeikaiaamaahatei.name",
     "ja": "要警戒・アーマーハティ",
@@ -21116,6 +23771,36 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.yokuseiburesuretto.name",
+    "ja": "抑制ブレスレット",
+    "context": "glossary zzz term yokuseiburesuretto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yokuseiburesuretto.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term yokuseiburesuretto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yokuseiburesuretto.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルの発動時、チーム全体が活性を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yokuseiburesuretto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.reserve-battery.name",
     "ja": "予備バッテリー",
     "context": "glossary zzz term reserve-battery: Japanese official term name",
@@ -21166,6 +23851,36 @@ const block21: SourceText[] = [
     "id": "term.zzz.yobi-mashingan.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃を命中させて会心が出ると、その敵の攻撃力を10秒間15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term yobi-mashingan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.yobirin.name",
+    "ja": "呼び鈴",
+    "context": "glossary zzz term yobirin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yobirin.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term yobirin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yobirin.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は戦闘用またはサポートボンプ1匹につきボンプの攻撃力を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yobirin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -21475,6 +24190,33 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.risettobotan.name",
+    "ja": "リセットボタン",
+    "context": "glossary zzz term risettobotan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.risettobotan.summary",
+    "ja": "TVアレイモードで登場する要素。",
+    "context": "glossary zzz term risettobotan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.risettobotan.body",
+    "ja": "ホロウのTVアレイモードに登場する要素。特定エリア内のギミックを復元できるボタン。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term risettobotan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.bangvolver.name",
     "ja": "リボルバボンプ",
     "context": "glossary zzz term bangvolver: Japanese official term name",
@@ -21657,10 +24399,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.zzz.lumina-square.summary",
     "ja": "新エリー都にある街区。",
@@ -21710,6 +24449,36 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.reezaapointaa.name",
+    "ja": "レーザーポインター",
+    "context": "glossary zzz term reezaapointaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.reezaapointaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term reezaapointaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.reezaapointaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はアクティブスキルまたはボンプ連携スキル発動時に出場中エージェントのエネルギーを10Pt回復する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term reezaapointaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.resonaboo.name",
     "ja": "レゾナンボンプ",
     "context": "glossary zzz term resonaboo: Japanese official term name",
@@ -21717,7 +24486,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.zzz.resonaboo.summary",
     "ja": "戦闘に同行するS級ボンプ。",
@@ -21766,6 +24538,36 @@ const block22: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[lost-void]]"
+    ]
+  },
+  {
+    "id": "term.zzz.rekkashitafirutaa.name",
+    "ja": "劣化したフィルター",
+    "context": "glossary zzz term rekkashitafirutaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.rekkashitafirutaa.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term rekkashitafirutaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.rekkashitafirutaa.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテル属性ダメージを与えるとチーム全体が活性を1重獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term rekkashitafirutaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
     ]
   },
   {
@@ -22065,6 +24867,36 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.waretadisuku.name",
+    "ja": "割れたディスク",
+    "context": "glossary zzz term waretadisuku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.waretadisuku.summary",
+    "ja": "枯渇の都で登場するレゾブレム。",
+    "context": "glossary zzz term waretadisuku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.waretadisuku.body",
+    "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕の継続時間を2秒延長する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term waretadisuku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium]]",
+      "[[withered-domain]]"
+    ]
+  },
+  {
     "id": "term.zzz.wandaringuhantaa.name",
     "ja": "ワンダリングハンター",
     "context": "glossary zzz term wandaringuhantaa: Japanese official term name",
@@ -22095,4 +24927,4 @@ const block22: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25];

@@ -199,6 +199,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.asutaatobijinesueriitonoyaritorimeerunof.name": {
+    "text": "アスターと「ビジネスエリート」のやり取りメールの副本",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaatobijinesueriitonoyaritorimeerunof.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaatobijinesueriitonoyaritorimeerunof.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では三重認証部屋で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaanokashin.name": {
+    "text": "アスターの家信",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaanokashin.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaanokashin.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では三重認証部屋で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaanoshoppingurisuto.name": {
+    "text": "アスターのショッピングリスト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaanoshoppingurisuto.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asutaanoshoppingurisuto.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では三重認証部屋で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.asudena-no-howaitoooku.name": {
     "text": "アスデナのホワイトオーク",
     "sourceHash": null,
@@ -249,6 +303,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.aha-moment.body": {
     "text": "[[path|愉悦の運命]]に関わる戦闘中の仕組み。キャラクターの能力によって発動や効果が変わり、終了後に「爆笑の褒美」を得る例もある。[[punchline|爆笑ネタ]]との関係は各能力を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aburadebetabetashiteirushokurepohon.name": {
+    "text": "油でベタベタしている食レポ本",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aburadebetabetashiteirushokurepohon.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aburadebetabetashiteirushokurepohon.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンのゲーテレストランで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -321,6 +393,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.i-am-as-you-behold.body": {
     "text": "[[light-cone]]の一つで、[[path|壊滅]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]635、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arukozutsuminisoeraretategami.name": {
+    "text": "ある小包に添えられた手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arukozutsuminisoeraretategami.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arukozutsuminisoeraretategami.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -537,6 +627,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.anmin-hanmaa.body": {
     "text": "次の戦闘で味方全体の被ダメージを18%減らす。戦闘開始時に強烈震とう状態になる可能性もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iiomisehakanenonaruki.name": {
+    "text": "いいお店は、金のなる木",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iiomisehakanenonaruki.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iiomisehakanenonaruki.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では外縁通路で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1045,6 +1153,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.utakatanochigo.name": {
+    "text": "泡沫の稚児",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.utakatanochigo.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.utakatanochigo.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は炎・雷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.present-inebriated-in-revelry.name": {
     "text": "「宴に酔いしれる現在」",
     "sourceHash": null,
@@ -1113,6 +1239,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.fire-out-of-space.body": {
     "text": "裂界造物の一種で、強敵。弱点は物理・氷・量子。炎属性への耐性と燃焼への抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonkenkoushindannikansurutsuu.name": {
+    "text": "宇宙ステーション健康診断に関する通知",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonkenkoushindannikansurutsuu.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonkenkoushindannikansurutsuu.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では収容部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonshoukaihandobukku.name": {
+    "text": "宇宙ステーション紹介ハンドブック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonshoukaihandobukku.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonshoukaihandobukku.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではベース部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonshokudoufiidobakkukiroku.name": {
+    "text": "宇宙ステーション食堂フィードバック記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonshokudoufiidobakkukiroku.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchuusuteeshonshokudoufiidobakkukiroku.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では主制御部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1855,6 +2035,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.oishiitousamochi.name": {
+    "text": "美味しい豆沙餅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishiitousamochi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishiitousamochi.body": {
+    "text": "次の戦闘で味方全体の虚数属性与ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ougon-ei-no-tsubo.name": {
     "text": "黄金裔の壺",
     "sourceHash": null,
@@ -2161,6 +2359,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.oratorionorihaasarujikannohenkounikansur.name": {
+    "text": "オラトリオのリハーサル時間の変更に関する通知",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oratorionorihaasarujikannohenkounikansur.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oratorionorihaasarujikannohenkounikansur.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では行政区の黄金シアター付近で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.origami-setto.name": {
     "text": "折り紙セット",
     "sourceHash": null,
@@ -2355,6 +2571,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.usurpers-scheme.body": {
     "text": "育成に使う★3素材。均衡Lv.2に達した後、[[antimatter-legion]]のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaishukanoshokubutsusaibaikeikakuhyou.name": {
+    "text": "界種課の植物栽培計画表",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaishukanoshokubutsusaibaikeikakuhyou.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaishukanoshokubutsusaibaikeikakuhyou.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では封鎖部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2575,6 +2809,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kaimetsupuuman.name": {
+    "text": "壊滅プーマン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsupuuman.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsupuuman.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は氷・風・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.counter.name": {
     "text": "カウンター",
     "sourceHash": null,
@@ -2769,6 +3021,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.lightning-crown-of-the-past-shadow.body": {
     "text": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「残響回廊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kajitsunokozue.name": {
+    "text": "嘉実の梢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kajitsunokozue.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kajitsunokozue.body": {
+    "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3043,6 +3313,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.karapponokotoriningyou.name": {
+    "text": "「カラッポの小鳥」人形",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.karapponokotoriningyou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.karapponokotoriningyou.body": {
+    "text": "次の戦闘で味方全体の速度を20%上げるが、各ターンに残りHPの20%を消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.karipa.name": {
     "text": "カリパ",
     "sourceHash": null,
@@ -3057,6 +3345,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.karipa.body": {
     "text": "次の戦闘で味方全体のランダムな属性の与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-ikyuukyuuki.name": {
+    "text": "簡易救急器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-ikyuukyuuki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kan-ikyuukyuuki.body": {
+    "text": "戦闘不能の味方1名を選び、最大HPの5%分を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4033,6 +4339,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.gyokujitsutorigushi.name": {
+    "text": "玉実鳥串",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gyokujitsutorigushi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gyokujitsutorigushi.body": {
+    "text": "選んだ味方1名のHPを最大HPの15%と150を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.gyokuzui-fuukotsusan.name": {
     "text": "玉髄風骨散",
     "sourceHash": null,
@@ -4843,6 +5167,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kenkyuuhoukokuyootonsuishoutai.name": {
+    "text": "研究報告：ヨートン水晶体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenkyuuhoukokuyootonsuishoutai.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenkyuuhoukokuyootonsuishoutai.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では収容部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kenkou-chaahan.name": {
     "text": "健康チャーハン",
     "sourceHash": null,
@@ -4965,6 +5307,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kensoutosoudou.body": {
     "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.genpuunokozue.name": {
+    "text": "厳風の梢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.genpuunokozue.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.genpuunokozue.body": {
+    "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は氷・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5109,6 +5469,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.effect-hit-rate.body": {
     "text": "敵にデバフなどを付与する際の成功率に関係する。効果の基礎確率や対象の[[effect-res|効果抵抗]]なども結果に影響する。\n\nすべての効果に適用されるわけではないため、各能力の条件を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kougyoukikaihatchuusho.name": {
+    "text": "鉱業機械発注書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kougyoukikaihatchuusho.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kougyoukikaihatchuusho.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kougyoukikaihatchuurisuto.name": {
+    "text": "鉱業機械発注リスト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kougyoukikaihatchuurisuto.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kougyoukikaihatchuurisuto.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5325,6 +5721,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.crowd-control.body": {
     "text": "凍結など、対象の行動を制限する状態。解除の条件や持続時間は状態ごとに異なる。[[debuff|デバフ]]への抵抗や解除が関わる場合もあるため、能力の説明を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koufubyoushindansho.name": {
+    "text": "鉱夫病診断書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koufubyoushindansho.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koufubyoushindansho.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンのナターシャの診療所で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouyounokozue.name": {
+    "text": "黄葉の梢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouyounokozue.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouyounokozue.body": {
+    "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5563,6 +5995,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kodomonootegami.name": {
+    "text": "子供のお手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kodomonootegami.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kodomonootegami.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kodomoyamiochizuminokansatsunikki.name": {
+    "text": "子供（闇墜ち済み）の観察日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kodomoyamiochizuminokansatsunikki.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kodomoyamiochizuminokansatsunikki.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では機械集落1Fで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.make-the-world-clamor.name": {
     "text": "この世界に喧噪を",
     "sourceHash": null,
@@ -5613,6 +6081,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.amber.body": {
     "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。テキストには「時間に縛られないものだけが、時間を超えて存在し続けられる」と記されている。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kohakukachou.name": {
+    "text": "琥珀花雕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kohakukachou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kohakukachou.body": {
+    "text": "味方全体のHPをそれぞれ最大HPの5%分消費し、次の戦闘で最大HPを24%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5707,6 +6193,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kowaretayouki.name": {
+    "text": "壊れた容器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kowaretayouki.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kowaretayouki.body": {
+    "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は氷・雷・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.memory-of-chaos.name": {
     "text": "混沌の記憶",
     "sourceHash": null,
@@ -5721,6 +6225,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.memory-of-chaos.body": {
     "text": "「忘却の庭」にある挑戦コンテンツ。編成を整えてステージに挑み、条件に応じた報酬を目指す。\n\n[[pure-fiction]]・[[apocalyptic-shadow]]とともに「星拓きモード」が追加されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.saikutsuchiimunotsuuchou.name": {
+    "text": "採掘チームの通牒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.saikutsuchiimunotsuuchou.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.saikutsuchiimunotsuuchou.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5923,6 +6445,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sawaadoriimukyandi.name": {
+    "text": "「サワードリーム」キャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sawaadoriimukyandi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sawaadoriimukyandi.body": {
+    "text": "選んだ味方1名のHPを最大HPの24%と300を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.corridor-of-fading-echoes.name": {
     "text": "残響回廊",
     "sourceHash": null,
@@ -6045,6 +6585,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.jiemutokage-no-kushiyaki.body": {
     "text": "秘技PTを4回復する一方、味方全体のHPをそれぞれ最大HPの15%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiemutokagenokushiyakinoreshipi.name": {
+    "text": "ジェムトカゲの串焼きのレシピ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiemutokagenokushiyakinoreshipi.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiemutokagenokushiyakinoreshipi.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiensoshikinochirashi.name": {
+    "text": "地炎組織のチラシ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiensoshikinochirashi.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jiensoshikinochirashi.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6517,6 +7093,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shaataanmoatebamotonokajusumibiyaki.name": {
+    "text": "シャーターンモア手羽元の果樹炭火焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shaataanmoatebamotonokajusumibiyaki.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shaataanmoatebamotonokajusumibiyaki.body": {
+    "text": "次の戦闘で味方全体の炎属性与ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.searing-prowler.name": {
     "text": "灼焔徘徊者",
     "sourceHash": null,
@@ -6657,6 +7251,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.finalitys-vision.body": {
     "text": "参加条件となる進行を満たしていない場合にも、一部のコンテンツを先行体験できる機能。対象や条件はゲーム内で確認しよう。物語を先に体験する場合は内容に注意。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.juuoukanmeisan.name": {
+    "text": "十王還命散",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.juuoukanmeisan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.juuoukanmeisan.body": {
+    "text": "次の戦闘で味方全体の最大HPを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7021,6 +7633,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shoukantan.name": {
+    "text": "小還丹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shoukantan.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shoukantan.body": {
+    "text": "選んだ味方1名のHPを1回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.worldbreaker-blade.name": {
     "text": "浄世の刃切",
     "sourceHash": null,
@@ -7161,6 +7791,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.gnaw-sting.body": {
     "text": "スウォームの一種で、通常エネミー。弱点は物理・氷。量子属性への耐性を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.joretsupuuman.name": {
+    "text": "序列プーマン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.joretsupuuman.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.joretsupuuman.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は物理・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7363,6 +8011,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shinjintenken-inhenokakioki.name": {
+    "text": "新人点検員への書置き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinjintenken-inhenokakioki.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinjintenken-inhenokakioki.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shinzuigan-en.name": {
     "text": "神髄岩塩",
     "sourceHash": null,
@@ -7485,6 +8151,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shinbunshi.body": {
     "text": "選んだ味方1名のHPを、最大HPの15%と150を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinyakiirekoubouoopun.name": {
+    "text": "「新・焼き入れ工房」オープン！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinyakiirekoubouoopun.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinyakiirekoubouoopun.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では機械集落2Fで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7759,6 +8443,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sutaffunochattokiroku.name": {
+    "text": "スタッフのチャット記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sutaffunochattokiroku.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sutaffunochattokiroku.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではサポート部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.punklorde-stage-zero.name": {
     "text": "ステージゼロ：パンクロード",
     "sourceHash": null,
@@ -7845,6 +8547,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.soulglad-scorchsand.body": {
     "text": "[[penacony|ピノコニー]]の「熱砂の刻」にある、挑戦者が集まる会場。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiikikaishuyoushiuuuubo.name": {
+    "text": "星域界種要旨：ウーウーボ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiikikaishuyoushiuuuubo.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiikikaishuyoushiuuuubo.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では主制御部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiikikaishuyoushiyootontai.name": {
+    "text": "星域界種要旨：ヨートン体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiikikaishuyoushiyootontai.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiikikaishuyoushiyootontai.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では主制御部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiunwokurauatama.name": {
+    "text": "星雲を喰らう頭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiunwokurauatama.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seiunwokurauatama.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・風・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7939,6 +8695,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.seikatsuyouhinyoubousho.name": {
+    "text": "生活用品要望書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikatsuyouhinyoubousho.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikatsuyouhinyoubousho.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.starfire-essence.name": {
     "text": "星火の精",
     "sourceHash": null,
@@ -7971,6 +8745,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.trend-of-the-universal-market.body": {
     "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。[[defense]]を上げ、攻撃を受けると確率で攻撃者に[[burn]]を付ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanmoujuugotchani.name": {
+    "text": "星間猛獣ごっちゃ煮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanmoujuugotchani.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanmoujuugotchani.body": {
+    "text": "選んだ味方1名のHPを高確率で最大HPの50%回復するが、低確率で最大HPの99%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8025,6 +8817,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.astral-express.body": {
     "text": "開拓者が乗り、宇宙に広がる未知の世界を巡る列車。[[nameless|ナナシビト]]たちとともに開拓の旅を続ける。\n\n[[aeon|星神]]や[[path|運命]]にまつわる物語の入口にもなる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikyuuresshageemudisuku.name": {
+    "text": "『星穹列車』ゲームディスク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikyuuresshageemudisuku.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikyuuresshageemudisuku.body": {
+    "text": "秘技PTを4回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8115,6 +8925,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.chorus.body": {
     "text": "[[path|調和]]のキャラクターが効果を発動できる[[light-cone]]。戦闘に入ると、味方全体の[[attack]]が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seijounohossu.name": {
+    "text": "清浄の払子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seijounohossu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seijounohossu.body": {
+    "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8313,6 +9141,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.scent-alone-stays-true.body": {
     "text": "[[light-cone]]の一つで、[[path|豊穣]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1058、[[attack]]529、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sekidoshiryou.name": {
+    "text": "赤土飼料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sekidoshiryou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sekidoshiryou.body": {
+    "text": "選んだ味方1名のHPを最大HPの20%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8529,6 +9375,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.xianzhou-luofu.body": {
     "text": "[[xianzhou-alliance|仙舟同盟]]に属し、[[astral-express|星穹列車]]の旅の舞台となる仙舟。公式紹介では仙舟「羅浮」として登場する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sentoukanfukuhai.name": {
+    "text": "戦闘艦福牌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sentoukanfukuhai.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sentoukanfukuhai.body": {
+    "text": "秘技PTを2回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8911,6 +9775,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.songopuuman.name": {
+    "text": "存護プーマン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songopuuman.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songopuuman.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は炎・氷・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.daiuchuu-chaahan.name": {
     "text": "大宇宙チャーハン",
     "sourceHash": null,
@@ -8961,6 +9843,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.great-mine.body": {
     "text": "[[belobog|ベロブルグ]]の地下に広がる鉱山。資源を巡る争いも起きている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikoukushifutohyou.name": {
+    "text": "大鉱区シフト表",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikoukushifutohyou.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikoukushifutohyou.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikoukunoseikatsuruuru.name": {
+    "text": "大鉱区の生活ルール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikoukunoseikatsuruuru.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daikoukunoseikatsuruuru.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikoudokubikouyoukyuunyuuzainosetsumeis.name": {
+    "text": "対鉱毒鼻腔用吸入剤の説明書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikoudokubikouyoukyuunyuuzainosetsumeis.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikoudokubikouyoukyuunyuuzainosetsumeis.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9051,6 +9987,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.divination-commission.body": {
     "text": "[[xianzhou-luofu]]では符玄が長を務める。航路や出来事を占う仕事に携わる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taiyounohinoshikitennikansurutorikime.name": {
+    "text": "太陽の日の式典に関する取り決め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taiyounohinoshikitennikansurutorikime.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taiyounohinoshikitennikansurutorikime.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9937,6 +10891,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.chiriwoharauo.name": {
+    "text": "塵を払う尾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chiriwoharauo.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chiriwoharauo.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は物理・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.alien-tree-seed.name": {
     "text": "珍木の種",
     "sourceHash": null,
@@ -10387,6 +11359,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tenkantebabaagaa.name": {
+    "text": "天環手羽バーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenkantebabaagaa.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenkantebabaagaa.body": {
+    "text": "次の戦闘で味方全体の速度を12%上げ、攻撃力を6%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.collapsing-sky.name": {
     "text": "天傾",
     "sourceHash": null,
@@ -10509,6 +11499,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.savior-of-creation.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は会心率に関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenchiwosakutsume.name": {
+    "text": "天地を裂く爪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenchiwosakutsume.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenchiwosakutsume.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・風。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10653,6 +11661,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.tenmei-ni-shitagau-tabi-no-bokusha.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は速度に関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.toarukaishukasutaffunoshuuhounoichibu.name": {
+    "text": "とある界種課スタッフの週報の一部",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.toarukaishukasutaffunoshuuhounoichibu.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.toarukaishukasutaffunoshuuhounoichibu.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では主制御部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11593,6 +12619,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nyuumakikoukokuunkingama.name": {
+    "text": "入魔機巧・黒雲金ガマ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nyuumakikoukokuunkingama.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nyuumakikoukokuunkingama.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は雷・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.illumination-dragonfish.name": {
     "text": "入魔機巧・灯火龍魚",
     "sourceHash": null,
@@ -11607,6 +12651,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.illumination-dragonfish.body": {
     "text": "仙舟「羅浮」の機巧の一種で、通常エネミー。弱点は物理・雷・虚数。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nyuumakikoutousotsusangei.name": {
+    "text": "入魔機巧・統率狻猊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nyuumakikoutousotsusangei.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nyuumakikoutousotsusangei.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は風・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11643,6 +12705,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ninjutsu-inscription-dazzling-evilbreak.body": {
     "text": "[[light-cone]]の一つで、[[path|知恵]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]582、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.netsufuyounyuu.name": {
+    "text": "熱浮羊乳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.netsufuyounyuu.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.netsufuyounyuu.body": {
+    "text": "戦闘不能の味方1名を選び、HPを10%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11769,6 +12849,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.haikisaretakikoubuhin.body": {
     "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.baijunmineraruoiru.name": {
+    "text": "倍潤ミネラルオイル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.baijunmineraruoiru.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.baijunmineraruoiru.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12097,6 +13195,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hanatabatoisshoniattahanakotobanotebiki.name": {
+    "text": "花束と一緒にあった花言葉の手引き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanatabatoisshoniattahanakotobanotebiki.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanatabatoisshoniattahanakotobanotebiki.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では行政区の花屋で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.banana-ni-miwo-makase-ru.name": {
     "text": "バナナに身を任せる",
     "sourceHash": null,
@@ -12187,6 +13303,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hametsunogenren.name": {
+    "text": "破滅の玄蓮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hametsunogenren.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hametsunogenren.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は量子・虚数・雷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.barabaranonikki.name": {
+    "text": "バラバラの日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.barabaranonikki.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.barabaranonikki.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shield.name": {
     "text": "バリア",
     "sourceHash": null,
@@ -12201,6 +13353,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shield.body": {
     "text": "対象に付与され、受けるダメージを防ぐ効果。耐久量や持続時間、付与できる対象は能力によって異なる。[[healing|治癒]]によるHP回復とは異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bariashikibetsutanmatsunokougekikiroku.name": {
+    "text": "バリア識別端末の攻撃記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bariashikibetsutanmatsunokougekikiroku.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bariashikibetsutanmatsunokougekikiroku.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではサポート部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12223,6 +13393,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.barisutanotechounoyaburetapeeji.name": {
+    "text": "バリスタの手帳の破れたページ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.barisutanotechounoyaburetapeeji.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.barisutanotechounoyaburetapeeji.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では外縁通路で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.harmonious-choir-the-great-septimus.name": {
     "text": "「ハルモニア聖歌隊」ディエス・ドミニ",
     "sourceHash": null,
@@ -12237,6 +13425,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.harmonious-choir-the-great-septimus.body": {
     "text": "週ボスとして登場する。弱点は炎・雷・虚数。行動制限系デバフへの抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bankanokozue.name": {
+    "text": "万花の梢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bankanokozue.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bankanokozue.body": {
+    "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は氷・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12345,6 +13551,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.antibaryon.body": {
     "text": "反物質レギオンに属する通常エネミー。弱点は物理・量子。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbusshitsuenjin.name": {
+    "text": "反物質エンジン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbusshitsuenjin.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbusshitsuenjin.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は物理・炎。掲載された耐性: 量子属性耐性 虚数属性耐性。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12619,6 +13843,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hidenbakukaraponpontake.name": {
+    "text": "『秘伝：爆辛ポンポン茸』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hidenbakukaraponpontake.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hidenbakukaraponpontake.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンのレストランで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hitoriine.name": {
     "text": "一人稲",
     "sourceHash": null,
@@ -12759,6 +14001,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.a-secret-vow.body": {
     "text": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。与ダメージが上がり、残り[[hp]]の割合が装備者以上の敵に対しては与ダメージがさらに上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hyakusousandeekaroriizero.name": {
+    "text": "百層サンデー（カロリーゼロ）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hyakusousandeekaroriizero.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hyakusousandeekaroriizero.body": {
+    "text": "次の戦闘で味方全体の最大HPを10%と210上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hyoujin.name": {
+    "text": "氷刃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hyoujin.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hyoujin.body": {
+    "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・雷・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirashaingaikin.name": {
+    "text": "平社員・外勤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirashaingaikin.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirashaingaikin.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は炎・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirashainkeibi.name": {
+    "text": "平社員・警備",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirashainkeibi.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirashainkeibi.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は物理・炎・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirobanokansendouronibarikeedowozousetsu.name": {
+    "text": "広場の幹線道路にバリケードを増設する通知",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirobanokansendouronibarikeedowozousetsu.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hirobanokansendouronibarikeedowozousetsu.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12979,6 +14311,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fukanzennarokuonwojidoumojihenkanshitafa.name": {
+    "text": "不完全な録音を自動文字変換したファイル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fukanzennarokuonwojidoumojihenkanshitafa.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fukanzennarokuonwojidoumojihenkanshitafa.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では収容部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.phantylia-the-undying.name": {
     "text": "不死の神実・幻朧",
     "sourceHash": null,
@@ -13105,6 +14455,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fubukiwokoetatabibito.name": {
+    "text": "吹雪を越えた旅人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fubukiwokoetatabibito.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fubukiwokoetatabibito.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.conquerors-will.name": {
     "text": "踏みにじる意志",
     "sourceHash": null,
@@ -13137,6 +14505,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.fuyuu-isoginchaku-no-abura-itame.body": {
     "text": "次の戦闘で味方全体の雷属性の与ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuyouwaitou.name": {
+    "text": "浮羊和胃湯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuyouwaitou.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuyouwaitou.body": {
+    "text": "次の戦闘で味方全体の最大HPを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13317,6 +14703,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.senior-staff-team-leader.body": {
     "text": "スターピースカンパニーの社員で、強敵。弱点は炎・氷・虚数。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakenkyuuzukandainanakankoutsuuzanka.name": {
+    "text": "『ヘルタ研究図鑑・第七巻・交通』残巻",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakenkyuuzukandainanakankoutsuuzanka.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakenkyuuzukandainanakankoutsuuzanka.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では収容部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakorekushonruumushiyoukisoku.name": {
+    "text": "ヘルタコレクションルーム使用規則",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakorekushonruumushiyoukisoku.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakorekushonruumushiyoukisoku.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では収容部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13609,6 +15031,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.houjounogenren.name": {
+    "text": "豊穣の玄蓮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjounogenren.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjounogenren.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は風・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.seed-of-abundance.name": {
     "text": "豊穣の種",
     "sourceHash": null,
@@ -13641,6 +15081,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.abundance-sprite-malefic-ape.body": {
     "text": "豊穣の霊獣の一種で、強敵。弱点は炎・氷・風。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjoupuuman.name": {
+    "text": "豊穣プーマン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjoupuuman.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjoupuuman.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は物理・雷・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14095,6 +15553,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.matchan-ikuseinikki.name": {
+    "text": "「マっちゃん」育成日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.matchan-ikuseinikki.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.matchan-ikuseinikki.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では機械集落2Fで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.patience-is-all-you-need.name": {
     "text": "待つのみ",
     "sourceHash": null,
@@ -14127,6 +15603,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.seedling-of-manas.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「『紛争の爪痕』クレムノス」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.manyupireetayunitto.name": {
+    "text": "マニュピレータユニット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.manyupireetayunitto.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.manyupireetayunitto.body": {
+    "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は量子・風・雷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14199,6 +15693,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.exquisite-colored-draft.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★4素材。対応する[[calyx]]「ピノコニー大劇場」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.misutaanishinremontaruto.name": {
+    "text": "「ミスター・ニシン」レモンタルト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.misutaanishinremontaruto.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.misutaanishinremontaruto.body": {
+    "text": "次の戦闘で味方全体の防御力を25%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14329,6 +15841,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.mujinnarufuyunosaku.name": {
+    "text": "無尽なる冬の槊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mujinnarufuyunosaku.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mujinnarufuyunosaku.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・雷・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.mask-of-no-thought.name": {
     "text": "無想仮面",
     "sourceHash": null,
@@ -14455,6 +15985,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.meidenkoudouochiru.name": {
+    "text": "メイデン坑道落ちる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.meidenkoudouochiru.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.meidenkoudouochiru.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.relic-main-stat.name": {
     "text": "メインステータス",
     "sourceHash": null,
@@ -14505,6 +16053,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.meteor-eagle.body": {
     "text": "晨昏の奇獣に属する通常エネミー。弱点は風・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mentenansukanoshirarezaruhimitsu.name": {
+    "text": "メンテナンス課の知られざる秘密",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mentenansukanoshirarezaruhimitsu.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mentenansukanoshirarezaruhimitsu.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではサポート部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14653,6 +16219,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yakiirekoubouaratanatabidachi.name": {
+    "text": "『「焼き入れ工房」新たな旅立ち！』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakiirekoubouaratanatabidachi.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakiirekoubouaratanatabidachi.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンの焼き入れ工房で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ballistarius.name": {
     "text": "薬王秘伝・器元士",
     "sourceHash": null,
@@ -14721,6 +16305,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yakuou-hiden-no-te.body": {
     "text": "次の戦闘で味方全体の攻撃力を190上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakusainomigite.name": {
+    "text": "厄災の右手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakusainomigite.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakusainomigite.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・氷。掲載された耐性: 虚数属性耐性。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15121,6 +16723,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yumenosekainikansurubunseki.name": {
+    "text": "夢の世界に関する分析",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumenosekainikansurubunseki.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumenosekainikansurubunseki.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンのナターシャの診療所で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.penacony-land-of-the-dreams.name": {
     "text": "夢の地ピノコニー",
     "sourceHash": null,
@@ -15189,6 +16809,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dream-flamer.body": {
     "text": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「ドリームボーダー」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumewoouhitonotegami.name": {
+    "text": "夢を追う人の手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumewoouhitonotegami.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumewoouhitonotegami.body": {
+    "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15333,6 +16971,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hey-over-here.body": {
     "text": "[[light-cone]]の一つで、[[path|豊穣]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]423、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yootontaihaishidearu.name": {
+    "text": "ヨートン体は石である",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yootontaihaishidearu.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yootontaihaishidearu.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では主制御部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15751,6 +17407,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ryuukouburandoautosaido.name": {
+    "text": "流行ブランド「アウトサイド」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryuukouburandoautosaido.summary": {
+    "text": "本棚で読める書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryuukouburandoautosaido.body": {
+    "text": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.thief-of-shooting-meteor.name": {
     "text": "流星の跡を追う怪盗",
     "sourceHash": null,
@@ -15877,6 +17551,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.rin-enhyousen.name": {
+    "text": "鱗淵氷泉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rin-enhyousen.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rin-enhyousen.body": {
+    "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.meshing-cogs.name": {
     "text": "輪契",
     "sourceHash": null,
@@ -15967,6 +17659,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.reiseiyuukougyo.name": {
+    "text": "冷製夕紅魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reiseiyuukougyo.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reiseiyuukougyo.body": {
+    "text": "次の戦闘で味方全体の攻撃力を5%と170上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.reimeinotane.name": {
     "text": "黎明の種",
     "sourceHash": null,
@@ -15985,6 +17695,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.reimeinohidarite.name": {
+    "text": "黎明の左手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reimeinohidarite.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reimeinohidarite.body": {
+    "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は風・炎。掲載された耐性: 量子属性耐性。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reinboodoriimukarafurukyandi.name": {
+    "text": "「レインボードリーム」カラフルキャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reinboodoriimukarafurukyandi.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.reinboodoriimukarafurukyandi.body": {
+    "text": "次の戦闘で味方のターンごとに、確率でHPとEPが回復または消費される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.echo-of-war.name": {
     "text": "歴戦余韻",
     "sourceHash": null,
@@ -15999,6 +17745,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.echo-of-war.body": {
     "text": "強敵との戦闘に挑み、[[trailblaze-power|開拓力]]を使って報酬を受け取るコンテンツ。[[traces|軌跡]]の強化に使う素材などが手に入る。報酬の受取条件はゲーム内で確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.retsuennoucha.name": {
+    "text": "烈炎濃茶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.retsuennoucha.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.retsuennoucha.body": {
+    "text": "味方全体のHPをそれぞれ最大HPの5%分消費し、次の戦闘で凍結への抵抗確率を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16035,6 +17799,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.flames-afar.body": {
     "text": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。大きく[[hp]]を失った場合や一定量の[[hp]]を消費した場合に、[[hp]]回復と与ダメージ強化が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resshasupesharukeimaiyuen.name": {
+    "text": "列車スペシャル：軽米油塩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resshasupesharukeimaiyuen.summary": {
+    "text": "使用すると効果を得られる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resshasupesharukeimaiyuen.body": {
+    "text": "秘技PTを4回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16125,6 +17907,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.lupitoxin-sawteeth.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「鱗淵境」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rouheigensou.name": {
+    "text": "狼兵・玄爪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rouheigensou.summary": {
+    "text": "戦闘に登場する敵対種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rouheigensou.body": {
+    "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は炎・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

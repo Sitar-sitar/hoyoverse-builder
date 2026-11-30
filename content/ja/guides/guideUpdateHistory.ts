@@ -1,8 +1,8 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
   {"id": "guide.glossary.20261130.title", "ja": "3ゲームの用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},
-  {"id": "guide.glossary.20261130.summary", "ja": "料理、合成素材、消耗品、レゾブレムに関する用語を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
-  {"id": "guide.glossary.20261130.change", "ja": "各ゲームに100件ずつ追加し、収録数はスターレイル905件、原神765件、ゼンレスゾーンゼロ748件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["100", "748", "765", "905"]},
+  {"id": "guide.glossary.20261130.summary", "ja": "料理、素材、敵対種、書物、レゾブレム、ホロウの要素に関する用語を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261130.change", "ja": "各ゲームに200件ずつ追加し、収録数はスターレイル1005件、原神865件、ゼンレスゾーンゼロ848件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["200", "848", "865", "1005"]},
   {"id": "guide.glossary.20261130.rationale", "ja": "ゲーム中のアイテムや効果を調べやすくするため。", "context": "用語集の追加更新 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261129.title", "ja": "3ゲームの用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},
   {"id": "guide.glossary.20261129.summary", "ja": "崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
