@@ -199,6 +199,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bloodwing-nocturne.name": {
+    "text": "紅き翼の夜想曲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bloodwing-nocturne.summary": {
+    "text": "Ver.3.4で追加されたドライバディスクのセットである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bloodwing-nocturne.body": {
+    "text": "Ver.3.4で追加された[[drive-disc|ドライバディスク]]のセット。補助資料では、2セット効果でエネルギー自動回復が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.dawns-bloom.name": {
     "text": "暁に咲く花",
     "sourceHash": null,
@@ -1293,6 +1311,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.eikou-no-kishidou.body": {
     "text": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加で会心ダメージを48%伸ばせる。通常攻撃や強化特殊スキルの重撃が命中すると「戦刃」を得て、会心ダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hia-club.name": {
+    "text": "HIAクラブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hia-club.summary": {
+    "text": "ホロウ調査協会に関わる施設である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hia-club.body": {
+    "text": "ホロウ調査協会に関わる施設である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3255,6 +3291,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sharkboo.body": {
     "text": "編成に加えられる[[bangboo]]。追尾トラップを設置し、敵に氷ダメージを与えて[[attribute-anomaly]]蓄積を増やす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.godfinger.name": {
+    "text": "神の指",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.godfinger.summary": {
+    "text": "六分街にあるゲームセンターである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.godfinger.body": {
+    "text": "六分街にあるゲームセンターである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6711,6 +6765,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.gohan.body": {
     "text": "栄養たっぷりのごはんで、コロるんに与えることができる。イベントじゃーん！コロるん成長日記に関わる品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.coff-cafe.name": {
+    "text": "コフィー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.coff-cafe.summary": {
+    "text": "六分街にあるコーヒー店である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.coff-cafe.body": {
+    "text": "六分街にあるコーヒー店である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13699,6 +13771,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bardic-needle.name": {
+    "text": "バーディック・ニードル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bardic-needle.summary": {
+    "text": "六分街にある楽器店で、ドライバディスクの調律が行える店である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bardic-needle.body": {
+    "text": "六分街にある楽器店で、ドライバディスクの調律が行える店である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.flamemaker-shaker.name": {
     "text": "バーニング・シェイカー",
     "sourceHash": null,
@@ -14523,6 +14613,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ballet-twins.body": {
     "text": "バレエツインズ・ロードに面した双子のタワー。現在はバレエツインズホロウに呑まれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ballet-twins-road.name": {
+    "text": "バレエツインズロード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ballet-twins-road.summary": {
+    "text": "バレエツインズへ続く道路一帯である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ballet-twins-road.body": {
+    "text": "バレエツインズへ続く道路一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15625,6 +15733,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.brant-street.name": {
+    "text": "ブラントストリート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.brant-street.summary": {
+    "text": "新エリー都の通りの一つである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.brant-street.body": {
+    "text": "新エリー都の通りの一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.freedom-blues.name": {
     "text": "フリーダム・ブルース",
     "sourceHash": null,
@@ -16575,6 +16701,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bosuenemii.body": {
     "text": "己の縄張りを巡回しているホロウ最強の敵を指す分類で、悪夢は目の前に迫っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.box-galaxy.name": {
+    "text": "ボックスギャラクシー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.box-galaxy.summary": {
+    "text": "六分街にある玩具店である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.box-galaxy.body": {
+    "text": "六分街にある玩具店である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19135,6 +19279,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.random-play.name": {
+    "text": "ランダムプレイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.random-play.summary": {
+    "text": "六分街にあるビデオレンタル店で、主人公たちの拠点である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.random-play.body": {
+    "text": "六分街にあるビデオレンタル店で、主人公たちの拠点である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.turbulence.name": {
     "text": "乱流",
     "sourceHash": null,
@@ -19185,6 +19347,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.risettobotan.body": {
     "text": "ホロウのTVアレイモードに登場する要素。特定エリア内のギミックを復元できるボタン。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reverb-arena.name": {
+    "text": "リバーブ・アリーナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reverb-arena.summary": {
+    "text": "新エリー都にあるアリーナ施設である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.reverb-arena.body": {
+    "text": "新エリー都にあるアリーナ施設である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19527,6 +19707,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.reman.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を倒すとチーム全体のエネルギーを8Pt回復する。発動は10秒に1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.lemnian-hollow.name": {
+    "text": "レムニアンホロウ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.lemnian-hollow.summary": {
+    "text": "ワイフェイ半島一帯に広がるホロウである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.lemnian-hollow.body": {
+    "text": "ワイフェイ半島一帯に広がるホロウである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
