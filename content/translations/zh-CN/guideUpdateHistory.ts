@@ -2,7 +2,7 @@ import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
   "guide.glossary.20261201.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261201.summary": {"text": "模擬宇宙の祝福や奇物、書籍、ボスや魚類、ホロウ見聞に関する用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
-  "guide.glossary.20261201.change": {"text": "スターレイルに199件、原神に200件、ゼンレスゾーンゼロに194件を追加し、収録数はスターレイル1204件、原神1065件、ゼンレスゾーンゼロ1042件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261201.change": {"text": "スターレイルに197件、原神に200件、ゼンレスゾーンゼロに194件を追加し、収録数はスターレイル1202件、原神1065件、ゼンレスゾーンゼロ1042件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261201.rationale": {"text": "ゲーム中のアイテムや効果を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261130.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261130.summary": {"text": "料理、素材、敵対種、書物、レゾブレム、ホロウの要素に関する用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
