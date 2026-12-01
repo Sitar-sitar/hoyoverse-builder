@@ -397,6 +397,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eye-of-the-storm.name": {
+    "text": "嵐の目",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eye-of-the-storm.summary": {
+    "text": "ロクシーが強化特殊スキルで召喚する竜巻の核。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eye-of-the-storm.body": {
+    "text": "撃破特性のロクシーが[[ex-special-attack|強化特殊スキル]]を長押しで発動し、フィールドに竜巻を起こして召喚する風の渦。嵐の目を集めることで、巨大な風の渦を生成できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hailstorm-shrine.name": {
     "text": "あられ落つ星殿",
     "sourceHash": null,
@@ -555,6 +573,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.anzenneria.body": {
     "text": "外部の危険と悪意を遮断したエリアで、時間をかけて回復するとストレス値をダウンできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eous.name": {
+    "text": "イアス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eous.summary": {
+    "text": "プロキシと行動を共にする、特別なボンプ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eous.body": {
+    "text": "パエトーンの兄妹と行動を共にする[[bangboo|ボンプ]]。[[hollow|ホロウ]]探索ではプロキシがイアスと感覚を同期させて遠隔で操作し、現場の案内役を務める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -771,6 +807,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ingashuuseiki.body": {
     "text": "ホロウのTVアレイモードに登場する要素。周囲のイベントを更新できる装置。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.inter-knot.name": {
+    "text": "インターノット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.inter-knot.summary": {
+    "text": "新エリー都で使われるネットワークで、プロキシの情報掲示板や名声の仕組みを持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.inter-knot.body": {
+    "text": "新エリー都のネットワークサービス。[[proxy|プロキシ]]同士の情報掲示板として使われるほか、インターノットレベルやインターノット名声といった、プロキシとしての実績を示す仕組みがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1315,6 +1369,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.agent-armament.name": {
+    "text": "エージェント武装",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.agent-armament.summary": {
+    "text": "「迷い路の謎」でエージェントに紐づく武装。シーズン更新で追加される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.agent-armament.body": {
+    "text": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」の要素で、エージェントごとの武装を指す。シーズン更新では一部Z級貴重品やエージェント武装の追加が行われることがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ace-no-otomo.name": {
     "text": "エースのオトモ",
     "sourceHash": null,
@@ -1347,6 +1419,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ethereal.body": {
     "text": "[[hollow]]内で遭遇する敵対的な存在。調査の際にはほかの敵とともに戦闘の対象となる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ether.name": {
+    "text": "エーテル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ether.summary": {
+    "text": "ホロウ内に満ちるエネルギーで、侵蝕やエーテリアスの源となる物質。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ether.body": {
+    "text": "[[hollow|ホロウ]]の内部に満ちるエネルギーであり、現代文明の資源でもある一方、生物や無機物を侵蝕し、[[ethereal|エーテリアス]]を生み出す源でもある。新エリー都はエーテルを活用する技術によって存続している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1833,6 +1923,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.engokuwoyukumono.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は氷・風。耐性は物理。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enshoku.name": {
+    "text": "炎蝕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enshoku.summary": {
+    "text": "フィオニーのコアスキル「リンネ」で状態異常の敵に付与される効果。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enshoku.body": {
+    "text": "異常特性のフィオニーがコアスキル「リンネ」によって、[[attribute-anomaly|状態異常]]に陥った敵へ付与する効果。その後の状態異常ダメージで会心を発生させる、フィオニーの火力の軸となる機構。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2593,6 +2701,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.counter-assist.name": {
+    "text": "カウンター支援",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.counter-assist.summary": {
+    "text": "鋭御特性が発動できる、一部の敵の封殺スキルを押し返す支援行動。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.counter-assist.body": {
+    "text": "[[eigyo|鋭御]]特性のエージェントが発動できる支援行動。一部の敵の[[fuusatsu-skill|封殺スキル]]を押し返し、無効化することができる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kaenbin.name": {
     "text": "火炎瓶",
     "sourceHash": null,
@@ -2733,6 +2859,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kasukanihikariwohanatsukouseki.body": {
     "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。くるくる大将軍で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-signal-search.name": {
+    "text": "カスタム変調",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-signal-search.summary": {
+    "text": "ピックアップ以外のS級シグナルの排出先を事前に指定できる変調の仕組み。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-signal-search.body": {
+    "text": "Ver.3.1で導入された[[signal-search|変調]]の機能。限定・常設S級エージェントから計6名を事前に指定でき、変調でピックアップ以外のS級シグナルを獲得した際に、指定した名簿から均等な確率で排出される。対応する[[w-engine|音動機]]およびA級シグナルも同様にカスタムできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3007,6 +3151,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ensemble-shield.name": {
+    "text": "合奏の盾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ensemble-shield.summary": {
+    "text": "ロビンのコアパッシブでメンバー全員に付与されるシールド。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ensemble-shield.body": {
+    "text": "コラボエージェントのロビンが一部のスキルを出すと、メンバー全員に開幕時の最大HPに応じた量が付与されるシールド。同じエージェントが重ねて得ると耐久値が累積し、継続時間も延びるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kattaanaifu.name": {
     "text": "カッターナイフ",
     "sourceHash": null,
@@ -3151,6 +3313,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hunters-overture.name": {
+    "text": "狩りの序曲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hunters-overture.summary": {
+    "text": "カフカが戦闘中に移行する、斬撃と射撃を選べる状態。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hunters-overture.body": {
+    "text": "コラボエージェントのカフカが移行する状態。この状態では斬撃か射撃を選択でき、斬撃は直接ダメージの強化、射撃は[[attribute-anomaly|状態異常]]の蓄積加速につながる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.agent-gulliver.name": {
     "text": "ガリバー隊員",
     "sourceHash": null,
@@ -3255,6 +3435,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kan-atsushikisuitchi.body": {
     "text": "ホロウのTVアレイモードに登場する要素。スイッチの上に留まっている間だけ有効な仕掛け。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wishfire.name": {
+    "text": "願火",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wishfire.summary": {
+    "text": "サンブリンガーが重傷の発動で溜める、協力攻撃の資源。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wishfire.body": {
+    "text": "サンブリンガーが[[maim|重傷]]を発動することで溜まる資源。十分に溜まると通常攻撃の長押しでエルダが槍を投げて出場し、協力攻撃へつなげることができる。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3763,6 +3961,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.memorial-ticket.name": {
+    "text": "記念チケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.memorial-ticket.summary": {
+    "text": "累計チャージイベント「上映御礼」で集める交換用チケット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.memorial-ticket.body": {
+    "text": "Ver.3.4の累計チャージイベント「上映御礼」で、モノクロームのチャージや対象商品の購入によって獲得できるチケット。一定数集めると、S級エージェントや[[w-engine|音動機]]などを選んで獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kinennosuraisukeeki.name": {
     "text": "記念のスライスケーキ",
     "sourceHash": null,
@@ -3871,6 +4087,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.peculiar-trials.name": {
+    "text": "奇妙な試練",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.peculiar-trials.summary": {
+    "text": "Ver.3.3で始まった「迷い路の謎」のシーズン。教官アクマデボンプの3段階の挑戦。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.peculiar-trials.body": {
+    "text": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のVer.3.3シーズン。自称「アックン先生」こと教官のアクマデボンプが、徐々に難易度の上がる3段階の挑戦を用意する。試練では[[candle-core|キャンドルコア]]を獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.cannon-rotor.name": {
     "text": "キャノンローラー",
     "sourceHash": null,
@@ -3921,6 +4155,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kyaramerusoosukeeki.body": {
     "text": "使用することでエーテル電池と記念のスライスケーキを獲得できるケーキで、ユーザーの誕生日にまつわる品。主人公の選択で説明が異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.candle-core.name": {
+    "text": "キャンドルコア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.candle-core.summary": {
+    "text": "「迷い路の謎」の試練で獲得し、店舗間で価格を比較して売却できるアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.candle-core.body": {
+    "text": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のシーズン「奇妙な試練」で獲得できるアイテム。フレンドやチャンネルメンバーの店舗間で価格を比較し、よりお得に売却することができる。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4011,6 +4263,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kyuunanshingou.body": {
     "text": "助けを求める信号を受信する出来事で、前方に人影はなく、それが迷える者からの信号か罠かは前進した先で分かる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.old-civilization.name": {
+    "text": "旧文明",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.old-civilization.summary": {
+    "text": "ホロウ災害によって壊滅した、現在の新エリー都以前の文明。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.old-civilization.body": {
+    "text": "[[hollow|ホロウ]]という超自然災害により壊滅した現代文明を指す。新エリー都はその滅亡をもたらしかねない災いを乗り越えて発展し、現代文明の最後の光と呼ばれるようになった。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4411,6 +4681,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.concert.name": {
+    "text": "協奏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.concert.summary": {
+    "text": "ロビンが控えにいる間も継続して行う支援行動。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.concert.body": {
+    "text": "コラボエージェントのロビンが控えにいる間も持続的に行う支援。協奏によって他のメンバーへシールドの付与や、防御力・与ダメージのアップといった支援効果をもたらす。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kyouranbouto.name": {
     "text": "狂乱暴徒",
     "sourceHash": null,
@@ -4443,6 +4731,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.partner-archive.body": {
     "text": "信頼システムに関わる画面。エージェントの「お誘いへGO」などを利用できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.perfect-assist.name": {
+    "text": "極限支援",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.perfect-assist.summary": {
+    "text": "敵の攻撃に合わせた支援行動の総称で、閃光の色で種類が示される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.perfect-assist.body": {
+    "text": "敵の攻撃に反応して発動する支援行動の総称。Ver.3.2の改善では判定の仕組みが見直され、金色の閃光では[[quick-assist|パリィ支援]]、赤色の閃光では回避支援が確定で発動するようになった。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4897,6 +5203,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.requiem-araneae.name": {
+    "text": "蜘蛛の遺せる楽章",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.requiem-araneae.summary": {
+    "text": "カフカのモチーフとなるS級音動機。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.requiem-araneae.body": {
+    "text": "Ver.3.4のコラボエージェント、カフカのS級[[w-engine|音動機]]。累計チャージイベント「上映御礼」の指名可能な音動機に新たに加えられた。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.krampus-compliance-authority.name": {
     "text": "クランプスの黒枝",
     "sourceHash": null,
@@ -5019,6 +5343,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.roaring-ride.body": {
     "text": "「異常」の[[specialty|特性]]に対応する[[w-engine]]。Ver.3.0の[[w-engine-channel]]で受信確率アップの対象になった。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quiet-isle.name": {
+    "text": "クワイエット・アイル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quiet-isle.summary": {
+    "text": "ロスカリファへ戻る唯一の突破口となる空港の島。Ver.3.3時点で敵の手中に落ちた。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quiet-isle.body": {
+    "text": "空港のある島で、ブーアストラム全島の航路が完全封鎖された際、[[roscaelifer|ロスカリファ]]へ舞い戻るための唯一の突破口とされた。Ver.3.3の物語開始時点ですでに敵の手中に落ちている。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5329,6 +5671,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.enchainer.name": {
+    "text": "結使",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enchainer.summary": {
+    "text": "創造主の僕とされる存在で、サンブリンガーが初のエージェントとして登場した区分。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enchainer.body": {
+    "text": "ロスカリファの物語で輪郭が明かされてきた存在の区分。Ver.3.4では、ロスカリファの指導者サンブリンガーが初の結使エージェントとして実装された。サンブリンガーたちは自身が結使であることから目を背けず、強敵に立ち向かうとされる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kesshoukajozai.name": {
     "text": "結晶化助剤",
     "sourceHash": null,
@@ -5581,6 +5941,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.karma-core.name": {
+    "text": "業核",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karma-core.summary": {
+    "text": "サンブリンガーたちの体内に潜む核で、権能の源とされるもの。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karma-core.body": {
+    "text": "ドラキナ、リンドヴェルヌ、エルダの3人のサンブリンガーの体内に潜む核。リンドヴェルヌは業核の権能「原質再構」を用いて戦闘用メカを作り出すことができる。敵対者トリヴィアは、サンブリンガーたちの業核を集めることで[[enchainer|結使]]の頂点になろうと企てていた。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.koukyuuaisupeeru.name": {
     "text": "高級アイスペール",
     "sourceHash": null,
@@ -5757,6 +6135,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kouji.body": {
     "text": "輝嶺石を加工して作る特殊な材料。ホロウ探索用の装備などに使われる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.high-ambitions-corp.name": {
+    "text": "高志グループ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.high-ambitions-corp.summary": {
+    "text": "ロスカリファへ侵入した企業勢力で、総帥の令嬢はトリヴィア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.high-ambitions-corp.body": {
+    "text": "ロスカリファ編で暗躍する企業勢力。ボンプの侵蝕事故に続いてロスカリファへ侵入し、プロキシたちと対立する。総帥の令嬢は、プロキシの昔なじみである[[trivia|トリヴィア]]。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuchita-yume-no-veil.name": {
+    "text": "高次元データ：朽ちた夢のベール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuchita-yume-no-veil.summary": {
+    "text": "ロビンのコアスキル強化に必要な高次元データ素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuchita-yume-no-veil.body": {
+    "text": "Ver.3.4のコラボエージェント、ロビンのコアスキル強化に必要な素材。もう一方の素材「[[sun-stealing-blade|太陽を奪う凶刃]]」と併せて使われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7003,6 +7417,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gash.name": {
+    "text": "残痕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gash.summary": {
+    "text": "鋭御の攻撃で敵に蓄積・付与される、重傷の起点となる状態。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gash.body": {
+    "text": "[[eigyo|鋭御]]特性の攻撃で敵に蓄積される値で、上限に達すると対象に残痕が付与される。残痕のある敵に特定のスキルを命中させると[[maim|重傷]]を発動できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.exaltists.name": {
     "text": "讃頌会",
     "sourceHash": null,
@@ -7399,6 +7831,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.lightning-surge.name": {
+    "text": "紫電",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.lightning-surge.summary": {
+    "text": "カフカが状態異常の敵へ斬撃を命中させると発動する追加ダメージ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.lightning-surge.body": {
+    "text": "コラボエージェントのカフカの機構で、[[attribute-anomaly|状態異常]]にかかった敵に斬撃を命中させると発動し、ダメージを与える。カフカの戦闘は状態異常と[[disorder|混沌]]ダメージを軸に組み立てられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shaapusumairu.name": {
     "text": "シャープスマイル",
     "sourceHash": null,
@@ -7413,6 +7863,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shaapusumairu.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は通常攻撃のエネルギー獲得効率を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sharpness.name": {
+    "text": "シャープネス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sharpness.summary": {
+    "text": "鋭御エージェントが戦闘で扱う、ロビンの終結スキルで回復できる資源。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sharpness.body": {
+    "text": "[[eigyo|鋭御]]特性のエージェントに関わる資源。コラボエージェントのロビンは[[ultimate|終結スキル]]で鋭御エージェントのシャープネスを回復でき、鋭御編成の支援役として設計されている。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7539,6 +8007,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ultimate.body": {
     "text": "[[decibels|デシベル値]]が必要量に達すると使用できる、[[agent]]固有のスキル。効果はエージェントごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maim.name": {
+    "text": "重傷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maim.summary": {
+    "text": "残痕を消費して発動する、鋭御特性の追加ダメージ機構。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maim.body": {
+    "text": "[[gash|残痕]]を付与した敵に特定のスキルを命中させると発動し、追加ダメージを与える。サンブリンガーの場合は重傷の発動で[[wishfire|願火]]が溜まっていく。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7863,6 +8349,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.white-water-ballad.body": {
     "text": "[[routine-cleanup]]の「幻惑と鉄壁」に挑戦すると獲得できる[[drive-disc]]の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joias.name": {
+    "text": "ジョイアス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joias.summary": {
+    "text": "プロキシの始祖とされる人物で、特殊装備「迷宮のキャロット」の持ち主。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joias.body": {
+    "text": "プロキシの始祖とされる人物。その特殊装備「[[labyrinth-carrot|迷宮のキャロット]]」が大型[[ethereal|エーテリアス]]を引き寄せたことが、「[[enigma-of-the-labyrinth|迷い路の謎]]」の事件の発端となった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8713,6 +9217,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.embermark.name": {
+    "text": "燼痕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.embermark.summary": {
+    "text": "サンブリンガーの攻撃で敵の体内に蓄積される痕跡。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.embermark.body": {
+    "text": "サンブリンガーの攻撃によって敵の体内に蓄積される痕跡。[[decibels|デシベル値]]が十分な時に放つ2段階の[[ultimate|終結スキル]]で、蓄積したすべての燼痕を起爆できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mindscape-cinema.name": {
     "text": "心象映画",
     "sourceHash": null,
@@ -8803,6 +9325,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.new-proxy-guide.name": {
+    "text": "新米プロキシガイド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.new-proxy-guide.summary": {
+    "text": "育成マニュアルとハンドブック任務からなる、新規プロキシ向けの案内システム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.new-proxy-guide.body": {
+    "text": "Ver.3.1で追加されたシステムで、「育成マニュアル」と「ハンドブック任務」の2つの画面に分かれる。段階任務を完了すると、[[polychrome|ポリクローム]]や[[encrypted-master-tape|暗号化マスターテープ]]、ドライバディスクセットおよび各種育成素材を獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shinmairyouhei.name": {
     "text": "新米猟兵",
     "sourceHash": null,
@@ -8817,6 +9357,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shinmairyouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.emberburst.name": {
+    "text": "燼滅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.emberburst.summary": {
+    "text": "燼痕を一気に起爆させて大量のダメージを与える現象。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.emberburst.body": {
+    "text": "サンブリンガーの2段階の[[ultimate|終結スキル]]により、敵の体内に蓄積されたすべての[[embermark|燼痕]]を起爆させて発動する。大量のダメージを与える、サンブリンガーの切り札にあたる機構。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9343,6 +9901,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.seishingeppo.name": {
+    "text": "星進月歩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seishingeppo.summary": {
+    "text": "サンブリンガーのコスチューム「星月夜の散策」に合わせた限定ギフトボックス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seishingeppo.body": {
+    "text": "Ver.3.4で登場した限定ギフトボックス。3人のサンブリンガーと一緒にお出かけできる同行体験や、専用の日常モーションが含まれており、新エリー都の街中で彼女たちと過ごす日常を楽しめる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.seimu-tourikyoku.name": {
     "text": "政務統理局",
     "sourceHash": null,
@@ -9541,6 +10117,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tactical-prism.name": {
+    "text": "戦術プリズム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tactical-prism.summary": {
+    "text": "「迷い路の謎」で使われる戦術アイテムの総称。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tactical-prism.body": {
+    "text": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」に関わる戦術アイテム。Ver.3.2ではクラレッタとロクシーの登場に伴い、新たな戦術プリズムと[[eigyo|鋭御]]特性の汎用武装が追加された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.senjutsuyoutogewana.name": {
     "text": "戦術用トゲ罠",
     "sourceHash": null,
@@ -9627,6 +10221,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.frostbite.body": {
     "text": "氷属性の[[attribute-anomaly|状態異常]]に伴って付与される効果。効果中、対象が受ける会心ダメージに影響する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.opening-act-enter-the-knight.name": {
+    "text": "創作上演会：ナイトの初陣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.opening-act-enter-the-knight.summary": {
+    "text": "Ver.3.4で登場する新たな戦闘コンテンツ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.opening-act-enter-the-knight.body": {
+    "text": "Ver.3.4で登場した新たな戦闘コンテンツ。参加すると[[polychrome|ポリクローム]]やアイコン、新たなアクセサリーなどの報酬を獲得できる。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9753,6 +10365,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.attribute.body": {
     "text": "[[agent]]や攻撃には属性があり、敵の属性耐性や[[attribute-anomaly]]と関係する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.attribute-flux.name": {
+    "text": "属性流変",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.attribute-flux.summary": {
+    "text": "レミエールのダメージ属性が次のエージェントの属性に同期して変化する機構。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.attribute-flux.body": {
+    "text": "[[lumen|流明]]属性のレミエールが持つ独自の機構。ダメージ属性がチーム内の次のエージェントの属性に同期して変化するため、敵の弱点に応じてメンバーを入れ替えることでダメージ属性を切り替えられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9969,6 +10599,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.taiyo-no-nukegara.body": {
     "text": "「強攻」の[[specialty|特性]]に対応する[[w-engine]]。メインストーリーを進めて開放する[[interboo]]のレベルアップ報酬。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sun-stealing-blade.name": {
+    "text": "太陽を奪う凶刃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sun-stealing-blade.summary": {
+    "text": "ロビンのコアスキル強化に必要な素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sun-stealing-blade.body": {
+    "text": "Ver.3.4のコラボエージェント、ロビンのコアスキル強化に必要な素材。もう一方の素材「[[kuchita-yume-no-veil|高次元データ：朽ちた夢のベール]]」と併せて使われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.twilight-remnant.name": {
+    "text": "黄昏の残像",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.twilight-remnant.summary": {
+    "text": "Ver.3.4で改良素材が無料配布される音動機。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.twilight-remnant.body": {
+    "text": "[[w-engine|音動機]]の一種。Ver.3.4の期間中、ゲーム内コンテンツへの参加で「ピュロイス」の心象映画と共に、この音動機の改良素材が無料で配布される。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11229,6 +11895,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.tentoushiteiruraito.body": {
     "text": "ホロウのTVアレイモードに登場する要素。点灯中のライト。悪意を持つ幽霊を追い払える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.celestial-nexus.name": {
+    "text": "天の算枢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.celestial-nexus.summary": {
+    "text": "ロスカリファに関わる存在で、その運命がVer.3.4の物語の焦点となる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.celestial-nexus.body": {
+    "text": "[[roscaelifer|ロスカリファ]]に関わる存在。Ver.3.4の物語では、黒幕の出現によってロスカリファが存亡を賭けた決戦を迎える中、この嵐が天の算枢の運命をどう変えていくのかが焦点の一つとなる。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12529,6 +13213,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.trivia.name": {
+    "text": "トリヴィア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.trivia.summary": {
+    "text": "高志グループ総帥の令嬢でプロキシの昔なじみ。ロスカリファの危機の黒幕。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.trivia.body": {
+    "text": "高志グループ総帥の令嬢で、かつてプロキシと親しかった人物。過去のアクシデントにより別々の道を歩んだ。ロスカリファ編では、サンブリンガーたちの[[karma-core|業核]]を集めることで、ホロウが生んだ存在の頂点たる[[enchainer|結使]]になろうと企てていたことが明かされる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.flight-of-fancy.name": {
     "text": "鳥は夢へと羽ばたいて",
     "sourceHash": null,
@@ -13105,6 +13807,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hive-lord-hollow.name": {
+    "text": "ハイヴ・ロードホロウ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hive-lord-hollow.summary": {
+    "text": "Ver.3.4の最終決戦の舞台となる、活性化したホロウ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hive-lord-hollow.body": {
+    "text": "Ver.3.4の物語で決戦の舞台となる[[hollow|ホロウ]]。すでに活性化しており、プロキシたちはノルムーの発明した乗り物「[[bonbon-cannon|ボンボンキャノン]]」を借りて、その内部へ再び足を踏み入れる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.haiyoto.name": {
     "text": "ハイヨト",
     "sourceHash": null,
@@ -13677,6 +14397,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.puffer-electro.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果は貫通率を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pom-pom.name": {
+    "text": "パム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pom-pom.summary": {
+    "text": "スターレイルコラボで登場したコラボボンプ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pom-pom.body": {
+    "text": "『崩壊：スターレイル』コラボで登場したコラボ[[bangboo|ボンプ]]。Ver.3.4のコラボイベント「泡沫の劇はいずこへ帰る」をクリアすると獲得できる。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14347,6 +15085,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.fantasy-resort.name": {
+    "text": "ファンタジィ・リゾート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fantasy-resort.summary": {
+    "text": "Ver.3.1の夏イベント「夏を追う波、折しも到来」の舞台となったリゾート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fantasy-resort.body": {
+    "text": "Ver.3.1の夏イベントの舞台。プロキシはルーシー、シグリッド、レミエールと共に潮干狩りやお土産店の経営を体験できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.buiaipiikinkyuubotan.name": {
     "text": "VIP緊急ボタン",
     "sourceHash": null,
@@ -14433,6 +15189,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.weathering.body": {
     "text": "風属性の[[attribute-anomaly|状態異常]]により発生する。別の状態異常との組み合わせでは[[disorder|混沌]]の代わりに[[turbulence]]が関わる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuusatsu-skill.name": {
+    "text": "封殺スキル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuusatsu-skill.summary": {
+    "text": "一部の敵が使う、鋭御のカウンター支援で押し返せるスキル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuusatsu-skill.body": {
+    "text": "一部の敵が使用するスキルで、[[eigyo|鋭御]]特性の[[counter-assist|カウンター支援]]によって押し返し、無効化できるものがある。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15679,6 +16453,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bousho-damage.name": {
+    "text": "暴傷ダメージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bousho-damage.summary": {
+    "text": "会心率の超過分などから発生する、鋭御特性の特殊なダメージ計算。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bousho-damage.body": {
+    "text": "[[eigyo|鋭御]]特性に関わるダメージの扱い。クラレッタの場合、会心率が100%を上回った際は超過分で追加の会心が発生し、会心ダメージの代わりに暴傷ダメージで与ダメージを計算する。[[maim|重傷]]の発動で暴傷ダメージを上げることもできる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.houden-guroobu.name": {
     "text": "放電グローブ",
     "sourceHash": null,
@@ -16129,6 +16921,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.boop.name": {
+    "text": "ボンプチケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boop.summary": {
+    "text": "ボンプチャンネルでボンプを呼ぶために使うチケット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boop.body": {
+    "text": "ボンプチャンネルで使うチケット。ログインイベントなどで配布され、Ver.3.3やVer.3.4のログインイベントでも10枚が獲得できた。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bangboo-channel.name": {
     "text": "ボンプチャンネル",
     "sourceHash": null,
@@ -16255,6 +17065,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bonbon-cannon.name": {
+    "text": "ボンボンキャノン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonbon-cannon.summary": {
+    "text": "ノルムーが新たに発明した乗り物。ハイヴ・ロードホロウ内部への突入に使われる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonbon-cannon.body": {
+    "text": "ノルムーが新たに発明した乗り物。Ver.3.4の物語では、プロキシたちがこれを借りて、すでに活性化した[[hive-lord-hollow|ハイヴ・ロードホロウ]]の内部へ再び足を踏み入れる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mercury.name": {
     "text": "マーキュリー",
     "sourceHash": null,
@@ -16363,6 +17191,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.enigma-of-the-labyrinth.name": {
+    "text": "迷い路の謎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enigma-of-the-labyrinth.summary": {
+    "text": "シーズン制で更新される常設コンテンツ。イアスを救うため侵蝕区域へ深入りする。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enigma-of-the-labyrinth.body": {
+    "text": "Ver.3.1で「ベーグル計画」として開放された常設コンテンツ。[[hollow-zero|零号ホロウ]]とウィークリー依頼の進捗を共有し、シーズンごとに新しい挑戦と専用報酬が用意される。Ver.3.3では新シーズン「[[peculiar-trials|奇妙な試練]]」、Ver.3.4では新シーズン「[[dark-dungeon-survival|冥獄を脱して]]」が登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.lost-void.name": {
     "text": "迷いの地",
     "sourceHash": null,
@@ -16467,6 +17313,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.mandoreikuchikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miasma.name": {
+    "text": "ミアズマ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miasma.summary": {
+    "text": "ホロウ内に漂う有害な瘴気で、侵蝕を加速させる要因となる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miasma.body": {
+    "text": "[[hollow|ホロウ]]内に関わる有害な存在で、体内に取り込まれるとエーテル侵蝕を速める要因になるとされる。Ver.2.x以降の物語や敵には、ミアズマの影響を受けた「ミアズミック」個体が数多く登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16921,6 +17785,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.unknown-territory.name": {
+    "text": "未知なる境域",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.unknown-territory.summary": {
+    "text": "コラボエージェントのロビンが所属する陣営。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.unknown-territory.body": {
+    "text": "Ver.3.4の『崩壊：スターレイル』コラボで登場したロビンの所属陣営として示される区分。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.michinoeria.name": {
     "text": "未知のエリア",
     "sourceHash": null,
@@ -17083,6 +17965,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.dragonfire-mirage.name": {
+    "text": "夢幻の黒炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dragonfire-mirage.summary": {
+    "text": "サンブリンガーのモチーフとなるS級鋭御特性音動機。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dragonfire-mirage.body": {
+    "text": "Ver.3.4で登場したS級[[w-engine|音動機]]で、特性は[[eigyo|鋭御]]。サンブリンガーと共に、バージョン開始後の[[signal-search|変調]]を通じて獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mushibamareta-toge.name": {
     "text": "蝕まれた刺",
     "sourceHash": null,
@@ -17115,6 +18015,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.mushussu.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は炎・風。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sleepwalkerboo.name": {
+    "text": "ムユウノボンプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sleepwalkerboo.summary": {
+    "text": "Ver.3.4で追加された、ボンプ兵士を召喚する新ボンプ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sleepwalkerboo.body": {
+    "text": "Ver.3.4でボンプチャンネルに登場した新しい[[bangboo|ボンプ]]。ボンプ兵士を召喚して戦闘をサポートするほか、チームにサンブリンガーがいる場合はサンブリンガーの与ダメージをアップさせる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.labyrinth-carrot.name": {
+    "text": "迷宮のキャロット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.labyrinth-carrot.summary": {
+    "text": "プロキシの始祖ジョイアスの特殊装備で、大型エーテリアスを引き寄せた品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.labyrinth-carrot.body": {
+    "text": "プロキシの始祖[[joias|ジョイアス]]の特殊装備。予期せず大型[[ethereal|エーテリアス]]を引き寄せてしまい、装備を携帯していたイアスが[[hollow|ホロウ]]深層へ攫われる事件の発端となった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dark-dungeon-survival.name": {
+    "text": "冥獄を脱して",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dark-dungeon-survival.summary": {
+    "text": "Ver.3.4で登場する「迷い路の謎」の新シーズン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dark-dungeon-survival.body": {
+    "text": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のVer.3.4新シーズン。参加すると[[polychrome|ポリクローム]]やアイコン、新たなアクセサリーなどの報酬を獲得できる。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17205,6 +18159,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.messeejibotoru.body": {
     "text": "内容を見るに重病を患った青年が書いた手紙で、ある秘密を打ち明けてくれるものらしいとされる。イベントエルピス最強釣り師決定戦で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.messenger-beacon.name": {
+    "text": "メッセンジャービーコン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.messenger-beacon.summary": {
+    "text": "起動するとボンプを呼び出し、物資の一部を先に持ち帰らせるアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.messenger-beacon.body": {
+    "text": "Ver.3.2で「[[enigma-of-the-labyrinth|迷い路の謎]]」に追加されたアイテム。起動すると[[bangboo|ボンプ]]を呼び出して物資の一部を先に持ち帰らせることができ、預けた分の物資は脱出に失敗しても失われず、脱出後のリザルトでは収益として計上される。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17421,6 +18393,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.mockingbird.body": {
     "text": "公式キャラクター一覧で、ヒューゴやビビアンが所属する陣営として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.monochrome.name": {
+    "text": "モノクローム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.monochrome.summary": {
+    "text": "コスチューム購入などに使う有償通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.monochrome.body": {
+    "text": "課金で入手する有償通貨。ストアでのコスチューム購入などに使われるほか、Ver.3.4の累計チャージイベント「上映御礼」では、モノクロームのチャージが[[memorial-ticket|記念チケット]]の獲得条件になっている。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18163,6 +19153,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.resurrection.name": {
+    "text": "リザレクション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.resurrection.summary": {
+    "text": "致命的な一撃を受けてもフィオニーが退場せず全回復して復活する機構。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.resurrection.body": {
+    "text": "異常特性のフィオニーの機構。いかに致命的な一撃を受けようとも退場することなく発動し、HPを全回復してその場で完全復活を遂げ、反撃へ転じることができる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.risettobotan.name": {
     "text": "リセットボタン",
     "sourceHash": null,
@@ -18249,6 +19257,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.lumen.body": {
     "text": "Ver.3.1で追加された[[attribute|属性]]の一つ。編成した次のメンバーの属性に応じて、自身のダメージ属性が変化する。流明属性専用の反応として昇華がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iridescent-starsong.name": {
+    "text": "流麗なる星々の歌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iridescent-starsong.summary": {
+    "text": "ロビンのモチーフとなるS級防護特性音動機。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iridescent-starsong.body": {
+    "text": "Ver.3.4のコラボエージェント、ロビンのS級[[w-engine|音動機]]で、特性は防護。効果「絢爛たるノクターン」は装備者が生み出すシールド量を上げるなど、防護特性のエージェントにだけ働く支援寄りの性能を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.genesis-flare.name": {
+    "text": "燎源属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.genesis-flare.summary": {
+    "text": "Ver.3.4で追加された、サンブリンガーが持つ新たな属性。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.genesis-flare.body": {
+    "text": "サンブリンガーが持つ新しい[[attribute|属性]]。炎のアイコンで表される属性で、専用[[w-engine|音動機]]の効果では炎属性ダメージと結び付けて扱われる場面がある。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
