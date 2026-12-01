@@ -505,6 +505,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.abiritipointo.name",
+    "ja": "アビリティポイント",
+    "context": "glossary hsr term abiritipointo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.abiritipointo.summary",
+    "ja": "模擬宇宙のスキルシステム解放に使うリソース。",
+    "context": "glossary hsr term abiritipointo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.abiritipointo.body",
+    "ja": "育成素材の一つ。補助資料では、模擬宇宙のスキルシステム解放に使い、サポートシステムの強度を上げられる。入手方法として模擬宇宙クリア後が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term abiritipointo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.aburadebetabetashiteirushokurepohon.name",
     "ja": "油でベタベタしている食レポ本",
     "context": "glossary hsr term aburadebetabetashiteirushokurepohon: Japanese official term name",
@@ -712,6 +739,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.arujinakiishitsubutsu.name",
+    "ja": "主なき遺失物",
+    "context": "glossary hsr term arujinakiishitsubutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arujinakiishitsubutsu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term arujinakiishitsubutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arujinakiishitsubutsu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「戦闘」エリアで次元プーマンの出現率が大幅に上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term arujinakiishitsubutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.ethereal-omen.name",
     "ja": "あるようでない予兆",
     "context": "glossary hsr term ethereal-omen: Japanese official term name",
@@ -912,7 +966,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.hsr.ankoku-no-ushio-no-yaiba.summary",
     "ja": "雷・量子・虚数が弱点の通常エネミー。",
@@ -966,10 +1023,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.hsr.obsidian-of-dread.summary",
     "ja": "軌跡や光円錐に使う★2の育成素材。",
@@ -1131,6 +1185,60 @@ const block1: SourceText[] = [
     "id": "term.hsr.ikari-no-guroobu.body",
     "ja": "次の戦闘で味方全体の攻撃力を5%と170上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term ikari-no-guroobu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ikishyouchinangouki.name",
+    "ja": "「意気消沈」暗号機",
+    "context": "glossary hsr term ikishyouchinangouki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ikishyouchinangouki.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term ikishyouchinangouki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ikishyouchinangouki.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持していると、すべての運命の祝福の所持数が1個少なくみなされるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ikishyouchinangouki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.igihenokitsumon.name",
+    "ja": "意義への詰問",
+    "context": "glossary hsr term igihenokitsumon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.igihenokitsumon.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "context": "glossary hsr term igihenokitsumon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.igihenokitsumon.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、撃破特効が50%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term igihenokitsumon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -1499,6 +1607,33 @@ const block1: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.ibutsuzangai.name",
+    "ja": "遺物残骸",
+    "context": "glossary hsr term ibutsuzangai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ibutsuzangai.summary",
+    "ja": "遺物合成に使う消耗品。",
+    "context": "glossary hsr term ibutsuzangai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ibutsuzangai.body",
+    "ja": "貴重品の一つ。補助資料では、遺物の分解で得られ、遺物合成に使う。入手方法として遺物の分解が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ibutsuzangai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.character-event-warp.name",
     "ja": "イベント跳躍・キャラクター",
     "context": "glossary hsr term character-event-warp: Japanese official term name",
@@ -1558,6 +1693,33 @@ const block1: SourceText[] = [
       "[[light-cone|",
       "[[warp|"
     ]
+  },
+  {
+    "id": "term.hsr.ibokunokajitsu.name",
+    "ja": "異木の果実",
+    "context": "glossary hsr term ibokunokajitsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ibokunokajitsu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term ibokunokajitsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ibokunokajitsu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利した後、戦闘不能状態の味方がいる場合、その味方のHPを全回復させるが、1回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ibokunokajitsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.perfect-timing.name",
@@ -1735,6 +1897,33 @@ const block1: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.inmetsunoshinkiri.name",
+    "ja": "湮滅の芯切り",
+    "context": "glossary hsr term inmetsunoshinkiri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.inmetsunoshinkiri.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term inmetsunoshinkiri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.inmetsunoshinkiri.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊するごとに、戦闘に入る時の味方全体の与ダメージが3%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term inmetsunoshinkiri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.fortune-bananadvisor.name",
     "ja": "ウェルスバナ師（バナ研）",
     "context": "glossary hsr term fortune-bananadvisor: Japanese official term name",
@@ -1751,7 +1940,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.hsr.fortune-bananadvisor.body",
     "ja": "バナ研に属する通常エネミー。弱点は炎・雷・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1942,10 +2134,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.hsr.the-great-cosmic-enterprise.body",
     "ja": "[[light-cone]]の一つで、[[path|知恵]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]476、[[defense]]339。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2127,6 +2316,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.uchyuuseimeikagakukenkyuuin.name",
+    "ja": "宇宙生命科学研究院",
+    "context": "glossary hsr term uchyuuseimeikagakukenkyuuin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.uchyuuseimeikagakukenkyuuin.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で最大EPが200を超えた分に応じて与ダメージが上がる（最大32%）。",
+    "context": "glossary hsr term uchyuuseimeikagakukenkyuuin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.uchyuuseimeikagakukenkyuuin.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると最大EPが200を超えた分に応じて与ダメージが上がる（最大32%）。入手場所は階差宇宙・虫の襲来とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term uchyuuseimeikagakukenkyuuin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.cosmic-fragment.name",
     "ja": "宇宙の欠片",
     "context": "glossary hsr term cosmic-fragment: Japanese official term name",
@@ -2185,6 +2401,33 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[simulated-universe|"
     ]
+  },
+  {
+    "id": "term.hsr.uchyuufuuinsuteeshyon.name",
+    "ja": "宇宙封印ステーション",
+    "context": "glossary hsr term uchyuufuuinsuteeshyon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.uchyuufuuinsuteeshyon.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で攻撃力が12%上がり、速度が120以上ならさらに攻撃力が12%上がる。",
+    "context": "glossary hsr term uchyuufuuinsuteeshyon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.uchyuufuuinsuteeshyon.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると攻撃力が12%上がり、速度が120以上ならさらに攻撃力が12%上がる。入手場所は模擬宇宙・第三世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term uchyuufuuinsuteeshyon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.poised-to-bloom.name",
@@ -2332,6 +2575,33 @@ const block2: SourceText[] = [
     "id": "term.hsr.uragiri-wo-eranda-shunkan.body",
     "ja": "次の戦闘で味方全体の会心ダメージを36%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term uragiri-wo-eranda-shunkan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.uranaihatodokei.name",
+    "ja": "占い鳩時計",
+    "context": "glossary hsr term uranaihatodokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.uranaihatodokei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term uranaihatodokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.uranaihatodokei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、選択できる祝福の数が1減るとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term uranaihatodokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -2550,6 +2820,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.unmeinoashiato.name",
+    "ja": "運命の足跡",
+    "context": "glossary hsr term unmeinoashiato: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinoashiato.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term unmeinoashiato: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinoashiato.body",
+    "ja": "育成素材の一つ。補助資料では、軌跡レベルアップ用の高級素材である。入手方法として育成素材の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unmeinoashiato: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.janusopolis.name",
     "ja": "「運命の深淵」ヤヌサポリス",
     "context": "glossary hsr term janusopolis: Japanese official term name",
@@ -2577,6 +2874,171 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[amphoreus|"
     ]
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukaimetsu.name",
+    "ja": "運命の反響：「壊滅」",
+    "context": "glossary hsr term unmeinohankyoukaimetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukaimetsu.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "context": "glossary hsr term unmeinohankyoukaimetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukaimetsu.body",
+    "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、RPを100消費して発動する「壊滅」の運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unmeinohankyoukaimetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block3: SourceText[] = [
+  {
+    "id": "term.hsr.unmeinohankyoukioku.name",
+    "ja": "運命の反響：「記憶」",
+    "context": "glossary hsr term unmeinohankyoukioku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukioku.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term unmeinohankyoukioku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukioku.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、敵全体に氷属性ダメージを与えて凍結させる運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unmeinohankyoukioku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukyomu.name",
+    "ja": "運命の反響：「虚無」",
+    "context": "glossary hsr term unmeinohankyoukyomu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukyomu.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term unmeinohankyoukyomu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoukyomu.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、敵全体に燃焼・感電・裂創・風化の持続ダメージを2層ずつ付与する運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unmeinohankyoukyomu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoujyunshyu.name",
+    "ja": "運命の反響：「巡狩」",
+    "context": "glossary hsr term unmeinohankyoujyunshyu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoujyunshyu.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "context": "glossary hsr term unmeinohankyoujyunshyu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyoujyunshyu.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、RPを100消費して発動する「巡狩」の運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unmeinohankyoujyunshyu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyousongo.name",
+    "ja": "運命の反響：「存護」",
+    "context": "glossary hsr term unmeinohankyousongo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyousongo.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term unmeinohankyousongo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyousongo.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、味方全体のバリア耐久値の合計に応じた物理ダメージを敵全体に与える運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unmeinohankyousongo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyouhoujyou.name",
+    "ja": "運命の反響：「豊穣」",
+    "context": "glossary hsr term unmeinohankyouhoujyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyouhoujyou.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term unmeinohankyouhoujyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unmeinohankyouhoujyou.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、味方全体を最大HPの50%分回復して最大HPを15%上げる運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unmeinohankyouhoujyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.inherently-unjust-destiny.name",
@@ -2823,6 +3285,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.eikyuuhatodokei.name",
+    "ja": "永久鳩時計",
+    "context": "glossary hsr term eikyuuhatodokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eikyuuhatodokei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term eikyuuhatodokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eikyuuhatodokei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、次の階層に進むたびに、所持している宇宙の欠片を5%失うとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term eikyuuhatodokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.make-farewells-more-beautiful.name",
     "ja": "永訣よ美しくあれ",
     "context": "glossary hsr term make-farewells-more-beautiful: Japanese official term name",
@@ -2941,10 +3430,7 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.hsr.immortal-scionette.name",
     "ja": "永寿の萌芽",
@@ -3091,6 +3577,33 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.ekibyounosu.name",
+    "ja": "疫病の巣",
+    "context": "glossary hsr term ekibyounosu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ekibyounosu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term ekibyounosu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ekibyounosu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時に不利奇物をランダムで3個獲得し、エリアに入る時に不利奇物を放棄してコンポーネントを獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ekibyounosu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.dark-sun-gryphon.name",
     "ja": "エクリプスグリフォン",
     "context": "glossary hsr term dark-sun-gryphon: Japanese official term name",
@@ -3174,6 +3687,33 @@ const block3: SourceText[] = [
       "[[basic-attack|",
       "[[skill|"
     ]
+  },
+  {
+    "id": "term.hsr.esekakushyanokitai.name",
+    "ja": "似非覚者の期待",
+    "context": "glossary hsr term esekakushyanokitai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.esekakushyanokitai.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term esekakushyanokitai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.esekakushyanokitai.body",
+    "ja": "育成素材の一つ。補助資料では、笑顔を失くした愚者の期待にまつわる、軌跡の高級素材である。入手方法として歴戦余韻「獣饗す寂滅の妖都」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term esekakushyanokitai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.enajiidorinku.name",
@@ -3326,7 +3866,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.hsr.oishiitousamochi.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -3340,6 +3883,60 @@ const block3: SourceText[] = [
     "id": "term.hsr.oishiitousamochi.body",
     "ja": "次の戦闘で味方全体の虚数属性与ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term oishiitousamochi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oishiimarimokyandii.name",
+    "ja": "おいしいマリモキャンディー",
+    "context": "glossary hsr term oishiimarimokyandii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oishiimarimokyandii.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term oishiimarimokyandii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oishiimarimokyandii.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、所持しているコンポーネントを2個獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oishiimarimokyandii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oinumononosenshyuu.name",
+    "ja": "老いぬ者の仙舟",
+    "context": "glossary hsr term oinumononosenshyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oinumononosenshyuu.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で最大HPが12%上がり、速度が120以上なら味方全体の攻撃力が8%上がる。",
+    "context": "glossary hsr term oinumononosenshyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oinumononosenshyuu.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると最大HPが12%上がり、速度が120以上なら味方全体の攻撃力が8%上がる。入手場所は模擬宇宙・第三世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oinumononosenshyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -3765,6 +4362,33 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.oshyaberiyouhishi.name",
+    "ja": "おしゃべり羊皮紙",
+    "context": "glossary hsr term oshyaberiyouhishi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oshyaberiyouhishi.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term oshyaberiyouhishi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oshyaberiyouhishi.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、敵全体にそれぞれの最大HPの30%分のダメージを与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oshyaberiyouhishi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.shared-feeling.name",
     "ja": "同じ気持ち",
     "context": "glossary hsr term shared-feeling: Japanese official term name",
@@ -3891,10 +4515,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.hsr.origami-no-keeki.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -4201,7 +4822,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.hsr.kaishukanoshokubutsusaibaikeikakuhyou.body",
     "ja": "本棚に収録される書物の一つ。補助資料では封鎖部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4449,6 +5073,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kaidannouenokurage.name",
+    "ja": "階段の上のクラゲ",
+    "context": "glossary hsr term kaidannouenokurage: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaidannouenokurage.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kaidannouenokurage: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaidannouenokurage.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、振り直し回数をすべて失う代わりに回数を消費せず振り直しができるようになるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kaidannouenokurage: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.kaiteki-teki.name",
     "ja": "快滴",
     "context": "glossary hsr term kaiteki-teki: Japanese official term name",
@@ -4554,6 +5205,60 @@ const block4: SourceText[] = [
     "id": "term.hsr.kaimetsuishitsu.body",
     "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term kaimetsuishitsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsushyanomatsuro.name",
+    "ja": "壊滅者の末路",
+    "context": "glossary hsr term kaimetsushyanomatsuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsushyanomatsuro.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term kaimetsushyanomatsuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsushyanomatsuro.body",
+    "ja": "育成素材の一つ。補助資料では、古獣の滅びきらない意志が閉じ込められた匣とされる、軌跡の高級素材である。入手方法として歴戦余韻「サポート部分」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kaimetsushyanomatsuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsunofuurou.name",
+    "ja": "壊滅の封蝋",
+    "context": "glossary hsr term kaimetsunofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsunofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kaimetsunofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaimetsunofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「壊滅」の祝福をランダムで1つ獲得し、祝福選択時に「壊滅」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kaimetsunofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -4680,6 +5385,33 @@ const block4: SourceText[] = [
       "[[skill-point]]",
       "[[ultimate]]"
     ]
+  },
+  {
+    "id": "term.hsr.kagayakutorapezohedoronsaikoro.name",
+    "ja": "輝くトラペゾヘドロンサイコロ",
+    "context": "glossary hsr term kagayakutorapezohedoronsaikoro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kagayakutorapezohedoronsaikoro.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kagayakutorapezohedoronsaikoro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kagayakutorapezohedoronsaikoro.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、所持するすべての奇物がランダムな奇物と入れ替わるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kagayakutorapezohedoronsaikoro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.cocolia.name",
@@ -4871,10 +5603,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.hsr.golden-crown-of-the-past-shadow.body",
     "ja": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「[[backwater-pass]]」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -5062,7 +5791,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.hsr.in-pursuit-of-the-wind.name",
     "ja": "風を追う時",
@@ -5176,6 +5908,33 @@ const block5: SourceText[] = [
     "id": "term.hsr.kasouryuushi.body",
     "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term kasouryuushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.katsutenonikutai.name",
+    "ja": "かつての肉体",
+    "context": "glossary hsr term katsutenonikutai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.katsutenonikutai.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term katsutenonikutai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.katsutenonikutai.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘後に選べるコンポーネントの数が1減るとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term katsutenonikutai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -5525,6 +6284,60 @@ const block5: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kankakutsuihoushyanosoushiki.name",
+    "ja": "感覚追奉者の葬式",
+    "context": "glossary hsr term kankakutsuihoushyanosoushiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankakutsuihoushyanosoushiki.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term kankakutsuihoushyanosoushiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankakutsuihoushyanosoushiki.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、持続ダメージを受けるたびに「懐疑」が1層累積し、持続ダメージが強化されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kankakutsuihoushyanosoushiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankyoukeikan.name",
+    "ja": "換境桂冠",
+    "context": "glossary hsr term kankyoukeikan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankyoukeikan.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kankyoukeikan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kankyoukeikan.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、最終エリア以外の敵との戦闘で敗北した時、敗北が勝利扱いになり全員のHPが全回復するが、1回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kankyoukeikan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.kankyoujunoha.name",
     "ja": "換境樹の葉",
     "context": "glossary hsr term kankyoujunoha: Japanese official term name",
@@ -5668,6 +6481,33 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kanpaniihatodokei.name",
+    "ja": "カンパニー鳩時計",
+    "context": "glossary hsr term kanpaniihatodokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kanpaniihatodokei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kanpaniihatodokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kanpaniihatodokei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福の強化とリセットに必要な宇宙の欠片の数が25%増えるとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kanpaniihatodokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.wishpower.name",
     "ja": "願力",
     "context": "glossary hsr term wishpower: Japanese official term name",
@@ -5697,6 +6537,60 @@ const block5: SourceText[] = [
       "[[punchline|",
       "[[ultimate|"
     ]
+  },
+  {
+    "id": "term.hsr.kanro.name",
+    "ja": "甘露",
+    "context": "glossary hsr term kanro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kanro.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "context": "glossary hsr term kanro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kanro.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、HP回復量が12%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kanro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kienaiseibou.name",
+    "ja": "消えない星芒",
+    "context": "glossary hsr term kienaiseibou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kienaiseibou.summary",
+    "ja": "星芒交換に使う交換用アイテム。",
+    "context": "glossary hsr term kienaiseibou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kienaiseibou.body",
+    "ja": "貴重品の一つ。補助資料では、地に落ちた流光が固まった宝石とされ、星芒交換に使う。入手方法として跳躍が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kienaiseibou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.serendipity-eidolon.name",
@@ -5838,10 +6732,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.hsr.memory-zone-meme-something-unto-death.name",
     "ja": "記憶域ミーム「死へ向かうのは何物」",
@@ -5850,7 +6741,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.hsr.memory-zone-meme-something-unto-death.summary",
     "ja": "炎・風・虚数が弱点のボス。",
@@ -6017,6 +6911,60 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kiokunofuurou.name",
+    "ja": "記憶の封蝋",
+    "context": "glossary hsr term kiokunofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kiokunofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kiokunofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kiokunofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「記憶」の祝福をランダムで1つ獲得し、祝福選択時に「記憶」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kiokunofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kiokunoruuretto.name",
+    "ja": "記憶のルーレット",
+    "context": "glossary hsr term kiokunoruuretto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kiokunoruuretto.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kiokunoruuretto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kiokunoruuretto.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、★3のセプターを1台獲得し、エリアに入る時にセプターが同じランクのランダムなセプターに入れ替わるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kiokunoruuretto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.kiga.name",
     "ja": "飢餓",
     "context": "glossary hsr term kiga: Japanese official term name",
@@ -6038,6 +6986,33 @@ const block6: SourceText[] = [
     "id": "term.hsr.kiga.body",
     "ja": "2級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term kiga: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kikaishikihatodokei.name",
+    "ja": "機械式鳩時計",
+    "context": "glossary hsr term kikaishikihatodokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kikaishikihatodokei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kikaishikihatodokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kikaishikihatodokei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、SPを2消費するとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kikaishikihatodokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -6071,6 +7046,33 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[belobog|"
     ]
+  },
+  {
+    "id": "term.hsr.kikannokiseki.name",
+    "ja": "帰還の軌跡",
+    "context": "glossary hsr term kikannokiseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kikannokiseki.summary",
+    "ja": "帰還の道を進めるリソース。",
+    "context": "glossary hsr term kikannokiseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kikannokiseki.body",
+    "ja": "育成素材の一つ。補助資料では、集めると帰還の道を進められる、過去の旅の痕跡とされる。入手方法として復帰イベントが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kikannokiseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.comediologist.name",
@@ -6243,6 +7245,33 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kisoutengaibaiyounou.name",
+    "ja": "「奇想天外」培養脳",
+    "context": "glossary hsr term kisoutengaibaiyounou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kisoutengaibaiyounou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kisoutengaibaiyounou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kisoutengaibaiyounou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、秘技を使用した時、追加で秘技ポイントを1消費するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kisoutengaibaiyounou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.base-speed.name",
     "ja": "基礎速度",
     "context": "glossary hsr term base-speed: Japanese official term name",
@@ -6327,6 +7356,33 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[penacony|"
     ]
+  },
+  {
+    "id": "term.hsr.kikkounohane.name",
+    "ja": "吉光の羽",
+    "context": "glossary hsr term kikkounohane: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kikkounohane.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term kikkounohane: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kikkounohane.body",
+    "ja": "育成素材の一つ。補助資料では、死の直前にのみ舞い落ちる様子を目にできるとされる神聖な羽で、軌跡の高級素材である。入手方法として歴戦余韻「競鋒艦」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kikkounohane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.ginen-no-anun.name",
@@ -6629,7 +7685,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.hsr.kyouka-nankou-kyosuu.body",
     "ja": "使用すると、次の戦闘で味方全体の虚数属性の与ダメージが24%上昇する。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -6785,10 +7844,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.hsr.stagnant-shadow.summary",
     "ja": "キャラクターの昇格素材を獲得できるステージ。",
@@ -7167,6 +8223,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kyokoukihei.name",
+    "ja": "虚構機兵",
+    "context": "glossary hsr term kyokoukihei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyokoukihei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kyokoukihei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyokoukihei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、キャラのターンが回ってきた時、自身の最大HPの20%分のHPを回復するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kyokoukihei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.pure-fiction.name",
     "ja": "虚構叙事",
     "context": "glossary hsr term pure-fiction: Japanese official term name",
@@ -7303,6 +8386,33 @@ const block7: SourceText[] = [
     "id": "term.hsr.kyomunokinzokuhen.body",
     "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term kyomunokinzokuhen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyomunofuurou.name",
+    "ja": "虚無の封蝋",
+    "context": "glossary hsr term kyomunofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyomunofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kyomunofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kyomunofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「虚無」の祝福をランダムで1つ獲得し、祝福選択時に「虚無」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kyomunofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -7494,6 +8604,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.gingabiggurottarii.name",
+    "ja": "銀河ビッグロッタリー",
+    "context": "glossary hsr term gingabiggurottarii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gingabiggurottarii.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term gingabiggurottarii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gingabiggurottarii.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率で奇物を1つ獲得するが、低確率で奇物が壊れて味方全員が残りHPの99%を失うとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term gingabiggurottarii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.imprisonment.name",
     "ja": "禁錮",
     "context": "glossary hsr term imprisonment: Japanese official term name",
@@ -7522,7 +8659,10 @@ const block7: SourceText[] = [
       "[[action-advance-and-delay|",
       "[[weakness-break|"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.hsr.equilibrium-level.name",
     "ja": "均衡レベル",
@@ -7666,6 +8806,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kuumunoshinkiri.name",
+    "ja": "空無の芯切り",
+    "context": "glossary hsr term kuumunoshinkiri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kuumunoshinkiri.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kuumunoshinkiri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kuumunoshinkiri.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、壊れた奇物をランダムで最大2つ修復し、残り回数を初期状態に戻すとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kuumunoshinkiri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.gelid-chitin.name",
     "ja": "苦寒晶殻",
     "context": "glossary hsr term gelid-chitin: Japanese official term name",
@@ -7725,6 +8892,60 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.gushyanokamen.name",
+    "ja": "愚者の仮面",
+    "context": "glossary hsr term gushyanokamen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gushyanokamen.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term gushyanokamen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gushyanokamen.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、すべての祝福がランダムな祝福に入れ替わり、確率でより高いレア度の祝福になるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term gushyanokamen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kudaketahoshinotsuriesa.name",
+    "ja": "砕けた星の釣り餌",
+    "context": "glossary hsr term kudaketahoshinotsuriesa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kudaketahoshinotsuriesa.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kudaketahoshinotsuriesa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kudaketahoshinotsuriesa.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、フィールドでの移動速度が20%上がり、戦闘中にキャラが行動した後、行動順が10%早まるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kudaketahoshinotsuriesa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.kudaketayume.name",
     "ja": "砕けた夢",
     "context": "glossary hsr term kudaketayume: Japanese official term name",
@@ -7768,10 +8989,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.hsr.shards-of-desires.body",
     "ja": "育成に使う★4素材。均衡Lv.4に達した後、記憶域ミームのドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7782,6 +9000,33 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
+  },
+  {
+    "id": "term.hsr.guchyaguchyanakoodo.name",
+    "ja": "ぐちゃぐちゃなコード",
+    "context": "glossary hsr term guchyaguchyanakoodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guchyaguchyanakoodo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term guchyaguchyanakoodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guchyaguchyanakoodo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は弱点撃破したキャラのEPが0になるが、修復後は弱点撃破したキャラのEPが40回復するとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term guchyaguchyanakoodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.guddo-doriimu-sooda.name",
@@ -7924,6 +9169,33 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kurabuchiketto.name",
+    "ja": "クラブチケット",
+    "context": "glossary hsr term kurabuchiketto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kurabuchiketto.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kurabuchiketto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kurabuchiketto.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利した後に獲得する宇宙の欠片の数が75%増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kurabuchiketto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.qlipoth-fort.name",
     "ja": "クリフォト城",
     "context": "glossary hsr term qlipoth-fort: Japanese official term name",
@@ -8055,6 +9327,33 @@ const block8: SourceText[] = [
     "id": "term.hsr.kurokku-piza-ichi-hooru.body",
     "ja": "次の戦闘で味方全体の速度を16%上げ、与ダメージを8%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term kurokku-piza-ichi-hooru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kurokkumanee.name",
+    "ja": "クロックマネー",
+    "context": "glossary hsr term kurokkumanee: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kurokkumanee.summary",
+    "ja": "クロックボーイの像で使う記念貨幣。",
+    "context": "glossary hsr term kurokkumanee: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kurokkumanee.body",
+    "ja": "貴重品の一つ。補助資料では、時計屋が発行したと言われる記念貨幣で、クロックボーイの像でしか使えないとされる。入手方法としてピノコニーでの探索やクエストが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kurokkumanee: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8307,7 +9606,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.hsr.kettou-no-hane.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -8321,6 +9623,33 @@ const block8: SourceText[] = [
     "id": "term.hsr.kettou-no-hane.body",
     "ja": "次の戦闘で味方全体の攻撃力を40%上げる。戦闘開始時にランダムな味方1名が狙われやすくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term kettou-no-hane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenkajyoutou.name",
+    "ja": "喧嘩上等",
+    "context": "glossary hsr term kenkajyoutou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenkajyoutou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kenkajyoutou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kenkajyoutou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時にSPが2増え、SPの量に応じて通常攻撃か戦闘スキルのダメージが上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kenkajyoutou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8402,6 +9731,33 @@ const block8: SourceText[] = [
     "id": "term.hsr.kenkou-chaahan.body",
     "ja": "味方を1名選び、最大HPの28%と250を合わせた量のHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term kenkou-chaahan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gengonofukkatsu.name",
+    "ja": "言語の復活",
+    "context": "glossary hsr term gengonofukkatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gengonofukkatsu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term gengonofukkatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gengonofukkatsu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、コンポーネントをランダムで1～3個獲得できるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term gengonofukkatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8674,6 +10030,33 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kouunnokatachi.name",
+    "ja": "幸運の形",
+    "context": "glossary hsr term kouunnokatachi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouunnokatachi.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kouunnokatachi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouunnokatachi.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入った時、宇宙の欠片の所持数が300未満なら300になるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kouunnokatachi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.endotherm-chitin.name",
     "ja": "恒温晶殻",
     "context": "glossary hsr term endotherm-chitin: Japanese official term name",
@@ -8731,10 +10114,7 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[belobog|"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.hsr.iron-cavalry-against-the-scourge.name",
     "ja": "蝗害を一掃せし鉄騎",
@@ -9167,6 +10547,90 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.kouchikukakko.name",
+    "ja": "構築・確固",
+    "context": "glossary hsr term kouchikukakko: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouchikukakko.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "context": "glossary hsr term kouchikukakko: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block11: SourceText[] = [
+  {
+    "id": "term.hsr.kouchikukakko.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの受けるダメージが16%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kouchikukakko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouchikusennen.name",
+    "ja": "構築・専念",
+    "context": "glossary hsr term kouchikusennen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouchikusennen.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "context": "glossary hsr term kouchikusennen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouchikusennen.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの会心率が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kouchikusennen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouchikuboppatsu.name",
+    "ja": "構築・勃発",
+    "context": "glossary hsr term kouchikuboppatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouchikuboppatsu.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "context": "glossary hsr term kouchikuboppatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kouchikuboppatsu.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの会心ダメージが30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kouchikuboppatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.action-order.name",
     "ja": "行動順",
     "context": "glossary hsr term action-order: Japanese official term name",
@@ -9255,6 +10719,60 @@ const block9: SourceText[] = [
       "[[debuff|",
       "[[frozen|"
     ]
+  },
+  {
+    "id": "term.hsr.gounihaittehagounishitagae.name",
+    "ja": "郷に入っては郷に従え",
+    "context": "glossary hsr term gounihaittehagounishitagae: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gounihaittehagounishitagae.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term gounihaittehagounishitagae: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gounihaittehagounishitagae.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、富エリアの出現確率が上がり、スーパースロットと奇物ルーレットで運が良くなるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term gounihaittehagounishitagae: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.koufukukuriimu.name",
+    "ja": "幸福クリーム",
+    "context": "glossary hsr term koufukukuriimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.koufukukuriimu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term koufukukuriimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.koufukukuriimu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、出現する祝福が必ず★3になるが、1回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term koufukukuriimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.koufubyoushindansho.name",
@@ -9694,10 +11212,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.hsr.kodomonootegami.summary",
     "ja": "本棚で読める書物。",
@@ -10009,6 +11524,36 @@ const block10: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  }
+];
+
+const block12: SourceText[] = [
+  {
+    "id": "term.hsr.kowaretahatodokei.name",
+    "ja": "壊れた鳩時計",
+    "context": "glossary hsr term kowaretahatodokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kowaretahatodokei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kowaretahatodokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kowaretahatodokei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、コンポーネントの上書きに必要な宇宙の欠片の数が25%増えるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kowaretahatodokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.kowaretayouki.name",
@@ -10038,6 +11583,33 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[enemy-weakness|"
     ]
+  },
+  {
+    "id": "term.hsr.kontonnounshi.name",
+    "ja": "混沌の雲芝",
+    "context": "glossary hsr term kontonnounshi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kontonnounshi.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kontonnounshi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kontonnounshi.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、コストなしで祝福をリセットできる回数が1増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kontonnounshi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.memory-of-chaos.name",
@@ -10071,6 +11643,33 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kontonnotokkoureiyaku.name",
+    "ja": "混沌の特效霊薬",
+    "context": "glossary hsr term kontonnotokkoureiyaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kontonnotokkoureiyaku.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term kontonnotokkoureiyaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kontonnotokkoureiyaku.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、秘技の与ダメージが200%上がり、秘技のダメージ基礎値が最大HPの200%分上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kontonnotokkoureiyaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.saikutsuchiimunotsuuchou.name",
     "ja": "採掘チームの通牒",
     "context": "glossary hsr term saikutsuchiimunotsuuchou: Japanese official term name",
@@ -10092,6 +11691,33 @@ const block10: SourceText[] = [
     "id": "term.hsr.saikutsuchiimunotsuuchou.body",
     "ja": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term saikutsuchiimunotsuuchou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.saikouaideareinbooki.name",
+    "ja": "「最高アイデア」レインボー機",
+    "context": "glossary hsr term saikouaideareinbooki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.saikouaideareinbooki.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term saikouaideareinbooki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.saikouaideareinbooki.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「挑戦」エリアに入ると、当該エリアの制限時間が30%短くなるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term saikouaideareinbooki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -10662,10 +12288,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.hsr.jiemutokagenokushiyakinoreshipi.body",
     "ja": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10736,6 +12359,33 @@ const block11: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.jikuunopurizumu.name",
+    "ja": "時空のプリズム",
+    "context": "glossary hsr term jikuunopurizumu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jikuunopurizumu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term jikuunopurizumu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jikuunopurizumu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、すべてのキャラの星魂同調レベルが1上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jikuunopurizumu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.planar-ornaments.name",
     "ja": "次元界オーナメント",
     "context": "glossary hsr term planar-ornaments: Japanese official term name",
@@ -10766,6 +12416,33 @@ const block11: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.jigensakugendaisu.name",
+    "ja": "次元削減ダイス",
+    "context": "glossary hsr term jigensakugendaisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jigensakugendaisu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term jigensakugendaisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jigensakugendaisu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、祝福を追加で1回選択できるが、選択できる祝福の数が1減り、効果を2回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jigensakugendaisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.warp-trotter.name",
     "ja": "次元プーマン",
     "context": "glossary hsr term warp-trotter: Japanese official term name",
@@ -10787,6 +12464,36 @@ const block11: SourceText[] = [
     "id": "term.hsr.warp-trotter.body",
     "ja": "銀河各地に現れる通常エネミー。弱点は物理・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term warp-trotter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jikoishikinosaiteiketsuatsu.name",
+    "ja": "自己意識の最低血圧",
+    "context": "glossary hsr term jikoishikinosaiteiketsuatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block13: SourceText[] = [
+  {
+    "id": "term.hsr.jikoishikinosaiteiketsuatsu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term jikoishikinosaiteiketsuatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jikoishikinosaiteiketsuatsu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入ると解除できないオート戦闘状態になるが、味方全体の与ダメージと最大HPが30%上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jikoishikinosaiteiketsuatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -11289,6 +12996,33 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.shitonosaikai.name",
+    "ja": "死との再会",
+    "context": "glossary hsr term shitonosaikai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shitonosaikai.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term shitonosaikai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shitonosaikai.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、コンポーネントを合成する時、追加で合成報酬を受け取れるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shitonosaikai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.shini-giwa.name",
     "ja": "死に際",
     "context": "glossary hsr term shini-giwa: Japanese official term name",
@@ -11507,6 +13241,33 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.shyakushijyouginakoodo.name",
+    "ja": "杓子定規なコード",
+    "context": "glossary hsr term shyakushijyouginakoodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shyakushijyouginakoodo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term shyakushijyouginakoodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shyakushijyouginakoodo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は残りHPが50%未満のキャラの被ダメージが増えるが、修復後は被ダメージが25%下がるとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shyakushijyouginakoodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.weakness-break.name",
     "ja": "弱点撃破",
     "context": "glossary hsr term weakness-break: Japanese official term name",
@@ -11629,10 +13390,7 @@ const block11: SourceText[] = [
       "[[enemy-weakness|",
       "[[toughness|"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.hsr.searing-steel-blade.name",
     "ja": "灼熱の鋼刃",
@@ -11680,7 +13438,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.hsr.jakumetsu-no-kafuku.body",
     "ja": "次の戦闘で味方全体の攻撃力を40%上げるが、戦闘開始から2ターンは攻撃で敵を倒せなくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11949,6 +13710,33 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.shyugetsuwotasukerukeisei.name",
+    "ja": "狩月を助ける景星",
+    "context": "glossary hsr term shyugetsuwotasukerukeisei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shyugetsuwotasukerukeisei.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "context": "glossary hsr term shyugetsuwotasukerukeisei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shyugetsuwotasukerukeisei.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、敵を倒した時、EPが60%回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shyugetsuwotasukerukeisei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.guardian-shadow.name",
     "ja": "守護者の影",
     "context": "glossary hsr term guardian-shadow: Japanese official term name",
@@ -11970,6 +13758,33 @@ const block12: SourceText[] = [
     "id": "term.hsr.guardian-shadow.body",
     "ja": "裂界造物の一種で、強敵。弱点は物理・風・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term guardian-shadow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shyugoshyanohigan.name",
+    "ja": "守護者の悲願",
+    "context": "glossary hsr term shyugoshyanohigan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shyugoshyanohigan.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term shyugoshyanohigan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shyugoshyanohigan.body",
+    "ja": "育成素材の一つ。補助資料では、1人の守護者の歪んだ願いと共に砕けた仮面とされる、軌跡の高級素材である。入手方法として歴戦余韻「常冬峰」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shyugoshyanohigan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -12243,6 +14058,33 @@ const block12: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.jyunshyunofuurou.name",
+    "ja": "巡狩の封蝋",
+    "context": "glossary hsr term jyunshyunofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunshyunofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term jyunshyunofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunshyunofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「巡狩」の祝福をランダムで1つ獲得し、祝福選択時に「巡狩」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jyunshyunofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.baptism-of-pure-thought.name",
     "ja": "純粋なる思惟の洗礼",
     "context": "glossary hsr term baptism-of-pure-thought: Japanese official term name",
@@ -12336,6 +14178,87 @@ const block12: SourceText[] = [
     "protectedTokens": [
       "[[relics]]"
     ]
+  },
+  {
+    "id": "term.hsr.jyunteki.name",
+    "ja": "巡鏑",
+    "context": "glossary hsr term jyunteki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunteki.summary",
+    "ja": "仙舟同盟内で使う世界通貨。",
+    "context": "glossary hsr term jyunteki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunteki.body",
+    "ja": "貴重品の一つ。補助資料では、仙舟同盟内部で流通する通貨で、世界ショップでの購入に使う。入手方法として仙舟「羅浮」での探索やクエストが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jyunteki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunbinokishidou.name",
+    "ja": "純美の騎士道",
+    "context": "glossary hsr term jyunbinokishidou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunbinokishidou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term jyunbinokishidou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunbinokishidou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得すると振り直し回数を4回獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jyunbinokishidou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunbinoroobu.name",
+    "ja": "純美のローブ",
+    "context": "glossary hsr term jyunbinoroobu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunbinoroobu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term jyunbinoroobu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jyunbinoroobu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、所持する宇宙の欠片100個につき、味方全体の与ダメージが16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jyunbinoroobu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.shoukantan.name",
@@ -12486,7 +14409,10 @@ const block12: SourceText[] = [
       "[[fragmentum]]",
       "[[light-cone]]"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.hsr.moment-of-victory.name",
     "ja": "勝利の刹那",
@@ -12614,10 +14540,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.hsr.joretsupuuman.summary",
     "ja": "戦闘に登場する敵対種。",
@@ -12927,6 +14850,33 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.shinkousaiken.name",
+    "ja": "信仰債券",
+    "context": "glossary hsr term shinkousaiken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinkousaiken.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term shinkousaiken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinkousaiken.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福の強化・リセットや戦闘不能状態のキャラのリセットに必要な宇宙の欠片の数が30%減るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shinkousaiken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.cavern-of-corrosion.name",
     "ja": "侵蝕トンネル",
     "context": "glossary hsr term cavern-of-corrosion: Japanese official term name",
@@ -13069,6 +15019,33 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.shinseikouchikukyoumeidentatsu.name",
+    "ja": "神性構築：共鳴伝達",
+    "context": "glossary hsr term shinseikouchikukyoumeidentatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinseikouchikukyoumeidentatsu.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term shinseikouchikukyoumeidentatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinseikouchikukyoumeidentatsu.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、攻撃を受けた後、バリア耐久値と同量の「反震」ダメージを攻撃者に与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shinseikouchikukyoumeidentatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.earthly-escapade.name",
     "ja": "人生は遊び",
     "context": "glossary hsr term earthly-escapade: Japanese official term name",
@@ -13099,6 +15076,60 @@ const block13: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.jinzouinseki.name",
+    "ja": "人造隕石",
+    "context": "glossary hsr term jinzouinseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jinzouinseki.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term jinzouinseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jinzouinseki.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得すると、現在の運命の祝福をランダムに1～3つ獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jinzouinseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinsoubotsunyuuki.name",
+    "ja": "深層没入器",
+    "context": "glossary hsr term shinsoubotsunyuuki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinsoubotsunyuuki.summary",
+    "ja": "次元界オーナメントをクイック抽出するリソース。",
+    "context": "glossary hsr term shinsoubotsunyuuki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinsoubotsunyuuki.body",
+    "ja": "育成素材の一つ。補助資料では、スターピースガイドで次元界オーナメントをクイック抽出できる。入手方法としてマネーウォーズのポイント報酬が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shinsoubotsunyuuki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.shindemo-kienai-urami.name",
@@ -13156,6 +15187,33 @@ const block13: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.shinpinojiryoku.name",
+    "ja": "「神秘」の磁力",
+    "context": "glossary hsr term shinpinojiryoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinpinojiryoku.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term shinpinojiryoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinpinojiryoku.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「戦闘」エリアに入ると、そのエリアが「精鋭」エリアに変わるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shinpinojiryoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.shinbunshi.name",
@@ -13308,7 +15366,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.hsr.invasive-clot.summary",
     "ja": "キャラクターの昇格に使う★4素材。",
@@ -13418,6 +15479,33 @@ const block13: SourceText[] = [
       "[[relic-synthesis|",
       "[[self-modeling-resin|"
     ]
+  },
+  {
+    "id": "term.hsr.suijyounoshyo.name",
+    "ja": "水上の書",
+    "context": "glossary hsr term suijyounoshyo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.suijyounoshyo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term suijyounoshyo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.suijyounoshyo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入った時、味方全体のHP・EP・秘技ポイントが全回復し、戦闘不能のキャラが全員復活するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term suijyounoshyo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.suiraikinoko.name",
@@ -13555,6 +15643,33 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.sukoshiayashigenakoodo.name",
+    "ja": "少し怪しげなコード",
+    "context": "glossary hsr term sukoshiayashigenakoodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sukoshiayashigenakoodo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term sukoshiayashigenakoodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sukoshiayashigenakoodo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は必殺技を発動したキャラが残りHPの30%を失うが、修復後は必殺技を発動したキャラのHPが回復するとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sukoshiayashigenakoodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.interastral-peace-guide.name",
     "ja": "スターピースガイド",
     "context": "glossary hsr term interastral-peace-guide: Japanese official term name",
@@ -13571,10 +15686,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.hsr.interastral-peace-guide.body",
     "ja": "さまざまなコンテンツや報酬を確認するためのゲーム内ガイド。[[survival-index|生存手引書]]から[[calyx|疑似花萼]]や[[cavern-of-corrosion|侵蝕トンネル]]などのステージを選べる。",
@@ -13733,6 +15845,33 @@ const block14: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.sutoonisupaanojyouhouhen.name",
+    "ja": "ストーンウィスパーの情報片",
+    "context": "glossary hsr term sutoonisupaanojyouhouhen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sutoonisupaanojyouhouhen.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term sutoonisupaanojyouhouhen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sutoonisupaanojyouhouhen.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、ランダムなセプター1台の計算能力が上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sutoonisupaanojyouhouhen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.supana-nanko-konna-pasusarada.name",
     "ja": "スパナ何個こんなパスサラダ",
     "context": "glossary hsr term supana-nanko-konna-pasusarada: Japanese official term name",
@@ -13754,6 +15893,33 @@ const block14: SourceText[] = [
     "id": "term.hsr.supana-nanko-konna-pasusarada.body",
     "ja": "味方全体のHPをそれぞれ最大HPの30%回復し、次の戦闘で防御力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term supana-nanko-konna-pasusarada: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.suponjiou.name",
+    "ja": "スポンジ王",
+    "context": "glossary hsr term suponjiou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.suponjiou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term suponjiou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.suponjiou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに味方がHPを失う代わりに最大HPが10%上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term suponjiou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13964,6 +16130,33 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.seikakudekanpekinakoodo.name",
+    "ja": "正確で完璧なコード",
+    "context": "glossary hsr term seikakudekanpekinakoodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikakudekanpekinakoodo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term seikakudekanpekinakoodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikakudekanpekinakoodo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は戦闘スキルを発動すると敵の行動が早まることがあるが、修復後は自身の行動が25%早まるとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term seikakudekanpekinakoodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.stellaron-hunters.name",
     "ja": "星核ハンター",
     "context": "glossary hsr term stellaron-hunters: Japanese official term name",
@@ -14106,6 +16299,36 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.seikanshikakusui.name",
+    "ja": "星間：四角錐",
+    "context": "glossary hsr term seikanshikakusui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikanshikakusui.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "context": "glossary hsr term seikanshikakusui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block17: SourceText[] = [
+  {
+    "id": "term.hsr.seikanshikakusui.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、バリアの耐久値が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term seikanshikakusui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.trend-of-the-universal-market.name",
     "ja": "星間市場のトレンド",
     "context": "glossary hsr term trend-of-the-universal-market: Japanese official term name",
@@ -14136,6 +16359,33 @@ const block14: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.seikanbiggurottarii.name",
+    "ja": "星間ビッグロッタリー",
+    "context": "glossary hsr term seikanbiggurottarii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikanbiggurottarii.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term seikanbiggurottarii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikanbiggurottarii.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率でランダムな祝福を1つ獲得するが、低確率で壊れて味方全体がEPと秘技ポイントを失うとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term seikanbiggurottarii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.seikanmoujuugotchani.name",
@@ -14553,10 +16803,7 @@ const block14: SourceText[] = [
       "[[supply-zone]]",
       "[[traces]]"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.hsr.divine-amber.name",
     "ja": "聖なる琥珀",
@@ -14651,6 +16898,33 @@ const block15: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.seimeinoenwaaku.name",
+    "ja": "生命のウェンワーク",
+    "context": "glossary hsr term seimeinoenwaaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seimeinoenwaaku.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果でEP回復効率が5%上がり、速度が120以上なら戦闘開始時に行動順が40%早まる。",
+    "context": "glossary hsr term seimeinoenwaaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seimeinoenwaaku.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えるとEP回復効率が5%上がり、速度が120以上なら戦闘開始時に行動順が40%早まる。入手場所は模擬宇宙・第四世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term seimeinoenwaaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.sprout-of-life.name",
@@ -14868,6 +17142,33 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.zettaitekishippainoshyohousen.name",
+    "ja": "絶対的失敗の処方箋",
+    "context": "glossary hsr term zettaitekishippainoshyohousen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zettaitekishippainoshyohousen.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term zettaitekishippainoshyohousen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zettaitekishippainoshyohousen.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、患者の病因に応じて幻覚や障害をもたらす処方が用意されたものと説明されるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term zettaitekishippainoshyohousen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.relic-set-effect.name",
     "ja": "セット効果",
     "context": "glossary hsr term relic-set-effect: Japanese official term name",
@@ -15009,7 +17310,10 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[xianzhou-alliance]]"
     ]
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.hsr.xianzhou-zhuming.name",
     "ja": "仙舟「朱明」",
@@ -15188,6 +17492,33 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.zenchibukuro.name",
+    "ja": "全知袋",
+    "context": "glossary hsr term zenchibukuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zenchibukuro.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term zenchibukuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zenchibukuro.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、破壊可能なオブジェクトの出現率が上がり、破壊した後の収益が倍になるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term zenchibukuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.sentoukanfukuhai.name",
     "ja": "戦闘艦福牌",
     "context": "glossary hsr term sentoukanfukuhai: Japanese official term name",
@@ -15298,6 +17629,33 @@ const block15: SourceText[] = [
     "id": "term.hsr.sennin-soukai-cha.body",
     "ja": "次の戦闘で味方全体の攻撃力を14%と230上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term sennin-soukai-cha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sennohoshigatsudoumachi.name",
+    "ja": "千の星が集う街",
+    "context": "glossary hsr term sennohoshigatsudoumachi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sennohoshigatsudoumachi.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で追加攻撃を行うと攻撃力が24%上がり、敵が倒された時に味方全体の会心ダメージが12%上がる。",
+    "context": "glossary hsr term sennohoshigatsudoumachi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sennohoshigatsudoumachi.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると追加攻撃を行うと攻撃力が24%上がり、敵が倒された時に味方全体の会心ダメージが12%上がる。入手場所は階差宇宙・黄金の追憶とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sennohoshigatsudoumachi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -15545,10 +17903,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.hsr.sooda-toujuu.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -15783,6 +18138,33 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.songentonetsui.name",
+    "ja": "尊厳と熱意",
+    "context": "glossary hsr term songentonetsui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.songentonetsui.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term songentonetsui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.songentonetsui.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、無料の上書き回数を3回獲得し、上書きに必要な宇宙の欠片の数が30%減るとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term songentonetsui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.preservation.name",
     "ja": "存護",
     "context": "glossary hsr term preservation: Japanese official term name",
@@ -15841,6 +18223,33 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.songonofuurou.name",
+    "ja": "存護の封蝋",
+    "context": "glossary hsr term songonofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.songonofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term songonofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.songonofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「存護」の祝福をランダムで1つ獲得し、祝福選択時に「存護」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term songonofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.songopuuman.name",
     "ja": "存護プーマン",
     "context": "glossary hsr term songopuuman: Japanese official term name",
@@ -15868,6 +18277,36 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[enemy-weakness|"
     ]
+  },
+  {
+    "id": "term.hsr.taaranodokukaen.name",
+    "ja": "ターラの毒火炎",
+    "context": "glossary hsr term taaranodokukaen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block19: SourceText[] = [
+  {
+    "id": "term.hsr.taaranodokukaen.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term taaranodokukaen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taaranodokukaen.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、攻撃力が最も高いキャラがターンごとにHPを消費する代わりに速度が上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term taaranodokukaen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.daiuchuu-chaahan.name",
@@ -15918,6 +18357,60 @@ const block16: SourceText[] = [
     "id": "term.hsr.daikantan.body",
     "ja": "選んだ味方1名のHPを10回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term daikantan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taikengenshyonokuchyuu.name",
+    "ja": "体験：原初の苦衷",
+    "context": "glossary hsr term taikengenshyonokuchyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taikengenshyonokuchyuu.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "context": "glossary hsr term taikengenshyonokuchyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taikengenshyonokuchyuu.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、凍結状態の敵が受けるダメージが16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term taikengenshyonokuchyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taikensoennokurushimi.name",
+    "ja": "体験：疎遠の苦しみ",
+    "context": "glossary hsr term taikensoennokurushimi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taikensoennokurushimi.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "context": "glossary hsr term taikensoennokurushimi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taikensoennokurushimi.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、効果命中が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term taikensoennokurushimi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -16265,6 +18758,33 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.taottokaado.name",
+    "ja": "タオットカード",
+    "context": "glossary hsr term taottokaado: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taottokaado.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term taottokaado: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.taottokaado.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、プレイヤーの選択にもとづいて異なる運命を示すとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term taottokaado: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.but-the-battle-isnt-over.name",
     "ja": "だが戦争は終わらない",
     "context": "glossary hsr term but-the-battle-isnt-over: Japanese official term name",
@@ -16320,6 +18840,33 @@ const block16: SourceText[] = [
     "id": "term.hsr.incineration-shadewalker.body",
     "ja": "裂界造物の一種で、通常エネミー。弱点は氷・風・虚数。炎属性への耐性と燃焼への抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term incineration-shadewalker: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.takibinosotonoyoru.name",
+    "ja": "焚火の外の夜",
+    "context": "glossary hsr term takibinosotonoyoru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.takibinosotonoyoru.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "context": "glossary hsr term takibinosotonoyoru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.takibinosotonoyoru.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、弱点撃破効率が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term takibinosotonoyoru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -16512,6 +19059,33 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.tamashiinonamida.name",
+    "ja": "魂の涙",
+    "context": "glossary hsr term tamashiinonamida: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tamashiinonamida.summary",
+    "ja": "敵ドロップ素材の代替品として使える素材。",
+    "context": "glossary hsr term tamashiinonamida: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tamashiinonamida.body",
+    "ja": "育成素材の一つ。補助資料では、敵のドロップ素材が不足している時に代替品として使える、生命の魂が封じられた容器とされる。入手方法として育成素材の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tamashiinonamida: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.suppressing-edict.name",
     "ja": "霊鎮めの勅符",
     "context": "glossary hsr term suppressing-edict: Japanese official term name",
@@ -16528,10 +19102,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.hsr.suppressing-edict.body",
     "ja": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「[[artisanship-commission]]」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16543,6 +19114,33 @@ const block17: SourceText[] = [
       "[[artisanship-commission]]",
       "[[stagnant-shadow]]"
     ]
+  },
+  {
+    "id": "term.hsr.tarootoningyou.name",
+    "ja": "タロート人形",
+    "context": "glossary hsr term tarootoningyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tarootoningyou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term tarootoningyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tarootoningyou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、味方のスキルが50%の確率で誤ったターゲットを選ぶようになるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tarootoningyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.dangen-no-houkou.name",
@@ -16566,6 +19164,33 @@ const block17: SourceText[] = [
     "id": "term.hsr.dangen-no-houkou.body",
     "ja": "次の戦闘で最も攻撃力が高い味方の与ダメージを35%上げ、敵に攻撃される確率を大幅に上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term dangen-no-houkou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dankotsuken.name",
+    "ja": "断骨剣",
+    "context": "glossary hsr term dankotsuken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dankotsuken.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term dankotsuken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dankotsuken.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、追加ラウンドの数に応じて味方の与ダメージと被ダメージが変動するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term dankotsuken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -16620,7 +19245,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.hsr.alchemy-commission.body",
     "ja": "[[xianzhou-luofu]]では医士の霊砂が司鼎を務める。",
@@ -16768,6 +19396,33 @@ const block17: SourceText[] = [
     "id": "term.hsr.chienojuhi.body",
     "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term chienojuhi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chienofuurou.name",
+    "ja": "知恵の封蝋",
+    "context": "glossary hsr term chienofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chienofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term chienofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chienofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「知恵」の祝福をランダムで1つ獲得し、祝福選択時に「知恵」の祝福の出現率が上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chienofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -17074,6 +19729,60 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.chyuushyakuganaikoodo.name",
+    "ja": "注釈がないコード",
+    "context": "glossary hsr term chyuushyakuganaikoodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyuushyakuganaikoodo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term chyuushyakuganaikoodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyuushyakuganaikoodo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は敵を倒すと他の敵の与ダメージが増えるが、修復後は敵を倒した後に味方全体の与ダメージが25%上がるとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chyuushyakuganaikoodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyuutetsunogiayubiwa.name",
+    "ja": "鋳鉄のギア指輪",
+    "context": "glossary hsr term chyuutetsunogiayubiwa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyuutetsunogiayubiwa.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term chyuutetsunogiayubiwa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyuutetsunogiayubiwa.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「速度」系のセプターを1台獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chyuutetsunogiayubiwa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.eagle-of-twilight-line.name",
     "ja": "昼夜の狭間を翔ける鷹",
     "context": "glossary hsr term eagle-of-twilight-line: Japanese official term name",
@@ -17278,6 +19987,33 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.chyougoroshi.name",
+    "ja": "蝶殺し",
+    "context": "glossary hsr term chyougoroshi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyougoroshi.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term chyougoroshi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyougoroshi.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利してコンポーネントを選択する時、追加で1回選択できるが選択できる数が1減り、2回発動すると壊れるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chyougoroshi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.superimposition.name",
     "ja": "重畳",
     "context": "glossary hsr term superimposition: Japanese official term name",
@@ -17459,6 +20195,36 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.chyouyakufukugan.name",
+    "ja": "跳躍複眼",
+    "context": "glossary hsr term chyouyakufukugan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyouyakufukugan.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term chyouyakufukugan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chyouyakufukugan.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、★1の祝福をすべて強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chyouyakufukugan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block21: SourceText[] = [
+  {
     "id": "term.hsr.exalting-sanctum.name",
     "ja": "長楽天",
     "context": "glossary hsr term exalting-sanctum: Japanese official term name",
@@ -17514,10 +20280,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.hsr.harmony.name",
     "ja": "調和",
@@ -18233,6 +20996,33 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.teiseinozomebakyuusouwoseisu.name",
+    "ja": "帝星臨めば穹桑を制す",
+    "context": "glossary hsr term teiseinozomebakyuusouwoseisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.teiseinozomebakyuusouwoseisu.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "context": "glossary hsr term teiseinozomebakyuusouwoseisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.teiseinozomebakyuusouwoseisu.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、ターンが回ってくるたびに「会心」が1層累積し、会心率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term teiseinozomebakyuusouwoseisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.daily-training.name",
     "ja": "デイリー訓練",
     "context": "glossary hsr term daily-training: Japanese official term name",
@@ -18403,6 +21193,36 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.tengaiseikatainorekoodo.name",
+    "ja": "天外聖歌隊のレコード",
+    "context": "glossary hsr term tengaiseikatainorekoodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block22: SourceText[] = [
+  {
+    "id": "term.hsr.tengaiseikatainorekoodo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term tengaiseikatainorekoodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tengaiseikatainorekoodo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、すべてのキャラが持続ダメージ以外のダメージを一度防ぎ、最初の3ターンはデバフを受けないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tengaiseikatainorekoodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.heavenly-melody.name",
     "ja": "天外の楽章",
     "context": "glossary hsr term heavenly-melody: Japanese official term name",
@@ -18499,10 +21319,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.hsr.tengoku-livestream.summary",
     "ja": "会心ダメージを伸ばす次元界オーナメント。",
@@ -18554,6 +21371,33 @@ const block19: SourceText[] = [
       "[[aeon|",
       "[[simulated-universe]]"
     ]
+  },
+  {
+    "id": "term.hsr.tensaikurabunotawaimonaiuwasabanashi.name",
+    "ja": "天才クラブの他愛もない噂話",
+    "context": "glossary hsr term tensaikurabunotawaimonaiuwasabanashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tensaikurabunotawaimonaiuwasabanashi.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term tensaikurabunotawaimonaiuwasabanashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tensaikurabunotawaimonaiuwasabanashi.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得すると宇宙の欠片を追加で100%獲得できるようになるが、戦闘後に祝福を獲得できなくなるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tensaikurabunotawaimonaiuwasabanashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.greetings-from-geniuses.name",
@@ -18619,6 +21463,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.tenshigatashyasaihakkouki.name",
+    "ja": "天使型謝債発行機",
+    "context": "glossary hsr term tenshigatashyasaihakkouki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tenshigatashyasaihakkouki.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term tenshigatashyasaihakkouki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tenshigatashyasaihakkouki.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利しても宇宙の欠片を獲得できなくなるが、効果を5回発動すると壊れて所持する宇宙の欠片が倍になるとされる。入手方法は謝債発行機イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tenshigatashyasaihakkouki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.ascendant-debris.name",
     "ja": "天人の残穢",
     "context": "glossary hsr term ascendant-debris: Japanese official term name",
@@ -18647,6 +21518,33 @@ const block19: SourceText[] = [
       "[[alchemy-commission]]",
       "[[stagnant-shadow]]"
     ]
+  },
+  {
+    "id": "term.hsr.tentaikaisakikan.name",
+    "ja": "天体階差機関",
+    "context": "glossary hsr term tentaikaisakikan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tentaikaisakikan.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で会心ダメージが16%上がり、会心ダメージ120%以上で初回攻撃まで会心率が60%上がる。",
+    "context": "glossary hsr term tentaikaisakikan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tentaikaisakikan.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると会心ダメージが16%上がり、会心ダメージ120%以上で初回攻撃まで会心率が60%上がる。入手場所は模擬宇宙・第五世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tentaikaisakikan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.savior-of-creation.name",
@@ -19021,6 +21919,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.dougannoion.name",
+    "ja": "同願の遺音",
+    "context": "glossary hsr term dougannoion: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dougannoion.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term dougannoion: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dougannoion.body",
+    "ja": "育成素材の一つ。補助資料では、合奏に溶け込む旋律にまつわる、軌跡の高級素材である。入手方法として歴戦余韻「ピノコニー大劇場」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term dougannoion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.doukutsu-imori-no-shioyaki.name",
     "ja": "洞窟イモリの塩焼き",
     "context": "glossary hsr term doukutsu-imori-no-shioyaki: Japanese official term name",
@@ -19137,6 +22062,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.touzokukoukokutaria.name",
+    "ja": "盗賊公国タリア",
+    "context": "glossary hsr term touzokukoukokutaria: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.touzokukoukokutaria.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で撃破特効が16%上がり、速度が145以上ならさらに撃破特効が20%上がる。",
+    "context": "glossary hsr term touzokukoukokutaria: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.touzokukoukokutaria.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると撃破特効が16%上がり、速度が145以上ならさらに撃破特効が20%上がる。入手場所は模擬宇宙・第四世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term touzokukoukokutaria: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.mediation.name",
     "ja": "同調",
     "context": "glossary hsr term mediation: Japanese official term name",
@@ -19213,7 +22165,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.hsr.countertemporal-shot.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★4素材。対応する[[calyx]]「[[soulglad-scorchsand]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19477,10 +22432,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.hsr.arrow-of-the-demon-slayer.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「[[outlying-snow-plains]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19494,6 +22446,33 @@ const block20: SourceText[] = [
       "[[outlying-snow-plains]]",
       "[[traces]]"
     ]
+  },
+  {
+    "id": "term.hsr.toraianguru.name",
+    "ja": "トライアングル",
+    "context": "glossary hsr term toraianguru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.toraianguru.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term toraianguru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.toraianguru.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、次元界で運命を選択する時、対応する運命の強化された祝福を追加で1回選択できるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term toraianguru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.past-confined-and-caged.name",
@@ -19544,6 +22523,33 @@ const block20: SourceText[] = [
     "id": "term.hsr.doriimu-aisu-toripuru.body",
     "ja": "次の戦闘で味方全体の攻撃力を60%上げるが、攻撃時に低確率で誤ったターゲットを狙う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term doriimu-aisu-toripuru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.doriimukan.name",
+    "ja": "ドリーム缶",
+    "context": "glossary hsr term doriimukan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.doriimukan.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term doriimukan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.doriimukan.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、追加ラウンドを2獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term doriimukan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -20121,7 +23127,10 @@ const block20: SourceText[] = [
       "[[nameless-glory]]",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.hsr.along-the-passing-shore.name",
     "ja": "流れ逝く岸を歩いて",
@@ -20212,6 +23221,33 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[astral-express]]"
     ]
+  },
+  {
+    "id": "term.hsr.nanashibitonokeiken.name",
+    "ja": "ナナシビトの経験",
+    "context": "glossary hsr term nanashibitonokeiken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nanashibitonokeiken.summary",
+    "ja": "ナナシの勲礼のレベルを上げるリソース。",
+    "context": "glossary hsr term nanashibitonokeiken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nanashibitonokeiken.body",
+    "ja": "育成素材の一つ。補助資料では、ナナシの勲礼のレベル上げに使う。入手方法としてナナシの勲礼が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term nanashibitonokeiken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.nameless-glory.name",
@@ -20456,10 +23492,7 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[astral-express|"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.hsr.sailing-towards-a-second-life.name",
     "ja": "二度目の生に向かって",
@@ -20643,6 +23676,33 @@ const block21: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.negaiboshi.name",
+    "ja": "願い星",
+    "context": "glossary hsr term negaiboshi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.negaiboshi.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term negaiboshi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.negaiboshi.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「挑戦」エリアに入ると制限時間が50%延び、追加で戦利品を1つ獲得するが、2回発動すると壊れるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term negaiboshi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.netsufuyounyuu.name",
@@ -20920,6 +23980,87 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.painappuru.name",
+    "ja": "パイナップル",
+    "context": "glossary hsr term painappuru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.painappuru.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term painappuru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.painappuru.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、累計5個のエリアに入った後に壊れ、その時すべての味方が残りHPの99%を失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term painappuru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hakasenoroobu.name",
+    "ja": "博士のローブ",
+    "context": "glossary hsr term hakasenoroobu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hakasenoroobu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term hakasenoroobu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hakasenoroobu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、RPが最大まで回復し、運命の反響の与ダメージが40%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hakasenoroobu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hakarishirenaihako.name",
+    "ja": "計り知れない匣",
+    "context": "glossary hsr term hakarishirenaihako: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hakarishirenaihako.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term hakarishirenaihako: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hakarishirenaihako.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福リセットを選択すると、現在の運命の祝福が少なくとも1個出現するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hakarishirenaihako: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.a-little-getaway.name",
     "ja": "バカンスのひと時",
     "context": "glossary hsr term a-little-getaway: Japanese official term name",
@@ -20960,7 +24101,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.hsr.nourishing-honey.summary",
     "ja": "軌跡や光円錐に使う★3の育成素材。",
@@ -21428,10 +24572,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.hsr.hanatabatoisshoniattahanakotobanotebiki.summary",
     "ja": "本棚で読める書物。",
@@ -21815,6 +24956,1038 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.hankyoukouonihoujin.name",
+    "ja": "反響構音：異邦人",
+    "context": "glossary hsr term hankyoukouonihoujin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonihoujin.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonihoujin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonihoujin.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonihoujin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonutagainoyottsunone.name",
+    "ja": "反響構音：疑いの四つの根",
+    "context": "glossary hsr term hankyoukouonutagainoyottsunone: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonutagainoyottsunone.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonutagainoyottsunone: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonutagainoyottsunone.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonutagainoyottsunone: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonkyoushyouhannou.name",
+    "ja": "反響構音：共晶反応",
+    "context": "glossary hsr term hankyoukouonkyoushyouhannou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonkyoushyouhannou.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonkyoushyouhannou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonkyoushyouhannou.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonkyoushyouhannou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonkunantoyoukou.name",
+    "ja": "反響構音：苦難と陽光",
+    "context": "glossary hsr term hankyoukouonkunantoyoukou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonkunantoyoukou.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonkunantoyoukou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block26: SourceText[] = [
+  {
+    "id": "term.hsr.hankyoukouonkunantoyoukou.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonkunantoyoukou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouongekihensei.name",
+    "ja": "反響構音：激変星",
+    "context": "glossary hsr term hankyoukouongekihensei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouongekihensei.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouongekihensei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouongekihensei.body",
+    "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouongekihensei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonjishyounochiheisen.name",
+    "ja": "反響構音：事象の地平線",
+    "context": "glossary hsr term hankyoukouonjishyounochiheisen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonjishyounochiheisen.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonjishyounochiheisen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonjishyounochiheisen.body",
+    "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonjishyounochiheisen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonshyogyoumujyou.name",
+    "ja": "反響構音：諸行無常",
+    "context": "glossary hsr term hankyoukouonshyogyoumujyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonshyogyoumujyou.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonshyogyoumujyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonshyogyoumujyou.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonshyogyoumujyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonshyohoumuga.name",
+    "ja": "反響構音：諸法無我",
+    "context": "glossary hsr term hankyoukouonshyohoumuga: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonshyohoumuga.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonshyohoumuga: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonshyohoumuga.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonshyohoumuga: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonsekishyutsukouka.name",
+    "ja": "反響構音：析出硬化",
+    "context": "glossary hsr term hankyoukouonsekishyutsukouka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonsekishyutsukouka.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonsekishyutsukouka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonsekishyutsukouka.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、運命の反響による攻撃が必ず会心ヒットになり、バリアを持つ味方1名につき会心ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonsekishyutsukouka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonzenmentsuioku.name",
+    "ja": "反響構音：全面追憶",
+    "context": "glossary hsr term hankyoukouonzenmentsuioku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonzenmentsuioku.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonzenmentsuioku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonzenmentsuioku.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonzenmentsuioku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonzenritsukoyoutai.name",
+    "ja": "反響構音：全率固溶体",
+    "context": "glossary hsr term hankyoukouonzenritsukoyoutai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonzenritsukoyoutai.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonzenritsukoyoutai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonzenritsukoyoutai.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonzenritsukoyoutai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouontaikennofugou.name",
+    "ja": "反響構音：体験の富豪",
+    "context": "glossary hsr term hankyoukouontaikennofugou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouontaikennofugou.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouontaikennofugou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouontaikennofugou.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouontaikennofugou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonnidomenohatsukoi.name",
+    "ja": "反響構音：二度目の初恋",
+    "context": "glossary hsr term hankyoukouonnidomenohatsukoi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonnidomenohatsukoi.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonnidomenohatsukoi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonnidomenohatsukoi.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonnidomenohatsukoi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonheriumufurasshyu.name",
+    "ja": "反響構音：ヘリウムフラッシュ",
+    "context": "glossary hsr term hankyoukouonheriumufurasshyu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonheriumufurasshyu.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonheriumufurasshyu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonheriumufurasshyu.body",
+    "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonheriumufurasshyu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonhoshiwokaritehiwomeguru.name",
+    "ja": "反響構音：星を狩りて日を巡る",
+    "context": "glossary hsr term hankyoukouonhoshiwokaritehiwomeguru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonhoshiwokaritehiwomeguru.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonhoshiwokaritehiwomeguru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonhoshiwokaritehiwomeguru.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonhoshiwokaritehiwomeguru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonmuyonehan.name",
+    "ja": "反響構音：無余涅槃",
+    "context": "glossary hsr term hankyoukouonmuyonehan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonmuyonehan.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukouonmuyonehan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukouonmuyonehan.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukouonmuyonehan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuashimotonotoppuu.name",
+    "ja": "反響交錯：足元の突風",
+    "context": "glossary hsr term hankyoukousakuashimotonotoppuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuashimotonotoppuu.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakuashimotonotoppuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuashimotonotoppuu.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「愉悦」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakuashimotonotoppuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukaomura.name",
+    "ja": "反響交錯：顔、村",
+    "context": "glossary hsr term hankyoukousakukaomura: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukaomura.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakukaomura: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukaomura.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「壊滅」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakukaomura: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukagaminonakaniarugotoku.name",
+    "ja": "反響交錯：鏡の中にある如く",
+    "context": "glossary hsr term hankyoukousakukagaminonakaniarugotoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukagaminonakaniarugotoku.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakukagaminonakaniarugotoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukagaminonakaniarugotoku.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakukagaminonakaniarugotoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukaginotouchi.name",
+    "ja": "反響交錯：カギの統治",
+    "context": "glossary hsr term hankyoukousakukaginotouchi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukaginotouchi.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakukaginotouchi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukaginotouchi.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「記憶」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakukaginotouchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukyoufutosenritsu.name",
+    "ja": "反響交錯：恐怖と戦慄",
+    "context": "glossary hsr term hankyoukousakukyoufutosenritsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukyoufutosenritsu.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakukyoufutosenritsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukyoufutosenritsu.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「愉悦」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakukyoufutosenritsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukirinonakanofuukei.name",
+    "ja": "反響交錯：霧の中の風景",
+    "context": "glossary hsr term hankyoukousakukirinonakanofuukei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukirinonakanofuukei.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakukirinonakanofuukei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukirinonakanofuukei.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「巡狩」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakukirinonakanofuukei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukouseisutoriimu.name",
+    "ja": "反響交錯：恒星ストリーム",
+    "context": "glossary hsr term hankyoukousakukouseisutoriimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukouseisutoriimu.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakukouseisutoriimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakukouseisutoriimu.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「豊穣」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakukouseisutoriimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusaiyakiire.name",
+    "ja": "反響交錯：再焼入れ",
+    "context": "glossary hsr term hankyoukousakusaiyakiire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusaiyakiire.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakusaiyakiire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusaiyakiire.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「壊滅」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakusaiyakiire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusakiniyamawoterasu.name",
+    "ja": "反響交錯：先に山を照らす",
+    "context": "glossary hsr term hankyoukousakusakiniyamawoterasu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusakiniyamawoterasu.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakusakiniyamawoterasu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusakiniyamawoterasu.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、「豊穣」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakusakiniyamawoterasu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusakebitosasayaki.name",
+    "ja": "反響交錯：叫びとささやき",
+    "context": "glossary hsr term hankyoukousakusakebitosasayaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusakebitosasayaki.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakusakebitosasayaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusakebitosasayaki.body",
+    "ja": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「存護」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakusakebitosasayaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakushyukushyukutaruramou.name",
+    "ja": "反響交錯：粛々たる羅網",
+    "context": "glossary hsr term hankyoukousakushyukushyukutaruramou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakushyukushyukutaruramou.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakushyukushyukutaruramou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakushyukushyukutaruramou.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakushyukushyukutaruramou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakujyunwakuseitai.name",
+    "ja": "反響交錯：準惑星帯",
+    "context": "glossary hsr term hankyoukousakujyunwakuseitai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakujyunwakuseitai.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakujyunwakuseitai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakujyunwakuseitai.body",
+    "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、「壊滅」と「存護」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakujyunwakuseitai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusendannotakigitsukiru.name",
+    "ja": "反響交錯：センダンの薪尽きる",
+    "context": "glossary hsr term hankyoukousakusendannotakigitsukiru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusendannotakigitsukiru.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakusendannotakigitsukiru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakusendannotakigitsukiru.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、「豊穣」と「虚無」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakusendannotakigitsukiru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuteionzeisei.name",
+    "ja": "反響交錯：低温脆性",
+    "context": "glossary hsr term hankyoukousakuteionzeisei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuteionzeisei.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakuteionzeisei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuteionzeisei.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「記憶」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakuteionzeisei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakutenijyoushyou.name",
+    "ja": "反響交錯：転位上昇",
+    "context": "glossary hsr term hankyoukousakutenijyoushyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakutenijyoushyou.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakutenijyoushyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakutenijyoushyou.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「知恵」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakutenijyoushyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakutorimingukakou.name",
+    "ja": "反響交錯：トリミング加工",
+    "context": "glossary hsr term hankyoukousakutorimingukakou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakutorimingukakou.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakutorimingukakou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakutorimingukakou.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「虚無」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakutorimingukakou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakubyakuya.name",
+    "ja": "反響交錯：白夜",
+    "context": "glossary hsr term hankyoukousakubyakuya: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakubyakuya.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakubyakuya: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakubyakuya.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakubyakuya: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakumorinonakanomichi.name",
+    "ja": "反響交錯：森の中の道",
+    "context": "glossary hsr term hankyoukousakumorinonakanomichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakumorinonakanomichi.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakumorinonakanomichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakumorinonakanomichi.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「巡狩」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakumorinonakanomichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuyumiharitokiwomatsu.name",
+    "ja": "反響交錯：弓張り時を待つ",
+    "context": "glossary hsr term hankyoukousakuyumiharitokiwomatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuyumiharitokiwomatsu.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "context": "glossary hsr term hankyoukousakuyumiharitokiwomatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyoukousakuyumiharitokiwomatsu.body",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「存護」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyoukousakuyumiharitokiwomatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hangingashyoujigaishya.name",
+    "ja": "汎銀河商事会社",
+    "context": "glossary hsr term hangingashyoujigaishya: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hangingashyoujigaishya.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で効果命中が10%上がり、攻撃力が現在の効果命中の25%分上がる（最大25%）。",
+    "context": "glossary hsr term hangingashyoujigaishya: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hangingashyoujigaishya.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると効果命中が10%上がり、攻撃力が現在の効果命中の25%分上がる（最大25%）。入手場所は模擬宇宙・第五世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hangingashyoujigaishya: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pankuroodoseishin.name",
+    "ja": "パンクロード精神",
+    "context": "glossary hsr term pankuroodoseishin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pankuroodoseishin.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term pankuroodoseishin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pankuroodoseishin.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、固定確率で敵全体に味方の属性のうち1つを弱点として付与するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pankuroodoseishin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block27: SourceText[] = [
+  {
+    "id": "term.hsr.pankuroodonoaisatsu.name",
+    "ja": "パンクロードの挨拶",
+    "context": "glossary hsr term pankuroodonoaisatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pankuroodonoaisatsu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term pankuroodonoaisatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pankuroodonoaisatsu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、編成1枠目のキャラの速度が40%上がり、4枠目のキャラの速度が40%下がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pankuroodonoaisatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.banju-mujou-tan.name",
     "ja": "万寿無情丹",
     "context": "glossary hsr term banju-mujou-tan: Japanese official term name",
@@ -21836,6 +26009,33 @@ const block22: SourceText[] = [
     "id": "term.hsr.banju-mujou-tan.body",
     "ja": "以後3回の戦闘で味方全体の最大HPを20%、効果抵抗を6%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term banju-mujou-tan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.banshyoumujyounosaikoro.name",
+    "ja": "万象無常のサイコロ",
+    "context": "glossary hsr term banshyoumujyounosaikoro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.banshyoumujyounosaikoro.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term banshyoumujyounosaikoro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.banshyoumujyounosaikoro.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、ランダムに祝福を2つ強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term banshyoumujyounosaikoro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -21872,6 +26072,33 @@ const block22: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.hanshyokunofuurou.name",
+    "ja": "繁殖の封蝋",
+    "context": "glossary hsr term hanshyokunofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hanshyokunofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term hanshyokunofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hanshyokunofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「繁殖」の祝福をランダムで1つ獲得し、祝福選択時に「繁殖」の祝福の出現率が上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hanshyokunofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.nikador.name",
@@ -22103,6 +26330,33 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.biikonchyakushyokuzai.name",
+    "ja": "ビーコン着色剤",
+    "context": "glossary hsr term biikonchyakushyokuzai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.biikonchyakushyokuzai.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term biikonchyakushyokuzai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.biikonchyakushyokuzai.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、そのうち1つの祝福をランダムに強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term biikonchyakushyokuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.pika-shirobudou-sooda.name",
     "ja": "ピカ白ぶどうソーダ",
     "context": "glossary hsr term pika-shirobudou-sooda: Japanese official term name",
@@ -22279,6 +26533,33 @@ const block22: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.higenobakuyaku.name",
+    "ja": "ひげの爆薬",
+    "context": "glossary hsr term higenobakuyaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.higenobakuyaku.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term higenobakuyaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.higenobakuyaku.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得するとチート回数を1回獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term higenobakuyaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.hiken-no-mokei.name",
     "ja": "飛剣の模型",
     "context": "glossary hsr term hiken-no-mokei: Japanese official term name",
@@ -22378,10 +26659,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.hsr.echoes-of-the-coffin.body",
     "ja": "[[light-cone]]の一つで、[[path|豊穣]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1164、[[attack]]582、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22630,7 +26908,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.hsr.hinohane.summary",
     "ja": "消耗品などの合成に使う素材。",
@@ -22885,6 +27166,33 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.pinkushyokku.name",
+    "ja": "ピンクショック",
+    "context": "glossary hsr term pinkushyokku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pinkushyokku.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term pinkushyokku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pinkushyokku.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している異なる運命の祝福1つにつき、戦闘開始時の撃破特効が20%上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pinkushyokku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.fight-club.name",
     "ja": "ファイトクラブ",
     "context": "glossary hsr term fight-club: Japanese official term name",
@@ -22944,6 +27252,33 @@ const block23: SourceText[] = [
       "[[robot-settlement]]",
       "[[traces]]"
     ]
+  },
+  {
+    "id": "term.hsr.famiriinokizunamusubi.name",
+    "ja": "ファミリーの絆結び",
+    "context": "glossary hsr term famiriinokizunamusubi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.famiriinokizunamusubi.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term famiriinokizunamusubi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.famiriinokizunamusubi.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している壊れた奇物1つにつき、キャラの与ダメージが30%上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term famiriinokizunamusubi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.the-wind-soaring-valorous.name",
@@ -23154,6 +27489,33 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.fukakuteinohako.name",
+    "ja": "不確定の匣",
+    "context": "glossary hsr term fukakuteinohako: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fukakuteinohako.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term fukakuteinohako: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fukakuteinohako.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、ランダムな祝福を1～2つ獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term fukakuteinohako: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.additional-damage.name",
     "ja": "付加ダメージ",
     "context": "glossary hsr term additional-damage: Japanese official term name",
@@ -23359,10 +27721,7 @@ const block23: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.hsr.cornucopia.name",
     "ja": "物穣",
@@ -23395,6 +27754,33 @@ const block24: SourceText[] = [
       "[[skill]]",
       "[[ultimate]]"
     ]
+  },
+  {
+    "id": "term.hsr.fuhaishitaibokunokajitsu.name",
+    "ja": "腐敗した異木の果実",
+    "context": "glossary hsr term fuhaishitaibokunokajitsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fuhaishitaibokunokajitsu.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term fuhaishitaibokunokajitsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fuhaishitaibokunokajitsu.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、行動制限系デバフを抵抗できるが、抵抗するたびに自身のHPを消費するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term fuhaishitaibokunokajitsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.guard-of-wuthering-snow.name",
@@ -23499,7 +27885,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.hsr.conquerors-will.body",
     "ja": "育成に使う★4素材。均衡Lv.4に達した後、[[antimatter-legion]]のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -23588,6 +27977,33 @@ const block24: SourceText[] = [
     "id": "term.hsr.furaido-poteto-sandee.body",
     "ja": "次の戦闘で味方全体にランダムな効果を発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term furaido-poteto-sandee: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.burakkuhoorunowana.name",
+    "ja": "ブラックホールの罠",
+    "context": "glossary hsr term burakkuhoorunowana: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.burakkuhoorunowana.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term burakkuhoorunowana: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.burakkuhoorunowana.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利した時、HPが満タンの味方1名につき宇宙の欠片を10個獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term burakkuhoorunowana: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -23712,6 +28128,33 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.funsounokizashi.name",
+    "ja": "紛争の兆し",
+    "context": "glossary hsr term funsounokizashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.funsounokizashi.summary",
+    "ja": "虚数属性キャラクターの昇格に使う素材。",
+    "context": "glossary hsr term funsounokizashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.funsounokizashi.body",
+    "ja": "育成素材の一つ。補助資料では、虚数属性キャラクターの昇格素材として早見表に挙げられている。入手方法として凝結虚影が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term funsounokizashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.strife-ruins-kremnos.name",
     "ja": "「紛争の爪痕」クレムノス",
     "context": "glossary hsr term strife-ruins-kremnos: Japanese official term name",
@@ -23771,6 +28214,87 @@ const block24: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.bunretsukinka.name",
+    "ja": "分裂金貨",
+    "context": "glossary hsr term bunretsukinka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsukinka.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term bunretsukinka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsukinka.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、次の階層に進むたびに、所持している宇宙の欠片の6%に相当する宇宙の欠片を獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bunretsukinka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsuginka.name",
+    "ja": "分裂銀貨",
+    "context": "glossary hsr term bunretsuginka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsuginka.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term bunretsuginka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsuginka.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している宇宙の欠片の50%に相当する宇宙の欠片を即座に獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bunretsuginka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsuhatodokei.name",
+    "ja": "分裂鳩時計",
+    "context": "glossary hsr term bunretsuhatodokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsuhatodokei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term bunretsuhatodokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bunretsuhatodokei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、キャラの攻撃力が5%下がり、戦闘に勝利した後に確率で分裂してクローンを作り出すとされる。入手方法は宇宙の蝗害の不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bunretsuhatodokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.heisuto-funjin.name",
     "ja": "ヘイスト粉塵",
     "context": "glossary hsr term heisuto-funjin: Japanese official term name",
@@ -23792,6 +28316,60 @@ const block24: SourceText[] = [
     "id": "term.hsr.heisuto-funjin.body",
     "ja": "次の戦闘で味方全体の速度を12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term heisuto-funjin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heibonaideashyuudanki.name",
+    "ja": "「平凡アイデア」集団機",
+    "context": "glossary hsr term heibonaideashyuudanki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heibonaideashyuudanki.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term heibonaideashyuudanki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heibonaideashyuudanki.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「取引」エリアの商品価格が25%上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term heibonaideashyuudanki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heiwanodaika.name",
+    "ja": "平和の代価",
+    "context": "glossary hsr term heiwanodaika: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heiwanodaika.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term heiwanodaika: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heiwanodaika.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「取引」エリアに入った時、宇宙の欠片を150個獲得するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term heiwanodaika: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -23879,6 +28457,33 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.herutakoin.name",
+    "ja": "ヘルタコイン",
+    "context": "glossary hsr term herutakoin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.herutakoin.summary",
+    "ja": "宇宙ステーション内で使う世界通貨。",
+    "context": "glossary hsr term herutakoin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.herutakoin.body",
+    "ja": "貴重品の一つ。補助資料では、宇宙ステーション内部で流通する暗号通貨で、世界ショップでの購入に使う。入手方法として宇宙ステーション「ヘルタ」での探索や冒険クエストが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term herutakoin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.herutakorekushonruumushiyoukisoku.name",
     "ja": "ヘルタコレクションルーム使用規則",
     "context": "glossary hsr term herutakorekushonruumushiyoukisoku: Japanese official term name",
@@ -23900,6 +28505,33 @@ const block24: SourceText[] = [
     "id": "term.hsr.herutakorekushonruumushiyoukisoku.body",
     "ja": "本棚に収録される書物の一つ。補助資料では収容部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term herutakorekushonruumushiyoukisoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.herutasaiken.name",
+    "ja": "ヘルタ債券",
+    "context": "glossary hsr term herutasaiken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.herutasaiken.summary",
+    "ja": "ヘルタショップで交換に使う通貨。",
+    "context": "glossary hsr term herutasaiken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.herutasaiken.body",
+    "ja": "貴重品の一つ。補助資料では、模擬宇宙の報酬で、ヘルタショップでアイテムと交換できる。入手方法として模擬宇宙が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term herutasaiken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -24049,6 +28681,33 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.houu.name",
+    "ja": "法雨",
+    "context": "glossary hsr term houu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.houu.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "context": "glossary hsr term houu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.houu.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、所持する「豊穣」の祝福1つにつき、最大HPが5%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term houu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.bouei.name",
     "ja": "防衛",
     "context": "glossary hsr term bouei: Japanese official term name",
@@ -24166,7 +28825,10 @@ const block24: SourceText[] = [
       "[[defense-ignore|",
       "[[defense|"
     ]
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.hsr.defense-ignore.name",
     "ja": "防御力無視",
@@ -24322,10 +28984,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.hsr.houjoukoueki.summary",
     "ja": "消耗品などの合成に使う素材。",
@@ -24431,6 +29090,33 @@ const block25: SourceText[] = [
       "[[light-cone]]",
       "[[traces]]"
     ]
+  },
+  {
+    "id": "term.hsr.houjyounofuurou.name",
+    "ja": "豊穣の封蝋",
+    "context": "glossary hsr term houjyounofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.houjyounofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term houjyounofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.houjyounofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「豊穣」の祝福をランダムで1つ獲得し、祝福選択時に「豊穣」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term houjyounofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.abundance-sprite-malefic-ape.name",
@@ -24750,6 +29436,33 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.hoshiwomushibamuinishienoaku.name",
+    "ja": "星を蝕む古の悪",
+    "context": "glossary hsr term hoshiwomushibamuinishienoaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hoshiwomushibamuinishienoaku.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term hoshiwomushibamuinishienoaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hoshiwomushibamuinishienoaku.body",
+    "ja": "育成素材の一つ。補助資料では、蟲の王が繁殖させた子孫に由来するとされる、軌跡の高級素材である。入手方法として歴戦余韻「封鎖部分」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hoshiwomushibamuinishienoaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.immersifier.name",
     "ja": "没入器",
     "context": "glossary hsr term immersifier: Japanese official term name",
@@ -25036,6 +29749,63 @@ const block25: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.honrounoduuranouchyou.name",
+    "ja": "奔狼の都藍王朝",
+    "context": "glossary hsr term honrounoduuranouchyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.honrounoduuranouchyou.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で味方の追加攻撃で「勲功」がたまり、層に応じて追加攻撃の与ダメージが上がり、5層で会心ダメージも上がる。",
+    "context": "glossary hsr term honrounoduuranouchyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.honrounoduuranouchyou.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると味方の追加攻撃で「勲功」がたまり、層に応じて追加攻撃の与ダメージが上がり、5層で会心ダメージも上がる。入手場所は階差宇宙・永遠の喜劇とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term honrounoduuranouchyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.maireeji.name",
+    "ja": "マイレージ",
+    "context": "glossary hsr term maireeji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block31: SourceText[] = [
+  {
+    "id": "term.hsr.maireeji.summary",
+    "ja": "開拓レベルを上げるリソース。",
+    "context": "glossary hsr term maireeji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.maireeji.body",
+    "ja": "育成素材の一つ。補助資料では、貯めると開拓レベルが上がる、前進の記録とされる。入手方法としてクエストクリアや開拓力の消費が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term maireeji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.mara-struck-soldier.name",
     "ja": "魔陰の身・兵卒",
     "context": "glossary hsr term mara-struck-soldier: Japanese official term name",
@@ -25283,10 +30053,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.hsr.seedling-of-manas.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「『紛争の爪痕』クレムノス」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25622,6 +30389,33 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.mukyuunarukeshinnoikon.name",
+    "ja": "無窮なる仮身の遺恨",
+    "context": "glossary hsr term mukyuunarukeshinnoikon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mukyuunarukeshinnoikon.summary",
+    "ja": "軌跡レベルアップ用の高級素材。",
+    "context": "glossary hsr term mukyuunarukeshinnoikon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mukyuunarukeshinnoikon.body",
+    "ja": "育成素材の一つ。補助資料では、永く存在できる体への渇望が残るとされる、軌跡の高級素材である。入手方法として歴戦余韻「鱗淵境」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mukyuunarukeshinnoikon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.a-thankless-coronation.name",
     "ja": "報われぬ戴冠",
     "context": "glossary hsr term a-thankless-coronation: Japanese official term name",
@@ -25653,6 +30447,114 @@ const block26: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.mugensaikisurukoodo.name",
+    "ja": "無限再帰するコード",
+    "context": "glossary hsr term mugensaikisurukoodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mugensaikisurukoodo.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term mugensaikisurukoodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mugensaikisurukoodo.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は戦闘スキルでSPを追加消費するが、修復後は通常攻撃を行った後にSPを1回復するとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mugensaikisurukoodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mukouaideakoodoki.name",
+    "ja": "「無効アイデア」コード機",
+    "context": "glossary hsr term mukouaideakoodoki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mukouaideakoodoki.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term mukouaideakoodoki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mukouaideakoodoki.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、キャラが最大EPの100%分のEPを失うとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mukouaideakoodoki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mushiami.name",
+    "ja": "虫網",
+    "context": "glossary hsr term mushiami: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mushiami.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term mushiami: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mushiami.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、攻撃力が最も高い味方を「寄生」状態にし、その味方の攻撃力が50%上がる代わりにターンごとにHPを失うとされる。入手方法は蟲の巣イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mushiami: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mushibaseikeimokei.name",
+    "ja": "虫歯星系模型",
+    "context": "glossary hsr term mushibaseikeimokei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mushibaseikeimokei.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term mushibaseikeimokei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mushibaseikeimokei.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している宇宙の欠片をすべて失い、失った100個ごとに戦闘開始時の会心ダメージが24%上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mushibaseikeimokei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.lifeless-blade.name",
@@ -25743,6 +30645,33 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.mubaku.name",
+    "ja": "夢獏",
+    "context": "glossary hsr term mubaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mubaku.summary",
+    "ja": "おともペットとして連れ歩ける生き物。",
+    "context": "glossary hsr term mubaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mubaku.body",
+    "ja": "貴重品の一つ。補助資料では、仙舟「朱明」に生息し、人々の夢を食べる不思議な生き物とされる。入手方法として貴重品の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mubaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.nameless-memory.name",
     "ja": "無名の追憶",
     "context": "glossary hsr term nameless-memory: Japanese official term name",
@@ -25817,7 +30746,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.hsr.pollux-netherwing-husk.body",
     "ja": "タイタンの眷属に属するボス。弱点は風・量子・虚数。行動制限系デバフへの抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25849,6 +30781,33 @@ const block26: SourceText[] = [
     "id": "term.hsr.meisai-penki.body",
     "ja": "75秒間、敵に発見される確率を下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term meisai-penki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.meichyoururinomi.name",
+    "ja": "明澄琉璃の身",
+    "context": "glossary hsr term meichyoururinomi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.meichyoururinomi.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "context": "glossary hsr term meichyoururinomi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.meichyoururinomi.body",
+    "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、HPが満タンのキャラの受けるダメージが36%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term meichyoururinomi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -26080,6 +31039,33 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.moumokunoshikai.name",
+    "ja": "盲目の視界",
+    "context": "glossary hsr term moumokunoshikai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.moumokunoshikai.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "context": "glossary hsr term moumokunoshikai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.moumokunoshikai.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、敵全体の効果抵抗が12%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term moumokunoshikai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.thus-burns-the-dawn.name",
     "ja": "燃え盛る黎明のように",
     "context": "glossary hsr term thus-burns-the-dawn: Japanese official term name",
@@ -26113,6 +31099,33 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.moesashinoenbaa.name",
+    "ja": "燃えさしのエンバー",
+    "context": "glossary hsr term moesashinoenbaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.moesashinoenbaa.summary",
+    "ja": "エンバー交換に使う交換用アイテム。",
+    "context": "glossary hsr term moesashinoenbaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.moesashinoenbaa.body",
+    "ja": "貴重品の一つ。補助資料では、地に落ちた流光が燃えさしとなったものとされ、エンバー交換に使う。入手方法として跳躍が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term moesashinoenbaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.simulated-universe.name",
     "ja": "模擬宇宙",
     "context": "glossary hsr term simulated-universe: Japanese official term name",
@@ -26141,6 +31154,33 @@ const block26: SourceText[] = [
       "[[divergent-universe]]",
       "[[genius-society]]"
     ]
+  },
+  {
+    "id": "term.hsr.mokushishyugi.name",
+    "ja": "漠視主義",
+    "context": "glossary hsr term mokushishyugi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mokushishyugi.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "context": "glossary hsr term mokushishyugi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mokushishyugi.body",
+    "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、所持する「虚無」の祝福1つにつき、持続ダメージが6%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mokushishyugi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.the-moles-welcome-you.name",
@@ -26273,10 +31313,7 @@ const block26: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.hsr.shadowburn.name",
     "ja": "燃ゆる影",
@@ -26619,6 +31656,33 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.yuukinoshinzou.name",
+    "ja": "「有機の心臓」",
+    "context": "glossary hsr term yuukinoshinzou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yuukinoshinzou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term yuukinoshinzou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yuukinoshinzou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、サイコロを振る時に金のサイコロ面が出現しなくなるが、4回振ると壊れてチート回数を2回獲得するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yuukinoshinzou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.courage-torn-chest.name",
     "ja": "勇気は胸を切り裂く",
     "context": "glossary hsr term courage-torn-chest: Japanese official term name",
@@ -26646,7 +31710,10 @@ const block27: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.hsr.effective-substats.name",
     "ja": "有効サブステータス",
@@ -27038,6 +32105,33 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.yuetsunofuurou.name",
+    "ja": "愉悦の封蝋",
+    "context": "glossary hsr term yuetsunofuurou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yuetsunofuurou.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term yuetsunofuurou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yuetsunofuurou.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「愉悦」の祝福をランダムで1つ獲得し、祝福選択時に「愉悦」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yuetsunofuurou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.hunter-of-glacial-forest.name",
     "ja": "雪の密林の狩人",
     "context": "glossary hsr term hunter-of-glacial-forest: Japanese official term name",
@@ -27185,6 +32279,33 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.yumenonamida.name",
+    "ja": "夢の涙",
+    "context": "glossary hsr term yumenonamida: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yumenonamida.summary",
+    "ja": "軌跡素材の代用品として使える素材。",
+    "context": "glossary hsr term yumenonamida: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yumenonamida.body",
+    "ja": "育成素材の一つ。補助資料では、運命素材が不足している時に代用品として軌跡覚醒や光円錐昇格に使える。入手方法として育成素材の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yumenonamida: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.dreams-montage.name",
     "ja": "夢のモンタージュ",
     "context": "glossary hsr term dreams-montage: Japanese official term name",
@@ -27255,10 +32376,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.hsr.dream-flamer.summary",
     "ja": "キャラクターの昇格に使う★4素材。",
@@ -27302,6 +32420,33 @@ const block28: SourceText[] = [
     "id": "term.hsr.yumewoouhitonotegami.body",
     "ja": "本棚に収録される書物の一つ。補助資料ではリベットタウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term yumewoouhitonotegami: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yumewotsumuguyouseinorakuen.name",
+    "ja": "夢を紡ぐ妖精の楽園",
+    "context": "glossary hsr term yumewotsumuguyouseinorakuen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yumewotsumuguyouseinorakuen.summary",
+    "ja": "次元界オーナメントのセットで、2セット効果で味方の人数が4人でない時、超過や不足の人数に応じて与ダメージが上がる。",
+    "context": "glossary hsr term yumewotsumuguyouseinorakuen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yumewotsumuguyouseinorakuen.body",
+    "ja": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると味方の人数が4人でない時、超過や不足の人数に応じて与ダメージが上がる。入手場所は階差宇宙・月下朱殷とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yumewotsumuguyouseinorakuen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -27555,7 +32700,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.hsr.yootontaihaishidearu.summary",
     "ja": "本棚で読める書物。",
@@ -27664,6 +32812,33 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.yorunotobarinikagayakugekka.name",
+    "ja": "夜の帳に輝く月華",
+    "context": "glossary hsr term yorunotobarinikagayakugekka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yorunotobarinikagayakugekka.summary",
+    "ja": "量子属性キャラクターの昇格に使う素材。",
+    "context": "glossary hsr term yorunotobarinikagayakugekka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yorunotobarinikagayakugekka.body",
+    "ja": "育成素材の一つ。補助資料では、量子属性キャラクターの昇格素材として早見表に挙げられている。入手方法として凝結虚影が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yorunotobarinikagayakugekka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.in-the-night.name",
     "ja": "夜の帳の中で",
     "context": "glossary hsr term in-the-night: Japanese official term name",
@@ -27763,6 +32938,33 @@ const block28: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.yorokobinokaori.name",
+    "ja": "喜びの香り",
+    "context": "glossary hsr term yorokobinokaori: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yorokobinokaori.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term yorokobinokaori: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.yorokobinokaori.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに宇宙の欠片を50個消費してコンポーネントをランダムで1個獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term yorokobinokaori: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.raifutoransumitta.name",
@@ -28079,6 +33281,33 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.riseinohoukai.name",
+    "ja": "理性の崩壊",
+    "context": "glossary hsr term riseinohoukai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.riseinohoukai.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term riseinohoukai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.riseinohoukai.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持していると、すべての運命の祝福を各1個持っているとみなされるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term riseinohoukai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.the-hell-where-ideals-burn.name",
     "ja": "理想を焼く奈落で",
     "context": "glossary hsr term the-hell-where-ideals-burn: Japanese official term name",
@@ -28246,10 +33475,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.hsr.lucent-afterglow.body",
     "ja": "[[light-cone-manifest|光円錐プレゼンス]]で[[light-cone|光円錐]]との交換に使うアイテム。[[echo-of-war|歴戦余韻]]などの報酬で入手できる。",
@@ -28435,6 +33661,36 @@ const block29: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.ryoushibiggurottarii.name",
+    "ja": "量子ビッグロッタリー",
+    "context": "glossary hsr term ryoushibiggurottarii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ryoushibiggurottarii.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term ryoushibiggurottarii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block35: SourceText[] = [
+  {
+    "id": "term.hsr.ryoushibiggurottarii.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率でコンポーネントを獲得するが、低確率で壊れて味方全体がHP・EP・SPを失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ryoushibiggurottarii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.ryouran-ninpou-hyourou-maru.name",
     "ja": "繚乱忍法兵糧丸",
     "context": "glossary hsr term ryouran-ninpou-hyourou-maru: Japanese official term name",
@@ -28547,6 +33803,60 @@ const block29: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.rinjinotanezeni.name",
+    "ja": "臨時の種銭",
+    "context": "glossary hsr term rinjinotanezeni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rinjinotanezeni.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term rinjinotanezeni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rinjinotanezeni.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、ただちに宇宙の欠片を300個獲得するが、エリアを4個進むと壊れて宇宙の欠片を600個失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term rinjinotanezeni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ruanbukuro.name",
+    "ja": "ルアン袋",
+    "context": "glossary hsr term ruanbukuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ruanbukuro.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term ruanbukuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ruanbukuro.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、ランダムで祝福を3個獲得するが、祝福選択時に選択できる数が1になり、戦闘に2回勝利すると壊れるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ruanbukuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.ruusan-sarada.name",
     "ja": "ルーサンサラダ",
     "context": "glossary hsr term ruusan-sarada: Japanese official term name",
@@ -28568,6 +33878,33 @@ const block29: SourceText[] = [
     "id": "term.hsr.ruusan-sarada.body",
     "ja": "次の戦闘で味方全体の会心率を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term ruusan-sarada: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rupaatoteikokunokikaihaguruma.name",
+    "ja": "ルパート帝国の機械歯車",
+    "context": "glossary hsr term rupaatoteikokunokikaihaguruma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rupaatoteikokunokikaihaguruma.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term rupaatoteikokunokikaihaguruma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rupaatoteikokunokikaihaguruma.body",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに宇宙の欠片を50個獲得するが、宇宙の欠片が500を超えると壊れてすべての宇宙の欠片を失うとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term rupaatoteikokunokikaihaguruma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -29201,10 +34538,7 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.hsr.i-venture-forth-to-hunt.name",
     "ja": "我が征く巡狩の道",
@@ -29301,7 +34635,10 @@ const block30: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.hsr.we-are-wildfire.name",
     "ja": "我ら地炎",
@@ -29370,4 +34707,4 @@ const block30: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36];

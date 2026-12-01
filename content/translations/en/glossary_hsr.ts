@@ -307,6 +307,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.abiritipointo.name": {
+    "text": "アビリティポイント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.abiritipointo.summary": {
+    "text": "模擬宇宙のスキルシステム解放に使うリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.abiritipointo.body": {
+    "text": "育成素材の一つ。補助資料では、模擬宇宙のスキルシステム解放に使い、サポートシステムの強度を上げられる。入手方法として模擬宇宙クリア後が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.aburadebetabetashiteirushokurepohon.name": {
     "text": "油でベタベタしている食レポ本",
     "sourceHash": null,
@@ -429,6 +447,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.argenti.body": {
     "text": "純美の騎士で、ボスとして登場する。弱点は物理・炎・氷。行動制限系デバフへの抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arujinakiishitsubutsu.name": {
+    "text": "主なき遺失物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arujinakiishitsubutsu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arujinakiishitsubutsu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「戦闘」エリアで次元プーマンの出現率が大幅に上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -703,6 +739,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ikishyouchinangouki.name": {
+    "text": "「意気消沈」暗号機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ikishyouchinangouki.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ikishyouchinangouki.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持していると、すべての運命の祝福の所持数が1個少なくみなされるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.igihenokitsumon.name": {
+    "text": "意義への詰問",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.igihenokitsumon.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.igihenokitsumon.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、撃破特効が50%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.character-training-guide.name": {
     "text": "育成ガイド",
     "sourceHash": null,
@@ -919,6 +991,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ibutsuzangai.name": {
+    "text": "遺物残骸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ibutsuzangai.summary": {
+    "text": "遺物合成に使う消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ibutsuzangai.body": {
+    "text": "貴重品の一つ。補助資料では、遺物の分解で得られ、遺物合成に使う。入手方法として遺物の分解が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.character-event-warp.name": {
     "text": "イベント跳躍・キャラクター",
     "sourceHash": null,
@@ -951,6 +1041,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.light-cone-event-warp.body": {
     "text": "開催期間中に特定の[[light-cone|光円錐]]を獲得できる[[warp|跳躍]]の区分。[[character-event-warp|イベント跳躍・キャラクター]]とは提供内容が異なる。詳しい条件は跳躍画面で確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ibokunokajitsu.name": {
+    "text": "異木の果実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ibokunokajitsu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ibokunokajitsu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利した後、戦闘不能状態の味方がいる場合、その味方のHPを全回復させるが、1回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1059,6 +1167,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.meteoric-bullet.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「スラーダ™熱砂オーディション会場」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.inmetsunoshinkiri.name": {
+    "text": "湮滅の芯切り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.inmetsunoshinkiri.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.inmetsunoshinkiri.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊するごとに、戦闘に入る時の味方全体の与ダメージが3%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1315,6 +1441,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.uchyuuseimeikagakukenkyuuin.name": {
+    "text": "宇宙生命科学研究院",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchyuuseimeikagakukenkyuuin.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で最大EPが200を超えた分に応じて与ダメージが上がる（最大32%）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchyuuseimeikagakukenkyuuin.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると最大EPが200を超えた分に応じて与ダメージが上がる（最大32%）。入手場所は階差宇宙・虫の襲来とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.cosmic-fragment.name": {
     "text": "宇宙の欠片",
     "sourceHash": null,
@@ -1347,6 +1491,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.swarm-disaster.body": {
     "text": "[[simulated-universe|模擬宇宙]]の拡張コンテンツのひとつ。専用の仕組みを使いながらエリアを進み、試練に挑む。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchyuufuuinsuteeshyon.name": {
+    "text": "宇宙封印ステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchyuufuuinsuteeshyon.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で攻撃力が12%上がり、速度が120以上ならさらに攻撃力が12%上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uchyuufuuinsuteeshyon.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると攻撃力が12%上がり、速度が120以上ならさらに攻撃力が12%上がる。入手場所は模擬宇宙・第三世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1437,6 +1599,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.uragiri-wo-eranda-shunkan.body": {
     "text": "次の戦闘で味方全体の会心ダメージを36%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uranaihatodokei.name": {
+    "text": "占い鳩時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uranaihatodokei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.uranaihatodokei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、選択できる祝福の数が1減るとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1567,6 +1747,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.unmeinoashiato.name": {
+    "text": "運命の足跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinoashiato.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinoashiato.body": {
+    "text": "育成素材の一つ。補助資料では、軌跡レベルアップ用の高級素材である。入手方法として育成素材の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.janusopolis.name": {
     "text": "「運命の深淵」ヤヌサポリス",
     "sourceHash": null,
@@ -1581,6 +1779,114 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.janusopolis.body": {
     "text": "[[amphoreus|オンパロス]]にある都市国家。厄災の後、神殿の廃墟が残る。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukaimetsu.name": {
+    "text": "運命の反響：「壊滅」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukaimetsu.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukaimetsu.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、RPを100消費して発動する「壊滅」の運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukioku.name": {
+    "text": "運命の反響：「記憶」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukioku.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukioku.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、敵全体に氷属性ダメージを与えて凍結させる運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukyomu.name": {
+    "text": "運命の反響：「虚無」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukyomu.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoukyomu.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、敵全体に燃焼・感電・裂創・風化の持続ダメージを2層ずつ付与する運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoujyunshyu.name": {
+    "text": "運命の反響：「巡狩」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoujyunshyu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyoujyunshyu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、RPを100消費して発動する「巡狩」の運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyousongo.name": {
+    "text": "運命の反響：「存護」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyousongo.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyousongo.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、味方全体のバリア耐久値の合計に応じた物理ダメージを敵全体に与える運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouhoujyou.name": {
+    "text": "運命の反響：「豊穣」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouhoujyou.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouhoujyou.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、味方全体を最大HPの50%分回復して最大HPを15%上げる運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1725,6 +2031,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.flower-of-eternity.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★4素材。対応する[[calyx]]「外縁通路」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eikyuuhatodokei.name": {
+    "text": "永久鳩時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eikyuuhatodokei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eikyuuhatodokei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、次の階層に進むたびに、所持している宇宙の欠片を5%失うとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1891,6 +2215,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ekibyounosu.name": {
+    "text": "疫病の巣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekibyounosu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekibyounosu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時に不利奇物をランダムで3個獲得し、エリアに入る時に不利奇物を放棄してコンポーネントを獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dark-sun-gryphon.name": {
     "text": "エクリプスグリフォン",
     "sourceHash": null,
@@ -1941,6 +2283,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.skill-point.body": {
     "text": "味方で共有するポイント。通常攻撃で回復し、戦闘スキルを使うと消費するのが基本。\n\nスキルや特殊な行動には例外もあるので、各キャラクターの説明も確認しよう。[[action-order]]に合わせてやりくりすると戦闘スキルを使いやすい。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.esekakushyanokitai.name": {
+    "text": "似非覚者の期待",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.esekakushyanokitai.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.esekakushyanokitai.body": {
+    "text": "育成素材の一つ。補助資料では、笑顔を失くした愚者の期待にまつわる、軌跡の高級素材である。入手方法として歴戦余韻「獣饗す寂滅の妖都」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2049,6 +2409,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.oishiitousamochi.body": {
     "text": "次の戦闘で味方全体の虚数属性与ダメージを16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishiimarimokyandii.name": {
+    "text": "おいしいマリモキャンディー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishiimarimokyandii.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oishiimarimokyandii.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、所持しているコンポーネントを2個獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oinumononosenshyuu.name": {
+    "text": "老いぬ者の仙舟",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oinumononosenshyuu.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で最大HPが12%上がり、速度が120以上なら味方全体の攻撃力が8%上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oinumononosenshyuu.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると最大HPが12%上がり、速度が120以上なら味方全体の攻撃力が8%上がる。入手場所は模擬宇宙・第三世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2319,6 +2715,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.okushitsu.body": {
     "text": "[[memosprite|記憶の精霊]]に関わる能力で使われる用語。公式紹介では長夜月が獲得し、「長夜」の戦闘能力に関わる例が示されている。蓄積や利用の条件は能力ごとに確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oshyaberiyouhishi.name": {
+    "text": "おしゃべり羊皮紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oshyaberiyouhishi.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oshyaberiyouhishi.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、敵全体にそれぞれの最大HPの30%分のダメージを与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2737,6 +3151,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kaidannouenokurage.name": {
+    "text": "階段の上のクラゲ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaidannouenokurage.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaidannouenokurage.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、振り直し回数をすべて失う代わりに回数を消費せず振り直しができるようになるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kaiteki-teki.name": {
     "text": "快滴",
     "sourceHash": null,
@@ -2809,6 +3241,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kaimetsushyanomatsuro.name": {
+    "text": "壊滅者の末路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsushyanomatsuro.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsushyanomatsuro.body": {
+    "text": "育成素材の一つ。補助資料では、古獣の滅びきらない意志が閉じ込められた匣とされる、軌跡の高級素材である。入手方法として歴戦余韻「サポート部分」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsunofuurou.name": {
+    "text": "壊滅の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsunofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetsunofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「壊滅」の祝福をランダムで1つ獲得し、祝福選択時に「壊滅」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kaimetsupuuman.name": {
     "text": "壊滅プーマン",
     "sourceHash": null,
@@ -2877,6 +3345,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.past-self-in-mirror.body": {
     "text": "[[path|調和]]のキャラクターが効果を発動できる[[light-cone]]。[[break-effect]]を上げ、[[ultimate]]の後に味方全体を強化する。条件を満たすと[[skill-point]]も回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kagayakutorapezohedoronsaikoro.name": {
+    "text": "輝くトラペゾヘドロンサイコロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kagayakutorapezohedoronsaikoro.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kagayakutorapezohedoronsaikoro.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、所持するすべての奇物がランダムな奇物と入れ替わるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3187,6 +3673,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.katsutenonikutai.name": {
+    "text": "かつての肉体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.katsutenonikutai.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.katsutenonikutai.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘後に選べるコンポーネントの数が1減るとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.when-she-decided-to-see.name": {
     "text": "彼女が視ると決めた時",
     "sourceHash": null,
@@ -3403,6 +3907,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kankakutsuihoushyanosoushiki.name": {
+    "text": "感覚追奉者の葬式",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankakutsuihoushyanosoushiki.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankakutsuihoushyanosoushiki.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、持続ダメージを受けるたびに「懐疑」が1層累積し、持続ダメージが強化されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankyoukeikan.name": {
+    "text": "換境桂冠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankyoukeikan.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kankyoukeikan.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、最終エリア以外の敵との戦闘で敗北した時、敗北が勝利扱いになり全員のHPが全回復するが、1回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kankyoujunoha.name": {
     "text": "換境樹の葉",
     "sourceHash": null,
@@ -3493,6 +4033,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kanpaniihatodokei.name": {
+    "text": "カンパニー鳩時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpaniihatodokei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpaniihatodokei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福の強化とリセットに必要な宇宙の欠片の数が25%増えるとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.wishpower.name": {
     "text": "願力",
     "sourceHash": null,
@@ -3507,6 +4065,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.wishpower.body": {
     "text": "星神★アッハの能力に関わる戦闘中の資源。公式紹介では味方が蓄積に関わり、最大になると必殺技を発動できるとされる。[[energy|EP]]や[[punchline|爆笑ネタ]]とは区別しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanro.name": {
+    "text": "甘露",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanro.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanro.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、HP回復量が12%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kienaiseibou.name": {
+    "text": "消えない星芒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kienaiseibou.summary": {
+    "text": "星芒交換に使う交換用アイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kienaiseibou.body": {
+    "text": "貴重品の一つ。補助資料では、地に落ちた流光が固まった宝石とされ、星芒交換に使う。入手方法として跳躍が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3709,6 +4303,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kiokunofuurou.name": {
+    "text": "記憶の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kiokunofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kiokunofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「記憶」の祝福をランダムで1つ獲得し、祝福選択時に「記憶」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kiokunoruuretto.name": {
+    "text": "記憶のルーレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kiokunoruuretto.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kiokunoruuretto.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、★3のセプターを1台獲得し、エリアに入る時にセプターが同じランクのランダムなセプターに入れ替わるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kiga.name": {
     "text": "飢餓",
     "sourceHash": null,
@@ -3727,6 +4357,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kikaishikihatodokei.name": {
+    "text": "機械式鳩時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikaishikihatodokei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikaishikihatodokei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、SPを2消費するとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.robot-settlement.name": {
     "text": "機械集落",
     "sourceHash": null,
@@ -3741,6 +4389,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.robot-settlement.body": {
     "text": "[[belobog|ベロブルグ]]の地下にあり、機械と人々が暮らす集落。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikannokiseki.name": {
+    "text": "帰還の軌跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikannokiseki.summary": {
+    "text": "帰還の道を進めるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikannokiseki.body": {
+    "text": "育成素材の一つ。補助資料では、集めると帰還の道を進められる、過去の旅の痕跡とされる。入手方法として復帰イベントが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3853,6 +4519,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kisoutengaibaiyounou.name": {
+    "text": "「奇想天外」培養脳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kisoutengaibaiyounou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kisoutengaibaiyounou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、秘技を使用した時、追加で秘技ポイントを1消費するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.base-speed.name": {
     "text": "基礎速度",
     "sourceHash": null,
@@ -3903,6 +4587,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.radiant-feldspar.body": {
     "text": "[[penacony|ピノコニー]]の空を飛ぶ船。星穹列車の一行が招待を受けて訪れる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikkounohane.name": {
+    "text": "吉光の羽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikkounohane.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikkounohane.body": {
+    "text": "育成素材の一つ。補助資料では、死の直前にのみ舞い落ちる様子を目にできるとされる神聖な羽で、軌跡の高級素材である。入手方法として歴戦余韻「競鋒艦」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4429,6 +5131,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kyokoukihei.name": {
+    "text": "虚構機兵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokoukihei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokoukihei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、キャラのターンが回ってきた時、自身の最大HPの20%分のHPを回復するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.pure-fiction.name": {
     "text": "虚構叙事",
     "sourceHash": null,
@@ -4515,6 +5235,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kyomunokinzokuhen.body": {
     "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomunofuurou.name": {
+    "text": "虚無の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomunofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomunofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「虚無」の祝福をランダムで1つ獲得し、祝福選択時に「虚無」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4627,6 +5365,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.gingabiggurottarii.name": {
+    "text": "銀河ビッグロッタリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gingabiggurottarii.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gingabiggurottarii.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率で奇物を1つ獲得するが、低確率で奇物が壊れて味方全員が残りHPの99%を失うとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.imprisonment.name": {
     "text": "禁錮",
     "sourceHash": null,
@@ -4735,6 +5491,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kuumunoshinkiri.name": {
+    "text": "空無の芯切り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuumunoshinkiri.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kuumunoshinkiri.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、壊れた奇物をランダムで最大2つ修復し、残り回数を初期状態に戻すとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.gelid-chitin.name": {
     "text": "苦寒晶殻",
     "sourceHash": null,
@@ -4771,6 +5545,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.gushyanokamen.name": {
+    "text": "愚者の仮面",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gushyanokamen.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gushyanokamen.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、すべての祝福がランダムな祝福に入れ替わり、確率でより高いレア度の祝福になるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kudaketahoshinotsuriesa.name": {
+    "text": "砕けた星の釣り餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kudaketahoshinotsuriesa.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kudaketahoshinotsuriesa.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、フィールドでの移動速度が20%上がり、戦闘中にキャラが行動した後、行動順が10%早まるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kudaketayume.name": {
     "text": "砕けた夢",
     "sourceHash": null,
@@ -4803,6 +5613,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shards-of-desires.body": {
     "text": "育成に使う★4素材。均衡Lv.4に達した後、記憶域ミームのドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guchyaguchyanakoodo.name": {
+    "text": "ぐちゃぐちゃなコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guchyaguchyanakoodo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guchyaguchyanakoodo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は弱点撃破したキャラのEPが0になるが、修復後は弱点撃破したキャラのEPが40回復するとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4897,6 +5725,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kurabuchiketto.name": {
+    "text": "クラブチケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurabuchiketto.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurabuchiketto.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利した後に獲得する宇宙の欠片の数が75%増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.qlipoth-fort.name": {
     "text": "クリフォト城",
     "sourceHash": null,
@@ -4983,6 +5829,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kurokku-piza-ichi-hooru.body": {
     "text": "次の戦闘で味方全体の速度を16%上げ、与ダメージを8%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurokkumanee.name": {
+    "text": "クロックマネー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurokkumanee.summary": {
+    "text": "クロックボーイの像で使う記念貨幣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kurokkumanee.body": {
+    "text": "貴重品の一つ。補助資料では、時計屋が発行したと言われる記念貨幣で、クロックボーイの像でしか使えないとされる。入手方法としてピノコニーでの探索やクエストが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5149,6 +6013,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kenkajyoutou.name": {
+    "text": "喧嘩上等",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenkajyoutou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kenkajyoutou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時にSPが2増え、SPの量に応じて通常攻撃か戦闘スキルのダメージが上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kenki.name": {
     "text": "嫌気",
     "sourceHash": null,
@@ -5199,6 +6081,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kenkou-chaahan.body": {
     "text": "味方を1名選び、最大HPの28%と250を合わせた量のHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gengonofukkatsu.name": {
+    "text": "言語の復活",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gengonofukkatsu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gengonofukkatsu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、コンポーネントをランダムで1～3個獲得できるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5361,6 +6261,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.time-woven-into-gold.body": {
     "text": "[[path|記憶]]のキャラクターが効果を発動できる[[light-cone]]。Ver.3.0のイベント跳躍「光陰を定めし影」で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouunnokatachi.name": {
+    "text": "幸運の形",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouunnokatachi.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouunnokatachi.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入った時、宇宙の欠片の所持数が300未満なら300になるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5671,6 +6589,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kouchikukakko.name": {
+    "text": "構築・確固",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikukakko.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikukakko.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの受けるダメージが16%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikusennen.name": {
+    "text": "構築・専念",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikusennen.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikusennen.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの会心率が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikuboppatsu.name": {
+    "text": "構築・勃発",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikuboppatsu.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouchikuboppatsu.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの会心ダメージが30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.action-order.name": {
     "text": "行動順",
     "sourceHash": null,
@@ -5721,6 +6693,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.crowd-control.body": {
     "text": "凍結など、対象の行動を制限する状態。解除の条件や持続時間は状態ごとに異なる。[[debuff|デバフ]]への抵抗や解除が関わる場合もあるため、能力の説明を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gounihaittehagounishitagae.name": {
+    "text": "郷に入っては郷に従え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gounihaittehagounishitagae.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gounihaittehagounishitagae.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、富エリアの出現確率が上がり、スーパースロットと奇物ルーレットで運が良くなるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koufukukuriimu.name": {
+    "text": "幸福クリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koufukukuriimu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koufukukuriimu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、出現する祝福が必ず★3になるが、1回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6193,6 +7201,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kowaretahatodokei.name": {
+    "text": "壊れた鳩時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kowaretahatodokei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kowaretahatodokei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、コンポーネントの上書きに必要な宇宙の欠片の数が25%増えるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kowaretayouki.name": {
     "text": "壊れた容器",
     "sourceHash": null,
@@ -6207,6 +7233,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kowaretayouki.body": {
     "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は氷・雷・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kontonnounshi.name": {
+    "text": "混沌の雲芝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kontonnounshi.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kontonnounshi.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、コストなしで祝福をリセットできる回数が1増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6229,6 +7273,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kontonnotokkoureiyaku.name": {
+    "text": "混沌の特效霊薬",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kontonnotokkoureiyaku.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kontonnotokkoureiyaku.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、秘技の与ダメージが200%上がり、秘技のダメージ基礎値が最大HPの200%分上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.saikutsuchiimunotsuuchou.name": {
     "text": "採掘チームの通牒",
     "sourceHash": null,
@@ -6243,6 +7305,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.saikutsuchiimunotsuuchou.body": {
     "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.saikouaideareinbooki.name": {
+    "text": "「最高アイデア」レインボー機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.saikouaideareinbooki.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.saikouaideareinbooki.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「挑戦」エリアに入ると、当該エリアの制限時間が30%短くなるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6643,6 +7723,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.jikuunopurizumu.name": {
+    "text": "時空のプリズム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jikuunopurizumu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jikuunopurizumu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、すべてのキャラの星魂同調レベルが1上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.planar-ornaments.name": {
     "text": "次元界オーナメント",
     "sourceHash": null,
@@ -6661,6 +7759,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.jigensakugendaisu.name": {
+    "text": "次元削減ダイス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jigensakugendaisu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jigensakugendaisu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、祝福を追加で1回選択できるが、選択できる祝福の数が1減り、効果を2回発動すると壊れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.warp-trotter.name": {
     "text": "次元プーマン",
     "sourceHash": null,
@@ -6675,6 +7791,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.warp-trotter.body": {
     "text": "銀河各地に現れる通常エネミー。弱点は物理・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jikoishikinosaiteiketsuatsu.name": {
+    "text": "自己意識の最低血圧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jikoishikinosaiteiketsuatsu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jikoishikinosaiteiketsuatsu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入ると解除できないオート戦闘状態になるが、味方全体の与ダメージと最大HPが30%上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6985,6 +8119,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shitonosaikai.name": {
+    "text": "死との再会",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shitonosaikai.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shitonosaikai.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、コンポーネントを合成する時、追加で合成報酬を受け取れるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shini-giwa.name": {
     "text": "死に際",
     "sourceHash": null,
@@ -7125,6 +8277,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.searing-prowler.body": {
     "text": "裂界造物の一種で、強敵。弱点は氷・雷・虚数。炎属性への耐性と燃焼への抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyakushijyouginakoodo.name": {
+    "text": "杓子定規なコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyakushijyouginakoodo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyakushijyouginakoodo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は残りHPが50%未満のキャラの被ダメージが増えるが、修復後は被ダメージが25%下がるとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7399,6 +8569,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shyugetsuwotasukerukeisei.name": {
+    "text": "狩月を助ける景星",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyugetsuwotasukerukeisei.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyugetsuwotasukerukeisei.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、敵を倒した時、EPが60%回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.guardian-shadow.name": {
     "text": "守護者の影",
     "sourceHash": null,
@@ -7413,6 +8601,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.guardian-shadow.body": {
     "text": "裂界造物の一種で、強敵。弱点は物理・風・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyugoshyanohigan.name": {
+    "text": "守護者の悲願",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyugoshyanohigan.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shyugoshyanohigan.body": {
+    "text": "育成素材の一つ。補助資料では、1人の守護者の歪んだ願いと共に砕けた仮面とされる、軌跡の高級素材である。入手方法として歴戦余韻「常冬峰」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7579,6 +8785,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.jyunshyunofuurou.name": {
+    "text": "巡狩の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunshyunofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunshyunofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「巡狩」の祝福をランダムで1つ獲得し、祝福選択時に「巡狩」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.baptism-of-pure-thought.name": {
     "text": "純粋なる思惟の洗礼",
     "sourceHash": null,
@@ -7629,6 +8853,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.knight-of-purity-palace.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は防御力に関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunteki.name": {
+    "text": "巡鏑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunteki.summary": {
+    "text": "仙舟同盟内で使う世界通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunteki.body": {
+    "text": "貴重品の一つ。補助資料では、仙舟同盟内部で流通する通貨で、世界ショップでの購入に使う。入手方法として仙舟「羅浮」での探索やクエストが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunbinokishidou.name": {
+    "text": "純美の騎士道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunbinokishidou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunbinokishidou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得すると振り直し回数を4回獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunbinoroobu.name": {
+    "text": "純美のローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunbinoroobu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jyunbinoroobu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、所持する宇宙の欠片100個につき、味方全体の与ダメージが16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7993,6 +9271,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shinkousaiken.name": {
+    "text": "信仰債券",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinkousaiken.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinkousaiken.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福の強化・リセットや戦闘不能状態のキャラのリセットに必要な宇宙の欠片の数が30%減るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.cavern-of-corrosion.name": {
     "text": "侵蝕トンネル",
     "sourceHash": null,
@@ -8083,6 +9379,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shinseikouchikukyoumeidentatsu.name": {
+    "text": "神性構築：共鳴伝達",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinseikouchikukyoumeidentatsu.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinseikouchikukyoumeidentatsu.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、攻撃を受けた後、バリア耐久値と同量の「反震」ダメージを攻撃者に与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.earthly-escapade.name": {
     "text": "人生は遊び",
     "sourceHash": null,
@@ -8097,6 +9411,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.earthly-escapade.body": {
     "text": "[[path|調和]]のキャラクターが効果を発動できる[[light-cone]]。装備者の[[crit-dmg]]が上がり、「仮面」効果を通じて味方の[[crit-rate]]と[[crit-dmg]]も支援する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jinzouinseki.name": {
+    "text": "人造隕石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jinzouinseki.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jinzouinseki.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得すると、現在の運命の祝福をランダムに1～3つ獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinsoubotsunyuuki.name": {
+    "text": "深層没入器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinsoubotsunyuuki.summary": {
+    "text": "次元界オーナメントをクイック抽出するリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinsoubotsunyuuki.body": {
+    "text": "育成素材の一つ。補助資料では、スターピースガイドで次元界オーナメントをクイック抽出できる。入手方法としてマネーウォーズのポイント報酬が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8133,6 +9483,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shintenchi.body": {
     "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。テキストでは、助けが得られない日々は終わり、これからはカンパニーが皆と助け合っていくと記されている。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinpinojiryoku.name": {
+    "text": "「神秘」の磁力",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinpinojiryoku.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinpinojiryoku.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「戦闘」エリアに入ると、そのエリアが「精鋭」エリアに変わるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8299,6 +9667,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.suijyounoshyo.name": {
+    "text": "水上の書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suijyounoshyo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suijyounoshyo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入った時、味方全体のHP・EP・秘技ポイントが全回復し、戦闘不能のキャラが全員復活するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.suiraikinoko.name": {
     "text": "水雷キノコ",
     "sourceHash": null,
@@ -8385,6 +9771,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.swarm-true-sting.body": {
     "text": "スウォーム（蟄虫の群れ）に属するボス。弱点は氷・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sukoshiayashigenakoodo.name": {
+    "text": "少し怪しげなコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sukoshiayashigenakoodo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sukoshiayashigenakoodo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は必殺技を発動したキャラが残りHPの30%を失うが、修復後は必殺技を発動したキャラのHPが回復するとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8497,6 +9901,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sutoonisupaanojyouhouhen.name": {
+    "text": "ストーンウィスパーの情報片",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sutoonisupaanojyouhouhen.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sutoonisupaanojyouhouhen.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、ランダムなセプター1台の計算能力が上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.supana-nanko-konna-pasusarada.name": {
     "text": "スパナ何個こんなパスサラダ",
     "sourceHash": null,
@@ -8511,6 +9933,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.supana-nanko-konna-pasusarada.body": {
     "text": "味方全体のHPをそれぞれ最大HPの30%回復し、次の戦闘で防御力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suponjiou.name": {
+    "text": "スポンジ王",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suponjiou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.suponjiou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに味方がHPを失う代わりに最大HPが10%上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8641,6 +10081,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.seikakudekanpekinakoodo.name": {
+    "text": "正確で完璧なコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikakudekanpekinakoodo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikakudekanpekinakoodo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は戦闘スキルを発動すると敵の行動が早まることがあるが、修復後は自身の行動が25%早まるとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.stellaron-hunters.name": {
     "text": "星核ハンター",
     "sourceHash": null,
@@ -8731,6 +10189,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.seikanshikakusui.name": {
+    "text": "星間：四角錐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanshikakusui.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanshikakusui.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、バリアの耐久値が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.trend-of-the-universal-market.name": {
     "text": "星間市場のトレンド",
     "sourceHash": null,
@@ -8745,6 +10221,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.trend-of-the-universal-market.body": {
     "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。[[defense]]を上げ、攻撃を受けると確率で攻撃者に[[burn]]を付ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanbiggurottarii.name": {
+    "text": "星間ビッグロッタリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanbiggurottarii.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanbiggurottarii.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率でランダムな祝福を1つ獲得するが、低確率で壊れて味方全体がEPと秘技ポイントを失うとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9055,6 +10549,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.seimeinoenwaaku.name": {
+    "text": "生命のウェンワーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seimeinoenwaaku.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果でEP回復効率が5%上がり、速度が120以上なら戦闘開始時に行動順が40%早まる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seimeinoenwaaku.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えるとEP回復効率が5%上がり、速度が120以上なら戦闘開始時に行動順が40%早まる。入手場所は模擬宇宙・第四世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sprout-of-life.name": {
     "text": "生命の芽",
     "sourceHash": null,
@@ -9177,6 +10689,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.setsugen-nandemo-nikomi.body": {
     "text": "次の戦闘で味方全体の炎属性被ダメージを16%減らし、最大HPを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zettaitekishippainoshyohousen.name": {
+    "text": "絶対的失敗の処方箋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zettaitekishippainoshyohousen.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zettaitekishippainoshyohousen.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、患者の病因に応じて幻覚や障害をもたらす処方が用意されたものと説明されるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9379,6 +10909,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.zenchibukuro.name": {
+    "text": "全知袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zenchibukuro.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zenchibukuro.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、破壊可能なオブジェクトの出現率が上がり、破壊した後の収益が倍になるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sentoukanfukuhai.name": {
     "text": "戦闘艦福牌",
     "sourceHash": null,
@@ -9447,6 +10995,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sennin-soukai-cha.body": {
     "text": "次の戦闘で味方全体の攻撃力を14%と230上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sennohoshigatsudoumachi.name": {
+    "text": "千の星が集う街",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sennohoshigatsudoumachi.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で追加攻撃を行うと攻撃力が24%上がり、敵が倒された時に味方全体の会心ダメージが12%上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sennohoshigatsudoumachi.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると追加攻撃を行うと攻撃力が24%上がり、敵が倒された時に味方全体の会心ダメージが12%上がる。入手場所は階差宇宙・黄金の追憶とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9739,6 +11305,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.songentonetsui.name": {
+    "text": "尊厳と熱意",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songentonetsui.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songentonetsui.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、無料の上書き回数を3回獲得し、上書きに必要な宇宙の欠片の数が30%減るとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.preservation.name": {
     "text": "存護",
     "sourceHash": null,
@@ -9775,6 +11359,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.songonofuurou.name": {
+    "text": "存護の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songonofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.songonofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「存護」の祝福をランダムで1つ獲得し、祝福選択時に「存護」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.songopuuman.name": {
     "text": "存護プーマン",
     "sourceHash": null,
@@ -9789,6 +11391,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.songopuuman.body": {
     "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は炎・氷・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taaranodokukaen.name": {
+    "text": "ターラの毒火炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taaranodokukaen.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taaranodokukaen.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、攻撃力が最も高いキャラがターンごとにHPを消費する代わりに速度が上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9825,6 +11445,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daikantan.body": {
     "text": "選んだ味方1名のHPを10回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikengenshyonokuchyuu.name": {
+    "text": "体験：原初の苦衷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikengenshyonokuchyuu.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikengenshyonokuchyuu.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、凍結状態の敵が受けるダメージが16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikensoennokurushimi.name": {
+    "text": "体験：疎遠の苦しみ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikensoennokurushimi.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikensoennokurushimi.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、効果命中が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10045,6 +11701,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.taottokaado.name": {
+    "text": "タオットカード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taottokaado.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taottokaado.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、プレイヤーの選択にもとづいて異なる運命を示すとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.but-the-battle-isnt-over.name": {
     "text": "だが戦争は終わらない",
     "sourceHash": null,
@@ -10077,6 +11751,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.incineration-shadewalker.body": {
     "text": "裂界造物の一種で、通常エネミー。弱点は氷・風・虚数。炎属性への耐性と燃焼への抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.takibinosotonoyoru.name": {
+    "text": "焚火の外の夜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.takibinosotonoyoru.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.takibinosotonoyoru.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、弱点撃破効率が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10189,6 +11881,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tamashiinonamida.name": {
+    "text": "魂の涙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tamashiinonamida.summary": {
+    "text": "敵ドロップ素材の代替品として使える素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tamashiinonamida.body": {
+    "text": "育成素材の一つ。補助資料では、敵のドロップ素材が不足している時に代替品として使える、生命の魂が封じられた容器とされる。入手方法として育成素材の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.suppressing-edict.name": {
     "text": "霊鎮めの勅符",
     "sourceHash": null,
@@ -10207,6 +11917,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tarootoningyou.name": {
+    "text": "タロート人形",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tarootoningyou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tarootoningyou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、味方のスキルが50%の確率で誤ったターゲットを選ぶようになるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dangen-no-houkou.name": {
     "text": "断弦の咆哮",
     "sourceHash": null,
@@ -10221,6 +11949,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dangen-no-houkou.body": {
     "text": "次の戦闘で最も攻撃力が高い味方の与ダメージを35%上げ、敵に攻撃される確率を大幅に上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dankotsuken.name": {
+    "text": "断骨剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dankotsuken.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dankotsuken.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、追加ラウンドの数に応じて味方の与ダメージと被ダメージが変動するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10347,6 +12093,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.chienojuhi.body": {
     "text": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chienofuurou.name": {
+    "text": "知恵の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chienofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chienofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「知恵」の祝福をランダムで1つ獲得し、祝福選択時に「知恵」の祝福の出現率が上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10531,6 +12295,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.chyuushyakuganaikoodo.name": {
+    "text": "注釈がないコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyuushyakuganaikoodo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyuushyakuganaikoodo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は敵を倒すと他の敵の与ダメージが増えるが、修復後は敵を倒した後に味方全体の与ダメージが25%上がるとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyuutetsunogiayubiwa.name": {
+    "text": "鋳鉄のギア指輪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyuutetsunogiayubiwa.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyuutetsunogiayubiwa.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「速度」系のセプターを1台獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.eagle-of-twilight-line.name": {
     "text": "昼夜の狭間を翔ける鷹",
     "sourceHash": null,
@@ -10657,6 +12457,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.chyougoroshi.name": {
+    "text": "蝶殺し",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyougoroshi.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyougoroshi.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利してコンポーネントを選択する時、追加で1回選択できるが選択できる数が1減り、2回発動すると壊れるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.superimposition.name": {
     "text": "重畳",
     "sourceHash": null,
@@ -10761,6 +12579,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.warp.body": {
     "text": "[[star-rail-pass|星軌チケット]]や[[star-rail-special-pass|星軌専用チケット]]などを使い、キャラクターや[[light-cone|光円錐]]を獲得する仕組み。種類ごとに使用するチケットや提供内容が異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyouyakufukugan.name": {
+    "text": "跳躍複眼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyouyakufukugan.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chyouyakufukugan.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、★1の祝福をすべて強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11233,6 +13069,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.teiseinozomebakyuusouwoseisu.name": {
+    "text": "帝星臨めば穹桑を制す",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teiseinozomebakyuusouwoseisu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.teiseinozomebakyuusouwoseisu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、ターンが回ってくるたびに「会心」が1層累積し、会心率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.daily-training.name": {
     "text": "デイリー訓練",
     "sourceHash": null,
@@ -11341,6 +13195,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tengaiseikatainorekoodo.name": {
+    "text": "天外聖歌隊のレコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tengaiseikatainorekoodo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tengaiseikatainorekoodo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、すべてのキャラが持続ダメージ以外のダメージを一度防ぎ、最初の3ターンはデバフを受けないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.heavenly-melody.name": {
     "text": "天外の楽章",
     "sourceHash": null,
@@ -11431,6 +13303,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tensaikurabunotawaimonaiuwasabanashi.name": {
+    "text": "天才クラブの他愛もない噂話",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tensaikurabunotawaimonaiuwasabanashi.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tensaikurabunotawaimonaiuwasabanashi.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得すると宇宙の欠片を追加で100%獲得できるようになるが、戦闘後に祝福を獲得できなくなるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.greetings-from-geniuses.name": {
     "text": "天才たちの『挨拶』",
     "sourceHash": null,
@@ -11467,6 +13357,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tenshigatashyasaihakkouki.name": {
+    "text": "天使型謝債発行機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenshigatashyasaihakkouki.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenshigatashyasaihakkouki.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利しても宇宙の欠片を獲得できなくなるが、効果を5回発動すると壊れて所持する宇宙の欠片が倍になるとされる。入手方法は謝債発行機イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ascendant-debris.name": {
     "text": "天人の残穢",
     "sourceHash": null,
@@ -11481,6 +13389,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ascendant-debris.body": {
     "text": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「丹鼎司」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tentaikaisakikan.name": {
+    "text": "天体階差機関",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tentaikaisakikan.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で会心ダメージが16%上がり、会心ダメージ120%以上で初回攻撃まで会心率が60%上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tentaikaisakikan.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると会心ダメージが16%上がり、会心ダメージ120%以上で初回攻撃まで会心率が60%上がる。入手場所は模擬宇宙・第五世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11719,6 +13645,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.dougannoion.name": {
+    "text": "同願の遺音",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dougannoion.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dougannoion.body": {
+    "text": "育成素材の一つ。補助資料では、合奏に溶け込む旋律にまつわる、軌跡の高級素材である。入手方法として歴戦余韻「ピノコニー大劇場」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.doukutsu-imori-no-shioyaki.name": {
     "text": "洞窟イモリの塩焼き",
     "sourceHash": null,
@@ -11787,6 +13731,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.insight-mode.body": {
     "text": "[[divergent-universe|階差宇宙]]で選べるモード。味方の与ダメージや被ダメージに補助が入り、エリアに入ると[[blessing|祝福]]などを獲得できる。公式Ver.3.0案内では、このモードでのクリア時は階差宇宙の称号を獲得できないとしている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.touzokukoukokutaria.name": {
+    "text": "盗賊公国タリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.touzokukoukokutaria.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で撃破特効が16%上がり、速度が145以上ならさらに撃破特効が20%上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.touzokukoukokutaria.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると撃破特効が16%上がり、速度が145以上ならさらに撃破特効が20%上がる。入手場所は模擬宇宙・第四世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12007,6 +13969,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.toraianguru.name": {
+    "text": "トライアングル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.toraianguru.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.toraianguru.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、次元界で運命を選択する時、対応する運命の強化された祝福を追加で1回選択できるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.past-confined-and-caged.name": {
     "text": "「囚われの身の過去」",
     "sourceHash": null,
@@ -12039,6 +14019,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.doriimu-aisu-toripuru.body": {
     "text": "次の戦闘で味方全体の攻撃力を60%上げるが、攻撃時に低確率で誤ったターゲットを狙う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.doriimukan.name": {
+    "text": "ドリーム缶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.doriimukan.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.doriimukan.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、追加ラウンドを2獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12457,6 +14455,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nanashibitonokeiken.name": {
+    "text": "ナナシビトの経験",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nanashibitonokeiken.summary": {
+    "text": "ナナシの勲礼のレベルを上げるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nanashibitonokeiken.body": {
+    "text": "育成素材の一つ。補助資料では、ナナシの勲礼のレベル上げに使う。入手方法としてナナシの勲礼が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.nameless-glory.name": {
     "text": "ナナシビトの褒章",
     "sourceHash": null,
@@ -12709,6 +14725,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.negaiboshi.name": {
+    "text": "願い星",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.negaiboshi.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.negaiboshi.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「挑戦」エリアに入ると制限時間が50%延び、追加で戦利品を1つ獲得するが、2回発動すると壊れるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.netsufuyounyuu.name": {
     "text": "熱浮羊乳",
     "sourceHash": null,
@@ -12885,6 +14919,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.haiteku-bougu.body": {
     "text": "次の戦闘で味方全体の防御力を15%、獲得するバリアの耐久値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.painappuru.name": {
+    "text": "パイナップル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.painappuru.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.painappuru.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、累計5個のエリアに入った後に壊れ、その時すべての味方が残りHPの99%を失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakasenoroobu.name": {
+    "text": "博士のローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakasenoroobu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakasenoroobu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、RPが最大まで回復し、運命の反響の与ダメージが40%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakarishirenaihako.name": {
+    "text": "計り知れない匣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakarishirenaihako.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakarishirenaihako.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福リセットを選択すると、現在の運命の祝福が少なくとも1個出現するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13447,6 +15535,690 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukouonihoujin.name": {
+    "text": "反響構音：異邦人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonihoujin.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonihoujin.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonutagainoyottsunone.name": {
+    "text": "反響構音：疑いの四つの根",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonutagainoyottsunone.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonutagainoyottsunone.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkyoushyouhannou.name": {
+    "text": "反響構音：共晶反応",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkyoushyouhannou.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkyoushyouhannou.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkunantoyoukou.name": {
+    "text": "反響構音：苦難と陽光",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkunantoyoukou.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkunantoyoukou.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouongekihensei.name": {
+    "text": "反響構音：激変星",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouongekihensei.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouongekihensei.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonjishyounochiheisen.name": {
+    "text": "反響構音：事象の地平線",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonjishyounochiheisen.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonjishyounochiheisen.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonshyogyoumujyou.name": {
+    "text": "反響構音：諸行無常",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonshyogyoumujyou.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonshyogyoumujyou.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonshyohoumuga.name": {
+    "text": "反響構音：諸法無我",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonshyohoumuga.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonshyohoumuga.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsekishyutsukouka.name": {
+    "text": "反響構音：析出硬化",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsekishyutsukouka.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsekishyutsukouka.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、運命の反響による攻撃が必ず会心ヒットになり、バリアを持つ味方1名につき会心ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonzenmentsuioku.name": {
+    "text": "反響構音：全面追憶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonzenmentsuioku.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonzenmentsuioku.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonzenritsukoyoutai.name": {
+    "text": "反響構音：全率固溶体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonzenritsukoyoutai.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonzenritsukoyoutai.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouontaikennofugou.name": {
+    "text": "反響構音：体験の富豪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouontaikennofugou.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouontaikennofugou.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonnidomenohatsukoi.name": {
+    "text": "反響構音：二度目の初恋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonnidomenohatsukoi.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonnidomenohatsukoi.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonheriumufurasshyu.name": {
+    "text": "反響構音：ヘリウムフラッシュ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonheriumufurasshyu.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonheriumufurasshyu.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonhoshiwokaritehiwomeguru.name": {
+    "text": "反響構音：星を狩りて日を巡る",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonhoshiwokaritehiwomeguru.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonhoshiwokaritehiwomeguru.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonmuyonehan.name": {
+    "text": "反響構音：無余涅槃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonmuyonehan.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonmuyonehan.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuashimotonotoppuu.name": {
+    "text": "反響交錯：足元の突風",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuashimotonotoppuu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuashimotonotoppuu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「愉悦」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukaomura.name": {
+    "text": "反響交錯：顔、村",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukaomura.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukaomura.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「壊滅」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukagaminonakaniarugotoku.name": {
+    "text": "反響交錯：鏡の中にある如く",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukagaminonakaniarugotoku.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukagaminonakaniarugotoku.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukaginotouchi.name": {
+    "text": "反響交錯：カギの統治",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukaginotouchi.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukaginotouchi.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「記憶」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukyoufutosenritsu.name": {
+    "text": "反響交錯：恐怖と戦慄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukyoufutosenritsu.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukyoufutosenritsu.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「愉悦」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukirinonakanofuukei.name": {
+    "text": "反響交錯：霧の中の風景",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukirinonakanofuukei.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukirinonakanofuukei.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「巡狩」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukouseisutoriimu.name": {
+    "text": "反響交錯：恒星ストリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukouseisutoriimu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukouseisutoriimu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「豊穣」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusaiyakiire.name": {
+    "text": "反響交錯：再焼入れ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusaiyakiire.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusaiyakiire.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「壊滅」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusakiniyamawoterasu.name": {
+    "text": "反響交錯：先に山を照らす",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusakiniyamawoterasu.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusakiniyamawoterasu.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、「豊穣」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusakebitosasayaki.name": {
+    "text": "反響交錯：叫びとささやき",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusakebitosasayaki.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusakebitosasayaki.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「存護」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakushyukushyukutaruramou.name": {
+    "text": "反響交錯：粛々たる羅網",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakushyukushyukutaruramou.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakushyukushyukutaruramou.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakujyunwakuseitai.name": {
+    "text": "反響交錯：準惑星帯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakujyunwakuseitai.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakujyunwakuseitai.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、「壊滅」と「存護」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusendannotakigitsukiru.name": {
+    "text": "反響交錯：センダンの薪尽きる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusendannotakigitsukiru.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusendannotakigitsukiru.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、「豊穣」と「虚無」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuteionzeisei.name": {
+    "text": "反響交錯：低温脆性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuteionzeisei.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuteionzeisei.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「記憶」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakutenijyoushyou.name": {
+    "text": "反響交錯：転位上昇",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakutenijyoushyou.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakutenijyoushyou.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「知恵」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakutorimingukakou.name": {
+    "text": "反響交錯：トリミング加工",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakutorimingukakou.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakutorimingukakou.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、「存護」と「虚無」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakubyakuya.name": {
+    "text": "反響交錯：白夜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakubyakuya.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakubyakuya.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakumorinonakanomichi.name": {
+    "text": "反響交錯：森の中の道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakumorinonakanomichi.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakumorinonakanomichi.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「巡狩」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuyumiharitokiwomatsu.name": {
+    "text": "反響交錯：弓張り時を待つ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuyumiharitokiwomatsu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuyumiharitokiwomatsu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「存護」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hangingashyoujigaishya.name": {
+    "text": "汎銀河商事会社",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hangingashyoujigaishya.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で効果命中が10%上がり、攻撃力が現在の効果命中の25%分上がる（最大25%）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hangingashyoujigaishya.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると効果命中が10%上がり、攻撃力が現在の効果命中の25%分上がる（最大25%）。入手場所は模擬宇宙・第五世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pankuroodoseishin.name": {
+    "text": "パンクロード精神",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pankuroodoseishin.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pankuroodoseishin.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、固定確率で敵全体に味方の属性のうち1つを弱点として付与するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pankuroodonoaisatsu.name": {
+    "text": "パンクロードの挨拶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pankuroodonoaisatsu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pankuroodonoaisatsu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、編成1枠目のキャラの速度が40%上がり、4枠目のキャラの速度が40%下がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.banju-mujou-tan.name": {
     "text": "万寿無情丹",
     "sourceHash": null,
@@ -13465,6 +16237,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.banshyoumujyounosaikoro.name": {
+    "text": "万象無常のサイコロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.banshyoumujyounosaikoro.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.banshyoumujyounosaikoro.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、ランダムに祝福を2つ強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.multiplication.name": {
     "text": "蕃殖",
     "sourceHash": null,
@@ -13479,6 +16269,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.multiplication.body": {
     "text": "[[path|豊穣]]のキャラクターが効果を発動できる[[light-cone]]。[[basic-attack]]の後、装備者の次の[[action-order]]を早める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanshyokunofuurou.name": {
+    "text": "繁殖の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanshyokunofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanshyokunofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「繁殖」の祝福をランダムで1つ獲得し、祝福選択時に「繁殖」の祝福の出現率が上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13627,6 +16435,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.biikonchyakushyokuzai.name": {
+    "text": "ビーコン着色剤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.biikonchyakushyokuzai.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.biikonchyakushyokuzai.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、そのうち1つの祝福をランダムに強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.pika-shirobudou-sooda.name": {
     "text": "ピカ白ぶどうソーダ",
     "sourceHash": null,
@@ -13731,6 +16557,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.technique.body": {
     "text": "フィールド上で戦闘前に使用できる能力。戦闘開始時に効果を発揮するものなどがあり、効果や条件はキャラクターごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.higenobakuyaku.name": {
+    "text": "ひげの爆薬",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.higenobakuyaku.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.higenobakuyaku.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得するとチート回数を1回獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14113,6 +16957,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.pinkushyokku.name": {
+    "text": "ピンクショック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pinkushyokku.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pinkushyokku.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している異なる運命の祝福1つにつき、戦闘開始時の撃破特効が20%上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fight-club.name": {
     "text": "ファイトクラブ",
     "sourceHash": null,
@@ -14145,6 +17007,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ancestral-hymn.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「機械集落」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.famiriinokizunamusubi.name": {
+    "text": "ファミリーの絆結び",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.famiriinokizunamusubi.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.famiriinokizunamusubi.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している壊れた奇物1つにつき、キャラの与ダメージが30%上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14271,6 +17151,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.prisoner-in-deep-confinement.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は攻撃力に関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fukakuteinohako.name": {
+    "text": "不確定の匣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fukakuteinohako.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fukakuteinohako.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、ランダムな祝福を1～2つ獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14419,6 +17317,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fuhaishitaibokunokajitsu.name": {
+    "text": "腐敗した異木の果実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuhaishitaibokunokajitsu.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuhaishitaibokunokajitsu.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、行動制限系デバフを抵抗できるが、抵抗するたびに自身のHPを消費するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.guard-of-wuthering-snow.name": {
     "text": "吹雪と対峙する兵士",
     "sourceHash": null,
@@ -14545,6 +17461,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.burakkuhoorunowana.name": {
+    "text": "ブラックホールの罠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.burakkuhoorunowana.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.burakkuhoorunowana.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利した時、HPが満タンの味方1名につき宇宙の欠片を10個獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.incessant-rain.name": {
     "text": "降りやまぬ雨",
     "sourceHash": null,
@@ -14617,6 +17551,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.funsounokizashi.name": {
+    "text": "紛争の兆し",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.funsounokizashi.summary": {
+    "text": "虚数属性キャラクターの昇格に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.funsounokizashi.body": {
+    "text": "育成素材の一つ。補助資料では、虚数属性キャラクターの昇格素材として早見表に挙げられている。入手方法として凝結虚影が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.strife-ruins-kremnos.name": {
     "text": "「紛争の爪痕」クレムノス",
     "sourceHash": null,
@@ -14653,6 +17605,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.bunretsukinka.name": {
+    "text": "分裂金貨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsukinka.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsukinka.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、次の階層に進むたびに、所持している宇宙の欠片の6%に相当する宇宙の欠片を獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsuginka.name": {
+    "text": "分裂銀貨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsuginka.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsuginka.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している宇宙の欠片の50%に相当する宇宙の欠片を即座に獲得するとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsuhatodokei.name": {
+    "text": "分裂鳩時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsuhatodokei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bunretsuhatodokei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、キャラの攻撃力が5%下がり、戦闘に勝利した後に確率で分裂してクローンを作り出すとされる。入手方法は宇宙の蝗害の不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.heisuto-funjin.name": {
     "text": "ヘイスト粉塵",
     "sourceHash": null,
@@ -14667,6 +17673,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.heisuto-funjin.body": {
     "text": "次の戦闘で味方全体の速度を12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heibonaideashyuudanki.name": {
+    "text": "「平凡アイデア」集団機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heibonaideashyuudanki.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heibonaideashyuudanki.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「取引」エリアの商品価格が25%上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heiwanodaika.name": {
+    "text": "平和の代価",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heiwanodaika.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heiwanodaika.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「取引」エリアに入った時、宇宙の欠片を150個獲得するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14725,6 +17767,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.herutakoin.name": {
+    "text": "ヘルタコイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakoin.summary": {
+    "text": "宇宙ステーション内で使う世界通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutakoin.body": {
+    "text": "貴重品の一つ。補助資料では、宇宙ステーション内部で流通する暗号通貨で、世界ショップでの購入に使う。入手方法として宇宙ステーション「ヘルタ」での探索や冒険クエストが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.herutakorekushonruumushiyoukisoku.name": {
     "text": "ヘルタコレクションルーム使用規則",
     "sourceHash": null,
@@ -14739,6 +17799,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.herutakorekushonruumushiyoukisoku.body": {
     "text": "本棚に収録される書物の一つ。補助資料では収容部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutasaiken.name": {
+    "text": "ヘルタ債券",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutasaiken.summary": {
+    "text": "ヘルタショップで交換に使う通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herutasaiken.body": {
+    "text": "貴重品の一つ。補助資料では、模擬宇宙の報酬で、ヘルタショップでアイテムと交換できる。入手方法として模擬宇宙が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14829,6 +17907,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.henteko-gumi.body": {
     "text": "次の戦闘で味方全体に速度上昇または速度低下のいずれかの効果をランダムで付与する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houu.name": {
+    "text": "法雨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houu.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houu.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、所持する「豊穣」の祝福1つにつき、最大HPが5%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15067,6 +18163,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.houjyounofuurou.name": {
+    "text": "豊穣の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjyounofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.houjyounofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「豊穣」の祝福をランダムで1つ獲得し、祝福選択時に「豊穣」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.abundance-sprite-malefic-ape.name": {
     "text": "豊穣の霊獣・長右",
     "sourceHash": null,
@@ -15265,6 +18379,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hoshiwomushibamuinishienoaku.name": {
+    "text": "星を蝕む古の悪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hoshiwomushibamuinishienoaku.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hoshiwomushibamuinishienoaku.body": {
+    "text": "育成素材の一つ。補助資料では、蟲の王が繁殖させた子孫に由来するとされる、軌跡の高級素材である。入手方法として歴戦余韻「封鎖部分」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.immersifier.name": {
     "text": "没入器",
     "sourceHash": null,
@@ -15441,6 +18573,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.honke-suusa-mizu.body": {
     "text": "次の戦闘で味方全体の攻撃力を35%上げるが、防御力を8%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.honrounoduuranouchyou.name": {
+    "text": "奔狼の都藍王朝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.honrounoduuranouchyou.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で味方の追加攻撃で「勲功」がたまり、層に応じて追加攻撃の与ダメージが上がり、5層で会心ダメージも上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.honrounoduuranouchyou.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると味方の追加攻撃で「勲功」がたまり、層に応じて追加攻撃の与ダメージが上がり、5層で会心ダメージも上がる。入手場所は階差宇宙・永遠の喜劇とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.maireeji.name": {
+    "text": "マイレージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.maireeji.summary": {
+    "text": "開拓レベルを上げるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.maireeji.body": {
+    "text": "育成素材の一つ。補助資料では、貯めると開拓レベルが上がる、前進の記録とされる。入手方法としてクエストクリアや開拓力の消費が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15805,6 +18973,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.mukyuunarukeshinnoikon.name": {
+    "text": "無窮なる仮身の遺恨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mukyuunarukeshinnoikon.summary": {
+    "text": "軌跡レベルアップ用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mukyuunarukeshinnoikon.body": {
+    "text": "育成素材の一つ。補助資料では、永く存在できる体への渇望が残るとされる、軌跡の高級素材である。入手方法として歴戦余韻「鱗淵境」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.a-thankless-coronation.name": {
     "text": "報われぬ戴冠",
     "sourceHash": null,
@@ -15819,6 +19005,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.a-thankless-coronation.body": {
     "text": "[[light-cone]]の一つで、[[path|壊滅]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]582、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mugensaikisurukoodo.name": {
+    "text": "無限再帰するコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mugensaikisurukoodo.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mugensaikisurukoodo.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は戦闘スキルでSPを追加消費するが、修復後は通常攻撃を行った後にSPを1回復するとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mukouaideakoodoki.name": {
+    "text": "「無効アイデア」コード機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mukouaideakoodoki.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mukouaideakoodoki.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、キャラが最大EPの100%分のEPを失うとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mushiami.name": {
+    "text": "虫網",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mushiami.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mushiami.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、攻撃力が最も高い味方を「寄生」状態にし、その味方の攻撃力が50%上がる代わりにターンごとにHPを失うとされる。入手方法は蟲の巣イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mushibaseikeimokei.name": {
+    "text": "虫歯星系模型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mushibaseikeimokei.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mushibaseikeimokei.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している宇宙の欠片をすべて失い、失った100個ごとに戦闘開始時の会心ダメージが24%上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15873,6 +19131,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.mask-of-no-thought.body": {
     "text": "裂界造物の一種で、通常エネミー。弱点は炎・量子。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mubaku.name": {
+    "text": "夢獏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mubaku.summary": {
+    "text": "おともペットとして連れ歩ける生き物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mubaku.body": {
+    "text": "貴重品の一つ。補助資料では、仙舟「朱明」に生息し、人々の夢を食べる不思議な生き物とされる。入手方法として貴重品の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15945,6 +19221,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.meisai-penki.body": {
     "text": "75秒間、敵に発見される確率を下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.meichyoururinomi.name": {
+    "text": "明澄琉璃の身",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.meichyoururinomi.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.meichyoururinomi.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、HPが満タンのキャラの受けるダメージが36%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16093,6 +19387,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.moumokunoshikai.name": {
+    "text": "盲目の視界",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.moumokunoshikai.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.moumokunoshikai.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、敵全体の効果抵抗が12%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.thus-burns-the-dawn.name": {
     "text": "燃え盛る黎明のように",
     "sourceHash": null,
@@ -16111,6 +19423,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.moesashinoenbaa.name": {
+    "text": "燃えさしのエンバー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.moesashinoenbaa.summary": {
+    "text": "エンバー交換に使う交換用アイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.moesashinoenbaa.body": {
+    "text": "貴重品の一つ。補助資料では、地に落ちた流光が燃えさしとなったものとされ、エンバー交換に使う。入手方法として跳躍が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.simulated-universe.name": {
     "text": "模擬宇宙",
     "sourceHash": null,
@@ -16125,6 +19455,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.simulated-universe.body": {
     "text": "[[genius-society]]の会員たちが共同開発に関わったプロジェクト。ゲーム内では様々な試練に挑戦できる。\n\n関連する新プロジェクトとして[[divergent-universe]]がある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mokushishyugi.name": {
+    "text": "漠視主義",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mokushishyugi.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mokushishyugi.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、所持する「虚無」の祝福1つにつき、持続ダメージが6%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16417,6 +19765,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yuukinoshinzou.name": {
+    "text": "「有機の心臓」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yuukinoshinzou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yuukinoshinzou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、サイコロを振る時に金のサイコロ面が出現しなくなるが、4回振ると壊れてチート回数を2回獲得するとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.courage-torn-chest.name": {
     "text": "勇気は胸を切り裂く",
     "sourceHash": null,
@@ -16669,6 +20035,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yuetsunofuurou.name": {
+    "text": "愉悦の封蝋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yuetsunofuurou.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yuetsunofuurou.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「愉悦」の祝福をランダムで1つ獲得し、祝福選択時に「愉悦」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hunter-of-glacial-forest.name": {
     "text": "雪の密林の狩人",
     "sourceHash": null,
@@ -16759,6 +20143,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yumenonamida.name": {
+    "text": "夢の涙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumenonamida.summary": {
+    "text": "軌跡素材の代用品として使える素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumenonamida.body": {
+    "text": "育成素材の一つ。補助資料では、運命素材が不足している時に代用品として軌跡覚醒や光円錐昇格に使える。入手方法として育成素材の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dreams-montage.name": {
     "text": "夢のモンタージュ",
     "sourceHash": null,
@@ -16827,6 +20229,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yumewoouhitonotegami.body": {
     "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumewotsumuguyouseinorakuen.name": {
+    "text": "夢を紡ぐ妖精の楽園",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumewotsumuguyouseinorakuen.summary": {
+    "text": "次元界オーナメントのセットで、2セット効果で味方の人数が4人でない時、超過や不足の人数に応じて与ダメージが上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yumewotsumuguyouseinorakuen.body": {
+    "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると味方の人数が4人でない時、超過や不足の人数に応じて与ダメージが上がる。入手場所は階差宇宙・月下朱殷とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17047,6 +20467,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yorunotobarinikagayakugekka.name": {
+    "text": "夜の帳に輝く月華",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yorunotobarinikagayakugekka.summary": {
+    "text": "量子属性キャラクターの昇格に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yorunotobarinikagayakugekka.body": {
+    "text": "育成素材の一つ。補助資料では、量子属性キャラクターの昇格素材として早見表に挙げられている。入手方法として凝結虚影が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.in-the-night.name": {
     "text": "夜の帳の中で",
     "sourceHash": null,
@@ -17097,6 +20535,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.a-star-that-lights-the-night.body": {
     "text": "[[light-cone]]の一つで、[[path|知恵]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]846、[[attack]]635、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yorokobinokaori.name": {
+    "text": "喜びの香り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yorokobinokaori.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yorokobinokaori.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに宇宙の欠片を50個消費してコンポーネントをランダムで1個獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17295,6 +20751,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.darting-arrow.body": {
     "text": "[[path|巡狩]]のキャラクターが効果を発動できる[[light-cone]]。敵を倒した後、装備者の[[attack]]が一定ターン上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.riseinohoukai.name": {
+    "text": "理性の崩壊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.riseinohoukai.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.riseinohoukai.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持していると、すべての運命の祝福を各1個持っているとみなされるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17515,6 +20989,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ryoushibiggurottarii.name": {
+    "text": "量子ビッグロッタリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryoushibiggurottarii.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ryoushibiggurottarii.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率でコンポーネントを獲得するが、低確率で壊れて味方全体がHP・EP・SPを失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ryouran-ninpou-hyourou-maru.name": {
     "text": "繚乱忍法兵糧丸",
     "sourceHash": null,
@@ -17587,6 +21079,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.rinjinotanezeni.name": {
+    "text": "臨時の種銭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rinjinotanezeni.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rinjinotanezeni.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、ただちに宇宙の欠片を300個獲得するが、エリアを4個進むと壊れて宇宙の欠片を600個失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ruanbukuro.name": {
+    "text": "ルアン袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ruanbukuro.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ruanbukuro.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、ランダムで祝福を3個獲得するが、祝福選択時に選択できる数が1になり、戦闘に2回勝利すると壊れるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ruusan-sarada.name": {
     "text": "ルーサンサラダ",
     "sourceHash": null,
@@ -17601,6 +21129,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ruusan-sarada.body": {
     "text": "次の戦闘で味方全体の会心率を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rupaatoteikokunokikaihaguruma.name": {
+    "text": "ルパート帝国の機械歯車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rupaatoteikokunokikaihaguruma.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rupaatoteikokunokikaihaguruma.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに宇宙の欠片を50個獲得するが、宇宙の欠片が500を超えると壊れてすべての宇宙の欠片を失うとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
