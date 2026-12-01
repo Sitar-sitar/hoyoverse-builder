@@ -1,5 +1,9 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id": "guide.glossary.20261202b.title", "ja": "3ゲームの用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},
+  {"id": "guide.glossary.20261202b.summary", "ja": "星神、璃月・稲妻・スメールの小地域、ドライブディスクに関する用語を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261202b.change", "ja": "スターレイルに25件、原神に100件、ゼンレスゾーンゼロに11件を追加し、収録数はスターレイル1327件、原神1265件、ゼンレスゾーンゼロ1111件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["11", "25", "100", "1111", "1265", "1327"]},
+  {"id": "guide.glossary.20261202b.rationale", "ja": "ゲーム中のアイテムや効果を調べやすくするため。", "context": "用語集の追加更新 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261202.title", "ja": "3ゲームの用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["3"]},
   {"id": "guide.glossary.20261202.summary", "ja": "模擬宇宙の祝福、モンドの地名、戦闘の仕組みに関する用語を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261202.change", "ja": "スターレイルに100件、原神に100件、ゼンレスゾーンゼロに58件を追加し、収録数はスターレイル1302件、原神1165件、ゼンレスゾーンゼロ1100件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["58", "100", "1100", "1165", "1302"]},
