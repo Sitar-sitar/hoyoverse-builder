@@ -1081,6 +1081,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.imimonowoouryuuran.name": {
+    "text": "忌み物を追う流嵐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.imimonowoouryuuran.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.imimonowoouryuuran.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、同じキャラが連続で行動した時、そのキャラの攻撃力が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.irodori-yutaka-na-sanmi.name": {
     "text": "彩り豊かな酸味",
     "sourceHash": null,
@@ -1873,6 +1891,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.unmeinohankyouhansyoku.name": {
+    "text": "運命の反響：「繁殖」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouhansyoku.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouhansyoku.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、指定した味方単体を直ちに行動させ、SPを回復させて「変成」効果を付与する運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.unmeinohankyouhoujyou.name": {
     "text": "運命の反響：「豊穣」",
     "sourceHash": null,
@@ -1887,6 +1923,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.unmeinohankyouhoujyou.body": {
     "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、味方全体を最大HPの50%分回復して最大HPを15%上げる運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouyuetu.name": {
+    "text": "運命の反響：「愉悦」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouyuetu.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unmeinohankyouyuetu.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、RPを100消費して発動し、敵全体に複数回、ランダムな属性の追加攻撃ダメージを与える運命の反響に対応する祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2215,6 +2269,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ekaiwowataruzikou.name": {
+    "text": "慧海を渡る慈航",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekaiwowataruzikou.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekaiwowataruzikou.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、「珠露」が破裂するたびに、一定の固定確率で自身のデバフを1つ解除するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ekibyounosu.name": {
     "text": "疫病の巣",
     "sourceHash": null,
@@ -2373,6 +2445,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.loop.body": {
     "text": "[[path|虚無]]のキャラクターが効果を発動できる[[light-cone]]。テキストでは、過去の幻影から逃れようとする逃亡者の苦しさが描かれている。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.enzyu.name": {
+    "text": "延寿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.enzyu.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.enzyu.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、戦闘に入る時、キャラのHPが最大HPの一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3007,6 +3097,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kaisyou.name": {
+    "text": "回生",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaisyou.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaisyou.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、キャラが治癒を行った後、自身のHPが最大HPの一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.crit-dmg.name": {
     "text": "会心ダメージ",
     "sourceHash": null,
@@ -3259,6 +3367,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kaimetutekityakuseki.name": {
+    "text": "壊滅的降着",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetutekityakuseki.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaimetutekityakuseki.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラがHPを失うごとに、その割合に応じて攻撃力が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kaimetsunofuurou.name": {
     "text": "壊滅の封蝋",
     "sourceHash": null,
@@ -3291,6 +3417,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kaimetsupuuman.body": {
     "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は氷・風・量子。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kairitutekihurassyu.name": {
+    "text": "戒律的フラッシュ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kairitutekihurassyu.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kairitutekihurassyu.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を受けるかHPを消費した後、残りHPが一定割合未満の場合にHPを回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3507,6 +3651,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.lightning-crown-of-the-past-shadow.body": {
     "text": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「残響回廊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kazi.name": {
+    "text": "加持",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kazi.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kazi.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、キャラが治癒を行った後、一定の固定確率でSPを1回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3907,6 +4069,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ganin.name": {
+    "text": "願印",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ganin.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ganin.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、キャラが敵を弱点撃破した後、HPが最大HPの一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kankakutsuihoushyanosoushiki.name": {
     "text": "感覚追奉者の葬式",
     "sourceHash": null,
@@ -4047,6 +4227,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kanpaniihatodokei.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福の強化とリセットに必要な宇宙の欠片の数が25%増えるとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikenzyunsin.name": {
+    "text": "完璧体験：純真",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikenzyunsin.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikenzyunsin.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、キャラが敵を弱点撃破した後、その敵を「離神」状態にするとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikentinmoku.name": {
+    "text": "完璧体験：沈黙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikentinmoku.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikentinmoku.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、敵が攻撃を一定回数受けた後、凍結状態になるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikenhuri.name": {
+    "text": "完璧体験：浮黎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikenhuri.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kanpekitaikenhuri.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、キャラが凍結状態の敵に攻撃を行った後、その敵を「離神」状態にするとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4393,6 +4627,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kigaitekiyokou.name": {
+    "text": "危害的余光",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kigaitekiyokou.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kigaitekiyokou.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが必殺技を発動した後、失ったHPに応じた耐久値を持つバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kikannokiseki.name": {
     "text": "帰還の軌跡",
     "sourceHash": null,
@@ -4407,6 +4659,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kikannokiseki.body": {
     "text": "育成素材の一つ。補助資料では、集めると帰還の道を進められる、過去の旅の痕跡とされる。入手方法として復帰イベントが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikyuuheayumutenbou.name": {
+    "text": "危宮へ歩む天棓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikyuuheayumutenbou.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kikyuuheayumutenbou.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料では、キャラのターン終了時、そのキャラの行動順が早まるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4713,6 +4983,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.holiday-thermae-escapade.body": {
     "text": "[[light-cone]]の一つで、[[path|虚無]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1058、[[attack]]529、[[defense]]330。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gyuutoirusiden.name": {
+    "text": "牛斗射る紫電",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gyuutoirusiden.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gyuutoirusiden.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料では、戦闘に入る時、キャラの速度が上がり、その効果は攻撃を受けるまで続くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5077,6 +5365,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kyokutantaikenitanzi.name": {
+    "text": "極端体験：異端児",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenitanzi.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenitanzi.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、戦闘に入る時、敵それぞれが一定の基礎確率で凍結状態になるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenkanmei.name": {
+    "text": "極端体験：感銘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenkanmei.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenkanmei.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、キャラが敵にダメージを与えた時、低い基礎確率でその敵を凍結状態にするとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikensenritu.name": {
+    "text": "極端体験：戦慄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikensenritu.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikensenritu.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、キャラが必殺技を発動した後、ランダムな敵単体に氷属性を弱点として付与するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikentakan.name": {
+    "text": "極端体験：多感",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikentakan.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikentakan.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、敵が氷属性ダメージを受けた後、隣接する敵もそのダメージの一部を受けるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenbouzenzisitu.name": {
+    "text": "極端体験：茫然自失",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenbouzenzisitu.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenbouzenzisitu.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、キャラが「離神」状態の敵を攻撃した後、その「離神」状態を解除し、解除時のダメージが増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenmukankaku.name": {
+    "text": "極端体験：無感覚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenmukankaku.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenmukankaku.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、敵の「離神」状態が解除された後、その敵が一定の基礎確率で凍結状態になるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenmemai.name": {
+    "text": "極端体験：眩暈",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenmemai.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyokutantaikenmemai.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、「離神」状態の敵の被ダメージが上がり、その効果は状態解除後も1ターン続くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.jade-abacus.name": {
     "text": "玉兆",
     "sourceHash": null,
@@ -5253,6 +5667,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kyomunofuurou.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「虚無」の祝福をランダムで1つ獲得し、祝福選択時に「虚無」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomounokumotu.name": {
+    "text": "虚妄の供物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomounokumotu.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kyomounokumotu.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、敵が持続ダメージを受けるたびに、味方全体のHPがそれぞれの最大HPの一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6139,6 +6571,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.gensiburakkuhooru.name": {
+    "text": "原始ブラックホール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gensiburakkuhooru.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gensiburakkuhooru.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料では、所持する「壊滅」の祝福1つにつき、キャラの攻撃力が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.izumo-gensei-and-takama-divine-realm.name": {
     "text": "顕世の出雲と高天の神国",
     "sourceHash": null,
@@ -6315,6 +6765,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.outlying-snow-plains.body": {
     "text": "[[belobog|ベロブルグ]]の外に広がる雪の地域。厳しい寒さに覆われている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koukaihen.name": {
+    "text": "光壊変",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koukaihen.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koukaihen.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料では、味方がHPが0になる攻撃を受けた時、戦闘不能にならずHPをわずかに回復するとされる。この効果は味方全体で戦闘ごとに1回までとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6589,6 +7057,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.koutikukaiten.name": {
+    "text": "構築・回転",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikukaiten.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikukaiten.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、キャラがバリアを獲得した時、一定の固定確率で自身のデバフを1つ解除するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kouchikukakko.name": {
     "text": "構築・確固",
     "sourceHash": null,
@@ -6603,6 +7089,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kouchikukakko.body": {
     "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの受けるダメージが16%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikusyuuso.name": {
+    "text": "構築・集塑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikusyuuso.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikusyuuso.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、所持する「存護」の祝福1つにつき、キャラの防御力が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikusyoukai.name": {
+    "text": "構築・哨戒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikusyoukai.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikusyoukai.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、戦闘に入る時、キャラが最大HPに応じた耐久値を持つバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6639,6 +7161,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kouchikuboppatsu.body": {
     "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの会心ダメージが30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikuhoten.name": {
+    "text": "構築・補填",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikuhoten.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikuhoten.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、キャラが敵を弱点撃破した後、最大HPに応じたバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikuyoutyaku.name": {
+    "text": "構築・溶着",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikuyoutyaku.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.koutikuyoutyaku.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、キャラが攻撃を受けた時、その攻撃で失ったHPの一部に応じたバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6747,6 +7305,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.koufubyoushindansho.body": {
     "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンのナターシャの診療所で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouyanoyobigoe.name": {
+    "text": "広野の呼び声",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouyanoyobigoe.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kouyanoyobigoe.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、敵全体にある「懐疑」効果1層につき、敵の攻撃力が下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7237,6 +7813,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.konkyonakisanka.name": {
+    "text": "根拠なき賛歌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.konkyonakisanka.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.konkyonakisanka.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、持続ダメージ状態の敵が攻撃を受けた時、その持続ダメージ状態の1つが本来のダメージにあたるダメージを発生させるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kontonnounshi.name": {
     "text": "混沌の雲芝",
     "sourceHash": null,
@@ -7363,6 +7957,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sainantekikyousin.name": {
+    "text": "災難的共振",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sainantekikyousin.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sainantekikyousin.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を行った後、「戦意」効果がある場合に残りHPを消費し、ターゲットに失ったHPに応じた付加ダメージを与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.heliobus.name": {
     "text": "歳陽",
     "sourceHash": null,
@@ -7399,6 +8011,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sakusiwotyuutuhikou.name": {
+    "text": "鑿齒を誅つ飛虹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sakusiwotyuutuhikou.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sakusiwotyuutuhikou.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、キャラが敵を倒した後、HPが最大HPの一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.toughness-reduction.name": {
     "text": "削靭値",
     "sourceHash": null,
@@ -7431,6 +8061,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sakura.body": {
     "text": "戦闘不能の味方1名を復帰させ、最大HPの10%を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sasupensu.name": {
+    "text": "『サスペンス』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sasupensu.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sasupensu.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料では、キャラの追加攻撃の与ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7849,6 +8497,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.zikogimankafe.name": {
+    "text": "自己欺瞞カフェ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zikogimankafe.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zikogimankafe.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、敵が「懐疑」効果を付与される時、さらに追加で「懐疑」効果を付与されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sneering.name": {
     "text": "嗤笑",
     "sourceHash": null,
@@ -8263,6 +8929,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.zyaenokuwoenrisu.name": {
+    "text": "邪穢の苦を厭離す",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zyaenokuwoenrisu.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zyaenokuwoenrisu.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、キャラが攻撃を行った後、攻撃を受けた敵に自身の残りHPの一部にあたる付加ダメージを与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syagyowokessuruhakusi.name": {
+    "text": "射御を決する白矢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syagyowokessuruhakusi.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syagyowokessuruhakusi.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、キャラのターンが回ってきた時、「会心」1層につきHPが最大HPの一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.searing-prowler.name": {
     "text": "灼焔徘徊者",
     "sourceHash": null,
@@ -8551,6 +9253,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.syukutekitoraerutensyuu.name": {
+    "text": "夙敵繳める天舟",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syukutekitoraerutensyuu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syukutekitoraerutensyuu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、キャラの会心率が100%を超えた時、「会心」がある場合、超過分に応じて会心ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.blessing.name": {
     "text": "祝福",
     "sourceHash": null,
@@ -8673,6 +9393,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.post-op-conversation.body": {
     "text": "[[path|豊穣]]のキャラクターが効果を発動できる[[light-cone]]。装備者のEP回復効率を上げ、必殺技による治療を強化する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syuzyounihouzyouwo.name": {
+    "text": "衆生に豊穣を",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syuzyounihouzyouwo.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.syuzyounihouzyouwo.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、キャラが治癒を行う時、治癒対象以外の味方も回復量の一部にあたるHPを回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8961,6 +9699,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.overworld.body": {
     "text": "[[belobog|ベロブルグ]]の地上部分。建創者たちが都市を治め、行政区などがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zyoutyosyari.name": {
+    "text": "情緒捨離",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zyoutyosyari.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zyoutyosyari.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、敵に持続ダメージ状態が1つあるにつき、その敵の被ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9393,6 +10149,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shinseikouchikukyoumeidentatsu.body": {
     "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、攻撃を受けた後、バリア耐久値と同量の「反震」ダメージを攻撃者に与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sinseikoutikuhuseiteikouzou.name": {
+    "text": "神性構築：不静定構造",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sinseikoutikuhuseiteikouzou.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sinseikoutikuhuseiteikouzou.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、キャラが攻撃を受けた後、攻撃者に自身のバリア耐久値に応じた「反震」ダメージを与えるとされる。このダメージで敵を倒すことはできないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sinseikoutikumakurohenseki.name": {
+    "text": "神性構築：マクロ偏析",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sinseikoutikumakurohenseki.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sinseikoutikumakurohenseki.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、戦闘開始時に最大HPに応じた特殊バリアを獲得し、他のバリアを得るとその特殊バリアの耐久値も増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10189,6 +10981,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.seikanakyousyou.name": {
+    "text": "星間：亜共晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanakyousyou.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanakyousyou.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、キャラが味方にバリアを付与した時、自身もその耐久値の一部にあたるバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikananzenkazyuu.name": {
+    "text": "星間：安全荷重",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikananzenkazyuu.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikananzenkazyuu.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、バリアを持つキャラの攻撃力が、自身のバリア耐久値に応じて上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikankousikekkan.name": {
+    "text": "星間：格子欠陥",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikankousikekkan.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikankousikekkan.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、キャラが「反震」ダメージを与えた時、一定の基礎確率でその敵を裂創状態にするとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikankoyoukyouka.name": {
+    "text": "星間：固溶強化",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikankoyoukyouka.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikankoyoukyouka.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、キャラが与える「反震」ダメージが、自身の現在の防御力に応じて増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.seikanshikakusui.name": {
     "text": "星間：四角錐",
     "sourceHash": null,
@@ -10221,6 +11085,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.trend-of-the-universal-market.body": {
     "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。[[defense]]を上げ、攻撃を受けると確率で攻撃者に[[burn]]を付ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikansendankouzou.name": {
+    "text": "星間：剪断構造",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikansendankouzou.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikansendankouzou.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、キャラが与える「反震」ダメージが上がり、隣接する敵にもその一部が及ぶとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanhansayouhigo.name": {
+    "text": "星間：反作用庇護",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanhansayouhigo.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.seikanhansayouhigo.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、ターン終了時、一定の固定確率で自身の最大HPに応じたバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11395,6 +12295,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sonzainotasogare.name": {
+    "text": "存在の黄昏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sonzainotasogare.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sonzainotasogare.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、弱点撃破状態の敵が攻撃を受けた後、燃焼・感電・裂創・風化のいずれかの状態を付与されることがあるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.taaranodokukaen.name": {
     "text": "ターラの毒火炎",
     "sourceHash": null,
@@ -11449,6 +12367,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.daiganhannyanohune.name": {
+    "text": "大愿、般若の船",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daiganhannyanohune.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daiganhannyanohune.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、キャラが治癒を受けた後、さらに回復量の一部にあたるHPを回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenienaihimitu.name": {
+    "text": "体験：言えない秘密",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenienaihimitu.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenienaihimitu.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、所持する「記憶」の祝福1つにつき、敵が凍結状態を抵抗する確率が下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenusinawaretakioku.name": {
+    "text": "体験：失われた記憶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenusinawaretakioku.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenusinawaretakioku.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、攻撃を受けた敵の残りHPが初めて半分を下回った場合、その敵を凍結状態にすることがあるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.taikengenshyonokuchyuu.name": {
     "text": "体験：原初の苦衷",
     "sourceHash": null,
@@ -11467,6 +12439,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.taikenzyousyounosigeki.name": {
+    "text": "体験：上昇の刺激",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenzyousyounosigeki.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenzyousyounosigeki.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、キャラが敵に凍結状態を付与した後、自身のEPを回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenseiretunazouo.name": {
+    "text": "体験：凄烈な憎悪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenseiretunazouo.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenseiretunazouo.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、キャラが凍結状態の敵に戦闘スキルや必殺技を発動した時、与ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.taikensoennokurushimi.name": {
     "text": "体験：疎遠の苦しみ",
     "sourceHash": null,
@@ -11481,6 +12489,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.taikensoennokurushimi.body": {
     "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、効果命中が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenhankyounokouhun.name": {
+    "text": "体験：反響の興奮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenhankyounokouhun.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenhankyounokouhun.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、キャラが敵に凍結状態を付与した後、自身の最大HPに応じたバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenyamainoitami.name": {
+    "text": "体験：病の苛み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenyamainoitami.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taikenyamainoitami.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料では、敵が凍結状態になった後、その敵が次に受ける攻撃の会心率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11553,6 +12597,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.taikoudokubikouyoukyuunyuuzainosetsumeis.body": {
     "text": "本棚に収録される書物の一つ。補助資料では大鉱区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taisyoumetukaikihutousiki.name": {
+    "text": "対消滅回帰不等式",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taisyoumetukaikihutousiki.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taisyoumetukaikihutousiki.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、キャラが攻撃を受けた時、そのダメージを味方全体で分担するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taiseiwotessudankuunoteikyuu.name": {
+    "text": "太清を徹す断空の帝弓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taiseiwotessudankuunoteikyuu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taiseiwotessudankuunoteikyuu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、キャラが敵を弱点撃破した後、自身の行動順が大幅に早まり、次の攻撃の与ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11827,6 +12907,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.taninhazigoku.name": {
+    "text": "他人は地獄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taninhazigoku.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.taninhazigoku.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、キャラが敵を弱点撃破した時、隣接する敵にも同じ属性の弱点撃破効果が触発されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.furbo-journalist.name": {
     "text": "たぬき記者",
     "sourceHash": null,
@@ -12061,6 +13159,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tiikyuuwotoruzyosi.name": {
+    "text": "遅彝弓を執る序師",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tiikyuuwotoruzyosi.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tiikyuuwotoruzyosi.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、味方が必殺技を発動した時、そのキャラが「会心」効果を受け継ぎ、その層数が増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.erudition.name": {
     "text": "知恵",
     "sourceHash": null,
@@ -12111,6 +13227,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.chienofuurou.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「知恵」の祝福をランダムで1つ獲得し、祝福選択時に「知恵」の祝福の出現率が上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tikakunokabe.name": {
+    "text": "知覚の壁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tikakunokabe.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tikakunokabe.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、敵が受ける風化・裂創・感電・燃焼状態の継続時間が延びるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13447,6 +14581,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tenninhudousyuu.name": {
+    "text": "天人不動衆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenninhudousyuu.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tenninhudousyuu.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、キャラのHPが満タンの時、「珠露」のチャージ効率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sky-faring-commission.name": {
     "text": "天舶司",
     "sourceHash": null,
@@ -14221,6 +15373,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tonzoutekisyuumatu.name": {
+    "text": "遁増的終末",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tonzoutekisyuumatu.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tonzoutekisyuumatu.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を受けた時、「戦意」効果1層につき攻撃者に付加ダメージを与えるとされる。このダメージで敵を倒すことはできないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.naitomea-gekidan-ekusesu-uerudan.name": {
     "text": "ナイトメア劇団・エクセスウェルダン",
     "sourceHash": null,
@@ -14415,6 +15585,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.along-the-passing-shore.body": {
     "text": "[[light-cone]]の一つで、[[path|虚無]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1058、[[attack]]635、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nazesubetehakienuka.name": {
+    "text": "なぜすべては消えぬか",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nazesubetehakienuka.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nazesubetehakienuka.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、敵のターンが回ってきた時、持続ダメージが追加で発生し、付与された持続ダメージ状態が本来のダメージの一部にあたるダメージを与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14617,6 +15805,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nitigetuwotomosuhoukou.name": {
+    "text": "日月を燭らす宝光",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nitigetuwotomosuhoukou.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nitigetuwotomosuhoukou.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、キャラが味方に治癒を行う時、自身と治癒対象の攻撃力が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sailing-towards-a-second-life.name": {
     "text": "二度目の生に向かって",
     "sourceHash": null,
@@ -14739,6 +15945,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.negaiboshi.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「挑戦」エリアに入ると制限時間が50%延び、追加で戦利品を1つ獲得するが、2回発動すると壊れるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.netutekisinokoyuuti.name": {
+    "text": "熱的死の固有値",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.netutekisinokoyuuti.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.netutekisinokoyuuti.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、キャラが攻撃を受けるかHPを消費した後、「戦意」効果を複数層獲得し、ターン終了時にその一部を失うとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14887,6 +16111,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.haikogekikyo.name": {
+    "text": "背狐撃虚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haikogekikyo.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haikogekikyo.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料では、キャラの会心ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.baijunmineraruoiru.name": {
     "text": "倍潤ミネラルオイル",
     "sourceHash": null,
@@ -14901,6 +16143,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.baijunmineraruoiru.body": {
     "text": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haiseigekisi.name": {
+    "text": "背生撃死",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haiseigekisi.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.haiseigekisi.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料では、キャラの会心率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14937,6 +16197,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.painappuru.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、累計5個のエリアに入った後に壊れ、その時すべての味方が残りHPの99%を失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakaitekihurea.name": {
+    "text": "破壊的フレア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakaitekihurea.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakaitekihurea.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラの残りHPが半分未満の時、与ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15081,6 +16359,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.bakumaki.body": {
     "text": "指定した味方単体のHPを最大HPの20%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakonihaittahito.name": {
+    "text": "箱に入った人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakonihaittahito.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hakonihaittahito.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、敵が持続ダメージ状態を付与されるたびに、「懐疑」効果を複数層付与されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15571,6 +16867,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukouonkyuusyuukouki.name": {
+    "text": "反響構音：吸収口器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkyuusyuukouki.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkyuusyuukouki.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukouonkyoushyouhannou.name": {
     "text": "反響構音：共晶反応",
     "sourceHash": null,
@@ -15625,6 +16939,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukouonkessyoudokusin.name": {
+    "text": "反響構音：結晶毒針",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkessyoudokusin.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonkessyoudokusin.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukouonjishyounochiheisen.name": {
     "text": "反響構音：事象の地平線",
     "sourceHash": null,
@@ -15639,6 +16971,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukouonjishyounochiheisen.body": {
     "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyakyuunisissi.name": {
+    "text": "反響構音：柘弓に疾矢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyakyuunisissi.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyakyuunisissi.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyahakawawosyutosezu.name": {
+    "text": "反響構音：射は皮を主とせず",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyahakawawosyutosezu.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyahakawawosyutosezu.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyuumatunokyouen.name": {
+    "text": "反響構音：終末の狂宴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyuumatunokyouen.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonsyuumatunokyouen.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15751,6 +17137,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukouonnaegigasodatuodori.name": {
+    "text": "反響構音：苗木が育つ踊り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonnaegigasodatuodori.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonnaegigasodatuodori.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukouonnidomenohatsukoi.name": {
     "text": "反響構音：二度目の初恋",
     "sourceHash": null,
@@ -15765,6 +17169,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukouonnidomenohatsukoi.body": {
     "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonfenoorurui.name": {
+    "text": "反響構音：フェノール類",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonfenoorurui.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonfenoorurui.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15823,6 +17245,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukouonmouippon.name": {
+    "text": "反響構音：もう1本",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonmouippon.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukouonmouippon.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukousakuashimotonotoppuu.name": {
     "text": "反響交錯：足元の突風",
     "sourceHash": null,
@@ -15837,6 +17277,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukousakuashimotonotoppuu.body": {
     "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「愉悦」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuankounoazi.name": {
+    "text": "反響交錯：アンコウの味",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuankounoazi.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuankounoazi.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、「愉悦」と「豊穣」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuotosianatohuriko.name": {
+    "text": "反響交錯：落とし穴と振り子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuotosianatohuriko.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuotosianatohuriko.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、「愉悦」と「巡狩」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15931,6 +17407,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukousakukoahoukai.name": {
+    "text": "反響交錯：コア崩壊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukoahoukai.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukoahoukai.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、「壊滅」と「巡狩」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukousakukouseisutoriimu.name": {
     "text": "反響交錯：恒星ストリーム",
     "sourceHash": null,
@@ -15945,6 +17439,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukousakukouseisutoriimu.body": {
     "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「豊穣」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukouseihaitai.name": {
+    "text": "反響交錯：恒星胚胎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukouseihaitai.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukouseihaitai.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、「壊滅」と「豊穣」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukoorinohitugitomorumotto.name": {
+    "text": "反響交錯：氷の棺とモルモット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukoorinohitugitomorumotto.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakukoorinohitugitomorumotto.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、「愉悦」と「記憶」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16039,6 +17569,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukousakusyousokumusyou.name": {
+    "text": "反響交錯：生即無生",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusyousokumusyou.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusyousokumusyou.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、「豊穣」と「壊滅」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusubetemayonaka.name": {
+    "text": "反響交錯：すべて真夜中",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusubetemayonaka.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakusubetemayonaka.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、「愉悦」と「虚無」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukousakusendannotakigitsukiru.name": {
     "text": "反響交錯：センダンの薪尽きる",
     "sourceHash": null,
@@ -16111,6 +17677,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyoukousakuhansyuusanmai.name": {
+    "text": "反響交錯：般舟三昧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuhansyuusanmai.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakuhansyuusanmai.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、「豊穣」と「知恵」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukousakubyakuya.name": {
     "text": "反響交錯：白夜",
     "sourceHash": null,
@@ -16161,6 +17745,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukousakuyumiharitokiwomatsu.body": {
     "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、「巡狩」と「存護」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakureisaisyukeiretu.name": {
+    "text": "反響交錯：零歳主系列",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakureisaisyukeiretu.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyoukousakureisaisyukeiretu.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、「壊滅」と「愉悦」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16381,6 +17983,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hanbussituhikagyakuhouteisiki.name": {
+    "text": "反物質非可逆方程式",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbussituhikagyakuhouteisiki.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hanbussituhikagyakuhouteisiki.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料では、キャラの残りHPが半分未満の時、追加で「戦意」効果を複数層持つものとして扱われるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hanbusshitsu-rikiba-hasseisouchi.name": {
     "text": "反物質力場発生装置",
     "sourceHash": null,
@@ -16543,6 +18163,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hikarikosuseisyounoteisya.name": {
+    "text": "光越す制勝の帝車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hikarikosuseisyounoteisya.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hikarikosuseisyounoteisya.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、キャラが敵を倒した後、自身の行動順が大幅に早まり、次のターンに「会心」効果を複数層獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.technique.name": {
     "text": "秘技",
     "sourceHash": null,
@@ -16557,6 +18195,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.technique.body": {
     "text": "フィールド上で戦闘前に使用できる能力。戦闘開始時に効果を発揮するものなどがあり、効果や条件はキャラクターごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hikyuusosi.name": {
+    "text": "緋弓素矢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hikyuusosi.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hikyuusosi.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料では、所持する「巡狩」の祝福1つにつき、キャラの速度が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.higekikouza.name": {
+    "text": "悲劇講座",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.higekikouza.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.higekikouza.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、敵の受ける持続ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16791,6 +18465,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.penacony-grand-theater.body": {
     "text": "[[penacony|ピノコニー]]の大劇場。ファミリーが建設した、調和セレモニーの会場。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hinodemae.name": {
+    "text": "日の出前",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hinodemae.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hinodemae.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料では、敵が持続ダメージを受けるたびに、ランダムな味方1名のEPが回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18397,6 +20089,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hottantoketumatu.name": {
+    "text": "発端と結末",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hottantoketumatu.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hottantoketumatu.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、「懐疑」効果を持つ敵が倒された時、他のランダムな敵も同じ層数の「懐疑」効果を付与されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.immersifier.name": {
     "text": "没入器",
     "sourceHash": null,
@@ -18483,6 +20193,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.flamespawn.body": {
     "text": "裂界造物の一種で、通常エネミー。弱点は物理・氷。炎属性への耐性と燃焼への抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.horiokutikusesiunteki.name": {
+    "text": "歩離を駆逐せし雲鏑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.horiokutikusesiunteki.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.horiokutikusesiunteki.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、味方全体で一定ターンが経過するたびに、そのターンに行動したキャラの行動順が行動終了後に大幅に早まるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19333,6 +21061,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.metuzaisyouzen.name": {
+    "text": "滅罪生善",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metuzaisyouzen.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metuzaisyouzen.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料では、「珠露」が破裂した時、キャラのHPがそのチャージ値の一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.meteor-eagle.name": {
     "text": "メテオイーグル",
     "sourceHash": null,
@@ -19707,6 +21453,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dynamic-outlining.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「ピノコニー大劇場」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakubarai.name": {
+    "text": "厄払い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakubarai.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yakubarai.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料では、キャラが治癒を受けた後、防御力が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20449,6 +22213,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.yotyoutekihisyakaisindo.name": {
+    "text": "予兆的被写界深度",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yotyoutekihisyakaisindo.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yotyoutekihisyakaisindo.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、「戦意」効果1層につき、キャラの被ダメージが下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.reserved-trailblaze-power.name": {
     "text": "予備開拓力",
     "sourceHash": null,
@@ -20553,6 +22335,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yorokobinokaori.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに宇宙の欠片を50個消費してコンポーネントをランダムで1個獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raisyadouti.name": {
+    "text": "雷車動地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raisyadouti.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.raisyadouti.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料では、キャラが敵を弱点撃破した後、その敵の行動順が遅延されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
