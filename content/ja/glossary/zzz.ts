@@ -647,6 +647,35 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.eye-of-the-storm.name",
+    "ja": "嵐の目",
+    "context": "glossary zzz term eye-of-the-storm: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eye-of-the-storm.summary",
+    "ja": "ロクシーが強化特殊スキルで召喚する竜巻の核。",
+    "context": "glossary zzz term eye-of-the-storm: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eye-of-the-storm.body",
+    "ja": "撃破特性のロクシーが[[ex-special-attack|強化特殊スキル]]を長押しで発動し、フィールドに竜巻を起こして召喚する風の渦。嵐の目を集めることで、巨大な風の渦を生成できる。",
+    "context": "glossary zzz term eye-of-the-storm: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ex-special-attack|"
+    ]
+  },
+  {
     "id": "term.zzz.hailstorm-shrine.name",
     "ja": "あられ落つ星殿",
     "context": "glossary zzz term hailstorm-shrine: Japanese official term name",
@@ -912,6 +941,36 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.eous.name",
+    "ja": "イアス",
+    "context": "glossary zzz term eous: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eous.summary",
+    "ja": "プロキシと行動を共にする、特別なボンプ。",
+    "context": "glossary zzz term eous: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eous.body",
+    "ja": "パエトーンの兄妹と行動を共にする[[bangboo|ボンプ]]。[[hollow|ホロウ]]探索ではプロキシがイアスと感覚を同期させて遠隔で操作し、現場の案内役を務める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eous: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[hollow|"
+    ]
+  },
+  {
     "id": "term.zzz.iiemupiigureneedo.name",
     "ja": "EMPグレネード",
     "context": "glossary zzz term iiemupiigureneedo: Japanese official term name",
@@ -919,7 +978,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.zzz.iiemupiigureneedo.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -979,10 +1041,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.zzz.ikidomari.summary",
     "ja": "TVアレイモードでホロウ最強の敵との戦闘が発生する脅威。",
@@ -1264,6 +1323,35 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.inter-knot.name",
+    "ja": "インターノット",
+    "context": "glossary zzz term inter-knot: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.inter-knot.summary",
+    "ja": "新エリー都で使われるネットワークで、プロキシの情報掲示板や名声の仕組みを持つ。",
+    "context": "glossary zzz term inter-knot: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.inter-knot.body",
+    "ja": "新エリー都のネットワークサービス。[[proxy|プロキシ]]同士の情報掲示板として使われるほか、インターノットレベルやインターノット名声といった、プロキシとしての実績を示す仕組みがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term inter-knot: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
   },
   {
     "id": "term.zzz.proxy-level.name",
@@ -1858,7 +1946,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.zzz.easupeesusenchineru.body",
     "ja": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は氷・風。耐性はエーテル。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1946,10 +2037,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.zzz.eigyokitto.body",
     "ja": "鋭御タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2138,6 +2226,35 @@ const block2: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.agent-armament.name",
+    "ja": "エージェント武装",
+    "context": "glossary zzz term agent-armament: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.agent-armament.summary",
+    "ja": "「迷い路の謎」でエージェントに紐づく武装。シーズン更新で追加される。",
+    "context": "glossary zzz term agent-armament: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.agent-armament.body",
+    "ja": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」の要素で、エージェントごとの武装を指す。シーズン更新では一部Z級貴重品やエージェント武装の追加が行われることがある。",
+    "context": "glossary zzz term agent-armament: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enigma-of-the-labyrinth|"
+    ]
+  },
+  {
     "id": "term.zzz.ace-no-otomo.name",
     "ja": "エースのオトモ",
     "context": "glossary zzz term ace-no-otomo: Japanese official term name",
@@ -2195,6 +2312,36 @@ const block2: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[hollow]]"
+    ]
+  },
+  {
+    "id": "term.zzz.ether.name",
+    "ja": "エーテル",
+    "context": "glossary zzz term ether: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ether.summary",
+    "ja": "ホロウ内に満ちるエネルギーで、侵蝕やエーテリアスの源となる物質。",
+    "context": "glossary zzz term ether: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ether.body",
+    "ja": "[[hollow|ホロウ]]の内部に満ちるエネルギーであり、現代文明の資源でもある一方、生物や無機物を侵蝕し、[[ethereal|エーテリアス]]を生み出す源でもある。新エリー都はエーテルを活用する技術によって存続している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ether: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ethereal|",
+      "[[hollow|"
     ]
   },
   {
@@ -2749,7 +2896,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.zzz.new-eridu-city-fund.name",
     "ja": "エリーファンド",
@@ -2894,10 +3044,7 @@ const block2: SourceText[] = [
       "[[stun-specialty]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.zzz.inferno-metal.name",
     "ja": "炎獄のヘヴィメタル",
@@ -2954,6 +3101,35 @@ const block3: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.enshoku.name",
+    "ja": "炎蝕",
+    "context": "glossary zzz term enshoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enshoku.summary",
+    "ja": "フィオニーのコアスキル「リンネ」で状態異常の敵に付与される効果。",
+    "context": "glossary zzz term enshoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enshoku.body",
+    "ja": "異常特性のフィオニーがコアスキル「リンネ」によって、[[attribute-anomaly|状態異常]]に陥った敵へ付与する効果。その後の状態異常ダメージで会心を発生させる、フィオニーの火力の軸となる機構。",
+    "context": "glossary zzz term enshoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attribute-anomaly|"
     ]
   },
   {
@@ -3678,7 +3854,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.zzz.w-engine-master-chip.summary",
     "ja": "一部のS級音動機の交換に使うアイテム。",
@@ -3851,10 +4030,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.zzz.gaadian-mark-ii-kata.summary",
     "ja": "電気が弱点の精鋭エネミー。",
@@ -4167,6 +4343,36 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.counter-assist.name",
+    "ja": "カウンター支援",
+    "context": "glossary zzz term counter-assist: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.counter-assist.summary",
+    "ja": "鋭御特性が発動できる、一部の敵の封殺スキルを押し返す支援行動。",
+    "context": "glossary zzz term counter-assist: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.counter-assist.body",
+    "ja": "[[eigyo|鋭御]]特性のエージェントが発動できる支援行動。一部の敵の[[fuusatsu-skill|封殺スキル]]を押し返し、無効化することができる。",
+    "context": "glossary zzz term counter-assist: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eigyo|",
+      "[[fuusatsu-skill|"
+    ]
+  },
+  {
     "id": "term.zzz.kaenbin.name",
     "ja": "火炎瓶",
     "context": "glossary zzz term kaenbin: Japanese official term name",
@@ -4402,6 +4608,36 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.custom-signal-search.name",
+    "ja": "カスタム変調",
+    "context": "glossary zzz term custom-signal-search: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.custom-signal-search.summary",
+    "ja": "ピックアップ以外のS級シグナルの排出先を事前に指定できる変調の仕組み。",
+    "context": "glossary zzz term custom-signal-search: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.custom-signal-search.body",
+    "ja": "Ver.3.1で導入された[[signal-search|変調]]の機能。限定・常設S級エージェントから計6名を事前に指定でき、変調でピックアップ以外のS級シグナルを獲得した際に、指定した名簿から均等な確率で排出される。対応する[[w-engine|音動機]]およびA級シグナルも同様にカスタムできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term custom-signal-search: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[signal-search|",
+      "[[w-engine|"
+    ]
+  },
+  {
     "id": "term.zzz.kasettokonro.name",
     "ja": "カセットコンロ",
     "context": "glossary zzz term kasettokonro: Japanese official term name",
@@ -4591,7 +4827,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.zzz.gachaeria.body",
     "ja": "ホロウのTVアレイモードに登場する要素。ランダムなエリアにつながる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4812,10 +5051,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.zzz.kassei-doraibu.body",
     "ja": "[[agent]]の高等コアスキルを強化するための素材。未確認複合侵蝕体から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4826,6 +5062,33 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
+  },
+  {
+    "id": "term.zzz.ensemble-shield.name",
+    "ja": "合奏の盾",
+    "context": "glossary zzz term ensemble-shield: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ensemble-shield.summary",
+    "ja": "ロビンのコアパッシブでメンバー全員に付与されるシールド。",
+    "context": "glossary zzz term ensemble-shield: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ensemble-shield.body",
+    "ja": "コラボエージェントのロビンが一部のスキルを出すと、メンバー全員に開幕時の最大HPに応じた量が付与されるシールド。同じエージェントが重ねて得ると耐久値が累積し、継続時間も延びるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ensemble-shield: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.kattaanaifu.name",
@@ -5063,6 +5326,35 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hunters-overture.name",
+    "ja": "狩りの序曲",
+    "context": "glossary zzz term hunters-overture: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hunters-overture.summary",
+    "ja": "カフカが戦闘中に移行する、斬撃と射撃を選べる状態。",
+    "context": "glossary zzz term hunters-overture: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hunters-overture.body",
+    "ja": "コラボエージェントのカフカが移行する状態。この状態では斬撃か射撃を選択でき、斬撃は直接ダメージの強化、射撃は[[attribute-anomaly|状態異常]]の蓄積加速につながる。",
+    "context": "glossary zzz term hunters-overture: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attribute-anomaly|"
+    ]
+  },
+  {
     "id": "term.zzz.agent-gulliver.name",
     "ja": "ガリバー隊員",
     "context": "glossary zzz term agent-gulliver: Japanese official term name",
@@ -5236,6 +5528,35 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.wishfire.name",
+    "ja": "願火",
+    "context": "glossary zzz term wishfire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.wishfire.summary",
+    "ja": "サンブリンガーが重傷の発動で溜める、協力攻撃の資源。",
+    "context": "glossary zzz term wishfire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.wishfire.body",
+    "ja": "サンブリンガーが[[maim|重傷]]を発動することで溜まる資源。十分に溜まると通常攻撃の長押しでエルダが槍を投げて出場し、協力攻撃へつなげることができる。",
+    "context": "glossary zzz term wishfire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[maim|"
+    ]
   },
   {
     "id": "term.zzz.kankyakusekinobenchi.name",
@@ -5461,7 +5782,10 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[bangboo]]"
     ]
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.zzz.kikai-naru-dokujin.name",
     "ja": "奇怪なる毒刃",
@@ -5774,10 +6098,7 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.zzz.main-stat.name",
     "ja": "基礎ステータス",
@@ -6039,6 +6360,35 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.memorial-ticket.name",
+    "ja": "記念チケット",
+    "context": "glossary zzz term memorial-ticket: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.memorial-ticket.summary",
+    "ja": "累計チャージイベント「上映御礼」で集める交換用チケット。",
+    "context": "glossary zzz term memorial-ticket: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.memorial-ticket.body",
+    "ja": "Ver.3.4の累計チャージイベント「上映御礼」で、モノクロームのチャージや対象商品の購入によって獲得できるチケット。一定数集めると、S級エージェントや[[w-engine|音動機]]などを選んで獲得できる。",
+    "context": "glossary zzz term memorial-ticket: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine|"
+    ]
+  },
+  {
     "id": "term.zzz.kinennosuraisukeeki.name",
     "ja": "記念のスライスケーキ",
     "context": "glossary zzz term kinennosuraisukeeki: Japanese official term name",
@@ -6201,6 +6551,36 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.peculiar-trials.name",
+    "ja": "奇妙な試練",
+    "context": "glossary zzz term peculiar-trials: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.peculiar-trials.summary",
+    "ja": "Ver.3.3で始まった「迷い路の謎」のシーズン。教官アクマデボンプの3段階の挑戦。",
+    "context": "glossary zzz term peculiar-trials: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.peculiar-trials.body",
+    "ja": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のVer.3.3シーズン。自称「アックン先生」こと教官のアクマデボンプが、徐々に難易度の上がる3段階の挑戦を用意する。試練では[[candle-core|キャンドルコア]]を獲得できる。",
+    "context": "glossary zzz term peculiar-trials: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[candle-core|",
+      "[[enigma-of-the-labyrinth|"
+    ]
+  },
+  {
     "id": "term.zzz.cannon-rotor.name",
     "ja": "キャノンローラー",
     "context": "glossary zzz term cannon-rotor: Japanese official term name",
@@ -6289,6 +6669,35 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.candle-core.name",
+    "ja": "キャンドルコア",
+    "context": "glossary zzz term candle-core: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.candle-core.summary",
+    "ja": "「迷い路の謎」の試練で獲得し、店舗間で価格を比較して売却できるアイテム。",
+    "context": "glossary zzz term candle-core: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.candle-core.body",
+    "ja": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のシーズン「奇妙な試練」で獲得できるアイテム。フレンドやチャンネルメンバーの店舗間で価格を比較し、よりお得に売却することができる。",
+    "context": "glossary zzz term candle-core: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enigma-of-the-labyrinth|"
+    ]
+  },
+  {
     "id": "term.zzz.candle-trick.name",
     "ja": "キャンドル・トリック",
     "context": "glossary zzz term candle-trick: Japanese official term name",
@@ -6326,7 +6735,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.zzz.kyuukeieria.summary",
     "ja": "TVアレイモードでHPを回復できるエリア。",
@@ -6425,6 +6837,35 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.old-civilization.name",
+    "ja": "旧文明",
+    "context": "glossary zzz term old-civilization: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.old-civilization.summary",
+    "ja": "ホロウ災害によって壊滅した、現在の新エリー都以前の文明。",
+    "context": "glossary zzz term old-civilization: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.old-civilization.body",
+    "ja": "[[hollow|ホロウ]]という超自然災害により壊滅した現代文明を指す。新エリー都はその滅亡をもたらしかねない災いを乗り越えて発展し、現代文明の最後の光と呼ばれるようになった。",
+    "context": "glossary zzz term old-civilization: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|"
+    ]
   },
   {
     "id": "term.zzz.kyouakukyoujin.name",
@@ -6719,10 +7160,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.zzz.kyoukagatashienkitto.summary",
     "ja": "エージェントや装備の育成に使う素材。",
@@ -7063,6 +7501,33 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.concert.name",
+    "ja": "協奏",
+    "context": "glossary zzz term concert: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.concert.summary",
+    "ja": "ロビンが控えにいる間も継続して行う支援行動。",
+    "context": "glossary zzz term concert: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.concert.body",
+    "ja": "コラボエージェントのロビンが控えにいる間も持続的に行う支援。協奏によって他のメンバーへシールドの付与や、防御力・与ダメージのアップといった支援効果をもたらす。",
+    "context": "glossary zzz term concert: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kyouranbouto.name",
     "ja": "狂乱暴徒",
     "context": "glossary zzz term kyouranbouto: Japanese official term name",
@@ -7118,6 +7583,35 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.perfect-assist.name",
+    "ja": "極限支援",
+    "context": "glossary zzz term perfect-assist: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.perfect-assist.summary",
+    "ja": "敵の攻撃に合わせた支援行動の総称で、閃光の色で種類が示される。",
+    "context": "glossary zzz term perfect-assist: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.perfect-assist.body",
+    "ja": "敵の攻撃に反応して発動する支援行動の総称。Ver.3.2の改善では判定の仕組みが見直され、金色の閃光では[[quick-assist|パリィ支援]]、赤色の閃光では回避支援が確定で発動するようになった。",
+    "context": "glossary zzz term perfect-assist: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[quick-assist|"
+    ]
   },
   {
     "id": "term.zzz.polar-metal.name",
@@ -7192,7 +7686,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.zzz.ice-jade-teapot.body",
     "ja": "「[[stun-specialty]]」向けの[[w-engine]]。通常攻撃の命中で蓄積を得て[[impact]]を強化し、一定の蓄積から味方の与ダメージも伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7682,10 +8179,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.zzz.airspace-patrol-spearguard.body",
     "ja": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・風。資料上の陣営は「特殊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7844,6 +8338,35 @@ const block8: SourceText[] = [
       "[[attack]]",
       "[[crit-rate]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.requiem-araneae.name",
+    "ja": "蜘蛛の遺せる楽章",
+    "context": "glossary zzz term requiem-araneae: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.requiem-araneae.summary",
+    "ja": "カフカのモチーフとなるS級音動機。",
+    "context": "glossary zzz term requiem-araneae: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.requiem-araneae.body",
+    "ja": "Ver.3.4のコラボエージェント、カフカのS級[[w-engine|音動機]]。累計チャージイベント「上映御礼」の指名可能な音動機に新たに加えられた。",
+    "context": "glossary zzz term requiem-araneae: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine|"
     ]
   },
   {
@@ -8054,6 +8577,35 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.quiet-isle.name",
+    "ja": "クワイエット・アイル",
+    "context": "glossary zzz term quiet-isle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.quiet-isle.summary",
+    "ja": "ロスカリファへ戻る唯一の突破口となる空港の島。Ver.3.3時点で敵の手中に落ちた。",
+    "context": "glossary zzz term quiet-isle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.quiet-isle.body",
+    "ja": "空港のある島で、ブーアストラム全島の航路が完全封鎖された際、[[roscaelifer|ロスカリファ]]へ舞い戻るための唯一の突破口とされた。Ver.3.3の物語開始時点ですでに敵の手中に落ちている。",
+    "context": "glossary zzz term quiet-isle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[roscaelifer|"
+    ]
+  },
+  {
     "id": "term.zzz.gunyou-googuru.name",
     "ja": "軍用ゴーグル",
     "context": "glossary zzz term gunyou-googuru: Japanese official term name",
@@ -8112,7 +8664,10 @@ const block8: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.zzz.gunyoumasuku.name",
     "ja": "軍用マスク",
@@ -8555,6 +9110,33 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.enchainer.name",
+    "ja": "結使",
+    "context": "glossary zzz term enchainer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enchainer.summary",
+    "ja": "創造主の僕とされる存在で、サンブリンガーが初のエージェントとして登場した区分。",
+    "context": "glossary zzz term enchainer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enchainer.body",
+    "ja": "ロスカリファの物語で輪郭が明かされてきた存在の区分。Ver.3.4では、ロスカリファの指導者サンブリンガーが初の結使エージェントとして実装された。サンブリンガーたちは自身が結使であることから目を背けず、強敵に立ち向かうとされる。",
+    "context": "glossary zzz term enchainer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kesshoukajozai.name",
     "ja": "結晶化助剤",
     "context": "glossary zzz term kesshoukajozai: Japanese official term name",
@@ -8670,10 +9252,7 @@ const block8: SourceText[] = [
       "[[crit-rate]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.zzz.lunar-pleniluna.name",
     "ja": "「月相」-望",
@@ -8971,6 +9550,35 @@ const block9: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.karma-core.name",
+    "ja": "業核",
+    "context": "glossary zzz term karma-core: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karma-core.summary",
+    "ja": "サンブリンガーたちの体内に潜む核で、権能の源とされるもの。",
+    "context": "glossary zzz term karma-core: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karma-core.body",
+    "ja": "ドラキナ、リンドヴェルヌ、エルダの3人のサンブリンガーの体内に潜む核。リンドヴェルヌは業核の権能「原質再構」を用いて戦闘用メカを作り出すことができる。敵対者トリヴィアは、サンブリンガーたちの業核を集めることで[[enchainer|結使]]の頂点になろうと企てていた。",
+    "context": "glossary zzz term karma-core: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enchainer|"
+    ]
+  },
+  {
     "id": "term.zzz.koukyuuaisupeeru.name",
     "ja": "高級アイスペール",
     "context": "glossary zzz term koukyuuaisupeeru: Japanese official term name",
@@ -9037,7 +9645,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.zzz.koukyuueigyoninshoubajji.summary",
     "ja": "鋭御のエージェント用昇格素材。",
@@ -9256,6 +9867,64 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.high-ambitions-corp.name",
+    "ja": "高志グループ",
+    "context": "glossary zzz term high-ambitions-corp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.high-ambitions-corp.summary",
+    "ja": "ロスカリファへ侵入した企業勢力で、総帥の令嬢はトリヴィア。",
+    "context": "glossary zzz term high-ambitions-corp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.high-ambitions-corp.body",
+    "ja": "ロスカリファ編で暗躍する企業勢力。ボンプの侵蝕事故に続いてロスカリファへ侵入し、プロキシたちと対立する。総帥の令嬢は、プロキシの昔なじみである[[trivia|トリヴィア]]。",
+    "context": "glossary zzz term high-ambitions-corp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[trivia|"
+    ]
+  },
+  {
+    "id": "term.zzz.kuchita-yume-no-veil.name",
+    "ja": "高次元データ：朽ちた夢のベール",
+    "context": "glossary zzz term kuchita-yume-no-veil: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kuchita-yume-no-veil.summary",
+    "ja": "ロビンのコアスキル強化に必要な高次元データ素材。",
+    "context": "glossary zzz term kuchita-yume-no-veil: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kuchita-yume-no-veil.body",
+    "ja": "Ver.3.4のコラボエージェント、ロビンのコアスキル強化に必要な素材。もう一方の素材「[[sun-stealing-blade|太陽を奪う凶刃]]」と併せて使われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kuchita-yume-no-veil: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sun-stealing-blade|"
+    ]
   },
   {
     "id": "term.zzz.gousha-raitaa.name",
@@ -9645,10 +10314,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.zzz.goorudenpurokishishoutorofii.summary",
     "ja": "イベント限定報酬の金色に輝くトロフィー。",
@@ -9935,7 +10601,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.zzz.timeweaver.body",
     "ja": "「[[anomaly]]」向けの[[w-engine]]。Ver.1.3の[[w-engine-channel]]で期間限定で登場した。",
@@ -10606,10 +11275,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.zzz.saisou-no-ikaku.body",
     "ja": "[[agent]]の高等コアスキルを強化するための素材。ミアズマの司祭から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10907,7 +11573,10 @@ const block11: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.zzz.sateyurosuchikuenekata.name",
     "ja": "サテュロス・蓄エネ型",
@@ -11265,6 +11934,36 @@ const block11: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gash.name",
+    "ja": "残痕",
+    "context": "glossary zzz term gash: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gash.summary",
+    "ja": "鋭御の攻撃で敵に蓄積・付与される、重傷の起点となる状態。",
+    "context": "glossary zzz term gash: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gash.body",
+    "ja": "[[eigyo|鋭御]]特性の攻撃で敵に蓄積される値で、上限に達すると対象に残痕が付与される。残痕のある敵に特定のスキルを命中させると[[maim|重傷]]を発動できる。",
+    "context": "glossary zzz term gash: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eigyo|",
+      "[[maim|"
+    ]
+  },
+  {
     "id": "term.zzz.exaltists.name",
     "ja": "讃頌会",
     "context": "glossary zzz term exaltists: Japanese official term name",
@@ -11579,10 +12278,7 @@ const block11: SourceText[] = [
       "[[defensive-assist]]",
       "[[evasive-assist]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.zzz.magnetic-storm-alpha.name",
     "ja": "「磁気嵐」-壱式",
@@ -11848,7 +12544,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.zzz.shissoushitakaihatsushanomissho.summary",
     "ja": "カイリーからもらった奇妙な手紙。",
@@ -11897,6 +12596,36 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.lightning-surge.name",
+    "ja": "紫電",
+    "context": "glossary zzz term lightning-surge: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.lightning-surge.summary",
+    "ja": "カフカが状態異常の敵へ斬撃を命中させると発動する追加ダメージ。",
+    "context": "glossary zzz term lightning-surge: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.lightning-surge.body",
+    "ja": "コラボエージェントのカフカの機構で、[[attribute-anomaly|状態異常]]にかかった敵に斬撃を命中させると発動し、ダメージを与える。カフカの戦闘は状態異常と[[disorder|混沌]]ダメージを軸に組み立てられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term lightning-surge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attribute-anomaly|",
+      "[[disorder|"
+    ]
+  },
+  {
     "id": "term.zzz.shaapusumairu.name",
     "ja": "シャープスマイル",
     "context": "glossary zzz term shaapusumairu: Japanese official term name",
@@ -11924,6 +12653,36 @@ const block12: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.sharpness.name",
+    "ja": "シャープネス",
+    "context": "glossary zzz term sharpness: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sharpness.summary",
+    "ja": "鋭御エージェントが戦闘で扱う、ロビンの終結スキルで回復できる資源。",
+    "context": "glossary zzz term sharpness: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sharpness.body",
+    "ja": "[[eigyo|鋭御]]特性のエージェントに関わる資源。コラボエージェントのロビンは[[ultimate|終結スキル]]で鋭御エージェントのシャープネスを回復でき、鋭御編成の支援役として設計されている。",
+    "context": "glossary zzz term sharpness: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eigyo|",
+      "[[ultimate|"
     ]
   },
   {
@@ -12129,6 +12888,36 @@ const block12: SourceText[] = [
     "protectedTokens": [
       "[[agent]]",
       "[[decibels|"
+    ]
+  },
+  {
+    "id": "term.zzz.maim.name",
+    "ja": "重傷",
+    "context": "glossary zzz term maim: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.maim.summary",
+    "ja": "残痕を消費して発動する、鋭御特性の追加ダメージ機構。",
+    "context": "glossary zzz term maim: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.maim.body",
+    "ja": "[[gash|残痕]]を付与した敵に特定のスキルを命中させると発動し、追加ダメージを与える。サンブリンガーの場合は重傷の発動で[[wishfire|願火]]が溜まっていく。",
+    "context": "glossary zzz term maim: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[gash|",
+      "[[wishfire|"
     ]
   },
   {
@@ -12542,10 +13331,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.zzz.severed-innocence.summary",
     "ja": "強攻向けのS級音動機。",
@@ -12656,6 +13442,37 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.joias.name",
+    "ja": "ジョイアス",
+    "context": "glossary zzz term joias: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joias.summary",
+    "ja": "プロキシの始祖とされる人物で、特殊装備「迷宮のキャロット」の持ち主。",
+    "context": "glossary zzz term joias: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joias.body",
+    "ja": "プロキシの始祖とされる人物。その特殊装備「[[labyrinth-carrot|迷宮のキャロット]]」が大型[[ethereal|エーテリアス]]を引き寄せたことが、「[[enigma-of-the-labyrinth|迷い路の謎]]」の事件の発端となった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joias: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enigma-of-the-labyrinth|",
+      "[[ethereal|",
+      "[[labyrinth-carrot|"
+    ]
+  },
+  {
     "id": "term.zzz.shouka.name",
     "ja": "昇華",
     "context": "glossary zzz term shouka: Japanese official term name",
@@ -12701,7 +13518,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.zzz.shougaibutsu.body",
     "ja": "動かせる障害物を指し、ホロウ内で行く手を阻む障害の中では最も融通が利くタイプとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13509,10 +14329,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.zzz.shoseinodeyurahan.body",
     "ja": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13664,7 +14481,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.zzz.jiritsuroboketsuekisanpuru.name",
     "ja": "自律ロボ-血液サンプル",
@@ -14012,6 +14832,36 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.embermark.name",
+    "ja": "燼痕",
+    "context": "glossary zzz term embermark: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.embermark.summary",
+    "ja": "サンブリンガーの攻撃で敵の体内に蓄積される痕跡。",
+    "context": "glossary zzz term embermark: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.embermark.body",
+    "ja": "サンブリンガーの攻撃によって敵の体内に蓄積される痕跡。[[decibels|デシベル値]]が十分な時に放つ2段階の[[ultimate|終結スキル]]で、蓄積したすべての燼痕を起爆できる。",
+    "context": "glossary zzz term embermark: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[decibels|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.zzz.mindscape-cinema.name",
     "ja": "心象映画",
     "context": "glossary zzz term mindscape-cinema: Japanese official term name",
@@ -14151,6 +15001,36 @@ const block14: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.new-proxy-guide.name",
+    "ja": "新米プロキシガイド",
+    "context": "glossary zzz term new-proxy-guide: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.new-proxy-guide.summary",
+    "ja": "育成マニュアルとハンドブック任務からなる、新規プロキシ向けの案内システム。",
+    "context": "glossary zzz term new-proxy-guide: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.new-proxy-guide.body",
+    "ja": "Ver.3.1で追加されたシステムで、「育成マニュアル」と「ハンドブック任務」の2つの画面に分かれる。段階任務を完了すると、[[polychrome|ポリクローム]]や[[encrypted-master-tape|暗号化マスターテープ]]、ドライバディスクセットおよび各種育成素材を獲得できる。",
+    "context": "glossary zzz term new-proxy-guide: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[encrypted-master-tape|",
+      "[[polychrome|"
+    ]
+  },
+  {
     "id": "term.zzz.shinmairyouhei.name",
     "ja": "新米猟兵",
     "context": "glossary zzz term shinmairyouhei: Japanese official term name",
@@ -14177,6 +15057,36 @@ const block14: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.emberburst.name",
+    "ja": "燼滅",
+    "context": "glossary zzz term emberburst: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.emberburst.summary",
+    "ja": "燼痕を一気に起爆させて大量のダメージを与える現象。",
+    "context": "glossary zzz term emberburst: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.emberburst.body",
+    "ja": "サンブリンガーの2段階の[[ultimate|終結スキル]]により、敵の体内に蓄積されたすべての[[embermark|燼痕]]を起爆させて発動する。大量のダメージを与える、サンブリンガーの切り札にあたる機構。",
+    "context": "glossary zzz term emberburst: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[embermark|",
+      "[[ultimate|"
     ]
   },
   {
@@ -14465,10 +15375,7 @@ const block14: SourceText[] = [
       "[[support]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.zzz.stars-of-lyra.name",
     "ja": "スターズ・オブ・リラ",
@@ -14531,7 +15438,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.zzz.starlight-engine.summary",
     "ja": "攻撃力が上がる強攻向けのA級音動機。",
@@ -15027,6 +15937,33 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.seishingeppo.name",
+    "ja": "星進月歩",
+    "context": "glossary zzz term seishingeppo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seishingeppo.summary",
+    "ja": "サンブリンガーのコスチューム「星月夜の散策」に合わせた限定ギフトボックス。",
+    "context": "glossary zzz term seishingeppo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seishingeppo.body",
+    "ja": "Ver.3.4で登場した限定ギフトボックス。3人のサンブリンガーと一緒にお出かけできる同行体験や、専用の日常モーションが含まれており、新エリー都の街中で彼女たちと過ごす日常を楽しめる。",
+    "context": "glossary zzz term seishingeppo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.seimu-tourikyoku.name",
     "ja": "政務統理局",
     "context": "glossary zzz term seimu-tourikyoku: Japanese official term name",
@@ -15333,6 +16270,36 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.tactical-prism.name",
+    "ja": "戦術プリズム",
+    "context": "glossary zzz term tactical-prism: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tactical-prism.summary",
+    "ja": "「迷い路の謎」で使われる戦術アイテムの総称。",
+    "context": "glossary zzz term tactical-prism: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tactical-prism.body",
+    "ja": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」に関わる戦術アイテム。Ver.3.2ではクラレッタとロクシーの登場に伴い、新たな戦術プリズムと[[eigyo|鋭御]]特性の汎用武装が追加された。",
+    "context": "glossary zzz term tactical-prism: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eigyo|",
+      "[[enigma-of-the-labyrinth|"
+    ]
+  },
+  {
     "id": "term.zzz.senjutsuyoutogewana.name",
     "ja": "戦術用トゲ罠",
     "context": "glossary zzz term senjutsuyoutogewana: Japanese official term name",
@@ -15426,10 +16393,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.zzz.myriad-eclipse.summary",
     "ja": "会心率が上がる強攻向けのS級音動機。",
@@ -15438,7 +16402,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.zzz.myriad-eclipse.body",
     "ja": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加で[[crit-rate]]を24%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -15480,6 +16447,35 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[attribute-anomaly|",
       "[[crit-dmg]]"
+    ]
+  },
+  {
+    "id": "term.zzz.opening-act-enter-the-knight.name",
+    "ja": "創作上演会：ナイトの初陣",
+    "context": "glossary zzz term opening-act-enter-the-knight: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.opening-act-enter-the-knight.summary",
+    "ja": "Ver.3.4で登場する新たな戦闘コンテンツ。",
+    "context": "glossary zzz term opening-act-enter-the-knight: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.opening-act-enter-the-knight.body",
+    "ja": "Ver.3.4で登場した新たな戦闘コンテンツ。参加すると[[polychrome|ポリクローム]]やアイコン、新たなアクセサリーなどの報酬を獲得できる。",
+    "context": "glossary zzz term opening-act-enter-the-knight: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[polychrome|"
     ]
   },
   {
@@ -15683,6 +16679,35 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[agent]]",
       "[[attribute-anomaly]]"
+    ]
+  },
+  {
+    "id": "term.zzz.attribute-flux.name",
+    "ja": "属性流変",
+    "context": "glossary zzz term attribute-flux: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.attribute-flux.summary",
+    "ja": "レミエールのダメージ属性が次のエージェントの属性に同期して変化する機構。",
+    "context": "glossary zzz term attribute-flux: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.attribute-flux.body",
+    "ja": "[[lumen|流明]]属性のレミエールが持つ独自の機構。ダメージ属性がチーム内の次のエージェントの属性に同期して変化するため、敵の弱点に応じてメンバーを入れ替えることでダメージ属性を切り替えられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term attribute-flux: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lumen|"
     ]
   },
   {
@@ -16036,6 +17061,64 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.sun-stealing-blade.name",
+    "ja": "太陽を奪う凶刃",
+    "context": "glossary zzz term sun-stealing-blade: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sun-stealing-blade.summary",
+    "ja": "ロビンのコアスキル強化に必要な素材。",
+    "context": "glossary zzz term sun-stealing-blade: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sun-stealing-blade.body",
+    "ja": "Ver.3.4のコラボエージェント、ロビンのコアスキル強化に必要な素材。もう一方の素材「[[kuchita-yume-no-veil|高次元データ：朽ちた夢のベール]]」と併せて使われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sun-stealing-blade: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kuchita-yume-no-veil|"
+    ]
+  },
+  {
+    "id": "term.zzz.twilight-remnant.name",
+    "ja": "黄昏の残像",
+    "context": "glossary zzz term twilight-remnant: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.twilight-remnant.summary",
+    "ja": "Ver.3.4で改良素材が無料配布される音動機。",
+    "context": "glossary zzz term twilight-remnant: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.twilight-remnant.body",
+    "ja": "[[w-engine|音動機]]の一種。Ver.3.4の期間中、ゲーム内コンテンツへの参加で「ピュロイス」の心象映画と共に、この音動機の改良素材が無料で配布される。",
+    "context": "glossary zzz term twilight-remnant: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine|"
+    ]
+  },
+  {
     "id": "term.zzz.spectral-gaze.name",
     "ja": "奪魂の瞑目",
     "context": "glossary zzz term spectral-gaze: Japanese official term name",
@@ -16298,7 +17381,10 @@ const block16: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.zzz.exploreboo.name",
     "ja": "タンケンボンプ",
@@ -16402,10 +17488,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.zzz.chiankanshoutai.body",
     "ja": "完全武装で慌しく先を急いでいる治安官チームで、迷惑をかけてこない治安官はいい治安官だとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17236,7 +18319,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.zzz.tsuyunotsuitamesseejikaado.summary",
     "ja": "ビデオ屋前のレコードラックに置かれていた小さなカード。",
@@ -17342,10 +18428,7 @@ const block17: SourceText[] = [
       "[[agent]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.zzz.tyrfing.name",
     "ja": "ティルヴィング",
@@ -18050,6 +19133,35 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.celestial-nexus.name",
+    "ja": "天の算枢",
+    "context": "glossary zzz term celestial-nexus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.celestial-nexus.summary",
+    "ja": "ロスカリファに関わる存在で、その運命がVer.3.4の物語の焦点となる。",
+    "context": "glossary zzz term celestial-nexus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.celestial-nexus.body",
+    "ja": "[[roscaelifer|ロスカリファ]]に関わる存在。Ver.3.4の物語では、黒幕の出現によってロスカリファが存亡を賭けた決戦を迎える中、この嵐が天の算枢の運命をどう変えていくのかが焦点の一つとなる。",
+    "context": "glossary zzz term celestial-nexus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[roscaelifer|"
+    ]
+  },
+  {
     "id": "term.zzz.tenmetsushiteiruraito.name",
     "ja": "点滅しているライト",
     "context": "glossary zzz term tenmetsushiteiruraito: Japanese official term name",
@@ -18183,7 +19295,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.zzz.denrikaradanaseria.body",
     "ja": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -18322,10 +19437,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.zzz.doabureikaa.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -19149,7 +20261,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.zzz.tozasaretadoakarakuri.name",
     "ja": "閉ざされたドア-からくり",
@@ -19275,10 +20390,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.zzz.tozasaretadoanazotoki.body",
     "ja": "ホロウのTVアレイモードに登場する要素。通るにはギミックを作動させる必要があるドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -20107,7 +21219,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.zzz.torakian.summary",
     "ja": "エーテル・氷が弱点のボス。",
@@ -20127,6 +21242,36 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[enemies|",
       "[[ethereal]]"
+    ]
+  },
+  {
+    "id": "term.zzz.trivia.name",
+    "ja": "トリヴィア",
+    "context": "glossary zzz term trivia: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.trivia.summary",
+    "ja": "高志グループ総帥の令嬢でプロキシの昔なじみ。ロスカリファの危機の黒幕。",
+    "context": "glossary zzz term trivia: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.trivia.body",
+    "ja": "高志グループ総帥の令嬢で、かつてプロキシと親しかった人物。過去のアクシデントにより別々の道を歩んだ。ロスカリファ編では、サンブリンガーたちの[[karma-core|業核]]を集めることで、ホロウが生んだ存在の頂点たる[[enchainer|結使]]になろうと企てていたことが明かされる。",
+    "context": "glossary zzz term trivia: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enchainer|",
+      "[[karma-core|"
     ]
   },
   {
@@ -20251,10 +21396,7 @@ const block20: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.zzz.nagaihakinmotsu.name",
     "ja": "長居は禁物",
@@ -21039,7 +22181,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.zzz.hifi-genban.body",
     "ja": "CDショップの高級調律に使う[[drive-disc|ドライバディスク]]調律素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21049,6 +22194,36 @@ const block21: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[drive-disc|"
+    ]
+  },
+  {
+    "id": "term.zzz.hive-lord-hollow.name",
+    "ja": "ハイヴ・ロードホロウ",
+    "context": "glossary zzz term hive-lord-hollow: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hive-lord-hollow.summary",
+    "ja": "Ver.3.4の最終決戦の舞台となる、活性化したホロウ。",
+    "context": "glossary zzz term hive-lord-hollow: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hive-lord-hollow.body",
+    "ja": "Ver.3.4の物語で決戦の舞台となる[[hollow|ホロウ]]。すでに活性化しており、プロキシたちはノルムーの発明した乗り物「[[bonbon-cannon|ボンボンキャノン]]」を借りて、その内部へ再び足を踏み入れる。",
+    "context": "glossary zzz term hive-lord-hollow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bonbon-cannon|",
+      "[[hollow|"
     ]
   },
   {
@@ -21211,10 +22386,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.zzz.steel-cushion.summary",
     "ja": "強攻向けのS級音動機。",
@@ -21989,6 +23161,38 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
+  }
+];
+
+const block24: SourceText[] = [
+  {
+    "id": "term.zzz.pom-pom.name",
+    "ja": "パム",
+    "context": "glossary zzz term pom-pom: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pom-pom.summary",
+    "ja": "スターレイルコラボで登場したコラボボンプ。",
+    "context": "glossary zzz term pom-pom: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pom-pom.body",
+    "ja": "『崩壊：スターレイル』コラボで登場したコラボ[[bangboo|ボンプ]]。Ver.3.4のコラボイベント「泡沫の劇はいずこへ帰る」をクリアすると獲得できる。",
+    "context": "glossary zzz term pom-pom: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
   },
   {
     "id": "term.zzz.hamusutaakeeji.name",
@@ -22179,10 +23383,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.zzz.bangaadoninshoubajji.body",
     "ja": "強攻タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22923,7 +24124,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.zzz.electroboo.summary",
     "ja": "戦闘に同行するA級ボンプ。",
@@ -23063,6 +24267,33 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.fantasy-resort.name",
+    "ja": "ファンタジィ・リゾート",
+    "context": "glossary zzz term fantasy-resort: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fantasy-resort.summary",
+    "ja": "Ver.3.1の夏イベント「夏を追う波、折しも到来」の舞台となったリゾート。",
+    "context": "glossary zzz term fantasy-resort: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fantasy-resort.body",
+    "ja": "Ver.3.1の夏イベントの舞台。プロキシはルーシー、シグリッド、レミエールと共に潮干狩りやお土産店の経営を体験できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term fantasy-resort: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.buiaipiikinkyuubotan.name",
     "ja": "VIP緊急ボタン",
     "context": "glossary zzz term buiaipiikinkyuubotan: Japanese official term name",
@@ -23144,10 +24375,7 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.zzz.booastrum.name",
     "ja": "ブーアストラム",
@@ -23206,6 +24434,36 @@ const block24: SourceText[] = [
       "[[attribute-anomaly|",
       "[[disorder|",
       "[[turbulence]]"
+    ]
+  },
+  {
+    "id": "term.zzz.fuusatsu-skill.name",
+    "ja": "封殺スキル",
+    "context": "glossary zzz term fuusatsu-skill: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuusatsu-skill.summary",
+    "ja": "一部の敵が使う、鋭御のカウンター支援で押し返せるスキル。",
+    "context": "glossary zzz term fuusatsu-skill: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuusatsu-skill.body",
+    "ja": "一部の敵が使用するスキルで、[[eigyo|鋭御]]特性の[[counter-assist|カウンター支援]]によって押し返し、無効化できるものがある。",
+    "context": "glossary zzz term fuusatsu-skill: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[counter-assist|",
+      "[[eigyo|"
     ]
   },
   {
@@ -23834,7 +25092,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.zzz.purachinabonpu.body",
     "ja": "倒すと大量のディニーを獲得できるボンプで、商会にとって暴走したボンプは莫大な損失を意味するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24113,10 +25374,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.zzz.stun.summary",
     "ja": "敵のブレイク値を蓄積して発生させる状態。",
@@ -24806,7 +26064,10 @@ const block25: SourceText[] = [
       "[[attribute-anomaly]]",
       "[[bangboo]]"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.zzz.signal-search.name",
     "ja": "変調",
@@ -25077,10 +26338,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.zzz.boukanrisutogaado.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は攻撃を受けた時にHPが25%以下ならHP上限の15%分のシールドを10秒間生成する。1戦闘につきエージェントごとに1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25207,6 +26465,36 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.bousho-damage.name",
+    "ja": "暴傷ダメージ",
+    "context": "glossary zzz term bousho-damage: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bousho-damage.summary",
+    "ja": "会心率の超過分などから発生する、鋭御特性の特殊なダメージ計算。",
+    "context": "glossary zzz term bousho-damage: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bousho-damage.body",
+    "ja": "[[eigyo|鋭御]]特性に関わるダメージの扱い。クラレッタの場合、会心率が100%を上回った際は超過分で追加の会心が発生し、会心ダメージの代わりに暴傷ダメージで与ダメージを計算する。[[maim|重傷]]の発動で暴傷ダメージを上げることもできる。",
+    "context": "glossary zzz term bousho-damage: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eigyo|",
+      "[[maim|"
     ]
   },
   {
@@ -25739,7 +27027,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.zzz.horogurafikkuaaroo.summary",
     "ja": "エーテル・物理が弱点のボス。",
@@ -25933,6 +27224,33 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.boop.name",
+    "ja": "ボンプチケット",
+    "context": "glossary zzz term boop: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boop.summary",
+    "ja": "ボンプチャンネルでボンプを呼ぶために使うチケット。",
+    "context": "glossary zzz term boop: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boop.body",
+    "ja": "ボンプチャンネルで使うチケット。ログインイベントなどで配布され、Ver.3.3やVer.3.4のログインイベントでも10枚が獲得できた。",
+    "context": "glossary zzz term boop: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.bangboo-channel.name",
     "ja": "ボンプチャンネル",
     "context": "glossary zzz term bangboo-channel: Japanese official term name",
@@ -26039,10 +27357,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.zzz.bonpuyoushisutemuuijetto.name",
     "ja": "ボンプ用システムウィジェット",
@@ -26124,6 +27439,35 @@ const block27: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[booastrum]]"
+    ]
+  },
+  {
+    "id": "term.zzz.bonbon-cannon.name",
+    "ja": "ボンボンキャノン",
+    "context": "glossary zzz term bonbon-cannon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonbon-cannon.summary",
+    "ja": "ノルムーが新たに発明した乗り物。ハイヴ・ロードホロウ内部への突入に使われる。",
+    "context": "glossary zzz term bonbon-cannon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonbon-cannon.body",
+    "ja": "ノルムーが新たに発明した乗り物。Ver.3.4の物語では、プロキシたちがこれを借りて、すでに活性化した[[hive-lord-hollow|ハイヴ・ロードホロウ]]の内部へ再び足を踏み入れる。",
+    "context": "glossary zzz term bonbon-cannon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hive-lord-hollow|"
     ]
   },
   {
@@ -26297,6 +27641,37 @@ const block27: SourceText[] = [
     "protectedTokens": [
       "[[rupture]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.enigma-of-the-labyrinth.name",
+    "ja": "迷い路の謎",
+    "context": "glossary zzz term enigma-of-the-labyrinth: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enigma-of-the-labyrinth.summary",
+    "ja": "シーズン制で更新される常設コンテンツ。イアスを救うため侵蝕区域へ深入りする。",
+    "context": "glossary zzz term enigma-of-the-labyrinth: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enigma-of-the-labyrinth.body",
+    "ja": "Ver.3.1で「ベーグル計画」として開放された常設コンテンツ。[[hollow-zero|零号ホロウ]]とウィークリー依頼の進捗を共有し、シーズンごとに新しい挑戦と専用報酬が用意される。Ver.3.3では新シーズン「[[peculiar-trials|奇妙な試練]]」、Ver.3.4では新シーズン「[[dark-dungeon-survival|冥獄を脱して]]」が登場した。",
+    "context": "glossary zzz term enigma-of-the-labyrinth: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dark-dungeon-survival|",
+      "[[hollow-zero|",
+      "[[peculiar-trials|"
     ]
   },
   {
@@ -26476,6 +27851,35 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.miasma.name",
+    "ja": "ミアズマ",
+    "context": "glossary zzz term miasma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.miasma.summary",
+    "ja": "ホロウ内に漂う有害な瘴気で、侵蝕を加速させる要因となる。",
+    "context": "glossary zzz term miasma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.miasma.body",
+    "ja": "[[hollow|ホロウ]]内に関わる有害な存在で、体内に取り込まれるとエーテル侵蝕を速める要因になるとされる。Ver.2.x以降の物語や敵には、ミアズマの影響を受けた「ミアズミック」個体が数多く登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term miasma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|"
+    ]
+  },
+  {
     "id": "term.zzz.miazumanoshisai.name",
     "ja": "ミアズマの司祭",
     "context": "glossary zzz term miazumanoshisai: Japanese official term name",
@@ -26580,7 +27984,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.zzz.miazumanohomonomukurosasori.body",
     "ja": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・物理。耐性は炎。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27012,10 +28419,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.zzz.miazumikkufundoakki.summary",
     "ja": "炎・物理が弱点の精鋭エネミー。",
@@ -27212,6 +28616,33 @@ const block28: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.unknown-territory.name",
+    "ja": "未知なる境域",
+    "context": "glossary zzz term unknown-territory: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.unknown-territory.summary",
+    "ja": "コラボエージェントのロビンが所属する陣営。",
+    "context": "glossary zzz term unknown-territory: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.unknown-territory.body",
+    "ja": "Ver.3.4の『崩壊：スターレイル』コラボで登場したロビンの所属陣営として示される区分。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term unknown-territory: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.michinoeria.name",
@@ -27471,6 +28902,37 @@ const block28: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.dragonfire-mirage.name",
+    "ja": "夢幻の黒炎",
+    "context": "glossary zzz term dragonfire-mirage: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dragonfire-mirage.summary",
+    "ja": "サンブリンガーのモチーフとなるS級鋭御特性音動機。",
+    "context": "glossary zzz term dragonfire-mirage: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dragonfire-mirage.body",
+    "ja": "Ver.3.4で登場したS級[[w-engine|音動機]]で、特性は[[eigyo|鋭御]]。サンブリンガーと共に、バージョン開始後の[[signal-search|変調]]を通じて獲得できる。",
+    "context": "glossary zzz term dragonfire-mirage: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eigyo|",
+      "[[signal-search|",
+      "[[w-engine|"
+    ]
+  },
+  {
     "id": "term.zzz.mushibamareta-toge.name",
     "ja": "蝕まれた刺",
     "context": "glossary zzz term mushibamareta-toge: Japanese official term name",
@@ -27498,7 +28960,10 @@ const block28: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.zzz.mushussu.name",
     "ja": "ムシュフシュ",
@@ -27527,6 +28992,96 @@ const block28: SourceText[] = [
     "protectedTokens": [
       "[[enemies|",
       "[[ethereal]]"
+    ]
+  },
+  {
+    "id": "term.zzz.sleepwalkerboo.name",
+    "ja": "ムユウノボンプ",
+    "context": "glossary zzz term sleepwalkerboo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sleepwalkerboo.summary",
+    "ja": "Ver.3.4で追加された、ボンプ兵士を召喚する新ボンプ。",
+    "context": "glossary zzz term sleepwalkerboo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sleepwalkerboo.body",
+    "ja": "Ver.3.4でボンプチャンネルに登場した新しい[[bangboo|ボンプ]]。ボンプ兵士を召喚して戦闘をサポートするほか、チームにサンブリンガーがいる場合はサンブリンガーの与ダメージをアップさせる。",
+    "context": "glossary zzz term sleepwalkerboo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
+    "id": "term.zzz.labyrinth-carrot.name",
+    "ja": "迷宮のキャロット",
+    "context": "glossary zzz term labyrinth-carrot: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.labyrinth-carrot.summary",
+    "ja": "プロキシの始祖ジョイアスの特殊装備で、大型エーテリアスを引き寄せた品。",
+    "context": "glossary zzz term labyrinth-carrot: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.labyrinth-carrot.body",
+    "ja": "プロキシの始祖[[joias|ジョイアス]]の特殊装備。予期せず大型[[ethereal|エーテリアス]]を引き寄せてしまい、装備を携帯していたイアスが[[hollow|ホロウ]]深層へ攫われる事件の発端となった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term labyrinth-carrot: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ethereal|",
+      "[[hollow|",
+      "[[joias|"
+    ]
+  },
+  {
+    "id": "term.zzz.dark-dungeon-survival.name",
+    "ja": "冥獄を脱して",
+    "context": "glossary zzz term dark-dungeon-survival: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dark-dungeon-survival.summary",
+    "ja": "Ver.3.4で登場する「迷い路の謎」の新シーズン。",
+    "context": "glossary zzz term dark-dungeon-survival: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dark-dungeon-survival.body",
+    "ja": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のVer.3.4新シーズン。参加すると[[polychrome|ポリクローム]]やアイコン、新たなアクセサリーなどの報酬を獲得できる。",
+    "context": "glossary zzz term dark-dungeon-survival: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enigma-of-the-labyrinth|",
+      "[[polychrome|"
     ]
   },
   {
@@ -27672,6 +29227,36 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.messenger-beacon.name",
+    "ja": "メッセンジャービーコン",
+    "context": "glossary zzz term messenger-beacon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.messenger-beacon.summary",
+    "ja": "起動するとボンプを呼び出し、物資の一部を先に持ち帰らせるアイテム。",
+    "context": "glossary zzz term messenger-beacon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.messenger-beacon.body",
+    "ja": "Ver.3.2で「[[enigma-of-the-labyrinth|迷い路の謎]]」に追加されたアイテム。起動すると[[bangboo|ボンプ]]を呼び出して物資の一部を先に持ち帰らせることができ、預けた分の物資は脱出に失敗しても失われず、脱出後のリザルトでは収益として計上される。",
+    "context": "glossary zzz term messenger-beacon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[enigma-of-the-labyrinth|"
+    ]
   },
   {
     "id": "term.zzz.metro-goblin.name",
@@ -27986,10 +29571,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.zzz.mozou-koa.body",
     "ja": "[[agent]]のコアスキル強化に使う高次元データ。コンキスタドールの戦闘記録から構築された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28028,6 +29610,35 @@ const block29: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[agent|"
+    ]
+  },
+  {
+    "id": "term.zzz.monochrome.name",
+    "ja": "モノクローム",
+    "context": "glossary zzz term monochrome: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.monochrome.summary",
+    "ja": "コスチューム購入などに使う有償通貨。",
+    "context": "glossary zzz term monochrome: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.monochrome.body",
+    "ja": "課金で入手する有償通貨。ストアでのコスチューム購入などに使われるほか、Ver.3.4の累計チャージイベント「上映御礼」では、モノクロームのチャージが[[memorial-ticket|記念チケット]]の獲得条件になっている。",
+    "context": "glossary zzz term monochrome: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[memorial-ticket|"
     ]
   },
   {
@@ -28320,7 +29931,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.zzz.yuurei.summary",
     "ja": "ホロウ見聞に登場するスタート地点まで戻す存在。",
@@ -28955,10 +30569,7 @@ const block29: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.zzz.raigekisupia.name",
     "ja": "雷撃スピア",
@@ -29230,6 +30841,33 @@ const block30: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.resurrection.name",
+    "ja": "リザレクション",
+    "context": "glossary zzz term resurrection: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.resurrection.summary",
+    "ja": "致命的な一撃を受けてもフィオニーが退場せず全回復して復活する機構。",
+    "context": "glossary zzz term resurrection: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.resurrection.body",
+    "ja": "異常特性のフィオニーの機構。いかに致命的な一撃を受けようとも退場することなく発動し、HPを全回復してその場で完全復活を遂げ、反撃へ転じることができる。",
+    "context": "glossary zzz term resurrection: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.risettobotan.name",
     "ja": "リセットボタン",
     "context": "glossary zzz term risettobotan: Japanese official term name",
@@ -29273,7 +30911,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.zzz.bangvolver.body",
     "ja": "編成に加えられる[[bangboo]]。装填された弾の種類により、射撃の威力や挙動が変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -29371,6 +31012,65 @@ const block30: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[attribute|"
+    ]
+  },
+  {
+    "id": "term.zzz.iridescent-starsong.name",
+    "ja": "流麗なる星々の歌",
+    "context": "glossary zzz term iridescent-starsong: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.iridescent-starsong.summary",
+    "ja": "ロビンのモチーフとなるS級防護特性音動機。",
+    "context": "glossary zzz term iridescent-starsong: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.iridescent-starsong.body",
+    "ja": "Ver.3.4のコラボエージェント、ロビンのS級[[w-engine|音動機]]で、特性は防護。効果「絢爛たるノクターン」は装備者が生み出すシールド量を上げるなど、防護特性のエージェントにだけ働く支援寄りの性能を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term iridescent-starsong: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine|"
+    ]
+  },
+  {
+    "id": "term.zzz.genesis-flare.name",
+    "ja": "燎源属性",
+    "context": "glossary zzz term genesis-flare: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.genesis-flare.summary",
+    "ja": "Ver.3.4で追加された、サンブリンガーが持つ新たな属性。",
+    "context": "glossary zzz term genesis-flare: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.genesis-flare.body",
+    "ja": "サンブリンガーが持つ新しい[[attribute|属性]]。炎のアイコンで表される属性で、専用[[w-engine|音動機]]の効果では炎属性ダメージと結び付けて扱われる場面がある。",
+    "context": "glossary zzz term genesis-flare: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attribute|",
+      "[[w-engine|"
     ]
   },
   {
@@ -29926,10 +31626,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.zzz.ro-de-utaiagerareru-yume.summary",
     "ja": "支援向けのS級音動機。",
@@ -30183,4 +31880,4 @@ const block31: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32];
