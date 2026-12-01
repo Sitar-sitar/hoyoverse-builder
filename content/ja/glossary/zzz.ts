@@ -7604,13 +7604,13 @@ const block7: SourceText[] = [
   },
   {
     "id": "term.zzz.perfect-assist.body",
-    "ja": "敵の攻撃に反応して発動する支援行動の総称。Ver.3.2の改善では判定の仕組みが見直され、金色の閃光では[[quick-assist|パリィ支援]]、赤色の閃光では回避支援が確定で発動するようになった。",
+    "ja": "敵の攻撃に反応して発動する支援行動の総称。Ver.3.2の改善では判定の仕組みが見直され、金色の閃光では[[defensive-assist|パリィ支援]]、赤色の閃光では回避支援が確定で発動するようになった。",
     "context": "glossary zzz term perfect-assist: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "[[quick-assist|"
+      "[[defensive-assist|"
     ]
   },
   {
@@ -21255,7 +21255,7 @@ const block22: SourceText[] = [
   },
   {
     "id": "term.zzz.trivia.summary",
-    "ja": "高志グループ総帥の令嬢でプロキシの昔なじみ。ロスカリファの危機の黒幕。",
+    "ja": "高志グループ総帥の令嬢でプロキシの昔なじみ。",
     "context": "glossary zzz term trivia: one-sentence summary shown in the list and link hints",
     "audience": "public",
     "placeholders": {},
