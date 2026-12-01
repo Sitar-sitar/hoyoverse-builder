@@ -37,6 +37,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.iris-family.name": {
+    "text": "アイリス家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iris-family.summary": {
+    "text": "ピノコニーを治めるファミリーの家系の一つである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iris-family.body": {
+    "text": "[[penacony|ピノコニー]]を治める「ファミリー」を構成する家系の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.under-the-blue-sky.name": {
     "text": "青空の下で",
     "sourceHash": null,
@@ -69,6 +87,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.akarui-mirai-heno-tenbou.body": {
     "text": "次の戦闘で味方全体の回復量を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.akivili.name": {
+    "text": "アキヴィリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.akivili.summary": {
+    "text": "「開拓」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.akivili.body": {
+    "text": "「開拓」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -271,6 +307,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.giver-of-thousand-armies.name": {
+    "text": "与えし者、千軍の首、天罰の矛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.giver-of-thousand-armies.summary": {
+    "text": "ボスエネミーの一種とされる敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.giver-of-thousand-armies.body": {
+    "text": "ボスエネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.warmth-shortens-cold-nights.name": {
     "text": "暖かい夜は長くない",
     "sourceHash": null,
@@ -285,6 +339,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.warmth-shortens-cold-nights.body": {
     "text": "[[light-cone]]の一つで、[[path|豊穣]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1058、[[attack]]370、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aha.name": {
+    "text": "アッハ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aha.summary": {
+    "text": "「愉悦」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aha.body": {
+    "text": "「愉悦」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -465,6 +537,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.arujinakiishitsubutsu.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、「戦闘」エリアで次元プーマンの出現率が大幅に上がるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.alfalfa-family.name": {
+    "text": "アルファルファ家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.alfalfa-family.summary": {
+    "text": "ピノコニーを治めるファミリーの家系の一つである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.alfalfa-family.body": {
+    "text": "[[penacony|ピノコニー]]を治める「ファミリー」を構成する家系の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -775,6 +865,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ix.name": {
+    "text": "IX",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ix.summary": {
+    "text": "「虚無」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ix.body": {
+    "text": "「虚無」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.character-training-guide.name": {
     "text": "育成ガイド",
     "sourceHash": null,
@@ -879,6 +987,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ichiji-no-jiyuu.body": {
     "text": "次の戦闘で味方全体の最大HPを15%と100上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.idrila.name": {
+    "text": "イドリラ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.idrila.summary": {
+    "text": "「純美」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.idrila.body": {
+    "text": "「純美」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2377,6 +2503,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ena.name": {
+    "text": "エナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ena.summary": {
+    "text": "「秩序」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ena.body": {
+    "text": "「秩序」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.enajiidorinku.name": {
     "text": "エナジードリンク",
     "sourceHash": null,
@@ -2733,6 +2877,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.outozai.body": {
     "text": "指定した味方単体のHPを最大HPの99%分消費し、満足度を大幅に下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oak-family.name": {
+    "text": "オーク家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oak-family.summary": {
+    "text": "ピノコニーを治めるファミリーの家系の一つである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oak-family.body": {
+    "text": "[[penacony|ピノコニー]]を治める「ファミリー」を構成する家系の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6175,6 +6337,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.qlipoth.name": {
+    "text": "クリフォト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.qlipoth.summary": {
+    "text": "「存護」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.qlipoth.body": {
+    "text": "「存護」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.qlipoth-fort.name": {
     "text": "クリフォト城",
     "sourceHash": null,
@@ -8641,6 +8821,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.flame-stealer.name": {
+    "text": "漆黒の剣、フレイムスティーラー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flame-stealer.summary": {
+    "text": "ボスエネミーの一種とされる敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flame-stealer.body": {
+    "text": "ボスエネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.jitchuu.name": {
     "text": "次蟄虫",
     "sourceHash": null,
@@ -8835,6 +9033,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shiniku-no-toukyuu-itame.body": {
     "text": "次の戦闘で味方全体の氷属性与ダメージを35%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xipe.name": {
+    "text": "シペ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xipe.summary": {
+    "text": "「調和」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xipe.body": {
+    "text": "「調和」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10023,6 +10239,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.fiery-spirit.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「丹鼎司」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.calamity-heralding-death.name": {
+    "text": "死を示す禍源：夢魘の蝗害",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.calamity-heralding-death.summary": {
+    "text": "ボスエネミーの一種とされる敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.calamity-heralding-death.body": {
+    "text": "ボスエネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12871,6 +13105,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.apollyon.name": {
+    "text": "堕神の血・アポリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.apollyon.summary": {
+    "text": "ボスエネミーの一種とされる敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.apollyon.body": {
+    "text": "ボスエネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.rise-and-sing.name": {
     "text": "立ち上がり高らかな歌を",
     "sourceHash": null,
@@ -15391,6 +15643,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nightingale-family.name": {
+    "text": "ナイトインゲール家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nightingale-family.summary": {
+    "text": "ピノコニーを治めるファミリーの家系の一つである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nightingale-family.body": {
+    "text": "[[penacony|ピノコニー]]を治める「ファミリー」を構成する家系の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.naitomea-gekidan-ekusesu-uerudan.name": {
     "text": "ナイトメア劇団・エクセスウェルダン",
     "sourceHash": null,
@@ -15697,6 +15967,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nanook.name": {
+    "text": "ナヌーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nanook.summary": {
+    "text": "「壊滅」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nanook.body": {
+    "text": "「壊滅」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.namishibuki-ga-odoru-natsu-e.name": {
     "text": "波しぶきが躍る夏へ",
     "sourceHash": null,
@@ -15927,6 +16215,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ninjutsu-inscription-dazzling-evilbreak.body": {
     "text": "[[light-cone]]の一つで、[[path|知恵]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]582、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nous.name": {
+    "text": "ヌース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nous.summary": {
+    "text": "「知恵」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nous.body": {
+    "text": "「知恵」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16197,6 +16503,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.painappuru.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、累計5個のエリアに入った後に壊れ、その時すべての味方が残りHPの99%を失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bloodhound-family.name": {
+    "text": "ハウンド家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bloodhound-family.summary": {
+    "text": "ピノコニーを治めるファミリーの家系の一つである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bloodhound-family.body": {
+    "text": "[[penacony|ピノコニー]]を治める「ファミリー」を構成する家系の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16809,6 +17133,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.harmonious-choir-the-great-septimus.body": {
     "text": "週ボスとして登場する。弱点は炎・雷・虚数。行動制限系デバフへの抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.palette-peacock.name": {
+    "text": "パレットクジャク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.palette-peacock.summary": {
+    "text": "精鋭エネミーの一種とされる敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.palette-peacock.body": {
+    "text": "精鋭エネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18775,6 +19117,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hooh.name": {
+    "text": "フーフー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hooh.summary": {
+    "text": "「均衡」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hooh.body": {
+    "text": "「均衡」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fermata.name": {
     "text": "フェルマータ",
     "sourceHash": null,
@@ -20629,6 +20989,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.mythus.name": {
+    "text": "ミュトゥス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mythus.summary": {
+    "text": "「神秘」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mythus.body": {
+    "text": "「神秘」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.myutousukiipu.name": {
     "text": "ミュトゥスキープ",
     "sourceHash": null,
@@ -21309,6 +21687,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shadowburn.body": {
     "text": "[[path|記憶]]のキャラクターが効果を発動できる[[light-cone]]。Ver.3.0で追加され、「始発跳躍」を除くイベント跳躍で入手できると案内された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yaoshi.name": {
+    "text": "ヤオシ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yaoshi.summary": {
+    "text": "「豊穣」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.yaoshi.body": {
+    "text": "「豊穣」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22357,6 +22753,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.lighthouse.name": {
+    "text": "ライトハウス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lighthouse.summary": {
+    "text": "精鋭エネミーの一種とされる敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lighthouse.body": {
+    "text": "精鋭エネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.raifutoransumitta.name": {
     "text": "ライフトランスミッタ",
     "sourceHash": null,
@@ -22515,6 +22929,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.rough-sketch.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「ピノコニー大劇場」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lan.name": {
+    "text": "嵐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lan.summary": {
+    "text": "「巡狩」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lan.body": {
+    "text": "「巡狩」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23307,6 +23739,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.rocking-rebel.body": {
     "text": "幻造種の一種で、強敵。弱点は物理・炎・風。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.long.name": {
+    "text": "ロング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.long.summary": {
+    "text": "「不朽」の運命を司る星神。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.long.body": {
+    "text": "「不朽」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
