@@ -19003,7 +19003,7 @@ const block20: SourceText[] = [
   },
   {
     "id": "term.genshin.tequemecan-valley.body",
-    "ja": "テケメカンの谷は[[natlan|ナタ]]南東部の谷間の地域。懸木の民の集落がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "テケメカンの谷は[[natlan|ナタ]]南東部の谷間の地域。こだまの子の集落がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term tequemecan-valley: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
