@@ -19,6 +19,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aarukoshari.name": {
+    "text": "アアルコシャリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aarukoshari.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aarukoshari.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　アアル村NPCアザライ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.maiden-beloved.name": {
     "text": "愛される少女",
     "sourceHash": null,
@@ -33,6 +51,204 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.maiden-beloved.body": {
     "text": "2セット効果で与える治癒効果+15%。4セット効果では、元素スキル・元素爆発発動後の10秒間、チーム全員が受ける治癒効果+20%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-aryousha.name": {
+    "text": "アイスクリーム・アリョーシャ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-aryousha.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-aryousha.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vesuna.name": {
+    "text": "アイスクリーム・ヴェスナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vesuna.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vesuna.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vojanitsa.name": {
+    "text": "アイスクリーム・ヴォジャニーツァ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vojanitsa.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-vojanitsa.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-odetto.name": {
+    "text": "アイスクリーム・オデット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-odetto.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-odetto.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-tsuujou.name": {
+    "text": "アイスクリーム・通常",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-tsuujou.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisu-kuriimu-tsuujou.body": {
+    "text": "見た目を楽しめるアイスクリームで、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri.name": {
+    "text": "アイススグリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri.summary": {
+    "text": "探索や製作に関係するアイテムで、霜に覆われた氷の枝に実る風味豊かなベリーで、スネージナヤの食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri.body": {
+    "text": "霜に覆われた氷の枝に実る風味豊かなベリーで、スネージナヤの食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri-no-aisukuriimu.name": {
+    "text": "アイススグリのアイスクリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri-no-aisukuriimu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aisusuguri-no-aisukuriimu.body": {
+    "text": "星3の料理。レシピの入手方法として「「白樺の雪葬地」の精巧な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aizomeguppii.name": {
+    "text": "藍染グッピー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aizomeguppii.summary": {
+    "text": "釣りで得られる魚で、藍染めのような色合いを持つグッピー類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aizomeguppii.body": {
+    "text": "藍染めのような色合いを持つグッピー類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoironosenryou.name": {
+    "text": "青色の染料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoironosenryou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoironosenryou.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aobunazai.name": {
+    "text": "青ブナ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aobunazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aobunazai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akaironosenryou.name": {
+    "text": "赤色の染料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akaironosenryou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akaironosenryou.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -91,6 +307,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.akatoropikarukinoko.name": {
+    "text": "赤トロピカルキノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akatoropikarukinoko.summary": {
+    "text": "探索や製作に関係するアイテムで、ヴァレサの果樹園の近くにのみ生える、味の独特なキノコ食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akatoropikarukinoko.body": {
+    "text": "ヴァレサの果樹園の近くにのみ生える、味の独特なキノコ食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akahikinikuesa.name": {
+    "text": "赤挽肉餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akahikinikuesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akahikinikuesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akamaou.name": {
+    "text": "赤魔王",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akamaou.summary": {
+    "text": "釣りで得られる魚で、真っ赤な体と凶悪な見た目を持つトゲウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akamaou.body": {
+    "text": "真っ赤な体と凶悪な見た目を持つトゲウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akarajie.name": {
+    "text": "アカラジェ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akarajie.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.akarajie.body": {
+    "text": "星3の料理。レシピの入手方法として「コアテペック山の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.akuoumaru.name": {
     "text": "惡王丸",
     "sourceHash": null,
@@ -123,6 +411,114 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.action-card.body": {
     "text": "[[genius-invokation-tcg]]の対戦で使うカード。さまざまな効果を持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.agezakana-amazu-ankake.name": {
+    "text": "揚げ魚の甘酢あんかけ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.agezakana-amazu-ankake.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.agezakana-amazu-ankake.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashapan.name": {
+    "text": "アシャパン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashapan.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashapan.body": {
+    "text": "星4の料理。レシピの入手方法として「「七色のびのび像」の豪華な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.asshienroriniazai.name": {
+    "text": "アッシェンロリニア材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.asshienroriniazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.asshienroriniazai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appuru-saidaa.name": {
+    "text": "アップルサイダー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appuru-saidaa.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appuru-saidaa.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appurushutouruuderu.name": {
+    "text": "アップルシュトゥルーデル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appurushutouruuderu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.appurushutouruuderu.body": {
+    "text": "星3の料理。レシピの入手方法として「モンド「鹿狩り」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisaruvishatsunomure.name": {
+    "text": "アビサルヴィシャップの群れ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisaruvishatsunomure.summary": {
+    "text": "強敵として戦うボスで、淵下宮の深海に棲むヴィシャップの群れと戦うフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisaruvishatsunomure.body": {
+    "text": "アビサルヴィシャップの群れは、淵下宮の深海に棲むヴィシャップの群れと戦うフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -199,6 +595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.apepunoasis.name": {
+    "text": "アペプのオアシス守護者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.apepunoasis.summary": {
+    "text": "強敵として戦うボスで、草の龍アペプの体内で守護者と戦う、スメールの征討領域の強敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.apepunoasis.body": {
+    "text": "アペプのオアシス守護者は、草の龍アペプの体内で守護者と戦う、スメールの征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.amakumo-fruit.name": {
     "text": "天雲草の実",
     "sourceHash": null,
@@ -231,6 +645,276 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.amenoma-kageuchi.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで攻撃力を55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-aino.name": {
+    "text": "飴細工・アイノ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-aino.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-aino.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-inefa.name": {
+    "text": "飴細工・イネファ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-inefa.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-inefa.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-iruuga.name": {
+    "text": "飴細工・イルーガ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-iruuga.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-iruuga.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-gaketsunomedori.name": {
+    "text": "飴細工・ガケツノメドリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-gaketsunomedori.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-gaketsunomedori.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-getsurei.name": {
+    "text": "飴細工・月霊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-getsurei.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-getsurei.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-koronbiina.name": {
+    "text": "飴細工・コロンビーナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-koronbiina.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-koronbiina.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-tsunoshika.name": {
+    "text": "飴細工・ツノシカ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-tsunoshika.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-tsunoshika.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-teruhatoki.name": {
+    "text": "飴細工・照羽トキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-teruhatoki.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-teruhatoki.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-neferu.name": {
+    "text": "飴細工・ネフェル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-neferu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-neferu.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furinzu.name": {
+    "text": "飴細工・フリンズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furinzu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furinzu.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furosutofin-iruka.name": {
+    "text": "飴細工・フロストフィンイルカ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furosutofin-iruka.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-furosutofin-iruka.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-mosamosaanaguma.name": {
+    "text": "飴細工・モサモサアナグマ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-mosamosaanaguma.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-mosamosaanaguma.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-yafoda.name": {
+    "text": "飴細工・ヤフォダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-yafoda.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-yafoda.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rauma.name": {
+    "text": "飴細工・ラウマ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rauma.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rauma.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rinnea.name": {
+    "text": "飴細工・リンネア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rinnea.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amezaiku-rinnea.body": {
+    "text": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -307,6 +991,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.annin.name": {
+    "text": "杏仁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annin.summary": {
+    "text": "探索や製作に関係するアイテムで、不思議な香りをする種で、璃月の雑貨屋などで買える食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annin.body": {
+    "text": "不思議な香りをする種で、璃月の雑貨屋などで買える食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annin-doufu.name": {
+    "text": "杏仁豆腐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annin-doufu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annin-doufu.body": {
+    "text": "望舒旅館の調理場からレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.beacon-of-the-reed-sea.name": {
     "text": "葦海の標",
     "sourceHash": null,
@@ -343,6 +1063,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ishisurouto.name": {
+    "text": "石素人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ishisurouto.summary": {
+    "text": "図鑑に収められる書籍で、石を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ishisurouto.body": {
+    "text": "石素人は、ゲーム内の図鑑で読める書籍コレクションの一つ。石を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.traveling-doctor.name": {
     "text": "医者",
     "sourceHash": null,
@@ -375,6 +1113,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.otherworldly-story.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルで[[energy-recharge]]を39.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.isekisaapento.name": {
+    "text": "遺跡サーペント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.isekisaapento.summary": {
+    "text": "強敵として戦うボスで、地中を掘り進む大型の遺跡機械で、層岩巨淵の地下に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.isekisaapento.body": {
+    "text": "遺跡サーペントは、地中を掘り進む大型の遺跡機械で、層岩巨淵の地下に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -447,6 +1203,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.inazuma.body": {
     "text": "[[teyvat]]の地域の一つ。公式の世界紹介では島々からなる国として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inazumahibunroku.name": {
+    "text": "稲妻秘聞録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inazumahibunroku.summary": {
+    "text": "図鑑に収められる書籍で、稲妻の秘められた出来事を記した記録を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inazumahibunroku.body": {
+    "text": "稲妻秘聞録は、ゲーム内の図鑑で読める書籍コレクションの一つ。稲妻の秘められた出来事を記した記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inutonibunnoichi.name": {
+    "text": "犬と二分の一",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inutonibunnoichi.summary": {
+    "text": "図鑑に収められる書籍で、犬を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inutonibunnoichi.body": {
+    "text": "犬と二分の一は、ゲーム内の図鑑で読める書籍コレクションの一つ。犬を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inoshishiprinsesu.name": {
+    "text": "イノシシプリンセス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inoshishiprinsesu.summary": {
+    "text": "図鑑に収められる書籍で、イノシシのプリンセスを描く童話的な物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inoshishiprinsesu.body": {
+    "text": "イノシシプリンセスは、ゲーム内の図鑑で読める書籍コレクションの一つ。イノシシのプリンセスを描く童話的な物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -559,6 +1369,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.iru-furottanto.name": {
+    "text": "イル・フロッタント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iru-furottanto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iru-furottanto.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iroasetafurushironotoukai.name": {
+    "text": "色褪せた古城の倒壊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iroasetafurushironotoukai.summary": {
+    "text": "図鑑に収められる書籍で、色褪せた古城の倒壊を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iroasetafurushironotoukai.body": {
+    "text": "色褪せた古城の倒壊は、ゲーム内の図鑑で読める書籍コレクションの一つ。色褪せた古城の倒壊を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.geo-slime.name": {
     "text": "岩スライム",
     "sourceHash": null,
@@ -613,6 +1459,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ingyokunoizumi.name": {
+    "text": "隠玉の泉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ingyokunoizumi.summary": {
+    "text": "図鑑に収められる書籍で、隠玉の泉を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ingyokunoizumi.body": {
+    "text": "隠玉の泉は、ゲーム内の図鑑で読める書籍コレクションの一つ。隠玉の泉を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vanessanomonogatari.name": {
+    "text": "ヴァネッサの物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vanessanomonogatari.summary": {
+    "text": "図鑑に収められる書籍で、西風騎士団の創設者ヴァネッサの若い頃を歌う物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vanessanomonogatari.body": {
+    "text": "ヴァネッサの物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。西風騎士団の創設者ヴァネッサの若い頃を歌う物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.valberry.name": {
     "text": "ヴァルベリー",
     "sourceHash": null,
@@ -645,6 +1527,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vivid-notions.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。同祈願の軌定対象に選べる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyasu.name": {
+    "text": "ヴィパリャス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyasu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyasu.body": {
+    "text": "ヴァナラーナなどで採集でき、アランナラに渡す用途がある植物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -703,6 +1603,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.udon.name": {
+    "text": "うどん",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.udon.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.udon.body": {
+    "text": "星2の料理。レシピの入手方法として「稲妻「志村屋」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unaginiku.name": {
+    "text": "ウナギ肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unaginiku.summary": {
+    "text": "探索や製作に関係するアイテムで、陸ウナギから得られる肉で、海祇島などで採集できる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unaginiku.body": {
+    "text": "陸ウナギから得られる肉で、海祇島などで採集できる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sea-ganoderma.name": {
     "text": "ウミレイシ",
     "sourceHash": null,
@@ -753,6 +1689,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.flute-of-ezpitzal.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで防御力を69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-kanappe.name": {
+    "text": "エビのポテトカナッペ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-kanappe.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-kanappe.body": {
+    "text": "星3の料理。レシピはモンドの「鹿狩り」で冒険ランク30以上になると購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-tsutsumiage.name": {
+    "text": "エビのポテト包み揚げ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-tsutsumiage.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-poteto-tsutsumiage.body": {
+    "text": "璃月の都市評判Lv.1報酬でレシピを入手できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebinomukimi.name": {
+    "text": "エビのむき身",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebinomukimi.summary": {
+    "text": "探索や製作に関係するアイテムで、深海エビのむき身で、雑貨屋などで買える食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebinomukimi.body": {
+    "text": "深海エビのむき身で、雑貨屋などで買える食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erinyuusunouta.name": {
+    "text": "エリニュスの歌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erinyuusunouta.summary": {
+    "text": "図鑑に収められる書籍で、エリニュスにまつわる歌を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erinyuusunouta.body": {
+    "text": "エリニュスの歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。エリニュスにまつわる歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -883,6 +1891,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.enshentovishappu-iwa.name": {
+    "text": "エンシェントヴィシャップ・岩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enshentovishappu-iwa.summary": {
+    "text": "強敵として戦うボスで、岩元素の力を帯びた古いヴィシャップで、璃月に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enshentovishappu-iwa.body": {
+    "text": "エンシェントヴィシャップ・岩は、岩元素の力を帯びた古いヴィシャップで、璃月に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entokusen.name": {
+    "text": "腌篤鮮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entokusen.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entokusen.body": {
+    "text": "璃月の「望舒旅館」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaaesa.name": {
+    "text": "エンバー餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaaesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaaesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaakoafurawaa.name": {
+    "text": "エンバーコアフラワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaakoafurawaa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enbaakoafurawaa.body": {
+    "text": "野外で採集できる料理用の素材。聖火競技場のチントリからも購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.song-of-the-vigil.name": {
     "text": "遠望の歌",
     "sourceHash": null,
@@ -897,6 +1977,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.song-of-the-vigil.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[elemental-mastery]]を110伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougonoujuu.name": {
+    "text": "黄金王獣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougonoujuu.summary": {
+    "text": "強敵として戦うボスで、異界から来た獣域ウルブズの王で、稲妻の鶴観に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougonoujuu.body": {
+    "text": "黄金王獣は、異界から来た獣域ウルブズの王で、稲妻の鶴観に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougon-gani.name": {
+    "text": "黄金ガニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougon-gani.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ougon-gani.body": {
+    "text": "伝説任務「この世の星空の外」でレシピを入手できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1099,6 +2215,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.oowan-no-ocha.name": {
+    "text": "大椀のお茶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oowan-no-ocha.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oowan-no-ocha.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otabekudasai.name": {
+    "text": "お食べくだ菜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otabekudasai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otabekudasai.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otogizai.name": {
+    "text": "御伽材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otogizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.otogizai.body": {
+    "text": "調度品の製作に使う木材。ヤシオリ島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.onikabuto.name": {
     "text": "オニカブトムシ",
     "sourceHash": null,
@@ -1113,6 +2283,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.onikabuto.body": {
     "text": "[[inazuma]]で採れる育成素材。木の幹や岩壁にとまっている昆虫。荒瀧一斗や鹿野院平蔵の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onigiri.name": {
+    "text": "おにぎり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onigiri.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onigiri.body": {
+    "text": "星2の料理。レシピは世界任務「全能グルメチーム・ディープダイバー」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tsumitsumi.name": {
+    "text": "「お肉ツミツミ」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tsumitsumi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tsumitsumi.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-to-yasai-no-shichuu.name": {
+    "text": "お肉と野菜のシチュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-to-yasai-no-shichuu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-to-yasai-no-shichuu.body": {
+    "text": "世界任務「あぁ、新鮮な肉！」でレシピを入手できる極寒対策の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omuraisu.name": {
+    "text": "オムライス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omuraisu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omuraisu.body": {
+    "text": "星3の料理。レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gaarikkubagetto.name": {
+    "text": "ガーリックバゲット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gaarikkubagetto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gaarikkubagetto.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1207,6 +2467,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kaisou.name": {
+    "text": "海草",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaisou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaisou.body": {
+    "text": "料理や製作に関係する素材。稲妻の海域で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaitoutonanteirenbooburoochinonazo.name": {
+    "text": "怪盗と名探偵:レインボーブローチの謎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaitoutonanteirenbooburoochinonazo.summary": {
+    "text": "図鑑に収められる書籍で、怪盗と名探偵がレインボーブローチの謎をめぐる物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaitoutonanteirenbooburoochinonazo.body": {
+    "text": "怪盗と名探偵:レインボーブローチの謎は、ゲーム内の図鑑で読める書籍コレクションの一つ。怪盗と名探偵がレインボーブローチの謎をめぐる物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaitoureddomiraanodensetsu.name": {
+    "text": "怪盗レッド・ミラーの伝説",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaitoureddomiraanodensetsu.summary": {
+    "text": "図鑑に収められる書籍で、怪盗レッド・ミラーの活躍を描く伝説を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaitoureddomiraanodensetsu.body": {
+    "text": "怪盗レッド・ミラーの伝説は、ゲーム内の図鑑で読める書籍コレクションの一つ。怪盗レッド・ミラーの活躍を描く伝説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kairagi-fiery-might.name": {
     "text": "海乱鬼・炎威",
     "sourceHash": null,
@@ -1261,6 +2575,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kausa.name": {
+    "text": "カウサ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kausa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kausa.body": {
+    "text": "星3の料理。レシピの入手方法として「硫晶の支脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaedezai.name": {
+    "text": "楓材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaedezai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaedezai.body": {
+    "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaeru.name": {
+    "text": "カエル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaeru.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaeru.body": {
+    "text": "淡水域で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.symphonist-of-scents.name": {
     "text": "香りのシンフォニスト",
     "sourceHash": null,
@@ -1293,6 +2661,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vourukashas-glow.body": {
     "text": "2セット効果でHP+20%。4セット効果では、元素スキルと元素爆発のダメージ+10%。ダメージを受けた後の5秒間はこの効果量+80%、最大5層まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kagayakeruyougan.name": {
+    "text": "輝ける溶岩の龍像",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kagayakeruyougan.summary": {
+    "text": "強敵として戦うボスで、溶岩の力を帯びた龍の像で、ナタに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kagayakeruyougan.body": {
+    "text": "輝ける溶岩の龍像は、溶岩の力を帯びた龍の像で、ナタに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1441,6 +2827,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kazandaioutokagenuihari.name": {
+    "text": "火山大王と陰縫いの針",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kazandaioutokagenuihari.summary": {
+    "text": "図鑑に収められる書籍で、火山大王と陰縫いの針を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kazandaioutokagenuihari.body": {
+    "text": "火山大王と陰縫いの針は、ゲーム内の図鑑で読める書籍コレクションの一つ。火山大王と陰縫いの針を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kasure.name": {
+    "text": "カスレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kasure.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kasure.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.anemo-slime.name": {
     "text": "風スライム",
     "sourceHash": null,
@@ -1567,6 +2989,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kazeyaminohana.name": {
+    "text": "風止みの花",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kazeyaminohana.summary": {
+    "text": "探索や製作に関係するアイテムで、モンド北部に自生する華やかな花で、調香の原料にもなる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kazeyaminohana.body": {
+    "text": "モンド北部に自生する華やかな花で、調香の原料にもなる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsusando.name": {
+    "text": "カツサンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsusando.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsusando.body": {
+    "text": "星2の料理。レシピの入手方法として「稲妻　離島NPC涼子」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsuchouchouuo.name": {
+    "text": "褐チョウチョウウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsuchouchouuo.summary": {
+    "text": "釣りで得られる魚で、大地の色の模様を持つ、温厚で優雅なチョウチョウウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsuchouchouuo.body": {
+    "text": "大地の色の模様を持つ、温厚で優雅なチョウチョウウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.katsuragikiri-nagamasa.name": {
     "text": "桂木斬長正",
     "sourceHash": null,
@@ -1585,6 +3061,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kani.name": {
+    "text": "カニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kani.summary": {
+    "text": "探索や製作に関係するアイテムで、川や湖、海辺で捕まえられる甲殻類で、料理や食材加工に使う食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kani.body": {
+    "text": "川や湖、海辺で捕まえられる甲殻類で、料理や食材加工に使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-doufu.name": {
+    "text": "かにみそ豆腐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-doufu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-doufu.body": {
+    "text": "星2の料理。レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-hamu-guriru-yasai.name": {
+    "text": "かにみそとハムのグリル野菜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-hamu-guriru-yasai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-hamu-guriru-yasai.body": {
+    "text": "依頼任務「出前サービス」でレシピを入手できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-bell.name": {
     "text": "鐘の剣",
     "sourceHash": null,
@@ -1599,6 +3129,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-bell.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルでHPを41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kabazai.name": {
+    "text": "樺材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kabazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kabazai.body": {
+    "text": "調度品の製作に使う木材。蒼風の高地で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1693,6 +3241,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.karouron.name": {
+    "text": "遐葉論",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karouron.summary": {
+    "text": "図鑑に収められる書籍で、遐葉を論じる学術的な書物を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karouron.body": {
+    "text": "遐葉論は、ゲーム内の図鑑で読める書籍コレクションの一つ。遐葉を論じる学術的な書物として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.raven-bow.name": {
     "text": "鴉羽の弓",
     "sourceHash": null,
@@ -1707,6 +3273,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.raven-bow.body": {
     "text": "Lv.90の基礎攻撃力は448。同レベルで[[elemental-mastery]]を94伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafuruforesuto.name": {
+    "text": "カラフルフォレスト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafuruforesuto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafuruforesuto.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務:夜に帰す夜」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafurumakaron.name": {
+    "text": "カラフルマカロン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafurumakaron.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karafurumakaron.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karamatsuzai.name": {
+    "text": "カラマツ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karamatsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karamatsuzai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1729,6 +3349,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.karikarikurowassan.name": {
+    "text": "カリカリクロワッサン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarikurowassan.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarikurowassan.body": {
+    "text": "星3の料理。レシピの入手方法として「2024/07/18メール配布」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarichikinbaagaa.name": {
+    "text": "カリカリチキンバーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarichikinbaagaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikarichikinbaagaa.body": {
+    "text": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kalpalata-lotus.name": {
     "text": "カルパラタ蓮",
     "sourceHash": null,
@@ -1743,6 +3399,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kalpalata-lotus.body": {
     "text": "[[sumeru]]で採れる育成素材。森林地帯の崖に生える。ナヒーダやドリーの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kareeshurimupu.name": {
+    "text": "カレーシュリムプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kareeshurimupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kareeshurimupu.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1783,6 +3457,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kangetsushanotyokoku.name": {
+    "text": "観月者の彫刻",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kangetsushanotyokoku.summary": {
+    "text": "図鑑に収められる書籍で、観月者の彫刻を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kangetsushanotyokoku.body": {
+    "text": "観月者の彫刻は、ゲーム内の図鑑で読める書籍コレクションの一つ。観月者の彫刻を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gankou-sansen.name": {
+    "text": "岩港三鮮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gankou-sansen.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gankou-sansen.body": {
+    "text": "璃月港の「琉璃亭」でレシピを購入できる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanjuku-tomato-miitosoosu.name": {
+    "text": "完熟トマトのミートソース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanjuku-tomato-miitosoosu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanjuku-tomato-miitosoosu.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ornamental-fish.name": {
     "text": "観賞魚",
     "sourceHash": null,
@@ -1819,6 +3547,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kanpaseki.name": {
+    "text": "寒波石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanpaseki.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanpaseki.body": {
+    "text": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.peak-patrol-song.name": {
     "text": "岩峰を巡る歌",
     "sourceHash": null,
@@ -1851,6 +3597,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.skysplit-gembloom.body": {
     "text": "[[natlan]]で採れる育成素材。豊穣の邦の周辺などで採集できる。ヴァレサの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanroesa.name": {
+    "text": "甘露餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanroesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanroesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiironosenryou.name": {
+    "text": "黄色の染料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiironosenryou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiironosenryou.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1909,6 +3691,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kikouzai.name": {
+    "text": "輝光材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kikouzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kikouzai.body": {
+    "text": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sanctifying-elixir.name": {
     "text": "祈聖のエリクシル",
     "sourceHash": null,
@@ -1963,6 +3763,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kitanohatetoinorinouta.name": {
+    "text": "北の果て、祈りの歌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kitanohatetoinorinouta.summary": {
+    "text": "図鑑に収められる書籍で、北の果てに伝わる祈りの歌を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kitanohatetoinorinouta.body": {
+    "text": "北の果て、祈りの歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。北の果てに伝わる祈りの歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko.name": {
+    "text": "キノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinokono-kuriimusuupu.name": {
+    "text": "きのこのクリームスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinokono-kuriimusuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinokono-kuriimusuupu.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko-piza.name": {
+    "text": "キノコピザ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko-piza.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinoko-piza.body": {
+    "text": "風龍廃墟の宝箱や伝説任務でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.gift-set.name": {
     "text": "ギフトセット",
     "sourceHash": null,
@@ -1977,6 +3849,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gift-set.body": {
     "text": "[[serenitea-pot]]の編集画面では、セットを好む仲間を確認できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyakusazai.name": {
+    "text": "却砂材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyakusazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyakusazai.body": {
+    "text": "調度品の製作に使う木材。珉林で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1999,6 +3889,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kyabetsu.name": {
+    "text": "キャベツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyabetsu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyabetsu.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.character-card.name": {
     "text": "キャラカード",
     "sourceHash": null,
@@ -2013,6 +3921,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.character-card.body": {
     "text": "[[genius-invokation-tcg]]に登場するカード。キャラクターや敵などのカードがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.candle-cap.name": {
+    "text": "キャンドルキノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.candle-cap.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.candle-cap.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2143,6 +4069,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kyuutouju.name": {
+    "text": "急凍樹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyuutouju.summary": {
+    "text": "強敵として戦うボスで、氷元素を操る大型の植物型ボスで、モンドの千風の神殿付近に現れるである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyuutouju.body": {
+    "text": "急凍樹は、氷元素を操る大型の植物型ボスで、モンドの千風の神殿付近に現れる。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyuunyuu.name": {
+    "text": "牛乳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyuunyuu.summary": {
+    "text": "探索や製作に関係するアイテムで、雑貨屋で買える甘い香りの牛乳で、料理や食材加工に使う食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyuunyuu.body": {
+    "text": "雑貨屋で買える甘い香りの牛乳で、料理や食材加工に使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoukakuki.name": {
+    "text": "侠客記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoukakuki.summary": {
+    "text": "図鑑に収められる書籍で、璃月の侠客に関する伝説を記録した本を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoukakuki.body": {
+    "text": "侠客記は、ゲーム内の図鑑で読める書籍コレクションの一つ。璃月の侠客に関する伝説を記録した本として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.instructor.name": {
     "text": "教官",
     "sourceHash": null,
@@ -2197,6 +4177,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kyoudokatateken.name": {
+    "text": "境土片手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudokatateken.summary": {
+    "text": "探索や製作に関係するアイテムで、境土の征討領域などで得られる、片手剣を鍛造するための武器原型である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudokatateken.body": {
+    "text": "境土の征討領域などで得られる、片手剣を鍛造するための武器原型。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudonaginata.name": {
+    "text": "境土長柄武器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudonaginata.summary": {
+    "text": "探索や製作に関係するアイテムで、境土の征討領域などで得られる、長柄武器を鍛造するための武器原型である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudonaginata.body": {
+    "text": "境土の征討領域などで得られる、長柄武器を鍛造するための武器原型。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.midlander-billet.name": {
     "text": "境土の原型",
     "sourceHash": null,
@@ -2211,6 +4227,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.midlander-billet.body": {
     "text": "合成台の変転画面では、同じ武器種の原型と相互に変換できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudouhouki.name": {
+    "text": "境土法器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudouhouki.summary": {
+    "text": "探索や製作に関係するアイテムで、境土の征討領域などで得られる、法器を鍛造するための武器原型である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudouhouki.body": {
+    "text": "境土の征討領域などで得られる、法器を鍛造するための武器原型。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudoyumi.name": {
+    "text": "境土弓の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudoyumi.summary": {
+    "text": "探索や製作に関係するアイテムで、境土の征討領域などで得られる、弓を鍛造するための武器原型である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudoyumi.body": {
+    "text": "境土の征討領域などで得られる、弓を鍛造するための武器原型。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudoryouteiken.name": {
+    "text": "境土両手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudoryouteiken.summary": {
+    "text": "探索や製作に関係するアイテムで、境土の征討領域などで得られる、両手剣を鍛造するための武器原型である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kyoudoryouteiken.body": {
+    "text": "境土の征討領域などで得られる、両手剣を鍛造するための武器原型。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2233,6 +4303,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gyoniku.name": {
+    "text": "魚肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku.summary": {
+    "text": "探索や製作に関係するアイテムで、魚類から得られる新鮮な肉で、魚料理の基本となる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku.body": {
+    "text": "魚類から得られる新鮮な肉で、魚料理の基本となる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku-no-yakimen.name": {
+    "text": "魚肉の焼き麺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku-no-yakimen.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyoniku-no-yakimen.body": {
+    "text": "星2の料理。レシピは璃月港の「新月軒」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kirakira-juerii.name": {
+    "text": "きらきらジュエリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kirakira-juerii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kirakira-juerii.body": {
+    "text": "星4の料理。レシピの入手方法として「「こだまの子」 Lv2」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiramekiesa.name": {
+    "text": "きらめき餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiramekiesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kiramekiesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mistsplitter-reforged.name": {
     "text": "霧切の廻光",
     "sourceHash": null,
@@ -2247,6 +4389,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mistsplitter-reforged.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyokaku.name": {
+    "text": "擒霞客",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyokaku.summary": {
+    "text": "釣りで得られる魚で、霞光を放つ珍しいグッピー類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyokaku.body": {
+    "text": "霞光を放つ珍しいグッピー類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyosou.name": {
+    "text": "キンギョソウ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyosou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyosou.body": {
+    "text": "料理や製作に関係する素材。水辺で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinsekiyuunoko.name": {
+    "text": "金赤リュウノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinsekiyuunoko.summary": {
+    "text": "釣りで得られる魚で、金と赤の鎧のような姿を持つ、龍の末裔ともいわれた大型魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kinsekiyuunoko.body": {
+    "text": "金と赤の鎧のような姿を持つ、龍の末裔ともいわれた大型魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2341,6 +4537,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kuiirutoukukunomonogatari.name": {
+    "text": "クイールとウククの物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuiirutoukukunomonogatari.summary": {
+    "text": "図鑑に収められる書籍で、ナタで口伝えに語られてきた民話を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuiirutoukukunomonogatari.body": {
+    "text": "クイールとウククの物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。ナタで口伝えに語られてきた民話として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.envisaged-echoes.name": {
     "text": "空想の軌跡",
     "sourceHash": null,
@@ -2391,6 +4605,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wolfhook.body": {
     "text": "[[mondstadt]]で採れる育成素材。奔狼領の茂みや樹木の根元で集められる。レザーやミカの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gugupuramu-no-juusu.name": {
+    "text": "ググプラムのジュース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gugupuramu-no-juusu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gugupuramu-no-juusu.body": {
+    "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2467,6 +4699,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kujakuzai.name": {
+    "text": "孔雀材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kujakuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kujakuzai.body": {
+    "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fractured-halo.name": {
     "text": "砕け散る光輪",
     "sourceHash": null,
@@ -2481,6 +4731,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fractured-halo.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kudamonoesa.name": {
+    "text": "果物餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kudamonoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kudamonoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guppii.name": {
+    "text": "グッピー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guppii.summary": {
+    "text": "釣りで得られる魚で、花びらのような尾ひれを持つ活気のあるグッピー類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guppii.body": {
+    "text": "花びらのような尾ひれを持つ活気のあるグッピー類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kubinashinokokuitao.name": {
+    "text": "首無しのコクイタオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kubinashinokokuitao.summary": {
+    "text": "図鑑に収められる書籍で、首無しのコクイタオを題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kubinashinokokuitao.body": {
+    "text": "首無しのコクイタオは、ゲーム内の図鑑で読める書籍コレクションの一つ。首無しのコクイタオを題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuriimu.name": {
+    "text": "クリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuriimu.summary": {
+    "text": "探索や製作に関係するアイテムで、牛乳から分離させた脂肪分で、食材加工で得られる材料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuriimu.body": {
+    "text": "牛乳から分離させた脂肪分で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2539,6 +4861,204 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gureishianomi.name": {
+    "text": "グレイシアの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureishianomi.summary": {
+    "text": "探索や製作に関係するアイテムで、凍土の真氷の影響で実る星型の果実で、スネージナヤの食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureishianomi.body": {
+    "text": "凍土の真氷の影響で実る星型の果実で、スネージナヤの食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinkappu.name": {
+    "text": "グレインカップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinkappu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinkappu.body": {
+    "text": "星1の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinsuteikku.name": {
+    "text": "グレインスティック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinsuteikku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinsuteikku.body": {
+    "text": "星2の料理。レシピの入手方法として「「豊穣の邦」でカモトリと会話」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinchippusu.name": {
+    "text": "グレインチップス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinchippusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinchippusu.body": {
+    "text": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinnomi.name": {
+    "text": "グレインの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinnomi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinnomi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurein-posore.name": {
+    "text": "グレイン・ポソレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurein-posore.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurein-posore.body": {
+    "text": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinrappu.name": {
+    "text": "グレインラップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinrappu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gureinrappu.body": {
+    "text": "星2の料理。レシピの入手方法として「テスカテペトン山脈の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kureemukureepushuzetto.name": {
+    "text": "クレームクレープシュゼット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kureemukureepushuzetto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kureemukureepushuzetto.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kurose-suzuki-tougarashi.name": {
+    "text": "黒背スズキの唐辛子煮込み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kurose-suzuki-tougarashi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kurose-suzuki-tougarashi.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuwasu.name": {
+    "text": "クワス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuwasu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuwasu.body": {
+    "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kunturunomonogatari.name": {
+    "text": "クントゥルの物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kunturunomonogatari.summary": {
+    "text": "図鑑に収められる書籍で、ナタで口伝えに語られてきた民話を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kunturunomonogatari.body": {
+    "text": "クントゥルの物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。ナタで口伝えに語られてきた民話として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.waster-greatsword.name": {
     "text": "訓練用大剣",
     "sourceHash": null,
@@ -2571,6 +5091,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.glowing-hornshroom.body": {
     "text": "[[natlan]]で採れる育成素材。謎煙の主の集落周辺などに生える。オロルンの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keisaku-nouka-ryouri.name": {
+    "text": "軽策農家料理",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keisaku-nouka-ryouri.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keisaku-nouka-ryouri.body": {
+    "text": "璃月の軽策荘にいるNPC小白からレシピを購入できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2917,6 +5455,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kenchoushineuchichinsetsu.name": {
+    "text": "研澄真影打ち珍説",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kenchoushineuchichinsetsu.summary": {
+    "text": "図鑑に収められる書籍で、初代雷電将軍とその影武者を描く稲妻の伝統小説を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kenchoushineuchichinsetsu.body": {
+    "text": "研澄真影打ち珍説は、ゲーム内の図鑑で読める書籍コレクションの一つ。初代雷電将軍とその影武者を描く稲妻の伝統小説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.gladiators-finale.name": {
     "text": "剣闘士のフィナーレ",
     "sourceHash": null,
@@ -2971,6 +5527,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.goukazai.name": {
+    "text": "業果材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.goukazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.goukazai.body": {
+    "text": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koukatsunakonpore.name": {
+    "text": "狡猾なコンポレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koukatsunakonpore.summary": {
+    "text": "図鑑に収められる書籍で、狡猾なコンポレを描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koukatsunakonpore.body": {
+    "text": "狡猾なコンポレは、ゲーム内の図鑑で読める書籍コレクションの一つ。狡猾なコンポレを描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koukesshou.name": {
+    "text": "虹結晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koukesshou.summary": {
+    "text": "探索や製作に関係するアイテムで、虹色に輝く晶石で、最高の鍛造材料と評されてきた鉱石である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koukesshou.body": {
+    "text": "虹色に輝く晶石で、最高の鍛造材料と評されてきた鉱石。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.scarlet-proof.name": {
     "text": "紅血の証",
     "sourceHash": null,
@@ -2989,6 +5599,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kouzankokenroku.name": {
+    "text": "荒山孤剣録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouzankokenroku.summary": {
+    "text": "図鑑に収められる書籍で、荒山に孤剣を題材とする武侠の記録を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouzankokenroku.body": {
+    "text": "荒山孤剣録は、ゲーム内の図鑑で読める書籍コレクションの一つ。荒山に孤剣を題材とする武侠の記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.rainbow-serpents-rain-bow.name": {
     "text": "虹蛇の雨弦",
     "sourceHash": null,
@@ -3003,6 +5631,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rainbow-serpents-rain-bow.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koujokarakurijinkei.name": {
+    "text": "恒常からくり陣形",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koujokarakurijinkei.summary": {
+    "text": "強敵として戦うボスで、遺跡のからくりが連なる、稲妻の荒海地下に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koujokarakurijinkei.body": {
+    "text": "恒常からくり陣形は、遺跡のからくりが連なる、稲妻の荒海地下に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koushinryou.name": {
+    "text": "香辛料",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koushinryou.summary": {
+    "text": "探索や製作に関係するアイテムで、乾燥したハッラの実から作る、料理に豊かな風味を与える調味料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koushinryou.body": {
+    "text": "乾燥したハッラの実から作る、料理に豊かな風味を与える調味料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3061,6 +5725,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kouhakujuzai.name": {
+    "text": "コウハクジュ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouhakujuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouhakujuzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sword-of-descension.name": {
     "text": "降臨の剣",
     "sourceHash": null,
@@ -3075,6 +5757,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sword-of-descension.body": {
     "text": "Lv.90の基礎攻撃力は440。同レベルで攻撃力を35.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koohiibabaroa.name": {
+    "text": "コーヒーババロア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koohiibabaroa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koohiibabaroa.body": {
+    "text": "星3の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kohiimame.name": {
+    "text": "コーヒー豆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kohiimame.summary": {
+    "text": "探索や製作に関係するアイテムで、独特な香りを持つ果実で、挽くと飲み物にできる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kohiimame.body": {
+    "text": "独特な香りを持つ果実で、挽くと飲み物にできる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3129,6 +5847,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cryo-specter.body": {
     "text": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gooruden-appurupesutorii.name": {
+    "text": "ゴールデンアップルペストリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gooruden-appurupesutorii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gooruden-appurupesutorii.body": {
+    "text": "星4の料理。レシピの入手方法として「キャンペーン: マクドナルド × 原神  コラボ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3331,6 +6067,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gogo-no-pankeeki.name": {
+    "text": "午後のパンケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gogo-no-pankeeki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gogo-no-pankeeki.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sacrificial-jade.name": {
     "text": "古祠の瓏",
     "sourceHash": null,
@@ -3349,6 +6103,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.koshou.name": {
+    "text": "コショウ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koshou.summary": {
+    "text": "探索や製作に関係するアイテムで、香りと辛みを持つ調味料で、肉料理と相性のよい食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koshou.body": {
+    "text": "香りと辛みを持つ調味料で、肉料理と相性のよい食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.staff-of-homa.name": {
     "text": "護摩の杖",
     "sourceHash": null,
@@ -3363,6 +6135,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.staff-of-homa.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。精錬効果で最大HPを増やし、装備者の最大HPをもとに攻撃力を加算する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugi.name": {
+    "text": "小麦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugiko.name": {
+    "text": "小麦粉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugiko.summary": {
+    "text": "探索や製作に関係するアイテムで、小麦をすりつぶした粉末で、食材加工で得られる主食の材料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.komugiko.body": {
+    "text": "小麦をすりつぶした粉末で、食材加工で得られる主食の材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kome.name": {
+    "text": "米",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kome.summary": {
+    "text": "探索や製作に関係するアイテムで、テイワットで広く食べられる作物で、主食料理に使う食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kome.body": {
+    "text": "テイワットで広く食べられる作物で、主食料理に使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konseihachettouo.name": {
+    "text": "金青ハチェットウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konseihachettouo.summary": {
+    "text": "釣りで得られる魚で、金青色の模様を持ち穏やかな性格のハチェットウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konseihachettouo.body": {
+    "text": "金青色の模様を持ち穏やかな性格のハチェットウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konsomesuupu.name": {
+    "text": "コンソメスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konsomesuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konsomesuupu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3475,6 +6337,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.zaitounmomo.name": {
+    "text": "ザイトゥン桃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zaitounmomo.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zaitounmomo.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.xiphos-moonlight.name": {
     "text": "サイフォスの月明かり",
     "sourceHash": null,
@@ -3489,6 +6369,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.xiphos-moonlight.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[elemental-mastery]]を165伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saimukichin.name": {
+    "text": "砕夢奇珍",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saimukichin.summary": {
+    "text": "図鑑に収められる書籍で、砕けた夢にまつわる奇珍の物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saimukichin.body": {
+    "text": "砕夢奇珍は、ゲーム内の図鑑で読める書籍コレクションの一つ。砕けた夢にまつわる奇珍の物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3601,6 +6499,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sakufuushuu.name": {
+    "text": "朔風集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakufuushuu.summary": {
+    "text": "図鑑に収められる書籍で、朔風を題材に集められた作品集を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakufuushuu.body": {
+    "text": "朔風集は、ゲーム内の図鑑で読める書籍コレクションの一つ。朔風を題材に集められた作品集として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sand-grease-pupa.name": {
     "text": "砂脂蛹",
     "sourceHash": null,
@@ -3655,6 +6571,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.satou.name": {
+    "text": "砂糖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.satou.summary": {
+    "text": "探索や製作に関係するアイテムで、スイートフラワーから精製する甘い調味料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.satou.body": {
+    "text": "スイートフラワーから精製する甘い調味料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sabiiroiyuunoko.name": {
+    "text": "錆色リュウノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sabiiroiyuunoko.summary": {
+    "text": "釣りで得られる魚で、鋼鉄のように硬い錆色の体を持つリュウノコ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sabiiroiyuunoko.body": {
+    "text": "鋼鉄のように硬い錆色の体を持つリュウノコ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samaaookuzai.name": {
+    "text": "サマーオーク材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samaaookuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samaaookuzai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.wandering-evenstar.name": {
     "text": "彷徨える星",
     "sourceHash": null,
@@ -3669,6 +6639,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wandering-evenstar.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[elemental-mastery]]を165伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samosa.name": {
+    "text": "サモサ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samosa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.samosa.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3763,6 +6751,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sanshouuonohougyoku.name": {
+    "text": "サンショウウオの宝玉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanshouuonohougyoku.summary": {
+    "text": "探索や製作に関係するアイテムで、サンショウウオが吐き出す薬用に使える玉で、荻花洲などの水辺で得られる素材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanshouuonohougyoku.body": {
+    "text": "サンショウウオが吐き出す薬用に使える玉で、荻花洲などの水辺で得られる素材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nre-menu-30.name": {
     "text": "三〇式・携帯式栄養袋",
     "sourceHash": null,
@@ -3817,6 +6823,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shierukyandi.name": {
+    "text": "シェルキャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shierukyandi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shierukyandi.body": {
+    "text": "星4の料理。レシピの入手方法として「イベント「 ハーモニック・ワルツ 」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sheroitoushirinnomonogatari.name": {
+    "text": "シェロイとシリンの物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sheroitoushirinnomonogatari.summary": {
+    "text": "図鑑に収められる書籍で、シェロイとシリンの二人を描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sheroitoushirinnomonogatari.body": {
+    "text": "シェロイとシリンの物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。シェロイとシリンの二人を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jientoru-shiiburiizu.name": {
+    "text": "ジェントル・シーブリーズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jientoru-shiiburiizu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jientoru-shiiburiizu.body": {
+    "text": "星3の料理。レシピの入手方法として「ざぶざぶ湾のハヤルクの挑戦から入手」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shio.name": {
+    "text": "塩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shio.summary": {
+    "text": "探索や製作に関係するアイテムで、雑貨屋で買える塩味の調味料で、料理の質を高める基本食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shio.body": {
+    "text": "雑貨屋で買える塩味の調味料で、料理の質を高める基本食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jijuukishinouta.name": {
+    "text": "侍従騎士の歌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jijuukishinouta.summary": {
+    "text": "図鑑に収められる書籍で、暁の騎士ラグヴィンドの経歴を伝える詩を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jijuukishinouta.body": {
+    "text": "侍従騎士の歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。暁の騎士ラグヴィンドの経歴を伝える詩として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.genius-invokation-tcg.name": {
     "text": "七聖召喚",
     "sourceHash": null,
@@ -3831,6 +6927,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.genius-invokation-tcg.body": {
     "text": "キャラカードやアクションカード、元素サイコロを用いるカード対戦。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jikkenyofiirudo.name": {
+    "text": "実験用フィールド生成装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jikkenyofiirudo.summary": {
+    "text": "強敵として戦うボスで、フォンテーヌ科学院の実験装置が暴走したフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jikkenyofiirudo.body": {
+    "text": "実験用フィールド生成装置は、フォンテーヌ科学院の実験装置が暴走したフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3889,6 +7003,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shihou-heiwa.name": {
+    "text": "四方平和",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shihou-heiwa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shihou-heiwa.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.covenant-of-frost-and-snow.name": {
     "text": "霜雪の契",
     "sourceHash": null,
@@ -3921,6 +7053,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sharpshooters-oath.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルで会心ダメージを46.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jaojiao-chikin.name": {
+    "text": "椒椒鶏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jaojiao-chikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jaojiao-chikin.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jagaimo.name": {
+    "text": "ジャガイモ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jagaimo.summary": {
+    "text": "探索や製作に関係するアイテムで、雑貨屋で買える塊状の野菜で、さまざまに加工できる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jagaimo.body": {
+    "text": "雑貨屋で買える塊状の野菜で、さまざまに加工できる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3961,6 +7129,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.jakudaryuuou.name": {
+    "text": "若陀龍王",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jakudaryuuou.summary": {
+    "text": "強敵として戦うボスで、璃月の地底に封じられていた古い龍王と戦う征討領域の強敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jakudaryuuou.body": {
+    "text": "若陀龍王は、璃月の地底に封じられていた古い龍王と戦う征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.absolution.name": {
     "text": "赦罪",
     "sourceHash": null,
@@ -3975,6 +7161,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.absolution.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shafurisabusushichuu.name": {
+    "text": "シャフリサブスシチュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shafurisabusushichuu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shafurisabusushichuu.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jamu.name": {
+    "text": "ジャム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jamu.summary": {
+    "text": "探索や製作に関係するアイテムで、果物と砂糖を煮詰めたもので、食材加工で得られる材料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jamu.body": {
+    "text": "果物と砂糖を煮詰めたもので、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shawarumasando.name": {
+    "text": "シャワルマサンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shawarumasando.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shawarumasando.body": {
+    "text": "星2の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4015,6 +7255,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.juuniku.name": {
+    "text": "獣肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juuniku.summary": {
+    "text": "探索や製作に関係するアイテムで、獣類から得られる新鮮な肉で、多くの肉料理に使う基本食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juuniku.body": {
+    "text": "獣類から得られる新鮮な肉で、多くの肉料理に使う基本食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shuubonohonoo.name": {
+    "text": "秋暮の炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shuubonohonoo.summary": {
+    "text": "図鑑に収められる書籍で、秋の暮れと炎を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shuubonohonoo.body": {
+    "text": "秋暮の炎は、ゲーム内の図鑑で読める書籍コレクションの一つ。秋の暮れと炎を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.juumin-request.name": {
     "text": "住民リクエスト",
     "sourceHash": null,
@@ -4047,6 +7323,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shuuren-point.body": {
     "text": "任務や探索、イベントなどで獲得し、一定量を集めると依頼任務の報酬枠を利用できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shukueika.name": {
+    "text": "宿影花",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shukueika.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shukueika.body": {
+    "text": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4087,6 +7381,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shurochomonogatari.name": {
+    "text": "朱鷺町物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shurochomonogatari.summary": {
+    "text": "図鑑に収められる書籍で、朱鷺町を舞台とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shurochomonogatari.body": {
+    "text": "朱鷺町物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。朱鷺町を舞台とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junketsu-no-mizu.name": {
+    "text": "「純潔の水」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junketsu-no-mizu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junketsu-no-mizu.body": {
+    "text": "チーム全員の攻撃力と会心率を上げるが、受けるダメージも増える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junsuiseirei.name": {
+    "text": "純水精霊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junsuiseirei.summary": {
+    "text": "強敵として戦うボスで、水の精霊ローデシアが水の生物を操る、璃月の碧水の原に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.junsuiseirei.body": {
+    "text": "純水精霊は、水の精霊ローデシアが水の生物を操る、璃月の碧水の原に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.flowing-purity.name": {
     "text": "純水流華",
     "sourceHash": null,
@@ -4123,6 +7471,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shoukaku.name": {
+    "text": "晶核",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoukaku.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoukaku.body": {
+    "text": "晶蝶を捕まえることで入手でき、合成や鍛造に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.crystal-marrow.name": {
     "text": "晶化骨髄",
     "sourceHash": null,
@@ -4137,6 +7503,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.crystal-marrow.body": {
     "text": "[[inazuma]]で採れる育成素材。ヤシオリ島の大蛇の骨の周辺などで採集できる。早柚やアーロイの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shougozai.name": {
+    "text": "証悟材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shougozai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shougozai.body": {
+    "text": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoujoviiiranoyuutsu.name": {
+    "text": "少女ヴィーラの憂鬱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoujoviiiranoyuutsu.summary": {
+    "text": "図鑑に収められる書籍で、少女ヴィーラの憂鬱を描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoujoviiiranoyuutsu.body": {
+    "text": "少女ヴィーラの憂鬱は、ゲーム内の図鑑で読める書籍コレクションの一つ。少女ヴィーラの憂鬱を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4195,6 +7597,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shokoatourunotane.name": {
+    "text": "ショコアトゥルの種",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shokoatourunotane.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shokoatourunotane.body": {
+    "text": "野外で採集できる料理用の素材。聖火競技場のチントリからも購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirakabazai.name": {
+    "text": "白樺材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirakabazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirakabazai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirubaashidaazai.name": {
+    "text": "シルバーシダー材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirubaashidaazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shirubaashidaazai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinenmimikku.name": {
+    "text": "深遠なるミミックパピラ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinenmimikku.summary": {
+    "text": "強敵として戦うボスで、深遠なる姿を模すパピラで、ナタに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinenmimikku.body": {
+    "text": "深遠なるミミックパピラは、深遠なる姿を模すパピラで、ナタに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinkakoonifugu.name": {
+    "text": "真果コオニフグ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinkakoonifugu.summary": {
+    "text": "釣りで得られる魚で、青緑色の体を持つ、最もよく見られるコオニフグ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinkakoonifugu.body": {
+    "text": "青緑色の体を持つ、最もよく見られるコオニフグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.serenitea-pot.name": {
     "text": "塵歌壺",
     "sourceHash": null,
@@ -4249,6 +7741,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shinzainosenreisha.name": {
+    "text": "深罪の浸礼者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinzainosenreisha.summary": {
+    "text": "強敵として戦うボスで、複数の元素を操るアビスの存在で、スメールに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinzainosenreisha.body": {
+    "text": "深罪の浸礼者は、複数の元素を操るアビスの存在で、スメールに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.vermillion-hereafter.name": {
     "text": "辰砂往生録",
     "sourceHash": null,
@@ -4263,6 +7773,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vermillion-hereafter.body": {
     "text": "2セット効果で攻撃力+18%。4セット効果では、元素爆発を発動すると「潜光」を得て攻撃力+8%。HPを失うたびに攻撃力がさらに+10%、最大4回まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinju-hisui-hakugyokutou.name": {
+    "text": "真珠翡翠白玉湯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinju-hisui-hakugyokutou.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinju-hisui-hakugyokutou.body": {
+    "text": "魔神任務「留雲」でレシピを入手できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinsyougekiroku.name": {
+    "text": "神霄折戟録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinsyougekiroku.summary": {
+    "text": "図鑑に収められる書籍で、神霄の折戟を題材とする武勇の記録を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinsyougekiroku.body": {
+    "text": "神霄折戟録は、ゲーム内の図鑑で読める書籍コレクションの一つ。神霄の折戟を題材とする武勇の記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinsentouryuugyo.name": {
+    "text": "深潜の闘流魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinsentouryuugyo.summary": {
+    "text": "釣りで得られる魚で、やや青色を帯び深めの水域にも潜れる闘流魚と呼ばれる両生類である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinsentouryuugyo.body": {
+    "text": "やや青色を帯び深めの水域にも潜れる闘流魚と呼ばれる両生類。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jindenju.name": {
+    "text": "迅電樹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jindenju.summary": {
+    "text": "強敵として戦うボスで、雷元素を操る大型の植物型ボスで、スメールに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jindenju.body": {
+    "text": "迅電樹は、雷元素を操る大型の植物型ボスで、スメールに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4375,6 +7957,186 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shinrokkoden.name": {
+    "text": "新六狐伝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinrokkoden.summary": {
+    "text": "図鑑に収められる書籍で、狐たちを描く稲妻の伝説集を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinrokkoden.body": {
+    "text": "新六狐伝は、ゲーム内の図鑑で読める書籍コレクションの一つ。狐たちを描く稲妻の伝説集として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiito-aisukuriimusetto.name": {
+    "text": "スイート・アイスクリームセット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiito-aisukuriimusetto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiito-aisukuriimusetto.body": {
+    "text": "星4の料理。レシピの入手方法として「「原神×サーティーワン」コラボ(2026/09/08～10/06)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitoguppii.name": {
+    "text": "スイートグッピー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitoguppii.summary": {
+    "text": "釣りで得られる魚で、甘いものに引き寄せられるグッピー類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitoguppii.body": {
+    "text": "甘いものに引き寄せられるグッピー類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitofurawaa.name": {
+    "text": "スイートフラワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitofurawaa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suiitofurawaa.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikazai.name": {
+    "text": "萃華材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikazai.body": {
+    "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoukyou.name": {
+    "text": "萃凝晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoukyou.summary": {
+    "text": "探索や製作に関係するアイテムで、透き通った晶石で、フォンテーヌなどで採集できる鍛造用の鉱石である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoukyou.body": {
+    "text": "透き通った晶石で、フォンテーヌなどで採集できる鍛造用の鉱石。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyokuhachettouo.name": {
+    "text": "翠玉ハチェットウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyokuhachettouo.summary": {
+    "text": "釣りで得られる魚で、翠玉の色をし水草の茂る場所を好むハチェットウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyokuhachettouo.body": {
+    "text": "翠玉の色をし水草の茂る場所を好むハチェットウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoku-fukubukuro.name": {
+    "text": "翠玉福袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoku-fukubukuro.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigyoku-fukubukuro.body": {
+    "text": "伝説任務「モンド美食の旅」でレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikeitarupa.name": {
+    "text": "水形タルパ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikeitarupa.summary": {
+    "text": "強敵として戦うボスで、水から形作られたタルパで、フォンテーヌに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikeitarupa.body": {
+    "text": "水形タルパは、水から形作られたタルパで、フォンテーヌに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikouzai.name": {
+    "text": "垂香材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikouzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suikouzai.body": {
+    "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.light-of-foliar-incision.name": {
     "text": "萃光の裁葉",
     "sourceHash": null,
@@ -4389,6 +8151,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.light-of-foliar-incision.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishou-ebi.name": {
+    "text": "水晶蝦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishou-ebi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishou-ebi.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishouen.name": {
+    "text": "水晶宴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishouen.summary": {
+    "text": "釣りで得られる魚で、水晶のような輝きと複雑な模様を持つグッピー類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishouen.body": {
+    "text": "水晶のような輝きと複雑な模様を持つグッピー類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishounokatamari.name": {
+    "text": "水晶の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishounokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suishounokatamari.body": {
+    "text": "野外で採集でき、鍛造や合成に使う鉱石。風龍廃墟が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4465,6 +8281,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sugizai.name": {
+    "text": "杉材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sugizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sugizai.body": {
+    "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suppaiorenjinoesa.name": {
+    "text": "すっぱいオレンジの餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suppaiorenjinoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suppaiorenjinoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suteeki.name": {
+    "text": "ステーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suteeki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suteeki.body": {
+    "text": "獣肉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sutorongu-tonikku.name": {
+    "text": "「ストロングトニック」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sutorongu-tonikku.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sutorongu-tonikku.body": {
+    "text": "チーム全員の物理ダメージと会心率を上げるが、受けるダメージも増える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sturdy-bone.name": {
     "text": "ストロング・ボーン",
     "sourceHash": null,
@@ -4483,6 +8371,150 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sunafukikoonifugu.name": {
+    "text": "砂吹きコオニフグ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunafukikoonifugu.summary": {
+    "text": "釣りで得られる魚で、黄砂のような色と硬い角を持つコオニフグ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunafukikoonifugu.body": {
+    "text": "黄砂のような色と硬い角を持つコオニフグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunoopopurazai.name": {
+    "text": "スノーポプラ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunoopopurazai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunoopopurazai.body": {
+    "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaakuringu-berii-juusu.name": {
+    "text": "スパークリングベリージュース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaakuringu-berii-juusu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaakuringu-berii-juusu.body": {
+    "text": "選択したキャラクターを復活させ、HPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaisu-hanii.name": {
+    "text": "スパイスハニー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaisu-hanii.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaisu-hanii.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerugureinnoesa.name": {
+    "text": "スピネルグレインの餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerugureinnoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerugureinnoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerunomi.name": {
+    "text": "スピネルの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerunomi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supinerunomi.body": {
+    "text": "料理や製作に関係する素材。液体燃素エリアで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supearibu-no-roosuto.name": {
+    "text": "スペアリブのロースト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supearibu-no-roosuto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supearibu-no-roosuto.body": {
+    "text": "星2の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumireuri.name": {
+    "text": "スミレウリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumireuri.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumireuri.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sumeru.name": {
     "text": "スメール",
     "sourceHash": null,
@@ -4497,6 +8529,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sumeru.body": {
     "text": "[[teyvat]]の地域の一つ。雨林や砂漠のある国として紹介されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeeruroozu.name": {
+    "text": "スメールローズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeeruroozu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeeruroozu.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunajatashojin.name": {
+    "text": "スンジャタの初陣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunajatashojin.summary": {
+    "text": "図鑑に収められる書籍で、スンジャタの初陣を描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sunajatashojin.body": {
+    "text": "スンジャタの初陣は、ゲーム内の図鑑で読める書籍コレクションの一つ。スンジャタの初陣を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4569,6 +8637,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rightful-reward.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルでHPを27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiginkouseki.name": {
+    "text": "星銀鉱石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiginkouseki.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiginkouseki.body": {
+    "text": "ドラゴンスパインで採集でき、鍛造や木材変転に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4717,6 +8803,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.seisui.name": {
+    "text": "聖水",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seisui.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seisui.body": {
+    "text": "使用するとHPが少しずつ回復する飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.clearwater-jade.name": {
     "text": "清水玉",
     "sourceHash": null,
@@ -4753,6 +8857,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.seisennokokoro.name": {
+    "text": "清泉の心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seisennokokoro.summary": {
+    "text": "図鑑に収められる書籍で、清泉町に伝わる、泉の精霊と少年の出会いの伝説を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seisennokokoro.body": {
+    "text": "清泉の心は、ゲーム内の図鑑で読める書籍コレクションの一つ。清泉町に伝わる、泉の精霊と少年の出会いの伝説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.apprentices-notes.name": {
     "text": "生徒ノート",
     "sourceHash": null,
@@ -4767,6 +8889,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.apprentices-notes.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は185。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seihakunoesa.name": {
+    "text": "清白の餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seihakunoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seihakunoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4861,6 +9001,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sekiunkoonifugu.name": {
+    "text": "夕雲コオニフグ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sekiunkoonifugu.summary": {
+    "text": "釣りで得られる魚で、最も寿命が長く淡い暮雲灰の体色を持つコオニフグ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sekiunkoonifugu.body": {
+    "text": "最も寿命が長く淡い暮雲灰の体色を持つコオニフグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.redhorn-stonethresher.name": {
     "text": "赤角石塵滅砕",
     "sourceHash": null,
@@ -4929,6 +9087,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cecilia.body": {
     "text": "[[mondstadt]]で採れる育成素材。星拾いの崖で採集できる。ウェンティやアルベドの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zekkuunkibun.name": {
+    "text": "絶雲紀聞",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zekkuunkibun.summary": {
+    "text": "図鑑に収められる書籍で、璃月に伝わる怪奇伝説を集めた物語集を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zekkuunkibun.body": {
+    "text": "絶雲紀聞は、ゲーム内の図鑑で読める書籍コレクションの一つ。璃月に伝わる怪奇伝説を集めた物語集として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zetsuun-no-okoge.name": {
+    "text": "絶雲のお焦げ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zetsuun-no-okoge.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zetsuun-no-okoge.body": {
+    "text": "璃月の軽策荘にいるNPC小白からレシピを購入できる物理ダメージ強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5023,6 +9217,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.seppagandouwa.name": {
+    "text": "雪羽ガン童話集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seppagandouwa.summary": {
+    "text": "図鑑に収められる書籍で、雪羽ガンを題材とする童話集を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seppagandouwa.body": {
+    "text": "雪羽ガン童話集は、ゲーム内の図鑑で読める書籍コレクションの一つ。雪羽ガンを題材とする童話集として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sebiche.name": {
+    "text": "セビチェ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sebiche.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sebiche.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務:とある竜マニアの平凡な暮らし」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.favonius-sword.name": {
     "text": "西風剣",
     "sourceHash": null,
@@ -5109,6 +9339,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.favonius-warbow.body": {
     "text": "Lv.90時の基礎攻撃力は454。同レベルで[[energy-recharge]]を61.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seraagaaden-sumookusooseeji.name": {
+    "text": "セラーガーデン・スモークソーセージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seraagaaden-sumookusooseeji.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seraagaaden-sumookusooseeji.body": {
+    "text": "星1の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5221,6 +9469,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.senchoujou.name": {
+    "text": "仙跳牆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senchoujou.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senchoujou.body": {
+    "text": "慶雲頂の浮島でレシピを入手できる、★5の攻撃・会心率強化料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.adepti-seekers-stove.name": {
     "text": "仙人探しの美食家",
     "sourceHash": null,
@@ -5235,6 +9501,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.adepti-seekers-stove.body": {
     "text": "使用するとキャラクターの前に料理用の鍋が現れる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sennenshinjunokaishun.name": {
+    "text": "千年真珠の海駿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sennenshinjunokaishun.summary": {
+    "text": "強敵として戦うボスで、真珠を帯びた海の駿馬のような、フォンテーヌの水域に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sennenshinjunokaishun.body": {
+    "text": "千年真珠の海駿は、真珠を帯びた海の駿馬のような、フォンテーヌの水域に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senyamonogatari.name": {
+    "text": "千夜物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senyamonogatari.summary": {
+    "text": "図鑑に収められる書籍で、雨林や砂漠を歩いた研究者が集めた多数の物語の集まりを扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senyamonogatari.body": {
+    "text": "千夜物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。雨林や砂漠を歩いた研究者が集めた多数の物語の集まりとして紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5365,6 +9667,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.souseifeishiryaku.name": {
+    "text": "蒼星フェイ史略",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.souseifeishiryaku.summary": {
+    "text": "図鑑に収められる書籍で、蒼星フェイの歴史を略述した書物を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.souseifeishiryaku.body": {
+    "text": "蒼星フェイ史略は、ゲーム内の図鑑で読める書籍コレクションの一つ。蒼星フェイの歴史を略述した書物として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pale-flame.name": {
     "text": "蒼白の炎",
     "sourceHash": null,
@@ -5437,6 +9757,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sooseeji.name": {
+    "text": "ソーセージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sooseeji.summary": {
+    "text": "探索や製作に関係するアイテムで、獣肉のひき肉を腸詰めにした、保存しやすい加工食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sooseeji.body": {
+    "text": "獣肉のひき肉を腸詰めにした、保存しやすい加工食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.calamity-queller.name": {
     "text": "息災",
     "sourceHash": null,
@@ -5451,6 +9789,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.calamity-queller.body": {
     "text": "Lv.90時の基礎攻撃力は741。同レベルで攻撃力を16.5%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soba.name": {
+    "text": "そば",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soba.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soba.body": {
+    "text": "星1の料理。レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunoesa.name": {
+    "text": "ソマルの餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunoesa.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunoesa.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunomi2.name": {
+    "text": "ソマルの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunomi2.summary": {
+    "text": "探索や製作に関係するアイテムで、ナド・クライの温暖な地帯に実る果実で、レンポ島などで採集できる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somarunomi2.body": {
+    "text": "ナド・クライの温暖な地帯に実る果実で、レンポ島などで採集できる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5509,6 +9901,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.daikon.name": {
+    "text": "ダイコン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-iri-no-yasai-suupu.name": {
+    "text": "大根入りの野菜スープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-iri-no-yasai-suupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-iri-no-yasai-suupu.body": {
+    "text": "初期習得のレシピで作れる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-no-agedango.name": {
+    "text": "大根の揚げ団子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-no-agedango.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daikon-no-agedango.body": {
+    "text": "初期習得のレシピで作れる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.taidaruga.name": {
+    "text": "タイダルガ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.taidaruga.summary": {
+    "text": "探索や製作に関係するアイテムで、フォンテーヌの水中で採集できる、波に流され生きる藻類である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.taidaruga.body": {
+    "text": "フォンテーヌの水中で採集できる、波に流され生きる藻類。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tidal-shadow.name": {
     "text": "タイダル・シャドー",
     "sourceHash": null,
@@ -5541,6 +10005,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wanderers-troupe.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は元素熟知を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takezai.name": {
+    "text": "竹材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takezai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takezai.body": {
+    "text": "調度品の製作に使う木材。碧水の原で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takenoko.name": {
+    "text": "タケノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takenoko.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takenoko.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatakosu.name": {
+    "text": "タタコス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatakosu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatakosu.body": {
+    "text": "星3の料理。レシピの入手方法として「ナタ「聖火闘技場」NPCチアンカと会話」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5581,6 +10099,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tafuchiin.name": {
+    "text": "タフチーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tafuchiin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tafuchiin.body": {
+    "text": "星3の料理。レシピの入手方法として「スメール Lv.4」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamanegi.name": {
+    "text": "玉ねぎ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamanegi.summary": {
+    "text": "探索や製作に関係するアイテムで、雑貨屋で買える球状の野菜で、多くの料理に使う食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamanegi.body": {
+    "text": "雑貨屋で買える球状の野菜で、多くの料理に使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tamayuratei-no-ohanashi.name": {
     "text": "玉響停の御噺",
     "sourceHash": null,
@@ -5595,6 +10149,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tamayuratei-no-ohanashi.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[energy-recharge]]を30.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisukuzai.name": {
+    "text": "タマリスク材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisukuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisukuzai.body": {
+    "text": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tarutarutawaa.name": {
+    "text": "タルタルタワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tarutarutawaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tarutarutawaa.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ Lv1」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.darekanonisshi.name": {
+    "text": "誰かの日誌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.darekanonisshi.summary": {
+    "text": "図鑑に収められる書籍で、各地に落とされていた、持ち主不明の日誌を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.darekanonisshi.body": {
+    "text": "誰かの日誌は、ゲーム内の図鑑で読める書籍コレクションの一つ。各地に落とされていた、持ち主不明の日誌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5635,6 +10243,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dango-gyuunyuu.name": {
+    "text": "団子牛乳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dango-gyuunyuu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dango-gyuunyuu.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tansakudo.name": {
     "text": "探索度",
     "sourceHash": null,
@@ -5671,6 +10297,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tandoriichikin.name": {
+    "text": "タンドリーチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tandoriichikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tandoriichikin.body": {
+    "text": "星4の料理。レシピの入手方法として「世界任務「全能グルメチーム・収束」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tanpoponoshimaokitsune.name": {
+    "text": "蒲公英の海の狐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tanpoponoshimaokitsune.summary": {
+    "text": "図鑑に収められる書籍で、蒲公英の海にまつわる狐の物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tanpoponoshimaokitsune.body": {
+    "text": "蒲公英の海の狐は、ゲーム内の図鑑で読める書籍コレクションの一つ。蒲公英の海にまつわる狐の物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dandelion-seed.name": {
     "text": "蒲公英の種",
     "sourceHash": null,
@@ -5685,6 +10347,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dandelion-seed.body": {
     "text": "[[mondstadt]]で採れる育成素材。風[[element]]を当てて種を飛ばすと採集できる。ジンやエウルアの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiisanamajotonakienaihonoo.name": {
+    "text": "小さな魔女と消えない炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiisanamajotonakienaihonoo.summary": {
+    "text": "図鑑に収められる書籍で、小さな魔女と消えない炎を描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiisanamajotonakienaihonoo.body": {
+    "text": "小さな魔女と消えない炎は、ゲーム内の図鑑で読める書籍コレクションの一つ。小さな魔女と消えない炎を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiizu.name": {
+    "text": "チーズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiizu.summary": {
+    "text": "探索や製作に関係するアイテムで、牛乳を濃縮し発酵させた乳製品で、食材加工で得られる材料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiizu.body": {
+    "text": "牛乳を濃縮し発酵させた乳製品で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5779,6 +10477,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chikurinngetsuya.name": {
+    "text": "竹林月夜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chikurinngetsuya.summary": {
+    "text": "図鑑に収められる書籍で、軽策荘の少年と竹林で出会う少女を描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chikurinngetsuya.body": {
+    "text": "竹林月夜は、ゲーム内の図鑑で読める書籍コレクションの一つ。軽策荘の少年と竹林で出会う少女を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chikogyo-yaki.name": {
+    "text": "チ虎魚焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chikogyo-yaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chikogyo-yaki.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.bloodsoaked-ruins.name": {
     "text": "血染めの荒れ地",
     "sourceHash": null,
@@ -5851,6 +10585,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chuuoutairikukatatekennogenkei.name": {
+    "text": "中央大陸片手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikukatatekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikukatatekennogenkei.body": {
+    "text": "片手剣の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikunagaebukinogenkei.name": {
+    "text": "中央大陸長柄武器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikunagaebukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikunagaebukinogenkei.body": {
+    "text": "長柄武器の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuhoukinogenkei.name": {
+    "text": "中央大陸法器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuhoukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuhoukinogenkei.body": {
+    "text": "法器の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuyuminogenkei.name": {
+    "text": "中央大陸弓の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuyuminogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuyuminogenkei.body": {
+    "text": "弓の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuryoutekennogenkei.name": {
+    "text": "中央大陸両手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuryoutekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuuoutairikuryoutekennogenkei.body": {
+    "text": "両手剣の鍛造に使う原型。スメール・フォンテーヌの征討領域で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuugen-no-motsuyaki.name": {
+    "text": "中原のもつ焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuugen-no-motsuyaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chuugen-no-motsuyaki.body": {
+    "text": "世界任務「懐かしい味」でレシピを入手できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chupe-de-kamaronesu.name": {
+    "text": "チュペ・デ・カマロネス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chupe-de-kamaronesu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chupe-de-kamaronesu.body": {
+    "text": "星3の料理。レシピの入手方法として「のびのびマーケットの「魚たちの家」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.a-teaspoon-of-transcendence.name": {
     "text": "超越の鍵",
     "sourceHash": null,
@@ -5905,6 +10765,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chousaiyogoudoreiku.name": {
+    "text": "兆載永劫ドレイク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chousaiyogoudoreiku.summary": {
+    "text": "強敵として戦うボスで、古代の飛行機械ドレイクで、スメールのデーヴァーンタカ山付近に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chousaiyogoudoreiku.body": {
+    "text": "兆載永劫ドレイクは、古代の飛行機械ドレイクで、スメールのデーヴァーンタカ山付近に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.choujusen.name": {
+    "text": "長寿仙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.choujusen.summary": {
+    "text": "釣りで得られる魚で、仙人の住む場所に近い水域に現れる、寿命の長いチョウチョウウオ類の珍しい魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.choujusen.body": {
+    "text": "仙人の住む場所に近い水域に現れる、寿命の長いチョウチョウウオ類の珍しい魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouchounohane.name": {
+    "text": "蝶々の羽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouchounohane.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouchounohane.body": {
+    "text": "野外で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furnishing.name": {
     "text": "調度品",
     "sourceHash": null,
@@ -5955,6 +10869,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.beyond-the-chrysalis.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokoreeto.name": {
+    "text": "チョコレート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokoreeto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokoreeto.body": {
+    "text": "星3の料理。レシピの入手方法として「「こだまの子」の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6031,6 +10963,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chingyokusencha.name": {
+    "text": "沈玉仙茶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chingyokusencha.summary": {
+    "text": "探索や製作に関係するアイテムで、沈玉の谷の茶畑で育つ茶葉で、芳醇な香りが長く続く食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chingyokusencha.body": {
+    "text": "沈玉の谷の茶畑で育つ茶葉で、芳醇な香りが長く続く食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mountain-bracing-bolt.name": {
     "text": "鎮山の釘",
     "sourceHash": null,
@@ -6045,6 +10995,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mountain-bracing-bolt.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chinshuujikenroku.name": {
+    "text": "沈秋拾剣録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chinshuujikenroku.summary": {
+    "text": "図鑑に収められる書籍で、沈秋の拾剣を題材とする武侠の記録を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chinshuujikenroku.body": {
+    "text": "沈秋拾剣録は、ゲーム内の図鑑で読める書籍コレクションの一つ。沈秋の拾剣を題材とする武侠の記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6139,6 +11107,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tsubutsubu-mirukupai.name": {
+    "text": "つぶつぶミルクパイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsubutsubu-mirukupai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsubutsubu-mirukupai.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fishing.name": {
     "text": "釣り",
     "sourceHash": null,
@@ -6229,6 +11215,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teikunyuujinki.name": {
+    "text": "帝君遊塵記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teikunyuujinki.summary": {
+    "text": "図鑑に収められる書籍で、岩王帝君が凡人の姿で人の世を旅する璃月のファンタジー小説を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teikunyuujinki.body": {
+    "text": "帝君遊塵記は、ゲーム内の図鑑で読める書籍コレクションの一つ。岩王帝君が凡人の姿で人の世を旅する璃月のファンタジー小説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.difudaei.name": {
+    "text": "ディフダエイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.difudaei.summary": {
+    "text": "釣りで得られる魚で、幼体は薄黄金色をしたと伝わる、海祇島の絵巻に記録されたエイ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.difudaei.body": {
+    "text": "幼体は薄黄金色をしたと伝わる、海祇島の絵巻に記録されたエイ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.teyvat.name": {
     "text": "テイワット",
     "sourceHash": null,
@@ -6247,6 +11269,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teiwattokankougaido.name": {
+    "text": "テイワット観光ガイド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teiwattokankougaido.summary": {
+    "text": "図鑑に収められる書籍で、冒険者協会が発行し、旅行家アリスの各地の旅行記を載せる観光案内を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teiwattokankougaido.body": {
+    "text": "テイワット観光ガイドは、ゲーム内の図鑑で読める書籍コレクションの一つ。冒険者協会が発行し、旅行家アリスの各地の旅行記を載せる観光案内として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teiwatto-fuu-medamayaki.name": {
+    "text": "テイワット風目玉焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teiwatto-fuu-medamayaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teiwatto-fuu-medamayaki.body": {
+    "text": "鳥の卵を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsu.name": {
+    "text": "デーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsu.body": {
+    "text": "料理や製作に関係する素材。スメールの砂漠のオアシスで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsunan.name": {
+    "text": "デーツナン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsunan.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deetsunan.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ferrous-shadow.name": {
     "text": "鉄影段平",
     "sourceHash": null,
@@ -6261,6 +11355,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ferrous-shadow.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルでHPを35.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tekkouyouenteiou.name": {
+    "text": "鉄甲熔炎帝王",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tekkouyouenteiou.summary": {
+    "text": "強敵として戦うボスで、炎を帯びた重装のカニ型ボスで、フォンテーヌに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tekkouyouenteiou.body": {
+    "text": "鉄甲熔炎帝王は、炎を帯びた重装のカニ型ボスで、フォンテーヌに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6301,6 +11413,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tetsunokatamari.name": {
+    "text": "鉄の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tetsunokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tetsunokatamari.body": {
+    "text": "野外で採集でき、鍛造や調度品の製作に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.iron-sting.name": {
     "text": "鉄蜂の刺し",
     "sourceHash": null,
@@ -6319,6 +11449,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teppoufugu.name": {
+    "text": "鉄砲フグ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teppoufugu.summary": {
+    "text": "釣りで得られる魚で、水を砲弾のように発射できる鉄砲フグ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teppoufugu.body": {
+    "text": "水を砲弾のように発射できる鉄砲フグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.celestial-gift.name": {
     "text": "天からの贈り物",
     "sourceHash": null,
@@ -6333,6 +11481,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.celestial-gift.body": {
     "text": "2セット効果で元素チャージ効率+20%。4セット効果では、「魔女の課題」をクリアしている場合、元素スキル発動で装備者の元素ダメージ+20%をチーム全員に20秒間付与する。魔導秘儀では最大40%まで強化される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denkisuishou.name": {
+    "text": "電気水晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denkisuishou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denkisuishou.body": {
+    "text": "崖の下などで採集でき、鍛造や合成に使う素材。炎元素を付着させるなどして破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6459,6 +11625,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.etherlight-spindlelute.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tensuu-niku.name": {
+    "text": "天枢肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tensuu-niku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tensuu-niku.body": {
+    "text": "璃月の都市評判Lv.7報酬でレシピを入手できる物理ダメージ・会心率強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6643,6 +11827,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.toufu.name": {
+    "text": "豆腐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toufu.summary": {
+    "text": "探索や製作に関係するアイテムで、大豆の加工品で、なめらかな食感が特徴の食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toufu.body": {
+    "text": "大豆の加工品で、なめらかな食感が特徴の食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tulaytullahs-remembrance.name": {
     "text": "トゥライトゥーラの記憶",
     "sourceHash": null,
@@ -6679,6 +11881,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.toochizai.name": {
+    "text": "トーチ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toochizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toochizai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokagenoshippo.name": {
+    "text": "トカゲのしっぽ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokagenoshippo.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokagenoshippo.body": {
+    "text": "トカゲを捕まえることで入手でき、合成や鍛造に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dokidokiponpon.name": {
+    "text": "ドキドキポンポン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dokidokiponpon.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dokidokiponpon.body": {
+    "text": "星4の料理。レシピの入手方法として「「懸木の民」 Lv2」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ibis-piercer.name": {
     "text": "トキの嘴",
     "sourceHash": null,
@@ -6693,6 +11949,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ibis-piercer.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokinotabibito.name": {
+    "text": "時の旅人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokinotabibito.summary": {
+    "text": "図鑑に収められる書籍で、時を旅する者を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokinotabibito.body": {
+    "text": "時の旅人は、ゲーム内の図鑑で読める書籍コレクションの一つ。時を旅する者を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokusei-kinoko-piza.name": {
+    "text": "特製キノコピザ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokusei-kinoko-piza.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tokusei-kinoko-piza.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6823,6 +12115,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dodorian-kaisen-suupu.name": {
+    "text": "ドドリアン海鮮スープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dodorian-kaisen-suupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dodorian-kaisen-suupu.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nocturnes-curtain-call.name": {
     "text": "帳の夜曲",
     "sourceHash": null,
@@ -6837,6 +12147,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nocturnes-curtain-call.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tobaketsuzuku.name": {
+    "text": "扉に通ずる対局",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tobaketsuzuku.summary": {
+    "text": "強敵として戦うボスで、扉の先で行われる対局を題材とする征討領域の強敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tobaketsuzuku.body": {
+    "text": "扉に通ずる対局は、扉の先で行われる対局を題材とする征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tomato.name": {
+    "text": "トマト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tomato.summary": {
+    "text": "探索や製作に関係するアイテムで、雑貨屋で買える真っ赤な果実で、甘酸っぱい汁を持つ食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tomato.body": {
+    "text": "雑貨屋で買える真っ赤な果実で、甘酸っぱい汁を持つ食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torauto-amandiinu.name": {
+    "text": "トラウト・アマンディーヌ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torauto-amandiinu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torauto-amandiinu.body": {
+    "text": "星1の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6913,6 +12277,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.toriniku.name": {
+    "text": "鳥肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku.summary": {
+    "text": "探索や製作に関係するアイテムで、鳥類から得られる新鮮な肉で、多くの料理に使う基本食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku.body": {
+    "text": "鳥類から得られる新鮮な肉で、多くの料理に使う基本食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-yasei-kinoko-kushiyaki.name": {
+    "text": "鳥肉と野生キノコの串焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-yasei-kinoko-kushiyaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-yasei-kinoko-kushiyaki.body": {
+    "text": "キノコと鳥肉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-suiitofurawaa-zuke.name": {
+    "text": "鳥肉のスイートフラワー漬け焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-suiitofurawaa-zuke.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toriniku-suiitofurawaa-zuke.body": {
+    "text": "初期習得のレシピで作れる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torinotamago.name": {
+    "text": "鳥の卵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torinotamago.summary": {
+    "text": "探索や製作に関係するアイテムで、野外で採集できる鳥類の卵で、幅広い料理に使う食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.torinotamago.body": {
+    "text": "野外で採集できる鳥類の卵で、幅広い料理に使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.donseinokujira.name": {
+    "text": "呑星の鯨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.donseinokujira.summary": {
+    "text": "強敵として戦うボスで、星を呑むと伝わる巨大な鯨と戦う、フォンテーヌの征討領域の強敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.donseinokujira.body": {
+    "text": "呑星の鯨は、星を呑むと伝わる巨大な鯨と戦う、フォンテーヌの征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.long-nights-oath.name": {
     "text": "長き夜の誓い",
     "sourceHash": null,
@@ -6949,6 +12403,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nazononiku.name": {
+    "text": "謎の肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nazononiku.summary": {
+    "text": "探索や製作に関係するアイテムで、正体が謎に満ちた新鮮な肉で、動物からドロップする食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nazononiku.body": {
+    "text": "正体が謎に満ちた新鮮な肉で、動物からドロップする食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.natlan.name": {
     "text": "ナタ",
     "sourceHash": null,
@@ -6967,6 +12439,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nattsu.name": {
+    "text": "ナッツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nattsu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nattsu.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.natsumeyashikyandi.name": {
+    "text": "ナツメヤシキャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.natsumeyashikyandi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.natsumeyashikyandi.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nod-krai.name": {
     "text": "ナド・クライ",
     "sourceHash": null,
@@ -6981,6 +12489,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nod-krai.body": {
     "text": "[[teyvat]]の地域の一つ。公式更新情報では鍛造武器や現地の人物が紹介されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nanazupainkeeki.name": {
+    "text": "ナナズパインケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nanazupainkeeki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nanazupainkeeki.body": {
+    "text": "星4の料理。レシピの入手方法として「伝説任務「 染夏！烈日？リゾート満喫！ 」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7021,6 +12547,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.narubonnu-no-tomatofarushi.name": {
+    "text": "ナルボンヌのトマトファルシ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narubonnu-no-tomatofarushi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narubonnu-no-tomatofarushi.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nigateppoufugu.name": {
+    "text": "苦鉄砲フグ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nigateppoufugu.summary": {
+    "text": "釣りで得られる魚で、苦味のフェロモンを帯びた水鉄砲を放つ鉄砲フグ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nigateppoufugu.body": {
+    "text": "苦味のフェロモンを帯びた水鉄砲を放つ鉄砲フグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.footprint-of-the-rainbow.name": {
     "text": "虹の行方",
     "sourceHash": null,
@@ -7039,6 +12601,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nijuushi.name": {
+    "text": "二銃士",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nijuushi.summary": {
+    "text": "図鑑に収められる書籍で、二人の銃士を描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nijuushi.body": {
+    "text": "二銃士は、ゲーム内の図鑑で読める書籍コレクションの一つ。二人の銃士を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nyankojimusho.name": {
+    "text": "ニャンコ事務所",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nyankojimusho.summary": {
+    "text": "図鑑に収められる書籍で、猫の事務所を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nyankojimusho.body": {
+    "text": "ニャンコ事務所は、ゲーム内の図鑑で読める書籍コレクションの一つ。猫の事務所を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin.name": {
+    "text": "ニンジン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin-oniku-haniisotee.name": {
+    "text": "ニンジンとお肉のハニーソテー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin-oniku-haniisotee.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninjin-oniku-haniisotee.body": {
+    "text": "依頼任務や伝説任務でレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nunozai.name": {
+    "text": "布材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nunozai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nunozai.body": {
+    "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sunny-morning-sleep-in.name": {
     "text": "寝正月の初晴",
     "sourceHash": null,
@@ -7053,6 +12705,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sunny-morning-sleep-in.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで[[elemental-mastery]]を265伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.noukou-masshupoteto.name": {
+    "text": "濃厚マッシュポテト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.noukou-masshupoteto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.noukou-masshupoteto.body": {
+    "text": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7129,6 +12799,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.paato-dou-furyui.name": {
+    "text": "パート・ドゥ・フリュイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.paato-dou-furyui.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.paato-dou-furyui.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-buun.name": {
+    "text": "ハーベスト・ブーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-buun.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-buun.body": {
+    "text": "星4の料理。レシピの入手方法として「「豊穣の邦」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haenogijie.name": {
+    "text": "ハエの疑似餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haenogijie.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haenogijie.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hagisu.name": {
+    "text": "ハギス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hagisu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hagisu.body": {
+    "text": "星4の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.silvershower-heartstrings.name": {
     "text": "白雨心弦",
     "sourceHash": null,
@@ -7183,6 +12925,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bakuenju.name": {
+    "text": "爆炎樹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakuenju.summary": {
+    "text": "強敵として戦うボスで、炎元素を操る大型の植物型ボスで、璃月の翠決坡付近に現れるである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakuenju.body": {
+    "text": "爆炎樹は、炎元素を操る大型の植物型ボスで、璃月の翠決坡付近に現れる。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.whitelake-frostfeather.name": {
     "text": "白銀の湖を舞う翼",
     "sourceHash": null,
@@ -7215,6 +12975,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hakushin-ring.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[energy-recharge]]を30.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakutetsunokatamari.name": {
+    "text": "白鉄の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakutetsunokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakutetsunokatamari.body": {
+    "text": "野外で採集でき、鍛造や調度品の製作に使う鉱石。望風山地や奔狼領が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7255,6 +13033,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hakukimetorokuninnoshojin.name": {
+    "text": "白姫と六人の小人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakukimetorokuninnoshojin.summary": {
+    "text": "図鑑に収められる書籍で、白姫と六人の小人を描く童話を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakukimetorokuninnoshojin.body": {
+    "text": "白姫と六人の小人は、ゲーム内の図鑑で読める書籍コレクションの一つ。白姫と六人の小人を描く童話として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakurava.name": {
+    "text": "バクラヴァ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakurava.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakurava.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakeeshonsaidaa.name": {
+    "text": "バケーションサイダー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakeeshonsaidaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bakeeshonsaidaa.body": {
+    "text": "星3の料理。レシピの入手方法として「イベント「杯の中のバラッド」 モンド「エンジェルズシェア」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-first-great-magic.name": {
     "text": "始まりの大魔術",
     "sourceHash": null,
@@ -7269,6 +13101,132 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-first-great-magic.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pasuteru-de-haiba.name": {
+    "text": "パステル・デ・ハイバ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pasuteru-de-haiba.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pasuteru-de-haiba.body": {
+    "text": "星5の料理。レシピの入手方法として「ナタ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunokataku.name": {
+    "text": "ハスの花托",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunokataku.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunokataku.body": {
+    "text": "料理や製作に関係する素材。水辺で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasu-no-hana-pai.name": {
+    "text": "ハスの花パイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasu-no-hana-pai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasu-no-hana-pai.body": {
+    "text": "璃月の都市評判Lv.4報酬でレシピを入手できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunomi-iri-chawanmushi.name": {
+    "text": "ハスの実入り茶碗蒸し",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunomi-iri-chawanmushi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hasunomi-iri-chawanmushi.body": {
+    "text": "璃月港の「不卜廬」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa.name": {
+    "text": "バター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa.summary": {
+    "text": "探索や製作に関係するアイテムで、牛乳から作る乳製品で、菓子作りに欠かせない材料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa.body": {
+    "text": "牛乳から作る乳製品で、菓子作りに欠かせない材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa-sakanayaki.name": {
+    "text": "バター魚焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa-sakanayaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataa-sakanayaki.body": {
+    "text": "伝説任務「旅人観察報告」でレシピを入手できるシールド強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataachikin.name": {
+    "text": "バターチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataachikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bataachikin.body": {
+    "text": "星3の料理。レシピの入手方法として「スメール Lv.1」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7309,6 +13267,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hachimitsu.name": {
+    "text": "ハチミツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hachimitsu.summary": {
+    "text": "探索や製作に関係するアイテムで、甘い琥珀色の液体で、飲み物やソース、肉の漬け込みに使う食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hachimitsu.body": {
+    "text": "甘い琥珀色の液体で、飲み物やソース、肉の漬け込みに使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakkouzui.name": {
+    "text": "発光髄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakkouzui.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hakkouzui.body": {
+    "text": "野外で採集でき、合成に使う素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.spring-of-the-first-dewdrop.name": {
     "text": "初露の源",
     "sourceHash": null,
@@ -7327,6 +13321,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.harranomi.name": {
+    "text": "ハッラの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harranomi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harranomi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.padisarah.name": {
     "text": "パティサラ",
     "sourceHash": null,
@@ -7341,6 +13353,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.padisarah.body": {
     "text": "[[sumeru]]で採れる育成素材。スメールシティなどで採集できる花。ニィロウの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pateisarapurin.name": {
+    "text": "パティサラプリン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pateisarapurin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pateisarapurin.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7381,6 +13411,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hatouhachettouo.name": {
+    "text": "波濤ハチェットウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hatouhachettouo.summary": {
+    "text": "釣りで得られる魚で、海の青色をし長距離を泳ぐ強靭なハチェットウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hatouhachettouo.body": {
+    "text": "海の青色をし長距離を泳ぐ強靭なハチェットウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.batorutogeuo.name": {
+    "text": "バトルトゲウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.batorutogeuo.summary": {
+    "text": "釣りで得られる魚で、プライドが高く縄張り意識の強いトゲウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.batorutogeuo.body": {
+    "text": "プライドが高く縄張り意識の強いトゲウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.flower-wreathed-feathers.name": {
     "text": "花飾りの羽",
     "sourceHash": null,
@@ -7417,6 +13483,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hananpachanokiroku.name": {
+    "text": "ハナン・パチャの記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hananpachanokiroku.summary": {
+    "text": "図鑑に収められる書籍で、ハナン・パチャに関する記録を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hananpachanokiroku.body": {
+    "text": "ハナン・パチャの記録は、ゲーム内の図鑑で読める書籍コレクションの一つ。ハナン・パチャに関する記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haniitourunba.name": {
+    "text": "ハニートゥルンバ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haniitourunba.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haniitourunba.body": {
+    "text": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.panipuri.name": {
+    "text": "パニプリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.panipuri.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.panipuri.body": {
+    "text": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.babi.name": {
+    "text": "馬尾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.babi.summary": {
+    "text": "探索や製作に関係するアイテムで、荻と共に育つ紫色の植物で、荻花洲などの葦原や湿地で採集できる素材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.babi.body": {
+    "text": "荻と共に育つ紫色の植物で、荻花洲などの葦原や湿地で採集できる素材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bubble-orange.name": {
+    "text": "バブルオレンジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bubble-orange.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bubble-orange.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburusufure.name": {
+    "text": "バブルスフレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburusufure.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburusufure.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hamavaraansenki.name": {
+    "text": "ハマヴァラーン戦記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hamavaraansenki.summary": {
+    "text": "図鑑に収められる書籍で、スメールの旅行学者が雷の国を旅する娯楽小説を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hamavaraansenki.body": {
+    "text": "ハマヴァラーン戦記は、ゲーム内の図鑑で読める書籍コレクションの一つ。スメールの旅行学者が雷の国を旅する娯楽小説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hamayumi.name": {
     "text": "破魔の弓",
     "sourceHash": null,
@@ -7435,6 +13627,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hamu.name": {
+    "text": "ハム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hamu.summary": {
+    "text": "探索や製作に関係するアイテムで、燻製にした獣肉の足で、食材加工で得られる材料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hamu.body": {
+    "text": "燻製にした獣肉の足で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.haran-geppaku-futsu.name": {
     "text": "波乱月白経津",
     "sourceHash": null,
@@ -7449,6 +13659,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.haran-geppaku-futsu.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで[[crit-rate]]を33.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haneikyutouseimatori.name": {
+    "text": "半永久統制マトリックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haneikyutouseimatori.summary": {
+    "text": "強敵として戦うボスで、砂漠の古代機械の中枢で、スメールの大赤砂海に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haneikyutouseimatori.body": {
+    "text": "半永久統制マトリックスは、砂漠の古代機械の中枢で、スメールの大赤砂海に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7507,6 +13735,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.piichikokonattsuzai.name": {
+    "text": "ピーチココナッツ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piichikokonattsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piichikokonattsuzai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.biitsu.name": {
+    "text": "ビーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.biitsu.summary": {
+    "text": "探索や製作に関係するアイテムで、寒い凍土でも育つ根菜で、スネージナヤで採集できる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.biitsu.body": {
+    "text": "寒い凍土でも育つ根菜で、スネージナヤで採集できる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sakura-bloom.name": {
     "text": "緋櫻毬",
     "sourceHash": null,
@@ -7521,6 +13785,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sakura-bloom.body": {
     "text": "[[inazuma]]で採れる育成素材。鳴神島で舞う花びらに雷[[element]]を当てて採集する。神里綾華や神里綾人の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikarabita-hoshitake.name": {
+    "text": "ひからびた星茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikarabita-hoshitake.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikarabita-hoshitake.body": {
+    "text": "選択したキャラクターのHPを1回復する。スメールの星茸に炎元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7561,6 +13843,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.higenkibyoukikou.name": {
+    "text": "秘源機兵・機巧デバイス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higenkibyoukikou.summary": {
+    "text": "強敵として戦うボスで、ナタの古代秘源技術で作られた機兵の機巧デバイスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higenkibyoukikou.body": {
+    "text": "秘源機兵・機巧デバイスは、ナタの古代秘源技術で作られた機兵の機巧デバイス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higenkibyoukougyo.name": {
+    "text": "秘源機兵・統御デバイス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higenkibyoukougyo.summary": {
+    "text": "強敵として戦うボスで、ナタの古代秘源技術で作られた機兵の統御デバイスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higenkibyoukougyo.body": {
+    "text": "秘源機兵・統御デバイスは、ナタの古代秘源技術で作られた機兵の統御デバイス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hisuinohaato.name": {
+    "text": "ヒスイのハートフェザースズキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hisuinohaato.summary": {
+    "text": "釣りで得られる魚で、翡翠玉のような色つやを持つハートフェザースズキ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hisuinohaato.body": {
+    "text": "翡翠玉のような色つやを持つハートフェザースズキ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.starsealed-edict.name": {
     "text": "秘星の聖典",
     "sourceHash": null,
@@ -7575,6 +13911,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.starsealed-edict.body": {
     "text": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pita.name": {
+    "text": "ピタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pita.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pita.body": {
+    "text": "星3の料理。レシピの入手方法として「魔神任務「沈黙する知の探求者」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7615,6 +13969,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.byakuyakokukanzou.name": {
+    "text": "白夜国館蔵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.byakuyakokukanzou.summary": {
+    "text": "図鑑に収められる書籍で、淵下宮の図書館に収められていた白夜国ゆかりの書物の集まりを扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.byakuyakokukanzou.body": {
+    "text": "白夜国館蔵は、ゲーム内の図鑑で読める書籍コレクションの一つ。淵下宮の図書館に収められていた白夜国ゆかりの書物の集まりとして紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hyakkantouryuugyo.name": {
+    "text": "百花の闘流魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hyakkantouryuugyo.summary": {
+    "text": "釣りで得られる魚で、鮮やかなピンク色をした、急流を泳ぐ闘流魚と呼ばれる両生類である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hyakkantouryuugyo.body": {
+    "text": "鮮やかなピンク色をした、急流を泳ぐ闘流魚と呼ばれる両生類。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hyoufuukumikyoku.name": {
+    "text": "氷風組曲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hyoufuukumikyoku.summary": {
+    "text": "強敵として戦うボスで、氷と風を操るクロックワークの二人組と戦う、フォンテーヌのフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hyoufuukumikyoku.body": {
+    "text": "氷風組曲は、氷と風を操るクロックワークの二人組と戦う、フォンテーヌのフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.blizzard-strayer.name": {
     "text": "氷風を彷徨う勇士",
     "sourceHash": null,
@@ -7647,6 +14055,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.thundering-pulse.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida-no-yonakiuguisu.name": {
+    "text": "「ピラミダの夜鳴鶯」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida-no-yonakiuguisu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida-no-yonakiuguisu.body": {
+    "text": "選択したキャラクターのHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7701,6 +14127,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.stonehide-lawachurl.body": {
     "text": "山のような巨躯を持つヒルチャールたちの王。使用する元素への耐性が高く、戦闘開始直後に元素エンチャント状態となって攻め立ててくる。岩シールドを展開し、岩スライムの投擲や衝撃波で攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rugosishisaku.name": {
+    "text": "ヒルチャール語詩試作",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rugosishisaku.summary": {
+    "text": "図鑑に収められる書籍で、エラ・マスクが書いたヒルチャール語の詩歌を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rugosishisaku.body": {
+    "text": "ヒルチャール語詩試作は、ゲーム内の図鑑で読める書籍コレクションの一つ。エラ・マスクが書いたヒルチャール語の詩歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rushikashuu.name": {
+    "text": "ヒルチャール詩歌集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rushikashuu.summary": {
+    "text": "図鑑に収められる書籍で、学者ヤコブ・マスクによるヒルチャールの詩歌の紹介を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rushikashuu.body": {
+    "text": "ヒルチャール詩歌集は、ゲーム内の図鑑で読める書籍コレクションの一つ。学者ヤコブ・マスクによるヒルチャールの詩歌の紹介として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7827,6 +14289,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hilichurl-shooter.body": {
     "text": "テイワット全域に生息する仮面を被った魔物ヒルチャールの一種。遠距離からボウガンで狙ってくる。近づかれると距離を取ろうとする。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rushuukankousatsu.name": {
+    "text": "ヒルチャール習慣考察",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rushuukankousatsu.summary": {
+    "text": "図鑑に収められる書籍で、生態学者ヤコブ・マスクによるヒルチャール社会の習慣の考察を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hirucha-rushuukankousatsu.body": {
+    "text": "ヒルチャール習慣考察は、ゲーム内の図鑑で読める書籍コレクションの一つ。生態学者ヤコブ・マスクによるヒルチャール社会の習慣の考察として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8065,6 +14545,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fate.name": {
+    "text": "ファテ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fate.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fate.body": {
+    "text": "星2の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fatui-cryogunner.name": {
     "text": "ファデュイ先遣隊・重衛士・氷銃",
     "sourceHash": null,
@@ -8191,6 +14689,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fisshuandochippusu.name": {
+    "text": "フィッシュアンドチップス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshuandochippusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshuandochippusu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshurukoujomonogatari.name": {
+    "text": "フィッシュル皇女物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshurukoujomonogatari.summary": {
+    "text": "図鑑に収められる書籍で、皇女フィッシュルを題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fisshurukoujomonogatari.body": {
+    "text": "フィッシュル皇女物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。皇女フィッシュルを題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ballad-of-the-fjords.name": {
     "text": "フィヨルドの歌",
     "sourceHash": null,
@@ -8223,6 +14757,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.windwheel-aster.body": {
     "text": "[[mondstadt]]で採れる育成素材。風立ちの地などで採集できる花。ベネットやスクロースの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuushokuweneto.name": {
+    "text": "風蝕ウェネト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuushokuweneto.summary": {
+    "text": "強敵として戦うボスで、風元素を帯びて地中と空中を行き来する、スメール砂漠の大型魔物である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuushokuweneto.body": {
+    "text": "風蝕ウェネトは、風元素を帯びて地中と空中を行き来する、スメール砂漠の大型魔物。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8263,6 +14815,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fuujin-hyuttsupotto.name": {
+    "text": "風神ヒュッツポット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuujin-hyuttsupotto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuujin-hyuttsupotto.body": {
+    "text": "モンドの「望風海角」で会話してレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.aquila-favonia.name": {
     "text": "風鷹剣",
     "sourceHash": null,
@@ -8299,6 +14869,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.foagura-dou-fonteenu.name": {
+    "text": "フォアグラ・ドゥ・フォンテーヌ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foagura-dou-fonteenu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foagura-dou-fonteenu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foomaruhautoei.name": {
+    "text": "フォーマルハウトエイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foomaruhautoei.summary": {
+    "text": "釣りで得られる魚で、成体になると深い紫色になる、海祇島の絵巻に記録されたエイ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foomaruhautoei.body": {
+    "text": "成体になると深い紫色になる、海祇島の絵巻に記録されたエイ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fokarorusu-notameni.name": {
+    "text": "フォカロルスのために",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fokarorusu-notameni.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fokarorusu-notameni.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fonta.name": {
+    "text": "フォンタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fonta.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fonta.body": {
+    "text": "フォンテーヌで販売される飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fontaine.name": {
     "text": "フォンテーヌ",
     "sourceHash": null,
@@ -8313,6 +14955,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fontaine.body": {
     "text": "[[teyvat]]の地域の一つ。水に関わる景観を持つ地域として紹介されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontennudoubutsuguwa.name": {
+    "text": "フォンテーヌ動物寓意譚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontennudoubutsuguwa.summary": {
+    "text": "図鑑に収められる書籍で、フォンテーヌの動物たちを題材とする寓意譚を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontennudoubutsuguwa.body": {
+    "text": "フォンテーヌ動物寓意譚は、ゲーム内の図鑑で読める書籍コレクションの一つ。フォンテーヌの動物たちを題材とする寓意譚として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8371,6 +15031,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pukupukuaisukuriimu.name": {
+    "text": "プクプクアイスクリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukuaisukuriimu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukuaisukuriimu.body": {
+    "text": "星4の料理。レシピの入手方法として「2024/07/18メール配布」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukushuukuriimu.name": {
+    "text": "プクプクシュークリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukushuukuriimu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupukushuukuriimu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pushupanouta.name": {
+    "text": "プシュパの歌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pushupanouta.summary": {
+    "text": "図鑑に収められる書籍で、プシュパにまつわる歌を集めた作品を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pushupanouta.body": {
+    "text": "プシュパの歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。プシュパにまつわる歌を集めた作品として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.festering-desire.name": {
     "text": "腐植の剣",
     "sourceHash": null,
@@ -8403,6 +15117,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.martial-artist.body": {
     "text": "2セット効果で通常攻撃と重撃のダメージ+15%。4セット効果では、元素スキル発動後、通常攻撃と重撃のダメージがさらに+25%。継続時間8秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.butaniku-no-abura-itame.name": {
+    "text": "豚肉の油炒め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.butaniku-no-abura-itame.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.butaniku-no-abura-itame.body": {
+    "text": "明蘊町の宝箱などからレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuchinmitsutou.name": {
+    "text": "浮沈蜜桃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuchinmitsutou.summary": {
+    "text": "釣りで得られる魚で、桃を思わせるピンク色の体を持つコオニフグ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fuchinmitsutou.body": {
+    "text": "桃を思わせるピンク色の体を持つコオニフグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8461,6 +15211,114 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.furikasse-dou-puure.name": {
+    "text": "フリカッセ・ドゥ・プーレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furikasse-dou-puure.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furikasse-dou-puure.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puryuirootasu.name": {
+    "text": "プリュイロータス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puryuirootasu.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puryuirootasu.body": {
+    "text": "水辺で採集できる植物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furuutsunekutaa.name": {
+    "text": "フルーツネクター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furuutsunekutaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furuutsunekutaa.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bureizu-miitoshichuu.name": {
+    "text": "ブレイズ・ミートシチュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bureizu-miitoshichuu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bureizu-miitoshichuu.body": {
+    "text": "星3の料理。レシピの入手方法として「ウィッツトリの丘の宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fureimubomuzai.name": {
+    "text": "フレイムボム材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fureimubomuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fureimubomuzai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.buresutogeuo.name": {
+    "text": "ブレストゲウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.buresutogeuo.summary": {
+    "text": "釣りで得られる魚で、槍のような鼻を持つトゲウオ類の猛魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.buresutogeuo.body": {
+    "text": "槍のような鼻を持つトゲウオ類の猛魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.predator.name": {
     "text": "プレデター",
     "sourceHash": null,
@@ -8475,6 +15333,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.predator.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルで攻撃力を41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furouki.name": {
+    "text": "浮浪記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furouki.summary": {
+    "text": "図鑑に収められる書籍で、海獣に困っていた時代の璃月の船頭の伝説を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furouki.body": {
+    "text": "浮浪記は、ゲーム内の図鑑で読める書籍コレクションの一つ。海獣に困っていた時代の璃月の船頭の伝説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furosuto-buryuu.name": {
+    "text": "フロストブリュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furosuto-buryuu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furosuto-buryuu.body": {
+    "text": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8497,6 +15391,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.beekon.name": {
+    "text": "ベーコン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.beekon.summary": {
+    "text": "探索や製作に関係するアイテムで、燻製にした獣肉のリブで、食材加工で得られる材料である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.beekon.body": {
+    "text": "燻製にした獣肉のリブで、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heezerunattsuzai.name": {
+    "text": "ヘーゼルナッツ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heezerunattsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heezerunattsuzai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.jadefalls-splendor.name": {
     "text": "碧落の瓏",
     "sourceHash": null,
@@ -8515,6 +15445,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.besshiichikin.name": {
+    "text": "ベッシーチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.besshiichikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.besshiichikin.body": {
+    "text": "星4の料理。レシピの入手方法として「フォンテーヌ Lv6」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-no-komichi.name": {
+    "text": "ベリーの小径",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-no-komichi.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-no-komichi.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perinheri.name": {
+    "text": "ペリンヘリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perinheri.summary": {
+    "text": "図鑑に収められる書籍で、ペリンヘリという人物を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perinheri.body": {
+    "text": "ペリンヘリは、ゲーム内の図鑑で読める書籍コレクションの一つ。ペリンヘリという人物を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyou-no-chi.name": {
+    "text": "辺境の地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyou-no-chi.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyou-no-chi.body": {
+    "text": "スタミナを80回復する飲み物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyouyawa.name": {
+    "text": "辺境夜話",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyouyawa.summary": {
+    "text": "図鑑に収められる書籍で、辺境に伝わる夜の話を集めた物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.henkyouyawa.body": {
+    "text": "辺境夜話は、ゲーム内の図鑑で読める書籍コレクションの一つ。辺境に伝わる夜の話を集めた物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poizuntogeuo.name": {
+    "text": "ポイズントゲウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poizuntogeuo.summary": {
+    "text": "釣りで得られる魚で、毒針で知られるトゲウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poizuntogeuo.body": {
+    "text": "毒針で知られるトゲウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukunnikinen.name": {
+    "text": "暴君・金焔のクク竜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukunnikinen.summary": {
+    "text": "強敵として戦うボスで、金焔をまとう暴君のクク竜と戦う、ナタのフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukunnikinen.body": {
+    "text": "暴君・金焔のクク竜は、金焔をまとう暴君のクク竜と戦う、ナタのフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.adventurer.name": {
     "text": "冒険者",
     "sourceHash": null,
@@ -8529,6 +15585,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.adventurer.body": {
     "text": "2セット効果でHP上限+1000。4セット効果では、宝箱を開けた後の5秒間、HPの30%を徐々に回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensha-eggu-baagaa.name": {
+    "text": "冒険者エッグバーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensha-eggu-baagaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensha-eggu-baagaa.body": {
+    "text": "モンドの都市評判Lv.4報酬でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensharoarudononissshi.name": {
+    "text": "冒険者ロアルドの日誌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensharoarudononissshi.summary": {
+    "text": "図鑑に収められる書籍で、有名な冒険者ロアルドが各地で残した日誌を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukensharoarudononissshi.body": {
+    "text": "冒険者ロアルドの日誌は、ゲーム内の図鑑で読める書籍コレクションの一つ。有名な冒険者ロアルドが各地で残した日誌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8565,6 +15657,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.adventure-rank.body": {
     "text": "イベントや機能の開放条件として使われるランク。[[world-level]]を上げる条件にも含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukokunominahime.name": {
+    "text": "亡国の美奈姫",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukokunominahime.summary": {
+    "text": "図鑑に収められる書籍で、亡国の姫・美奈を描く物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boukokunominahime.body": {
+    "text": "亡国の美奈姫は、ゲーム内の図鑑で読める書籍コレクションの一つ。亡国の姫・美奈を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8767,6 +15877,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hokuchi-no-sumookuchikin.name": {
+    "text": "北地のスモークチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-no-sumookuchikin.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-no-sumookuchikin.body": {
+    "text": "風龍廃墟の宝箱からレシピを入手できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-ringo-niku-nikomi.name": {
+    "text": "北地のリンゴと肉の煮込み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-ringo-niku-nikomi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokuchi-ringo-niku-nikomi.body": {
+    "text": "モンドの都市評判Lv.1報酬でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikukatatekennogenkei.name": {
+    "text": "北陸片手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikukatatekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikukatatekennogenkei.body": {
+    "text": "片手剣の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikunagaebukinogenkei.name": {
+    "text": "北陸長柄武器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikunagaebukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikunagaebukinogenkei.body": {
+    "text": "長柄武器の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuhoukinogenkei.name": {
+    "text": "北陸法器の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuhoukinogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuhoukinogenkei.body": {
+    "text": "法器の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuyuminogenkei.name": {
+    "text": "北陸弓の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuyuminogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuyuminogenkei.body": {
+    "text": "弓の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuryoutekennogenkei.name": {
+    "text": "北陸両手剣の原型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuryoutekennogenkei.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hokurikuryoutekennogenkei.body": {
+    "text": "両手剣の鍛造に使う原型。モンド・璃月・稲妻の征討領域などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pocket-grimoire.name": {
     "text": "ポケット魔導書",
     "sourceHash": null,
@@ -8821,6 +16057,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bokobokodakku.name": {
+    "text": "ボコボコダック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bokobokodakku.summary": {
+    "text": "強敵として戦うボスで、ナタに現れる大型のアヒル型ボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bokobokodakku.body": {
+    "text": "ボコボコダックは、ナタに現れる大型のアヒル型ボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.prototype-starglitter.name": {
     "text": "星鎌・試作",
     "sourceHash": null,
@@ -8839,6 +16093,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hoshitake.name": {
+    "text": "星茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoshitake.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoshitake.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.astral-vultures-crimson-plumage.name": {
     "text": "星鷲の紅き羽",
     "sourceHash": null,
@@ -8853,6 +16125,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.astral-vultures-crimson-plumage.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。同祈願の軌定対象に選べる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bodaijuzai.name": {
+    "text": "菩提樹材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bodaijuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bodaijuzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoppouhishi.name": {
+    "text": "北方秘史",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoppouhishi.summary": {
+    "text": "図鑑に収められる書籍で、北方の秘められた歴史を題材とする書物を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoppouhishi.body": {
+    "text": "北方秘史は、ゲーム内の図鑑で読める書籍コレクションの一つ。北方の秘められた歴史を題材とする書物として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poppahaato.name": {
+    "text": "ポッポハートフェザースズキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poppahaato.summary": {
+    "text": "釣りで得られる魚で、高い航行能力を持ち激流に逆らって泳ぐハートフェザースズキ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poppahaato.body": {
+    "text": "高い航行能力を持ち激流に逆らって泳ぐハートフェザースズキ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.potetobooto.name": {
+    "text": "ポテトボート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.potetobooto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.potetobooto.body": {
+    "text": "星3の料理。レシピの入手方法として「世界任務「全能グルメチーム・収束」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8907,6 +16251,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.philanemo-mushroom.body": {
     "text": "[[mondstadt]]で採れる育成素材。建物の壁や屋根の縁に生えるキノコ。バーバラやモナの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pomu-burakku-puteingu.name": {
+    "text": "ポム・ブラック・プティング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pomu-burakku-puteingu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pomu-burakku-puteingu.body": {
+    "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8983,6 +16345,186 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.horagainozankyou.name": {
+    "text": "ホラガイの残響",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.horagainozankyou.summary": {
+    "text": "図鑑に収められる書籍で、ホラガイの残響を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.horagainozankyou.body": {
+    "text": "ホラガイの残響は、ゲーム内の図鑑で読める書籍コレクションの一つ。ホラガイの残響を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borushichi.name": {
+    "text": "ボルシチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borushichi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borushichi.body": {
+    "text": "星2の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoasshuzai.name": {
+    "text": "ホワイトアッシュ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoasshuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoasshuzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoookuzai.name": {
+    "text": "ホワイトオーク材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoookuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoookuzai.body": {
+    "text": "調度品の製作に使う木材。ナタの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitosoosu-potofu.name": {
+    "text": "ホワイトソースポトフ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitosoosu-potofu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitosoosu-potofu.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii.name": {
+    "text": "ホワイトベリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii.summary": {
+    "text": "探索や製作に関係するアイテムで、真珠のように澄んだ白色の果実で、ナド・クライで採集できる食材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii.body": {
+    "text": "真珠のように澄んだ白色の果実で、ナド・クライで採集できる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonshiifuudosuupu.name": {
+    "text": "ポワソンシーフードスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonshiifuudosuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonshiifuudosuupu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonchanteii-pai.name": {
+    "text": "ポワソンチャンティー・パイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonchanteii-pai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.powasonchanteii-pai.body": {
+    "text": "星3の料理。レシピの入手方法として「アチーブメント:魚肉よ、魚肉を入れたの」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ponkoro-wakkaringu.name": {
+    "text": "ポンコロ・ワッカリング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ponkoro-wakkaringu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ponkoro-wakkaringu.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maaweotogenshairei.name": {
+    "text": "マーウェと幻写霊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maaweotogenshairei.summary": {
+    "text": "図鑑に収められる書籍で、マーウェと幻写霊を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maaweotogenshairei.body": {
+    "text": "マーウェと幻写霊は、ゲーム内の図鑑で読める書籍コレクションの一つ。マーウェと幻写霊を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.makhaira-aquamarine.name": {
     "text": "マカイラの水色",
     "sourceHash": null,
@@ -8997,6 +16539,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.makhaira-aquamarine.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[elemental-mastery]]を165伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maguukenki.name": {
+    "text": "魔偶剣鬼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maguukenki.summary": {
+    "text": "強敵として戦うボスで、からくりの剣客の姿をした、稲妻の蛇骨鉱坑付近に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maguukenki.body": {
+    "text": "魔偶剣鬼は、からくりの剣客の姿をした、稲妻の蛇骨鉱坑付近に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.masarachiizubooru.name": {
+    "text": "マサラチーズボール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.masarachiizubooru.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.masarachiizubooru.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務「一炊の夢」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashounokatamari.name": {
+    "text": "魔晶の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashounokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashounokatamari.body": {
+    "text": "野外で採集でき、鍛造や木材変転に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9019,6 +16615,150 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mazouregatusu.name": {
+    "text": "魔像レガトゥス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mazouregatusu.summary": {
+    "text": "強敵として戦うボスで、古代の魔像の兵士で、フォンテーヌの古海付近に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mazouregatusu.body": {
+    "text": "魔像レガトゥスは、古代の魔像の兵士で、フォンテーヌの古海付近に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makkuro-tamago.name": {
+    "text": "まっくろタマゴ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makkuro-tamago.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makkuro-tamago.body": {
+    "text": "星1の料理。レシピの入手方法として「アトクパンの大地でロント挑戦クリア」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsuzai.name": {
+    "text": "松材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsuzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsuzai.body": {
+    "text": "調度品の製作に使う木材。ドラゴンスパインで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashuraputoru.name": {
+    "text": "マッシュラプトル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashuraputoru.summary": {
+    "text": "強敵として戦うボスで、草元素の力を帯びた大型キノコの魔物で、スメールに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mashuraputoru.body": {
+    "text": "マッシュラプトルは、草元素の力を帯びた大型キノコの魔物で、スメールに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake.name": {
+    "text": "松茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-awabimodoki.name": {
+    "text": "松茸のアワビもどき",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-awabimodoki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-awabimodoki.body": {
+    "text": "璃月の「望舒旅館」でレシピを購入できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-nikumaki.name": {
+    "text": "松茸の肉巻き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-nikumaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-nikumaki.body": {
+    "text": "魔神任務「留雲」でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-bataayaki.name": {
+    "text": "松茸のバター焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-bataayaki.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.matsutake-no-bataayaki.body": {
+    "text": "モンドの「鹿狩り」でレシピを購入できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.magic-guide.name": {
     "text": "魔導緒論",
     "sourceHash": null,
@@ -9037,6 +16777,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mayoerureikaku.name": {
+    "text": "迷える霊覚の修験者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mayoerureikaku.summary": {
+    "text": "強敵として戦うボスで、霊覚をめぐり迷える修験者と戦う、ナタのフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mayoerureikaku.body": {
+    "text": "迷える霊覚の修験者は、霊覚をめぐり迷える修験者と戦う、ナタのフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marukottosou.name": {
+    "text": "マルコット草",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marukottosou.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marukottosou.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marouzai.name": {
+    "text": "マロウ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marouzai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marouzai.body": {
+    "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fruit-of-fulfillment.name": {
     "text": "満悦の実",
     "sourceHash": null,
@@ -9051,6 +16845,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fruit-of-fulfillment.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.manzoku-sarada.name": {
+    "text": "満足サラダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.manzoku-sarada.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.manzoku-sarada.body": {
+    "text": "初期習得のレシピで作れる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitosoosurazania.name": {
+    "text": "ミートソースラザニア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitosoosurazania.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitosoosurazania.body": {
+    "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitorabaafesuta.name": {
+    "text": "ミートラバーフェスタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitorabaafesuta.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miitorabaafesuta.body": {
+    "text": "星4の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9091,6 +16939,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.misuteriidorinku.name": {
+    "text": "ミステリードリンク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.misuteriidorinku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.misuteriidorinku.body": {
+    "text": "星4の料理。レシピの入手方法として「「謎煙の主」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hydro-specter.name": {
     "text": "水フライム",
     "sourceHash": null,
@@ -9109,6 +16975,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.midorichouchouuo.name": {
+    "text": "緑チョウチョウウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.midorichouchouuo.summary": {
+    "text": "釣りで得られる魚で、緑色の模様を持ち好奇心旺盛なチョウチョウウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.midorichouchouuo.body": {
+    "text": "緑色の模様を持ち好奇心旺盛なチョウチョウウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minagiru-hoshitake.name": {
+    "text": "みなぎる星茸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minagiru-hoshitake.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minagiru-hoshitake.body": {
+    "text": "選択したキャラクターのHPを800回復する。スメールの星茸に雷元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minebarizai.name": {
+    "text": "ミネバリ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minebarizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minebarizai.body": {
+    "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fruitful-hook.name": {
     "text": "実りの鉤鉈",
     "sourceHash": null,
@@ -9123,6 +17043,150 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fruitful-hook.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirukiikinokokurisuputawaa.name": {
+    "text": "ミルキーキノコクリスプタワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirukiikinokokurisuputawaa.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirukiikinokokurisuputawaa.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2022/08/29)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto.name": {
+    "text": "ミント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-zerii.name": {
+    "text": "ミントゼリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-zerii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-zerii.body": {
+    "text": "星1の料理。レシピはモンドの「鹿狩り」で冒険ランク15以上になると購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-ae-mono.name": {
+    "text": "ミントの和え物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-ae-mono.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-ae-mono.body": {
+    "text": "星2の料理。レシピの入手方法として「璃月港「万民堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintobiinsuupu.name": {
+    "text": "ミントビーンスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintobiinsuupu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintobiinsuupu.body": {
+    "text": "星1の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintofuruutsuteii.name": {
+    "text": "ミントフルーツティー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintofuruutsuteii.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintofuruutsuteii.body": {
+    "text": "星3の料理。レシピの入手方法として「メールにて配布(2023/04/03)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintoberii-juusu.name": {
+    "text": "ミントベリージュース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintoberii-juusu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mintoberii-juusu.body": {
+    "text": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muun-pai.name": {
+    "text": "ムーンパイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muun-pai.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muun-pai.body": {
+    "text": "モンドの都市評判Lv.7報酬でレシピを入手できるシールド・防御強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9163,6 +17227,168 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.okisamerareshigenen.name": {
+    "text": "蝕まれし源焔の主",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.okisamerareshigenen.summary": {
+    "text": "強敵として戦うボスで、源焔を帯び蝕まれた主と戦う、ナタの征討領域の強敵である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.okisamerareshigenen.body": {
+    "text": "蝕まれし源焔の主は、源焔を帯び蝕まれた主と戦う、ナタの征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounoiwa.name": {
+    "text": "無相の岩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounoiwa.summary": {
+    "text": "強敵として戦うボスで、岩元素の高純度元素生命体で、璃月の孤雲閣に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounoiwa.body": {
+    "text": "無相の岩は、岩元素の高純度元素生命体で、璃月の孤雲閣に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokaze.name": {
+    "text": "無相の風",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokaze.summary": {
+    "text": "強敵として戦うボスで、風元素の高純度元素生命体で、モンドの望風山地に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokaze.body": {
+    "text": "無相の風は、風元素の高純度元素生命体で、モンドの望風山地に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokaminari.name": {
+    "text": "無相の雷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokaminari.summary": {
+    "text": "強敵として戦うボスで、雷元素の高純度元素生命体で、モンドの達達ウパ山地に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokaminari.body": {
+    "text": "無相の雷は、雷元素の高純度元素生命体で、モンドの達達ウパ山地に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokusa.name": {
+    "text": "無相の草",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokusa.summary": {
+    "text": "強敵として戦うボスで、草元素の高純度元素生命体で、スメールに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokusa.body": {
+    "text": "無相の草は、草元素の高純度元素生命体で、スメールに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokoori.name": {
+    "text": "無相の氷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokoori.summary": {
+    "text": "強敵として戦うボスで、氷元素の高純度元素生命体で、ドラゴンスパインに現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounokoori.body": {
+    "text": "無相の氷は、氷元素の高純度元素生命体で、ドラゴンスパインに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounohonoo.name": {
+    "text": "無相の炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounohonoo.summary": {
+    "text": "強敵として戦うボスで、炎元素の高純度元素生命体で、稲妻の神無塚に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounohonoo.body": {
+    "text": "無相の炎は、炎元素の高純度元素生命体で、稲妻の神無塚に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounomizu.name": {
+    "text": "無相の水",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounomizu.summary": {
+    "text": "強敵として戦うボスで、水元素の高純度元素生命体で、稲妻の珊瑚宮付近に現れるフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushounomizu.body": {
+    "text": "無相の水は、水元素の高純度元素生命体で、稲妻の珊瑚宮付近に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mukuhyoukanozuishin.name": {
+    "text": "霧氷花の花蕊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mukuhyoukanozuishin.summary": {
+    "text": "探索や製作に関係するアイテムで、氷に閉ざされた花の蕊で、霧氷花に炎元素を当てると採取できる素材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mukuhyoukanozuishin.body": {
+    "text": "氷に閉ざされた花の蕊で、霧氷花に炎元素を当てると採取できる素材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dull-blade.name": {
     "text": "無鋒の剣",
     "sourceHash": null,
@@ -9181,6 +17407,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.murasakisuishounokatamari.name": {
+    "text": "紫水晶の塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.murasakisuishounokatamari.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.murasakisuishounokatamari.body": {
+    "text": "野外で採集でき、鍛造や合成に使う鉱石。鳴神島が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.murasakichouchouuo.name": {
+    "text": "紫チョウチョウウオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.murasakichouchouuo.summary": {
+    "text": "釣りで得られる魚で、京紫の模様を持ち群れで行動するチョウチョウウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.murasakichouchouuo.body": {
+    "text": "京紫の模様を持ち群れで行動するチョウチョウウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.namecard.name": {
     "text": "名刺の飾り紋",
     "sourceHash": null,
@@ -9195,6 +17457,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.namecard.body": {
     "text": "都市評判の報酬などで獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.medoviku.name": {
+    "text": "メドヴィク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.medoviku.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.medoviku.body": {
+    "text": "星3の料理。レシピの入手方法として「スネージナヤ・グラード「セラーガーデン・レストラン」で購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meramerahaato.name": {
+    "text": "メラメラハートフェザースズキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meramerahaato.summary": {
+    "text": "釣りで得られる魚で、太陽に似た色で目立つハートフェザースズキ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meramerahaato.body": {
+    "text": "太陽に似た色で目立つハートフェザースズキ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mentemashinariinosenkoutsurie.name": {
+    "text": "メンテマシナリーの閃光釣り餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mentemashinariinosenkoutsurie.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mentemashinariinosenkoutsurie.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9253,6 +17569,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.moramiito.name": {
+    "text": "モラミート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moramiito.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moramiito.body": {
+    "text": "獣肉と小麦粉を使って調理する料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morinokaze.name": {
+    "text": "森の風",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morinokaze.summary": {
+    "text": "図鑑に収められる書籍で、モンドの無名の吟遊詩人たちの詩を集めた詩集を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morinokaze.body": {
+    "text": "森の風は、ゲーム内の図鑑で読める書籍コレクションの一つ。モンドの無名の吟遊詩人たちの詩を集めた詩集として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morusu.name": {
+    "text": "モルス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morusu.body": {
+    "text": "星3の料理。レシピの入手方法として「スネージナヤ・グラードの「クワスニク」より購入」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mondstadt.name": {
     "text": "モンド",
     "sourceHash": null,
@@ -9267,6 +17637,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mondstadt.body": {
     "text": "[[teyvat]]の地域の一つ。公式の世界紹介では自由の都として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondotawaa.name": {
+    "text": "モンドタワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondotawaa.summary": {
+    "text": "図鑑に収められる書籍で、貴族の圧政の時代を舞台に、少女と孤児の出会いを描く歴史小説を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondotawaa.body": {
+    "text": "モンドタワーは、ゲーム内の図鑑で読める書籍コレクションの一つ。貴族の圧政の時代を舞台に、少女と孤児の出会いを描く歴史小説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-hasshudopoteto.name": {
+    "text": "モンド風ハッシュドポテト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-hasshudopoteto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-hasshudopoteto.body": {
+    "text": "秘境「北風の狼の神殿」でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-yakizakana.name": {
+    "text": "モンド風焼き魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-yakizakana.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondo-fuu-yakizakana.body": {
+    "text": "初期習得のレシピで作れる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9343,6 +17767,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yashizai.name": {
+    "text": "ヤシ材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yashizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yashizai.body": {
+    "text": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ring-of-yaxche.name": {
     "text": "ヤシュチェの環",
     "sourceHash": null,
@@ -9379,6 +17821,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yamigakurenogeijuu.name": {
+    "text": "山隠れの猊獣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamigakurenogeijuu.summary": {
+    "text": "強敵として戦うボスで、沈玉の谷の山中に隠れる猊獣と戦うフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamigakurenogeijuu.body": {
+    "text": "山隠れの猊獣は、沈玉の谷の山中に隠れる猊獣と戦うフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamasachi-no-men.name": {
+    "text": "山幸の麺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamasachi-no-men.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamasachi-no-men.body": {
+    "text": "璃月の軽策荘にいるNPC小白からレシピを購入できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamanououdonshoku.name": {
+    "text": "山の王・貪食のユムカ竜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamanououdonshoku.summary": {
+    "text": "強敵として戦うボスで、ナタの山の王と呼ばれる貪食のユムカ竜と戦うフィールドボスである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamanououdonshoku.body": {
+    "text": "山の王・貪食のユムカ竜は、ナタの山の王と呼ばれる貪食のユムカ竜と戦うフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fang-of-the-mountain-king.name": {
     "text": "山の王の長牙",
     "sourceHash": null,
@@ -9411,6 +17907,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.archaic-petra.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は岩元素ダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-mi.name": {
+    "text": "夕暮れの実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-mi.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-mi.body": {
+    "text": "選択したキャラクターのHPを300回復する。料理や食材加工にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuukoukeiseki.name": {
+    "text": "幽光蛍石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuukoukeiseki.summary": {
+    "text": "探索や製作に関係するアイテムで、闇域の影響で生まれたとされる奇妙な蛍石である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuukoukeiseki.body": {
+    "text": "闇域の影響で生まれたとされる奇妙な蛍石。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9469,6 +18001,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yukidamabana.name": {
+    "text": "雪玉花",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yukidamabana.summary": {
+    "text": "探索や製作に関係するアイテムで、花序が球形で雪が積もると雪玉のように見える、スネージナヤの花である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yukidamabana.body": {
+    "text": "花序が球形で雪が積もると雪玉のように見える、スネージナヤの花。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.yuki-ni-shizumu-kokoro.name": {
     "text": "雪に沈む心",
     "sourceHash": null,
@@ -9487,6 +18037,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yukinokimi.name": {
+    "text": "雪ノ君",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yukinokimi.summary": {
+    "text": "釣りで得られる魚で、雪山に長く生息し穏やかな性格を持つ珍しいトゲウオ類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yukinokimi.body": {
+    "text": "雪山に長く生息し穏やかな性格を持つ珍しいトゲウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.rust.name": {
     "text": "弓蔵",
     "sourceHash": null,
@@ -9501,6 +18069,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rust.body": {
     "text": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemizai.name": {
+    "text": "夢見材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemizai.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemizai.body": {
+    "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9541,6 +18127,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yoxtsuparainoitsuwa.name": {
+    "text": "酔っぱらいの逸話",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yoxtsuparainoitsuwa.summary": {
+    "text": "図鑑に収められる書籍で、モンドに伝わる、酔っぱらいと飢えた狼の物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yoxtsuparainoitsuwa.body": {
+    "text": "酔っぱらいの逸話は、ゲーム内の図鑑で読める書籍コレクションの一つ。モンドに伝わる、酔っぱらいと飢えた狼の物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nightweavers-looking-glass.name": {
     "text": "夜を紡ぐ天鏡",
     "sourceHash": null,
@@ -9559,6 +18163,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.raionkengen.name": {
+    "text": "雷音権現",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raionkengen.summary": {
+    "text": "強敵として戦うボスで、雷鳥の怒りから生まれたとされる、稲妻の清籟島に現れる元素生命である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raionkengen.body": {
+    "text": "雷音権現は、雷鳥の怒りから生まれたとされる、稲妻の清籟島に現れる元素生命。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.echoes-of-an-offering.name": {
     "text": "来歆の余響",
     "sourceHash": null,
@@ -9573,6 +18195,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.echoes-of-an-offering.body": {
     "text": "2セット効果で攻撃力+18%。4セット効果では、通常攻撃が命中すると36%の確率で「幽谷祭祀」が発動し、通常攻撃ダメージが攻撃力の70%分アップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimugi.name": {
+    "text": "ライ麦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimugi.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimugi.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimeisen.name": {
+    "text": "雷鳴仙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimeisen.summary": {
+    "text": "釣りで得られる魚で、雷元素が集まる水域を好む、稲妻で見られるチョウチョウウオ類の珍しい魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raimeisen.body": {
+    "text": "雷元素が集まる水域を好む、稲妻で見られるチョウチョウウオ類の珍しい魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9613,6 +18271,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.razuberii.name": {
+    "text": "ラズベリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.razuberii.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.razuberii.body": {
+    "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ratatouiyu-tassesu.name": {
+    "text": "ラタトゥイユ・タッセス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ratatouiyu-tassesu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ratatouiyu-tassesu.body": {
+    "text": "星2の料理。レシピの入手方法として「世界任務「花咲き誇る芝生にて」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.snare-hook.name": {
     "text": "羅網の針",
     "sourceHash": null,
@@ -9631,6 +18325,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ranginuinosoko.name": {
+    "text": "ランギヌイの底",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranginuinosoko.summary": {
+    "text": "図鑑に収められる書籍で、ランギヌイの底を題材とする物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranginuinosoko.body": {
+    "text": "ランギヌイの底は、ゲーム内の図鑑で読める書籍コレクションの一つ。ランギヌイの底を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranbadofisshurooru.name": {
+    "text": "ランバドフィッシュロール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranbadofisshurooru.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ranbadofisshurooru.body": {
+    "text": "星1の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.liyue.name": {
     "text": "璃月",
     "sourceHash": null,
@@ -9645,6 +18375,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.liyue.body": {
     "text": "[[teyvat]]の地域の一つ。公式の世界紹介では港を擁する商業都市として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riiyue-sanshi.name": {
+    "text": "璃月三糸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riiyue-sanshi.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riiyue-sanshi.body": {
+    "text": "璃月港の「万民堂」でレシピを購入できるシールド強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riyuufuudoshi.name": {
+    "text": "璃月風土誌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riyuufuudoshi.summary": {
+    "text": "図鑑に収められる書籍で、璃月の風土や風習を記した著書を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riyuufuudoshi.body": {
+    "text": "璃月風土誌は、ゲーム内の図鑑で読める書籍コレクションの一つ。璃月の風土や風習を記した著書として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9739,6 +18505,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ryoushi-toosuto.name": {
+    "text": "漁師トースト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryoushi-toosuto.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryoushi-toosuto.body": {
+    "text": "初期習得のレシピで作れる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.compound-bow.name": {
     "text": "リングボウ",
     "sourceHash": null,
@@ -9753,6 +18537,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.compound-bow.body": {
     "text": "Lv.90時の基礎攻撃力は454。同レベルで物理ダメージを69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ringo.name": {
+    "text": "リンゴ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ringo.summary": {
+    "text": "採集でき、食べるとHPを回復する食材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ringo.body": {
+    "text": "選択したキャラクターのHPを300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9843,6 +18645,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lumidouce-bell.body": {
     "text": "[[fontaine]]で採れる育成素材。地上の草地などに咲く花。リネットやシュヴルーズの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruriguppii.name": {
+    "text": "琉璃グッピー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruriguppii.summary": {
+    "text": "釣りで得られる魚で、琉璃の名を持つグッピー類の魚である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruriguppii.body": {
+    "text": "琉璃の名を持つグッピー類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9955,6 +18775,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.reisei-niku-moriawase.name": {
+    "text": "冷製肉盛り合わせ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reisei-niku-moriawase.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reisei-niku-moriawase.body": {
+    "text": "秘境「鷹の門」でレシピを入手できる物理ダメージ強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.harbinger-of-dawn.name": {
     "text": "黎明の神剣",
     "sourceHash": null,
@@ -9969,6 +18807,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.harbinger-of-dawn.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルで会心ダメージを46.9%伸ばせる。装備者のHPが一定割合を超えている間、会心率が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reimousannoyawa.name": {
+    "text": "霊濛山の夜話",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reimousannoyawa.summary": {
+    "text": "図鑑に収められる書籍で、霊濛山に伝わる夜の話を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.reimousannoyawa.body": {
+    "text": "霊濛山の夜話は、ゲーム内の図鑑で読める書籍コレクションの一つ。霊濛山に伝わる夜の話として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10005,6 +18861,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.seasoned-hunters-bow.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は243。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.retsuenkanozuishin.name": {
+    "text": "烈焔花の花蕊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.retsuenkanozuishin.summary": {
+    "text": "探索や製作に関係するアイテムで、燃える花の蕊で、烈焔花に水や氷元素を当てると採取できる素材である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.retsuenkanozuishin.body": {
+    "text": "燃える花の蕊で、烈焔花に水や氷元素を当てると採取できる素材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10063,6 +18937,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.remuriaaishireki.name": {
+    "text": "レムリア衰亡史",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.remuriaaishireki.summary": {
+    "text": "図鑑に収められる書籍で、古代レムリアの衰亡を記した歴史書を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.remuriaaishireki.body": {
+    "text": "レムリア衰亡史は、ゲーム内の図鑑で読める書籍コレクションの一つ。古代レムリアの衰亡を記した歴史書として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.range-gauge.name": {
     "text": "レンジゲージ",
     "sourceHash": null,
@@ -10077,6 +18969,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.range-gauge.body": {
     "text": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.renshinju.name": {
+    "text": "連心珠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.renshinju.summary": {
+    "text": "図鑑に収められる書籍で、海女の梓心と数珠をめぐる婚姻の物語を扱う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.renshinju.body": {
+    "text": "連心珠は、ゲーム内の図鑑で読める書籍コレクションの一つ。海女の梓心と数珠をめぐる婚姻の物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10117,6 +19027,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.roozushurikando.name": {
+    "text": "ローズシュリカンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.roozushurikando.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.roozushurikando.body": {
+    "text": "星2の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokku-dango-gyuunyuu.name": {
+    "text": "ロック団子牛乳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokku-dango-gyuunyuu.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokku-dango-gyuunyuu.body": {
+    "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.romaritime-flower.name": {
     "text": "ロマリタイムフラワー",
     "sourceHash": null,
@@ -10131,6 +19077,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.romaritime-flower.body": {
     "text": "[[fontaine]]で採れる育成素材。地上で閉じている花には水[[element]]を当てると採集できる。フレミネやシグウィンの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.waamunogijie.name": {
+    "text": "ワームの疑似餌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.waamunogijie.summary": {
+    "text": "探索や製作に関係するアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.waamunogijie.body": {
+    "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10153,6 +19117,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wani-no-hoshiniku.name": {
+    "text": "ワニの干し肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wani-no-hoshiniku.summary": {
+    "text": "使用できる食べ物・飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wani-no-hoshiniku.body": {
+    "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.primordial-jade-winged-spear.name": {
     "text": "和璞鳶",
     "sourceHash": null,
@@ -10167,6 +19149,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.primordial-jade-winged-spear.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで[[crit-rate]]を22.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wandaabokkusu.name": {
+    "text": "ワンダーボックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wandaabokkusu.summary": {
+    "text": "食材を使って作る料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wandaabokkusu.body": {
+    "text": "星3の料理。レシピの入手方法として「2024/09/27Webイベント」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
