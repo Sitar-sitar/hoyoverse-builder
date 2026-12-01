@@ -163,6 +163,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.aoyoriideshigenon.name": {
+    "text": "青より出でし玄音",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aoyoriideshigenon.summary": {
+    "text": "音動機蒼き波の霊器を改良できるキット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aoyoriideshigenon.body": {
+    "text": "青溟秘境で入手した特殊な音動機キットで、音動機蒼き波の霊器のエーテル共鳴性能を向上させられる。イベント空明尋剣録の期間限定報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.akaki-tsubasa-no-yasoukyoku.name": {
     "text": "赤き翼の夜想曲",
     "sourceHash": null,
@@ -253,6 +271,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.akeraretabusshi.name": {
+    "text": "開けられた物資",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.akeraretabusshi.summary": {
+    "text": "TVアレイモードですでに開けられた物資の箱。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.akeraretabusshi.body": {
+    "text": "すでに開けられた後の物資箱で、中にはエーテルを纏った空気だけが残っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ahriman.name": {
     "text": "アフリマン",
     "sourceHash": null,
@@ -339,6 +375,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.amillion.body": {
     "text": "編成に加えられる[[bangboo]]。機関銃で物理ダメージを与える。[[cunning-hares]]と組むと敵の数に応じて連携攻撃を強化できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ayashiibonpushounin.name": {
+    "text": "怪しいボンプ商人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ayashiibonpushounin.summary": {
+    "text": "ホロウ見聞に登場する商品の値段が相場の3倍のボンプ商人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ayashiibonpushounin.body": {
+    "text": "取引ができるボンプ商人で商品の値段は相場の3倍とされ、冷やかしお断りという文句が遠くからでも聞こえてくるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -487,6 +541,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.anzenneria.name": {
+    "text": "安全エリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anzenneria.summary": {
+    "text": "TVアレイモードでストレス値を下げられるエリア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anzenneria.body": {
+    "text": "外部の危険と悪意を遮断したエリアで、時間をかけて回復するとストレス値をダウンできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.iiemupiigureneedo.name": {
     "text": "EMPグレネード",
     "sourceHash": null,
@@ -523,6 +595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ikidomari.name": {
+    "text": "行き止まり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikidomari.summary": {
+    "text": "TVアレイモードでホロウ最強の敵との戦闘が発生する脅威。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikidomari.body": {
+    "text": "ホロウ最強の敵との戦闘を示す脅威マスで、調査員の宿敵でありホロウの主でもある相手にあたる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ikirukibounohonoo.name": {
     "text": "生きる希望の炎",
     "sourceHash": null,
@@ -537,6 +627,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ikirukibounohonoo.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は失ったHP10%につき与ダメージを5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.isan.name": {
+    "text": "遺産",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.isan.summary": {
+    "text": "TVアレイモードでディニーを獲得できるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.isan.body": {
+    "text": "獲得するとディニーが手に入るリソースで、滅亡した都市文明の遺産とされる銀色のコインにあたる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -865,6 +973,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ushinawarenudoushin.name": {
+    "text": "失われぬ童心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ushinawarenudoushin.summary": {
+    "text": "音動機ドンカツエコーの改良に使用できるキット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ushinawarenudoushin.body": {
+    "text": "叩くと心地よい音色を奏でる特殊な音動機キットで、音動機ドンカツエコーの共鳴性能を改良できる。イベントの期間限定報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.woodpecker-electro.name": {
     "text": "ウッドペッカー・エレクトロ",
     "sourceHash": null,
@@ -969,6 +1095,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.yunkui-tales.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果はHPを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.unmeiwokaeruichibetsu.name": {
+    "text": "運命を変える一瞥",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.unmeiwokaeruichibetsu.summary": {
+    "text": "ホロウ見聞に登場する白浪病院の災難を伝える映像にまつわる出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.unmeiwokaeruichibetsu.body": {
+    "text": "画面に白浪病院へ降りかかった災難を報道する映像が流れる出来事で、その一瞥が今夜のステージに輝くはずだった新星の運命を変えたとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1351,6 +1495,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eeterujozai.name": {
+    "text": "エーテル助剤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterujozai.summary": {
+    "text": "ドライバディスクの経験値を2000Pt上げる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterujozai.body": {
+    "text": "ドライバディスク強化用のコーティング剤で、ホロウから取り出されたエーテル資源をより深いホロウ探索に使う例とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.eeteru-denkaieki.name": {
     "text": "エーテル電解液",
     "sourceHash": null,
@@ -1401,6 +1563,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.eeterunenryou.body": {
     "text": "ホロウのTVアレイモードに登場する要素。発電機にエネルギーを供給できる燃料缶。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterunotsuyu.name": {
+    "text": "エーテルの露",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterunotsuyu.summary": {
+    "text": "TVアレイモードで行動不能のメンバーを復活できる場所。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterunotsuyu.body": {
+    "text": "行動不能になったメンバーを復活できる休憩場所で、ホロウが残した生存の機会にたとえられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1585,6 +1765,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.erebeetaa.name": {
+    "text": "エレベーター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.erebeetaa.summary": {
+    "text": "TVアレイモードでホロウの深層へ進む地点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.erebeetaa.body": {
+    "text": "ホロウのさらに深い層へ移動するための地点で、進行方向を確認して進む際に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.the-simmering-pot.name": {
     "text": "炎々沸々鍋一丁",
     "sourceHash": null,
@@ -1675,6 +1873,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ouenyousei.name": {
+    "text": "応援要請",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ouenyousei.summary": {
+    "text": "零号ホロウでエージェント1人をチームに加入させる出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ouenyousei.body": {
+    "text": "エージェント1人をチームに加入させる零号ホロウの出来事で、まだ仲間がいるため全力を尽くしたと思うのは早いとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.oukyuukyoukasouchi.name": {
     "text": "応急強化装置",
     "sourceHash": null,
@@ -1725,6 +1941,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.oda-bogyakusha.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は氷・物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ookushonnoshoutaijou.name": {
+    "text": "オークションの招待状",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ookushonnoshoutaijou.summary": {
+    "text": "オークション会場に入るための招待状。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ookushonnoshoutaijou.body": {
+    "text": "オークション会場に入るための招待状で、丁寧に作られておりほのかに香りがするとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oodaameidofurawaagifuto.name": {
+    "text": "オーダーメイドフラワーギフト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oodaameidofurawaagifuto.summary": {
+    "text": "使用するとエーテル電池などが獲得できる誕生日の贈り物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oodaameidofurawaagifuto.body": {
+    "text": "使用するとエーテル電池とケーキの記念品を獲得できる品で、ユーザーの誕生日にまつわる贈り物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1927,6 +2179,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.onshinfutsuu.name": {
+    "text": "音信不通",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onshinfutsuu.summary": {
+    "text": "TVアレイモードでストレス値が上がるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onshinfutsuu.body": {
+    "text": "周囲にいた仲間の声が一瞬で途絶える出来事で、発生するとストレス値がアップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.w-engine.name": {
     "text": "音動機",
     "sourceHash": null,
@@ -2067,6 +2337,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ondouki-you-chikudenchi.body": {
     "text": "[[w-engine]]の経験値を100Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondoukiyontakugifutobokkusu.name": {
+    "text": "音動機4択ギフトボックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondoukiyontakugifutobokkusu.summary": {
+    "text": "音動機の中から1つを選んで獲得できるボックス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ondoukiyontakugifutobokkusu.body": {
+    "text": "使用するとザ・ボールトやデマラ式電池II型など音動機の中から1つを選んで獲得できる特注ボックスで、パックストアで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2503,6 +2791,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kasokajozai.name": {
+    "text": "可塑化助剤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasokajozai.summary": {
+    "text": "ドライバディスクの経験値を100Pt上げる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasokajozai.body": {
+    "text": "ドライバディスク強化用のコーティング剤で、ディスクにある程度の侵蝕耐性を与える。区域防衛や模擬実戦、雑貨店、ドライバディスクの分解で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kataikouseki.name": {
     "text": "固い鉱石",
     "sourceHash": null,
@@ -2571,6 +2877,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.snap.body": {
     "text": "編成に加えられる[[bangboo]]。味方の回避反撃や支援行動を撮影し、撮影したメンバーの与ダメージを強化する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinee.name": {
+    "text": "ガチャマシーン-A",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinee.summary": {
+    "text": "TVアレイモードでA級レゾブレムを獲得できる設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinee.body": {
+    "text": "使うとA級レゾブレムを獲得できる設備で、その探索中の一時的な助力として扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinesu.name": {
+    "text": "ガチャマシーン-S",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinesu.summary": {
+    "text": "TVアレイモードでS級レゾブレムを獲得できる設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinesu.body": {
+    "text": "使うとS級レゾブレムを獲得できる設備で、その探索中の一時的な助力として扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinbii.name": {
+    "text": "ガチャマシーン-B",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinbii.summary": {
+    "text": "TVアレイモードでB級レゾブレムを獲得できる設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinbii.body": {
+    "text": "使うとB級レゾブレムを獲得できる設備で、その探索中の一時的な助力として扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinbonpu.name": {
+    "text": "ガチャマシーン-ボンプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinbonpu.summary": {
+    "text": "TVアレイモードでS級ボンプを獲得できる設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gachamashiinbonpu.body": {
+    "text": "使うとS級ボンプを一時的な戦力として獲得できる設備で、永続的に所持できるものではない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasseikakesshou.name": {
+    "text": "活性化結晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasseikakesshou.summary": {
+    "text": "ホロウ見聞に登場する強烈な波動を放つエーテル結晶群。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasseikakesshou.body": {
+    "text": "強烈な波動を放つエーテル結晶群で、侵蝕反応は安全レベルに保たれているが副作用を無視し続けるとどうなるかは示されていない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2665,6 +3061,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kapuserutoi.name": {
+    "text": "カプセルトイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kapuserutoi.summary": {
+    "text": "TVアレイモードでレゾブレムを獲得できるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kapuserutoi.body": {
+    "text": "使うとレゾブレムを獲得できるリソースで、得られる効果はその探索中の一時的な助力として扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sharkboo.name": {
     "text": "ガブットボンプ",
     "sourceHash": null,
@@ -2679,6 +3093,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sharkboo.body": {
     "text": "編成に加えられる[[bangboo]]。追尾トラップを設置し、敵に氷ダメージを与えて[[attribute-anomaly]]蓄積を増やす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karakuri.name": {
+    "text": "からくり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karakuri.summary": {
+    "text": "TVアレイモードで3つ集めると対応するドアを開ける部品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karakuri.body": {
+    "text": "3つ集めることで対応する封鎖ドアを開けられる部品で、ほぞ継ぎの技法にたとえられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2845,6 +3277,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gankonashougaibutsu.name": {
+    "text": "頑固な障害物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gankonashougaibutsu.summary": {
+    "text": "TVアレイモードで道路を塞ぐ障害物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gankonashougaibutsu.body": {
+    "text": "堅固な壁や焼け焦げた廃墟など、行く手を阻む障害物で、そのままでは通り抜けられない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kansatsupointo.name": {
     "text": "観察ポイント",
     "sourceHash": null,
@@ -2881,6 +3331,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kansokusuteeshon.name": {
+    "text": "観測ステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kansokusuteeshon.summary": {
+    "text": "TVアレイモードでホロウの観測データが得られる施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kansokusuteeshon.body": {
+    "text": "ホロウの観測データを扱う施設で、キャロットを育てる土壌と養分にたとえられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shock.name": {
     "text": "感電",
     "sourceHash": null,
@@ -2895,6 +3363,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shock.body": {
     "text": "電気属性の[[attribute-anomaly|状態異常]]によって発生し、一定時間、敵が攻撃を受けると電気属性ダメージを与える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.giakoinnohako.name": {
+    "text": "ギアコインの箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.giakoinnohako.summary": {
+    "text": "TVアレイモードで大量のギアコインを獲得できるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.giakoinnohako.body": {
+    "text": "開けると大量のギアコインを獲得できる箱で、そのホロウ内での通貨を一気に増やせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2935,6 +3421,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kiki.name": {
+    "text": "危機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kiki.summary": {
+    "text": "TVアレイモードで通常の敵との戦闘が発生する脅威。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kiki.body": {
+    "text": "通常の敵との戦闘を示す脅威マスで、強くはないが数の多い敵との遭遇を避けられないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.deadly-assault.name": {
     "text": "危局強襲戦",
     "sourceHash": null,
@@ -2967,6 +3471,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kikennauehemukausakeme.body": {
     "text": "ホロウのTVアレイモードに登場する要素。上層につながる裂け目で、通るには戦闘のクリアが必要。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikennataagetto.name": {
+    "text": "危険なターゲット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikennataagetto.summary": {
+    "text": "TVアレイモードで勝利すると目標地点へ到達できる特殊戦闘。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kikennataagetto.body": {
+    "text": "勝利すると任務の目標地点へ到達できる特殊戦闘で、待ち構える相手を倒す必要がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3169,6 +3691,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kisoryuumeichippu.name": {
+    "text": "基礎流明チップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisoryuumeichippu.summary": {
+    "text": "流明属性のスキル育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kisoryuumeichippu.body": {
+    "text": "流明属性エージェントのスキルレベルを上げるための基礎のシミュレーションチップで、模擬実戦のエージェントスキルや分解で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.precious-fossilized-core.name": {
     "text": "貴重な石化コア",
     "sourceHash": null,
@@ -3187,6 +3727,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kidou.name": {
+    "text": "軌道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kidou.summary": {
+    "text": "TVアレイモードで軌道の端まで高速移動できるギミック。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kidou.body": {
+    "text": "敷かれた軌道に沿って端まで高速で移動できるギミックで、長い区間の移動を短縮できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kidoutai-herumetto.name": {
     "text": "機動隊ヘルメット",
     "sourceHash": null,
@@ -3201,6 +3759,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kidoutai-herumetto.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時、チーム全体に自身の防御力150%分のシールドを生成する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinennosuraisukeeki.name": {
+    "text": "記念のスライスケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinennosuraisukeeki.summary": {
+    "text": "パエトーンお誕生日準備委員会が作った一切れのケーキ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinennosuraisukeeki.body": {
+    "text": "キャラメルソースケーキを使用すると獲得できる記念品で、その精確な作り方は新エリー都最強の人工知能が検索・比較して選んだものとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kibandamemo.name": {
+    "text": "黄ばんだメモ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kibandamemo.summary": {
+    "text": "ホロウ見聞に登場する再生坑道に落ちていたメモ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kibandamemo.body": {
+    "text": "再生坑道の中に落ちていた情報が記録されたメモで、再び日の目を見るにはさらに地底へ潜る必要があるかもしれないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimaenoiibonpushounin.name": {
+    "text": "気前のいいボンプ商人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimaenoiibonpushounin.summary": {
+    "text": "ホロウ見聞に登場する商品が半額のボンプ商人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimaenoiibonpushounin.body": {
+    "text": "取引ができるボンプ商人で商品は半額とされ、疲れ果てたホロウ探索者に割引価格で商品を提供してくれる慈善的な存在とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3241,6 +3853,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kimyounakesshou.name": {
+    "text": "奇妙な結晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounakesshou.summary": {
+    "text": "零号ホロウに存在する未知の結晶体。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimyounakesshou.body": {
+    "text": "零号ホロウに存在する未知の結晶体で、どんな資料やファイルにも該当する記録はない。危険性の高いエーテリアス共生体ニネヴェと何か関係があるようだとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.cannon-rotor.name": {
     "text": "キャノンローラー",
     "sourceHash": null,
@@ -3277,6 +3907,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyaramerusoosukeeki.name": {
+    "text": "キャラメルソースケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyaramerusoosukeeki.summary": {
+    "text": "パエトーンお誕生日準備委員会が作ったカットケーキ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyaramerusoosukeeki.body": {
+    "text": "使用することでエーテル電池と記念のスライスケーキを獲得できるケーキで、ユーザーの誕生日にまつわる品。主人公の選択で説明が異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.candle-trick.name": {
     "text": "キャンドル・トリック",
     "sourceHash": null,
@@ -3295,6 +3943,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyuukeieria.name": {
+    "text": "休憩エリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuukeieria.summary": {
+    "text": "TVアレイモードでHPを回復できるエリア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuukeieria.body": {
+    "text": "HPを回復できるエリアで、体を休めるための場所として機能する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuuchi.name": {
+    "text": "窮地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuuchi.summary": {
+    "text": "TVアレイモードで手強い敵との戦闘が発生する脅威。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuuchi.body": {
+    "text": "手強い敵との戦闘を示す脅威マスで、舐めてかかると痛い目に遭う相手とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kyuuto-kanraku.name": {
     "text": "旧都陥落",
     "sourceHash": null,
@@ -3309,6 +3993,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kyuuto-kanraku.body": {
     "text": "零号ホロウが急激に拡大し、旧都を放棄する事態となった。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuunanshingou.name": {
+    "text": "救難信号",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuunanshingou.summary": {
+    "text": "ホロウ見聞に登場する助けを求める信号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuunanshingou.body": {
+    "text": "助けを求める信号を受信する出来事で、前方に人影はなく、それが迷える者からの信号か罠かは前進した先で分かる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3345,6 +4047,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.marcato-desire.body": {
     "text": "「強攻」の[[specialty|特性]]に対応する[[w-engine]]。Ver.1.4のアップデートで追加された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinbureizuuddo.name": {
+    "text": "協会記念コイン・ブレイズウッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinbureizuuddo.summary": {
+    "text": "ブレイズウッドの箱の賢者と交換できる記念コイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinbureizuuddo.body": {
+    "text": "特殊な記念コインで、ブレイズウッドにいる箱の賢者とアイテム交換ができる。ブレイズウッド探索で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinpouto.name": {
+    "text": "協会記念コイン・ポート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinpouto.summary": {
+    "text": "ポート・エルピスの箱の賢者と交換できる記念コイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinpouto.body": {
+    "text": "特殊な記念コインで、ポート・エルピスにいる箱の賢者とアイテム交換ができる。ポート・エルピス探索で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinrumina.name": {
+    "text": "協会記念コイン・ルミナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinrumina.summary": {
+    "text": "ルミナスクエアの箱の賢者と交換できる記念コイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaikinenkoinrumina.body": {
+    "text": "特殊な記念コインで、ルミナスクエアにいる箱の賢者とアイテム交換ができる。ルミナスクエア探索で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaiyuuki.name": {
+    "text": "鏡花異遊記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaiyuuki.summary": {
+    "text": "子虚と共に完成させた物語。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoukaiyuuki.body": {
+    "text": "子虚と共に完成させた物語で、確実に存在しているとされる。イベント鏡花異遊記で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3691,6 +4465,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyojuu.name": {
+    "text": "巨獣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyojuu.summary": {
+    "text": "ホロウ見聞に登場するホロウの中で死を遂げた鋼鉄の巨獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyojuu.body": {
+    "text": "最強と謳われた鋼鉄の巨獣で、ホロウの中で無念の死を遂げたが、その物語は終わっておらず今も一風変わった乗客が訪れているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ice-jade-teapot.name": {
     "text": "玉壺青氷",
     "sourceHash": null,
@@ -3763,6 +4555,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kinkyuuridatsupointo.name": {
+    "text": "緊急離脱ポイント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkyuuridatsupointo.summary": {
+    "text": "ホロウ見聞に登場するホロウ調査協会の小型通信ステーション。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkyuuridatsupointo.body": {
+    "text": "ホロウ調査協会の小型通信ステーションで、コントロールパネルの真っ赤なSOSボタンはホロウを脱出したい者にとって最後の希望になるかもしれないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kingyonokakurega.name": {
     "text": "金魚の隠れ家",
     "sourceHash": null,
@@ -3777,6 +4587,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kingyonokakurega.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプ連携スキルの与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinnokagi.name": {
+    "text": "金のカギ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinnokagi.summary": {
+    "text": "TVアレイモードで特定の扉を開けることができるカギ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinnokagi.body": {
+    "text": "特定の扉を開けるためのカギで、スペアの一つとされる。落とし主が錠前を交換する前に使うことが勧められている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4267,6 +5095,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.keikenchipuraguin.name": {
+    "text": "経験値プラグイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keikenchipuraguin.summary": {
+    "text": "TVアレイモードでチームの経験値を上げられるプラグイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keikenchipuraguin.body": {
+    "text": "チームの経験値をアップできる小型の汎用プラグインで、どこかのチームが落としたものと思われるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.keisouryouhei.name": {
     "text": "軽装猟兵",
     "sourceHash": null,
@@ -4321,6 +5167,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.geemufesuhikikaeken.name": {
+    "text": "ゲームフェス引換券",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.geemufesuhikikaeken.summary": {
+    "text": "イベントで獲得できる引換券。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.geemufesuhikikaeken.body": {
+    "text": "決戦！GOD FINGERの頂で獲得できる引換券で、イベント期間中に報酬と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.unfettered-game-ball.name": {
     "text": "ゲームボール",
     "sourceHash": null,
@@ -4335,6 +5199,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.unfettered-game-ball.body": {
     "text": "「[[support]]」向けの[[w-engine]]。装備者が[[attribute]]相性で有利な攻撃を当てると、味方の[[crit-rate]]を支援できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekikarachiri.name": {
+    "text": "激辛チリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekikarachiri.summary": {
+    "text": "音動機炎々沸々鍋一丁の改良に使用できるキット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekikarachiri.body": {
+    "text": "灼熱のエネルギーを秘めた特殊な音動機キットで、音動機炎々沸々鍋一丁の共鳴性能を改良できる。イベント熱々グルメ紀行の期間限定報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4443,6 +5325,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.moonlight-lullaby.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果はエネルギー自動回復を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kesshoukajozai.name": {
+    "text": "結晶化助剤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kesshoukajozai.summary": {
+    "text": "ドライバディスクの経験値を500Pt上げる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kesshoukajozai.body": {
+    "text": "ドライバディスク強化用のコーティング剤で、侵蝕耐性がより強化され表面に結晶のような光沢を生み出す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4825,6 +5725,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kougekiryokupuraguin.name": {
+    "text": "攻撃力プラグイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougekiryokupuraguin.summary": {
+    "text": "TVアレイモードでチームの攻撃力を上げられるプラグイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougekiryokupuraguin.body": {
+    "text": "チームの攻撃力をアップできる小型の汎用プラグインで、どこかのチームが落としたものと思われるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kouji.name": {
     "text": "輝磁",
     "sourceHash": null,
@@ -4875,6 +5793,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.koushuuhatsuushinki.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援を発動するとデシベル値を5%獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kousentekinaenemii.name": {
+    "text": "好戦的なエネミー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kousentekinaenemii.summary": {
+    "text": "ホロウ見聞に登場するとても好戦的なエネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kousentekinaenemii.body": {
+    "text": "とても好戦的なエネミーを指す分類で、元気なのはいいことだと評されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4969,6 +5905,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.koudouyouyusousha.name": {
+    "text": "坑道用輸送車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koudouyouyusousha.summary": {
+    "text": "ホロウ見聞に登場する坑道内を素早く移動できるトロッコ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koudouyouyusousha.body": {
+    "text": "坑道内を素早く移動できるトロッコで、バーをしっかり握っておくよう注意されるほど予想を上回るスピードが出るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.the-restrained.name": {
     "text": "拘縛されし者",
     "sourceHash": null,
@@ -5037,6 +5991,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.koureiseki.body": {
     "text": "ラマニアンホロウで採れる特殊な鉱石。加工後の輝磁はエーテルの遮断に用いられる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudenpurokishishoutorofii.name": {
+    "text": "「ゴールデンプロキシ賞」トロフィー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudenpurokishishoutorofii.summary": {
+    "text": "イベント限定報酬の金色に輝くトロフィー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudenpurokishishoutorofii.body": {
+    "text": "ゴールデンプロキシ賞授賞式イベント限定報酬で、使用するとバッテリーを60Pt補充する。仲間たちからの肯定と信頼の証とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudokyarotto.name": {
+    "text": "ゴールドキャロット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudokyarotto.summary": {
+    "text": "妄想エンジェルからの黄金の日の贈り物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudokyarotto.body": {
+    "text": "使用するとエーテル電池を獲得できる贈り物で、キャロットはプロキシの象徴の一つとされる。イベント共鳴するモーソーで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudokyarottokinenakusesarii.name": {
+    "text": "ゴールドキャロット・記念アクセサリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudokyarottokinenakusesarii.summary": {
+    "text": "妄想エンジェルからの黄金の日の贈り物の記念品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudokyarottokinenakusesarii.body": {
+    "text": "ゴールドキャロットを使用すると獲得できる記念アクセサリーで、貴重で記念価値があるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudonaririkupointo.name": {
+    "text": "ゴールドな離陸ポイント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudonaririkupointo.summary": {
+    "text": "TVアレイモードで指定方向へひとつ飛びできる地点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudonaririkupointo.body": {
+    "text": "一番の離陸ポイントとされ、ここに着くと指定された方向へひとつ飛びできる機会を1回得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudobonpu.name": {
+    "text": "ゴールドボンプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudobonpu.summary": {
+    "text": "ホロウ見聞に登場する倒すと大量のギアコインが得られるボンプ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudobonpu.body": {
+    "text": "倒すと大量のギアコインを獲得できるボンプで、ホロウレイダーにとっては棚から牡丹餅といえる存在とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5239,6 +6283,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gohan.name": {
+    "text": "ごはん",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gohan.summary": {
+    "text": "栄養たっぷりのごはん。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gohan.body": {
+    "text": "栄養たっぷりのごはんで、コロるんに与えることができる。イベントじゃーん！コロるん成長日記に関わる品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kobushi-otsu.name": {
     "text": "拳、墜つ",
     "sourceHash": null,
@@ -5361,6 +6423,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kowaretajamingusouchi.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕状態の敵の攻撃力を15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretaraito.name": {
+    "text": "壊れたライト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretaraito.summary": {
+    "text": "TVアレイモードでもう点灯できないライト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretaraito.body": {
+    "text": "壊れて二度と点灯できないライトで、明かりによる効果は得られない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5491,6 +6571,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.saigonotatakai.name": {
+    "text": "最後の戦い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saigonotatakai.summary": {
+    "text": "TVアレイモードで最後の敵との戦闘が発生する脅威。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saigonotatakai.body": {
+    "text": "最後の敵との戦闘を示す脅威マスで、その探索の締めくくりとなる戦いにあたる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.saisou-no-ikaku.name": {
     "text": "再創の遺殻",
     "sourceHash": null,
@@ -5599,6 +6697,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sakeme.name": {
+    "text": "裂け目！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakeme.summary": {
+    "text": "ホロウ見聞に登場する不安定な空間ワープポイント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakeme.body": {
+    "text": "不安定な空間ワープポイントで、生と死、幸と禍は常に隣り合わせだとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sasayakuningyou.name": {
+    "text": "囁く人形",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sasayakuningyou.summary": {
+    "text": "ホロウ見聞に登場する秘密を伝えようとする人形。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sasayakuningyou.body": {
+    "text": "伝えたい秘密があるように振る舞う人形で、録音の再生ボタンにまつわる冗談めいた描写がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sasayakuningyousousei.name": {
+    "text": "囁く人形・双生",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sasayakuningyousousei.summary": {
+    "text": "ホロウ見聞に登場する双子の囁く人形。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sasayakuningyousousei.body": {
+    "text": "共に守ってきた秘密を伝えようとする一対の人形で、いつまでも一緒で内緒話ができる友達にたとえられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.satsuriku-wo-tsukamu-tenohira.name": {
     "text": "殺戮を掴む掌",
     "sourceHash": null,
@@ -5703,6 +6855,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sabitaondouki.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sapuraibokkusu.name": {
+    "text": "サプライボックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sapuraibokkusu.summary": {
+    "text": "とても頑丈な保管用の箱。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sapuraibokkusu.body": {
+    "text": "高価に見える頑丈な保管用の箱で、箱の一角に企業と思われる奇妙なラベルがある。作りから軍用品のようで、エーテル物質の侵蝕によって破損された痕跡はないとされる。イベントで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5869,6 +7039,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sanpuringukaatoki.name": {
+    "text": "サンプリングカート-黄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatoki.summary": {
+    "text": "ホロウ見聞に登場するギアコインで深紅の晶糸と交換できる小型自律ユニット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatoki.body": {
+    "text": "ホロウの中で深紅の晶糸のサンプル採取を行う小型自律ユニットで、ギアコインを使って深紅の晶糸と交換できる。安定した深紅の晶糸を提供できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatokuro.name": {
+    "text": "サンプリングカート-黒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatokuro.summary": {
+    "text": "ホロウ見聞に登場する戦力で深紅の晶糸と交換できる小型自律ユニット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatokuro.body": {
+    "text": "ホロウの中で深紅の晶糸のサンプル採取を行う小型自律ユニットで、戦力を使って深紅の晶糸と交換できる。変わった性格だとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatoshiro.name": {
+    "text": "サンプリングカート-白",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatoshiro.summary": {
+    "text": "ホロウ見聞に登場する爆弾で深紅の晶糸と交換できる小型自律ユニット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sanpuringukaatoshiro.body": {
+    "text": "ホロウの中で深紅の晶糸のサンプル採取を行う小型自律ユニットで、爆弾を使って深紅の晶糸と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.central-computing-department.name": {
     "text": "算理中枢局",
     "sourceHash": null,
@@ -6031,6 +7255,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shigenkaishuuchiimu.name": {
+    "text": "資源回収チーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shigenkaishuuchiimu.summary": {
+    "text": "ホロウ見聞に登場する協会から来たとされる調査チーム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shigenkaishuuchiimu.body": {
+    "text": "装備に統一感のない協会の方から来た調査チームで、本物の調査員か私掠許可を得たホロウレイダーかは定かではないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jigenbatoru.name": {
+    "text": "時限バトル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jigenbatoru.summary": {
+    "text": "TVアレイモードで制限時間内に挑む特殊戦闘。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jigenbatoru.body": {
+    "text": "制限時間内に挑戦を乗り越える特殊戦闘で、時間切れに注意しながら戦う必要がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shishoukaranootoshidama.name": {
+    "text": "師匠からのお年玉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shishoukaranootoshidama.summary": {
+    "text": "開封された儀玄師匠からのお年玉。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shishoukaranootoshidama.body": {
+    "text": "祝福の言葉が添えられたお年玉で、衛非地区で年長者が黄金の日の夜に子供たちへ配る風習にまつわる品。イベント笑う門には福来る！の期間限定報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shitahemukausakeme.name": {
     "text": "下へ向かう裂け目",
     "sourceHash": null,
@@ -6081,6 +7359,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.six-shooter.body": {
     "text": "[[stun-specialty]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で[[impact]]を15%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shissoushitakaihatsushanomissho.name": {
+    "text": "失踪した開発者の密書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shissoushitakaihatsushanomissho.summary": {
+    "text": "カイリーからもらった奇妙な手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shissoushitakaihatsushanomissho.body": {
+    "text": "カイリーからもらった奇妙な手紙で、疑似的激戦試練を最初にクリアした人々への報酬とされる。疑似的激戦試練の第25階クリアで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6355,6 +7651,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.juurokumirifirumu.name": {
+    "text": "16ミリフィルム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.juurokumirifirumu.summary": {
+    "text": "音動機光と影のカットの改良に使用できるキット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.juurokumirifirumu.body": {
+    "text": "グラビティシアターから配布された記念品の音動機キットで、音動機光と影のカットのエーテル共鳴性能を改良できる。イベントの期間限定報酬や兵站ショップで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shutsudaishanokaado.name": {
+    "text": "「出題者」のカード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shutsudaishanokaado.summary": {
+    "text": "出題者を探す手がかりになるカード。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shutsudaishanokaado.body": {
+    "text": "ラマニアンホロウでたびたび謎を仕掛けていた奇人が残したカードで、この人物を探す手がかりになる。高価な輝磁素材で作られているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shudoukakigooriki.name": {
     "text": "手動かき氷機",
     "sourceHash": null,
@@ -6445,6 +7777,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shunkoukaranotegami.name": {
+    "text": "瞬光からの手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunkoukaranotegami.summary": {
+    "text": "葉瞬光が感謝の印として残した手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunkoukaranotegami.body": {
+    "text": "澄輝坪で失くした思い出の品を見つける協力への感謝の印として葉瞬光が残した手紙で、思い出の品の由来が書かれている。イベントで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.severed-innocence.name": {
     "text": "純然たる犠牲",
     "sourceHash": null,
@@ -6531,6 +7881,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shouka.body": {
     "text": "流明スタックが付与された敵が[[attribute-anomaly|状態異常]]に陥ると発動する、流明属性専用の反応。スタックを消費し、状態異常の総ダメージを増加させる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shougaibutsu.name": {
+    "text": "障害物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shougaibutsu.summary": {
+    "text": "ホロウ見聞に登場する動かせる障害物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shougaibutsu.body": {
+    "text": "動かせる障害物を指し、ホロウ内で行く手を阻む障害の中では最も融通が利くタイプとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukashitsu.name": {
+    "text": "淨化室",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukashitsu.summary": {
+    "text": "TVアレイモードで侵蝕症状を1つ打ち消せる施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joukashitsu.body": {
+    "text": "侵蝕症状を1つ打ち消せる浄化室で、洗浄設備に付けられた小さな羽根が目印とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6769,6 +8155,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shoutoushiteiruraito.name": {
+    "text": "消灯しているライト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shoutoushiteiruraito.summary": {
+    "text": "TVアレイモードで消えているライト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shoutoushiteiruraito.body": {
+    "text": "消灯した状態のライトで、点灯しているライトとは逆の扱いになる場面がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shouhin.name": {
+    "text": "証品",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shouhin.summary": {
+    "text": "ホロウ見聞に登場する細かくチェックすべき品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shouhin.body": {
+    "text": "全体像や別の角度、中心と細部まで写真に撮って確認することが求められる品で、何かがおかしい手がかりとして扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.roaring-furnace.name": {
     "text": "招福の虎炉",
     "sourceHash": null,
@@ -6931,6 +8353,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shokuhatsushikisuitchi.name": {
+    "text": "触発式スイッチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokuhatsushikisuitchi.summary": {
+    "text": "TVアレイモードでギミックや施設を起動できるスイッチ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shokuhatsushikisuitchi.body": {
+    "text": "触れることで作動するスイッチで、対応するギミックや施設を起動できる。一度起動すると後戻りできないものもある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shoseinodeddoendobucchaa.name": {
     "text": "初生のデッドエンドブッチャー",
     "sourceHash": null,
@@ -7035,6 +8475,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.jiritsurobokagi.body": {
     "text": "ホロウのTVアレイモードに登場する要素。鍵を使い資源と交換できる自律ロボ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobogiakoin.name": {
+    "text": "自律ロボ-ギアコイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobogiakoin.summary": {
+    "text": "TVアレイモードでギアコインと資源を交換できる自律ロボ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiritsurobogiakoin.body": {
+    "text": "ホロウで物資の運搬と収集を担う自律ロボの一種で、ギアコインを使って資源と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7291,6 +8749,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shinshokukapuserutoi.name": {
+    "text": "侵蝕カプセルトイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinshokukapuserutoi.summary": {
+    "text": "TVアレイモードで奇術系レゾブレムを獲得できるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinshokukapuserutoi.body": {
+    "text": "使うと奇術系のレゾブレムを獲得できるカプセルトイで、不安定なエーテルが流れているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinshokusaretashounin.name": {
+    "text": "侵蝕された商人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinshokusaretashounin.summary": {
+    "text": "TVアレイモードに登場する特殊な商人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinshokusaretashounin.body": {
+    "text": "取引には目がないものの、ギアコインへの渇望がより不気味な何かに取って代わられたとされる特殊な商人。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinso.name": {
+    "text": "真相",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinso.summary": {
+    "text": "ホロウ見聞に登場する記者が踏み入れられない領域。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinso.body": {
+    "text": "記者が足を踏み入れることのできない領域とされ、世の中を動かしかねない秘密はエーテルと共に消え去るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shinmairyouhei.name": {
     "text": "新米猟兵",
     "sourceHash": null,
@@ -7435,6 +8947,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sukoachekkupointo.name": {
+    "text": "スコアチェックポイント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukoachekkupointo.summary": {
+    "text": "TVアレイモードで零号スコアを獲得できる地点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sukoachekkupointo.body": {
+    "text": "通過すると零号スコアを獲得できる地点で、零号ホロウの調査に関わる評価資源が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.scott-outpost.name": {
     "text": "スコット前哨基地",
     "sourceHash": null,
@@ -7485,6 +9015,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.stars-of-lyra.body": {
     "text": "公式キャラクター一覧で、アストラ・ヤオやイヴリンが所属する陣営として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sutaatochiten.name": {
+    "text": "スタート地点",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sutaatochiten.summary": {
+    "text": "TVアレイモードでホロウに入る地点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sutaatochiten.body": {
+    "text": "ホロウ探索の開始位置を示すマークで、ここから任務が始まる。ただし入った場所から必ず戻れるとは限らないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7665,6 +9213,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sureddji-hanmaa.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はブレイク中の敵に攻撃を当てると、衝撃1重につき状態異常蓄積効率を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seieienemii.name": {
+    "text": "精鋭エネミー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seieienemii.summary": {
+    "text": "ホロウ見聞に登場する脅威レベルが高い敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seieienemii.body": {
+    "text": "辺りをうろつく脅威レベルが高い敵を指す分類で、プロへの試金石だが油断すればつまづく石にもなり得るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seieichousainnobusshibako.name": {
+    "text": "精鋭調査員の物資箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seieichousainnobusshibako.summary": {
+    "text": "TVアレイモードで最上級育成素材が入った容器。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seieichousainnobusshibako.body": {
+    "text": "エージェントの最上級育成素材が入った容器で、伝説の調査員が辿った数奇な運命がしまわれているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7867,6 +9451,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.zerogoubankueigyouten.name": {
+    "text": "零号バンク営業店",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zerogoubankueigyouten.summary": {
+    "text": "TVアレイモードで資源とポイントを貯蓄できる施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zerogoubankueigyouten.body": {
+    "text": "資源とポイントの貯蓄ができる施設で、零号ホロウでの長期的な業務を支える拠点の一つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hollow-zero.name": {
     "text": "零号ホロウ",
     "sourceHash": null,
@@ -7917,6 +9519,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.early-access.body": {
     "text": "条件を満たすと、一部メインストーリーをクイック体験できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenjidouiryoupoddo.name": {
+    "text": "全自動医療ポッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenjidouiryoupoddo.summary": {
+    "text": "TVアレイモードで負傷者を自動治療する設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenjidouiryoupoddo.body": {
+    "text": "調査協会や防衛軍が使う野戦病院にあたる設備で、コマンドに従って負傷者へ緊急治療を自動で行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8011,6 +9631,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sousarebaa.name": {
+    "text": "操作レバー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sousarebaa.summary": {
+    "text": "TVアレイモードでギミックや施設を起動できるレバー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sousarebaa.body": {
+    "text": "ギミックや施設を起動するための操作レバーで、扉や装置の作動に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.weeping-gemini.name": {
     "text": "双生の涙",
     "sourceHash": null,
@@ -8079,6 +9717,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.soodooofu-shotto-gan.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時にチーム全体が会心を1重獲得し、敵から攻撃を受けても会心の重数が減らなくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sokujihokyuu.name": {
+    "text": "即時補給",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sokujihokyuu.summary": {
+    "text": "TVアレイモードでランダムに何かを入手できるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sokujihokyuu.body": {
+    "text": "掘り出しボンプを発射し、ランダムで何かを持ち帰ってくるのを待つ形で入手できるリソース。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8263,6 +9919,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.taihoroukoudobutokumutai.name": {
+    "text": "対ホロウ行動部特務隊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.taihoroukoudobutokumutai.summary": {
+    "text": "ホロウ見聞に登場するH.A.N.D.所属の精鋭作戦部隊。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.taihoroukoudobutokumutai.body": {
+    "text": "対ホロウ6課などを擁する対ホロウ行動部に属する精鋭作戦部隊で、並みの調査員とは格の違う余裕が窺えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hollow-special-operations-section-6.name": {
     "text": "対ホロウ6課",
     "sourceHash": null,
@@ -8371,6 +10045,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tanabota.name": {
+    "text": "棚ぼた",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tanabota.summary": {
+    "text": "ホロウ見聞に登場する思わぬ品を譲られる出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tanabota.body": {
+    "text": "この場所から今すぐ出たいという者が、惜しみながらもいいものを譲ってくれる出来事を指す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.metanukimorphosis.name": {
     "text": "狸の七変化",
     "sourceHash": null,
@@ -8385,6 +10077,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.metanukimorphosis.body": {
     "text": "[[support]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加でエネルギー自動回復を60%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daburukuraishisu.name": {
+    "text": "「ダブル・クライシス」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daburukuraishisu.summary": {
+    "text": "TVアレイモードで精鋭エネミーを2体同時に相手にする戦闘。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daburukuraishisu.body": {
+    "text": "精鋭エネミーを2体同時に相手にする特殊な戦闘で、通常の脅威より厳しい戦いになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8443,6 +10153,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.dantaishashutsu.name": {
+    "text": "弾体射出",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dantaishashutsu.summary": {
+    "text": "TVアレイモードで指定された方向に射出されるギミック。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dantaishashutsu.body": {
+    "text": "指定方向へ勢いよく射出されるギミックで、離れたマスへ一気に移動する際に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.danryokuseihizapaddo.name": {
     "text": "弾力性膝パッド",
     "sourceHash": null,
@@ -8457,6 +10185,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.danryokuseihizapaddo.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルが命中するとHP上限の10%分のシールドを生成する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankanshoutai.name": {
+    "text": "治安官小隊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankanshoutai.summary": {
+    "text": "ホロウ見聞に登場する完全武装の治安官チーム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankanshoutai.body": {
+    "text": "完全武装で慌しく先を急いでいる治安官チームで、迷惑をかけてこない治安官はいい治安官だとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8533,6 +10279,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.chuusenken.name": {
+    "text": "抽選券",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chuusenken.summary": {
+    "text": "ヒューゴがくれた抽選券。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chuusenken.body": {
+    "text": "ヒューゴがくれた抽選券で、どんなものが当たるのかは分からないとされる。パエトーンの軌跡に関わる品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.failume-heights.name": {
     "text": "澄輝坪",
     "sourceHash": null,
@@ -8551,6 +10315,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.choukokumaenokabocha.name": {
+    "text": "彫刻前のかぼちゃ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukokumaenokabocha.summary": {
+    "text": "音動機キャンドル・トリックの改良に使用できるキット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukokumaenokabocha.body": {
+    "text": "まだ彫刻の途中にある特殊な音動機キットで、音動機キャンドル・トリックの改良に使用できる。イベントあやかしおどかしオバケ屋敷の期間限定報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousain.name": {
+    "text": "調査員",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousain.summary": {
+    "text": "ホロウ見聞に登場する協会の執行者。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousain.body": {
+    "text": "協会の執行者でありホロウの先駆者とされる人々で、一時的に共同戦線を張ることができる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.training-course.name": {
     "text": "調査員講座",
     "sourceHash": null,
@@ -8565,6 +10365,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.training-course.body": {
     "text": "調査員向けの講座。公式更新情報では専用画面の操作改善が案内されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousakyoukaikinenkoin.name": {
+    "text": "調査協会記念コイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousakyoukaikinenkoin.summary": {
+    "text": "箱の賢者が愛する貴重な記念コイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousakyoukaikinenkoin.body": {
+    "text": "協会が大昔に発行した記念コインの限定版で、ホロウに起因する人口移動などが原因で失われ数が少ないとされる。六分街探索などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousakyoukaihokyusuteeshon.name": {
+    "text": "調査協会補給ステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousakyoukaihokyusuteeshon.summary": {
+    "text": "ホロウ見聞に登場する臨時の補給拠点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chousakyoukaihokyusuteeshon.body": {
+    "text": "小型コンテナやプレハブ小屋、テントで構築された臨時の補給拠点で、協会の調査員数名によって維持・管理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8623,6 +10459,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.chokinbako.name": {
+    "text": "貯金箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chokinbako.summary": {
+    "text": "TVアレイモードでギアコインを預けられる設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chokinbako.body": {
+    "text": "ギアコインの預け入れができる小型の営業店のような設備で、引き出す際は爆弾を使う必要がある。零号バンクが提供するものとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chinpin.name": {
+    "text": "珍品",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chinpin.summary": {
+    "text": "ホロウ見聞に登場する自販機にまつわる出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chinpin.body": {
+    "text": "未だに音を立てて動いている自販機にまつわる出来事で、疑いや絶望、貪欲や転機などあらゆるものが相応の何かと引き換えに売られているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tsuika-kougeki.name": {
     "text": "追加攻撃",
     "sourceHash": null,
@@ -8677,6 +10549,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tsuujouenemii.name": {
+    "text": "通常エネミー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuujouenemii.summary": {
+    "text": "ホロウ見聞に登場するホロウでよく見かける敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuujouenemii.body": {
+    "text": "ホロウでよく見かける敵を指す分類で、エーテリアスかエーテリアスになりつつある人々とされる。脅威レベルは低いものも含まれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuuro.name": {
+    "text": "通路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuuro.summary": {
+    "text": "ホロウ見聞に登場する先に財産か罠がある通路。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuuro.body": {
+    "text": "進んだ先にあるのが誰かが失くした財産か道を阻む罠かは、自分の目で確かめる必要があるとされる通路。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.officer-cui.name": {
     "text": "ツェイ巡査",
     "sourceHash": null,
@@ -8713,6 +10621,96 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tsukaisutepuraguinee.name": {
+    "text": "使い捨てプラグイン-A",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinee.summary": {
+    "text": "TVアレイモードでA級ボンププラグインを得られるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinee.body": {
+    "text": "使うとA級のボンププラグインを獲得できる使い捨てプラグインで、種類によって効果が異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinesu.name": {
+    "text": "使い捨てプラグイン-S",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinesu.summary": {
+    "text": "TVアレイモードでS級ボンププラグインを得られるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinesu.body": {
+    "text": "使うとS級のボンププラグインを獲得できる使い捨てプラグインで、緊急時に役立つ効果を持つものがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinjuso.name": {
+    "text": "使い捨てプラグイン-呪詛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinjuso.summary": {
+    "text": "TVアレイモードで呪詛級ボンププラグインを得られるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinjuso.body": {
+    "text": "使うと呪詛級のボンププラグインを獲得できる使い捨てプラグインで、緊急時に効果を発揮するものがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguintakuetsu.name": {
+    "text": "使い捨てプラグイン-卓越",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguintakuetsu.summary": {
+    "text": "TVアレイモードで卓越級ボンププラグインを得られるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguintakuetsu.body": {
+    "text": "使うと卓越級のボンププラグインを獲得できる使い捨てプラグインで、種類によって効果が異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinbii.name": {
+    "text": "使い捨てプラグイン-B",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinbii.summary": {
+    "text": "TVアレイモードでB級ボンププラグインを得られるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsukaisutepuraguinbii.body": {
+    "text": "使うとB級のボンププラグインを獲得できる使い捨てプラグインで、種類によって効果が異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tsumi-toraeru-rogoku.name": {
     "text": "罪捕らえる牢獄",
     "sourceHash": null,
@@ -8727,6 +10725,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.tsumi-toraeru-rogoku.body": {
     "text": "「強攻」の[[specialty|特性]]に対応する[[w-engine]]。Ver.3.3の[[w-engine-channel]]で期間限定で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuyunotsuitamesseejikaado.name": {
+    "text": "露のついたメッセージカード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuyunotsuitamesseejikaado.summary": {
+    "text": "ビデオ屋前のレコードラックに置かれていた小さなカード。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsuyunotsuitamesseejikaado.body": {
+    "text": "お祝いメッセージを描くための小さなカードで、花束と共にビデオ屋前のレコードラックに置かれていた。花屋の口ぶりで書かれ、仲介業者の依頼状であることは間違いないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deai.name": {
+    "text": "「出会い」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deai.summary": {
+    "text": "零号ホロウでランダムでエージェントに遭遇する出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deai.body": {
+    "text": "ランダムで一名のエージェントに遭遇し、対応するイベントが発生する零号ホロウの出来事。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8803,6 +10837,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.deetasuteeshon.name": {
+    "text": "データステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deetasuteeshon.summary": {
+    "text": "ホロウ見聞に登場する機密資産を扱う施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deetasuteeshon.body": {
+    "text": "機密資産や葬られるべき秘密を扱う施設とされ、もう誰にも詮索できないものとして描かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.enemies.name": {
     "text": "敵対ターゲット",
     "sourceHash": null,
@@ -8835,6 +10887,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.tekidanryouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deguchi.name": {
+    "text": "出口",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deguchi.summary": {
+    "text": "TVアレイモードでホロウから離脱する地点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deguchi.body": {
+    "text": "ホロウからの離脱地点を示すマークで、探索を終えて帰還する際に目指す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9163,6 +11233,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tenmetsushiteiruraito.name": {
+    "text": "点滅しているライト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenmetsushiteiruraito.summary": {
+    "text": "TVアレイモードで点滅するライト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenmetsushiteiruraito.body": {
+    "text": "途切れ途切れに点滅するライトで、一時的に照明できる状態を示す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.denrikaradasetoria.name": {
     "text": "電離体・セトリア",
     "sourceHash": null,
@@ -9339,6 +11427,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.freeze.body": {
     "text": "氷属性の[[attribute-anomaly|状態異常]]によって発生する。凍結が終了すると[[shatter]]によるダメージが発生する。敵の種類によって凍結の扱いは異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toushika.name": {
+    "text": "投資家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toushika.summary": {
+    "text": "ホロウ見聞に登場する後払いを提案する人物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toushika.body": {
+    "text": "まず使ってみろ、支払いは後でいいと言う人物で、返済能力に自信があるならその賭けに乗るのも悪くないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10351,6 +12457,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tomare.name": {
+    "text": "止まれ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tomare.summary": {
+    "text": "TVアレイモードで一マスずつ進む必要があるエリア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tomare.body": {
+    "text": "素早く移動できず、一マスずつ慎重に進む必要があるエリアを示す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doyomekuonpa.name": {
+    "text": "どよめく音波",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doyomekuonpa.summary": {
+    "text": "音動機強音デザイアを改良できるキット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.doyomekuonpa.body": {
+    "text": "特異的ホロウメリノエで入手した音動機キットで、音動機強音デザイアのエーテル共鳴性能を向上させられる。イベントの期間限定報酬や兵站ショップで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.drive-disc.name": {
     "text": "ドライバディスク",
     "sourceHash": null,
@@ -10477,6 +12619,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nakama.name": {
+    "text": "仲間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nakama.summary": {
+    "text": "ホロウ見聞に登場する味方ユニット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nakama.body": {
+    "text": "味方ユニットを指す分類で、こちらに追従し進退を共にするとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.naguriya.name": {
     "text": "殴り屋",
     "sourceHash": null,
@@ -10491,6 +12651,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.naguriya.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は氷・物理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmidori.name": {
+    "text": "謎の客人-緑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmidori.summary": {
+    "text": "ホロウ見聞に登場する破壊すると物資が得られる謎の客人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmidori.body": {
+    "text": "完全に破壊することで物資を獲得できる存在で、警戒心が強く接触したとたんに逃げ出す。色違いの同種として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmurasaki.name": {
+    "text": "謎の客人-紫",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmurasaki.summary": {
+    "text": "ホロウ見聞に登場する破壊すると物資が得られる謎の客人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmurasaki.body": {
+    "text": "完全に破壊することで物資を獲得できる存在で、警戒心が強く接触したとたんに逃げ出す。小型設備のようだが軍もホワイトスター学会も開発を否定しているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmomo.name": {
+    "text": "謎の客人-桃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmomo.summary": {
+    "text": "ホロウ見聞に登場する破壊すると物資が得られる謎の客人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nazonokyakujinmomo.body": {
+    "text": "完全に破壊することで物資を獲得できる存在で、警戒心が強く接触したとたんに逃げ出す。色違いの同種として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10531,6 +12745,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nijuuyonbankashinfuu.name": {
+    "text": "二十四番花信風",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nijuuyonbankashinfuu.summary": {
+    "text": "音動機金メッキの花信を改良できる特殊なキット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nijuuyonbankashinfuu.body": {
+    "text": "ホロウC41で入手した特殊な音動機キットで、音動機金メッキの花信のエーテル共鳴機能を向上させられる。イベント沙羅ゴールデンウィークの期間限定報酬や兵站ショップで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.catty-luck.name": {
     "text": "ニャン運到来",
     "sourceHash": null,
@@ -10567,6 +12799,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nyoronyorohikikaeken.name": {
+    "text": "ニョロニョロ引換券",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nyoronyorohikikaeken.summary": {
+    "text": "特別イベントで獲得できる引換券。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nyoronyorohikikaeken.body": {
+    "text": "スネーク・デュエルの特別イベントで獲得できる引換券で、ゲームセンターGOD FINGERで報酬と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ninkininjin.name": {
+    "text": "人気ニンジン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ninkininjin.summary": {
+    "text": "イベント参加報酬のニンジン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ninkininjin.body": {
+    "text": "マルセルの大冒険の参加報酬で、ホロウのルートデータをキャロットと呼ぶ理由にまつわる逸話が添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.nunchaku.name": {
     "text": "ヌンチャク",
     "sourceHash": null,
@@ -10599,6 +12867,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.neonkoora.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時、ランダムなエージェント1名のエネルギーを100%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nekokanuminosachi.name": {
+    "text": "猫缶・海の幸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nekokanuminosachi.summary": {
+    "text": "雑貨店141から買った猫缶。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nekokanuminosachi.body": {
+    "text": "雑貨店141から買った猫缶で、六分街のクロはこのフレーバーの猫缶が好きらしいとされる。8種類の海の魚を使ったレシピがうたわれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10693,6 +12979,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.noushukuchiryoupuraguin.name": {
+    "text": "濃縮治療プラグイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.noushukuchiryoupuraguin.summary": {
+    "text": "TVアレイモードでチーム全体のHPを回復できるプラグイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.noushukuchiryoupuraguin.body": {
+    "text": "チーム全体のHPを回復できるボンプのプラグインで、ホロウに長く滞在する際に必要になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.flamemaker-shaker.name": {
     "text": "バーニング・シェイカー",
     "sourceHash": null,
@@ -10707,6 +13011,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.flamemaker-shaker.body": {
     "text": "「異常」の[[specialty|特性]]に対応する[[w-engine]]。Ver.1.2の[[w-engine-channel]]で期間限定で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haioku.name": {
+    "text": "廃屋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haioku.summary": {
+    "text": "ホロウ見聞に登場する旧都の家屋の廃墟。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haioku.body": {
+    "text": "旧都の家屋の廃墟で、何か役に立つものが見つかるかもしれないが、ぐらついた柱が訪問に耐えられればの話とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikisaretakansokusuteeshon.name": {
+    "text": "廃棄された観測ステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikisaretakansokusuteeshon.summary": {
+    "text": "TVアレイモードで収集済みの観測データがある施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikisaretakansokusuteeshon.body": {
+    "text": "すでに収集済みのホロウ観測データが残る施設で、中は空にされハードディスクまで抜き去られているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10887,6 +13227,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bakugekiryouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は電気。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudan.name": {
+    "text": "爆弾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudan.summary": {
+    "text": "ホロウ見聞に登場する障害物を排除できる爆弾。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudan.body": {
+    "text": "障害物を排除できる爆弾で、廃墟と化した建物などの破壊に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudanenemii.name": {
+    "text": "爆弾エネミー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudanenemii.summary": {
+    "text": "ホロウ見聞に登場する爆弾をいじくっている敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudanenemii.body": {
+    "text": "爆弾をいじくっている敵を指す分類で、急げば自爆される前に爆弾を奪うことができるかもしれないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudanterohan.name": {
+    "text": "爆弾テロ犯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudanterohan.summary": {
+    "text": "ホロウ見聞に登場する危険な爆発物を持った敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakudanterohan.body": {
+    "text": "危険な爆発物を持った敵を指す分類で、危ない者と爆発物の組み合わせとして警戒される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hakubutsugakushakinenmedaru.name": {
+    "text": "「博物学者」記念メダル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hakubutsugakushakinenmedaru.summary": {
+    "text": "博物学者からもらった特別なギフトのメダル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hakubutsugakushakinenmedaru.body": {
+    "text": "博物学者からもらった特別なギフトで、心を込めて作ってこっそり机の上に置いてくれたものとされる。イベントじゃーん！コロるん成長日記で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11269,6 +13681,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hamusutaakeeji.name": {
+    "text": "ハムスターケージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hamusutaakeeji.summary": {
+    "text": "エージェントの高等スキルを上げるのに必要な貴重アイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hamusutaakeeji.body": {
+    "text": "ワンタイム・アクセスチップが内蔵された精巧な指輪で、最上級のシミュレーションルームを利用できるアイテム。イベントやエリーファンドで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.rocketboo.name": {
     "text": "ハヤスギボンプ",
     "sourceHash": null,
@@ -11449,6 +13879,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bannin.name": {
+    "text": "「番人」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bannin.summary": {
+    "text": "TVアレイモードで勝利するとホロウの深層に入れる特殊戦闘。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bannin.body": {
+    "text": "勝利するとホロウのさらなる深層に入れる特殊戦闘で、怪物であり忠実な守護者でもある相手とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.grill-owisp.name": {
     "text": "燔火の朧夜",
     "sourceHash": null,
@@ -11463,6 +13911,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.grill-owisp.body": {
     "text": "[[rupture]]向けの[[w-engine]]。Lv.60では基礎攻撃力が624で、追加でHPを25%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanyoukitto.name": {
+    "text": "汎用キット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanyoukitto.summary": {
+    "text": "音動機の改造素材が不足している際に不足分を補える汎用素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanyoukitto.body": {
+    "text": "音動機の改造に必要な素材が不足している際に不足分を補える汎用素材で、元素材のレアリティに応じて必要数が変わる。一部ストアパックで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.biidamakyanon.name": {
+    "text": "ビー玉キャノン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.biidamakyanon.summary": {
+    "text": "ホロウ見聞に登場する鋼鉄の弾を発射できる装置。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.biidamakyanon.body": {
+    "text": "鋼鉄の弾を発射できる装置で、純然たる機械式で専門仕様であり、その破壊力にも関わらず熱を生じないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hiuchiishi.name": {
+    "text": "火打石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hiuchiishi.summary": {
+    "text": "ホロウ見聞に登場する大規模な爆発を誘発できる道具。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hiuchiishi.body": {
+    "text": "失われた技術による産物とされる道具で、独特な構造の中に特殊な燃料が詰められており大規模な爆発を誘発できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11517,6 +14019,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hijouyoukaichuudentou.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はHPが50%未満なら与ダメージを15%上げ、50%を超えるなら5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hisen.name": {
+    "text": "飛箋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hisen.summary": {
+    "text": "儀玄の手によって作られた飛箋。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hisen.body": {
+    "text": "叶おうとしている願いにまつわる飛箋で、儀玄の手によって作られ適当観の修行者たちによって配布された。伏汐祭の夜に衛非地区の人々の祈りと願いを乗せてホロウへ飛び立つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hizouzanryuubutsu.name": {
+    "text": "秘蔵残留物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hizouzanryuubutsu.summary": {
+    "text": "コアスキル素材の中から1つを選んで獲得できるアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hizouzanryuubutsu.body": {
+    "text": "使用すると殺戮を掴む掌や活性ドライブなど高等コアスキル素材の中から1つを選んで獲得できる。希少なエーテル固結物の保存容器とされる。前哨兵站で入手できた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11593,6 +14131,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bimisokkouenajiizerii.name": {
+    "text": "「美味速攻」エナジーゼリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bimisokkouenajiizerii.summary": {
+    "text": "グローバルコラボイベントの記念報酬のゼリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bimisokkouenajiizerii.body": {
+    "text": "使用するとバッテリーを60Pt補充するパワージェリーで、フードフェスを祝してサクサクグルメ屋が特別に発売したものとされる。グローバルコラボイベントの記念報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.himitsutsuuro.name": {
+    "text": "秘密通路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.himitsutsuuro.summary": {
+    "text": "TVアレイモードで隠しエリアへつながる通路。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.himitsutsuuro.body": {
+    "text": "隠されたエリアへ通じる通路で、通常の経路では見落としやすい場所にある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.byaku-burikku.name": {
     "text": "ビャークブリック",
     "sourceHash": null,
@@ -11647,6 +14221,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hiraitodoa.name": {
+    "text": "開いたドア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hiraitodoa.summary": {
+    "text": "TVアレイモードで開かれたドア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hiraitodoa.body": {
+    "text": "行く手を阻んでいたドアが開いた状態を示し、その先へ進めるようになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hirameku-raikou.name": {
     "text": "閃く雷光",
     "sourceHash": null,
@@ -11697,6 +14289,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hi-wo-obishi-sendosha.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性を持つ[[attribute|属性]]は電気。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hinyarienajiisupesharu.name": {
+    "text": "ひんやりエナジースペシャル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hinyarienajiisupesharu.summary": {
+    "text": "使用するとバッテリーを100Pt補充するドリンク。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hinyarienajiisupesharu.body": {
+    "text": "一口飲めばエネルギー満タンになるとされるドリンクで、レシピの秘密はレモン汁と調合されたミネラル塩、そして常温で提供しないこととされる。パックストアの期間限定品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11917,6 +14527,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.fukumennokenkyuusha.name": {
+    "text": "覆面の研究者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukumennokenkyuusha.summary": {
+    "text": "ホロウ見聞に登場する実験中のサンプルを持つ研究者。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukumennokenkyuusha.body": {
+    "text": "自家製の実験中のサンプルを持っている研究者で、その品が役に立つかどうかは定かではないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bagboo.name": {
     "text": "フクロノボンプ",
     "sourceHash": null,
@@ -11931,6 +14559,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bagboo.body": {
     "text": "編成に加えられる[[bangboo]]。二丁の包丁による連続斬撃で物理ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginakinsetsubuki.name": {
+    "text": "不思議な近接武器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginakinsetsubuki.summary": {
+    "text": "ホロウ見聞に登場する再生エーテル結晶に刺さった近接武器。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginakinsetsubuki.body": {
+    "text": "再生エーテル結晶の中に刺さった近接武器で、古い造形ながら刃に特殊な金属が使われ高い価値を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginagoukintate.name": {
+    "text": "不思議な合金盾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginagoukintate.summary": {
+    "text": "ホロウ見聞に登場するエーテル結晶に封じられた合金盾。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginagoukintate.body": {
+    "text": "再生エーテル結晶の中に封じ込められた巨大な合金盾で、独特なセンスを持つ調査員のために注文製作された可能性があるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginayoroi.name": {
+    "text": "不思議な鎧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginayoroi.summary": {
+    "text": "ホロウ見聞に登場するエーテル結晶に封じられた鎧。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fushiginayoroi.body": {
+    "text": "エーテル結晶の中に封じ込められた鎧で、実際は派手にデザインされたホロウ用防護服であり防護効果は抜群とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12043,6 +14725,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.puraguinkakutoku.name": {
+    "text": "プラグイン獲得",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.puraguinkakutoku.summary": {
+    "text": "TVアレイモードでボンプのプラグインを強化できるリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.puraguinkakutoku.body": {
+    "text": "ボンプのプラグインを強化できるリソースで、所持プラグインの性能を引き上げる際に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.plugboo.name": {
     "text": "プラグノボンプ",
     "sourceHash": null,
@@ -12111,6 +14811,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.purazumahooru.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は感電中の敵に攻撃を命中させるとデシベル値を3%獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purachinabonpu.name": {
+    "text": "プラチナボンプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purachinabonpu.summary": {
+    "text": "ホロウ見聞に登場する倒すと大量のディニーが得られるボンプ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purachinabonpu.body": {
+    "text": "倒すと大量のディニーを獲得できるボンプで、商会にとって暴走したボンプは莫大な損失を意味するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12241,6 +14959,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.furubitahisen.name": {
+    "text": "古びた飛箋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furubitahisen.summary": {
+    "text": "默おじいさんが保管していた飛箋。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furubitahisen.body": {
+    "text": "叶わなかった願いにまつわる飛箋で、默おじいさんが保管していたもの。折り目はまっすぐで、紙の色合いから時の流れが感じられるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bureikaaninshoubajji.name": {
     "text": "ブレイカー認証バッジ",
     "sourceHash": null,
@@ -12327,6 +15063,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.blazewood.body": {
     "text": "郊外の町で、カリュドーンの子が活動する地域。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furerarezarutomo.name": {
+    "text": "触れられざる友",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furerarezarutomo.summary": {
+    "text": "ホロウ見聞に登場する特殊な扉や装置を使える頼もしい友人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furerarezarutomo.body": {
+    "text": "特殊な扉を開けたり特殊な装置を使ったりできる頼もしい友人を指し、その存在を信じなくても善意は信ずるに値するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12457,6 +15211,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.funshitsushitaondouki.name": {
+    "text": "紛失した音動機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funshitsushitaondouki.summary": {
+    "text": "ホビーショップが紛失した音動機の1つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funshitsushitaondouki.body": {
+    "text": "ホビーショップが紛失した音動機の一つで、早くスージーに返してあげることが求められる。探索依頼に関わる品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.fundoakki.name": {
     "text": "憤怒悪鬼",
     "sourceHash": null,
@@ -12543,6 +15315,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.beteran-chousain-no-kiroku.body": {
     "text": "[[agent]]の経験値を3000Pt獲得できる経験素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beteranchousainnobusshibako.name": {
+    "text": "ベテラン調査員の物資箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beteranchousainnobusshibako.summary": {
+    "text": "TVアレイモードで上級育成素材が入った容器。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beteranchousainnobusshibako.body": {
+    "text": "エージェントの上級育成素材が入った容器で、頭脳を活かすための説明書が入っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12651,6 +15441,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.signal-search.body": {
     "text": "チャンネルを選んで[[agent]]や[[w-engine]]などを獲得する仕組み。提供内容や受信確率はチャンネルごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennagakusei.name": {
+    "text": "変な学生",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennagakusei.summary": {
+    "text": "零号ホロウに登場するホロウを探検している学生。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennagakusei.body": {
+    "text": "零号ホロウを探検している学生で、手がかりの品や録音データを見返りにホロウを調査する者の助けを求めているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennagomihiroi.name": {
+    "text": "変なゴミ拾い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennagomihiroi.summary": {
+    "text": "零号ホロウに登場する物を探すゴミ拾い。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennagomihiroi.body": {
+    "text": "零号ホロウで物を探すゴミ拾いで、情報に関する手がかりを得ることができるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennatantei.name": {
+    "text": "変な探偵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennatantei.summary": {
+    "text": "零号ホロウに登場する何かを入手するために入った探偵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hennatantei.body": {
+    "text": "何かを入手するために零号ホロウに入った探偵で、話しかけてみれば役に立つ録音データの手がかりが手に入るかもしれないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houeiojisankaranootoshidama.name": {
+    "text": "宝栄おじさんからのお年玉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houeiojisankaranootoshidama.summary": {
+    "text": "開封された宝栄おじさんからのお年玉。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.houeiojisankaranootoshidama.body": {
+    "text": "発見と創造の一年でありますようにという祝福の言葉が添えられたお年玉で、衛非地区の風習にまつわる品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boueigunkouhoushienkyoten.name": {
+    "text": "防衛軍後方支援拠点",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boueigunkouhoushienkyoten.summary": {
+    "text": "ホロウ見聞に登場する新エリー都防衛軍の小型後方支援拠点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boueigunkouhoushienkyoten.body": {
+    "text": "新エリー都防衛軍に属する小型の後方支援拠点で、完全武装の小隊と軍用ビークルが駐屯している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12889,6 +15769,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bosuenemii.name": {
+    "text": "ボスエネミー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bosuenemii.summary": {
+    "text": "ホロウ見聞に登場するホロウ最強の敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bosuenemii.body": {
+    "text": "己の縄張りを巡回しているホロウ最強の敵を指す分類で、悪夢は目の前に迫っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.spring-embrace.name": {
     "text": "ホットスプリング",
     "sourceHash": null,
@@ -13069,6 +15967,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.horoureidaa.name": {
+    "text": "ホロウレイダー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoureidaa.summary": {
+    "text": "ホロウ見聞に登場する同業の競合相手。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoureidaa.body": {
+    "text": "同業者であるがゆえに競合相手でもある存在で、大半は親切に接してくるが心を許すと損をする場合も少なくないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoureidaanotsudoi.name": {
+    "text": "ホロウレイダーの集い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoureidaanotsudoi.summary": {
+    "text": "ホロウ見聞に登場するホロウレイダーの縄張り。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoureidaanotsudoi.body": {
+    "text": "ホロウレイダーの縄張りとされる場所で、代価さえ払えば便宜を図ってもらえるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.horogurafikkuaaroo.name": {
     "text": "ホログラフィックアロー",
     "sourceHash": null,
@@ -13123,6 +16057,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.howaitosutaagakkaikenkyuujo.name": {
+    "text": "ホワイトスター学会研究所",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitosutaagakkaikenkyuujo.summary": {
+    "text": "ホロウ見聞に登場するホワイトスター学会の小型観測基地。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitosutaagakkaikenkyuujo.body": {
+    "text": "ホワイトスター学会の小型観測基地で、研究員たちの安全と貴重な研究成果は数名の特殊工作員と執行官によって守られている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.howaitonnozendamakin.name": {
     "text": "ホワイトンの善玉菌",
     "sourceHash": null,
@@ -13155,6 +16107,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bangboo.body": {
     "text": "さまざまな用途を持つ存在。戦闘に同行するものや、[[hollow]]の探索を助けるものがいる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpushounin.name": {
+    "text": "ボンプ商人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpushounin.summary": {
+    "text": "TVアレイモードで取引ができるボンプの商人。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpushounin.body": {
+    "text": "お宝を持ち歩き取引に目がないボンプで、ギアコインを愛する商人として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13195,6 +16165,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bonpunonuigurumi.name": {
+    "text": "ボンプのぬいぐるみ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpunonuigurumi.summary": {
+    "text": "ローナの荷物を届けたことでもらったお礼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpunonuigurumi.body": {
+    "text": "ローナの荷物を届けたことでもらったお礼の品で、縫い目は少々粗いがボンプの雰囲気はしっかり再現されているとされる。イベントで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyouarugorizumumojuuru.name": {
+    "text": "ボンプ用アルゴリズムモジュール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyouarugorizumumojuuru.summary": {
+    "text": "ボンプの経験値を600Pt上げる育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyouarugorizumumojuuru.body": {
+    "text": "ボンプの論理アルゴリズムに対して訓練を施すビッグデータモジュールで、ボンプの演算能力を急速に向上させられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyoushisutemuuijetto.name": {
+    "text": "ボンプ用システムウィジェット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyoushisutemuuijetto.summary": {
+    "text": "ボンプの経験値を3000Pt上げる育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyoushisutemuuijetto.body": {
+    "text": "ボンプの論理コア全体をアップグレードするデータパッケージで、ボンプの全体的な能力を飛躍的に向上させられる。零号ホロウやボンプコイン交換で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyousofutoweapacchi.name": {
+    "text": "ボンプ用ソフトウェアパッチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyousofutoweapacchi.summary": {
+    "text": "ボンプの経験値を100Pt上げる育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuyousofutoweapacchi.body": {
+    "text": "大量の行動データが保存されたソフトウェアパッチで、ボンプの論理コアに初歩的な訓練を施し演算能力を向上させられる。零号ホロウで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.interboo.name": {
     "text": "ボンプラネット",
     "sourceHash": null,
@@ -13227,6 +16269,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.mercury.body": {
     "text": "編成に加えられる[[bangboo]]。乗り物を呼び、火炎放射で炎ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maizoukinpointo.name": {
+    "text": "埋蔵金ポイント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maizoukinpointo.summary": {
+    "text": "ホロウ見聞に登場するディニーが埋もれている地点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maizoukinpointo.body": {
+    "text": "想像もつかないほどのディニーが埋もれているとされる地点で、欲しいなら運を試してみてはとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.makimodoshi.name": {
+    "text": "「巻き戻し」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.makimodoshi.summary": {
+    "text": "ホロウ見聞に登場するビデオテープを巻き戻せる出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.makimodoshi.body": {
+    "text": "時間は不可逆だが、ここでは必要に応じてビデオテープを巻き戻すことができるという出来事で、Fairyに再生速度を上げてもらうこともできるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13789,6 +16867,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.mikatakikaiyunitto.name": {
+    "text": "味方機械ユニット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mikatakikaiyunitto.summary": {
+    "text": "ホロウ見聞に登場する友好的な機械ユニット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mikatakikaiyunitto.body": {
+    "text": "友好的な機械ユニットを指す分類で、血肉はなくとも魂はあるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.miss-esme.name": {
     "text": "ミス・エスメ",
     "sourceHash": null,
@@ -13821,6 +16917,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.michishirubenoakari.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は失ったHP10%につき会心ダメージを8%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.michinoeria.name": {
+    "text": "未知のエリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.michinoeria.summary": {
+    "text": "TVアレイモードでまだ踏み入れたことのないエリア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.michinoeria.body": {
+    "text": "未踏の領域を示す地形で、進むと新たなイベントや手がかりに遭遇することがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13879,6 +16993,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.minaraichousainnobusshibako.name": {
+    "text": "見習い調査員の物資箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.minaraichousainnobusshibako.summary": {
+    "text": "TVアレイモードで育成素材が入った容器。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.minaraichousainnobusshibako.body": {
+    "text": "エージェントの育成素材が入った容器で、先人の功績が続く者のためのはしごにたとえられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mimic-crab.name": {
     "text": "ミミック蟹",
     "sourceHash": null,
@@ -13897,6 +17029,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.miyabinokoudouhoukoku.name": {
+    "text": "雅の「行動報告」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miyabinokoudouhoukoku.summary": {
+    "text": "雅からの公文書として扱われる手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miyabinokoudouhoukoku.body": {
+    "text": "雅が書いた手紙で、対ホロウ行動部の封筒に入れられ公文書として扱われている。いつでも閲覧できる。イベント虚白なる荒廃の地へで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.miritariibuutsu.name": {
     "text": "ミリタリーブーツ",
     "sourceHash": null,
@@ -13911,6 +17061,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.miritariibuutsu.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を倒すとチーム全体にHP上限の8%分のシールドを10秒間生成する。15秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mugainahourousha.name": {
+    "text": "無害な放浪者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mugainahourousha.summary": {
+    "text": "ホロウ見聞に登場するホロウをさまよう中立的なユニット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mugainahourousha.body": {
+    "text": "ホロウをさまよう中立的なユニットで、命に興味がない人はひとまず友達と言っていいとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14019,6 +17187,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.mezameshi-tsubasa-no-seika.body": {
     "text": "「異常」の[[specialty|特性]]に対応する[[w-engine]]。Ver.3.1の[[w-engine-channel]]で期間限定で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.messeejibotoru.name": {
+    "text": "メッセージボトル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.messeejibotoru.summary": {
+    "text": "重病を患った青年が書いた手紙が入った瓶。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.messeejibotoru.body": {
+    "text": "内容を見るに重病を患った青年が書いた手紙で、ある秘密を打ち明けてくれるものらしいとされる。イベントエルピス最強釣り師決定戦で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14185,6 +17371,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.mokuhyou.name": {
+    "text": "目標",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mokuhyou.summary": {
+    "text": "TVアレイモードで任務の目標がある地点。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mokuhyou.body": {
+    "text": "その任務で目指すべき場所を示すマークで、探索の到達点になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mozou-koa.name": {
     "text": "模造コア",
     "sourceHash": null,
@@ -14221,6 +17425,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.monowakarinoiishougaibutsu.name": {
+    "text": "物分かりのいい障害物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.monowakarinoiishougaibutsu.summary": {
+    "text": "ホロウ見聞に登場する壁際で押すと位置交換する障害物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.monowakarinoiishougaibutsu.body": {
+    "text": "動かせる障害物の一種で、壁際でさらに押すとそれと位置交換する。見た目以上に重いとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mors.name": {
     "text": "モルス",
     "sourceHash": null,
@@ -14239,6 +17461,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.moroishougaibutsu.name": {
+    "text": "脆い障害物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.moroishougaibutsu.summary": {
+    "text": "TVアレイモードで崩れかけた障害物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.moroishougaibutsu.body": {
+    "text": "崩れながらも道を塞いでいる障害物の残骸で、あと一押しで取り除ける状態とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.yakyuu-batto.name": {
     "text": "野球バット",
     "sourceHash": null,
@@ -14253,6 +17493,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.yakyuu-batto.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は通常攻撃の与えるブレイク値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yasuraginochi.name": {
+    "text": "安らぎの地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yasuraginochi.summary": {
+    "text": "ホロウ見聞に登場する居場所のない安らぎの地。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yasuraginochi.body": {
+    "text": "安らぎの地と呼ばれる場所で、今は自分の居場所はないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yamiisha.name": {
+    "text": "闇医者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yamiisha.summary": {
+    "text": "ホロウ見聞に登場する頼れる医者と噂される人物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yamiisha.body": {
+    "text": "持ち歩く医療器具は妙に汚いものの、ホロウレイダーたちが口をそろえて頼れる医者だと言う人物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yayachuushoutekinageijutsuhin.name": {
+    "text": "やや抽象的な芸術品",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yayachuushoutekinageijutsuhin.summary": {
+    "text": "オークションで落札した芸術品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yayachuushoutekinageijutsuhin.body": {
+    "text": "オークションで落札した芸術品で、抽象的だが、ある種の美しさを感じさせるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14289,6 +17583,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.elegant-vanity.body": {
     "text": "[[support]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加で攻撃力を30%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuuryoukyuukeisuteeshon.name": {
+    "text": "有料休憩ステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuuryoukyuukeisuteeshon.summary": {
+    "text": "ホロウ見聞に登場する改装された商業休憩所。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuuryoukyuukeisuteeshon.body": {
+    "text": "改装された商業休憩所で、入り口の硬貨投入機には有料サービスと書かれている。TOPS財団の商人のやり方とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuurei.name": {
+    "text": "「幽霊」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuurei.summary": {
+    "text": "ホロウ見聞に登場するスタート地点まで戻す存在。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuurei.body": {
+    "text": "ホロウの幽霊とされる存在で、遭遇するとスタート地点まで戻される。瞬く間に消えるおぼろな影とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yukainakyouryoku.name": {
+    "text": "「愉快な協力」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yukainakyouryoku.summary": {
+    "text": "零号ホロウでエージェントと会話し信頼度を上げる出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yukainakyouryoku.body": {
+    "text": "エージェントと1回会話し、かつ信頼度を上げる零号ホロウの出来事。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14905,6 +18253,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.rinjipaatonaa.name": {
+    "text": "臨時パートナー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rinjipaatonaa.summary": {
+    "text": "零号ホロウでサポートボンプを獲得できる出来事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rinjipaatonaa.body": {
+    "text": "サポートボンプを獲得できる零号ホロウの出来事で、一時的な仲間として加わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ruuraaninshoubajji.name": {
     "text": "ルーラー認証バッジ",
     "sourceHash": null,
@@ -15031,6 +18397,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.rezoburemushokubai.name": {
+    "text": "レゾブレム触媒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rezoburemushokubai.summary": {
+    "text": "TVアレイモードでレゾブレムの触媒反応を促進するリソース。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rezoburemushokubai.body": {
+    "text": "バッグ内にあるレゾブレムの触媒反応を促進するリソースで、レゾブレムをより強い力へ引き上げる際に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.rekkashitafirutaa.name": {
     "text": "劣化したフィルター",
     "sourceHash": null,
@@ -15045,6 +18429,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.rekkashitafirutaa.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエーテル属性ダメージを与えるとチーム全体が活性を1重獲得する。10秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ressha.name": {
+    "text": "列車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ressha.summary": {
+    "text": "ホロウ見聞に登場するホロウの中を通り過ぎる列車。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ressha.body": {
+    "text": "うなりを上げて通り過ぎる列車で、ホロウの中では異様な光景だとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rebaa.name": {
+    "text": "レバー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rebaa.summary": {
+    "text": "TVアレイモードでギミックを何度も調節できるレバー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rebaa.body": {
+    "text": "ギミックや施設を繰り返し調節・操作できるレバーで、試行錯誤しながら仕掛けを解く場面で使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15193,6 +18613,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.robiinotesuri.name": {
+    "text": "ロビーの手すり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.robiinotesuri.summary": {
+    "text": "TVアレイモードで通り抜けできない手すり。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.robiinotesuri.body": {
+    "text": "レンガの壁ほど頑丈ではないものの通り抜けはできない地形で、バレエツインズのロビーに置かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.robiinodoa.name": {
+    "text": "ロビーのドア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.robiinodoa.summary": {
+    "text": "TVアレイモードでバレエツインズ内部にある施錠されたドア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.robiinodoa.body": {
+    "text": "バレエツインズ内部の精巧なデザインの一つとされるドアで、施錠されておりギミックを使うと開けられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.robin.name": {
     "text": "ロビン",
     "sourceHash": null,
@@ -15207,6 +18663,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.robin.body": {
     "text": "編成に加えられる[[bangboo]]。カードの種類によりダメージや[[stun]]蓄積、[[attribute-anomaly]]蓄積が変わる。[[mockingbird]]との編成では出場メンバーの[[specialty]]によってカードを固定できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waapupointo.name": {
+    "text": "ワープポイント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waapupointo.summary": {
+    "text": "TVアレイモードで指定された場所へ移動する通路。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waapupointo.body": {
+    "text": "指定地点へワープできる通路で、どこへつながるかは実際に通るまで分からない場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15261,6 +18735,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.wandaringuhantaa.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は氷・炎。耐性は物理。資料上の陣営は「侵蝕体」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wanwanhikikaeken.name": {
+    "text": "ワンワン引換券",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wanwanhikikaeken.summary": {
+    "text": "特別イベントで獲得できる引換券。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wanwanhikikaeken.body": {
+    "text": "ソウルハウンドIIIの特別イベントで獲得できる引換券で、ゲームセンターGOD FINGERで報酬と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
