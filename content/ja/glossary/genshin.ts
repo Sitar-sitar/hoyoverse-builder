@@ -29,6 +29,35 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.amsvartnir.name",
+    "ja": "アームスヴァルトニル湖",
+    "context": "glossary genshin term amsvartnir: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amsvartnir.summary",
+    "ja": "波追いの峠にある小地域である。",
+    "context": "glossary genshin term amsvartnir: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amsvartnir.body",
+    "ja": "アームスヴァルトニル湖は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "context": "glossary genshin term amsvartnir: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nami-oi-no-touge|"
+    ]
+  },
+  {
     "id": "term.genshin.aarukoshari.name",
     "ja": "アアルコシャリ",
     "context": "glossary genshin term aarukoshari: Japanese official term name",
@@ -887,7 +916,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.appuru-saidaa.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -914,10 +946,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.appurushutouruuderu.summary",
     "ja": "食材を使って作る料理。",
@@ -1705,6 +1734,35 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.ameyalco-waters.name",
+    "ja": "アメヤルコの水域",
+    "context": "glossary genshin term ameyalco-waters: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ameyalco-waters.summary",
+    "ja": "トヤック源泉地にある小地域である。",
+    "context": "glossary genshin term ameyalco-waters: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ameyalco-waters.body",
+    "ja": "アメヤルコの水域は[[toyac-springs|トヤック源泉地]]にある小地域である。",
+    "context": "glossary genshin term ameyalco-waters: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[toyac-springs|"
+    ]
+  },
+  {
     "id": "term.genshin.amos-bow.name",
     "ja": "アモスの弓",
     "context": "glossary genshin term amos-bow: Japanese official term name",
@@ -1777,7 +1835,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.aratanaru-eda.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで会心ダメージを55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1831,10 +1892,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.sands-of-al-azif.body",
     "ja": "アル・アジフの砂は[[desert-of-hadramaveth|千尋の砂漠]]にある小地域である。",
@@ -1873,6 +1931,35 @@ const block2: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[desert-of-hadramaveth|"
+    ]
+  },
+  {
+    "id": "term.genshin.alta-semita.name",
+    "ja": "アルタ・セミタ",
+    "context": "glossary genshin term alta-semita: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.alta-semita.summary",
+    "ja": "往日の海にある小地域である。",
+    "context": "glossary genshin term alta-semita: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.alta-semita.body",
+    "ja": "アルタ・セミタは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "context": "glossary genshin term alta-semita: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sea-of-bygone-eras|"
     ]
   },
   {
@@ -2015,6 +2102,93 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.annapausis.name",
+    "ja": "安眠の地",
+    "context": "glossary genshin term annapausis: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.annapausis.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term annapausis: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.annapausis.body",
+    "ja": "安眠の地は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term annapausis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
+    "id": "term.genshin.mont-esus-east.name",
+    "ja": "イースト・エスス山麓",
+    "context": "glossary genshin term mont-esus-east: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mont-esus-east.summary",
+    "ja": "リフィー地区にある小地域である。",
+    "context": "glossary genshin term mont-esus-east: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mont-esus-east.body",
+    "ja": "イースト・エスス山麓は[[liffey-region|リフィー地区]]にある小地域である。",
+    "context": "glossary genshin term mont-esus-east: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[liffey-region|"
+    ]
+  },
+  {
+    "id": "term.genshin.east-slopes-of-mont-automnequi.name",
+    "ja": "イースト・オトンヌキ",
+    "context": "glossary genshin term east-slopes-of-mont-automnequi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.east-slopes-of-mont-automnequi.summary",
+    "ja": "モルテ地区にある小地域である。",
+    "context": "glossary genshin term east-slopes-of-mont-automnequi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.east-slopes-of-mont-automnequi.body",
+    "ja": "イースト・オトンヌキは[[morte-region|モルテ地区]]にある小地域である。",
+    "context": "glossary genshin term east-slopes-of-mont-automnequi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[morte-region|"
+    ]
   },
   {
     "id": "term.genshin.beacon-of-the-reed-sea.name",
@@ -2496,6 +2670,64 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.eye-of-ibni-belum.name",
+    "ja": "イビニベルンの目",
+    "context": "glossary genshin term eye-of-ibni-belum: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eye-of-ibni-belum.summary",
+    "ja": "月の高地にある小地域である。",
+    "context": "glossary genshin term eye-of-ibni-belum: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eye-of-ibni-belum.body",
+    "ja": "イビニベルンの目は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "context": "glossary genshin term eye-of-ibni-belum: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tsuki-no-kouchi|"
+    ]
+  },
+  {
+    "id": "term.genshin.tower-of-ipsissimus.name",
+    "ja": "イプシシマスの塔",
+    "context": "glossary genshin term tower-of-ipsissimus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tower-of-ipsissimus.summary",
+    "ja": "モルテ地区にある小地域である。",
+    "context": "glossary genshin term tower-of-ipsissimus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tower-of-ipsissimus.body",
+    "ja": "イプシシマスの塔は[[morte-region|モルテ地区]]にある小地域である。",
+    "context": "glossary genshin term tower-of-ipsissimus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[morte-region|"
+    ]
+  },
+  {
     "id": "term.genshin.mutant-electro-slime.name",
     "ja": "異変雷スライム",
     "context": "glossary genshin term mutant-electro-slime: Japanese official term name",
@@ -2552,7 +2784,10 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[genius-invokation-tcg]]"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.dream-solvent.name",
     "ja": "異夢の溶媒",
@@ -2633,6 +2868,35 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.faded-castle.name",
+    "ja": "色褪せた城",
+    "context": "glossary genshin term faded-castle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.faded-castle.summary",
+    "ja": "ノストイ地区にある小地域である。",
+    "context": "glossary genshin term faded-castle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.faded-castle.body",
+    "ja": "色褪せた城は[[nostoi-region|ノストイ地区]]にある小地域である。",
+    "context": "glossary genshin term faded-castle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nostoi-region|"
+    ]
   },
   {
     "id": "term.genshin.iroasetafurushironotoukai.name",
@@ -2772,10 +3036,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.genshin.ingyokunoizumi.name",
     "ja": "隠玉の泉",
@@ -2916,6 +3177,35 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.huitztli-hill.name",
+    "ja": "ウィッツトリの丘",
+    "context": "glossary genshin term huitztli-hill: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.huitztli-hill.summary",
+    "ja": "万火のほとぎにある小地域である。",
+    "context": "glossary genshin term huitztli-hill: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.huitztli-hill.body",
+    "ja": "ウィッツトリの丘は[[sulfurous-veins|万火のほとぎ]]にある小地域である。",
+    "context": "glossary genshin term huitztli-hill: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sulfurous-veins|"
+    ]
+  },
+  {
     "id": "term.genshin.viparyasu.name",
     "ja": "ヴィパリャス",
     "context": "glossary genshin term viparyasu: Japanese official term name",
@@ -2969,6 +3259,64 @@ const block3: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[ardravi-valley|"
+    ]
+  },
+  {
+    "id": "term.genshin.ungien-circle.name",
+    "ja": "ウージエン生態圏",
+    "context": "glossary genshin term ungien-circle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ungien-circle.summary",
+    "ja": "月の高地にある小地域である。",
+    "context": "glossary genshin term ungien-circle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ungien-circle.body",
+    "ja": "ウージエン生態圏は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "context": "glossary genshin term ungien-circle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tsuki-no-kouchi|"
+    ]
+  },
+  {
+    "id": "term.genshin.west-slopes-of-mont-automnequi.name",
+    "ja": "ウェスト・オトンヌキ",
+    "context": "glossary genshin term west-slopes-of-mont-automnequi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.west-slopes-of-mont-automnequi.summary",
+    "ja": "ブロー地区にある小地域である。",
+    "context": "glossary genshin term west-slopes-of-mont-automnequi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.west-slopes-of-mont-automnequi.body",
+    "ja": "ウェスト・オトンヌキは[[belleau-region|ブロー地区]]にある小地域である。",
+    "context": "glossary genshin term west-slopes-of-mont-automnequi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belleau-region|"
     ]
   },
   {
@@ -3057,6 +3405,35 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.misty-shoal.name",
+    "ja": "淡靄の渚",
+    "context": "glossary genshin term misty-shoal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.misty-shoal.summary",
+    "ja": "ドゥナナの深穴にある小地域である。",
+    "context": "glossary genshin term misty-shoal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.misty-shoal.body",
+    "ja": "淡靄の渚は[[dunanna-no-fukaana|ドゥナナの深穴]]にある小地域である。",
+    "context": "glossary genshin term misty-shoal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dunanna-no-fukaana|"
+    ]
+  },
+  {
     "id": "term.genshin.udon.name",
     "ja": "うどん",
     "context": "glossary genshin term udon: Japanese official term name",
@@ -3140,6 +3517,35 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.umi-o-nozomenu-mine.name",
+    "ja": "海を望めぬ峰",
+    "context": "glossary genshin term umi-o-nozomenu-mine: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.umi-o-nozomenu-mine.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term umi-o-nozomenu-mine: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.umi-o-nozomenu-mine.body",
+    "ja": "海を望めぬ峰は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term umi-o-nozomenu-mine: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.uraku-misugiri.name",
     "ja": "有楽御簾切",
     "context": "glossary genshin term uraku-misugiri: Japanese official term name",
@@ -3165,6 +3571,35 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.loch-urania.name",
+    "ja": "ウラニア湖",
+    "context": "glossary genshin term loch-urania: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.loch-urania.summary",
+    "ja": "エリニュス山林地区にある小地域である。",
+    "context": "glossary genshin term loch-urania: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.loch-urania.body",
+    "ja": "ウラニア湖は[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "context": "glossary genshin term loch-urania: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[erinnyes-forest|"
+    ]
   },
   {
     "id": "term.genshin.sea-of-clouds.name",
@@ -3223,6 +3658,35 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.opera-epiclese.name",
+    "ja": "エピクレシス歌劇場",
+    "context": "glossary genshin term opera-epiclese: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.opera-epiclese.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term opera-epiclese: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.opera-epiclese.body",
+    "ja": "エピクレシス歌劇場は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term opera-epiclese: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.ebi-no-poteto-kanappe.name",
     "ja": "エビのポテトカナッペ",
     "context": "glossary genshin term ebi-no-poteto-kanappe: Japanese official term name",
@@ -3257,7 +3721,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.ebi-no-poteto-tsutsumiage.summary",
     "ja": "食材を使って作る料理。",
@@ -3302,6 +3769,35 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elynas.name",
+    "ja": "エリナス",
+    "context": "glossary genshin term elynas: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elynas.summary",
+    "ja": "ベリル地区にある小地域である。",
+    "context": "glossary genshin term elynas: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elynas.body",
+    "ja": "エリナスは[[beryl-region|ベリル地区]]にある小地域である。",
+    "context": "glossary genshin term elynas: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[beryl-region|"
+    ]
   },
   {
     "id": "term.genshin.erinnyes-forest.name",
@@ -3358,6 +3854,35 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elton-trench.name",
+    "ja": "エルトン海溝",
+    "context": "glossary genshin term elton-trench: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elton-trench.summary",
+    "ja": "ベリル地区にある小地域である。",
+    "context": "glossary genshin term elton-trench: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elton-trench.body",
+    "ja": "エルトン海溝は[[beryl-region|ベリル地区]]にある小地域である。",
+    "context": "glossary genshin term elton-trench: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[beryl-region|"
+    ]
   },
   {
     "id": "term.genshin.eremite-crossbow.name",
@@ -3549,6 +4074,35 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.enun-no-yama.name",
+    "ja": "煙雲の山",
+    "context": "glossary genshin term enun-no-yama: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.enun-no-yama.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term enun-no-yama: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.enun-no-yama.body",
+    "ja": "煙雲の山は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term enun-no-yama: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.enkanomiya.name",
     "ja": "淵下宮",
     "context": "glossary genshin term enkanomiya: Japanese official term name",
@@ -3684,6 +4238,35 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.pillar-of-embla.name",
+    "ja": "エンブラの柱",
+    "context": "glossary genshin term pillar-of-embla: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pillar-of-embla.summary",
+    "ja": "波追いの峠にある小地域である。",
+    "context": "glossary genshin term pillar-of-embla: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pillar-of-embla.body",
+    "ja": "エンブラの柱は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "context": "glossary genshin term pillar-of-embla: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nami-oi-no-touge|"
+    ]
+  },
+  {
     "id": "term.genshin.song-of-the-vigil.name",
     "ja": "遠望の歌",
     "context": "glossary genshin term song-of-the-vigil: Japanese official term name",
@@ -3691,10 +4274,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.song-of-the-vigil.summary",
     "ja": "元素熟知が上がる★4の長柄武器。",
@@ -3825,6 +4405,35 @@ const block4: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[artifact]]"
+    ]
+  },
+  {
+    "id": "term.genshin.golden-hall.name",
+    "ja": "黄金の館",
+    "context": "glossary genshin term golden-hall: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-hall.summary",
+    "ja": "月の高地にある小地域である。",
+    "context": "glossary genshin term golden-hall: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-hall.body",
+    "ja": "黄金の館は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "context": "glossary genshin term golden-hall: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tsuki-no-kouchi|"
     ]
   },
   {
@@ -4045,7 +4654,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.large-pyro-slime.body",
     "ja": "炎元素の[[element|元素]]生物スライムの大型種。小型種より大きく体力も高い。常時発火しており、倒されると自爆する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4633,10 +5245,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.kaisou.body",
     "ja": "料理や製作に関係する素材。稲妻の海域で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4753,6 +5362,35 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.collegium-phonascorum.name",
+    "ja": "諧律院",
+    "context": "glossary genshin term collegium-phonascorum: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.collegium-phonascorum.summary",
+    "ja": "往日の海にある小地域である。",
+    "context": "glossary genshin term collegium-phonascorum: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.collegium-phonascorum.body",
+    "ja": "諧律院は[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "context": "glossary genshin term collegium-phonascorum: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sea-of-bygone-eras|"
+    ]
   },
   {
     "id": "term.genshin.fragment-of-harmonic-whimsy.name",
@@ -4942,6 +5580,38 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block6: SourceText[] = [
+  {
+    "id": "term.genshin.scions-of-the-canopy.name",
+    "ja": "懸木の民",
+    "context": "glossary genshin term scions-of-the-canopy: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.scions-of-the-canopy.summary",
+    "ja": "コアテペック山にある小地域である。",
+    "context": "glossary genshin term scions-of-the-canopy: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.scions-of-the-canopy.body",
+    "ja": "懸木の民は[[coatepec-mountain|コアテペック山]]にある小地域である。",
+    "context": "glossary genshin term scions-of-the-canopy: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[coatepec-mountain|"
+    ]
   },
   {
     "id": "term.genshin.husk-of-opulent-dreams.name",
@@ -5521,6 +6191,64 @@ const block5: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.windrest-peak.name",
+    "ja": "風止みの山",
+    "context": "glossary genshin term windrest-peak: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.windrest-peak.summary",
+    "ja": "モンドにある地域である。",
+    "context": "glossary genshin term windrest-peak: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.windrest-peak.body",
+    "ja": "風止みの山は[[mondstadt|モンド]]にある地域である。",
+    "context": "glossary genshin term windrest-peak: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[mondstadt|"
+    ]
+  },
+  {
+    "id": "term.genshin.clink-clank-krumkake-craftshop.name",
+    "ja": "カチャカチャクルムカケ工房",
+    "context": "glossary genshin term clink-clank-krumkake-craftshop: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.clink-clank-krumkake-craftshop.summary",
+    "ja": "レンポ島にある小地域である。",
+    "context": "glossary genshin term clink-clank-krumkake-craftshop: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.clink-clank-krumkake-craftshop.body",
+    "ja": "カチャカチャクルムカケ工房は[[lempo-isle|レンポ島]]にある小地域である。",
+    "context": "glossary genshin term clink-clank-krumkake-craftshop: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lempo-isle|"
+    ]
+  },
+  {
     "id": "term.genshin.katsusando.name",
     "ja": "カツサンド",
     "context": "glossary genshin term katsusando: Japanese official term name",
@@ -5546,10 +6274,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.katsuchouchouuo.name",
     "ja": "褐チョウチョウウオ",
@@ -5769,6 +6494,38 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.clivus-capitolinus.name",
+    "ja": "カピトリヌス山",
+    "context": "glossary genshin term clivus-capitolinus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block7: SourceText[] = [
+  {
+    "id": "term.genshin.clivus-capitolinus.summary",
+    "ja": "往日の海にある小地域である。",
+    "context": "glossary genshin term clivus-capitolinus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.clivus-capitolinus.body",
+    "ja": "カピトリヌス山は[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "context": "glossary genshin term clivus-capitolinus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sea-of-bygone-eras|"
+    ]
   },
   {
     "id": "term.genshin.land-of-lower-setekh.name",
@@ -6025,6 +6782,35 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.flower-feather-clan.name",
+    "ja": "花翼の集",
+    "context": "glossary genshin term flower-feather-clan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flower-feather-clan.summary",
+    "ja": "クァワカン断崖にある小地域である。",
+    "context": "glossary genshin term flower-feather-clan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flower-feather-clan.body",
+    "ja": "花翼の集は[[quahuacan-cliff|クァワカン断崖]]にある小地域である。",
+    "context": "glossary genshin term flower-feather-clan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[quahuacan-cliff|"
+    ]
+  },
+  {
     "id": "term.genshin.raven-bow.name",
     "ja": "鴉羽の弓",
     "context": "glossary genshin term raven-bow: Japanese official term name",
@@ -6051,6 +6837,35 @@ const block6: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[elemental-mastery]]"
+    ]
+  },
+  {
+    "id": "term.genshin.colorfall-cliffs.name",
+    "ja": "カラフル崖",
+    "context": "glossary genshin term colorfall-cliffs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.colorfall-cliffs.summary",
+    "ja": "のびのびリゾートにある小地域である。",
+    "context": "glossary genshin term colorfall-cliffs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.colorfall-cliffs.body",
+    "ja": "カラフル崖は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "context": "glossary genshin term colorfall-cliffs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[easy-breeze-holiday-resort|"
     ]
   },
   {
@@ -6216,6 +7031,35 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fort-charybdis-ruins.name",
+    "ja": "カリュブディス砦跡",
+    "context": "glossary genshin term fort-charybdis-ruins: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fort-charybdis-ruins.summary",
+    "ja": "モルテ地区にある小地域である。",
+    "context": "glossary genshin term fort-charybdis-ruins: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fort-charybdis-ruins.body",
+    "ja": "カリュブディス砦跡は[[morte-region|モルテ地区]]にある小地域である。",
+    "context": "glossary genshin term fort-charybdis-ruins: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[morte-region|"
+    ]
   },
   {
     "id": "term.genshin.kalpalata-lotus.name",
@@ -6474,10 +7318,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.gandha-hill.summary",
     "ja": "アビディアの森にある小地域である。",
@@ -6600,7 +7441,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.kanpaseki.body",
     "ja": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7058,6 +7902,64 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.kipumaki-cliff.name",
+    "ja": "キプマキの崖",
+    "context": "glossary genshin term kipumaki-cliff: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kipumaki-cliff.summary",
+    "ja": "煙雲の山にある小地域である。",
+    "context": "glossary genshin term kipumaki-cliff: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kipumaki-cliff.body",
+    "ja": "キプマキの崖は[[enun-no-yama|煙雲の山]]にある小地域である。",
+    "context": "glossary genshin term kipumaki-cliff: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enun-no-yama|"
+    ]
+  },
+  {
+    "id": "term.genshin.chemin-de-lespoir.name",
+    "ja": "希望の道",
+    "context": "glossary genshin term chemin-de-lespoir: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chemin-de-lespoir.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term chemin-de-lespoir: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chemin-de-lespoir.body",
+    "ja": "希望の道は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term chemin-de-lespoir: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.kyakusazai.name",
     "ja": "却砂材",
     "context": "glossary genshin term kyakusazai: Japanese official term name",
@@ -7404,10 +8306,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.blade-of-atonement.body",
     "ja": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7470,6 +8369,38 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block9: SourceText[] = [
+  {
+    "id": "term.genshin.portus-anticus.name",
+    "ja": "旧ポルタス・アンティクス",
+    "context": "glossary genshin term portus-anticus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.portus-anticus.summary",
+    "ja": "往日の海にある小地域である。",
+    "context": "glossary genshin term portus-anticus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.portus-anticus.body",
+    "ja": "旧ポルタス・アンティクスは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "context": "glossary genshin term portus-anticus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sea-of-bygone-eras|"
+    ]
   },
   {
     "id": "term.genshin.springvale.name",
@@ -8047,6 +8978,35 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.foggy-forest-path.name",
+    "ja": "霧の幽林道",
+    "context": "glossary genshin term foggy-forest-path: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.foggy-forest-path.summary",
+    "ja": "エリニュス山林地区にある小地域である。",
+    "context": "glossary genshin term foggy-forest-path: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.foggy-forest-path.body",
+    "ja": "霧の幽林道は[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "context": "glossary genshin term foggy-forest-path: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[erinnyes-forest|"
+    ]
+  },
+  {
     "id": "term.genshin.guili-plains.name",
     "ja": "帰離原",
     "context": "glossary genshin term guili-plains: Japanese official term name",
@@ -8154,6 +9114,35 @@ const block8: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[hypostyle-desert|"
+    ]
+  },
+  {
+    "id": "term.genshin.silvermoon-hall.name",
+    "ja": "銀月の庭",
+    "context": "glossary genshin term silvermoon-hall: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.silvermoon-hall.summary",
+    "ja": "ヒーシ島にある小地域である。",
+    "context": "glossary genshin term silvermoon-hall: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.silvermoon-hall.body",
+    "ja": "銀月の庭は[[hiisi-isle|ヒーシ島]]にある小地域である。",
+    "context": "glossary genshin term silvermoon-hall: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hiisi-isle|"
     ]
   },
   {
@@ -8299,7 +9288,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.gilded-dreams.summary",
     "ja": "元素熟知に関わる聖遺物セット。",
@@ -8319,10 +9311,7 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.quahuacan-cliff.name",
     "ja": "クァワカン断崖",
@@ -8380,6 +9369,64 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kuuvahki-experimental-design-bureau.name",
+    "ja": "クーヴァキ実験設計局",
+    "context": "glossary genshin term kuuvahki-experimental-design-bureau: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kuuvahki-experimental-design-bureau.summary",
+    "ja": "パハ島にある小地域である。",
+    "context": "glossary genshin term kuuvahki-experimental-design-bureau: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kuuvahki-experimental-design-bureau.body",
+    "ja": "クーヴァキ実験設計局は[[paha-isle|パハ島]]にある小地域である。",
+    "context": "glossary genshin term kuuvahki-experimental-design-bureau: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[paha-isle|"
+    ]
+  },
+  {
+    "id": "term.genshin.nothing-passage.name",
+    "ja": "空寂の回廊",
+    "context": "glossary genshin term nothing-passage: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nothing-passage.summary",
+    "ja": "レンポ島にある小地域である。",
+    "context": "glossary genshin term nothing-passage: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nothing-passage.body",
+    "ja": "空寂の回廊は[[lempo-isle|レンポ島]]にある小地域である。",
+    "context": "glossary genshin term nothing-passage: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lempo-isle|"
+    ]
+  },
+  {
     "id": "term.genshin.envisaged-echoes.name",
     "ja": "空想の軌跡",
     "context": "glossary genshin term envisaged-echoes: Japanese official term name",
@@ -8405,6 +9452,35 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kuu-no-shinden.name",
+    "ja": "空の神殿",
+    "context": "glossary genshin term kuu-no-shinden: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kuu-no-shinden.summary",
+    "ja": "モンドにある地域である。",
+    "context": "glossary genshin term kuu-no-shinden: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kuu-no-shinden.body",
+    "ja": "空の神殿は[[mondstadt|モンド]]にある地域である。",
+    "context": "glossary genshin term kuu-no-shinden: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[mondstadt|"
+    ]
   },
   {
     "id": "term.genshin.tome-of-the-eternal-flow.name",
@@ -8823,6 +9899,35 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.cliffwatch-camp.name",
+    "ja": "クリフサイド・キャンプ",
+    "context": "glossary genshin term cliffwatch-camp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cliffwatch-camp.summary",
+    "ja": "煙雲の山にある小地域である。",
+    "context": "glossary genshin term cliffwatch-camp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cliffwatch-camp.body",
+    "ja": "クリフサイド・キャンプは[[enun-no-yama|煙雲の山]]にある小地域である。",
+    "context": "glossary genshin term cliffwatch-camp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enun-no-yama|"
+    ]
+  },
+  {
     "id": "term.genshin.whirling-electro-fungus.name",
     "ja": "グルグル雷キノコン",
     "context": "glossary genshin term whirling-electro-fungus: Japanese official term name",
@@ -9109,7 +10214,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.kureemukureepushuzetto.body",
     "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9235,10 +10343,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.qingyun-peak.summary",
     "ja": "絶雲の間の高所にある峰である。",
@@ -9457,6 +10562,35 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.wing-of-keres.name",
+    "ja": "ケーレスの翼",
+    "context": "glossary genshin term wing-of-keres: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wing-of-keres.summary",
+    "ja": "波追いの峠にある小地域である。",
+    "context": "glossary genshin term wing-of-keres: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wing-of-keres.body",
+    "ja": "ケーレスの翼は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "context": "glossary genshin term wing-of-keres: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nami-oi-no-touge|"
+    ]
+  },
+  {
     "id": "term.genshin.lunar-bloom.name",
     "ja": "月開花",
     "context": "glossary genshin term lunar-bloom: Japanese official term name",
@@ -9655,6 +10789,35 @@ const block10: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[natlan]]"
+    ]
+  },
+  {
+    "id": "term.genshin.eye-of-kratti.name",
+    "ja": "ケラティの眼",
+    "context": "glossary genshin term eye-of-kratti: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eye-of-kratti.summary",
+    "ja": "レンポ島にある小地域である。",
+    "context": "glossary genshin term eye-of-kratti: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eye-of-kratti.body",
+    "ja": "ケラティの眼は[[lempo-isle|レンポ島]]にある小地域である。",
+    "context": "glossary genshin term eye-of-kratti: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lempo-isle|"
     ]
   },
   {
@@ -10010,7 +11173,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.gladiators-finale.name",
     "ja": "剣闘士のフィナーレ",
@@ -10200,10 +11366,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.koukatsunakonpore.body",
     "ja": "狡猾なコンポレは、ゲーム内の図鑑で読める書籍コレクションの一つ。狡猾なコンポレを描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10936,7 +12099,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.the-black-sword.summary",
     "ja": "会心率が上がる★4の片手剣。",
@@ -11014,6 +12180,35 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[nightsoul-points]]",
       "[[nightsouls-blessing]]"
+    ]
+  },
+  {
+    "id": "term.genshin.archaeolune-storm-research-center.name",
+    "ja": "古月の嵐研究所",
+    "context": "glossary genshin term archaeolune-storm-research-center: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.archaeolune-storm-research-center.summary",
+    "ja": "月の高地にある小地域である。",
+    "context": "glossary genshin term archaeolune-storm-research-center: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.archaeolune-storm-research-center.body",
+    "ja": "古月の嵐研究所は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "context": "glossary genshin term archaeolune-storm-research-center: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tsuki-no-kouchi|"
     ]
   },
   {
@@ -11127,10 +12322,7 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.five-oases-remnant.name",
     "ja": "「五大オアシス」の遺構",
@@ -11158,6 +12350,64 @@ const block12: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[desert-of-hadramaveth|"
+    ]
+  },
+  {
+    "id": "term.genshin.children-of-echoes.name",
+    "ja": "こだまの子",
+    "context": "glossary genshin term children-of-echoes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.children-of-echoes.summary",
+    "ja": "テケメカンの谷にある小地域である。",
+    "context": "glossary genshin term children-of-echoes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.children-of-echoes.body",
+    "ja": "こだまの子は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
+    "context": "glossary genshin term children-of-echoes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tequemecan-valley|"
+    ]
+  },
+  {
+    "id": "term.genshin.weeping-willow-of-the-lake.name",
+    "ja": "湖中のウィーピングウィロー",
+    "context": "glossary genshin term weeping-willow-of-the-lake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.weeping-willow-of-the-lake.summary",
+    "ja": "エリニュス山林地区にある小地域である。",
+    "context": "glossary genshin term weeping-willow-of-the-lake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.weeping-willow-of-the-lake.body",
+    "ja": "湖中のウィーピングウィローは[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "context": "glossary genshin term weeping-willow-of-the-lake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[erinnyes-forest|"
     ]
   },
   {
@@ -11796,7 +13046,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.nilotpala-lotus.body",
     "ja": "[[sumeru]]で採れる育成素材。森林地帯の水辺に生える。ティナリやレイラの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11863,6 +13116,35 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.whispering-woods.name",
+    "ja": "囁きの森",
+    "context": "glossary genshin term whispering-woods: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.whispering-woods.summary",
+    "ja": "星落ちの谷にある小地域である。",
+    "context": "glossary genshin term whispering-woods: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.whispering-woods.body",
+    "ja": "囁きの森は[[starfell-valley|星落ちの谷]]にある小地域である。",
+    "context": "glossary genshin term whispering-woods: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[starfell-valley|"
+    ]
   },
   {
     "id": "term.genshin.sand-grease-pupa.name",
@@ -12004,6 +13286,35 @@ const block12: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.wavey-bay.name",
+    "ja": "ざぶざぶ湾",
+    "context": "glossary genshin term wavey-bay: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wavey-bay.summary",
+    "ja": "のびのびリゾートにある小地域である。",
+    "context": "glossary genshin term wavey-bay: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wavey-bay.body",
+    "ja": "ざぶざぶ湾は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "context": "glossary genshin term wavey-bay: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[easy-breeze-holiday-resort|"
+    ]
+  },
+  {
     "id": "term.genshin.samaaookuzai.name",
     "ja": "サマーオーク材",
     "context": "glossary genshin term samaaookuzai: Japanese official term name",
@@ -12060,6 +13371,35 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.skyfrost-nail.name",
+    "ja": "寒天の釘",
+    "context": "glossary genshin term skyfrost-nail: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.skyfrost-nail.summary",
+    "ja": "ドラゴンスパインにある小地域である。",
+    "context": "glossary genshin term skyfrost-nail: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.skyfrost-nail.body",
+    "ja": "寒天の釘は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "context": "glossary genshin term skyfrost-nail: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dragonspine|"
+    ]
+  },
+  {
     "id": "term.genshin.samudra-coast.name",
     "ja": "サムドラ海岸",
     "context": "glossary genshin term samudra-coast: Japanese official term name",
@@ -12067,10 +13407,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.samudra-coast.summary",
     "ja": "ファラクケルトの園にある小地域である。",
@@ -12117,6 +13454,35 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.salacia-plain.name",
+    "ja": "サラシア海原",
+    "context": "glossary genshin term salacia-plain: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.salacia-plain.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term salacia-plain: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.salacia-plain.body",
+    "ja": "サラシア海原は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term salacia-plain: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.the-sands-of-three-canals.name",
@@ -12586,6 +13952,38 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.institute-of-natural-philosophy.name",
+    "ja": "自然哲学学院",
+    "context": "glossary genshin term institute-of-natural-philosophy: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.institute-of-natural-philosophy.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term institute-of-natural-philosophy: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.institute-of-natural-philosophy.body",
+    "ja": "自然哲学学院は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term institute-of-natural-philosophy: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  }
+];
+
+const block15: SourceText[] = [
+  {
     "id": "term.genshin.genius-invokation-tcg.name",
     "ja": "七聖召喚",
     "context": "glossary genshin term genius-invokation-tcg: Japanese official term name",
@@ -12994,10 +14392,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.jakudaryuuou.body",
     "ja": "若陀龍王は、璃月の地底に封じられていた古い龍王と戦う征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13516,7 +14911,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.junketsu-no-mizu.summary",
     "ja": "使用できる食べ物・飲み物。",
@@ -13924,10 +15322,7 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[tsurumi-island|"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.shirubaashidaazai.name",
     "ja": "シルバーシダー材",
@@ -14284,6 +15679,35 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.new-fontaine-research-institute.name",
+    "ja": "新フォンテーヌ科学院",
+    "context": "glossary genshin term new-fontaine-research-institute: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.new-fontaine-research-institute.summary",
+    "ja": "フォンテーヌ運動エネルギー工学科学研究院地区にある小地域である。",
+    "context": "glossary genshin term new-fontaine-research-institute: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.new-fontaine-research-institute.body",
+    "ja": "新フォンテーヌ科学院は[[fontaine-research-institute-region|フォンテーヌ運動エネルギー工学科学研究院地区]]にある小地域である。",
+    "context": "glossary genshin term new-fontaine-research-institute: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine-research-institute-region|"
+    ]
+  },
+  {
     "id": "term.genshin.beginners-protector.name",
     "ja": "新米の長槍",
     "context": "glossary genshin term beginners-protector: Japanese official term name",
@@ -14414,7 +15838,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.jinren-island.body",
     "ja": "刃連島は[[narukami-island|鳴神島]]にある小地域である。",
@@ -14843,10 +16270,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.suishouen.summary",
     "ja": "釣りで得られる魚で、水晶のような輝きと複雑な模様を持つグッピー類の魚である。",
@@ -15030,6 +16454,35 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starsand-shoal.name",
+    "ja": "スターダストビーチ",
+    "context": "glossary genshin term starsand-shoal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starsand-shoal.summary",
+    "ja": "レンポ島にある小地域である。",
+    "context": "glossary genshin term starsand-shoal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starsand-shoal.body",
+    "ja": "スターダストビーチは[[lempo-isle|レンポ島]]にある小地域である。",
+    "context": "glossary genshin term starsand-shoal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lempo-isle|"
+    ]
   },
   {
     "id": "term.genshin.suppaiorenjinoesa.name",
@@ -15304,7 +16757,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.genshin.supinerunomi.name",
     "ja": "スピネルの実",
@@ -15770,10 +17226,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.key-of-khaj-nisut.body",
     "ja": "Lv.90時の基礎攻撃力は542。同レベルでHPを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16244,7 +17697,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.world-quest.summary",
     "ja": "探索などを通して受注する任務。",
@@ -16373,6 +17829,35 @@ const block17: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[chenyu-vale-south-mountain|"
+    ]
+  },
+  {
+    "id": "term.genshin.snow-covered-path.name",
+    "ja": "積雪の道",
+    "context": "glossary genshin term snow-covered-path: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snow-covered-path.summary",
+    "ja": "ドラゴンスパインにある小地域である。",
+    "context": "glossary genshin term snow-covered-path: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snow-covered-path.body",
+    "ja": "積雪の道は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "context": "glossary genshin term snow-covered-path: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dragonspine|"
     ]
   },
   {
@@ -16688,6 +18173,64 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.entombed-city-ancient-palace.name",
+    "ja": "雪葬の都・旧宮",
+    "context": "glossary genshin term entombed-city-ancient-palace: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.entombed-city-ancient-palace.summary",
+    "ja": "ドラゴンスパインにある小地域である。",
+    "context": "glossary genshin term entombed-city-ancient-palace: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.entombed-city-ancient-palace.body",
+    "ja": "雪葬の都・旧宮は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "context": "glossary genshin term entombed-city-ancient-palace: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dragonspine|"
+    ]
+  },
+  {
+    "id": "term.genshin.entombed-city-outskirts.name",
+    "ja": "雪葬の都・近郊",
+    "context": "glossary genshin term entombed-city-outskirts: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.entombed-city-outskirts.summary",
+    "ja": "ドラゴンスパインにある小地域である。",
+    "context": "glossary genshin term entombed-city-outskirts: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.entombed-city-outskirts.body",
+    "ja": "雪葬の都・近郊は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "context": "glossary genshin term entombed-city-outskirts: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dragonspine|"
+    ]
+  },
+  {
     "id": "term.genshin.transient-resin.name",
     "ja": "刹那樹脂",
     "context": "glossary genshin term transient-resin: Japanese official term name",
@@ -16713,10 +18256,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.genshin.seppagandouwa.name",
     "ja": "雪羽ガン童話集",
@@ -16856,6 +18396,35 @@ const block18: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[wish|"
+    ]
+  },
+  {
+    "id": "term.genshin.favonius-keep.name",
+    "ja": "西風の砦",
+    "context": "glossary genshin term favonius-keep: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.favonius-keep.summary",
+    "ja": "波追いの峠にある小地域である。",
+    "context": "glossary genshin term favonius-keep: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.favonius-keep.body",
+    "ja": "西風の砦は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "context": "glossary genshin term favonius-keep: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nami-oi-no-touge|"
     ]
   },
   {
@@ -17072,7 +18641,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.genshin.jade-vista.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで[[crit-rate]]を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17111,6 +18683,35 @@ const block18: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[sumeru|"
+    ]
+  },
+  {
+    "id": "term.genshin.ancestral-temple.name",
+    "ja": "先人の神殿",
+    "context": "glossary genshin term ancestral-temple: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancestral-temple.summary",
+    "ja": "コアテペック山にある小地域である。",
+    "context": "glossary genshin term ancestral-temple: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancestral-temple.body",
+    "ja": "先人の神殿は[[coatepec-mountain|コアテペック山]]にある小地域である。",
+    "context": "glossary genshin term ancestral-temple: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[coatepec-mountain|"
     ]
   },
   {
@@ -17419,6 +19020,35 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.frostmoon-enclave.name",
+    "ja": "霜月の里",
+    "context": "glossary genshin term frostmoon-enclave: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostmoon-enclave.summary",
+    "ja": "ヒーシ島にある小地域である。",
+    "context": "glossary genshin term frostmoon-enclave: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostmoon-enclave.body",
+    "ja": "霜月の里は[[hiisi-isle|ヒーシ島]]にある小地域である。",
+    "context": "glossary genshin term frostmoon-enclave: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hiisi-isle|"
+    ]
+  },
+  {
     "id": "term.genshin.freedom-sworn.name",
     "ja": "蒼古なる自由への誓い",
     "context": "glossary genshin term freedom-sworn: Japanese official term name",
@@ -17656,10 +19286,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.ash-graven-drinking-horn.summary",
     "ja": "HPが上がる★4の法器。",
@@ -17955,7 +19582,10 @@ const block19: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.genshin.dahri-ruins.name",
     "ja": "ダーリ遺跡",
@@ -18234,6 +19864,35 @@ const block19: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enkanomiya|"
+    ]
+  },
+  {
+    "id": "term.genshin.falcon-coast.name",
+    "ja": "鷹飛びの浜",
+    "context": "glossary genshin term falcon-coast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.falcon-coast.summary",
+    "ja": "風唸りの丘にある小地域である。",
+    "context": "glossary genshin term falcon-coast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.falcon-coast.body",
+    "ja": "鷹飛びの浜は[[galesong-hill|風唸りの丘]]にある小地域である。",
+    "context": "glossary genshin term falcon-coast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[galesong-hill|"
     ]
   },
   {
@@ -18583,10 +20242,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.genshin.tamarisukuzai.body",
     "ja": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -18595,6 +20251,35 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thalatta-submarine-canyon.name",
+    "ja": "タラッタ海底谷",
+    "context": "glossary genshin term thalatta-submarine-canyon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thalatta-submarine-canyon.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term thalatta-submarine-canyon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thalatta-submarine-canyon.body",
+    "ja": "タラッタ海底谷は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term thalatta-submarine-canyon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.tarutarutawaa.name",
@@ -18828,7 +20513,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.tandoriichikin.summary",
     "ja": "食材を使って作る料理。",
@@ -19040,6 +20728,35 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cape-oath.name",
+    "ja": "誓いの岬",
+    "context": "glossary genshin term cape-oath: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cape-oath.summary",
+    "ja": "風唸りの丘にある小地域である。",
+    "context": "glossary genshin term cape-oath: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cape-oath.body",
+    "ja": "誓いの岬は[[galesong-hill|風唸りの丘]]にある小地域である。",
+    "context": "glossary genshin term cape-oath: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[galesong-hill|"
+    ]
   },
   {
     "id": "term.genshin.oathsworn-eye.name",
@@ -19386,6 +21103,35 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.central-laboratory-ruins.name",
+    "ja": "中央実験室跡地",
+    "context": "glossary genshin term central-laboratory-ruins: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.central-laboratory-ruins.summary",
+    "ja": "フォンテーヌ運動エネルギー工学科学研究院地区にある小地域である。",
+    "context": "glossary genshin term central-laboratory-ruins: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.central-laboratory-ruins.body",
+    "ja": "中央実験室跡地は[[fontaine-research-institute-region|フォンテーヌ運動エネルギー工学科学研究院地区]]にある小地域である。",
+    "context": "glossary genshin term central-laboratory-ruins: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine-research-institute-region|"
+    ]
+  },
+  {
     "id": "term.genshin.chuuoutairikukatatekennogenkei.name",
     "ja": "中央大陸片手剣の原型",
     "context": "glossary genshin term chuuoutairikukatatekennogenkei: Japanese official term name",
@@ -19519,10 +21265,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.genshin.chuugen-no-motsuyaki.name",
     "ja": "中原のもつ焼き",
@@ -19707,7 +21450,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.genshin.choujusen.body",
     "ja": "仙人の住む場所に近い水域に現れる、寿命の長いチョウチョウウオ類の珍しい魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -20310,6 +22056,64 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.tsuki-no-uragawa.name",
+    "ja": "月の裏側",
+    "context": "glossary genshin term tsuki-no-uragawa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tsuki-no-uragawa.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term tsuki-no-uragawa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tsuki-no-uragawa.body",
+    "ja": "月の裏側は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term tsuki-no-uragawa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
+    "id": "term.genshin.tsuki-no-kouchi.name",
+    "ja": "月の高地",
+    "context": "glossary genshin term tsuki-no-kouchi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tsuki-no-kouchi.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term tsuki-no-kouchi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tsuki-no-kouchi.body",
+    "ja": "月の高地は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term tsuki-no-kouchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.name",
     "ja": "月を紡ぐ夜の歌",
     "context": "glossary genshin term tsuki-wo-tsumugu-yoru-no-uta: Japanese official term name",
@@ -20456,10 +22260,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.genshin.fishing-rod.summary",
     "ja": "釣りに使う道具。",
@@ -20591,7 +22392,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.genshin.teyvat.name",
     "ja": "テイワット",
@@ -20817,6 +22621,35 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.tecoloapan-bay.name",
+    "ja": "テコロアパン湾",
+    "context": "glossary genshin term tecoloapan-bay: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tecoloapan-bay.summary",
+    "ja": "テスカテペトン山脈にある小地域である。",
+    "context": "glossary genshin term tecoloapan-bay: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tecoloapan-bay.body",
+    "ja": "テコロアパン湾は[[tezticatepetl-mountain-range|テスカテペトン山脈]]にある小地域である。",
+    "context": "glossary genshin term tecoloapan-bay: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tezticatepetl-mountain-range|"
+    ]
+  },
+  {
     "id": "term.genshin.tezticatepetl-mountain-range.name",
     "ja": "テスカテペトン山脈",
     "context": "glossary genshin term tezticatepetl-mountain-range: Japanese official term name",
@@ -21038,6 +22871,64 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tepeacac-rise.name",
+    "ja": "テペアカク坂",
+    "context": "glossary genshin term tepeacac-rise: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tepeacac-rise.summary",
+    "ja": "テケメカンの谷にある小地域である。",
+    "context": "glossary genshin term tepeacac-rise: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tepeacac-rise.body",
+    "ja": "テペアカク坂は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
+    "context": "glossary genshin term tepeacac-rise: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tequemecan-valley|"
+    ]
+  },
+  {
+    "id": "term.genshin.skyfire-circlet.name",
+    "ja": "天焔の冠",
+    "context": "glossary genshin term skyfire-circlet: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.skyfire-circlet.summary",
+    "ja": "アトクパンの大地にある小地域である。",
+    "context": "glossary genshin term skyfire-circlet: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.skyfire-circlet.body",
+    "ja": "天焔の冠は[[atocpan|アトクパンの大地]]にある小地域である。",
+    "context": "glossary genshin term skyfire-circlet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[atocpan|"
+    ]
   },
   {
     "id": "term.genshin.celestial-gift.name",
@@ -21392,10 +23283,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.genshin.tensuu-niku.body",
     "ja": "璃月の都市評判Lv.7報酬でレシピを入手できる物理ダメージ・会心率強化の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21440,7 +23328,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.genshin.original-resin.summary",
     "ja": "一部の挑戦報酬を受け取るために使う資源。",
@@ -21667,6 +23558,64 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.dunanna-forward-station.name",
+    "ja": "ドゥナナ前哨ステーション",
+    "context": "glossary genshin term dunanna-forward-station: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dunanna-forward-station.summary",
+    "ja": "ドゥナナの深穴にある小地域である。",
+    "context": "glossary genshin term dunanna-forward-station: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dunanna-forward-station.body",
+    "ja": "ドゥナナ前哨ステーションは[[dunanna-no-fukaana|ドゥナナの深穴]]にある小地域である。",
+    "context": "glossary genshin term dunanna-forward-station: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dunanna-no-fukaana|"
+    ]
+  },
+  {
+    "id": "term.genshin.dunanna-no-fukaana.name",
+    "ja": "ドゥナナの深穴",
+    "context": "glossary genshin term dunanna-no-fukaana: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dunanna-no-fukaana.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term dunanna-no-fukaana: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dunanna-no-fukaana.body",
+    "ja": "ドゥナナの深穴は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term dunanna-no-fukaana: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.tunigi-hollow.name",
     "ja": "トゥニギの黒淵",
     "context": "glossary genshin term tunigi-hollow: Japanese official term name",
@@ -21862,6 +23811,35 @@ const block23: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.dornman-port.name",
+    "ja": "ドーンマンポート",
+    "context": "glossary genshin term dornman-port: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dornman-port.summary",
+    "ja": "風止みの山にある小地域である。",
+    "context": "glossary genshin term dornman-port: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dornman-port.body",
+    "ja": "ドーンマンポートは[[windrest-peak|風止みの山]]にある小地域である。",
+    "context": "glossary genshin term dornman-port: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[windrest-peak|"
+    ]
+  },
+  {
     "id": "term.genshin.tokagenoshippo.name",
     "ja": "トカゲのしっぽ",
     "context": "glossary genshin term tokagenoshippo: Japanese official term name",
@@ -21995,6 +23973,35 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.special-territory-research-institute.name",
+    "ja": "特別管轄区研究所",
+    "context": "glossary genshin term special-territory-research-institute: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.special-territory-research-institute.summary",
+    "ja": "煙雲の山にある小地域である。",
+    "context": "glossary genshin term special-territory-research-institute: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.special-territory-research-institute.body",
+    "ja": "特別管轄区研究所は[[enun-no-yama|煙雲の山]]にある小地域である。",
+    "context": "glossary genshin term special-territory-research-institute: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enun-no-yama|"
+    ]
   },
   {
     "id": "term.genshin.unfinished-reverie.name",
@@ -22262,7 +24269,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.genshin.nocturnes-curtain-call.body",
     "ja": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22325,10 +24335,7 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.genshin.toyac-springs.name",
     "ja": "トヤック源泉地",
@@ -22965,6 +24972,35 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.nami-oi-no-touge.name",
+    "ja": "波追いの峠",
+    "context": "glossary genshin term nami-oi-no-touge: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nami-oi-no-touge.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term nami-oi-no-touge: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nami-oi-no-touge.body",
+    "ja": "波追いの峠は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term nami-oi-no-touge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.sprayfeather-gill.name",
     "ja": "波しぶきのエラ",
     "context": "glossary genshin term sprayfeather-gill: Japanese official term name",
@@ -23160,7 +25196,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.genshin.footprint-of-the-rainbow.name",
     "ja": "虹の行方",
@@ -23250,10 +25289,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.genshin.ninjin.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -23298,6 +25334,35 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nuur-stone-circle.name",
+    "ja": "ヌールの石柱群",
+    "context": "glossary genshin term nuur-stone-circle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nuur-stone-circle.summary",
+    "ja": "月の高地にある小地域である。",
+    "context": "glossary genshin term nuur-stone-circle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nuur-stone-circle.body",
+    "ja": "ヌールの石柱群は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "context": "glossary genshin term nuur-stone-circle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tsuki-no-kouchi|"
+    ]
   },
   {
     "id": "term.genshin.nunozai.name",
@@ -23440,6 +25505,35 @@ const block25: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[fontaine|"
+    ]
+  },
+  {
+    "id": "term.genshin.easybreeze-market.name",
+    "ja": "のびのびマーケット",
+    "context": "glossary genshin term easybreeze-market: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.easybreeze-market.summary",
+    "ja": "のびのびリゾートにある小地域である。",
+    "context": "glossary genshin term easybreeze-market: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.easybreeze-market.body",
+    "ja": "のびのびマーケットは[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "context": "glossary genshin term easybreeze-market: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[easy-breeze-holiday-resort|"
     ]
   },
   {
@@ -24028,7 +26122,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.genshin.the-narrows.summary",
     "ja": "淵下宮にある小地域である。",
@@ -24174,10 +26271,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.genshin.hasunomi-iri-chawanmushi.body",
     "ja": "璃月港の「不卜廬」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24738,6 +26832,35 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.paha-isle.name",
+    "ja": "パハ島",
+    "context": "glossary genshin term paha-isle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.paha-isle.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term paha-isle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.paha-isle.body",
+    "ja": "パハ島は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term paha-isle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.babi.name",
     "ja": "馬尾",
     "context": "glossary genshin term babi: Japanese official term name",
@@ -24920,7 +27043,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.genshin.haran-geppaku-futsu.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで[[crit-rate]]を33.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24959,6 +27085,35 @@ const block26: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[realm-of-farakhkert|"
+    ]
+  },
+  {
+    "id": "term.genshin.caesareum-palace.name",
+    "ja": "パレス・カエサレウム",
+    "context": "glossary genshin term caesareum-palace: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.caesareum-palace.summary",
+    "ja": "往日の海にある小地域である。",
+    "context": "glossary genshin term caesareum-palace: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.caesareum-palace.body",
+    "ja": "パレス・カエサレウムは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "context": "glossary genshin term caesareum-palace: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sea-of-bygone-eras|"
     ]
   },
   {
@@ -25103,10 +27258,7 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[nod-krai|"
     ]
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.genshin.piichikokonattsuzai.name",
     "ja": "ピーチココナッツ材",
@@ -25639,6 +27791,35 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.huha-hill.name",
+    "ja": "ひゅうひゅう丘",
+    "context": "glossary genshin term huha-hill: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.huha-hill.summary",
+    "ja": "のびのびリゾートにある小地域である。",
+    "context": "glossary genshin term huha-hill: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.huha-hill.body",
+    "ja": "ひゅうひゅう丘は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "context": "glossary genshin term huha-hill: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[easy-breeze-holiday-resort|"
+    ]
+  },
+  {
     "id": "term.genshin.hyoufuukumikyoku.name",
     "ja": "氷風組曲",
     "context": "glossary genshin term hyoufuukumikyoku: Japanese official term name",
@@ -25751,6 +27932,35 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.piramida.name",
+    "ja": "ピラミダ",
+    "context": "glossary genshin term piramida: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piramida.summary",
+    "ja": "海を望めぬ峰にある小地域である。",
+    "context": "glossary genshin term piramida: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piramida.body",
+    "ja": "ピラミダは[[umi-o-nozomenu-mine|海を望めぬ峰]]にある小地域である。",
+    "context": "glossary genshin term piramida: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[umi-o-nozomenu-mine|"
+    ]
+  },
+  {
     "id": "term.genshin.piramida-no-yonakiuguisu.name",
     "ja": "「ピラミダの夜鳴鶯」",
     "context": "glossary genshin term piramida-no-yonakiuguisu: Japanese official term name",
@@ -25776,7 +27986,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.genshin.hilichurl.name",
     "ja": "ヒルチャール",
@@ -26028,10 +28241,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.genshin.cryo-samachurl.summary",
     "ja": "氷元素を扱うヒルチャールシャーマン。",
@@ -26679,7 +28889,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.genshin.realm-of-farakhkert.summary",
     "ja": "水と緑に恵まれた園のような地域である。",
@@ -26939,10 +29152,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.genshin.fuujin-hyuttsupotto.body",
     "ja": "モンドの「望風海角」で会話してレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27602,7 +29812,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.genshin.messenger.body",
     "ja": "Lv.90の基礎攻撃力は448。同レベルで会心ダメージを31.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27854,10 +30067,7 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.genshin.furouki.name",
     "ja": "浮浪記",
@@ -28106,6 +30316,35 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.petrichor.name",
+    "ja": "ペトリコール町",
+    "context": "glossary genshin term petrichor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.petrichor.summary",
+    "ja": "ノストイ地区にある小地域である。",
+    "context": "glossary genshin term petrichor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.petrichor.body",
+    "ja": "ペトリコール町は[[nostoi-region|ノストイ地区]]にある小地域である。",
+    "context": "glossary genshin term petrichor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nostoi-region|"
+    ]
   },
   {
     "id": "term.genshin.serpents-head.name",
@@ -28495,7 +30734,10 @@ const block30: SourceText[] = [
       "[[artifact-transmuter]]",
       "[[domain]]"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.genshin.adventure-rank.name",
     "ja": "冒険ランク",
@@ -28551,6 +30793,35 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.collective-of-plenty.name",
+    "ja": "豊穣の邦",
+    "context": "glossary genshin term collective-of-plenty: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.collective-of-plenty.summary",
+    "ja": "アトクパンの大地にある小地域である。",
+    "context": "glossary genshin term collective-of-plenty: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.collective-of-plenty.body",
+    "ja": "豊穣の邦は[[atocpan|アトクパンの大地]]にある小地域である。",
+    "context": "glossary genshin term collective-of-plenty: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[atocpan|"
+    ]
   },
   {
     "id": "term.genshin.wangshu-inn.name",
@@ -28776,10 +31047,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.genshin.treasure-hoarders-pyro-potioneer.summary",
     "ja": "炎元素の薬瓶を投げる宝盗団の一員。",
@@ -28990,6 +31258,64 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marcotte-station.name",
+    "ja": "ポート・マルコット",
+    "context": "glossary genshin term marcotte-station: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marcotte-station.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term marcotte-station: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marcotte-station.body",
+    "ja": "ポート・マルコットは[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term marcotte-station: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
+    "id": "term.genshin.barrowmoss-barrens.name",
+    "ja": "ボーンモス荒原",
+    "context": "glossary genshin term barrowmoss-barrens: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.barrowmoss-barrens.summary",
+    "ja": "レンポ島にある小地域である。",
+    "context": "glossary genshin term barrowmoss-barrens: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.barrowmoss-barrens.body",
+    "ja": "ボーンモス荒原は[[lempo-isle|レンポ島]]にある小地域である。",
+    "context": "glossary genshin term barrowmoss-barrens: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lempo-isle|"
+    ]
   },
   {
     "id": "term.genshin.hokuchi-no-sumookuchikin.name",
@@ -29325,7 +31651,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.genshin.starfell-lake.summary",
     "ja": "星落ちの谷にある湖で、七天神像が立つ場所である。",
@@ -29424,6 +31753,35 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starglow-cavern.name",
+    "ja": "星蛍の洞窟",
+    "context": "glossary genshin term starglow-cavern: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starglow-cavern.summary",
+    "ja": "ドラゴンスパインにある小地域である。",
+    "context": "glossary genshin term starglow-cavern: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starglow-cavern.body",
+    "ja": "星蛍の洞窟は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "context": "glossary genshin term starglow-cavern: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dragonspine|"
+    ]
   },
   {
     "id": "term.genshin.astral-vultures-crimson-plumage.name",
@@ -29691,10 +32049,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.genshin.stretchy-geo-fungus.body",
     "ja": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。体を伸縮させ、頭突きで攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -29838,6 +32193,35 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hortus-euergetis.name",
+    "ja": "ホルトゥス・ユーレゲティス",
+    "context": "glossary genshin term hortus-euergetis: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hortus-euergetis.summary",
+    "ja": "往日の海にある小地域である。",
+    "context": "glossary genshin term hortus-euergetis: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hortus-euergetis.body",
+    "ja": "ホルトゥス・ユーレゲティスは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "context": "glossary genshin term hortus-euergetis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sea-of-bygone-eras|"
+    ]
   },
   {
     "id": "term.genshin.howaitoasshuzai.name",
@@ -30002,6 +32386,35 @@ const block32: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.poisson.name",
+    "ja": "ポワソン町",
+    "context": "glossary genshin term poisson: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.poisson.summary",
+    "ja": "ブロー地区にある小地域である。",
+    "context": "glossary genshin term poisson: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.poisson.body",
+    "ja": "ポワソン町は[[belleau-region|ブロー地区]]にある小地域である。",
+    "context": "glossary genshin term poisson: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belleau-region|"
+    ]
+  },
+  {
     "id": "term.genshin.ponkoro-wakkaringu.name",
     "ja": "ポンコロ・ワッカリング",
     "context": "glossary genshin term ponkoro-wakkaringu: Japanese official term name",
@@ -30157,7 +32570,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.genshin.masarachiizubooru.body",
     "ja": "星2の料理。レシピの入手方法として「世界任務「一炊の夢」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30222,6 +32638,35 @@ const block32: SourceText[] = [
     "protectedTokens": [
       "[[liyue]]",
       "[[teyvat]]"
+    ]
+  },
+  {
+    "id": "term.genshin.musk-reef.name",
+    "ja": "マスク礁",
+    "context": "glossary genshin term musk-reef: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.musk-reef.summary",
+    "ja": "風唸りの丘にある小地域である。",
+    "context": "glossary genshin term musk-reef: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.musk-reef.body",
+    "ja": "マスク礁は[[galesong-hill|風唸りの丘]]にある小地域である。",
+    "context": "glossary genshin term musk-reef: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[galesong-hill|"
     ]
   },
   {
@@ -30607,10 +33052,7 @@ const block32: SourceText[] = [
     "protectedTokens": [
       "[[natlan|"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.genshin.manzoku-sarada.name",
     "ja": "満足サラダ",
@@ -30942,6 +33384,35 @@ const block33: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.millhaven.name",
+    "ja": "ミルハーヴェン",
+    "context": "glossary genshin term millhaven: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.millhaven.summary",
+    "ja": "風止みの山にある小地域である。",
+    "context": "glossary genshin term millhaven: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.millhaven.body",
+    "ja": "ミルハーヴェンは[[windrest-peak|風止みの山]]にある小地域である。",
+    "context": "glossary genshin term millhaven: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[windrest-peak|"
+    ]
+  },
+  {
     "id": "term.genshin.minto.name",
     "ja": "ミント",
     "context": "glossary genshin term minto: Japanese official term name",
@@ -31021,7 +33492,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.genshin.mintobiinsuupu.name",
     "ja": "ミントビーンスープ",
@@ -31522,10 +33996,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.genshin.dull-blade.summary",
     "ja": "副ステータスを持たない★1の片手剣。",
@@ -31715,6 +34186,64 @@ const block34: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.masters-of-the-night-wind.name",
+    "ja": "謎煙の主",
+    "context": "glossary genshin term masters-of-the-night-wind: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.masters-of-the-night-wind.summary",
+    "ja": "テスカテペトン山脈にある小地域である。",
+    "context": "glossary genshin term masters-of-the-night-wind: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.masters-of-the-night-wind.body",
+    "ja": "謎煙の主は[[tezticatepetl-mountain-range|テスカテペトン山脈]]にある小地域である。",
+    "context": "glossary genshin term masters-of-the-night-wind: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tezticatepetl-mountain-range|"
+    ]
+  },
+  {
+    "id": "term.genshin.brightcrown-canyon.name",
+    "ja": "明冠峡谷",
+    "context": "glossary genshin term brightcrown-canyon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.brightcrown-canyon.summary",
+    "ja": "明冠山地にある小地域である。",
+    "context": "glossary genshin term brightcrown-canyon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.brightcrown-canyon.body",
+    "ja": "明冠峡谷は[[brightcrown-mountains|明冠山地]]にある小地域である。",
+    "context": "glossary genshin term brightcrown-canyon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[brightcrown-mountains|"
+    ]
+  },
+  {
     "id": "term.genshin.brightcrown-mountains.name",
     "ja": "明冠山地",
     "context": "glossary genshin term brightcrown-mountains: Japanese official term name",
@@ -31825,6 +34354,64 @@ const block34: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.merusea-village.name",
+    "ja": "メリュシー村",
+    "context": "glossary genshin term merusea-village: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.merusea-village.summary",
+    "ja": "ベリル地区にある小地域である。",
+    "context": "glossary genshin term merusea-village: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.merusea-village.body",
+    "ja": "メリュシー村は[[beryl-region|ベリル地区]]にある小地域である。",
+    "context": "glossary genshin term merusea-village: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[beryl-region|"
+    ]
+  },
+  {
+    "id": "term.genshin.fortress-of-meropide.name",
+    "ja": "メロピデ要塞",
+    "context": "glossary genshin term fortress-of-meropide: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fortress-of-meropide.summary",
+    "ja": "リフィー地区にある小地域である。",
+    "context": "glossary genshin term fortress-of-meropide: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fortress-of-meropide.body",
+    "ja": "メロピデ要塞は[[liffey-region|リフィー地区]]にある小地域である。",
+    "context": "glossary genshin term fortress-of-meropide: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[liffey-region|"
+    ]
+  },
+  {
     "id": "term.genshin.mentemashinariinosenkoutsurie.name",
     "ja": "メンテマシナリーの閃光釣り餌",
     "context": "glossary genshin term mentemashinariinosenkoutsurie: Japanese official term name",
@@ -31832,7 +34419,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.genshin.mentemashinariinosenkoutsurie.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -32273,6 +34863,35 @@ const block34: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.dreadshade-mire.name",
+    "ja": "厄影の沼地",
+    "context": "glossary genshin term dreadshade-mire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dreadshade-mire.summary",
+    "ja": "海を望めぬ峰にある小地域である。",
+    "context": "glossary genshin term dreadshade-mire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dreadshade-mire.body",
+    "ja": "厄影の沼地は[[umi-o-nozomenu-mine|海を望めぬ峰]]にある小地域である。",
+    "context": "glossary genshin term dreadshade-mire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[umi-o-nozomenu-mine|"
+    ]
+  },
+  {
     "id": "term.genshin.yaodie-valley.name",
     "ja": "薬蝶の谷",
     "context": "glossary genshin term yaodie-valley: Japanese official term name",
@@ -32464,10 +35083,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.genshin.yashiori-island.body",
     "ja": "ヤシオリ島は[[inazuma|稲妻]]の島の一つ。大蛇の骸が横たわり、祟り神の気配が強い島である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -32621,6 +35237,35 @@ const block35: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.initium-iani.name",
+    "ja": "ヤヌスの門",
+    "context": "glossary genshin term initium-iani: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.initium-iani.summary",
+    "ja": "往日の海にある小地域である。",
+    "context": "glossary genshin term initium-iani: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.initium-iani.body",
+    "ja": "ヤヌスの門は[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "context": "glossary genshin term initium-iani: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sea-of-bygone-eras|"
+    ]
+  },
+  {
     "id": "term.genshin.noctilucous-jade.name",
     "ja": "夜泊石",
     "context": "glossary genshin term noctilucous-jade: Japanese official term name",
@@ -32720,7 +35365,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.genshin.yamanououdonshoku.body",
     "ja": "山の王・貪食のユムカ竜は、ナタの山の王と呼ばれる貪食のユムカ竜と戦うフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -32814,6 +35462,35 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugetsu-no-umi.name",
+    "ja": "遊月の海",
+    "context": "glossary genshin term yuugetsu-no-umi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugetsu-no-umi.summary",
+    "ja": "ナド・クライにある地域である。",
+    "context": "glossary genshin term yuugetsu-no-umi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugetsu-no-umi.body",
+    "ja": "遊月の海は[[nod-krai|ナド・クライ]]にある地域である。",
+    "context": "glossary genshin term yuugetsu-no-umi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
   },
   {
     "id": "term.genshin.yuukoukeiseki.name",
@@ -33063,6 +35740,35 @@ const block35: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.final-night-cemetery.name",
+    "ja": "夜明かしの墓",
+    "context": "glossary genshin term final-night-cemetery: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.final-night-cemetery.summary",
+    "ja": "パハ島にある小地域である。",
+    "context": "glossary genshin term final-night-cemetery: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.final-night-cemetery.body",
+    "ja": "夜明かしの墓は[[paha-isle|パハ島]]にある小地域である。",
+    "context": "glossary genshin term final-night-cemetery: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[paha-isle|"
+    ]
+  },
+  {
     "id": "term.genshin.melt.name",
     "ja": "溶解",
     "context": "glossary genshin term melt: Japanese official term name",
@@ -33171,6 +35877,35 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.light-bathed-platform.name",
+    "ja": "浴光の台地",
+    "context": "glossary genshin term light-bathed-platform: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.light-bathed-platform.summary",
+    "ja": "ヒーシ島にある小地域である。",
+    "context": "glossary genshin term light-bathed-platform: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.light-bathed-platform.body",
+    "ja": "浴光の台地は[[hiisi-isle|ヒーシ島]]にある小地域である。",
+    "context": "glossary genshin term light-bathed-platform: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hiisi-isle|"
+    ]
   },
   {
     "id": "term.genshin.yoxtsuparainoitsuwa.name",
@@ -33393,10 +36128,7 @@ const block35: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.genshin.fading-twilight.name",
     "ja": "落霞",
@@ -33562,7 +36294,10 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.genshin.liyue.name",
     "ja": "璃月",
@@ -33906,6 +36641,64 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.people-of-the-springs.name",
+    "ja": "流泉の衆",
+    "context": "glossary genshin term people-of-the-springs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.people-of-the-springs.summary",
+    "ja": "トヤック源泉地にある小地域である。",
+    "context": "glossary genshin term people-of-the-springs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.people-of-the-springs.body",
+    "ja": "流泉の衆は[[toyac-springs|トヤック源泉地]]にある小地域である。",
+    "context": "glossary genshin term people-of-the-springs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[toyac-springs|"
+    ]
+  },
+  {
+    "id": "term.genshin.wyrmrest-valley.name",
+    "ja": "龍眠の谷",
+    "context": "glossary genshin term wyrmrest-valley: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wyrmrest-valley.summary",
+    "ja": "ドラゴンスパインにある小地域である。",
+    "context": "glossary genshin term wyrmrest-valley: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wyrmrest-valley.body",
+    "ja": "龍眠の谷は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "context": "glossary genshin term wyrmrest-valley: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dragonspine|"
+    ]
+  },
+  {
     "id": "term.genshin.ryoushi-toosuto.name",
     "ja": "漁師トースト",
     "context": "glossary genshin term ryoushi-toosuto: Japanese official term name",
@@ -33931,6 +36724,35 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-sanatorium-site.name",
+    "ja": "療養所跡地",
+    "context": "glossary genshin term old-sanatorium-site: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-sanatorium-site.summary",
+    "ja": "風止みの山にある小地域である。",
+    "context": "glossary genshin term old-sanatorium-site: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-sanatorium-site.body",
+    "ja": "療養所跡地は[[windrest-peak|風止みの山]]にある小地域である。",
+    "context": "glossary genshin term old-sanatorium-site: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[windrest-peak|"
+    ]
   },
   {
     "id": "term.genshin.compound-bow.name",
@@ -34074,6 +36896,35 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.fountain-of-lucine.name",
+    "ja": "ルキナの泉",
+    "context": "glossary genshin term fountain-of-lucine: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fountain-of-lucine.summary",
+    "ja": "フォンテーヌにある小地域である。",
+    "context": "glossary genshin term fountain-of-lucine: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fountain-of-lucine.body",
+    "ja": "ルキナの泉は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "context": "glossary genshin term fountain-of-lucine: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.rukkhashava-mushrooms.name",
     "ja": "ルッカデヴァータダケ",
     "context": "glossary genshin term rukkhashava-mushrooms: Japanese official term name",
@@ -34129,6 +36980,35 @@ const block36: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[crit-rate]]"
+    ]
+  },
+  {
+    "id": "term.genshin.lumidouce-harbor.name",
+    "ja": "ルミドゥースハーバー",
+    "context": "glossary genshin term lumidouce-harbor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lumidouce-harbor.summary",
+    "ja": "エリニュス山林地区にある小地域である。",
+    "context": "glossary genshin term lumidouce-harbor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lumidouce-harbor.body",
+    "ja": "ルミドゥースハーバーは[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "context": "glossary genshin term lumidouce-harbor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[erinnyes-forest|"
     ]
   },
   {
@@ -34339,10 +37219,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.genshin.sequence-of-solitude.summary",
     "ja": "HPが上がる★4の弓。",
@@ -34369,7 +37246,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.genshin.pool-of-sapphire-grace.summary",
     "ja": "観賞魚を飼うための洞天の池。",
@@ -35007,6 +37887,35 @@ const block37: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.romaritime-harbor.name",
+    "ja": "ロマリタイムハーバー",
+    "context": "glossary genshin term romaritime-harbor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.romaritime-harbor.summary",
+    "ja": "ブロー地区にある小地域である。",
+    "context": "glossary genshin term romaritime-harbor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.romaritime-harbor.body",
+    "ja": "ロマリタイムハーバーは[[belleau-region|ブロー地区]]にある小地域である。",
+    "context": "glossary genshin term romaritime-harbor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belleau-region|"
+    ]
+  },
+  {
     "id": "term.genshin.romaritime-flower.name",
     "ja": "ロマリタイムフラワー",
     "context": "glossary genshin term romaritime-flower: Japanese official term name",
@@ -35233,4 +38142,4 @@ const block37: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40];

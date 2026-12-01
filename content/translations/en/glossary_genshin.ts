@@ -19,6 +19,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.amsvartnir.name": {
+    "text": "アームスヴァルトニル湖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amsvartnir.summary": {
+    "text": "波追いの峠にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amsvartnir.body": {
+    "text": "アームスヴァルトニル湖は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.aarukoshari.name": {
     "text": "アアルコシャリ",
     "sourceHash": null,
@@ -1117,6 +1135,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ameyalco-waters.name": {
+    "text": "アメヤルコの水域",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ameyalco-waters.summary": {
+    "text": "トヤック源泉地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ameyalco-waters.body": {
+    "text": "アメヤルコの水域は[[toyac-springs|トヤック源泉地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.amos-bow.name": {
     "text": "アモスの弓",
     "sourceHash": null,
@@ -1225,6 +1261,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.alta-semita.name": {
+    "text": "アルタ・セミタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.alta-semita.summary": {
+    "text": "往日の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.alta-semita.body": {
+    "text": "アルタ・セミタは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ardravi-valley.name": {
     "text": "アルダラビ河谷",
     "sourceHash": null,
@@ -1311,6 +1365,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.annin-doufu.body": {
     "text": "望舒旅館の調理場からレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annapausis.name": {
+    "text": "安眠の地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annapausis.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.annapausis.body": {
+    "text": "安眠の地は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mont-esus-east.name": {
+    "text": "イースト・エスス山麓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mont-esus-east.summary": {
+    "text": "リフィー地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mont-esus-east.body": {
+    "text": "イースト・エスス山麓は[[liffey-region|リフィー地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.east-slopes-of-mont-automnequi.name": {
+    "text": "イースト・オトンヌキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.east-slopes-of-mont-automnequi.summary": {
+    "text": "モルテ地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.east-slopes-of-mont-automnequi.body": {
+    "text": "イースト・オトンヌキは[[morte-region|モルテ地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1621,6 +1729,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.eye-of-ibni-belum.name": {
+    "text": "イビニベルンの目",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-ibni-belum.summary": {
+    "text": "月の高地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-ibni-belum.body": {
+    "text": "イビニベルンの目は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tower-of-ipsissimus.name": {
+    "text": "イプシシマスの塔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tower-of-ipsissimus.summary": {
+    "text": "モルテ地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tower-of-ipsissimus.body": {
+    "text": "イプシシマスの塔は[[morte-region|モルテ地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mutant-electro-slime.name": {
     "text": "異変雷スライム",
     "sourceHash": null,
@@ -1707,6 +1851,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.iru-furottanto.body": {
     "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faded-castle.name": {
+    "text": "色褪せた城",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faded-castle.summary": {
+    "text": "ノストイ地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faded-castle.body": {
+    "text": "色褪せた城は[[nostoi-region|ノストイ地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1891,6 +2053,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.huitztli-hill.name": {
+    "text": "ウィッツトリの丘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.huitztli-hill.summary": {
+    "text": "万火のほとぎにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.huitztli-hill.body": {
+    "text": "ウィッツトリの丘は[[sulfurous-veins|万火のほとぎ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.viparyasu.name": {
     "text": "ヴィパリャス",
     "sourceHash": null,
@@ -1923,6 +2103,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vimara-village.body": {
     "text": "ヴィマラ村は[[ardravi-valley|アルダラビ河谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ungien-circle.name": {
+    "text": "ウージエン生態圏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ungien-circle.summary": {
+    "text": "月の高地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ungien-circle.body": {
+    "text": "ウージエン生態圏は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.west-slopes-of-mont-automnequi.name": {
+    "text": "ウェスト・オトンヌキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.west-slopes-of-mont-automnequi.summary": {
+    "text": "ブロー地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.west-slopes-of-mont-automnequi.body": {
+    "text": "ウェスト・オトンヌキは[[belleau-region|ブロー地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1981,6 +2197,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.misty-shoal.name": {
+    "text": "淡靄の渚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.misty-shoal.summary": {
+    "text": "ドゥナナの深穴にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.misty-shoal.body": {
+    "text": "淡靄の渚は[[dunanna-no-fukaana|ドゥナナの深穴]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.udon.name": {
     "text": "うどん",
     "sourceHash": null,
@@ -2035,6 +2269,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.umi-o-nozomenu-mine.name": {
+    "text": "海を望めぬ峰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.umi-o-nozomenu-mine.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.umi-o-nozomenu-mine.body": {
+    "text": "海を望めぬ峰は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.uraku-misugiri.name": {
     "text": "有楽御簾切",
     "sourceHash": null,
@@ -2049,6 +2301,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.uraku-misugiri.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.loch-urania.name": {
+    "text": "ウラニア湖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.loch-urania.summary": {
+    "text": "エリニュス山林地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.loch-urania.body": {
+    "text": "ウラニア湖は[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2085,6 +2355,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.flute-of-ezpitzal.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで防御力を69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.opera-epiclese.name": {
+    "text": "エピクレシス歌劇場",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.opera-epiclese.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.opera-epiclese.body": {
+    "text": "エピクレシス歌劇場は[[fontaine|フォンテーヌ]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2143,6 +2431,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.elynas.name": {
+    "text": "エリナス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elynas.summary": {
+    "text": "ベリル地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elynas.body": {
+    "text": "エリナスは[[beryl-region|ベリル地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.erinnyes-forest.name": {
     "text": "エリニュス山林地区",
     "sourceHash": null,
@@ -2175,6 +2481,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.erinyuusunouta.body": {
     "text": "エリニュスの歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。エリニュスにまつわる歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elton-trench.name": {
+    "text": "エルトン海溝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elton-trench.summary": {
+    "text": "ベリル地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elton-trench.body": {
+    "text": "エルトン海溝は[[beryl-region|ベリル地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2305,6 +2629,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.enun-no-yama.name": {
+    "text": "煙雲の山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enun-no-yama.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enun-no-yama.body": {
+    "text": "煙雲の山は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.enkanomiya.name": {
     "text": "淵下宮",
     "sourceHash": null,
@@ -2395,6 +2737,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pillar-of-embla.name": {
+    "text": "エンブラの柱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pillar-of-embla.summary": {
+    "text": "波追いの峠にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pillar-of-embla.body": {
+    "text": "エンブラの柱は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.song-of-the-vigil.name": {
     "text": "遠望の歌",
     "sourceHash": null,
@@ -2481,6 +2841,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.golden-troupe.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は元素スキルダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-hall.name": {
+    "text": "黄金の館",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-hall.summary": {
+    "text": "月の高地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-hall.body": {
+    "text": "黄金の館は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3079,6 +3457,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.collegium-phonascorum.name": {
+    "text": "諧律院",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.collegium-phonascorum.summary": {
+    "text": "往日の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.collegium-phonascorum.body": {
+    "text": "諧律院は[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fragment-of-harmonic-whimsy.name": {
     "text": "諧律奇想の断章",
     "sourceHash": null,
@@ -3201,6 +3597,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kagayakeruyougan.body": {
     "text": "輝ける溶岩の龍像は、溶岩の力を帯びた龍の像で、ナタに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scions-of-the-canopy.name": {
+    "text": "懸木の民",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scions-of-the-canopy.summary": {
+    "text": "コアテペック山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scions-of-the-canopy.body": {
+    "text": "懸木の民は[[coatepec-mountain|コアテペック山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3583,6 +3997,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.windrest-peak.name": {
+    "text": "風止みの山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windrest-peak.summary": {
+    "text": "モンドにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windrest-peak.body": {
+    "text": "風止みの山は[[mondstadt|モンド]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clink-clank-krumkake-craftshop.name": {
+    "text": "カチャカチャクルムカケ工房",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clink-clank-krumkake-craftshop.summary": {
+    "text": "レンポ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clink-clank-krumkake-craftshop.body": {
+    "text": "カチャカチャクルムカケ工房は[[lempo-isle|レンポ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.katsusando.name": {
     "text": "カツサンド",
     "sourceHash": null,
@@ -3741,6 +4191,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kabazai.body": {
     "text": "調度品の製作に使う木材。蒼風の高地で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clivus-capitolinus.name": {
+    "text": "カピトリヌス山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clivus-capitolinus.summary": {
+    "text": "往日の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clivus-capitolinus.body": {
+    "text": "カピトリヌス山は[[sea-of-bygone-eras|往日の海]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3907,6 +4375,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.flower-feather-clan.name": {
+    "text": "花翼の集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flower-feather-clan.summary": {
+    "text": "クァワカン断崖にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flower-feather-clan.body": {
+    "text": "花翼の集は[[quahuacan-cliff|クァワカン断崖]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.raven-bow.name": {
     "text": "鴉羽の弓",
     "sourceHash": null,
@@ -3921,6 +4407,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.raven-bow.body": {
     "text": "Lv.90の基礎攻撃力は448。同レベルで[[elemental-mastery]]を94伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.colorfall-cliffs.name": {
+    "text": "カラフル崖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.colorfall-cliffs.summary": {
+    "text": "のびのびリゾートにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.colorfall-cliffs.body": {
+    "text": "カラフル崖は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4029,6 +4533,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.karikarichikinbaagaa.body": {
     "text": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fort-charybdis-ruins.name": {
+    "text": "カリュブディス砦跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fort-charybdis-ruins.summary": {
+    "text": "モルテ地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fort-charybdis-ruins.body": {
+    "text": "カリュブディス砦跡は[[morte-region|モルテ地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4573,6 +5095,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kipumaki-cliff.name": {
+    "text": "キプマキの崖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kipumaki-cliff.summary": {
+    "text": "煙雲の山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kipumaki-cliff.body": {
+    "text": "キプマキの崖は[[enun-no-yama|煙雲の山]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chemin-de-lespoir.name": {
+    "text": "希望の道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chemin-de-lespoir.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chemin-de-lespoir.body": {
+    "text": "希望の道は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kyakusazai.name": {
     "text": "却砂材",
     "sourceHash": null,
@@ -4839,6 +5397,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gyuunyuu.body": {
     "text": "雑貨屋で買える甘い香りの牛乳で、料理や食材加工に使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portus-anticus.name": {
+    "text": "旧ポルタス・アンティクス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portus-anticus.summary": {
+    "text": "往日の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portus-anticus.body": {
+    "text": "旧ポルタス・アンティクスは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5221,6 +5797,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.foggy-forest-path.name": {
+    "text": "霧の幽林道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foggy-forest-path.summary": {
+    "text": "エリニュス山林地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.foggy-forest-path.body": {
+    "text": "霧の幽林道は[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.guili-plains.name": {
     "text": "帰離原",
     "sourceHash": null,
@@ -5289,6 +5883,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mausoleum-of-king-deshret.body": {
     "text": "キングデシェレトの霊廟は[[hypostyle-desert|列柱砂原]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.silvermoon-hall.name": {
+    "text": "銀月の庭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.silvermoon-hall.summary": {
+    "text": "ヒーシ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.silvermoon-hall.body": {
+    "text": "銀月の庭は[[hiisi-isle|ヒーシ島]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5437,6 +6049,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kuuvahki-experimental-design-bureau.name": {
+    "text": "クーヴァキ実験設計局",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuuvahki-experimental-design-bureau.summary": {
+    "text": "パハ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuuvahki-experimental-design-bureau.body": {
+    "text": "クーヴァキ実験設計局は[[paha-isle|パハ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nothing-passage.name": {
+    "text": "空寂の回廊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nothing-passage.summary": {
+    "text": "レンポ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nothing-passage.body": {
+    "text": "空寂の回廊は[[lempo-isle|レンポ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.envisaged-echoes.name": {
     "text": "空想の軌跡",
     "sourceHash": null,
@@ -5451,6 +6099,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.envisaged-echoes.body": {
     "text": "更新によりキャラクターの挑戦ステージと軌跡外観が追加される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuu-no-shinden.name": {
+    "text": "空の神殿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuu-no-shinden.summary": {
+    "text": "モンドにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kuu-no-shinden.body": {
+    "text": "空の神殿は[[mondstadt|モンド]]にある地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5721,6 +6387,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kuriimu.body": {
     "text": "牛乳から分離させた脂肪分で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cliffwatch-camp.name": {
+    "text": "クリフサイド・キャンプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cliffwatch-camp.summary": {
+    "text": "煙雲の山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cliffwatch-camp.body": {
+    "text": "クリフサイド・キャンプは[[enun-no-yama|煙雲の山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6139,6 +6823,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wing-of-keres.name": {
+    "text": "ケーレスの翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wing-of-keres.summary": {
+    "text": "波追いの峠にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wing-of-keres.body": {
+    "text": "ケーレスの翼は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lunar-bloom.name": {
     "text": "月開花",
     "sourceHash": null,
@@ -6261,6 +6963,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.quenepa-berry.body": {
     "text": "[[natlan]]で採れる育成素材。テケメカンの谷周辺などで採集でき、カチーナの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-kratti.name": {
+    "text": "ケラティの眼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-kratti.summary": {
+    "text": "レンポ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-kratti.body": {
+    "text": "ケラティの眼は[[lempo-isle|レンポ島]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7129,6 +7849,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.archaeolune-storm-research-center.name": {
+    "text": "古月の嵐研究所",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.archaeolune-storm-research-center.summary": {
+    "text": "月の高地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.archaeolune-storm-research-center.body": {
+    "text": "古月の嵐研究所は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lakelight-lily.name": {
     "text": "湖光の鈴蘭",
     "sourceHash": null,
@@ -7215,6 +7953,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.five-oases-remnant.body": {
     "text": "「五大オアシス」の遺構は[[desert-of-hadramaveth|千尋の砂漠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.children-of-echoes.name": {
+    "text": "こだまの子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.children-of-echoes.summary": {
+    "text": "テケメカンの谷にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.children-of-echoes.body": {
+    "text": "こだまの子は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.weeping-willow-of-the-lake.name": {
+    "text": "湖中のウィーピングウィロー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.weeping-willow-of-the-lake.summary": {
+    "text": "エリニュス山林地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.weeping-willow-of-the-lake.body": {
+    "text": "湖中のウィーピングウィローは[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7669,6 +8443,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.whispering-woods.name": {
+    "text": "囁きの森",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.whispering-woods.summary": {
+    "text": "星落ちの谷にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.whispering-woods.body": {
+    "text": "囁きの森は[[starfell-valley|星落ちの谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sand-grease-pupa.name": {
     "text": "砂脂蛹",
     "sourceHash": null,
@@ -7759,6 +8551,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wavey-bay.name": {
+    "text": "ざぶざぶ湾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wavey-bay.summary": {
+    "text": "のびのびリゾートにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wavey-bay.body": {
+    "text": "ざぶざぶ湾は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.samaaookuzai.name": {
     "text": "サマーオーク材",
     "sourceHash": null,
@@ -7795,6 +8605,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.skyfrost-nail.name": {
+    "text": "寒天の釘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.skyfrost-nail.summary": {
+    "text": "ドラゴンスパインにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.skyfrost-nail.body": {
+    "text": "寒天の釘は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.samudra-coast.name": {
     "text": "サムドラ海岸",
     "sourceHash": null,
@@ -7827,6 +8655,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.samosa.body": {
     "text": "星2の料理。レシピの入手方法として「スメール　オルモス港NPCジャハンギル」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.salacia-plain.name": {
+    "text": "サラシア海原",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.salacia-plain.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.salacia-plain.body": {
+    "text": "サラシア海原は[[fontaine|フォンテーヌ]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8133,6 +8979,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jijuukishinouta.body": {
     "text": "侍従騎士の歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。暁の騎士ラグヴィンドの経歴を伝える詩として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.institute-of-natural-philosophy.name": {
+    "text": "自然哲学学院",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.institute-of-natural-philosophy.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.institute-of-natural-philosophy.body": {
+    "text": "自然哲学学院は[[fontaine|フォンテーヌ]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9235,6 +10099,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.new-fontaine-research-institute.name": {
+    "text": "新フォンテーヌ科学院",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.new-fontaine-research-institute.summary": {
+    "text": "フォンテーヌ運動エネルギー工学科学研究院地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.new-fontaine-research-institute.body": {
+    "text": "新フォンテーヌ科学院は[[fontaine-research-institute-region|フォンテーヌ運動エネルギー工学科学研究院地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.beginners-protector.name": {
     "text": "新米の長槍",
     "sourceHash": null,
@@ -9717,6 +10599,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sugizai.body": {
     "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starsand-shoal.name": {
+    "text": "スターダストビーチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starsand-shoal.summary": {
+    "text": "レンポ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starsand-shoal.body": {
+    "text": "スターダストビーチは[[lempo-isle|レンポ島]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10585,6 +11485,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.snow-covered-path.name": {
+    "text": "積雪の道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snow-covered-path.summary": {
+    "text": "ドラゴンスパインにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snow-covered-path.body": {
+    "text": "積雪の道は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.henna-berry.name": {
     "text": "赤念の実",
     "sourceHash": null,
@@ -10783,6 +11701,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.entombed-city-ancient-palace.name": {
+    "text": "雪葬の都・旧宮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entombed-city-ancient-palace.summary": {
+    "text": "ドラゴンスパインにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entombed-city-ancient-palace.body": {
+    "text": "雪葬の都・旧宮は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entombed-city-outskirts.name": {
+    "text": "雪葬の都・近郊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entombed-city-outskirts.summary": {
+    "text": "ドラゴンスパインにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.entombed-city-outskirts.body": {
+    "text": "雪葬の都・近郊は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.transient-resin.name": {
     "text": "刹那樹脂",
     "sourceHash": null,
@@ -10887,6 +11841,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.favonius-lance.body": {
     "text": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.favonius-keep.name": {
+    "text": "西風の砦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.favonius-keep.summary": {
+    "text": "波追いの峠にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.favonius-keep.body": {
+    "text": "西風の砦は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11049,6 +12021,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.desert-of-hadramaveth.body": {
     "text": "千尋の砂漠は[[sumeru|スメール]]西部の広大な砂漠。花神の都の伝説が残る地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancestral-temple.name": {
+    "text": "先人の神殿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancestral-temple.summary": {
+    "text": "コアテペック山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancestral-temple.body": {
+    "text": "先人の神殿は[[coatepec-mountain|コアテペック山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11247,6 +12237,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sokei-no-kinshi.body": {
     "text": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostmoon-enclave.name": {
+    "text": "霜月の里",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostmoon-enclave.summary": {
+    "text": "ヒーシ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostmoon-enclave.body": {
+    "text": "霜月の里は[[hiisi-isle|ヒーシ島]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11773,6 +12781,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.falcon-coast.name": {
+    "text": "鷹飛びの浜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.falcon-coast.summary": {
+    "text": "風唸りの丘にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.falcon-coast.body": {
+    "text": "鷹飛びの浜は[[galesong-hill|風唸りの丘]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.takezai.name": {
     "text": "竹材",
     "sourceHash": null,
@@ -12003,6 +13029,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tamarisukuzai.body": {
     "text": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thalatta-submarine-canyon.name": {
+    "text": "タラッタ海底谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thalatta-submarine-canyon.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thalatta-submarine-canyon.body": {
+    "text": "タラッタ海底谷は[[fontaine|フォンテーヌ]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12295,6 +13339,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cape-oath.name": {
+    "text": "誓いの岬",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cape-oath.summary": {
+    "text": "風唸りの丘にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cape-oath.body": {
+    "text": "誓いの岬は[[galesong-hill|風唸りの丘]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.oathsworn-eye.name": {
     "text": "誓いの明瞳",
     "sourceHash": null,
@@ -12507,6 +13569,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chatrakam-cave.body": {
     "text": "チャトラカム洞窟は[[sumeru|ローカパーラ密林]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.central-laboratory-ruins.name": {
+    "text": "中央実験室跡地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.central-laboratory-ruins.summary": {
+    "text": "フォンテーヌ運動エネルギー工学科学研究院地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.central-laboratory-ruins.body": {
+    "text": "中央実験室跡地は[[fontaine-research-institute-region|フォンテーヌ運動エネルギー工学科学研究院地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13105,6 +14185,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tsuki-no-uragawa.name": {
+    "text": "月の裏側",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuki-no-uragawa.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuki-no-uragawa.body": {
+    "text": "月の裏側は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuki-no-kouchi.name": {
+    "text": "月の高地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuki-no-kouchi.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuki-no-kouchi.body": {
+    "text": "月の高地は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.name": {
     "text": "月を紡ぐ夜の歌",
     "sourceHash": null,
@@ -13429,6 +14545,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tecoloapan-bay.name": {
+    "text": "テコロアパン湾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tecoloapan-bay.summary": {
+    "text": "テスカテペトン山脈にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tecoloapan-bay.body": {
+    "text": "テコロアパン湾は[[tezticatepetl-mountain-range|テスカテペトン山脈]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tezticatepetl-mountain-range.name": {
     "text": "テスカテペトン山脈",
     "sourceHash": null,
@@ -13569,6 +14703,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.teppoufugu.body": {
     "text": "水を砲弾のように発射できる鉄砲フグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepeacac-rise.name": {
+    "text": "テペアカク坂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepeacac-rise.summary": {
+    "text": "テケメカンの谷にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepeacac-rise.body": {
+    "text": "テペアカク坂は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.skyfire-circlet.name": {
+    "text": "天焔の冠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.skyfire-circlet.summary": {
+    "text": "アトクパンの大地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.skyfire-circlet.body": {
+    "text": "天焔の冠は[[atocpan|アトクパンの大地]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13969,6 +15139,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dunanna-forward-station.name": {
+    "text": "ドゥナナ前哨ステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dunanna-forward-station.summary": {
+    "text": "ドゥナナの深穴にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dunanna-forward-station.body": {
+    "text": "ドゥナナ前哨ステーションは[[dunanna-no-fukaana|ドゥナナの深穴]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dunanna-no-fukaana.name": {
+    "text": "ドゥナナの深穴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dunanna-no-fukaana.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dunanna-no-fukaana.body": {
+    "text": "ドゥナナの深穴は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tunigi-hollow.name": {
     "text": "トゥニギの黒淵",
     "sourceHash": null,
@@ -14095,6 +15301,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dornman-port.name": {
+    "text": "ドーンマンポート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dornman-port.summary": {
+    "text": "風止みの山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dornman-port.body": {
+    "text": "ドーンマンポートは[[windrest-peak|風止みの山]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tokagenoshippo.name": {
     "text": "トカゲのしっぽ",
     "sourceHash": null,
@@ -14181,6 +15405,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tokusei-kinoko-piza.body": {
     "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.special-territory-research-institute.name": {
+    "text": "特別管轄区研究所",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.special-territory-research-institute.summary": {
+    "text": "煙雲の山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.special-territory-research-institute.body": {
+    "text": "特別管轄区研究所は[[enun-no-yama|煙雲の山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14815,6 +16057,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nami-oi-no-touge.name": {
+    "text": "波追いの峠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nami-oi-no-touge.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nami-oi-no-touge.body": {
+    "text": "波追いの峠は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sprayfeather-gill.name": {
     "text": "波しぶきのエラ",
     "sourceHash": null,
@@ -15031,6 +16291,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nuur-stone-circle.name": {
+    "text": "ヌールの石柱群",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nuur-stone-circle.summary": {
+    "text": "月の高地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nuur-stone-circle.body": {
+    "text": "ヌールの石柱群は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nunozai.name": {
     "text": "布材",
     "sourceHash": null,
@@ -15117,6 +16395,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nostoi-region.body": {
     "text": "ノストイ地区は[[fontaine|フォンテーヌ]]南東部の半島の地域。ペトリコ町がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.easybreeze-market.name": {
+    "text": "のびのびマーケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.easybreeze-market.summary": {
+    "text": "のびのびリゾートにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.easybreeze-market.body": {
+    "text": "のびのびマーケットは[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15967,6 +17263,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.paha-isle.name": {
+    "text": "パハ島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.paha-isle.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.paha-isle.body": {
+    "text": "パハ島は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.babi.name": {
     "text": "馬尾",
     "sourceHash": null,
@@ -16107,6 +17421,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.barsom-hill.body": {
     "text": "バルソムの丘は[[realm-of-farakhkert|ファラクケルトの園]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.caesareum-palace.name": {
+    "text": "パレス・カエサレウム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.caesareum-palace.summary": {
+    "text": "往日の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.caesareum-palace.body": {
+    "text": "パレス・カエサレウムは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16543,6 +17875,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.huha-hill.name": {
+    "text": "ひゅうひゅう丘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.huha-hill.summary": {
+    "text": "のびのびリゾートにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.huha-hill.body": {
+    "text": "ひゅうひゅう丘は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hyoufuukumikyoku.name": {
     "text": "氷風組曲",
     "sourceHash": null,
@@ -16611,6 +17961,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fort-hiraumi.body": {
     "text": "平海砦は[[seirai-island|セイライ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida.name": {
+    "text": "ピラミダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida.summary": {
+    "text": "海を望めぬ峰にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piramida.body": {
+    "text": "ピラミダは[[umi-o-nozomenu-mine|海を望めぬ峰]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18163,6 +19531,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.petrichor.name": {
+    "text": "ペトリコール町",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.petrichor.summary": {
+    "text": "ノストイ地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.petrichor.body": {
+    "text": "ペトリコール町は[[nostoi-region|ノストイ地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.serpents-head.name": {
     "text": "蛇神の首",
     "sourceHash": null,
@@ -18447,6 +19833,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.boukokunominahime.body": {
     "text": "亡国の美奈姫は、ゲーム内の図鑑で読める書籍コレクションの一つ。亡国の姫・美奈を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.collective-of-plenty.name": {
+    "text": "豊穣の邦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.collective-of-plenty.summary": {
+    "text": "アトクパンの大地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.collective-of-plenty.body": {
+    "text": "豊穣の邦は[[atocpan|アトクパンの大地]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18739,6 +20143,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.marcotte-station.name": {
+    "text": "ポート・マルコット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marcotte-station.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marcotte-station.body": {
+    "text": "ポート・マルコットは[[fontaine|フォンテーヌ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.barrowmoss-barrens.name": {
+    "text": "ボーンモス荒原",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.barrowmoss-barrens.summary": {
+    "text": "レンポ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.barrowmoss-barrens.body": {
+    "text": "ボーンモス荒原は[[lempo-isle|レンポ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hokuchi-no-sumookuchikin.name": {
     "text": "北地のスモークチキン",
     "sourceHash": null,
@@ -19027,6 +20467,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.starglow-cavern.name": {
+    "text": "星蛍の洞窟",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starglow-cavern.summary": {
+    "text": "ドラゴンスパインにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starglow-cavern.body": {
+    "text": "星蛍の洞窟は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.astral-vultures-crimson-plumage.name": {
     "text": "星鷲の紅き羽",
     "sourceHash": null,
@@ -19297,6 +20755,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hortus-euergetis.name": {
+    "text": "ホルトゥス・ユーレゲティス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hortus-euergetis.summary": {
+    "text": "往日の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hortus-euergetis.body": {
+    "text": "ホルトゥス・ユーレゲティスは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.howaitoasshuzai.name": {
     "text": "ホワイトアッシュ材",
     "sourceHash": null,
@@ -19401,6 +20877,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.powasonchanteii-pai.body": {
     "text": "星3の料理。レシピの入手方法として「アチーブメント:魚肉よ、魚肉を入れたの」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poisson.name": {
+    "text": "ポワソン町",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poisson.summary": {
+    "text": "ブロー地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.poisson.body": {
+    "text": "ポワソン町は[[belleau-region|ブロー地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19545,6 +21039,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.god.body": {
     "text": "[[teyvat]]の歴史に登場する存在。公式の璃月紹介では岩の魔神に言及している。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.musk-reef.name": {
+    "text": "マスク礁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.musk-reef.summary": {
+    "text": "風唸りの丘にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.musk-reef.body": {
+    "text": "マスク礁は[[galesong-hill|風唸りの丘]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20013,6 +21525,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mirukiikinokokurisuputawaa.body": {
     "text": "星3の料理。レシピの入手方法として「メールにて配布(2022/08/29)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.millhaven.name": {
+    "text": "ミルハーヴェン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.millhaven.summary": {
+    "text": "風止みの山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.millhaven.body": {
+    "text": "ミルハーヴェンは[[windrest-peak|風止みの山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20521,6 +22051,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.masters-of-the-night-wind.name": {
+    "text": "謎煙の主",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.masters-of-the-night-wind.summary": {
+    "text": "テスカテペトン山脈にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.masters-of-the-night-wind.body": {
+    "text": "謎煙の主は[[tezticatepetl-mountain-range|テスカテペトン山脈]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.brightcrown-canyon.name": {
+    "text": "明冠峡谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.brightcrown-canyon.summary": {
+    "text": "明冠山地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.brightcrown-canyon.body": {
+    "text": "明冠峡谷は[[brightcrown-mountains|明冠山地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.brightcrown-mountains.name": {
     "text": "明冠山地",
     "sourceHash": null,
@@ -20589,6 +22155,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.meramerahaato.body": {
     "text": "太陽に似た色で目立つハートフェザースズキ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.merusea-village.name": {
+    "text": "メリュシー村",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.merusea-village.summary": {
+    "text": "ベリル地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.merusea-village.body": {
+    "text": "メリュシー村は[[beryl-region|ベリル地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fortress-of-meropide.name": {
+    "text": "メロピデ要塞",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fortress-of-meropide.summary": {
+    "text": "リフィー地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fortress-of-meropide.body": {
+    "text": "メロピデ要塞は[[liffey-region|リフィー地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20881,6 +22483,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dreadshade-mire.name": {
+    "text": "厄影の沼地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dreadshade-mire.summary": {
+    "text": "海を望めぬ峰にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dreadshade-mire.body": {
+    "text": "厄影の沼地は[[umi-o-nozomenu-mine|海を望めぬ峰]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.yaodie-valley.name": {
     "text": "薬蝶の谷",
     "sourceHash": null,
@@ -21097,6 +22717,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.initium-iani.name": {
+    "text": "ヤヌスの門",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.initium-iani.summary": {
+    "text": "往日の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.initium-iani.body": {
+    "text": "ヤヌスの門は[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.noctilucous-jade.name": {
     "text": "夜泊石",
     "sourceHash": null,
@@ -21219,6 +22857,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.yuugure-no-mi.body": {
     "text": "選択したキャラクターのHPを300回復する。料理や食材加工にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugetsu-no-umi.name": {
+    "text": "遊月の海",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugetsu-no-umi.summary": {
+    "text": "ナド・クライにある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugetsu-no-umi.body": {
+    "text": "遊月の海は[[nod-krai|ナド・クライ]]にある地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21385,6 +23041,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.final-night-cemetery.name": {
+    "text": "夜明かしの墓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.final-night-cemetery.summary": {
+    "text": "パハ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.final-night-cemetery.body": {
+    "text": "夜明かしの墓は[[paha-isle|パハ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.melt.name": {
     "text": "溶解",
     "sourceHash": null,
@@ -21453,6 +23127,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.old-mercs-pal.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は243。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.light-bathed-platform.name": {
+    "text": "浴光の台地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.light-bathed-platform.summary": {
+    "text": "ヒーシ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.light-bathed-platform.body": {
+    "text": "浴光の台地は[[hiisi-isle|ヒーシ島]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21925,6 +23617,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.people-of-the-springs.name": {
+    "text": "流泉の衆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.people-of-the-springs.summary": {
+    "text": "トヤック源泉地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.people-of-the-springs.body": {
+    "text": "流泉の衆は[[toyac-springs|トヤック源泉地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wyrmrest-valley.name": {
+    "text": "龍眠の谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wyrmrest-valley.summary": {
+    "text": "ドラゴンスパインにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wyrmrest-valley.body": {
+    "text": "龍眠の谷は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ryoushi-toosuto.name": {
     "text": "漁師トースト",
     "sourceHash": null,
@@ -21939,6 +23667,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ryoushi-toosuto.body": {
     "text": "初期習得のレシピで作れる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-sanatorium-site.name": {
+    "text": "療養所跡地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-sanatorium-site.summary": {
+    "text": "風止みの山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-sanatorium-site.body": {
+    "text": "療養所跡地は[[windrest-peak|風止みの山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22033,6 +23779,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fountain-of-lucine.name": {
+    "text": "ルキナの泉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fountain-of-lucine.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fountain-of-lucine.body": {
+    "text": "ルキナの泉は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.rukkhashava-mushrooms.name": {
     "text": "ルッカデヴァータダケ",
     "sourceHash": null,
@@ -22065,6 +23829,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lumidouce-elegy.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで[[crit-rate]]を33.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lumidouce-harbor.name": {
+    "text": "ルミドゥースハーバー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lumidouce-harbor.summary": {
+    "text": "エリニュス山林地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lumidouce-harbor.body": {
+    "text": "ルミドゥースハーバーは[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22623,6 +24405,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rokku-dango-gyuunyuu.body": {
     "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.romaritime-harbor.name": {
+    "text": "ロマリタイムハーバー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.romaritime-harbor.summary": {
+    "text": "ブロー地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.romaritime-harbor.body": {
+    "text": "ロマリタイムハーバーは[[belleau-region|ブロー地区]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
