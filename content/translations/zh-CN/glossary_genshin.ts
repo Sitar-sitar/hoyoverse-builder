@@ -37,6 +37,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aaru-village.name": {
+    "text": "アアル村",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aaru-village.summary": {
+    "text": "砂漠の民が暮らす村である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aaru-village.body": {
+    "text": "アアル村は下風蝕地にある村。砂漠の民が暮らす、砂漠地帯の拠点である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.maiden-beloved.name": {
     "text": "愛される少女",
     "sourceHash": null,
@@ -289,6 +307,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dawn-winery.name": {
+    "text": "アカツキワイナリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dawn-winery.summary": {
+    "text": "モンドの酒造を担う大規模なワイナリーである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dawn-winery.body": {
+    "text": "アカツキワイナリーは蒼風の高地にある大規模なワイナリー。ラグヴィンド家が経営し、モンドの酒造産業の中心を担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-daybreak-chronicles.name": {
     "text": "暁を告げる歴史",
     "sourceHash": null,
@@ -433,6 +469,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ashavan-realm.name": {
+    "text": "アシャヴァンレルム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashavan-realm.summary": {
+    "text": "スメール西部の雨林地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashavan-realm.body": {
+    "text": "アシャヴァンレルムは[[sumeru|スメール]]西部の雨林地域。ヴァナラーナへの道がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ashapan.name": {
     "text": "アシャパン",
     "sourceHash": null,
@@ -501,6 +555,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.appurushutouruuderu.body": {
     "text": "星3の料理。レシピの入手方法として「モンド「鹿狩り」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atocpan.name": {
+    "text": "アトクパンの大地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atocpan.summary": {
+    "text": "ナタ南西部の大地の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atocpan.body": {
+    "text": "アトクパンの大地は[[natlan|ナタ]]南西部の地域。豊穣の邦の集落がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -591,6 +663,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hydro-abyss-mage.body": {
     "text": "アビス教団に属する魔術師。元素シールドを展開し、破壊されるまで元素攻撃を防ぐ。水の泡で拘束し、水の弾で攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.avidya-forest.name": {
+    "text": "アビディアの森",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.avidya-forest.summary": {
+    "text": "スメール東部の雨林地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.avidya-forest.body": {
+    "text": "アビディアの森は[[sumeru|スメール]]東部の雨林地域。スメールシティやガンダルヴァ村を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -973,6 +1063,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ardravi-valley.name": {
+    "text": "アルダラビ河谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ardravi-valley.summary": {
+    "text": "川沿いの谷間の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ardravi-valley.body": {
+    "text": "アルダラビ河谷は[[sumeru|スメール]]の川沿いに広がる谷間の地域。オルモス港を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dark-iron-sword.name": {
     "text": "暗鉄剣",
     "sourceHash": null,
@@ -1207,6 +1315,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.inazuma-city.name": {
+    "text": "稲妻城",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inazuma-city.summary": {
+    "text": "雷電将軍が鎮座する稲妻の中心都市である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inazuma-city.body": {
+    "text": "稲妻城は鳴神島南部にある[[inazuma|稲妻]]の中心都市。天守には雷電将軍が鎮座する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.inazumahibunroku.name": {
     "text": "稲妻秘聞録",
     "sourceHash": null,
@@ -1221,6 +1347,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.inazumahibunroku.body": {
     "text": "稲妻秘聞録は、ゲーム内の図鑑で読める書籍コレクションの一つ。稲妻の秘められた出来事を記した記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancient-sacred-mountain.name": {
+    "text": "古の聖山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancient-sacred-mountain.summary": {
+    "text": "ナタの火山の内部に広がる古代都市の地である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancient-sacred-mountain.body": {
+    "text": "古の聖山は[[natlan|ナタ]]の火山の内部に広がる地。古代の都市の遺跡が眠る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1477,6 +1621,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.vanarana.name": {
+    "text": "ヴァナラーナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vanarana.summary": {
+    "text": "アランナラが住む夢のような森である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vanarana.body": {
+    "text": "ヴァナラーナはアシャヴァンレルムにある森。植物の精霊アランナラが住むとされる場所である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.vanessanomonogatari.name": {
     "text": "ヴァネッサの物語",
     "sourceHash": null,
@@ -1675,6 +1837,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sea-of-clouds.name": {
+    "text": "雲来の海",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sea-of-clouds.summary": {
+    "text": "璃月港を擁する南東部の臨海地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sea-of-clouds.body": {
+    "text": "雲来の海は[[liyue|璃月]]南東部の臨海地域。璃月港や天衡山、孤雲閣を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.flute-of-ezpitzal.name": {
     "text": "エズピツァルの笛",
     "sourceHash": null,
@@ -1743,6 +1923,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ebinomukimi.body": {
     "text": "深海エビのむき身で、雑貨屋などで買える食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erinnyes-forest.name": {
+    "text": "エリニュス山林地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erinnyes-forest.summary": {
+    "text": "フォンテーヌ北東部の山林地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erinnyes-forest.body": {
+    "text": "エリニュス山林地区は[[fontaine|フォンテーヌ]]北東部の山林地域。湖の精霊の伝説が残る一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1891,6 +2089,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.enkanomiya.name": {
+    "text": "淵下宮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enkanomiya.summary": {
+    "text": "海祇島の地下にある古代の地下世界である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.enkanomiya.body": {
+    "text": "淵下宮は海祇島の地下にある古代の世界。海祇の民の先祖が住んでいたとされる、太陽の光が届かない地底の遺跡群である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.enshentovishappu-iwa.name": {
     "text": "エンシェントヴィシャップ・岩",
     "sourceHash": null,
@@ -2031,6 +2247,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.golden-troupe.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は元素スキルダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sea-of-bygone-eras.name": {
+    "text": "往日の海",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sea-of-bygone-eras.summary": {
+    "text": "フォンテーヌ南東の海底に広がる古代の海域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sea-of-bygone-eras.body": {
+    "text": "往日の海は[[fontaine|フォンテーヌ]]南東の海底に広がる海域。古代レムリアの遺跡が沈む場所である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2233,6 +2467,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ochkanatlan.name": {
+    "text": "オシカ・ナタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ochkanatlan.summary": {
+    "text": "滅びた古都オシカナタの遺跡地帯である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ochkanatlan.body": {
+    "text": "オシカ・ナタは[[natlan|ナタ]]にある遺跡地帯。滅びた古都の跡が残る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.otabekudasai.name": {
     "text": "お食べくだ菜",
     "sourceHash": null,
@@ -2355,6 +2607,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.omuraisu.body": {
     "text": "星3の料理。レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.port-ormos.name": {
+    "text": "オルモス港",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.port-ormos.summary": {
+    "text": "スメール最大の貿易港である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.port-ormos.body": {
+    "text": "オルモス港はアルダラビ河谷にある港町。スメール最大の貿易港として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2863,6 +3133,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.galesong-hill.name": {
+    "text": "風唸りの丘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.galesong-hill.summary": {
+    "text": "モンド中東部の丘陵地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.galesong-hill.body": {
+    "text": "風唸りの丘は[[mondstadt|モンド]]中東部の丘陵地域。風立ちの地の大樹やダダウパの谷などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.anemo-slime.name": {
     "text": "風スライム",
     "sourceHash": null,
@@ -2877,6 +3165,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.anemo-slime.body": {
     "text": "風元素の[[element|元素]]生物スライムの一種。テイワット全域に生息する元素生物で、同じ元素の攻撃は無効になる。空中に浮かんで移動する個体もいる。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windrise.name": {
+    "text": "風立ちの地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windrise.summary": {
+    "text": "大樹で知られる風唸りの丘の地名である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windrise.body": {
+    "text": "風立ちの地は風唸りの丘にある、巨大なオークの木で知られる場所。初代西風騎士団長ヴァネッサゆかりの地とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3147,6 +3453,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kabazai.body": {
     "text": "調度品の製作に使う木材。蒼風の高地で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.land-of-lower-setekh.name": {
+    "text": "下風蝕地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.land-of-lower-setekh.summary": {
+    "text": "スメール砂漠南部の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.land-of-lower-setekh.body": {
+    "text": "下風蝕地は[[sumeru|スメール]]砂漠地帯の南部の地域。アアル村を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kamisato-estate.name": {
+    "text": "神里屋敷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kamisato-estate.summary": {
+    "text": "社奉行・神里家の屋敷である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kamisato-estate.body": {
+    "text": "神里屋敷は鳴神島にある社奉行・神里家の屋敷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3543,6 +3885,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.iwa-hitomi-kyouseiseki.body": {
     "text": "使用すると璃月で未取得の岩神の瞳のおおよその位置を地図に表示する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gandharva-ville.name": {
+    "text": "ガンダルヴァ村",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gandharva-ville.summary": {
+    "text": "レンジャーの拠点である雨林の村である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gandharva-ville.body": {
+    "text": "ガンダルヴァ村はアビディアの森にある村。雨林を守るレンジャー隊の拠点である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kannazuka.name": {
+    "text": "神無塚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kannazuka.summary": {
+    "text": "たたら砂を中心とする稲妻の島の地域名である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kannazuka.body": {
+    "text": "神無塚は[[inazuma|稲妻]]の地域名で、精錬施設のあるたたら砂を中心とする一帯を指す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4105,6 +4483,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.springvale.name": {
+    "text": "清泉町",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.springvale.summary": {
+    "text": "清らかな泉で知られる狩人の町である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.springvale.body": {
+    "text": "清泉町は蒼風の高地にある町。清らかな泉と狩人の町として知られ、モンド城への食料供給を担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiaoying-village.name": {
+    "text": "翹英荘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiaoying-village.summary": {
+    "text": "茶の産地として知られる沈玉の谷の村である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiaoying-village.body": {
+    "text": "翹英荘は沈玉の谷・上谷にある村。茶の産地として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kyoukakuki.name": {
     "text": "侠客記",
     "sourceHash": null,
@@ -4393,6 +4807,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.guili-plains.name": {
+    "text": "帰離原",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guili-plains.summary": {
+    "text": "古代の集落の遺跡が広がる原野である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guili-plains.body": {
+    "text": "帰離原は瓊璣野にある原野。かつて帰離集と呼ばれた集落の遺跡が広がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kingyokaku.name": {
     "text": "擒霞客",
     "sourceHash": null,
@@ -4533,6 +4965,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gilded-dreams.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は元素熟知を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quahuacan-cliff.name": {
+    "text": "クァワカン断崖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quahuacan-cliff.summary": {
+    "text": "花翼の民が暮らす断崖の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quahuacan-cliff.body": {
+    "text": "クァワカン断崖は[[natlan|ナタ]]の断崖地域。花翼の民の集落がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4713,6 +5163,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kujakuzai.body": {
     "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kujou-encampment.name": {
+    "text": "九条陣屋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kujou-encampment.summary": {
+    "text": "神無塚にある幕府軍の陣屋である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kujou-encampment.body": {
+    "text": "九条陣屋は神無塚にある幕府軍の陣屋。海祇島の抵抗軍との戦いの前線拠点である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5077,6 +5545,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.qingyun-peak.name": {
+    "text": "慶雲頂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qingyun-peak.summary": {
+    "text": "絶雲の間の高所にある峰である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qingyun-peak.body": {
+    "text": "慶雲頂は絶雲の間の高所にある峰。雲海を見渡せる高地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiongji-estuary.name": {
+    "text": "瓊璣野",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiongji-estuary.summary": {
+    "text": "璃月中部の野原の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiongji-estuary.body": {
+    "text": "瓊璣野は[[liyue|璃月]]中部の野原の地域。帰離原や明蘊町、瑶光の浜などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.glowing-hornshroom.name": {
     "text": "蛍光ツノキノコ",
     "sourceHash": null,
@@ -5091,6 +5595,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.glowing-hornshroom.body": {
     "text": "[[natlan]]で採れる育成素材。謎煙の主の集落周辺などに生える。オロルンの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qingce-village.name": {
+    "text": "軽策荘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qingce-village.summary": {
+    "text": "碧水の原の山間にある棚田の村である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qingce-village.body": {
+    "text": "軽策荘は碧水の原の山間にある村。棚田の風景で知られ、引退した人々が多く暮らす静かな村である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5509,6 +6031,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.coatepec-mountain.name": {
+    "text": "コアテペック山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.coatepec-mountain.summary": {
+    "text": "ナタ中部の山岳地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.coatepec-mountain.body": {
+    "text": "コアテペック山は[[natlan|ナタ]]中部の山岳地域。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lucky-dog.name": {
     "text": "幸運",
     "sourceHash": null,
@@ -5671,6 +6211,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gavireh-lajavard.name": {
+    "text": "荒石の蒼漠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gavireh-lajavard.summary": {
+    "text": "スメール北西部の荒野地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gavireh-lajavard.body": {
+    "text": "荒石の蒼漠は[[sumeru|スメール]]北西部の荒野地域。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.solar-pearl.name": {
     "text": "匣中日月",
     "sourceHash": null,
@@ -5757,6 +6315,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sword-of-descension.body": {
     "text": "Lv.90の基礎攻撃力は440。同レベルで攻撃力を35.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guyun-stone-forest.name": {
+    "text": "孤雲閣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guyun-stone-forest.summary": {
+    "text": "璃月港の沖に立つ岩柱の群れである。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guyun-stone-forest.body": {
+    "text": "孤雲閣は雲来の海の沖に立つ岩柱の群れ。魔神戦争にまつわる伝説が残る海域である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6225,6 +6801,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.konsomesuupu.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konda-village.name": {
+    "text": "紺田村",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konda-village.summary": {
+    "text": "鳴神島にある静かな村である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konda-village.body": {
+    "text": "紺田村は鳴神島にある村。田園が広がる静かな村である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6733,6 +7327,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sangonomiya-shrine.name": {
+    "text": "珊瑚宮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sangonomiya-shrine.summary": {
+    "text": "海祇島の中心にある宮殿である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sangonomiya-shrine.body": {
+    "text": "珊瑚宮は海祇島の中心にある宮殿。現人神の巫女が治める海祇島の政庁である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.summit-shaper.name": {
     "text": "斬山の刃",
     "sourceHash": null,
@@ -6819,6 +7431,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.parametric-transformer.body": {
     "text": "ドロップアイテムや採集物を投入し、物質変化によって育成アイテムなどを得る。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cider-lake.name": {
+    "text": "シードル湖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cider-lake.summary": {
+    "text": "モンド城を囲む大きな湖である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cider-lake.body": {
+    "text": "シードル湖は[[mondstadt|モンド城]]を囲む大きな湖。モンドの酒造りに使われる清らかな水の源とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7575,6 +8205,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vaporize.body": {
     "text": "炎と水による[[elemental-reaction]]。反応を起こした攻撃のダメージを増幅し、後から作用した元素によって倍率が異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.land-of-upper-setekh.name": {
+    "text": "上風蝕地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.land-of-upper-setekh.summary": {
+    "text": "スメール砂漠北部の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.land-of-upper-setekh.body": {
+    "text": "上風蝕地は[[sumeru|スメール]]砂漠地帯の北部の地域。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8533,6 +9181,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sumeru-city.name": {
+    "text": "スメールシティ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeru-city.summary": {
+    "text": "大樹の上に築かれたスメールの首都である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sumeru-city.body": {
+    "text": "スメールシティはアビディアの森の大樹の上に築かれた[[sumeru|スメール]]の首都。教令院がある学術都市である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sumeeruroozu.name": {
     "text": "スメールローズ",
     "sourceHash": null,
@@ -8619,6 +9285,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.artifact-strongbox.body": {
     "text": "[[artifact]]のセットを入手するシステム。交換対象のセットは更新によって追加される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stadium-of-the-sacred-flame.name": {
+    "text": "聖火競技場",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stadium-of-the-sacred-flame.summary": {
+    "text": "帰火聖夜の巡礼が行われるナタの競技場である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stadium-of-the-sacred-flame.body": {
+    "text": "聖火競技場は[[natlan|ナタ]]の中心にある競技場。部族同士が競う帰火聖夜の巡礼の舞台である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8965,6 +9649,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.seirai-island.name": {
+    "text": "セイライ島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seirai-island.summary": {
+    "text": "常時雷雨に覆われた無人の島である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seirai-island.body": {
+    "text": "セイライ島は[[inazuma|稲妻]]南東の島。中心部は常時激しい雷雨に覆われている無人の島である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.world-quest.name": {
     "text": "世界任務",
     "sourceHash": null,
@@ -9073,6 +9775,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.stone-gate.name": {
+    "text": "石門",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stone-gate.summary": {
+    "text": "モンドと璃月の国境にある渓谷の関所である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stone-gate.body": {
+    "text": "石門は[[mondstadt|モンド]]と[[liyue|璃月]]の国境にある渓谷。両国を往く旅人や商人が通る関所である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.cecilia.name": {
     "text": "セシリアの花",
     "sourceHash": null,
@@ -9141,6 +9861,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jueyun-chili.body": {
     "text": "[[liyue]]で採れる育成素材。軽策荘などに実る。香菱やヨォーヨの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jueyun-karst.name": {
+    "text": "絶雲の間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jueyun-karst.summary": {
+    "text": "仙人が住まうとされる珉林の山岳地帯である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jueyun-karst.body": {
+    "text": "絶雲の間は珉林にある山岳地帯。璃月の仙人たちが住まうとされる、一般人が容易に立ち入れない地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9451,6 +10189,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.desert-of-hadramaveth.name": {
+    "text": "千尋の砂漠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.desert-of-hadramaveth.summary": {
+    "text": "永遠の嵐が渦巻く広大な砂漠である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.desert-of-hadramaveth.body": {
+    "text": "千尋の砂漠は[[sumeru|スメール]]西部の広大な砂漠。花神の都の伝説が残る地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.vial-of-adeptal-speed.name": {
     "text": "仙速瓶",
     "sourceHash": null,
@@ -9523,6 +10279,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.temple-of-the-thousand-winds.name": {
+    "text": "千風の神殿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.temple-of-the-thousand-winds.summary": {
+    "text": "星落ちの谷の東にある古代の神殿跡である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.temple-of-the-thousand-winds.body": {
+    "text": "千風の神殿は星落ちの谷の東にある古代の神殿跡。かつて千風を祀った場所とされ、今は遺跡として残る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.senyamonogatari.name": {
     "text": "千夜物語",
     "sourceHash": null,
@@ -9573,6 +10347,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.a-thousand-blazing-suns.body": {
     "text": "Lv.90時の基礎攻撃力は741。同レベルで[[crit-rate]]を11%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-chasm.name": {
+    "text": "層岩巨淵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-chasm.summary": {
+    "text": "璃月西端の大規模な鉱山地帯である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-chasm.body": {
+    "text": "層岩巨淵は[[liyue|璃月]]西端にある大規模な鉱山地帯。巨大な渦巻き状の採掘跡が特徴で、璃月の鉱業の中心だった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-chasm-underground-mines.name": {
+    "text": "層岩巨淵・地下鉱区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-chasm-underground-mines.summary": {
+    "text": "層岩巨淵の地下に広がる鉱区である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-chasm-underground-mines.body": {
+    "text": "層岩巨淵・地下鉱区は層岩巨淵の地下に広がる鉱区。発光するキノコや古代の遺跡が見られる暗い地下空間である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9717,6 +10527,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.equipment-card.body": {
     "text": "[[genius-invokation-tcg]]で使用するカードの種類。武器などのカードがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windwail-highland.name": {
+    "text": "蒼風の高地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windwail-highland.summary": {
+    "text": "モンド中西部の高地地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.windwail-highland.body": {
+    "text": "蒼風の高地は[[mondstadt|モンド]]中西部の高地地域。清泉町やアカツキワイナリー、奔狼領を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10045,6 +10873,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dadaupa-gorge.name": {
+    "text": "ダダウパの谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dadaupa-gorge.summary": {
+    "text": "ヒルチャールの集落がある谷である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dadaupa-gorge.body": {
+    "text": "ダダウパの谷は風唸りの丘にある谷で、ヒルチャールの部族の集落が点在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tatakosu.name": {
     "text": "タタコス",
     "sourceHash": null,
@@ -10059,6 +10905,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tatakosu.body": {
     "text": "星3の料理。レシピの入手方法として「ナタ「聖火闘技場」NPCチアンカと会話」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatarasuna.name": {
+    "text": "たたら砂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatarasuna.summary": {
+    "text": "御影炉心を囲む精錬の地である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tatarasuna.body": {
+    "text": "たたら砂は神無塚にある、御影炉心を取り囲む山地。稲妻最大規模の精錬施設がある刀鍛冶ゆかりの地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10981,6 +11845,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chenyu-vale-upper-vale.name": {
+    "text": "沈玉の谷・上谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-upper-vale.summary": {
+    "text": "沈玉の谷の北部の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-upper-vale.body": {
+    "text": "沈玉の谷・上谷は[[liyue|璃月]]北西部の沈玉の谷のうち北部一帯。翹英荘など茶どころの集落がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-south-mountain.name": {
+    "text": "沈玉の谷・南峰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-south-mountain.summary": {
+    "text": "沈玉の谷の南部の山地である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-south-mountain.body": {
+    "text": "沈玉の谷・南峰は沈玉の谷の南部の山地一帯。来歆山などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mountain-bracing-bolt.name": {
     "text": "鎮山の釘",
     "sourceHash": null,
@@ -11013,6 +11913,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chinshuujikenroku.body": {
     "text": "沈秋拾剣録は、ゲーム内の図鑑で読める書籍コレクションの一つ。沈秋の拾剣を題材とする武侠の記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chinju-forest.name": {
+    "text": "鎮守の森",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chinju-forest.summary": {
+    "text": "鳴神島にある神聖な森である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chinju-forest.body": {
+    "text": "鎮守の森は鳴神島にある森。タヌキが棲むとされる神聖な森である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11215,6 +12133,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tsurumi-island.name": {
+    "text": "鶴観",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsurumi-island.summary": {
+    "text": "万年霧に覆われた謎の島である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsurumi-island.body": {
+    "text": "鶴観は[[inazuma|稲妻]]南西の島。万年霧に覆われ、滅びた古代文明の伝承が残る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.teikunyuujinki.name": {
     "text": "帝君遊塵記",
     "sourceHash": null,
@@ -11337,6 +12273,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.deetsunan.body": {
     "text": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dihua-marsh.name": {
+    "text": "荻花洲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dihua-marsh.summary": {
+    "text": "碧水川沿いの浅瀬が広がる平原である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dihua-marsh.body": {
+    "text": "荻花洲は碧水の原の川沿いに広がる浅瀬の平原。水草や物産が豊富な沃地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tequemecan-valley.name": {
+    "text": "テケメカンの谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tequemecan-valley.summary": {
+    "text": "ナタ南東部の谷間の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tequemecan-valley.body": {
+    "text": "テケメカンの谷は[[natlan|ナタ]]南東部の谷間の地域。懸木の民の集落がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tezticatepetl-mountain-range.name": {
+    "text": "テスカテペトン山脈",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tezticatepetl-mountain-range.summary": {
+    "text": "ナタ北部の山脈地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tezticatepetl-mountain-range.body": {
+    "text": "テスカテペトン山脈は[[natlan|ナタ]]北部の山脈地域。謎煙の主の集落がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11521,6 +12511,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tianqiu-valley.name": {
+    "text": "天遒の谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tianqiu-valley.summary": {
+    "text": "珉林の遺跡がある谷である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tianqiu-valley.body": {
+    "text": "天遒の谷は珉林にある谷。古代の遺跡と仕掛けが残る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.skyward-pride.name": {
     "text": "天空の傲",
     "sourceHash": null,
@@ -11607,6 +12615,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.skyward-blade.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで[[energy-recharge]]を55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mt-tianheng.name": {
+    "text": "天衡山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mt-tianheng.summary": {
+    "text": "璃月港の西にそびえる山である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mt-tianheng.body": {
+    "text": "天衡山は璃月港の西にそびえる山。璃月港を見下ろす位置にある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12187,6 +13213,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.toyac-springs.name": {
+    "text": "トヤック源泉地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toyac-springs.summary": {
+    "text": "温泉で知られる流泉の民の地である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.toyac-springs.body": {
+    "text": "トヤック源泉地は[[natlan|ナタ]]の地域の一つ。温泉が湧く、流泉の民の集落がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.torauto-amandiinu.name": {
     "text": "トラウト・アマンディーヌ",
     "sourceHash": null,
@@ -12201,6 +13245,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.torauto-amandiinu.body": {
     "text": "星1の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragonspine.name": {
+    "text": "ドラゴンスパイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragonspine.summary": {
+    "text": "モンド南部の雪山地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragonspine.body": {
+    "text": "ドラゴンスパインは[[mondstadt|モンド]]南部の雪山。極寒の環境で、雪山特有の寒さへの対策が必要になる古代文明の遺跡が眠る山である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12403,6 +13465,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nasha-town.name": {
+    "text": "ナシャタウン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nasha-town.summary": {
+    "text": "レンポ島にある多国籍な港町である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nasha-town.body": {
+    "text": "ナシャタウンはレンポ島にある港町。各国から人々が集まる[[nod-krai|ナド・クライ]]の玄関口である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nazononiku.name": {
     "text": "謎の肉",
     "sourceHash": null,
@@ -12435,6 +13515,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.natlan.body": {
     "text": "[[teyvat]]の地域の一つ。公式の更新情報で聖火競技場などが登場する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nazuchi-beach.name": {
+    "text": "名椎の浜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nazuchi-beach.summary": {
+    "text": "ヤシオリ島と神無塚の間の浜辺である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nazuchi-beach.body": {
+    "text": "名椎の浜はヤシオリ島の北にある浜辺。幕府軍と抵抗軍の戦場となった地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12547,6 +13645,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.grand-narukami-shrine.name": {
+    "text": "鳴神大社",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.grand-narukami-shrine.summary": {
+    "text": "影向山の山頂にある稲妻最大の神社である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.grand-narukami-shrine.body": {
+    "text": "鳴神大社は影向山の山頂にある[[inazuma|稲妻]]最大の神社。御神木の神櫻を祀り、雷電将軍の眷属が宮司を務める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narukami-island.name": {
+    "text": "鳴神島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narukami-island.summary": {
+    "text": "稲妻の中心となる島である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.narukami-island.body": {
+    "text": "鳴神島は[[inazuma|稲妻]]の中心となる島。稲妻城や鳴神大社、神櫻がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.narubonnu-no-tomatofarushi.name": {
     "text": "ナルボンヌのトマトファルシ",
     "sourceHash": null,
@@ -12561,6 +13695,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.narubonnu-no-tomatofarushi.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nantianmen.name": {
+    "text": "南天門",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nantianmen.summary": {
+    "text": "珉林の南部にある地名である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nantianmen.body": {
+    "text": "南天門は珉林の南部にある地名。伏龍の樹がある一帯として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12741,6 +13893,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.condensed-resin.body": {
     "text": "[[original-resin]]を使って作成するアイテム。対象の[[ley-line-blossom]]や[[domain]]の報酬受け取りに使える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nostoi-region.name": {
+    "text": "ノストイ地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nostoi-region.summary": {
+    "text": "フォンテーヌ南東の半島の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nostoi-region.body": {
+    "text": "ノストイ地区は[[fontaine|フォンテーヌ]]南東部の半島の地域。ペトリコ町がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.easy-breeze-holiday-resort.name": {
+    "text": "のびのびリゾート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.easy-breeze-holiday-resort.summary": {
+    "text": "ナタの海辺のリゾート地である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.easy-breeze-holiday-resort.body": {
+    "text": "のびのびリゾートは[[natlan|ナタ]]の海辺にあるリゾート地。休暇を楽しむ人々が集まる観光地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13735,6 +14923,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hiisi-isle.name": {
+    "text": "ヒーシ島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiisi-isle.summary": {
+    "text": "霜月の子が暮らす島である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiisi-isle.body": {
+    "text": "ヒーシ島は[[nod-krai|ナド・クライ]]の島の一つ。霜月の子と呼ばれる人々が暮らす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.piichikokonattsuzai.name": {
     "text": "ピーチココナッツ材",
     "sourceHash": null,
@@ -13803,6 +15009,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hikarabita-hoshitake.body": {
     "text": "選択したキャラクターのHPを1回復する。スメールの星茸に炎元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higi-village.name": {
+    "text": "緋木村",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higi-village.summary": {
+    "text": "ヤシオリ島にある村である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.higi-village.body": {
+    "text": "緋木村はヤシオリ島にある村。祟り神の影響に苦しんできた村である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14671,6 +15895,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.realm-of-farakhkert.name": {
+    "text": "ファラクケルトの園",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.realm-of-farakhkert.summary": {
+    "text": "水と緑に恵まれた園のような地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.realm-of-farakhkert.body": {
+    "text": "ファラクケルトの園は[[sumeru|スメール]]北西部の地域。水の精霊が住む園のような一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.marechaussee-hunter.name": {
     "text": "ファントムハンター",
     "sourceHash": null,
@@ -14851,6 +16093,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.stormterrors-lair.name": {
+    "text": "風龍廃墟",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormterrors-lair.summary": {
+    "text": "旧モンドの都の廃墟である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormterrors-lair.body": {
+    "text": "風龍廃墟は明冠山地にある旧モンドの都の廃墟。かつて高塔の暴君が君臨した地で、後に風魔龍の棲み処となった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-flute.name": {
     "text": "笛の剣",
     "sourceHash": null,
@@ -14959,6 +16219,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fontaine-research-institute-region.name": {
+    "text": "フォンテーヌ運動エネルギー工学科学研究院地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontaine-research-institute-region.summary": {
+    "text": "研究院の施設が集まる地区である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontaine-research-institute-region.body": {
+    "text": "フォンテーヌ運動エネルギー工学科学研究院地区は、[[fontaine|フォンテーヌ]]の研究機関の施設が集まる地区。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-fontaine.name": {
+    "text": "フォンテーヌ廷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-fontaine.summary": {
+    "text": "水に囲まれたフォンテーヌの首都である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-fontaine.body": {
+    "text": "フォンテーヌ廷は[[fontaine|フォンテーヌ]]の首都。水路とエレベーターで結ばれた、水の都である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fontennudoubutsuguwa.name": {
     "text": "フォンテーヌ動物寓意譚",
     "sourceHash": null,
@@ -15063,6 +16359,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.pukupukushuukuriimu.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fort-fujitou.name": {
+    "text": "藤兜砦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fort-fujitou.summary": {
+    "text": "ヤシオリ島にある抵抗軍の砦である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fort-fujitou.body": {
+    "text": "藤兜砦はヤシオリ島にある砦。海祇島の抵抗軍の拠点の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15355,6 +16669,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.belleau-region.name": {
+    "text": "ブロー地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.belleau-region.summary": {
+    "text": "フォンテーヌ西部の丘陵地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.belleau-region.body": {
+    "text": "ブロー地区は[[fontaine|フォンテーヌ]]西部の丘陵地域。ポワソンがある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furosuto-buryuu.name": {
     "text": "フロストブリュー",
     "sourceHash": null,
@@ -15427,6 +16759,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bishui-plain.name": {
+    "text": "碧水の原",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bishui-plain.summary": {
+    "text": "璃月北部の水豊かな平原地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bishui-plain.body": {
+    "text": "碧水の原は[[liyue|璃月]]北部の平原地域。モンドとの国境に面し、軽策荘や荻花洲、望舒旅館などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.jadefalls-splendor.name": {
     "text": "碧落の瓏",
     "sourceHash": null,
@@ -15477,6 +16827,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.berii-no-komichi.body": {
     "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.beryl-region.name": {
+    "text": "ベリル地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.beryl-region.summary": {
+    "text": "フォンテーヌ南西部の山岳地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.beryl-region.body": {
+    "text": "ベリル地区は[[fontaine|フォンテーヌ]]南西部の山岳地域。エリナスの遺骸がある一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15679,6 +17047,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wangshu-inn.name": {
+    "text": "望舒旅館",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wangshu-inn.summary": {
+    "text": "荻花洲の高台に建つ大きな旅館である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wangshu-inn.body": {
+    "text": "望舒旅館は荻花洲の高台に建つ大きな旅館。旅人の休憩所であると同時に、璃月の防衛拠点の一面も持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.treasure-hoarders-electro-potioneer.name": {
     "text": "宝盗団・雷の薬剤師",
     "sourceHash": null,
@@ -15859,6 +17245,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.stormbearer-point.name": {
+    "text": "望風海角",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormbearer-point.summary": {
+    "text": "モンドの東端にある岬で、旅の始まりの地である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormbearer-point.body": {
+    "text": "望風海角は[[mondstadt|モンド]]東端の岬。旅人がテイワットに降り立った旅の始まりの地である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormbearer-mountains.name": {
+    "text": "望風山地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormbearer-mountains.summary": {
+    "text": "星落ちの谷の北東にある山地である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormbearer-mountains.body": {
+    "text": "望風山地は星落ちの谷の北東にある山地。海からの風を受けるモンドの前線とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-exile.name": {
     "text": "亡命者",
     "sourceHash": null,
@@ -15873,6 +17295,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-exile.body": {
     "text": "2セット効果で元素チャージ効率+20%。4セット効果では、元素爆発を発動すると、自分以外のチーム全員の元素エネルギーを2秒ごとに2回復する。継続時間6秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wolvendom.name": {
+    "text": "奔狼領",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wolvendom.summary": {
+    "text": "狼が棲む蒼風の高地の森林地帯である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wolvendom.body": {
+    "text": "奔狼領は蒼風の高地にある森林地帯。狼たちの領域で、北風の王狼ゆかりの地とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16075,6 +17515,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.starfell-valley.name": {
+    "text": "星落ちの谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starfell-valley.summary": {
+    "text": "モンド北部の谷間の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starfell-valley.body": {
+    "text": "星落ちの谷は[[mondstadt|モンド]]北部の地域で、旅人が最初に足を踏み入れる一帯。[[mondstadt|モンド城]]や星落としの湖、千風の神殿などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starfell-lake.name": {
+    "text": "星落としの湖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starfell-lake.summary": {
+    "text": "星落ちの谷にある湖で、七天神像が立つ場所である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starfell-lake.body": {
+    "text": "星落としの湖は星落ちの谷にある湖。湖中の小島に七天神像が立ち、旅人が最初に風元素の力を得た場所として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.prototype-starglitter.name": {
     "text": "星鎌・試作",
     "sourceHash": null,
@@ -16107,6 +17583,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hoshitake.body": {
     "text": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starsnatch-cliff.name": {
+    "text": "星拾いの崖",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starsnatch-cliff.summary": {
+    "text": "星落ちの谷の東端にそびえる崖である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.starsnatch-cliff.body": {
+    "text": "星拾いの崖は星落ちの谷の東端にそびえる高い崖。海を見渡せる景勝地として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16849,6 +18343,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sulfurous-veins.name": {
+    "text": "万火のほとぎ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sulfurous-veins.summary": {
+    "text": "硫黄の池が点在する地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sulfurous-veins.body": {
+    "text": "万火のほとぎは[[natlan|ナタ]]の地域の一つ。硫黄の池が点在する一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.manzoku-sarada.name": {
     "text": "満足サラダ",
     "sourceHash": null,
@@ -17173,6 +18685,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.minlin.name": {
+    "text": "珉林",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minlin.summary": {
+    "text": "仙人の里に近い璃月西部の山岳地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minlin.body": {
+    "text": "珉林は[[liyue|璃月]]西部の山岳地域。絶雲の間や南天門、慶雲頂など仙人ゆかりの地を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.muun-pai.name": {
     "text": "ムーンパイ",
     "sourceHash": null,
@@ -17371,6 +18901,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.musoujin-gorge.name": {
+    "text": "無想刃狭間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.musoujin-gorge.summary": {
+    "text": "雷電将軍の一太刀で割れたとされる峡谷である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.musoujin-gorge.body": {
+    "text": "無想刃狭間はヤシオリ島にある峡谷。雷電将軍が大蛇を斬った一太刀で大地が割れたと伝えられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mukuhyoukanozuishin.name": {
     "text": "霧氷花の花蕊",
     "sourceHash": null,
@@ -17439,6 +18987,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.murasakichouchouuo.body": {
     "text": "京紫の模様を持ち群れで行動するチョウチョウウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.brightcrown-mountains.name": {
+    "text": "明冠山地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.brightcrown-mountains.summary": {
+    "text": "モンド北西部の山地地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.brightcrown-mountains.body": {
+    "text": "明冠山地は[[mondstadt|モンド]]北西部の山地地域。明冠峡谷と風龍廃墟を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17623,6 +19189,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.morte-region.name": {
+    "text": "モルテ地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morte-region.summary": {
+    "text": "フォンテーヌ東部の島々の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morte-region.body": {
+    "text": "モルテ地区は[[fontaine|フォンテーヌ]]東部の島々の地域。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mondstadt.name": {
     "text": "モンド",
     "sourceHash": null,
@@ -17637,6 +19221,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mondstadt.body": {
     "text": "[[teyvat]]の地域の一つ。公式の世界紹介では自由の都として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondojou.name": {
+    "text": "モンド城",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondojou.summary": {
+    "text": "シードル湖に浮かぶモンドの中心都市である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mondojou.body": {
+    "text": "モンド城はシードル湖の島に築かれた[[mondstadt|モンド]]の中心都市。西風騎士団本部や西風教会があり、城門前の橋で湖岸と結ばれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17763,6 +19365,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nightsoul-burst.body": {
     "text": "チーム内のナタのキャラクターに関わる仕組みで、発生時にキャラクターの天賦などが反応する。[[nightsouls-blessing|夜魂の加護]]とは別の仕組み。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yashiori-island.name": {
+    "text": "ヤシオリ島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yashiori-island.summary": {
+    "text": "大蛇の骸が眠る島である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yashiori-island.body": {
+    "text": "ヤシオリ島は[[inazuma|稲妻]]の島の一つ。大蛇の骸が横たわり、祟り神の気配が強い島である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18109,6 +19729,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mt-yougou.name": {
+    "text": "影向山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mt-yougou.summary": {
+    "text": "鳴神大社が鎮座する鳴神島の山である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mt-yougou.body": {
+    "text": "影向山は鳴神島にある山。山頂に鳴神大社と神櫻がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yaoguang-shoal.name": {
+    "text": "瑶光の浜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yaoguang-shoal.summary": {
+    "text": "夜に微かに光る生物で知られた浅瀬である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yaoguang-shoal.body": {
+    "text": "瑶光の浜は瓊璣野の海岸にある浅瀬。夜になると微かに光る生物がいることで知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.old-mercs-pal.name": {
     "text": "傭兵の重剣",
     "sourceHash": null,
@@ -18379,6 +20035,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.liyue-harbor.name": {
+    "text": "璃月港",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liyue-harbor.summary": {
+    "text": "テイワット有数の貿易港である璃月の首都である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liyue-harbor.body": {
+    "text": "璃月港は雲来の海に面した[[liyue|璃月]]の首都。テイワット有数の貿易港として栄える大都市である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.riiyue-sanshi.name": {
     "text": "璃月三糸",
     "sourceHash": null,
@@ -18447,6 +20121,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.debate-club.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルで攻撃力を35.2%伸ばせる。[[elemental-skill]]使用後、[[normal-attack]]や[[charged-attack]]の命中をきっかけに追加の範囲ダメージが発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lisha.name": {
+    "text": "璃沙郊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lisha.summary": {
+    "text": "璃月南西部の郊外地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lisha.body": {
+    "text": "璃沙郊は[[liyue|璃月]]南西部の郊外地域。霊矩関や青墟浦、遁玉の丘など遺跡の多い一帯を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ritou.name": {
+    "text": "離島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ritou.summary": {
+    "text": "稲妻の玄関口となる鳴神島の港町である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ritou.body": {
+    "text": "離島は鳴神島にある港町。鎖国下の稲妻で外国人の出入りを管理する玄関口である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liffey-region.name": {
+    "text": "リフィー地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liffey-region.summary": {
+    "text": "フォンテーヌ北西部の地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liffey-region.body": {
+    "text": "リフィー地区は[[fontaine|フォンテーヌ]]北西部の地域。水中遺跡が残る一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18721,6 +20449,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.lingju-pass.name": {
+    "text": "霊矩関",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lingju-pass.summary": {
+    "text": "璃沙郊にある古代の関所跡である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lingju-pass.body": {
+    "text": "霊矩関は璃沙郊にある古代の関所跡。巨大な遺跡が残る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sequence-of-solitude.name": {
     "text": "冷寂の音",
     "sourceHash": null,
@@ -18937,6 +20683,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hypostyle-desert.name": {
+    "text": "列柱砂原",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hypostyle-desert.summary": {
+    "text": "キングデシェレトの遺跡が点在する砂原である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hypostyle-desert.body": {
+    "text": "列柱砂原は[[sumeru|スメール]]の砂漠地域。古代王キングデシェレトの遺跡やピラミッドが点在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.remuriaaishireki.name": {
     "text": "レムリア衰亡史",
     "sourceHash": null,
@@ -18987,6 +20751,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.renshinju.body": {
     "text": "連心珠は、ゲーム内の図鑑で読める書籍コレクションの一つ。海女の梓心と数珠をめぐる婚姻の物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lempo-isle.name": {
+    "text": "レンポ島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lempo-isle.summary": {
+    "text": "ナシャタウンがあるナド・クライの島である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lempo-isle.body": {
+    "text": "レンポ島は[[nod-krai|ナド・クライ]]の島の一つ。港町ナシャタウンがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19113,6 +20895,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.aqua-simulacra.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。精錬効果でHPを上げ、近くに敵がいる間は装備者が控えにいても与ダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.watatsumi-island.name": {
+    "text": "海祇島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.watatsumi-island.summary": {
+    "text": "珊瑚宮を中心とする島である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.watatsumi-island.body": {
+    "text": "海祇島は[[inazuma|稲妻]]西端の島。海祇大御神を祀る珊瑚宮があり、独自の文化を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
