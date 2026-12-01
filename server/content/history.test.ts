@@ -18,25 +18,25 @@ import { adoptHistoryRecords } from "../../scripts/content/adoptHistoryRecords";
 
 describe("fixed history authoring", () => {
   it("keeps every event and later paragraph attached to its stable references", () => {
-    expect(historyRecords).toHaveLength(38);
+    expect(historyRecords).toHaveLength(39);
     const projected = staticHistoryEvents();
-    expect(projected.siteEvents).toHaveLength(29);
+    expect(projected.siteEvents).toHaveLength(30);
     expect(projected.siteEvents.slice(0, 4).map(event => event.date)).toEqual([
+      "2026-12-02T00:00:00+09:00",
       "2026-12-01T00:00:00+09:00",
       "2026-11-30T00:00:00+09:00",
       "2026-11-29T23:53:00+09:00",
-      "2026-11-25T12:31:00+09:00",
     ]);
-    expect(projected.siteEvents[0]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"], changes: ["スターレイルに197件、原神に200件、ゼンレスゾーンゼロに194件を追加し、収録数はスターレイル1202件、原神1065件、ゼンレスゾーンゼロ1042件になりました。"] });
-    expect(projected.siteEvents.slice(8, 12).map(event => event.date)).toEqual([
+    expect(projected.siteEvents[0]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"], changes: ["スターレイルに100件、原神に100件、ゼンレスゾーンゼロに58件を追加し、収録数はスターレイル1302件、原神1165件、ゼンレスゾーンゼロ1100件になりました。"] });
+    expect(projected.siteEvents.slice(9, 13).map(event => event.date)).toEqual([
       "2026-11-18T08:32:00+09:00",
       "2026-11-17T23:48:00+09:00",
       "2026-11-15T13:56:00+09:00",
       "2026-11-15T10:57:00+09:00",
     ]);
-    expect(projected.siteEvents[10]).toMatchObject({ title: "用語集を公開", games: ["hsr"] });
-    expect(projected.siteEvents[6]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"] });
-    expect(projected.siteEvents[7]).toMatchObject({ title: "用語集の収録内容を拡充", games: ["hsr", "genshin", "zzz"], changes: ["原神の用語を20件追加し、3ゲームの用語集を利用できます。"] });
+    expect(projected.siteEvents[11]).toMatchObject({ title: "用語集を公開", games: ["hsr"] });
+    expect(projected.siteEvents[7]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"] });
+    expect(projected.siteEvents[8]).toMatchObject({ title: "用語集の収録内容を拡充", games: ["hsr", "genshin", "zzz"], changes: ["原神の用語を20件追加し、3ゲームの用語集を利用できます。"] });
     expect(
       Object.values(projected.characterEvents)
         .flatMap(game => Object.values(game!))

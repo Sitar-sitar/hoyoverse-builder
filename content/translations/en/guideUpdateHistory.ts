@@ -1,5 +1,9 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261202.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261202.summary": {"text": "模擬宇宙の祝福、モンドの地名、戦闘の仕組みに関する用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261202.change": {"text": "スターレイルに100件、原神に100件、ゼンレスゾーンゼロに58件を追加し、収録数はスターレイル1302件、原神1165件、ゼンレスゾーンゼロ1100件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261202.rationale": {"text": "ゲーム中のアイテムや効果を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261201.title": {"text": "3ゲームの用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261201.summary": {"text": "模擬宇宙の祝福や奇物、書籍、ボスや魚類、ホロウ見聞に関する用語を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261201.change": {"text": "スターレイルに197件、原神に200件、ゼンレスゾーンゼロに194件を追加し、収録数はスターレイル1202件、原神1065件、ゼンレスゾーンゼロ1042件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
