@@ -21431,33 +21431,6 @@ const block22: SourceText[] = [
     ]
   },
   {
-    "id": "term.hsr.tensaitachinoaisatsu.name",
-    "ja": "天才たちの「挨拶」",
-    "context": "glossary hsr term tensaitachinoaisatsu: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.tensaitachinoaisatsu.summary",
-    "ja": "運命「記憶」のキャラが装備できる★4の光円錐。",
-    "context": "glossary hsr term tensaitachinoaisatsu: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.tensaitachinoaisatsu.body",
-    "ja": "光円錐の一つ。運命「記憶」のキャラが装備できる★4の装備で、装備キャラの基礎ステータス（HP・攻撃力・防御力）を底上げし、同じ運命のキャラが装備した時に光円錐スキルが発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary hsr term tensaitachinoaisatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
     "id": "term.hsr.geniuses-repose.name",
     "ja": "天才たちの休息",
     "context": "glossary hsr term geniuses-repose: Japanese official term name",
@@ -22163,10 +22136,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.hsr.echoing-wail.body",
     "ja": "育成に使う★3素材。均衡Lv.2に達した後、暗黒の潮の造物のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22195,7 +22165,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.hsr.countertemporal-shot.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★4素材。対応する[[calyx]]「[[soulglad-scorchsand]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -23123,10 +23096,7 @@ const block23: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.hsr.sweat-now-cry-less.name",
     "ja": "流すなら涙より汗",
@@ -23157,7 +23127,10 @@ const block24: SourceText[] = [
       "[[nameless-glory]]",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.hsr.along-the-passing-shore.name",
     "ja": "流れ逝く岸を歩いて",
@@ -24095,10 +24068,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.hsr.a-little-getaway.summary",
     "ja": "「愉悦」の★4光円錐。",
@@ -24131,7 +24101,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.hsr.nourishing-honey.summary",
     "ja": "軌跡や光円錐に使う★3の育成素材。",
@@ -25053,10 +25026,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.hsr.hankyoukouonkyoushyouhannou.body",
     "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25083,7 +25053,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.hsr.hankyoukouonkunantoyoukou.body",
     "ja": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25956,10 +25929,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.hsr.pankuroodoseishin.name",
     "ja": "パンクロード精神",
@@ -25986,7 +25956,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.hsr.pankuroodonoaisatsu.name",
     "ja": "パンクロードの挨拶",
@@ -26906,10 +26879,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.hsr.penacony-grand-theater.summary",
     "ja": "ピノコニーの調和セレモニーの舞台。",
@@ -26938,7 +26908,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.hsr.hinohane.summary",
     "ja": "消耗品などの合成に使う素材。",
@@ -27885,10 +27858,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.hsr.fubukiwokoetatabibito.body",
     "ja": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27915,7 +27885,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.hsr.conquerors-will.body",
     "ja": "育成に使う★4素材。均衡Lv.4に達した後、[[antimatter-legion]]のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28821,10 +28794,7 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[defense-reduction|"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.hsr.defense-reduction.name",
     "ja": "防御力ダウン",
@@ -28855,7 +28825,10 @@ const block30: SourceText[] = [
       "[[defense-ignore|",
       "[[defense|"
     ]
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.hsr.defense-ignore.name",
     "ja": "防御力無視",
@@ -29783,10 +29756,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.hsr.honrounoduuranouchyou.summary",
     "ja": "次元界オーナメントのセットで、2セット効果で味方の追加攻撃で「勲功」がたまり、層に応じて追加攻撃の与ダメージが上がり、5層で会心ダメージも上がる。",
@@ -29813,7 +29783,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.hsr.maireeji.summary",
     "ja": "開拓レベルを上げるリソース。",
@@ -30744,10 +30717,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.hsr.radiant-prominence.body",
     "ja": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「「神託の聖地」ヤヌサポリス」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30776,7 +30746,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.hsr.pollux-netherwing-husk.body",
     "ja": "タイタンの眷属に属するボス。弱点は風・量子・虚数。行動制限系デバフへの抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -31708,10 +31681,7 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.hsr.courage-torn-chest.name",
     "ja": "勇気は胸を切り裂く",
@@ -31740,7 +31710,10 @@ const block33: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.hsr.effective-substats.name",
     "ja": "有効サブステータス",
@@ -32694,10 +32667,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.hsr.hey-over-here.summary",
     "ja": "「豊穣」の★4光円錐。",
@@ -32723,33 +32693,6 @@ const block34: SourceText[] = [
     ]
   },
   {
-    "id": "term.hsr.yokokoniiruze.name",
-    "ja": "「よぉ、ここにいるぜ」",
-    "context": "glossary hsr term yokokoniiruze: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.yokokoniiruze.summary",
-    "ja": "運命「豊穣」のキャラが装備できる★4の光円錐。",
-    "context": "glossary hsr term yokokoniiruze: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.yokokoniiruze.body",
-    "ja": "光円錐の一つ。運命「豊穣」のキャラが装備できる★4の装備で、装備キャラの基礎ステータス（HP・攻撃力・防御力）を底上げし、同じ運命のキャラが装備した時に光円錐スキルが発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary hsr term yokokoniiruze: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
     "id": "term.hsr.yootontaihaishidearu.name",
     "ja": "ヨートン体は石である",
     "context": "glossary hsr term yootontaihaishidearu: Japanese official term name",
@@ -32757,7 +32700,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.hsr.yootontaihaishidearu.summary",
     "ja": "本棚で読める書物。",
@@ -33677,10 +33623,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.hsr.ryuurinsango.body",
     "ja": "3級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33734,7 +33677,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.hsr.ryoushibiggurottarii.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率でコンポーネントを獲得するが、低確率で壊れて味方全体がHP・EP・SPを失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -34626,10 +34572,7 @@ const block35: SourceText[] = [
       "[[path|",
       "[[ultimate]]"
     ]
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.hsr.planetary-rendezvous.name",
     "ja": "惑星との出会い",
@@ -34692,7 +34635,10 @@ const block36: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.hsr.we-are-wildfire.name",
     "ja": "我ら地炎",
