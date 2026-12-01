@@ -13339,24 +13339,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.hsr.tensaitachinoaisatsu.name": {
-    "text": "天才たちの「挨拶」",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.tensaitachinoaisatsu.summary": {
-    "text": "運命「記憶」のキャラが装備できる★4の光円錐。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.tensaitachinoaisatsu.body": {
-    "text": "光円錐の一つ。運命「記憶」のキャラが装備できる★4の装備で、装備キャラの基礎ステータス（HP・攻撃力・防御力）を底上げし、同じ運命のキャラが装備した時に光円錐スキルが発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.hsr.geniuses-repose.name": {
     "text": "天才たちの休息",
     "sourceHash": null,
@@ -20409,24 +20391,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hey-over-here.body": {
     "text": "[[light-cone]]の一つで、[[path|豊穣]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]423、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.yokokoniiruze.name": {
-    "text": "「よぉ、ここにいるぜ」",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.yokokoniiruze.summary": {
-    "text": "運命「豊穣」のキャラが装備できる★4の光円錐。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.yokokoniiruze.body": {
-    "text": "光円錐の一つ。運命「豊穣」のキャラが装備できる★4の装備で、装備キャラの基礎ステータス（HP・攻撃力・防御力）を底上げし、同じ運命のキャラが装備した時に光円錐スキルが発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
