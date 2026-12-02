@@ -19,6 +19,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.arch-gate-mondstadt-building.name": {
+    "text": "アーチ門を複数持つモンド建築",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.arch-gate-mondstadt-building.summary": {
+    "text": "塵歌壺に配置できるモンド風の屋外調度品で、3つの大きなアーチ門を持つ広々とした建物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.arch-gate-mondstadt-building.body": {
+    "text": "人や物が出入りしやすい3つの大きな門を持つモンドの建物を模した屋外調度品である。倉庫として使うことも想定された造りで、信頼ランク報酬で設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.amsvartnir.name": {
     "text": "アームスヴァルトニル湖",
     "sourceHash": null,
@@ -465,6 +483,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-daybreak-chronicles.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.red-iron-coral.name": {
+    "text": "「赤鉄珊瑚」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.red-iron-coral.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.red-iron-coral.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1819,6 +1855,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.two-tone-checkered-tile.name": {
+    "text": "異色の格子柄タイル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.two-tone-checkered-tile.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（床）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.two-tone-checkered-tile.body": {
+    "text": "原神 Wiki*の屋内調度品ページで床に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.otherworldly-story.name": {
     "text": "異世界旅行記",
     "sourceHash": null,
@@ -2323,6 +2377,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.imashime-no-hokora.name": {
+    "text": "「戒めの祠」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.imashime-no-hokora.summary": {
+    "text": "塵歌壺に配置できる屋外調度品で、御伽材で作られた普通の祠。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.imashime-no-hokora.body": {
+    "text": "御伽材で作られた祠を模した屋外調度品で、稲妻の民の雷電将軍への信仰が託されているとされる。海祇島の世界任務に関わる隠し宝箱から設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dream-solvent.name": {
     "text": "異夢の溶媒",
     "sourceHash": null,
@@ -2661,6 +2733,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.huitztli-hill.body": {
     "text": "ウィッツトリの丘は[[sulfurous-veins|万火のほとぎ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyas.name": {
+    "text": "「ヴィパリャス」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyas.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.viparyas.body": {
+    "text": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4051,6 +4141,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.large-birch-wardrobe.name": {
+    "text": "大きな樺の衣装棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.large-birch-wardrobe.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.large-birch-wardrobe.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ocean-circuit-judge.name": {
     "text": "オーシャン巡回法官",
     "sourceHash": null,
@@ -4321,6 +4429,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gratitude-vase.name": {
+    "text": "「恩返しの花瓶」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gratitude-vase.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gratitude-vase.body": {
+    "text": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.onsen-taimu.name": {
     "text": "温泉タイム",
     "sourceHash": null,
@@ -4389,6 +4515,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.bloom.body": {
     "text": "草と水の[[elemental-reaction]]で草原核が生成される。草原核は一定時間後に爆発し、雷や炎が作用するとそれぞれ[[hyperbloom]]や[[burgeon]]が起こる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seashell-hard-desk-lamp.name": {
+    "text": "貝殻の硬質机上灯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seashell-hard-desk-lamp.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seashell-hard-desk-lamp.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4479,6 +4623,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kaisou.body": {
     "text": "料理や製作に関係する素材。稲妻の海域で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.comfortable-light.name": {
+    "text": "「快適な光」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.comfortable-light.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.comfortable-light.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4627,6 +4789,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kaede-arch-wall.name": {
+    "text": "楓のアーチ形壁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-arch-wall.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（壁）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-arch-wall.body": {
+    "text": "原神 Wiki*の屋内調度品ページで壁に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-l-shaped-stairs.name": {
+    "text": "楓のかね折れ階段",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-l-shaped-stairs.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（階段）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-l-shaped-stairs.body": {
+    "text": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-checkered-ceiling.name": {
+    "text": "楓の格子柄天井",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-checkered-ceiling.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（天井）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-checkered-ceiling.body": {
+    "text": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-drum-banquet-performance.name": {
+    "text": "楓の太鼓-「宴奏」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-drum-banquet-performance.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（工芸品）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaede-drum-banquet-performance.body": {
+    "text": "原神 Wiki*の屋内調度品ページで工芸品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kaeru.name": {
     "text": "カエル",
     "sourceHash": null,
@@ -4753,6 +4987,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hidden-pattern-ceiling.name": {
+    "text": "隠し模様の格子柄天井",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hidden-pattern-ceiling.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（天井）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hidden-pattern-ceiling.body": {
+    "text": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.scholar.name": {
     "text": "学者",
     "sourceHash": null,
@@ -4767,6 +5019,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.scholar.body": {
     "text": "2セット効果で元素チャージ効率+20%。4セット効果では、元素エネルギーを獲得する時、チームの弓・法器キャラの元素エネルギーを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scholars-sloth.name": {
+    "text": "「学者の怠惰」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scholars-sloth.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scholars-sloth.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5419,6 +5689,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.birch-nightstand.name": {
+    "text": "樺のナイトテーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.birch-nightstand.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.birch-nightstand.body": {
+    "text": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.clivus-capitolinus.name": {
     "text": "カピトリヌス山",
     "sourceHash": null,
@@ -5433,6 +5721,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.clivus-capitolinus.body": {
     "text": "カピトリヌス山は[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vase-light-blue-calm.name": {
+    "text": "花瓶-「水色の落着き」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vase-light-blue-calm.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vase-light-blue-calm.body": {
+    "text": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5959,6 +6265,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.simple-medical-bed.name": {
+    "text": "簡易医療ベッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.simple-medical-bed.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（ベッド）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.simple-medical-bed.body": {
+    "text": "原神 Wiki*の屋内調度品ページでベッドに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.luxurious-sea-lord.name": {
     "text": "銜玉の海皇",
     "sourceHash": null,
@@ -6391,6 +6715,150 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.adorned-peaceful-sleep-bed.name": {
+    "text": "輝光の「安眠」ベット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-peaceful-sleep-bed.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（ベッド）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-peaceful-sleep-bed.body": {
+    "text": "原神 Wiki*の屋内調度品ページでベッドに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-hidden-pattern-floor.name": {
+    "text": "輝光の隠し模様床",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-hidden-pattern-floor.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（床）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-hidden-pattern-floor.body": {
+    "text": "原神 Wiki*の屋内調度品ページで床に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-l-shaped-stairs.name": {
+    "text": "輝光のかね折れ階段",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-l-shaped-stairs.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（階段）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-l-shaped-stairs.body": {
+    "text": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-simple-carved-wall.name": {
+    "text": "輝光の簡素な彫刻壁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-simple-carved-wall.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（壁）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-simple-carved-wall.body": {
+    "text": "原神 Wiki*の屋内調度品ページで壁に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-white-storage-stand.name": {
+    "text": "輝光の白地物置台",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-white-storage-stand.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-white-storage-stand.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-carved-ceiling.name": {
+    "text": "輝光の彫刻天井",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-carved-ceiling.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（天井）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-carved-ceiling.body": {
+    "text": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.knights-study-desk.name": {
+    "text": "騎士団の書斎机",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.knights-study-desk.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.knights-study-desk.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.knights-meeting-desk.name": {
+    "text": "騎士団のミーティングデスク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.knights-meeting-desk.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.knights-meeting-desk.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sanctifying-elixir.name": {
     "text": "祈聖のエリクシル",
     "sourceHash": null,
@@ -6459,6 +6927,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kitanohatetoinorinouta.body": {
     "text": "北の果て、祈りの歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。北の果てに伝わる祈りの歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.neatly-placed-books.name": {
+    "text": "きちんと置かれた本",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.neatly-placed-books.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.neatly-placed-books.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6603,6 +7089,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kyakusazai.body": {
     "text": "調度品の製作に使う木材。珉林で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sand-wardrobe.name": {
+    "text": "却砂の衣装棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sand-wardrobe.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sand-wardrobe.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sand-nightstand.name": {
+    "text": "却砂のナイトテーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sand-nightstand.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sand-nightstand.body": {
+    "text": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7237,6 +7759,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.far-north-birch-corner-counter.name": {
+    "text": "極北樺のコーナーカウンター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.far-north-birch-corner-counter.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（カウンター）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.far-north-birch-corner-counter.body": {
+    "text": "原神 Wiki*の屋内調度品ページでカウンターに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.serpents-cave.name": {
     "text": "巨蛇岩穴",
     "sourceHash": null,
@@ -7867,6 +8407,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.peacock-multi-tier-box.name": {
+    "text": "孔雀の多段木箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.peacock-multi-tier-box.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.peacock-multi-tier-box.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kujou-encampment.name": {
     "text": "九条陣屋",
     "sourceHash": null,
@@ -7971,6 +8529,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kubinashinokokuitao.body": {
     "text": "首無しのコクイタオは、ゲーム内の図鑑で読める書籍コレクションの一つ。首無しのコクイタオを題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cloud-boat-chair.name": {
+    "text": "「雲の船」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cloud-boat-chair.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cloud-boat-chair.body": {
+    "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8479,6 +9055,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.portable-stove.name": {
+    "text": "携帯型コンロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portable-stove.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portable-stove.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.portable-power-saw.name": {
     "text": "携帯型チェーンソー",
     "sourceHash": null,
@@ -8493,6 +9087,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.portable-power-saw.body": {
     "text": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portable-universal-grill.name": {
+    "text": "携帯型汎用グリル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portable-universal-grill.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portable-universal-grill.body": {
+    "text": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10117,6 +10729,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.old-house-annex-garden-day.name": {
+    "text": "古宅の別棟-「庭園の一日」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-house-annex-garden-day.summary": {
+    "text": "塵歌壺に配置できる璃月風の屋外調度品で、邸宅の両側に建つ星4の別棟。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-house-annex-garden-day.body": {
+    "text": "璃月の邸宅の両側にある建物を模した星4の屋外調度品である。璃月の習わしでは別棟は東と西に面し、建物の軸と影が日時計のように機能するとされる。設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-house-pavilion-stargazing.name": {
+    "text": "古宅の涼亭-「星空を見上げて」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-house-pavilion-stargazing.summary": {
+    "text": "塵歌壺に配置できる璃月風の屋外調度品で、星を見るのに最適な星4の涼亭。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-house-pavilion-stargazing.body": {
+    "text": "夏の涼しさを楽しんだり星を見たり詩を唱えたりするのに最適な場所とされる星4の屋外調度品である。設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.children-of-echoes.name": {
     "text": "こだまの子",
     "sourceHash": null,
@@ -10149,6 +10797,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.weeping-willow-of-the-lake.body": {
     "text": "湖中のウィーピングウィローは[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-fashioned-country-house.name": {
+    "text": "古風な田舎の家屋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-fashioned-country-house.summary": {
+    "text": "塵歌壺に配置できる屋外調度品で、古くからあるデザインと大きな暖炉を備えた田舎の家屋。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.old-fashioned-country-house.body": {
+    "text": "モンドの田舎の家屋を模した屋外調度品で、大きなサイズの暖炉を備えている。洞天宝鑑の報酬で設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11647,6 +12313,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.porcelain-precept-vase.name": {
+    "text": "「磁器の掟」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.porcelain-precept-vase.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.porcelain-precept-vase.body": {
+    "text": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sigurd.name": {
     "text": "シグルド",
     "sourceHash": null,
@@ -11755,6 +12439,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sturdy-birch-dressing-table.name": {
+    "text": "しっかりとした樺の化粧台",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sturdy-birch-dressing-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sturdy-birch-dressing-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shikkyaku-valley.name": {
     "text": "失脚の谷",
     "sourceHash": null,
@@ -11773,6 +12475,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shikke-mondstadt-apartment.name": {
+    "text": "湿気を恐れないモンドアパート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shikke-mondstadt-apartment.summary": {
+    "text": "塵歌壺に配置できるモンド風の屋外調度品で、底面を高くして1階の湿気を緩和する建物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shikke-mondstadt-apartment.body": {
+    "text": "よく見かけるモンドの建物を模した屋外調度品である。合理的な部屋割りで利用面積を確保しており住居としてよく使われる建物とされ、設計図は信頼ランク報酬で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.jikkenyofiirudo.name": {
     "text": "実験用フィールド生成装置",
     "sourceHash": null,
@@ -11787,6 +12507,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jikkenyofiirudo.body": {
     "text": "実験用フィールド生成装置は、フォンテーヌ科学院の実験装置が暴走したフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.indoor-desk-lamp-soft-light.name": {
+    "text": "室内卓上ランプ-「柔らかい光」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.indoor-desk-lamp-soft-light.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.indoor-desk-lamp-soft-light.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12871,6 +13609,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shoukou-no-suien-to-hyakumi.name": {
+    "text": "「商港の炊煙と百味」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoukou-no-suien-to-hyakumi.summary": {
+    "text": "塵歌壺に配置できる屋外調度品で、陶器製の雨よけが付いた精巧で優美な小型の竈。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shoukou-no-suien-to-hyakumi.body": {
+    "text": "遺瓏埠の町商人が設置した竈を模した屋外調度品である。雨の日でも店を出せるよう陶器製の雨よけが取り付けられており、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shougozai.name": {
     "text": "証悟材",
     "sourceHash": null,
@@ -12885,6 +13641,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shougozai.body": {
     "text": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-rounded-long-table.name": {
+    "text": "証悟材の角丸長テーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-rounded-long-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-rounded-long-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13393,6 +14167,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.simple-lamp-right-place.name": {
+    "text": "シンプルなランプ-「適材適所」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.simple-lamp-right-place.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.simple-lamp-right-place.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.beginners-protector.name": {
     "text": "新米の長槍",
     "sourceHash": null,
@@ -13627,6 +14419,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cuihua-budget-bookshelf.name": {
+    "text": "萃華の格安本棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-budget-bookshelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-budget-bookshelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-luxury-bookshelf.name": {
+    "text": "萃華の高級本棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-luxury-bookshelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-luxury-bookshelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.suigyoukyou.name": {
     "text": "萃凝晶",
     "sourceHash": null,
@@ -13771,6 +14599,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cuihua-round-table.name": {
+    "text": "垂香の円卓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-round-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-round-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-l-shaped-stairs.name": {
+    "text": "垂香のかね折れ階段",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-l-shaped-stairs.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（階段）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-l-shaped-stairs.body": {
+    "text": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-checkered-ceiling.name": {
+    "text": "垂香の格子柄天井",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-checkered-ceiling.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（天井）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-checkered-ceiling.body": {
+    "text": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.light-of-foliar-incision.name": {
     "text": "萃光の裁葉",
     "sourceHash": null,
@@ -13785,6 +14667,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.light-of-foliar-incision.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで会心ダメージを88.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-storage-shelf.name": {
+    "text": "垂香の収納棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-storage-shelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-storage-shelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-kitchen-shelf.name": {
+    "text": "垂香の厨房棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-kitchen-shelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-kitchen-shelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-traditional-floor.name": {
+    "text": "垂香の伝統床",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-traditional-floor.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（床）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-traditional-floor.body": {
+    "text": "原神 Wiki*の屋内調度品ページで床に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-window-door.name": {
+    "text": "垂香の窓付きドア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-window-door.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（ドア）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cuihua-window-door.body": {
+    "text": "原神 Wiki*の屋内調度品ページでドアに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13947,6 +14901,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sugizai.body": {
     "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-open-shelf.name": {
+    "text": "杉のオープン商品棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-open-shelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-open-shelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-l-shaped-stairs.name": {
+    "text": "杉のかね折れ階段",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-l-shaped-stairs.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（階段）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-l-shaped-stairs.body": {
+    "text": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-knights-door.name": {
+    "text": "杉の騎士団ドア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-knights-door.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（ドア）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-knights-door.body": {
+    "text": "原神 Wiki*の屋内調度品ページでドアに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-combination-shelf.name": {
+    "text": "杉の組み合わせ式商品棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-combination-shelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-combination-shelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-storage-shelf.name": {
+    "text": "杉の収納棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-storage-shelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fir-storage-shelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14307,6 +15351,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.supearibu-no-roosuto.body": {
     "text": "星2の料理。レシピの入手方法として「メロピデ要塞「特別許可食堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-dwelling-door.name": {
+    "text": "住まいの輝光の扉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-dwelling-door.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（ドア）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.adorned-dwelling-door.body": {
+    "text": "原神 Wiki*の屋内調度品ページでドアに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14775,6 +15837,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.artifact-transmuter.body": {
     "text": "[[artifact]]の抽出や、[[sanctifying-elixir]]を使った聖遺物との交換に使用する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.exquisite-hourglass-ornament.name": {
+    "text": "精巧な砂時計の置物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.exquisite-hourglass-ornament.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.exquisite-hourglass-ornament.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16633,6 +17713,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.breeze-guarded-bed.name": {
+    "text": "そよ風に守られたベッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.breeze-guarded-bed.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（ベッド）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.breeze-guarded-bed.body": {
+    "text": "原神 Wiki*の屋内調度品ページでベッドに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.alley-hunter.name": {
     "text": "ダークアレイの狩人",
     "sourceHash": null,
@@ -16683,6 +17781,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-alley-flash.body": {
     "text": "Lv.90の基礎攻撃力は620。同レベルで[[elemental-mastery]]を55伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dark-arch-wooden-wall.name": {
+    "text": "ダーク色のアーチ形木質壁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dark-arch-wooden-wall.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（壁）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dark-arch-wooden-wall.body": {
+    "text": "原神 Wiki*の屋内調度品ページで壁に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17065,6 +18181,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.valley-pavilion-sun-and-rain.name": {
+    "text": "谷の亭-「晴れの日も雨の日も」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-pavilion-sun-and-rain.summary": {
+    "text": "塵歌壺に配置できる璃月風の屋外調度品で、六角形の二重構造を持つ沈玉の谷風の涼亭。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-pavilion-sun-and-rain.body": {
+    "text": "沈玉の谷にある涼亭と似た構造の屋外調度品である。晴れた日も小雨の日も軒先の景色が美しいと讃えられる造りで、珍奇な宝箱から設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-stage-sea-of-clouds.name": {
+    "text": "谷の舞台-「雲海の波」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-stage-sea-of-clouds.summary": {
+    "text": "塵歌壺に配置できる璃月風の屋外調度品で、遺瓏埠の茶館の舞台と同じ構造の星4の舞台。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-stage-sea-of-clouds.body": {
+    "text": "荘厳さと華やかさを併せ持つ大きな舞台を模した星4の屋外調度品である。屋根の形が壮大な雲海に似ていることから名付けられ、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tabibito-no-kureetaa.name": {
     "text": "旅人の大陥没地",
     "sourceHash": null,
@@ -17205,6 +18357,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tamarisukuzai.body": {
     "text": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-three-drawer-chest.name": {
+    "text": "タマリスクの三段タンス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-three-drawer-chest.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-three-drawer-chest.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-pottery-shelf.name": {
+    "text": "タマリスクの陶器棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-pottery-shelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-pottery-shelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-low-table.name": {
+    "text": "タマリスクのローテーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-low-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tamarisk-low-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17461,6 +18667,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.small-candlestick-small-sun.name": {
+    "text": "小さな燭台-「小さな太陽」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.small-candlestick-small-sun.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.small-candlestick-small-sun.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.chiisanamajotonakienaihonoo.name": {
     "text": "小さな魔女と消えない炎",
     "sourceHash": null,
@@ -17475,6 +18699,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chiisanamajotonakienaihonoo.body": {
     "text": "小さな魔女と消えない炎は、ゲーム内の図鑑で読める書籍コレクションの一つ。小さな魔女と消えない炎を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.small-pine-hut.name": {
+    "text": "小さな松の小屋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.small-pine-hut.summary": {
+    "text": "塵歌壺に配置できる屋外調度品で、短期間で建てられる2人用の小さな松の小屋。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.small-pine-hut.body": {
+    "text": "比較的短期間で建てられる小さな松の小屋を模した屋外調度品である。戦地に赴く騎士たちが臨時休憩所として利用することが多いとされ、洞天宝鑑の報酬で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18595,6 +19837,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.two-way-cast-iron-lantern.name": {
+    "text": "ツーウェイ鋳鉄置き灯籠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.two-way-cast-iron-lantern.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.two-way-cast-iron-lantern.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.normal-attack.name": {
     "text": "通常攻撃",
     "sourceHash": null,
@@ -18753,6 +20013,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tsubutsubu-mirukupai.body": {
     "text": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.strong-will-chair.name": {
+    "text": "「強い意志」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.strong-will-chair.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.strong-will-chair.body": {
+    "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19023,6 +20301,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.deetsunan.body": {
     "text": "星3の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.letter-etiquette.name": {
+    "text": "「手紙の礼儀」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.letter-etiquette.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.letter-etiquette.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20179,6 +21475,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.library-two-tier-bookshelf.name": {
+    "text": "図書館の二段本棚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.library-two-tier-bookshelf.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.library-two-tier-bookshelf.body": {
+    "text": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.twin-nephrite.name": {
     "text": "特級の宝玉",
     "sourceHash": null,
@@ -21097,6 +22411,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.two-tier-candle-chandelier.name": {
+    "text": "二段式キャンドルシャンデリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.two-tier-candle-chandelier.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（天井照明）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.two-tier-candle-chandelier.body": {
+    "text": "原神 Wiki*の屋内調度品ページで天井照明に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nyankojimusho.name": {
     "text": "ニャンコ事務所",
     "sourceHash": null,
@@ -21219,6 +22551,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.burning.body": {
     "text": "草元素と炎元素が接触すると発生する[[elemental-reaction|元素反応]]で、持続的に炎元素ダメージを与える。燃焼中は炎元素が付着し続けるため、草元素を追加で付着させると燃焼時間を延ばせる。燃えている敵や地面の草に密着すると味方もダメージを受ける点に注意がいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.phlogiston-lamp-umbrella-cover.name": {
+    "text": "燃素ランプ-「傘型カバー」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.phlogiston-lamp-umbrella-cover.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.phlogiston-lamp-umbrella-cover.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21813,6 +23163,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wings-of-first-flight.body": {
     "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、物語の序盤でアンバーから受け取る初期の翼とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.evil-cleansing-arrow.name": {
+    "text": "破邪の矢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.evil-cleansing-arrow.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.evil-cleansing-arrow.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22645,6 +24013,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pumpkin-carnival-night.name": {
+    "text": "「パンプキンのカーニバルナイト」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pumpkin-carnival-night.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（天井照明）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pumpkin-carnival-night.body": {
+    "text": "原神 Wiki*の屋内調度品ページで天井照明に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.piiku.name": {
     "text": "ピーク",
     "sourceHash": null,
@@ -22843,6 +24229,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.everlasting-lantern.name": {
+    "text": "光り続く提灯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everlasting-lantern.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everlasting-lantern.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lightless-capital.name": {
     "text": "光なき深都",
     "sourceHash": null,
@@ -22983,6 +24387,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hikou-shinan.body": {
     "text": "伝説任務「小兎の章」第一幕に登場する本で、風の翼の初心者のために書かれている。モンドの飛行免許の取得には必読とされ、風の翼を使う際の注意事項が記載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.diamond-tablecloth-long-table.name": {
+    "text": "ひし形卓布の長テーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.diamond-tablecloth-long-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.diamond-tablecloth-long-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23865,6 +25287,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hilichurl-ranger-hydro.body": {
     "text": "特定の部族に属さず単独で放浪することが多い[[hilichurl|ヒルチャール]]で、大鎌と大型スライムを用いて戦う。鎌による近接攻撃のほか、水スライムを三方向に投げたり拘束効果のある泡弾を用いたりする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiroi-yaneura-inaka-kaoku.name": {
+    "text": "広い屋根裏部屋のある田舎の家屋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiroi-yaneura-inaka-kaoku.summary": {
+    "text": "塵歌壺に配置できるモンド風の屋外調度品で、物を収納できる屋根裏部屋を持つ田舎の家屋。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiroi-yaneura-inaka-kaoku.body": {
+    "text": "モンドの田舎にある建物を模した屋外調度品である。大量の物を収納できる屋根裏部屋がある点が特徴で、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thick-library-long-table.name": {
+    "text": "分厚い図書館の長テーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thick-library-long-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thick-library-long-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24769,6 +26227,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.rimmed-star-multi-bottle.name": {
+    "text": "ふちあり星型マルチ瓶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rimmed-star-multi-bottle.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（器物）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rimmed-star-multi-bottle.body": {
+    "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fuchinmitsutou.name": {
     "text": "浮沈蜜桃",
     "sourceHash": null,
@@ -25593,6 +27069,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dune-of-feasts.body": {
     "text": "飽飲の丘は[[hypostyle-desert|列柱砂原]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.record-of-tomb-of-carouses.name": {
+    "text": "飽飲の霊廟の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.record-of-tomb-of-carouses.summary": {
+    "text": "飽飲の霊廟で見つけた、失われた文明の記録とされる石版。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.record-of-tomb-of-carouses.body": {
+    "text": "世界任務「記憶の中の砂丘」で見つかる任務アイテムの石版である。飽飲の霊廟はFandomの他言語表で Houin no Reibyou と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26443,6 +27937,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hay-house.name": {
+    "text": "干し草の家屋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hay-house.summary": {
+    "text": "塵歌壺に配置できる屋外調度品で、樺材で作られたシンプルな家屋。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hay-house.body": {
+    "text": "樺材で作られたシンプルな家屋を模した屋外調度品である。見栄えは控えめだが通常の風雨では倒れないとされ、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hay-cargo-warehouse.name": {
+    "text": "干し草の貨物倉庫",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hay-cargo-warehouse.summary": {
+    "text": "塵歌壺に配置できる屋外調度品で、乾燥保存が必要な商品のために基盤を高くした木製倉庫。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hay-cargo-warehouse.body": {
+    "text": "乾燥保存を必要とする商品のために作られた簡素な木製倉庫を模した屋外調度品である。設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hoshitake.name": {
     "text": "星茸",
     "sourceHash": null,
@@ -27109,6 +28639,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bent-mushroom-lamp.name": {
+    "text": "「曲がりキノコ」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bent-mushroom-lamp.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bent-mushroom-lamp.body": {
+    "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.maguukenki.name": {
     "text": "魔偶剣鬼",
     "sourceHash": null,
@@ -27433,6 +28981,114 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pine-round-table-with-seats.name": {
+    "text": "松の座席付き円卓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-round-table-with-seats.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-round-table-with-seats.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-tea-chair-with-backrest.name": {
+    "text": "松の背もたれ付きお茶椅子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-tea-chair-with-backrest.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-tea-chair-with-backrest.body": {
+    "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-dining-chair.name": {
+    "text": "松のダイニングチェア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-dining-chair.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-dining-chair.body": {
+    "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-square-tea-table.name": {
+    "text": "松の方形お茶机",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-square-tea-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-square-tea-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-round-chair.name": {
+    "text": "松の円椅子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-round-chair.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-round-chair.body": {
+    "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-inn-reception.name": {
+    "text": "松の旅館受付",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-inn-reception.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（カウンター）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-inn-reception.body": {
+    "text": "原神 Wiki*の屋内調度品ページでカウンターに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.magic-guide.name": {
     "text": "魔導緒論",
     "sourceHash": null,
@@ -27627,6 +29283,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lightbearing-moonshard.body": {
     "text": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.immature-painting.name": {
+    "text": "「未熟な絵」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.immature-painting.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.immature-painting.body": {
+    "text": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29359,6 +31033,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yaneura-mondstadt-house.name": {
+    "text": "屋根裏部屋が突き出したモンド民居",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yaneura-mondstadt-house.summary": {
+    "text": "塵歌壺に配置できるモンド風の屋外調度品で、屋根裏部屋と最上階が広い高い民居。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yaneura-mondstadt-house.body": {
+    "text": "高いモンドの建物を模した屋外調度品で、屋根裏部屋と最上階が広い点が特徴である。バルコニーの手すりが低いと説明され、設計図は信頼ランク報酬で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.noctilucous-jade.name": {
     "text": "夜泊石",
     "sourceHash": null,
@@ -29517,6 +31209,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.yamamori-kinoko.body": {
     "text": "山盛りキノコは星2の通常料理で、レシピは世界任務「一炊の夢」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soft-lounge-sofa.name": {
+    "text": "柔らかいラウンジソファ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soft-lounge-sofa.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.soft-lounge-sofa.body": {
+    "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elegant-grain-calligraphy-desk.name": {
+    "text": "優雅な木目の書道机",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elegant-grain-calligraphy-desk.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elegant-grain-calligraphy-desk.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29823,6 +31551,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.yumemizai.body": {
     "text": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemi-stool.name": {
+    "text": "夢見材の腰掛け",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemi-stool.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemi-stool.body": {
+    "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemi-long-table.name": {
+    "text": "夢見材の長テーブル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemi-long-table.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumemi-long-table.body": {
+    "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -30363,6 +32127,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.riyuufuudoshi.body": {
     "text": "璃月風土誌は、ゲーム内の図鑑で読める書籍コレクションの一つ。璃月の風土や風習を記した著書として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liyue-house-inkyo-yashiki.name": {
+    "text": "璃月民居-「隠居屋敷」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liyue-house-inkyo-yashiki.summary": {
+    "text": "塵歌壺に配置できる璃月風の屋外調度品で、厨房と煙突が独立した広々とした民居。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liyue-house-inkyo-yashiki.body": {
+    "text": "広々とした璃月の民居を模した屋外調度品で、隠居する人の間で人気とされる。設備の整った厨房で温かい料理を作る璃月の習慣にふさわしい造りで、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -31191,6 +32973,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.seasoned-hunters-bow.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は243。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.restaurant-wooden-sign.name": {
+    "text": "レストランの木製看板",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.restaurant-wooden-sign.summary": {
+    "text": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.restaurant-wooden-sign.body": {
+    "text": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
