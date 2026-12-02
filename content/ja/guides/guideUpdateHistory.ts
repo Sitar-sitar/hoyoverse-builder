@@ -1,5 +1,9 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id": "guide.glossary.20261202g.title", "ja": "原神の用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261202g.summary", "ja": "各地の料理、書籍、風の翼と聖遺物セットを追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
+  {"id": "guide.glossary.20261202g.change", "ja": "原神に100件を追加し、収録数はスターレイル1327件、原神1765件、ゼンレスゾーンゼロ1111件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["100", "1111", "1327", "1765"]},
+  {"id": "guide.glossary.20261202g.rationale", "ja": "ゲーム中のアイテムや効果を調べやすくするため。", "context": "用語集の追加更新 rationale", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261202f.title", "ja": "原神の用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261202f.summary", "ja": "新たな敵、地方伝説と各地の料理を追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261202f.change", "ja": "原神に100件を追加し、収録数はスターレイル1327件、原神1665件、ゼンレスゾーンゼロ1111件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["100", "1111", "1327", "1665"]},
