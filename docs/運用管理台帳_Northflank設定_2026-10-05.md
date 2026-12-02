@@ -496,7 +496,7 @@ Northflankの2026-10-30事故（公式報告 https://northflank.com/blog/inciden
 
 ### 未完了
 
-- 新Registry tokenの期限は発行から30日（2026-12-24頃）。期限前に再発行する。
+- 新Registry tokenの期限は発行から30日（2026-12-24頃）。2026-12-03決定: 期限切れのまま置き、次にmigrationが必要になったとき、移行Jobの実行前に再発行する（使うのは移行Jobのimage取得だけで、APIと公開サイトには影響しない。手順は `northflank-production.md` の移行手順2）。
 - root・残り2ユーザーは事故前のパスワードのまま。更新するには「Also rotate internal passwords」が必要で、アドオンの再起動と接続切断を伴う。
 - 旧Job `hoyoverse-db-migrate` の接続情報は無効な値のまま。扱いは未判断。
 - API serviceのCI/CDが画面上ON。台帳上の「API CI/CD OFF」と異なるため、意図を確認する。
