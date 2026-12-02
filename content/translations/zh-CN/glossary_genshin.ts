@@ -55,6 +55,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aaru-no-kage-no-kiroku.name": {
+    "text": "アアルの影の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aaru-no-kage-no-kiroku.summary": {
+    "text": "世界任務で見つける、失われた文明の記録とされる石版。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aaru-no-kage-no-kiroku.body": {
+    "text": "世界任務「二重の証拠」でキングデシェレトの霊廟の頂上で見つける石版である。失われた文明が残した記録らしいとされ、砂漠の遺跡調査に関わる文書である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.aaru-village.name": {
     "text": "アアル村",
     "sourceHash": null,
@@ -267,6 +285,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.autake-plains.body": {
     "text": "アウタケ平原は[[tsurumi-island|鶴観]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.auni-no-note.name": {
+    "text": "アウニのノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.auni-no-note.summary": {
+    "text": "世界任務に登場する、モグラを主人公とした物語のメモ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.auni-no-note.body": {
+    "text": "世界任務「モレー谷の仲間たち」に登場する、ホラガイの模様が描かれた紙に書かれたメモである。アウニが書いたと思われるモレー谷のクンクンモグラを主人公とした物語で、一部は真実だという。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -951,6 +987,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.apepunoasis.body": {
     "text": "アペプのオアシス守護者は、草の龍アペプの体内で守護者と戦う、スメールの征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amaebi-no-nigirizushi.name": {
+    "text": "甘エビの握り寿司",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amaebi-no-nigirizushi.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星1の復活料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.amaebi-no-nigirizushi.body": {
+    "text": "甘エビの握り寿司は復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを150回復する。材料はエビのむき身x2と米x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2881,6 +2935,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.unagi-no-kabayaki.name": {
+    "text": "うなぎの蒲焼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unagi-no-kabayaki.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unagi-no-kabayaki.body": {
+    "text": "うなぎの蒲焼は星2の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.una-chazuke.name": {
+    "text": "うな茶漬け",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.una-chazuke.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.una-chazuke.body": {
+    "text": "うな茶漬けは星3の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sea-ganoderma.name": {
     "text": "ウミレイシ",
     "sourceHash": null,
@@ -2953,6 +3043,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.urin-sarada.name": {
+    "text": "雨林サラダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.urin-sarada.summary": {
+    "text": "世界任務でレシピを得る、星2のスタミナ軽減料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.urin-sarada.body": {
+    "text": "雨林サラダは冒険系の通常料理で、美味しい品質ではチーム全員のダッシュのスタミナ消費が25%減り、900秒持続する。材料はザイトゥン桃x2、ミントx2、スメールローズx2で、レシピは世界任務で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sea-of-clouds.name": {
     "text": "雲来の海",
     "sourceHash": null,
@@ -3021,6 +3129,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.opera-epiclese.body": {
     "text": "エピクレシス歌劇場は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-assari-itame.name": {
+    "text": "エビのあっさり炒め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-assari-itame.summary": {
+    "text": "璃月の望舒旅館でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ebi-no-assari-itame.body": {
+    "text": "エビのあっさり炒めは星3の通常料理で、レシピは璃月「望舒旅館」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3147,6 +3273,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.elton-trench.body": {
     "text": "エルトン海溝は[[beryl-region|ベリル地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erumaito-nabe.name": {
+    "text": "エルマイト鍋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erumaito-nabe.summary": {
+    "text": "スメールのアアル村でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.erumaito-nabe.body": {
+    "text": "エルマイト鍋は星3の通常料理で、レシピはスメール アアル村のNPCアザライから購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3421,6 +3565,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.engan-no-uta.name": {
+    "text": "炎岩の歌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.engan-no-uta.summary": {
+    "text": "ナタの屋台でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.engan-no-uta.body": {
+    "text": "炎岩の歌は星3の通常料理で、レシピはナタの「ザカンの屋台」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.enshentovishappu-iwa.name": {
     "text": "エンシェントヴィシャップ・岩",
     "sourceHash": null,
@@ -3615,6 +3777,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.golden-troupe.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は元素スキルダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-fried-chicken.name": {
+    "text": "黄金のジャンボチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-fried-chicken.summary": {
+    "text": "累計ログインイベントでレシピを得た、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-fried-chicken.body": {
+    "text": "黄金のジャンボチキンは星4の通常料理で、レシピは累計ログイン「異国のグルメ」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3925,6 +4105,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.okonomiyaki.name": {
+    "text": "お好み焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.okonomiyaki.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.okonomiyaki.body": {
+    "text": "お好み焼きは星3の通常料理で、レシピは稲妻の「木南料亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.okome-purin.name": {
     "text": "お米プリン",
     "sourceHash": null,
@@ -4119,6 +4317,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.port-ormos.body": {
     "text": "オルモス港はアルダラビ河谷にある港町。スメール最大の貿易港として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onsen-taimu.name": {
+    "text": "温泉タイム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onsen-taimu.summary": {
+    "text": "ナタの部族評判報酬でレシピを得る、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.onsen-taimu.body": {
+    "text": "温泉タイムは星4の通常料理で、レシピは評判報酬「流泉の衆」Lv.2で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4663,6 +4879,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kazan-keeki.name": {
+    "text": "火山ケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kazan-keeki.summary": {
+    "text": "ナタの宝箱でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kazan-keeki.body": {
+    "text": "火山ケーキは星3の通常料理で、レシピはテスカテペトン山脈の宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kazandaioutokagenuihari.name": {
     "text": "火山大王と陰縫いの針",
     "sourceHash": null,
@@ -4897,6 +5131,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kaze-yuuki-to-tsubasa.name": {
+    "text": "風、勇気と翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaze-yuuki-to-tsubasa.summary": {
+    "text": "伝説任務でアンバーが間違って取った寓話の本。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kaze-yuuki-to-tsubasa.body": {
+    "text": "伝説任務「小兎の章」第一幕に登場する寓話の本である。アンバーが間違って取った本とされ、飛行にまつわる物語の導入で扱われる書籍である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pool-and-mountain-cavern.name": {
     "text": "華池岩岫",
     "sourceHash": null,
@@ -5055,6 +5307,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.crab-tsar.body": {
     "text": "[[nod-krai|ナド・クライ]]の地方伝説で、ヒーシ島地下のカニの王の宮殿で挑戦できる岩ヤドカニである。「寄生の種」をばら撒いて攻撃し、開花系の反応を当てた種をぶつけることで大技を阻止できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kani-no-bataa-soe.name": {
+    "text": "カニのバター添え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kani-no-bataa-soe.summary": {
+    "text": "稲妻の都市評判報酬でレシピを得る、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kani-no-bataa-soe.body": {
+    "text": "カニのバター添えは星4の通常料理で、レシピは稲妻の都市評判Lv.7報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-kourayaki.name": {
+    "text": "かにみそ甲羅焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-kourayaki.summary": {
+    "text": "世界任務でレシピを得る、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kanimiso-kourayaki.body": {
+    "text": "かにみそ甲羅焼きは星2の通常料理で、レシピは世界任務「全能グルメチーム・海辺のストライダー」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5253,6 +5541,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.electro-specter.body": {
     "text": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-wisdom.name": {
+    "text": "雷祭りの人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-wisdom.summary": {
+    "text": "受けた雷元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-wisdom.body": {
+    "text": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた雷元素付着の効果継続時間が40%短くなり、雷元素付着を受ける戦闘で他のセット効果と組み合わせやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6031,6 +6337,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.verses-of-equilibrium.name": {
+    "text": "璣衡経",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.verses-of-equilibrium.summary": {
+    "text": "万文集舎で読める書籍で、岩王帝君と仙人夜叉を記念する呪文と伝えられる古典。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.verses-of-equilibrium.body": {
+    "text": "昔の岩神信仰の書籍の一つとされる任務アイテムである。Fandomの他言語表では日本語読みが Kikoukei と示され、世界任務でも言及される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.battle-pass-exp.name": {
     "text": "紀行経験",
     "sourceHash": null,
@@ -6189,6 +6513,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kinoko-piza.body": {
     "text": "風龍廃墟の宝箱や伝説任務でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kibanda-tegami.name": {
+    "text": "黄ばんだ手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kibanda-tegami.summary": {
+    "text": "魔神任務で掘り出される、ある人の期待が込められた手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kibanda-tegami.body": {
+    "text": "魔神任務「無意味に待つことの意味」で紺田村のある木の下から掘り出す手紙である。長い時を経て黄ばんでおり、書き手のある人への期待が込められているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6535,6 +6877,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gyu-hatsu-kushiyaki.name": {
+    "text": "牛ハツの串焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyu-hatsu-kushiyaki.summary": {
+    "text": "ナタでレシピを買える、星2のスタミナ回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gyu-hatsu-kushiyaki.body": {
+    "text": "牛ハツの串焼きは冒険系の通常料理で、美味しい品質ではスタミナを60回復する。材料は獣肉x2、ジャガイモx2、グレインの実x1で、レシピはナタの「聖火闘技場」のシパクから購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.portus-anticus.name": {
     "text": "旧ポルタス・アンティクス",
     "sourceHash": null,
@@ -6585,6 +6945,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.qiaoying-village.body": {
     "text": "翹英荘は沈玉の谷・上谷にある村。茶の産地として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-feasting.name": {
+    "text": "饗宴の翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-feasting.summary": {
+    "text": "盛大な宴や日常の食事を記念する風の翼の外観で、コラボイベント配布デザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-feasting.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、コラボイベントを通じて配布された期間限定のデザインとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7021,6 +7399,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kingyoku-mandou.name": {
+    "text": "金玉満堂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyoku-mandou.summary": {
+    "text": "イベントでレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kingyoku-mandou.body": {
+    "text": "金玉満堂は星3の通常料理で、レシピはイベント「遠方より来る朋友」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kingyosou.name": {
     "text": "キンギョソウ",
     "sourceHash": null,
@@ -7431,6 +7827,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dendro-specter.body": {
     "text": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kushiyaki-sanshu.name": {
+    "text": "串焼き三種",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kushiyaki-sanshu.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kushiyaki-sanshu.body": {
+    "text": "串焼き三種は星3の通常料理で、レシピは稲妻の「木南料亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7953,6 +8367,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.qiongji-estuary.body": {
     "text": "瓊璣野は[[liyue|璃月]]中部の野原の地域。帰離原や明蘊町、瑶光の浜などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keigyoku-katou.name": {
+    "text": "瓊玉果湯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keigyoku-katou.summary": {
+    "text": "璃月港の「不卜廬」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.keigyoku-katou.body": {
+    "text": "瓊玉果湯は星3の通常料理で、レシピは璃月港の「不卜廬」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9055,6 +9487,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wings-of-descension.name": {
+    "text": "降臨の翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-descension.summary": {
+    "text": "天の高みを渡るための風の翼の外観で、PlayStation版の特典デザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-descension.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、PlayStation版でプレイするプレイヤーへの特典として配布された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.guyun-stone-forest.name": {
     "text": "孤雲閣",
     "sourceHash": null,
@@ -9181,6 +9631,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.prayers-to-springtime.name": {
+    "text": "氷祭りの人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-to-springtime.summary": {
+    "text": "受けた氷元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-to-springtime.body": {
+    "text": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた氷元素付着の効果継続時間が40%短くなり、スタミナ管理が厳しくなる氷付着対策として使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.gooruden-appurupesutorii.name": {
     "text": "ゴールデンアップルペストリー",
     "sourceHash": null,
@@ -9213,6 +9681,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.prototype-archaic.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.first-apprentice-of-guhua.name": {
+    "text": "古華派の兄弟子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.first-apprentice-of-guhua.summary": {
+    "text": "常九が書いた小説で、古華派に拾われた病弱な少年の物語を描いた書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.first-apprentice-of-guhua.body": {
+    "text": "依頼任務で中身を覗くと得られる、常九の小説である任務アイテムである。Fandomの他言語表では日本語読みが Koka-ha no Ani-Deshi と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9505,6 +9991,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kokoro-zukushi.name": {
+    "text": "心づくし",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kokoro-zukushi.summary": {
+    "text": "イベントでレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kokoro-zukushi.body": {
+    "text": "心づくしは星3の通常料理で、レシピはイベント「遠方より来る朋友」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.cocijo.name": {
     "text": "コシーホ",
     "sourceHash": null,
@@ -9681,6 +10185,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ninianne-of-the-lake.body": {
     "text": "[[fontaine|フォンテーヌ]]の地方伝説で、エリナス北西側に現れる近接型の濁水粉砕の幻霊である。ハンマーの回転や叩きつけから3方向へ水の衝撃波を放つなど、通常種より大幅に強化されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yakshas-the-guardian-adepti.name": {
+    "text": "護法仙衆夜叉録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yakshas-the-guardian-adepti.summary": {
+    "text": "魈の伝説任務に関わる書物で、最強とされた五人の夜叉について記した記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yakshas-the-guardian-adepti.body": {
+    "text": "岩王帝君に召し出されて魔神の残滓と戦った夜叉たちについて記した任務アイテムの書物である。Fandomの他言語表では日本語読みが Gohou Senshuu Yasha Roku と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gohou-zukemono.name": {
+    "text": "五宝漬物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gohou-zukemono.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gohou-zukemono.body": {
+    "text": "五宝漬物は星3の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10261,6 +10801,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sakana-to-daikon-no-nikomi.name": {
+    "text": "魚とダイコンの煮込み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-to-daikon-no-nikomi.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-to-daikon-no-nikomi.body": {
+    "text": "魚とダイコンの煮込みは星2の通常料理で、レシピは稲妻の「木南料亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sakana-no-kuriimu-soosu.name": {
     "text": "魚のクリームソース",
     "sourceHash": null,
@@ -10329,6 +10887,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.whispering-woods.body": {
     "text": "囁きの森は[[starfell-valley|星落ちの谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sashimi-no-moriawase.name": {
+    "text": "刺身の盛り合わせ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sashimi-no-moriawase.summary": {
+    "text": "世界任務でレシピを得る、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sashimi-no-moriawase.body": {
+    "text": "刺身の盛り合わせは星4の通常料理で、レシピは世界任務「全能グルメチーム・まんぷくの重要性」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10617,6 +11193,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-sands-of-three-canals.body": {
     "text": "「三運河の地」は[[desert-of-hadramaveth|千尋の砂漠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanga-yaki.name": {
+    "text": "さんが焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanga-yaki.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星2のスタミナ軽減料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanga-yaki.body": {
+    "text": "さんが焼きは冒険系の通常料理で、美味しい品質ではチーム全員のダッシュのスタミナ消費が25%減り、900秒持続する。材料は魚肉x2、キンギョソウx2、塩x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11035,6 +11629,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shion-ungei.name": {
+    "text": "紫苑雲霓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shion-ungei.summary": {
+    "text": "イベント「華やぐ紫苑の庭」でレシピを得た、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shion-ungei.body": {
+    "text": "紫苑雲霓は星3の通常料理で、レシピはイベント「華やぐ紫苑の庭」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sigurd.name": {
     "text": "シグルド",
     "sourceHash": null,
@@ -11067,6 +11679,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jijuukishinouta.body": {
     "text": "侍従騎士の歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。暁の騎士ラグヴィンドの経歴を伝える詩として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shisei-oden.name": {
+    "text": "市井おでん",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shisei-oden.summary": {
+    "text": "稲妻の都市評判報酬でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shisei-oden.body": {
+    "text": "市井おでんは星3の通常料理で、レシピは稲妻の都市評判Lv.4報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11881,6 +12511,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.juuniku-shichuu.name": {
+    "text": "獣肉シチュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juuniku-shichuu.summary": {
+    "text": "イベント「韶光撫月」でレシピを得た、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juuniku-shichuu.body": {
+    "text": "獣肉シチューは星3の通常料理で、レシピはイベント「韶光撫月」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juuniku-no-biriyani.name": {
+    "text": "獣肉のビリヤニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juuniku-no-biriyani.summary": {
+    "text": "スメールの都市評判報酬でレシピを得る、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juuniku-no-biriyani.body": {
+    "text": "獣肉のビリヤニは星4の通常料理で、レシピはスメールの都市評判Lv.7報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shuubonohonoo.name": {
     "text": "秋暮の炎",
     "sourceHash": null,
@@ -12435,6 +13101,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shinenmimikku.body": {
     "text": "深遠なるミミックパピラは、深遠なる姿を模すパピラで、ナタに現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sacred-sakura-cleansing-summary.name": {
+    "text": "神櫻大祓要略",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sacred-sakura-cleansing-summary.summary": {
+    "text": "世界任務「神櫻大祓」で入手する、神櫻の大祓の手順を要約した破けた本。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sacred-sakura-cleansing-summary.body": {
+    "text": "神櫻大祓に関する情報が書かれた任務アイテムで、神社の朱印のようなものが押されたページがある。Fandomの他言語表では日本語読みが Shin'ou Ooharae Youryaku と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13065,6 +13749,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.suikouzai.body": {
     "text": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigou-no-asupikku.name": {
+    "text": "水郷のアスピック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigou-no-asupikku.summary": {
+    "text": "フォンテーヌ廷でレシピを買える、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suigou-no-asupikku.body": {
+    "text": "水郷のアスピックは星2の通常料理で、レシピはフォンテーヌ廷「ホテル・ドゥボール」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13807,6 +14509,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wings-of-the-starlit-feast.name": {
+    "text": "星宴の翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-the-starlit-feast.summary": {
+    "text": "遠い世界の祭典を見届けた者への贈り物である風の翼の外観デザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-the-starlit-feast.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、コラボイベントを通じて配布された期間限定のデザインとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.consecrated-red-vulture.name": {
     "text": "聖骸赤鷲",
     "sourceHash": null,
@@ -14167,6 +14887,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.seishin-no-hana-pai.name": {
+    "text": "清心の花パイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seishin-no-hana-pai.summary": {
+    "text": "璃月の連芳からレシピを買える、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seishin-no-hana-pai.body": {
+    "text": "清心の花パイは星2の通常料理で、レシピは璃月の連芳から購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.seisui.name": {
     "text": "聖水",
     "sourceHash": null,
@@ -14379,6 +15117,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.seiraimaru.body": {
     "text": "セイライ丸は[[seirai-island|セイライ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiro-dyuetto.name": {
+    "text": "清露デュエット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiro-dyuetto.summary": {
+    "text": "メールで配布された、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiro-dyuetto.body": {
+    "text": "清露デュエットは星3の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14941,6 +15697,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.senka-sumuujii.name": {
+    "text": "仙果スムージー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senka-sumuujii.summary": {
+    "text": "メールで配布された、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senka-sumuujii.body": {
+    "text": "仙果スムージーは星3の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lithic-blade.name": {
     "text": "千岩古剣",
     "sourceHash": null,
@@ -15157,6 +15931,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bathhouse-manjuu.name": {
+    "text": "銭湯まんじゅう",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bathhouse-manjuu.summary": {
+    "text": "稲妻の志村勘兵衛からレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bathhouse-manjuu.body": {
+    "text": "銭湯まんじゅうは星3の通常料理で、レシピは稲妻の志村勘兵衛から購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.central-station.name": {
     "text": "セントラルステーション",
     "sourceHash": null,
@@ -15189,6 +15981,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.adepti-seekers-stove.body": {
     "text": "使用するとキャラクターの前に料理用の鍋が現れる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sennen-kodoku.name": {
+    "text": "千年孤独",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sennen-kodoku.summary": {
+    "text": "伝説任務に登場する、狩人の悲劇的な旅を描く物語。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sennen-kodoku.body": {
+    "text": "伝説任務「砂時計の章」第一幕に登場する書籍である。清泉町の狩人の不思議な悲劇の旅の始まりを描く第1部で、千年にわたる孤独の旅が題材となっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15279,6 +16089,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hymn-of-the-maelstrom.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルでHPを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senrei-muusu.name": {
+    "text": "千霊ムース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senrei-muusu.summary": {
+    "text": "イベント「薔薇と銃士」でレシピを得た、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senrei-muusu.body": {
+    "text": "千霊ムースは星4の通常料理で、レシピはイベント「薔薇と銃士」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15499,6 +16327,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wings-of-azure-wind.name": {
+    "text": "蒼天清風の翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-azure-wind.summary": {
+    "text": "モンドの認可と褒賞を示す風の翼の外観で、モンドの都市評判報酬デザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-azure-wind.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、モンドの都市評判レベルを上げることで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pale-forgotten-glory.name": {
     "text": "蒼白の遺栄",
     "sourceHash": null,
@@ -15693,6 +16539,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.soba.body": {
     "text": "星1の料理。レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sohail-no-kouko-note.name": {
+    "text": "ソヘイルの考古ノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sohail-no-kouko-note.summary": {
+    "text": "世界任務で読める、学者ソヘイルの若い頃の調査ノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sohail-no-kouko-note.body": {
+    "text": "世界任務「ソヘイルの願い」に登場するノートである。教令院の学者ソヘイルが若い頃に砂漠で調査した際に残したもので、古く見えるが皺は寄っていないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16003,6 +16867,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dainikudango-no-shouyu-ni.name": {
+    "text": "大肉団子の醬油煮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dainikudango-no-shouyu-ni.summary": {
+    "text": "璃月港の「琉璃亭」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dainikudango-no-shouyu-ni.body": {
+    "text": "大肉団子の醬油煮は星3の通常料理で、レシピは璃月港の「琉璃亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dainichi-mikoshi.name": {
     "text": "大日御輿",
     "sourceHash": null,
@@ -16053,6 +16935,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.falcon-coast.body": {
     "text": "鷹飛びの浜は[[galesong-hill|風唸りの丘]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takarakana-utagoe.name": {
+    "text": "高らかな歌声",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takarakana-utagoe.summary": {
+    "text": "ナタの部族評判報酬でレシピを得る、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.takarakana-utagoe.body": {
+    "text": "高らかな歌声は星4の通常料理で、レシピは評判報酬「花翼の集」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16345,6 +17245,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dareka-ga-nokoshita-note.name": {
+    "text": "誰かが残したノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dareka-ga-nokoshita-note.summary": {
+    "text": "世界任務に登場する、スケプティック団員のノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dareka-ga-nokoshita-note.body": {
+    "text": "世界任務「覚醒の正声」に登場するノートである。スケプティック団のメンバーが残したものとされ、失われたコリュの太鼓や儀式に関する情報が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.darekanonisshi.name": {
     "text": "誰かの日誌",
     "sourceHash": null,
@@ -16377,6 +17295,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.slingshot.body": {
     "text": "Lv.90の基礎攻撃力は354。同レベルで[[crit-rate]]を31.2%伸ばせる。発射後すぐに[[normal-attack]]や[[charged-attack]]の矢が命中するとダメージが上がる。命中まで時間がかかった場合はダメージが下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-tempered-jade.name": {
+    "text": "鍛金冷玉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-tempered-jade.summary": {
+    "text": "のんびり旅行記でレシピを得る、星2の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-tempered-jade.body": {
+    "text": "鍛金冷玉はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の22%を回復し、その後30秒間、5秒毎にHPを470回復する。材料は鳥肉x3と塩x2で、レシピは「のんびり旅行記・観月の章」（嘉明）で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16557,6 +17493,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chiizu.body": {
     "text": "牛乳を濃縮し発酵させた乳製品で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiizu-to-kinoko-no-kushiyaki.name": {
+    "text": "チーズとキノコの串焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiizu-to-kinoko-no-kushiyaki.summary": {
+    "text": "ナタの部族見聞でレシピを得る、星2の会心率強化料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chiizu-to-kinoko-no-kushiyaki.body": {
+    "text": "チーズとキノコの串焼きは攻撃系の通常料理で、美味しい品質ではチーム全員の会心率が12%上がり、300秒持続する。材料は赤トロピカルキノコx2、グレインの実x1、チーズx1で、レシピは「豊穣の邦」の部族見聞「キノコ奇譚」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17173,6 +18127,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chou-zeitaku-moriawase-pizza.name": {
+    "text": "超贅沢盛り合わせピザ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chou-zeitaku-moriawase-pizza.summary": {
+    "text": "メールで配布された、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chou-zeitaku-moriawase-pizza.body": {
+    "text": "超贅沢盛り合わせピザは星4の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.chouchounohane.name": {
     "text": "蝶々の羽",
     "sourceHash": null,
@@ -17259,6 +18231,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.beyond-the-chrysalis.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouran-no-tamagoyaki.name": {
+    "text": "鳥卵の玉子焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouran-no-tamagoyaki.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星1の復活料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chouran-no-tamagoyaki.body": {
+    "text": "鳥卵の玉子焼きは復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを150回復する。材料は鳥の卵x1と砂糖x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17421,6 +18411,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chingyoku-cha.body": {
     "text": "沈玉茶はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は沈玉仙茶x1で、レシピは遺瓏埠の連芳から購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-tourist-guide.name": {
+    "text": "沈玉の谷観光指南",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-tourist-guide.summary": {
+    "text": "世界任務「沈玉の旅」で得られる、沈玉の谷の観光ガイドブック。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chenyu-vale-tourist-guide.body": {
+    "text": "地元住民がおすすめする魅力的な観光スポットが載っている観光ガイドブックである。世界任務「沈玉の旅」で入手する任務アイテムとして書籍ページに記載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18609,6 +19617,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.talent.body": {
     "text": "通常攻撃、[[elemental-skill]]、[[elemental-burst]]などの能力や固有の効果を指す。一部の天賦は素材を使ってレベルを上げられる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tenryou-bugyou-jousou-bunsho.name": {
+    "text": "天領奉行上奏文書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tenryou-bugyou-jousou-bunsho.summary": {
+    "text": "魔神任務で入手する、九条家当主の印章が押された上奏文書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tenryou-bugyou-jousou-bunsho.body": {
+    "text": "魔神任務「断罪公文」で九条孝行のもとから入手する上奏文書である。将軍と九条孝行本人以外は中身を知らないとされ、上には九条家当主の印章が押されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19891,6 +20917,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.na-mo-naki-boukensha-no-kiroku.name": {
+    "text": "名もなき冒険者の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.na-mo-naki-boukensha-no-kiroku.summary": {
+    "text": "世界任務で砂漠に残されていた冒険者のメモ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.na-mo-naki-boukensha-no-kiroku.body": {
+    "text": "世界任務「あの時、空を覆った異彩」に登場するメモである。砂漠に残されていたもので、とある冒険者が残したものらしいとされる記録である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.grand-narukami-shrine.name": {
     "text": "鳴神大社",
     "sourceHash": null,
@@ -20755,6 +21799,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wings-of-first-flight.name": {
+    "text": "始まりの翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-first-flight.summary": {
+    "text": "最初に手にする風の翼の外観で、偵察騎士の情熱的な憧れが込められたデザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-first-flight.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、物語の序盤でアンバーから受け取る初期の翼とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pasuteru-de-haiba.name": {
     "text": "パステル・デ・ハイバ",
     "sourceHash": null,
@@ -21151,6 +22213,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hana-to-kajitsu-no-trio.name": {
+    "text": "花と果実のトリオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hana-to-kajitsu-no-trio.summary": {
+    "text": "フォンテーヌの都市評判報酬でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hana-to-kajitsu-no-trio.body": {
+    "text": "花と果実のトリオは星3の通常料理で、レシピはフォンテーヌの都市評判Lv.4報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hananpachanokiroku.name": {
     "text": "ハナン・パチャの記録",
     "sourceHash": null,
@@ -21273,6 +22353,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.baburusufure.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburu-minto-gamu.name": {
+    "text": "バブルミントガム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburu-minto-gamu.summary": {
+    "text": "伝説任務でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburu-minto-gamu.body": {
+    "text": "バブルミントガムは星3の通常料理で、レシピは伝説任務「騎士兎の章・第一幕」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21457,6 +22555,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hangen-kyuukan.name": {
+    "text": "繁弦急管",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hangen-kyuukan.summary": {
+    "text": "イベントでレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hangen-kyuukan.body": {
+    "text": "繁弦急管は星3の通常料理で、レシピはイベント「遠方より来る朋友」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mappa-mare.name": {
     "text": "万国諸海の図譜",
     "sourceHash": null,
@@ -21637,6 +22753,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hiou-ebi-senbei.name": {
+    "text": "緋櫻えびせんべい",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-ebi-senbei.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-ebi-senbei.body": {
+    "text": "緋櫻えびせんべいは星3の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sakura-bloom.name": {
     "text": "緋櫻毬",
     "sourceHash": null,
@@ -21651,6 +22785,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sakura-bloom.body": {
     "text": "[[inazuma]]で採れる育成素材。鳴神島で舞う花びらに雷[[element]]を当てて採集する。神里綾華や神里綾人の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-tempura.name": {
+    "text": "緋櫻天ぷら",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-tempura.summary": {
+    "text": "世界任務でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-tempura.body": {
+    "text": "緋櫻天ぷらは星3の通常料理で、レシピは世界任務「全能グルメチーム！」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-mochi.name": {
+    "text": "緋櫻餅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-mochi.summary": {
+    "text": "伝説任務でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiou-mochi.body": {
+    "text": "緋櫻餅は星3の通常料理で、レシピは伝説任務「鶴と白兎はかく語りき」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21799,6 +22969,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hikou-shinan.name": {
+    "text": "飛行指南",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikou-shinan.summary": {
+    "text": "風の翼の初心者向けに書かれた、モンドの飛行必読書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hikou-shinan.body": {
+    "text": "伝説任務「小兎の章」第一幕に登場する本で、風の翼の初心者のために書かれている。モンドの飛行免許の取得には必読とされ、風の翼を使う際の注意事項が記載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dune-of-elusion.name": {
     "text": "避譲の丘",
     "sourceHash": null,
@@ -21871,6 +23059,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.record-of-lamb-devourer-rock.name": {
+    "text": "羊呑の岩の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.record-of-lamb-devourer-rock.summary": {
+    "text": "羊呑の岩のエルマイト旅団のアジトで見つけた、失われた文明の記録とされる石版。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.record-of-lamb-devourer-rock.body": {
+    "text": "世界任務「隠れし傭兵」で見つかる任務アイテムの石版である。地名の羊呑の岩はFandomの他言語表で Hitsuji-nomi no Iwa と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.skyrider-greatsword.name": {
     "text": "飛天大御剣",
     "sourceHash": null,
@@ -21903,6 +23109,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.skyrider-sword.body": {
     "text": "Lv.90の基礎攻撃力は354。同レベルで[[energy-recharge]]を52.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-illumination.name": {
+    "text": "火祭りの人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-illumination.summary": {
+    "text": "受けた炎元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-illumination.body": {
+    "text": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた炎元素付着の効果継続時間が40%短くなり、炎元素を付着させるボス戦などで空き枠に入れやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22105,6 +23329,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pirikara-mushi-manjuu.name": {
+    "text": "ピリ辛蒸し饅頭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pirikara-mushi-manjuu.summary": {
+    "text": "イベント「韶光撫月」でレシピを得た、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pirikara-mushi-manjuu.body": {
+    "text": "ピリ辛蒸し饅頭は星4の通常料理で、レシピはイベント「韶光撫月」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hilichurl.name": {
     "text": "ヒルチャール",
     "sourceHash": null,
@@ -22173,6 +23415,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hirucha-rugosishisaku.body": {
     "text": "ヒルチャール語詩試作は、ゲーム内の図鑑で読める書籍コレクションの一つ。エラ・マスクが書いたヒルチャール語の詩歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-go-handbook.name": {
+    "text": "ヒルチャール語ハンドブック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-go-handbook.summary": {
+    "text": "エラ・マスクが書いたヒルチャール語のハンドブック。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-go-handbook.body": {
+    "text": "イベントおよび世界任務「三矢の結盟」で扱われるハンドブックである。民俗学者エラ・マスクが書いたヒルチャール語の手引きで、信じてよいかどうかは要確認と添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23275,6 +24535,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fontaine-fuu-onion-soup.name": {
+    "text": "フォンテーヌ風オニオンスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontaine-fuu-onion-soup.summary": {
+    "text": "フォンテーヌ廷でレシピを買える、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontaine-fuu-onion-soup.body": {
+    "text": "フォンテーヌ風オニオンスープは星2の通常料理で、レシピはフォンテーヌ廷のNPCルイから購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.floating-anemo-fungus.name": {
     "text": "プカプカ風キノコン",
     "sourceHash": null,
@@ -23743,6 +25021,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.furui-shokan.name": {
+    "text": "古い書巻",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furui-shokan.summary": {
+    "text": "世界任務で入手する、スケプティック団に伝わる古い文献。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furui-shokan.body": {
+    "text": "世界任務「如是霊光一切示現」の完了後イベントで扱われる古い文献である。スケプティック団に代々伝わるものとされ、古く難解な文章のため内容を読み解きにくい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furuutsunekutaa.name": {
     "text": "フルーツネクター",
     "sourceHash": null,
@@ -23919,6 +25215,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.funsho-dairei-no-keshin.body": {
     "text": "大霊の化身は[[natlan|ナタ]]のトーテムを通じて顕現するワヨブの化身で、理性や意思疎通はなく防御機能を持つ。「試練の刻」ではパーティのエネルギーを没収し白いシールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bunshin-doufu.name": {
+    "text": "文心豆腐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bunshin-doufu.summary": {
+    "text": "イベント「韶光撫月」でレシピを得た、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bunshin-doufu.body": {
+    "text": "文心豆腐は星3の通常料理で、レシピはイベント「韶光撫月」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24823,6 +26137,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pooto-fuu-torippu.name": {
+    "text": "ポート風トリップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pooto-fuu-torippu.summary": {
+    "text": "フォンテーヌ廷でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pooto-fuu-torippu.body": {
+    "text": "ポート風トリップは星3の通常料理で、レシピはフォンテーヌ廷「ホテル・ドゥボール」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.marcotte-station.name": {
     "text": "ポート・マルコット",
     "sourceHash": null,
@@ -25129,6 +26461,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hoshiniku-no-itamenabe.name": {
+    "text": "干し肉の炒め鍋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoshiniku-no-itamenabe.summary": {
+    "text": "璃月港の「琉璃亭」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoshiniku-no-itamenabe.body": {
+    "text": "干し肉の炒め鍋は星3の通常料理で、レシピは璃月港の「琉璃亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.starsnatch-cliff.name": {
     "text": "星拾いの崖",
     "sourceHash": null,
@@ -25291,6 +26641,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.honoka-ni-kaoru-tegami.name": {
+    "text": "ほのかに香る手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.honoka-ni-kaoru-tegami.summary": {
+    "text": "魔神任務で入手する、柊家のお嬢様が書いたとされる手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.honoka-ni-kaoru-tegami.body": {
+    "text": "魔神任務「離島脱出計画」で勘定奉行の足軽から入手する手紙である。柊家のお嬢様が自ら書いたものとされ、離島を巡る任務の手がかりになる文書である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.philanemo-mushroom.name": {
     "text": "慕風のマッシュルーム",
     "sourceHash": null,
@@ -25449,6 +26817,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hortus-euergetis.body": {
     "text": "ホルトゥス・ユーレゲティスは[[sea-of-bygone-eras|往日の海]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boroboro-na-note.name": {
+    "text": "ボロボロなノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boroboro-na-note.summary": {
+    "text": "魔神任務で見つける、昔話が記録された古びたノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boroboro-na-note.body": {
+    "text": "魔神任務「過去は塵のごとし」で村で見つけるボロボロなノートである。年月の中に埋もれた人々の昔話が記録されており、村の過去をうかがわせる文書である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25647,6 +27033,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.maaweotogenshairei.body": {
     "text": "マーウェと幻写霊は、ゲーム内の図鑑で読める書籍コレクションの一つ。マーウェと幻写霊を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maite-no-note.name": {
+    "text": "マイテのノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maite-no-note.summary": {
+    "text": "世界任務に登場する、カニ皇帝の観察記録を含むメモ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maite-no-note.body": {
+    "text": "世界任務「鏡と迷宮と国王」に登場する、ホラガイの模様が描かれた紙に書かれたメモである。マイテがクーヴァキの影響を受けていないカニ皇帝を観察した記録で、未検証の主観的推測を多く含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26281,6 +27685,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.prayers-for-destiny.name": {
+    "text": "水祭りの人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-destiny.summary": {
+    "text": "受けた水元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prayers-for-destiny.body": {
+    "text": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた水元素付着の効果継続時間が40%短くなり、水元素付着が煩わしい戦闘で他のセットと併用しやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.miso-soup.name": {
     "text": "味噌汁",
     "sourceHash": null,
@@ -26295,6 +27717,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.miso-soup.body": {
     "text": "味噌汁はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は豆腐x1と海草x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mitsujuu-chaashuu.name": {
+    "text": "蜜汁チャーシュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mitsujuu-chaashuu.summary": {
+    "text": "璃月港の「万民堂」でレシピを買える、星1の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mitsujuu-chaashuu.body": {
+    "text": "蜜汁チャーシューはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は獣肉x1と砂糖x1で、レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26335,6 +27775,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mini-doubooru-keeki-kairyou.name": {
+    "text": "ミニドゥボールケーキ・改良版",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mini-doubooru-keeki-kairyou.summary": {
+    "text": "伝説任務でレシピを得る、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mini-doubooru-keeki-kairyou.body": {
+    "text": "ミニドゥボールケーキ・改良版は星4の通常料理で、レシピは伝説任務「ピエス・モンテの章・第一幕」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.minebarizai.name": {
     "text": "ミネバリ材",
     "sourceHash": null,
@@ -26367,6 +27825,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fruitful-hook.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minori-yutaka.name": {
+    "text": "実り豊か",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minori-yutaka.summary": {
+    "text": "イベント「華々しき流年」でレシピを得た、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minori-yutaka.body": {
+    "text": "実り豊かは星4の通常料理で、レシピはイベント「華々しき流年」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-companionship.name": {
+    "text": "見守りの翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-companionship.summary": {
+    "text": "共に空を飛ぶ願いが刻まれた風の翼の外観で、サービス開始時に配布されたデザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-companionship.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、正式リリースを記念してプレイヤーへメールで配布された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26457,6 +27951,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.minto-no-ae-mono.body": {
     "text": "星2の料理。レシピの入手方法として「璃月港「万民堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-juuniku-maki.name": {
+    "text": "ミントの獣肉巻き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-juuniku-maki.summary": {
+    "text": "璃月港の「万民堂」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.minto-no-juuniku-maki.body": {
+    "text": "ミントの獣肉巻きは星3の通常料理で、レシピは璃月港の「万民堂」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26911,6 +28423,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mumei-boukensha-no-note.name": {
+    "text": "無名冒険者のノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mumei-boukensha-no-note.summary": {
+    "text": "世界任務で読める、オシカ・ナタでの冒険を記したノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mumei-boukensha-no-note.body": {
+    "text": "世界任務「流灰の国の迷える旅人」に登場するノートである。どの時代の冒険者が残したかは分からず、「オシカ・ナタ」での冒険経験が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.murasakisuishounokatamari.name": {
     "text": "紫水晶の塊",
     "sourceHash": null,
@@ -26943,6 +28473,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.murasakichouchouuo.body": {
     "text": "京紫の模様を持ち群れで行動するチョウチョウウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mura-no-hensen-kiroku.name": {
+    "text": "村の変遷記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mura-no-hensen-kiroku.summary": {
+    "text": "魔神任務で読める、村人の移住について記された書類。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mura-no-hensen-kiroku.body": {
+    "text": "魔神任務「過去は塵のごとし」に登場する、村人に移住を知らせる書類である。魔神の残骸の影響により強制的に移住させられた経緯が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27051,6 +28599,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.valley-of-remembrance.body": {
     "text": "風属性の聖遺物「[[viridescent-venerer|翠緑の影]]」「[[maiden-beloved|愛される少女]]」が入手できる祈聖秘境である。地脈異常でチーム全員の与える物理ダメージが75%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fullmoon-egg.name": {
+    "text": "明月の玉子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fullmoon-egg.summary": {
+    "text": "璃月港の「新月軒」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fullmoon-egg.body": {
+    "text": "明月の玉子は星3の通常料理で、レシピは璃月港の「新月軒」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27487,6 +29053,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yaki-kinoko-miito-piza.name": {
+    "text": "焼きキノコミートピザ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yaki-kinoko-miito-piza.summary": {
+    "text": "メールで配布された、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yaki-kinoko-miito-piza.body": {
+    "text": "焼きキノコミートピザは星4の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yakisoba.name": {
+    "text": "焼きそば",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yakisoba.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星2の復活料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yakisoba.body": {
+    "text": "焼きそばは復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを550回復する。材料は小麦粉x3、キャベツx2、獣肉x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dreadshade-mire.name": {
     "text": "厄影の沼地",
     "sourceHash": null,
@@ -27775,6 +29377,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mountainous-miscellany.name": {
+    "text": "山石閑談",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mountainous-miscellany.summary": {
+    "text": "魔神任務の合間に読める文書で、沈玉石と呼ばれる石にまつわる言い伝えを記したもの。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mountainous-miscellany.body": {
+    "text": "天衡山付近の湖にまつわる言い伝えなどが記された任務アイテムの文書である。Fandomの他言語表では日本語読みが Yamaishi Kandan と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.yamigakurenogeijuu.name": {
     "text": "山隠れの猊獣",
     "sourceHash": null,
@@ -27811,6 +29431,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yama-to-umi-to-sora.name": {
+    "text": "山と海と空",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yama-to-umi-to-sora.summary": {
+    "text": "ナタの宝箱でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yama-to-umi-to-sora.body": {
+    "text": "山と海と空は星3の通常料理で、レシピはオシカ・ナタの宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yama-to-umi-no-sho.name": {
+    "text": "山と海の書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yama-to-umi-no-sho.summary": {
+    "text": "イベントで扱われる、古代冒険者レナードの手記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yama-to-umi-no-sho.body": {
+    "text": "イベント「帰らぬ熄星」や伝説任務「古星の運命の地」で扱われる手記である。古代冒険者レナードの手記で、長い時代を経て大部分は失われ、占星術で復元された版も存在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.yamanououdonshoku.name": {
     "text": "山の王・貪食のユムカ竜",
     "sourceHash": null,
@@ -27843,6 +29499,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fang-of-the-mountain-king.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。同祈願の軌定対象に選べる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamamori-kinoko.name": {
+    "text": "山盛りキノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamamori-kinoko.summary": {
+    "text": "世界任務でレシピを得る、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yamamori-kinoko.body": {
+    "text": "山盛りキノコは星2の通常料理で、レシピは世界任務「一炊の夢」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27897,6 +29571,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.yuugure-no-mi.body": {
     "text": "選択したキャラクターのHPを300回復する。料理や食材加工にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-berii-tii.name": {
+    "text": "夕暮れベリーティー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-berii-tii.summary": {
+    "text": "メールで配布された、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-berii-tii.body": {
+    "text": "夕暮れベリーティーは星3の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28005,6 +29697,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mitternachts-waltz.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルで物理ダメージを51.7%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-concealing-snow.name": {
+    "text": "雪隠れの翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-concealing-snow.summary": {
+    "text": "雪山を舞った猛禽が残した風の翼の外観で、冬忍びの樹への奉納報酬デザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-concealing-snow.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、ドラゴンスパインの冬忍びの樹への奉納レベルを上げることで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28221,6 +29931,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.old-mercs-pal.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は243。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-leisurely-moments.name": {
+    "text": "余暇の翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-leisurely-moments.summary": {
+    "text": "のんびりした食事を記念して作られた風の翼の外観で、コラボ配布デザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-leisurely-moments.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、コラボ企画のゲーム内アイテムセットに含まれるデザインである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28837,6 +30565,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wings-of-soaring-flame.name": {
+    "text": "燎原烈火の翼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-soaring-flame.summary": {
+    "text": "ナタの認可と褒賞を示す風の翼の外観で、ナタの部族評判報酬デザイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wings-of-soaring-flame.body": {
+    "text": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、ナタの複数の部族で評判レベルを上げることで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ryoushi-toosuto.name": {
     "text": "漁師トースト",
     "sourceHash": null,
@@ -28981,6 +30727,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.linling-anthology-poetry.name": {
+    "text": "霖鈴精選詩集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.linling-anthology-poetry.summary": {
+    "text": "霖鈴が自費出版した詩集で、依頼任務の完了後に得られる彼女のデビュー作。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.linling-anthology-poetry.body": {
+    "text": "霖鈴が自費で出版した詩集で、彼女のデビュー作であり自信作でもあるとされる任務アイテムである。Fandomの他言語表では日本語読みが Rinrei Seisen Shishuu と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.rinretsu-dairei-no-keshin.name": {
     "text": "凛烈・大霊の化身",
     "sourceHash": null,
@@ -29067,6 +30831,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rukkhashava-mushrooms.body": {
     "text": "[[sumeru]]で採れる育成素材。樹木の上や周囲でも見つかるキノコ。コレイや放浪者の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rune-no-chousa-note.name": {
+    "text": "ルネの調査ノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rune-no-chousa-note.summary": {
+    "text": "世界任務に登場する、学者ルネが遺跡探索を記録したノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rune-no-chousa-note.body": {
+    "text": "世界任務「如是霊光一切示現」に登場する調査ノートである。地下遺跡を探索した過程や遺跡で得たさまざまな知識が詳しく記録されているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29751,6 +31533,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rokku-dango-gyuunyuu.body": {
     "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.roba-ni-natta-hito.name": {
+    "text": "ロバになった人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.roba-ni-natta-hito.summary": {
+    "text": "世界任務で入手する、砂漠に伝わる話を載せた童話の本。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.roba-ni-natta-hito.body": {
+    "text": "世界任務「かつて嘘をついた者」で入手する童話の本である。冒険者協会が集めたもので、砂漠に伝わる話が載っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

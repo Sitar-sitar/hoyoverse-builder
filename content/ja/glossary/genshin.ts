@@ -85,6 +85,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.aaru-no-kage-no-kiroku.name",
+    "ja": "アアルの影の記録",
+    "context": "glossary genshin term aaru-no-kage-no-kiroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aaru-no-kage-no-kiroku.summary",
+    "ja": "世界任務で見つける、失われた文明の記録とされる石版。",
+    "context": "glossary genshin term aaru-no-kage-no-kiroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.aaru-no-kage-no-kiroku.body",
+    "ja": "世界任務「二重の証拠」でキングデシェレトの霊廟の頂上で見つける石版である。失われた文明が残した記録らしいとされ、砂漠の遺跡調査に関わる文書である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term aaru-no-kage-no-kiroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.aaru-village.name",
     "ja": "アアル村",
     "context": "glossary genshin term aaru-village: Japanese official term name",
@@ -411,6 +438,33 @@ const block0: SourceText[] = [
     "protectedTokens": [
       "[[tsurumi-island|"
     ]
+  },
+  {
+    "id": "term.genshin.auni-no-note.name",
+    "ja": "アウニのノート",
+    "context": "glossary genshin term auni-no-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.auni-no-note.summary",
+    "ja": "世界任務に登場する、モグラを主人公とした物語のメモ。",
+    "context": "glossary genshin term auni-no-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.auni-no-note.body",
+    "ja": "世界任務「モレー谷の仲間たち」に登場する、ホラガイの模様が描かれた紙に書かれたメモである。アウニが書いたと思われるモレー谷のクンクンモグラを主人公とした物語で、一部は真実だという。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term auni-no-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.aoi-kohaku.name",
@@ -864,7 +918,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.asase-shrine.summary",
     "ja": "セイライ島にある小地域である。",
@@ -922,10 +979,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.ashavan-realm.summary",
     "ja": "スメール西部の雨林地域である。",
@@ -1470,6 +1524,33 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.amaebi-no-nigirizushi.name",
+    "ja": "甘エビの握り寿司",
+    "context": "glossary genshin term amaebi-no-nigirizushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amaebi-no-nigirizushi.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星1の復活料理である。",
+    "context": "glossary genshin term amaebi-no-nigirizushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amaebi-no-nigirizushi.body",
+    "ja": "甘エビの握り寿司は復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを150回復する。材料はエビのむき身x2と米x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amaebi-no-nigirizushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.amakane-island.name",
     "ja": "甘金島",
     "context": "glossary genshin term amakane-island: Japanese official term name",
@@ -1762,7 +1843,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.amezaiku-tsunoshika.body",
     "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1843,10 +1927,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.amezaiku-furinzu.body",
     "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2703,7 +2784,10 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[artifact|"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.polychrome-tri-stars.name",
     "ja": "異色三連星",
@@ -2788,10 +2872,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.genshin.iseki-juuki.name",
     "ja": "遺跡重機",
@@ -3642,7 +3723,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.faded-castle.summary",
     "ja": "ノストイ地区にある小地域である。",
@@ -3727,10 +3811,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.geo-slime.summary",
     "ja": "岩元素の小型スライム。",
@@ -4483,6 +4564,60 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.unagi-no-kabayaki.name",
+    "ja": "うなぎの蒲焼",
+    "context": "glossary genshin term unagi-no-kabayaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.unagi-no-kabayaki.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星2の通常料理である。",
+    "context": "glossary genshin term unagi-no-kabayaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.unagi-no-kabayaki.body",
+    "ja": "うなぎの蒲焼は星2の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term unagi-no-kabayaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.una-chazuke.name",
+    "ja": "うな茶漬け",
+    "context": "glossary genshin term una-chazuke: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.una-chazuke.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term una-chazuke: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.una-chazuke.body",
+    "ja": "うな茶漬けは星3の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term una-chazuke: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sea-ganoderma.name",
     "ja": "ウミレイシ",
     "context": "glossary genshin term sea-ganoderma: Japanese official term name",
@@ -4528,7 +4663,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.umi-o-nozomenu-mine.body",
     "ja": "海を望めぬ峰は[[nod-krai|ナド・クライ]]にある地域である。",
@@ -4595,6 +4733,33 @@ const block4: SourceText[] = [
     "protectedTokens": [
       "[[erinnyes-forest|"
     ]
+  },
+  {
+    "id": "term.genshin.urin-sarada.name",
+    "ja": "雨林サラダ",
+    "context": "glossary genshin term urin-sarada: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.urin-sarada.summary",
+    "ja": "世界任務でレシピを得る、星2のスタミナ軽減料理である。",
+    "context": "glossary genshin term urin-sarada: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.urin-sarada.body",
+    "ja": "雨林サラダは冒険系の通常料理で、美味しい品質ではチーム全員のダッシュのスタミナ消費が25%減り、900秒持続する。材料はザイトゥン桃x2、ミントx2、スメールローズx2で、レシピは世界任務で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term urin-sarada: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.sea-of-clouds.name",
@@ -4671,10 +4836,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.flute-of-ezpitzal.body",
     "ja": "Lv.90の基礎攻撃力は454。同レベルで防御力を69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4712,6 +4874,33 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[fontaine|"
     ]
+  },
+  {
+    "id": "term.genshin.ebi-no-assari-itame.name",
+    "ja": "エビのあっさり炒め",
+    "context": "glossary genshin term ebi-no-assari-itame: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ebi-no-assari-itame.summary",
+    "ja": "璃月の望舒旅館でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term ebi-no-assari-itame: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ebi-no-assari-itame.body",
+    "ja": "エビのあっさり炒めは星3の通常料理で、レシピは璃月「望舒旅館」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ebi-no-assari-itame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.ebi-no-poteto-kanappe.name",
@@ -4907,6 +5096,33 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[beryl-region|"
     ]
+  },
+  {
+    "id": "term.genshin.erumaito-nabe.name",
+    "ja": "エルマイト鍋",
+    "context": "glossary genshin term erumaito-nabe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.erumaito-nabe.summary",
+    "ja": "スメールのアアル村でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term erumaito-nabe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.erumaito-nabe.body",
+    "ja": "エルマイト鍋は星3の通常料理で、レシピはスメール アアル村のNPCアザライから購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term erumaito-nabe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.eremite-akkusu.name",
@@ -5320,6 +5536,33 @@ const block5: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.engan-no-uta.name",
+    "ja": "炎岩の歌",
+    "context": "glossary genshin term engan-no-uta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.engan-no-uta.summary",
+    "ja": "ナタの屋台でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term engan-no-uta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.engan-no-uta.body",
+    "ja": "炎岩の歌は星3の通常料理で、レシピはナタの「ザカンの屋台」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term engan-no-uta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.enshentovishappu-iwa.name",
     "ja": "エンシェントヴィシャップ・岩",
     "context": "glossary genshin term enshentovishappu-iwa: Japanese official term name",
@@ -5345,7 +5588,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.genshin.entokusen.name",
     "ja": "腌篤鮮",
@@ -5596,10 +5842,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.golden-troupe.name",
     "ja": "黄金の劇団",
@@ -5628,6 +5871,33 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
+  },
+  {
+    "id": "term.genshin.golden-fried-chicken.name",
+    "ja": "黄金のジャンボチキン",
+    "context": "glossary genshin term golden-fried-chicken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-fried-chicken.summary",
+    "ja": "累計ログインイベントでレシピを得た、星4の通常料理である。",
+    "context": "glossary genshin term golden-fried-chicken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-fried-chicken.body",
+    "ja": "黄金のジャンボチキンは星4の通常料理で、レシピは累計ログイン「異国のグルメ」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term golden-fried-chicken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.golden-hall.name",
@@ -6113,6 +6383,33 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.okonomiyaki.name",
+    "ja": "お好み焼き",
+    "context": "glossary genshin term okonomiyaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.okonomiyaki.summary",
+    "ja": "稲妻の「木南料亭」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term okonomiyaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.okonomiyaki.body",
+    "ja": "お好み焼きは星3の通常料理で、レシピは稲妻の「木南料亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term okonomiyaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.okome-purin.name",
     "ja": "お米プリン",
     "context": "glossary genshin term okome-purin: Japanese official term name",
@@ -6230,7 +6527,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.onikabuto.summary",
     "ja": "稲妻の特産品。",
@@ -6414,6 +6714,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.onsen-taimu.name",
+    "ja": "温泉タイム",
+    "context": "glossary genshin term onsen-taimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.onsen-taimu.summary",
+    "ja": "ナタの部族評判報酬でレシピを得る、星4の通常料理である。",
+    "context": "glossary genshin term onsen-taimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.onsen-taimu.body",
+    "ja": "温泉タイムは星4の通常料理で、レシピは評判報酬「流泉の衆」Lv.2で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term onsen-taimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.gaarikkubagetto.name",
     "ja": "ガーリックバゲット",
     "context": "glossary genshin term gaarikkubagetto: Japanese official term name",
@@ -6535,10 +6862,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.scroll-of-hero.summary",
     "ja": "夜魂バーストや元素反応に関わる聖遺物セット。",
@@ -7125,7 +7449,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.kaguras-verity.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7246,6 +7573,33 @@ const block7: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
+  },
+  {
+    "id": "term.genshin.kazan-keeki.name",
+    "ja": "火山ケーキ",
+    "context": "glossary genshin term kazan-keeki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kazan-keeki.summary",
+    "ja": "ナタの宝箱でレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term kazan-keeki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kazan-keeki.body",
+    "ja": "火山ケーキは星3の通常料理で、レシピはテスカテペトン山脈の宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kazan-keeki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.kazandaioutokagenuihari.name",
@@ -7457,10 +7811,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.kaze-ni-asobu-tsuru.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで会心率を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7606,6 +7957,33 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt|"
     ]
+  },
+  {
+    "id": "term.genshin.kaze-yuuki-to-tsubasa.name",
+    "ja": "風、勇気と翼",
+    "context": "glossary genshin term kaze-yuuki-to-tsubasa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaze-yuuki-to-tsubasa.summary",
+    "ja": "伝説任務でアンバーが間違って取った寓話の本。",
+    "context": "glossary genshin term kaze-yuuki-to-tsubasa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaze-yuuki-to-tsubasa.body",
+    "ja": "伝説任務「小兎の章」第一幕に登場する寓話の本である。アンバーが間違って取った本とされ、飛行にまつわる物語の導入で扱われる書籍である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaze-yuuki-to-tsubasa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.pool-and-mountain-cavern.name",
@@ -7862,6 +8240,60 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.kani-no-bataa-soe.name",
+    "ja": "カニのバター添え",
+    "context": "glossary genshin term kani-no-bataa-soe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kani-no-bataa-soe.summary",
+    "ja": "稲妻の都市評判報酬でレシピを得る、星4の通常料理である。",
+    "context": "glossary genshin term kani-no-bataa-soe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kani-no-bataa-soe.body",
+    "ja": "カニのバター添えは星4の通常料理で、レシピは稲妻の都市評判Lv.7報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kani-no-bataa-soe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanimiso-kourayaki.name",
+    "ja": "かにみそ甲羅焼き",
+    "context": "glossary genshin term kanimiso-kourayaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanimiso-kourayaki.summary",
+    "ja": "世界任務でレシピを得る、星2の通常料理である。",
+    "context": "glossary genshin term kanimiso-kourayaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kanimiso-kourayaki.body",
+    "ja": "かにみそ甲羅焼きは星2の通常料理で、レシピは世界任務「全能グルメチーム・海辺のストライダー」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kanimiso-kourayaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kanimiso-doufu.name",
     "ja": "かにみそ豆腐",
     "context": "glossary genshin term kanimiso-doufu: Japanese official term name",
@@ -7941,7 +8373,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.genshin.kabazai.name",
     "ja": "樺材",
@@ -8164,6 +8599,33 @@ const block8: SourceText[] = [
     "id": "term.genshin.electro-specter.body",
     "ja": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term electro-specter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-for-wisdom.name",
+    "ja": "雷祭りの人",
+    "context": "glossary genshin term prayers-for-wisdom: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-for-wisdom.summary",
+    "ja": "受けた雷元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "context": "glossary genshin term prayers-for-wisdom: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-for-wisdom.body",
+    "ja": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた雷元素付着の効果継続時間が40%短くなり、雷元素付着を受ける戦闘で他のセット効果と組み合わせやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term prayers-for-wisdom: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8395,10 +8857,7 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[easy-breeze-holiday-resort|"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.karafuruforesuto.name",
     "ja": "カラフルフォレスト",
@@ -8849,7 +9308,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.kangetsushanotyokoku.summary",
     "ja": "図鑑に収められる書籍で、観月者の彫刻を題材とする物語を扱う。",
@@ -9327,10 +9789,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.wish.summary",
     "ja": "キャラクターや武器を獲得する仕組み。",
@@ -9371,6 +9830,33 @@ const block10: SourceText[] = [
     "id": "term.genshin.battle-pass.body",
     "ja": "デイリーやウィークリー、シーズンの任務で紀行経験値を獲得し、報酬を受け取る。",
     "context": "glossary genshin term battle-pass: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.verses-of-equilibrium.name",
+    "ja": "璣衡経",
+    "context": "glossary genshin term verses-of-equilibrium: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.verses-of-equilibrium.summary",
+    "ja": "万文集舎で読める書籍で、岩王帝君と仙人夜叉を記念する呪文と伝えられる古典。",
+    "context": "glossary genshin term verses-of-equilibrium: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.verses-of-equilibrium.body",
+    "ja": "昔の岩神信仰の書籍の一つとされる任務アイテムである。Fandomの他言語表では日本語読みが Kikoukei と示され、世界任務でも言及される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term verses-of-equilibrium: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -9629,6 +10115,33 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kibanda-tegami.name",
+    "ja": "黄ばんだ手紙",
+    "context": "glossary genshin term kibanda-tegami: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kibanda-tegami.summary",
+    "ja": "魔神任務で掘り出される、ある人の期待が込められた手紙。",
+    "context": "glossary genshin term kibanda-tegami: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kibanda-tegami.body",
+    "ja": "魔神任務「無意味に待つことの意味」で紺田村のある木の下から掘り出す手紙である。長い時を経て黄ばんでおり、書き手のある人への期待が込められているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kibanda-tegami: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.gift-set.name",
     "ja": "ギフトセット",
     "context": "glossary genshin term gift-set: Japanese official term name",
@@ -9732,7 +10245,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.kyakusazai.body",
     "ja": "調度品の製作に使う木材。珉林で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10154,6 +10670,33 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.gyu-hatsu-kushiyaki.name",
+    "ja": "牛ハツの串焼き",
+    "context": "glossary genshin term gyu-hatsu-kushiyaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gyu-hatsu-kushiyaki.summary",
+    "ja": "ナタでレシピを買える、星2のスタミナ回復料理である。",
+    "context": "glossary genshin term gyu-hatsu-kushiyaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gyu-hatsu-kushiyaki.body",
+    "ja": "牛ハツの串焼きは冒険系の通常料理で、美味しい品質ではスタミナを60回復する。材料は獣肉x2、ジャガイモx2、グレインの実x1で、レシピはナタの「聖火闘技場」のシパクから購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gyu-hatsu-kushiyaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.portus-anticus.name",
     "ja": "旧ポルタス・アンティクス",
     "context": "glossary genshin term portus-anticus: Japanese official term name",
@@ -10237,6 +10780,33 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.wings-of-feasting.name",
+    "ja": "饗宴の翼",
+    "context": "glossary genshin term wings-of-feasting: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-feasting.summary",
+    "ja": "盛大な宴や日常の食事を記念する風の翼の外観で、コラボイベント配布デザイン。",
+    "context": "glossary genshin term wings-of-feasting: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-feasting.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、コラボイベントを通じて配布された期間限定のデザインとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-feasting: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kyoukakuki.name",
     "ja": "侠客記",
     "context": "glossary genshin term kyoukakuki: Japanese official term name",
@@ -10253,10 +10823,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.kyoukakuki.body",
     "ja": "侠客記は、ゲーム内の図鑑で読める書籍コレクションの一つ。璃月の侠客に関する伝説を記録した本として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10591,7 +11158,10 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[the-chasm-underground-mines|"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.the-maw.name",
     "ja": "巨淵洞口",
@@ -10898,6 +11468,33 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kingyoku-mandou.name",
+    "ja": "金玉満堂",
+    "context": "glossary genshin term kingyoku-mandou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kingyoku-mandou.summary",
+    "ja": "イベントでレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term kingyoku-mandou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kingyoku-mandou.body",
+    "ja": "金玉満堂は星3の通常料理で、レシピはイベント「遠方より来る朋友」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kingyoku-mandou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kingyosou.name",
     "ja": "キンギョソウ",
     "context": "glossary genshin term kingyosou: Japanese official term name",
@@ -11174,10 +11771,7 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[natlan|"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.kuiirutoukukunomonogatari.name",
     "ja": "クイールとウククの物語",
@@ -11499,7 +12093,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.engulfing-lightning.summary",
     "ja": "元素チャージ効率が上がる★5の長柄武器。",
@@ -11542,6 +12139,33 @@ const block12: SourceText[] = [
     "id": "term.genshin.dendro-specter.body",
     "ja": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term dendro-specter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kushiyaki-sanshu.name",
+    "ja": "串焼き三種",
+    "context": "glossary genshin term kushiyaki-sanshu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kushiyaki-sanshu.summary",
+    "ja": "稲妻の「木南料亭」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term kushiyaki-sanshu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kushiyaki-sanshu.body",
+    "ja": "串焼き三種は星3の通常料理で、レシピは稲妻の「木南料亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kushiyaki-sanshu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -12101,10 +12725,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.gureinrappu.summary",
     "ja": "食材を使って作る料理。",
@@ -12342,6 +12963,33 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.keigyoku-katou.name",
+    "ja": "瓊玉果湯",
+    "context": "glossary genshin term keigyoku-katou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.keigyoku-katou.summary",
+    "ja": "璃月港の「不卜廬」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term keigyoku-katou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.keigyoku-katou.body",
+    "ja": "瓊玉果湯は星3の通常料理で、レシピは璃月港の「不卜廬」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term keigyoku-katou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.the-glowing-narrows.name",
     "ja": "蛍光隘路",
     "context": "glossary genshin term the-glowing-narrows: Japanese official term name",
@@ -12358,7 +13006,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.the-glowing-narrows.body",
     "ja": "蛍光隘路は[[the-chasm-underground-mines|層岩巨淵・地下鉱区]]にある小地域である。",
@@ -13048,10 +13699,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.elemental-dice.body",
     "ja": "[[genius-invokation-tcg]]でカードの使用やスキル発動などのコストに関わる。",
@@ -13330,7 +13978,10 @@ const block14: SourceText[] = [
       "[[elemental-burst|",
       "[[elemental-skill|"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.genshin.elemental-particle.name",
     "ja": "元素粒子",
@@ -14004,10 +14655,7 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.kouhakujuzai.name",
     "ja": "コウハクジュ材",
@@ -14084,6 +14732,33 @@ const block15: SourceText[] = [
     "id": "term.genshin.sword-of-descension.body",
     "ja": "Lv.90の基礎攻撃力は440。同レベルで攻撃力を35.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term sword-of-descension: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-descension.name",
+    "ja": "降臨の翼",
+    "context": "glossary genshin term wings-of-descension: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-descension.summary",
+    "ja": "天の高みを渡るための風の翼の外観で、PlayStation版の特典デザイン。",
+    "context": "glossary genshin term wings-of-descension: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-descension.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、PlayStation版でプレイするプレイヤーへの特典として配布された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-descension: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -14238,7 +14913,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.frostbreath.summary",
     "ja": "元素チャージ効率が上がる★4の長柄武器。",
@@ -14281,6 +14959,33 @@ const block15: SourceText[] = [
     "id": "term.genshin.cryo-specter.body",
     "ja": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term cryo-specter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-to-springtime.name",
+    "ja": "氷祭りの人",
+    "context": "glossary genshin term prayers-to-springtime: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-to-springtime.summary",
+    "ja": "受けた氷元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "context": "glossary genshin term prayers-to-springtime: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-to-springtime.body",
+    "ja": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた氷元素付着の効果継続時間が40%短くなり、スタミナ管理が厳しくなる氷付着対策として使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term prayers-to-springtime: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -14335,6 +15040,33 @@ const block15: SourceText[] = [
     "id": "term.genshin.prototype-archaic.body",
     "ja": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term prototype-archaic: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.first-apprentice-of-guhua.name",
+    "ja": "古華派の兄弟子",
+    "context": "glossary genshin term first-apprentice-of-guhua: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.first-apprentice-of-guhua.summary",
+    "ja": "常九が書いた小説で、古華派に拾われた病弱な少年の物語を描いた書物。",
+    "context": "glossary genshin term first-apprentice-of-guhua: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.first-apprentice-of-guhua.body",
+    "ja": "依頼任務で中身を覗くと得られる、常九の小説である任務アイテムである。Fandomの他言語表では日本語読みが Koka-ha no Ani-Deshi と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term first-apprentice-of-guhua: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -14788,6 +15520,33 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kokoro-zukushi.name",
+    "ja": "心づくし",
+    "context": "glossary genshin term kokoro-zukushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kokoro-zukushi.summary",
+    "ja": "イベントでレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term kokoro-zukushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kokoro-zukushi.body",
+    "ja": "心づくしは星3の通常料理で、レシピはイベント「遠方より来る朋友」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kokoro-zukushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.cocijo.name",
     "ja": "コシーホ",
     "context": "glossary genshin term cocijo: Japanese official term name",
@@ -14939,10 +15698,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.kodaishu-kachikachi-nezumi.summary",
     "ja": "スネージナヤの地方伝説。慈悲深き聖原の地下洞窟にいる、巨大なモコモコネズミ。",
@@ -15076,6 +15832,63 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[fontaine|"
     ]
+  },
+  {
+    "id": "term.genshin.yakshas-the-guardian-adepti.name",
+    "ja": "護法仙衆夜叉録",
+    "context": "glossary genshin term yakshas-the-guardian-adepti: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yakshas-the-guardian-adepti.summary",
+    "ja": "魈の伝説任務に関わる書物で、最強とされた五人の夜叉について記した記録。",
+    "context": "glossary genshin term yakshas-the-guardian-adepti: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block17: SourceText[] = [
+  {
+    "id": "term.genshin.yakshas-the-guardian-adepti.body",
+    "ja": "岩王帝君に召し出されて魔神の残滓と戦った夜叉たちについて記した任務アイテムの書物である。Fandomの他言語表では日本語読みが Gohou Senshuu Yasha Roku と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yakshas-the-guardian-adepti: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gohou-zukemono.name",
+    "ja": "五宝漬物",
+    "context": "glossary genshin term gohou-zukemono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gohou-zukemono.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term gohou-zukemono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gohou-zukemono.body",
+    "ja": "五宝漬物は星3の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gohou-zukemono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.staff-of-homa.name",
@@ -15885,10 +16698,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.sacrificial-bow.body",
     "ja": "Luna VIII 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
@@ -15980,6 +16790,36 @@ const block17: SourceText[] = [
     "id": "term.genshin.inverted-glacier.body",
     "ja": "聖遺物が入手できる祈聖秘境で、推奨元素は氷・雷・風である。地脈異常では氷元素関連反応を起こすと元素熟知が250上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term inverted-glacier: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block18: SourceText[] = [
+  {
+    "id": "term.genshin.sakana-to-daikon-no-nikomi.name",
+    "ja": "魚とダイコンの煮込み",
+    "context": "glossary genshin term sakana-to-daikon-no-nikomi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sakana-to-daikon-no-nikomi.summary",
+    "ja": "稲妻の「木南料亭」でレシピを買える、星2の通常料理である。",
+    "context": "glossary genshin term sakana-to-daikon-no-nikomi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sakana-to-daikon-no-nikomi.body",
+    "ja": "魚とダイコンの煮込みは星2の通常料理で、レシピは稲妻の「木南料亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sakana-to-daikon-no-nikomi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -16094,6 +16934,33 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[starfell-valley|"
     ]
+  },
+  {
+    "id": "term.genshin.sashimi-no-moriawase.name",
+    "ja": "刺身の盛り合わせ",
+    "context": "glossary genshin term sashimi-no-moriawase: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sashimi-no-moriawase.summary",
+    "ja": "世界任務でレシピを得る、星4の通常料理である。",
+    "context": "glossary genshin term sashimi-no-moriawase: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sashimi-no-moriawase.body",
+    "ja": "刺身の盛り合わせは星4の通常料理で、レシピは世界任務「全能グルメチーム・まんぷくの重要性」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sashimi-no-moriawase: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.sand-grease-pupa.name",
@@ -16550,6 +17417,33 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.sanga-yaki.name",
+    "ja": "さんが焼き",
+    "context": "glossary genshin term sanga-yaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sanga-yaki.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星2のスタミナ軽減料理である。",
+    "context": "glossary genshin term sanga-yaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sanga-yaki.body",
+    "ja": "さんが焼きは冒険系の通常料理で、美味しい品質ではチーム全員のダッシュのスタミナ消費が25%減り、900秒持続する。材料は魚肉x2、キンギョソウx2、塩x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sanga-yaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.prototype-rancour.name",
     "ja": "斬岩・試作",
     "context": "glossary genshin term prototype-rancour: Japanese official term name",
@@ -16829,10 +17723,7 @@ const block17: SourceText[] = [
       "[[pale-flame|",
       "[[tenacity-of-the-millelith|"
     ]
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.genshin.nre-menu-30.name",
     "ja": "三〇式・携帯式栄養袋",
@@ -16841,7 +17732,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.nre-menu-30.summary",
     "ja": "バッグを開かずに料理を使うための道具。",
@@ -17193,6 +18087,33 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.shion-ungei.name",
+    "ja": "紫苑雲霓",
+    "context": "glossary genshin term shion-ungei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shion-ungei.summary",
+    "ja": "イベント「華やぐ紫苑の庭」でレシピを得た、星3の通常料理である。",
+    "context": "glossary genshin term shion-ungei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shion-ungei.body",
+    "ja": "紫苑雲霓は星3の通常料理で、レシピはイベント「華やぐ紫苑の庭」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shion-ungei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sigurd.name",
     "ja": "シグルド",
     "context": "glossary genshin term sigurd: Japanese official term name",
@@ -17243,6 +18164,33 @@ const block18: SourceText[] = [
     "id": "term.genshin.jijuukishinouta.body",
     "ja": "侍従騎士の歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。暁の騎士ラグヴィンドの経歴を伝える詩として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term jijuukishinouta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shisei-oden.name",
+    "ja": "市井おでん",
+    "context": "glossary genshin term shisei-oden: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shisei-oden.summary",
+    "ja": "稲妻の都市評判報酬でレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term shisei-oden: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shisei-oden.body",
+    "ja": "市井おでんは星3の通常料理で、レシピは稲妻の都市評判Lv.4報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shisei-oden: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -17717,7 +18665,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.genshin.shimoyo-no-keireisha-hyosho.body",
     "ja": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。氷晶は氷の玉や氷柱で攻撃し、「薄闇」状態は同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17764,10 +18715,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.jaojiao-chikin.summary",
     "ja": "食材を使って作る料理。",
@@ -18512,6 +19460,60 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.juuniku-shichuu.name",
+    "ja": "獣肉シチュー",
+    "context": "glossary genshin term juuniku-shichuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juuniku-shichuu.summary",
+    "ja": "イベント「韶光撫月」でレシピを得た、星3の通常料理である。",
+    "context": "glossary genshin term juuniku-shichuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juuniku-shichuu.body",
+    "ja": "獣肉シチューは星3の通常料理で、レシピはイベント「韶光撫月」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term juuniku-shichuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juuniku-no-biriyani.name",
+    "ja": "獣肉のビリヤニ",
+    "context": "glossary genshin term juuniku-no-biriyani: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juuniku-no-biriyani.summary",
+    "ja": "スメールの都市評判報酬でレシピを得る、星4の通常料理である。",
+    "context": "glossary genshin term juuniku-no-biriyani: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juuniku-no-biriyani.body",
+    "ja": "獣肉のビリヤニは星4の通常料理で、レシピはスメールの都市評判Lv.7報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term juuniku-no-biriyani: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shuubonohonoo.name",
     "ja": "秋暮の炎",
     "context": "glossary genshin term shuubonohonoo: Japanese official term name",
@@ -18591,7 +19593,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.genshin.shuuren-point.name",
     "ja": "修練ポイント",
@@ -18692,10 +19697,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.genshin.la-signora.body",
     "ja": "征討領域「鳴神島・天守」で戦うウィークリーBOSSで、使用元素は炎と氷である。戦闘では極寒ゲージと、その亜種である灼熱ゲージによるスリップダメージが存在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19375,6 +20377,33 @@ const block20: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.sacred-sakura-cleansing-summary.name",
+    "ja": "神櫻大祓要略",
+    "context": "glossary genshin term sacred-sakura-cleansing-summary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sacred-sakura-cleansing-summary.summary",
+    "ja": "世界任務「神櫻大祓」で入手する、神櫻の大祓の手順を要約した破けた本。",
+    "context": "glossary genshin term sacred-sakura-cleansing-summary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sacred-sakura-cleansing-summary.body",
+    "ja": "神櫻大祓に関する情報が書かれた任務アイテムで、神社の朱印のようなものが押されたページがある。Fandomの他言語表では日本語読みが Shin'ou Ooharae Youryaku と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sacred-sakura-cleansing-summary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shinkakoonifugu.name",
     "ja": "真果コオニフグ",
     "context": "glossary genshin term shinkakoonifugu: Japanese official term name",
@@ -19494,7 +20523,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.shinkotsu-no-hebihime.summary",
     "ja": "ナタの夜魂の試練の相手。コアテペック山の高台から大砲を撃つユムカ竜戦士。",
@@ -19622,10 +20654,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.genshin.shinsyougekiroku.name",
     "ja": "神霄折戟録",
@@ -20349,6 +21378,33 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.suigou-no-asupikku.name",
+    "ja": "水郷のアスピック",
+    "context": "glossary genshin term suigou-no-asupikku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suigou-no-asupikku.summary",
+    "ja": "フォンテーヌ廷でレシピを買える、星2の通常料理である。",
+    "context": "glossary genshin term suigou-no-asupikku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.suigou-no-asupikku.body",
+    "ja": "水郷のアスピックは星2の通常料理で、レシピはフォンテーヌ廷「ホテル・ドゥボール」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term suigou-no-asupikku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.light-of-foliar-incision.name",
     "ja": "萃光の裁葉",
     "context": "glossary genshin term light-of-foliar-incision: Japanese official term name",
@@ -20392,7 +21448,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.genshin.suishou-ebi.body",
     "ja": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -20547,10 +21606,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.genshin.suvetororedofuka.summary",
     "ja": "永結の凍土にある小地域である。",
@@ -21321,7 +22377,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.genshin.suretomorosuku.name",
     "ja": "スレトモロスク",
@@ -21480,10 +22539,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.genshin.artifact-strongbox.body",
     "ja": "[[artifact]]のセットを入手するシステム。交換対象のセットは更新によって追加される。",
@@ -21494,6 +22550,33 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
+  },
+  {
+    "id": "term.genshin.wings-of-the-starlit-feast.name",
+    "ja": "星宴の翼",
+    "context": "glossary genshin term wings-of-the-starlit-feast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-the-starlit-feast.summary",
+    "ja": "遠い世界の祭典を見届けた者への贈り物である風の翼の外観デザイン。",
+    "context": "glossary genshin term wings-of-the-starlit-feast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-the-starlit-feast.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、コラボイベントを通じて配布された期間限定のデザインとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-the-starlit-feast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.consecrated-red-vulture.name",
@@ -22067,6 +23150,33 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.seishin-no-hana-pai.name",
+    "ja": "清心の花パイ",
+    "context": "glossary genshin term seishin-no-hana-pai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seishin-no-hana-pai.summary",
+    "ja": "璃月の連芳からレシピを買える、星2の通常料理である。",
+    "context": "glossary genshin term seishin-no-hana-pai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seishin-no-hana-pai.body",
+    "ja": "清心の花パイは星2の通常料理で、レシピは璃月の連芳から購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seishin-no-hana-pai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.seisui.name",
     "ja": "聖水",
     "context": "glossary genshin term seisui: Japanese official term name",
@@ -22215,7 +23325,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.genshin.apprentices-notes.summary",
     "ja": "副ステータスを持たない★1の法器。",
@@ -22407,6 +23520,33 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.seiro-dyuetto.name",
+    "ja": "清露デュエット",
+    "context": "glossary genshin term seiro-dyuetto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seiro-dyuetto.summary",
+    "ja": "メールで配布された、星3の通常料理である。",
+    "context": "glossary genshin term seiro-dyuetto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seiro-dyuetto.body",
+    "ja": "清露デュエットは星3の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seiro-dyuetto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.world-quest.name",
     "ja": "世界任務",
     "context": "glossary genshin term world-quest: Japanese official term name",
@@ -22432,10 +23572,7 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.genshin.world-level.name",
     "ja": "世界ランク",
@@ -23132,7 +24269,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.genshin.favonius-greatsword.body",
     "ja": "Ver.7.0 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
@@ -23288,6 +24428,33 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.senka-sumuujii.name",
+    "ja": "仙果スムージー",
+    "context": "glossary genshin term senka-sumuujii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.senka-sumuujii.summary",
+    "ja": "メールで配布された、星3の通常料理である。",
+    "context": "glossary genshin term senka-sumuujii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.senka-sumuujii.body",
+    "ja": "仙果スムージーは星3の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term senka-sumuujii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.lithic-blade.name",
     "ja": "千岩古剣",
     "context": "glossary genshin term lithic-blade: Japanese official term name",
@@ -23378,10 +24545,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.genshin.the-dockhands-assistant.summary",
     "ja": "★4の片手剣。",
@@ -23629,6 +24793,33 @@ const block25: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.bathhouse-manjuu.name",
+    "ja": "銭湯まんじゅう",
+    "context": "glossary genshin term bathhouse-manjuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bathhouse-manjuu.summary",
+    "ja": "稲妻の志村勘兵衛からレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term bathhouse-manjuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bathhouse-manjuu.body",
+    "ja": "銭湯まんじゅうは星3の通常料理で、レシピは稲妻の志村勘兵衛から購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bathhouse-manjuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.central-station.name",
     "ja": "セントラルステーション",
     "context": "glossary genshin term central-station: Japanese official term name",
@@ -23679,6 +24870,33 @@ const block25: SourceText[] = [
     "id": "term.genshin.adepti-seekers-stove.body",
     "ja": "使用するとキャラクターの前に料理用の鍋が現れる。",
     "context": "glossary genshin term adepti-seekers-stove: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sennen-kodoku.name",
+    "ja": "千年孤独",
+    "context": "glossary genshin term sennen-kodoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sennen-kodoku.summary",
+    "ja": "伝説任務に登場する、狩人の悲劇的な旅を描く物語。",
+    "context": "glossary genshin term sennen-kodoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sennen-kodoku.body",
+    "ja": "伝説任務「砂時計の章」第一幕に登場する書籍である。清泉町の狩人の不思議な悲劇の旅の始まりを描く第1部で、千年にわたる孤独の旅が題材となっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sennen-kodoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -23816,6 +25034,33 @@ const block25: SourceText[] = [
     "id": "term.genshin.hymn-of-the-maelstrom.body",
     "ja": "Lv.90時の基礎攻撃力は542。同レベルでHPを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term hymn-of-the-maelstrom: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.senrei-muusu.name",
+    "ja": "千霊ムース",
+    "context": "glossary genshin term senrei-muusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.senrei-muusu.summary",
+    "ja": "イベント「薔薇と銃士」でレシピを得た、星4の通常料理である。",
+    "context": "glossary genshin term senrei-muusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.senrei-muusu.body",
+    "ja": "千霊ムースは星4の通常料理で、レシピはイベント「薔薇と銃士」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term senrei-muusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -23963,7 +25208,10 @@ const block25: SourceText[] = [
     "protectedTokens": [
       "[[hiisi-isle|"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.genshin.dendro-core.name",
     "ja": "草原核",
@@ -24168,6 +25416,33 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.wings-of-azure-wind.name",
+    "ja": "蒼天清風の翼",
+    "context": "glossary genshin term wings-of-azure-wind: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-azure-wind.summary",
+    "ja": "モンドの認可と褒賞を示す風の翼の外観で、モンドの都市評判報酬デザイン。",
+    "context": "glossary genshin term wings-of-azure-wind: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-azure-wind.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、モンドの都市評判レベルを上げることで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-azure-wind: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.pale-forgotten-glory.name",
     "ja": "蒼白の遺栄",
     "context": "glossary genshin term pale-forgotten-glory: Japanese official term name",
@@ -24327,10 +25602,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.genshin.souya-no-sora-wo-meguru-reishu.body",
     "ja": "[[hiisi-isle|ヒーシ島]]北端の半島の少し開けた場所にいるフィールドBOSSである。使用元素は炎・水・草・雷・風・氷・岩と物理に及ぶ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24476,6 +25748,33 @@ const block26: SourceText[] = [
     "id": "term.genshin.soba.body",
     "ja": "星1の料理。レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term soba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sohail-no-kouko-note.name",
+    "ja": "ソヘイルの考古ノート",
+    "context": "glossary genshin term sohail-no-kouko-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sohail-no-kouko-note.summary",
+    "ja": "世界任務で読める、学者ソヘイルの若い頃の調査ノート。",
+    "context": "glossary genshin term sohail-no-kouko-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sohail-no-kouko-note.body",
+    "ja": "世界任務「ソヘイルの願い」に登場するノートである。教令院の学者ソヘイルが若い頃に砂漠で調査した際に残したもので、古く見えるが皺は寄っていないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sohail-no-kouko-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -24852,7 +26151,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.genshin.taishan-mansion.summary",
     "ja": "璃月の天賦育成素材が入手できる熟知秘境。",
@@ -24957,6 +26259,33 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.dainikudango-no-shouyu-ni.name",
+    "ja": "大肉団子の醬油煮",
+    "context": "glossary genshin term dainikudango-no-shouyu-ni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dainikudango-no-shouyu-ni.summary",
+    "ja": "璃月港の「琉璃亭」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term dainikudango-no-shouyu-ni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dainikudango-no-shouyu-ni.body",
+    "ja": "大肉団子の醬油煮は星3の通常料理で、レシピは璃月港の「琉璃亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dainikudango-no-shouyu-ni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.dainichi-mikoshi.name",
     "ja": "大日御輿",
     "context": "glossary genshin term dainichi-mikoshi: Japanese official term name",
@@ -25042,6 +26371,33 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[galesong-hill|"
     ]
+  },
+  {
+    "id": "term.genshin.takarakana-utagoe.name",
+    "ja": "高らかな歌声",
+    "context": "glossary genshin term takarakana-utagoe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.takarakana-utagoe.summary",
+    "ja": "ナタの部族評判報酬でレシピを得る、星4の通常料理である。",
+    "context": "glossary genshin term takarakana-utagoe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.takarakana-utagoe.body",
+    "ja": "高らかな歌声は星4の通常料理で、レシピは評判報酬「花翼の集」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term takarakana-utagoe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.takezai.name",
@@ -25262,10 +26618,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.genshin.travelers-handy-sword.name",
     "ja": "旅道の剣",
@@ -25489,6 +26842,33 @@ const block27: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.dareka-ga-nokoshita-note.name",
+    "ja": "誰かが残したノート",
+    "context": "glossary genshin term dareka-ga-nokoshita-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dareka-ga-nokoshita-note.summary",
+    "ja": "世界任務に登場する、スケプティック団員のノート。",
+    "context": "glossary genshin term dareka-ga-nokoshita-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dareka-ga-nokoshita-note.body",
+    "ja": "世界任務「覚醒の正声」に登場するノートである。スケプティック団のメンバーが残したものとされ、失われたコリュの太鼓や儀式に関する情報が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dareka-ga-nokoshita-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.darekanonisshi.name",
     "ja": "誰かの日誌",
     "context": "glossary genshin term darekanonisshi: Japanese official term name",
@@ -25545,6 +26925,33 @@ const block27: SourceText[] = [
       "[[crit-rate]]",
       "[[normal-attack]]"
     ]
+  },
+  {
+    "id": "term.genshin.golden-tempered-jade.name",
+    "ja": "鍛金冷玉",
+    "context": "glossary genshin term golden-tempered-jade: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-tempered-jade.summary",
+    "ja": "のんびり旅行記でレシピを得る、星2の持続回復料理である。",
+    "context": "glossary genshin term golden-tempered-jade: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-tempered-jade.body",
+    "ja": "鍛金冷玉はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の22%を回復し、その後30秒間、5秒毎にHPを470回復する。材料は鳥肉x3と塩x2で、レシピは「のんびり旅行記・観月の章」（嘉明）で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term golden-tempered-jade: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.prototype-crescent.name",
@@ -25673,7 +27080,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.genshin.subdetection-unit.body",
     "ja": "[[fontaine]]で採れる育成素材。フォンテーヌ科学院周辺などにいる機械の子機。リオセスリの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25818,6 +27228,33 @@ const block27: SourceText[] = [
     "id": "term.genshin.chiizu.body",
     "ja": "牛乳を濃縮し発酵させた乳製品で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term chiizu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chiizu-to-kinoko-no-kushiyaki.name",
+    "ja": "チーズとキノコの串焼き",
+    "context": "glossary genshin term chiizu-to-kinoko-no-kushiyaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chiizu-to-kinoko-no-kushiyaki.summary",
+    "ja": "ナタの部族見聞でレシピを得る、星2の会心率強化料理である。",
+    "context": "glossary genshin term chiizu-to-kinoko-no-kushiyaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chiizu-to-kinoko-no-kushiyaki.body",
+    "ja": "チーズとキノコの串焼きは攻撃系の通常料理で、美味しい品質ではチーム全員の会心率が12%上がり、300秒持続する。材料は赤トロピカルキノコx2、グレインの実x1、チーズx1で、レシピは「豊穣の邦」の部族見聞「キノコ奇譚」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chiizu-to-kinoko-no-kushiyaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -26196,10 +27633,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.genshin.sal-terrae.summary",
     "ja": "碧水の原にある小地域である。",
@@ -26580,7 +28014,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.genshin.chupe-de-kamaronesu.name",
     "ja": "チュペ・デ・カマロネス",
@@ -26778,6 +28215,33 @@ const block28: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.chou-zeitaku-moriawase-pizza.name",
+    "ja": "超贅沢盛り合わせピザ",
+    "context": "glossary genshin term chou-zeitaku-moriawase-pizza: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chou-zeitaku-moriawase-pizza.summary",
+    "ja": "メールで配布された、星4の通常料理である。",
+    "context": "glossary genshin term chou-zeitaku-moriawase-pizza: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chou-zeitaku-moriawase-pizza.body",
+    "ja": "超贅沢盛り合わせピザは星4の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chou-zeitaku-moriawase-pizza: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.chouchounohane.name",
     "ja": "蝶々の羽",
     "context": "glossary genshin term chouchounohane: Japanese official term name",
@@ -26915,6 +28379,33 @@ const block28: SourceText[] = [
     "id": "term.genshin.beyond-the-chrysalis.body",
     "ja": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term beyond-the-chrysalis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chouran-no-tamagoyaki.name",
+    "ja": "鳥卵の玉子焼き",
+    "context": "glossary genshin term chouran-no-tamagoyaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chouran-no-tamagoyaki.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星1の復活料理である。",
+    "context": "glossary genshin term chouran-no-tamagoyaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chouran-no-tamagoyaki.body",
+    "ja": "鳥卵の玉子焼きは復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを150回復する。材料は鳥の卵x1と砂糖x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chouran-no-tamagoyaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -27134,10 +28625,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.genshin.chingyokusencha.body",
     "ja": "沈玉の谷の茶畑で育つ茶葉で、芳醇な香りが長く続く食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27169,6 +28657,33 @@ const block29: SourceText[] = [
     "id": "term.genshin.chingyoku-cha.body",
     "ja": "沈玉茶はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は沈玉仙茶x1で、レシピは遺瓏埠の連芳から購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term chingyoku-cha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chenyu-vale-tourist-guide.name",
+    "ja": "沈玉の谷観光指南",
+    "context": "glossary genshin term chenyu-vale-tourist-guide: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chenyu-vale-tourist-guide.summary",
+    "ja": "世界任務「沈玉の旅」で得られる、沈玉の谷の観光ガイドブック。",
+    "context": "glossary genshin term chenyu-vale-tourist-guide: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chenyu-vale-tourist-guide.body",
+    "ja": "地元住民がおすすめする魅力的な観光スポットが載っている観光ガイドブックである。世界任務「沈玉の旅」で入手する任務アイテムとして書籍ページに記載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chenyu-vale-tourist-guide: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -27435,7 +28950,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.genshin.normal-attack.summary",
     "ja": "キャラクターが行う基本的な攻撃。",
@@ -28078,10 +29596,7 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.genshin.deetsunan.name",
     "ja": "デーツナン",
@@ -28379,7 +29894,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.genshin.tetsunokatamari.body",
     "ja": "野外で採集でき、鍛造や調度品の製作に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -29020,10 +30538,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.genshin.talent.summary",
     "ja": "キャラクターが持つ攻撃や能力を表す育成要素。",
@@ -29045,6 +30560,33 @@ const block31: SourceText[] = [
       "[[elemental-skill]]",
       "[[normal-attack]]"
     ]
+  },
+  {
+    "id": "term.genshin.tenryou-bugyou-jousou-bunsho.name",
+    "ja": "天領奉行上奏文書",
+    "context": "glossary genshin term tenryou-bugyou-jousou-bunsho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tenryou-bugyou-jousou-bunsho.summary",
+    "ja": "魔神任務で入手する、九条家当主の印章が押された上奏文書。",
+    "context": "glossary genshin term tenryou-bugyou-jousou-bunsho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tenryou-bugyou-jousou-bunsho.body",
+    "ja": "魔神任務「断罪公文」で九条孝行のもとから入手する上奏文書である。将軍と九条孝行本人以外は中身を知らないとされ、上には九条家当主の印章が押されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tenryou-bugyou-jousou-bunsho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.emberwell.name",
@@ -29304,7 +30846,10 @@ const block31: SourceText[] = [
     "protectedTokens": [
       "[[nod-krai|"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.genshin.tunigi-hollow.name",
     "ja": "トゥニギの黒淵",
@@ -29960,10 +31505,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.genshin.a-very-bright-place.body",
     "ja": "とても明るい場所は[[beryl-region|ベリル地区]]にある小地域である。",
@@ -30232,7 +31774,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.genshin.dragonspine.summary",
     "ja": "モンド南部の雪山地域である。",
@@ -30887,10 +32432,7 @@ const block32: SourceText[] = [
     "protectedTokens": [
       "[[teyvat]]"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.genshin.nado-kurai-hottodoggu.name",
     "ja": "ナド・クライ・ホットドッグ",
@@ -31033,6 +32575,33 @@ const block33: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.na-mo-naki-boukensha-no-kiroku.name",
+    "ja": "名もなき冒険者の記録",
+    "context": "glossary genshin term na-mo-naki-boukensha-no-kiroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.na-mo-naki-boukensha-no-kiroku.summary",
+    "ja": "世界任務で砂漠に残されていた冒険者のメモ。",
+    "context": "glossary genshin term na-mo-naki-boukensha-no-kiroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.na-mo-naki-boukensha-no-kiroku.body",
+    "ja": "世界任務「あの時、空を覆った異彩」に登場するメモである。砂漠に残されていたもので、とある冒険者が残したものらしいとされる記録である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term na-mo-naki-boukensha-no-kiroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.grand-narukami-shrine.name",
     "ja": "鳴神大社",
     "context": "glossary genshin term grand-narukami-shrine: Japanese official term name",
@@ -31134,7 +32703,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.genshin.nantianmen.body",
     "ja": "南天門は珉林の南部にある地名。伏龍の樹がある一帯として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -31818,10 +33390,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.genshin.hiljetta.summary",
     "ja": "「黒槍のおばば」の異名を持つ、ナド・クライの地方伝説の宝盗団の老女。",
@@ -32066,7 +33635,10 @@ const block34: SourceText[] = [
       "[[charged-attack]]",
       "[[normal-attack]]"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.genshin.bakuenju.name",
     "ja": "爆炎樹",
@@ -32365,6 +33937,33 @@ const block34: SourceText[] = [
     "id": "term.genshin.the-first-great-magic.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term the-first-great-magic: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-first-flight.name",
+    "ja": "始まりの翼",
+    "context": "glossary genshin term wings-of-first-flight: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-first-flight.summary",
+    "ja": "最初に手にする風の翼の外観で、偵察騎士の情熱的な憧れが込められたデザイン。",
+    "context": "glossary genshin term wings-of-first-flight: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-first-flight.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、物語の序盤でアンバーから受け取る初期の翼とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-first-flight: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -32740,10 +34339,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.genshin.padisarah.body",
     "ja": "[[sumeru]]で採れる育成素材。スメールシティなどで採集できる花。ニィロウの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -32956,7 +34552,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.genshin.talking-stick.summary",
     "ja": "会心率が上がる★4の両手剣。",
@@ -32976,6 +34575,33 @@ const block35: SourceText[] = [
     "protectedTokens": [
       "[[crit-rate]]"
     ]
+  },
+  {
+    "id": "term.genshin.hana-to-kajitsu-no-trio.name",
+    "ja": "花と果実のトリオ",
+    "context": "glossary genshin term hana-to-kajitsu-no-trio: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hana-to-kajitsu-no-trio.summary",
+    "ja": "フォンテーヌの都市評判報酬でレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term hana-to-kajitsu-no-trio: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hana-to-kajitsu-no-trio.body",
+    "ja": "花と果実のトリオは星3の通常料理で、レシピはフォンテーヌの都市評判Lv.4報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hana-to-kajitsu-no-trio: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.hananpachanokiroku.name",
@@ -33163,6 +34789,33 @@ const block35: SourceText[] = [
     "id": "term.genshin.baburusufure.body",
     "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term baburusufure: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.baburu-minto-gamu.name",
+    "ja": "バブルミントガム",
+    "context": "glossary genshin term baburu-minto-gamu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.baburu-minto-gamu.summary",
+    "ja": "伝説任務でレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term baburu-minto-gamu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.baburu-minto-gamu.body",
+    "ja": "バブルミントガムは星3の通常料理で、レシピは伝説任務「騎士兎の章・第一幕」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term baburu-minto-gamu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -33455,6 +35108,33 @@ const block35: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.hangen-kyuukan.name",
+    "ja": "繁弦急管",
+    "context": "glossary genshin term hangen-kyuukan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hangen-kyuukan.summary",
+    "ja": "イベントでレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term hangen-kyuukan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hangen-kyuukan.body",
+    "ja": "繁弦急管は星3の通常料理で、レシピはイベント「遠方より来る朋友」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hangen-kyuukan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.mappa-mare.name",
     "ja": "万国諸海の図譜",
     "context": "glossary genshin term mappa-mare: Japanese official term name",
@@ -33679,10 +35359,7 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.genshin.hiu-himu-no-ori.name",
     "ja": "非有非無の檻",
@@ -33742,6 +35419,33 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.hiou-ebi-senbei.name",
+    "ja": "緋櫻えびせんべい",
+    "context": "glossary genshin term hiou-ebi-senbei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiou-ebi-senbei.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term hiou-ebi-senbei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiou-ebi-senbei.body",
+    "ja": "緋櫻えびせんべいは星3の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hiou-ebi-senbei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sakura-bloom.name",
     "ja": "緋櫻毬",
     "context": "glossary genshin term sakura-bloom: Japanese official term name",
@@ -33770,6 +35474,63 @@ const block36: SourceText[] = [
       "[[element]]",
       "[[inazuma]]"
     ]
+  },
+  {
+    "id": "term.genshin.hiou-tempura.name",
+    "ja": "緋櫻天ぷら",
+    "context": "glossary genshin term hiou-tempura: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiou-tempura.summary",
+    "ja": "世界任務でレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term hiou-tempura: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block38: SourceText[] = [
+  {
+    "id": "term.genshin.hiou-tempura.body",
+    "ja": "緋櫻天ぷらは星3の通常料理で、レシピは世界任務「全能グルメチーム！」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hiou-tempura: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiou-mochi.name",
+    "ja": "緋櫻餅",
+    "context": "glossary genshin term hiou-mochi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiou-mochi.summary",
+    "ja": "伝説任務でレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term hiou-mochi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiou-mochi.body",
+    "ja": "緋櫻餅は星3の通常料理で、レシピは伝説任務「鶴と白兎はかく語りき」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hiou-mochi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.hikarabita-hoshitake.name",
@@ -33995,6 +35756,33 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.hikou-shinan.name",
+    "ja": "飛行指南",
+    "context": "glossary genshin term hikou-shinan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hikou-shinan.summary",
+    "ja": "風の翼の初心者向けに書かれた、モンドの飛行必読書。",
+    "context": "glossary genshin term hikou-shinan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hikou-shinan.body",
+    "ja": "伝説任務「小兎の章」第一幕に登場する本で、風の翼の初心者のために書かれている。モンドの飛行免許の取得には必読とされ、風の翼を使う際の注意事項が記載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hikou-shinan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.dune-of-elusion.name",
     "ja": "避譲の丘",
     "context": "glossary genshin term dune-of-elusion: Japanese official term name",
@@ -34107,6 +35895,33 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.record-of-lamb-devourer-rock.name",
+    "ja": "羊呑の岩の記録",
+    "context": "glossary genshin term record-of-lamb-devourer-rock: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.record-of-lamb-devourer-rock.summary",
+    "ja": "羊呑の岩のエルマイト旅団のアジトで見つけた、失われた文明の記録とされる石版。",
+    "context": "glossary genshin term record-of-lamb-devourer-rock: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.record-of-lamb-devourer-rock.body",
+    "ja": "世界任務「隠れし傭兵」で見つかる任務アイテムの石版である。地名の羊呑の岩はFandomの他言語表で Hitsuji-nomi no Iwa と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term record-of-lamb-devourer-rock: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.skyrider-greatsword.name",
     "ja": "飛天大御剣",
     "context": "glossary genshin term skyrider-greatsword: Japanese official term name",
@@ -34161,6 +35976,33 @@ const block36: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
+  },
+  {
+    "id": "term.genshin.prayers-for-illumination.name",
+    "ja": "火祭りの人",
+    "context": "glossary genshin term prayers-for-illumination: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-for-illumination.summary",
+    "ja": "受けた炎元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "context": "glossary genshin term prayers-for-illumination: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-for-illumination.body",
+    "ja": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた炎元素付着の効果継続時間が40%短くなり、炎元素を付着させるボス戦などで空き枠に入れやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term prayers-for-illumination: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.himono-no-amiyaki.name",
@@ -34470,6 +36312,33 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.pirikara-mushi-manjuu.name",
+    "ja": "ピリ辛蒸し饅頭",
+    "context": "glossary genshin term pirikara-mushi-manjuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pirikara-mushi-manjuu.summary",
+    "ja": "イベント「韶光撫月」でレシピを得た、星4の通常料理である。",
+    "context": "glossary genshin term pirikara-mushi-manjuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pirikara-mushi-manjuu.body",
+    "ja": "ピリ辛蒸し饅頭は星4の通常料理で、レシピはイベント「韶光撫月」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pirikara-mushi-manjuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.hilichurl.name",
     "ja": "ヒルチャール",
     "context": "glossary genshin term hilichurl: Japanese official term name",
@@ -34549,7 +36418,10 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.genshin.hirucha-rugosishisaku.name",
     "ja": "ヒルチャール語詩試作",
@@ -34572,6 +36444,33 @@ const block36: SourceText[] = [
     "id": "term.genshin.hirucha-rugosishisaku.body",
     "ja": "ヒルチャール語詩試作は、ゲーム内の図鑑で読める書籍コレクションの一つ。エラ・マスクが書いたヒルチャール語の詩歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term hirucha-rugosishisaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-go-handbook.name",
+    "ja": "ヒルチャール語ハンドブック",
+    "context": "glossary genshin term hilichurl-go-handbook: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-go-handbook.summary",
+    "ja": "エラ・マスクが書いたヒルチャール語のハンドブック。",
+    "context": "glossary genshin term hilichurl-go-handbook: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-go-handbook.body",
+    "ja": "イベントおよび世界任務「三矢の結盟」で扱われるハンドブックである。民俗学者エラ・マスクが書いたヒルチャール語の手引きで、信じてよいかどうかは要確認と添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hilichurl-go-handbook: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -34612,10 +36511,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.genshin.geo-samachurl.summary",
     "ja": "岩元素を扱うヒルチャールシャーマン。",
@@ -35429,7 +37325,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.genshin.fatui-detto-eejento-honoo.summary",
     "ja": "ファデュイのデットエージェントで、炎元素の刃や透明化を用いる精鋭エネミー。",
@@ -35519,10 +37418,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.genshin.fatui-miraa-meiden.body",
     "ja": "ファデュイに属する特殊儀杖兵士で、水元素を自在に操る。水鏡を操り、広範囲攻撃や拘束攻撃を多用し、水耐性が50％ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36258,6 +38154,33 @@ const block38: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fontaine-fuu-onion-soup.name",
+    "ja": "フォンテーヌ風オニオンスープ",
+    "context": "glossary genshin term fontaine-fuu-onion-soup: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fontaine-fuu-onion-soup.summary",
+    "ja": "フォンテーヌ廷でレシピを買える、星2の通常料理である。",
+    "context": "glossary genshin term fontaine-fuu-onion-soup: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fontaine-fuu-onion-soup.body",
+    "ja": "フォンテーヌ風オニオンスープは星2の通常料理で、レシピはフォンテーヌ廷のNPCルイから購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fontaine-fuu-onion-soup: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.floating-anemo-fungus.name",
     "ja": "プカプカ風キノコン",
     "context": "glossary genshin term floating-anemo-fungus: Japanese official term name",
@@ -36328,7 +38251,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.genshin.floating-hydro-fungus.body",
     "ja": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。水の泡を吐いて攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36449,10 +38375,7 @@ const block38: SourceText[] = [
     "protectedTokens": [
       "[[the-chasm|"
     ]
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.genshin.fort-fujitou.name",
     "ja": "藤兜砦",
@@ -36969,6 +38892,33 @@ const block39: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.furui-shokan.name",
+    "ja": "古い書巻",
+    "context": "glossary genshin term furui-shokan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furui-shokan.summary",
+    "ja": "世界任務で入手する、スケプティック団に伝わる古い文献。",
+    "context": "glossary genshin term furui-shokan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furui-shokan.body",
+    "ja": "世界任務「如是霊光一切示現」の完了後イベントで扱われる古い文献である。スケプティック団に代々伝わるものとされ、古く難解な文章のため内容を読み解きにくい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term furui-shokan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.furuutsunekutaa.name",
     "ja": "フルーツネクター",
     "context": "glossary genshin term furuutsunekutaa: Japanese official term name",
@@ -37214,7 +39164,10 @@ const block39: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
-  },
+  }
+];
+
+const block42: SourceText[] = [
   {
     "id": "term.genshin.funsho-dairei-no-keshin.name",
     "ja": "焚焼・大霊の化身",
@@ -37243,6 +39196,33 @@ const block39: SourceText[] = [
     "protectedTokens": [
       "[[natlan|"
     ]
+  },
+  {
+    "id": "term.genshin.bunshin-doufu.name",
+    "ja": "文心豆腐",
+    "context": "glossary genshin term bunshin-doufu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bunshin-doufu.summary",
+    "ja": "イベント「韶光撫月」でレシピを得た、星3の通常料理である。",
+    "context": "glossary genshin term bunshin-doufu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bunshin-doufu.body",
+    "ja": "文心豆腐は星3の通常料理で、レシピはイベント「韶光撫月」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bunshin-doufu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.funryu-dairei-no-keshin.name",
@@ -37364,10 +39344,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.genshin.bishui-plain.summary",
     "ja": "璃月北部の水豊かな平原地域である。",
@@ -38121,7 +40098,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.genshin.houjou-no-furuutsu-juusu.summary",
     "ja": "ナタの農場で作れる、星3の持続回復料理である。",
@@ -38292,10 +40272,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.genshin.treasure-hoarders-handyman.body",
     "ja": "財宝を狙う盗賊集団「宝盗団」の一員。シャベルを武器に戦う下っ端の構成員。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38628,6 +40605,33 @@ const block41: SourceText[] = [
     "id": "term.genshin.harbor-fish-burger.body",
     "ja": "ポートフィッシュバーガーは星3の通常料理で、レシピは「風止みの山」の精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term harbor-fish-burger: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pooto-fuu-torippu.name",
+    "ja": "ポート風トリップ",
+    "context": "glossary genshin term pooto-fuu-torippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pooto-fuu-torippu.summary",
+    "ja": "フォンテーヌ廷でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term pooto-fuu-torippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pooto-fuu-torippu.body",
+    "ja": "ポート風トリップは星3の通常料理で、レシピはフォンテーヌ廷「ホテル・ドゥボール」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pooto-fuu-torippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -39005,7 +41009,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.genshin.starfell-valley.body",
     "ja": "星落ちの谷は[[mondstadt|モンド]]北部の地域で、旅人が最初に足を踏み入れる一帯。[[mondstadt|モンド城]]や星落としの湖、千風の神殿などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39093,6 +41100,33 @@ const block41: SourceText[] = [
     "id": "term.genshin.hoshitake.body",
     "ja": "選択したキャラクターのHPを300回復する。料理にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term hoshitake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hoshiniku-no-itamenabe.name",
+    "ja": "干し肉の炒め鍋",
+    "context": "glossary genshin term hoshiniku-no-itamenabe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hoshiniku-no-itamenabe.summary",
+    "ja": "璃月港の「琉璃亭」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term hoshiniku-no-itamenabe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hoshiniku-no-itamenabe.body",
+    "ja": "干し肉の炒め鍋は星3の通常料理で、レシピは璃月港の「琉璃亭」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hoshiniku-no-itamenabe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -39209,10 +41243,7 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.genshin.hoppouhishi.name",
     "ja": "北方秘史",
@@ -39345,6 +41376,33 @@ const block42: SourceText[] = [
     "id": "term.genshin.pyro-specter.body",
     "ja": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term pyro-specter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.honoka-ni-kaoru-tegami.name",
+    "ja": "ほのかに香る手紙",
+    "context": "glossary genshin term honoka-ni-kaoru-tegami: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.honoka-ni-kaoru-tegami.summary",
+    "ja": "魔神任務で入手する、柊家のお嬢様が書いたとされる手紙。",
+    "context": "glossary genshin term honoka-ni-kaoru-tegami: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.honoka-ni-kaoru-tegami.body",
+    "ja": "魔神任務「離島脱出計画」で勘定奉行の足軽から入手する手紙である。柊家のお嬢様が自ら書いたものとされ、離島を巡る任務の手がかりになる文書である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term honoka-ni-kaoru-tegami: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -39598,6 +41656,33 @@ const block42: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.boroboro-na-note.name",
+    "ja": "ボロボロなノート",
+    "context": "glossary genshin term boroboro-na-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.boroboro-na-note.summary",
+    "ja": "魔神任務で見つける、昔話が記録された古びたノート。",
+    "context": "glossary genshin term boroboro-na-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.boroboro-na-note.body",
+    "ja": "魔神任務「過去は塵のごとし」で村で見つけるボロボロなノートである。年月の中に埋もれた人々の昔話が記録されており、村の過去をうかがわせる文書である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term boroboro-na-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.howaitoasshuzai.name",
     "ja": "ホワイトアッシュ材",
     "context": "glossary genshin term howaitoasshuzai: Japanese official term name",
@@ -39841,7 +41926,10 @@ const block42: SourceText[] = [
     "protectedTokens": [
       "[[belleau-region|"
     ]
-  },
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.genshin.ponkoro-wakkaringu.name",
     "ja": "ポンコロ・ワッカリング",
@@ -39891,6 +41979,33 @@ const block42: SourceText[] = [
     "id": "term.genshin.maaweotogenshairei.body",
     "ja": "マーウェと幻写霊は、ゲーム内の図鑑で読める書籍コレクションの一つ。マーウェと幻写霊を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term maaweotogenshairei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maite-no-note.name",
+    "ja": "マイテのノート",
+    "context": "glossary genshin term maite-no-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maite-no-note.summary",
+    "ja": "世界任務に登場する、カニ皇帝の観察記録を含むメモ。",
+    "context": "glossary genshin term maite-no-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maite-no-note.body",
+    "ja": "世界任務「鏡と迷宮と国王」に登場する、ホラガイの模様が描かれた紙に書かれたメモである。マイテがクーヴァキの影響を受けていないカニ皇帝を観察した記録で、未検証の主観的推測を多く含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term maite-no-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -40126,10 +42241,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.genshin.majikku-supesharu.summary",
     "ja": "ケンタッキーコラボイベントで獲得できた、星3の特殊な食べ物である。",
@@ -40734,7 +42846,10 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.genshin.miitorabaafesuta.summary",
     "ja": "食材を使って作る料理。",
@@ -40866,6 +42981,33 @@ const block43: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.prayers-for-destiny.name",
+    "ja": "水祭りの人",
+    "context": "glossary genshin term prayers-for-destiny: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-for-destiny.summary",
+    "ja": "受けた水元素付着の継続時間を短くする1セット効果の聖遺物セット。",
+    "context": "glossary genshin term prayers-for-destiny: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.prayers-for-destiny.body",
+    "ja": "星3から星4の聖遺物セットで、構成部位は理の冠のみである。1セット効果で受けた水元素付着の効果継続時間が40%短くなり、水元素付着が煩わしい戦闘で他のセットと併用しやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term prayers-for-destiny: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.miso-soup.name",
     "ja": "味噌汁",
     "context": "glossary genshin term miso-soup: Japanese official term name",
@@ -40887,6 +43029,33 @@ const block43: SourceText[] = [
     "id": "term.genshin.miso-soup.body",
     "ja": "味噌汁はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は豆腐x1と海草x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term miso-soup: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mitsujuu-chaashuu.name",
+    "ja": "蜜汁チャーシュー",
+    "context": "glossary genshin term mitsujuu-chaashuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mitsujuu-chaashuu.summary",
+    "ja": "璃月港の「万民堂」でレシピを買える、星1の持続回復料理である。",
+    "context": "glossary genshin term mitsujuu-chaashuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mitsujuu-chaashuu.body",
+    "ja": "蜜汁チャーシューはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は獣肉x1と砂糖x1で、レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mitsujuu-chaashuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -40941,6 +43110,33 @@ const block43: SourceText[] = [
     "id": "term.genshin.minagiru-hoshitake.body",
     "ja": "選択したキャラクターのHPを800回復する。スメールの星茸に雷元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term minagiru-hoshitake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mini-doubooru-keeki-kairyou.name",
+    "ja": "ミニドゥボールケーキ・改良版",
+    "context": "glossary genshin term mini-doubooru-keeki-kairyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mini-doubooru-keeki-kairyou.summary",
+    "ja": "伝説任務でレシピを得る、星4の通常料理である。",
+    "context": "glossary genshin term mini-doubooru-keeki-kairyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mini-doubooru-keeki-kairyou.body",
+    "ja": "ミニドゥボールケーキ・改良版は星4の通常料理で、レシピは伝説任務「ピエス・モンテの章・第一幕」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mini-doubooru-keeki-kairyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -41003,6 +43199,60 @@ const block43: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.minori-yutaka.name",
+    "ja": "実り豊か",
+    "context": "glossary genshin term minori-yutaka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minori-yutaka.summary",
+    "ja": "イベント「華々しき流年」でレシピを得た、星4の通常料理である。",
+    "context": "glossary genshin term minori-yutaka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minori-yutaka.body",
+    "ja": "実り豊かは星4の通常料理で、レシピはイベント「華々しき流年」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term minori-yutaka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-companionship.name",
+    "ja": "見守りの翼",
+    "context": "glossary genshin term wings-of-companionship: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-companionship.summary",
+    "ja": "共に空を飛ぶ願いが刻まれた風の翼の外観で、サービス開始時に配布されたデザイン。",
+    "context": "glossary genshin term wings-of-companionship: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-companionship.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、正式リリースを記念してプレイヤーへメールで配布された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-companionship: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.mirukiikinokokurisuputawaa.name",
     "ja": "ミルキーキノコクリスプタワー",
     "context": "glossary genshin term mirukiikinokokurisuputawaa: Japanese official term name",
@@ -41046,10 +43296,7 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block44: SourceText[] = [
+  },
   {
     "id": "term.genshin.millhaven.body",
     "ja": "ミルハーヴェンは[[windrest-peak|風止みの山]]にある小地域である。",
@@ -41137,6 +43384,33 @@ const block44: SourceText[] = [
     "id": "term.genshin.minto-no-ae-mono.body",
     "ja": "星2の料理。レシピの入手方法として「璃月港「万民堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term minto-no-ae-mono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-no-juuniku-maki.name",
+    "ja": "ミントの獣肉巻き",
+    "context": "glossary genshin term minto-no-juuniku-maki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-no-juuniku-maki.summary",
+    "ja": "璃月港の「万民堂」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term minto-no-juuniku-maki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.minto-no-juuniku-maki.body",
+    "ja": "ミントの獣肉巻きは星3の通常料理で、レシピは璃月港の「万民堂」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term minto-no-juuniku-maki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -41492,7 +43766,10 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.genshin.mushounokaminari.body",
     "ja": "無相の雷は、雷元素の高純度元素生命体で、モンドの達達ウパ山地に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -41840,6 +44117,33 @@ const block44: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.mumei-boukensha-no-note.name",
+    "ja": "無名冒険者のノート",
+    "context": "glossary genshin term mumei-boukensha-no-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mumei-boukensha-no-note.summary",
+    "ja": "世界任務で読める、オシカ・ナタでの冒険を記したノート。",
+    "context": "glossary genshin term mumei-boukensha-no-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mumei-boukensha-no-note.body",
+    "ja": "世界任務「流灰の国の迷える旅人」に登場するノートである。どの時代の冒険者が残したかは分からず、「オシカ・ナタ」での冒険経験が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mumei-boukensha-no-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.murasakisuishounokatamari.name",
     "ja": "紫水晶の塊",
     "context": "glossary genshin term murasakisuishounokatamari: Japanese official term name",
@@ -41888,6 +44192,33 @@ const block44: SourceText[] = [
     "id": "term.genshin.murasakichouchouuo.body",
     "ja": "京紫の模様を持ち群れで行動するチョウチョウウオ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term murasakichouchouuo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mura-no-hensen-kiroku.name",
+    "ja": "村の変遷記録",
+    "context": "glossary genshin term mura-no-hensen-kiroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mura-no-hensen-kiroku.summary",
+    "ja": "魔神任務で読める、村人の移住について記された書類。",
+    "context": "glossary genshin term mura-no-hensen-kiroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mura-no-hensen-kiroku.body",
+    "ja": "魔神任務「過去は塵のごとし」に登場する、村人に移住を知らせる書類である。魔神の残骸の影響により強制的に移住させられた経緯が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mura-no-hensen-kiroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -41979,10 +44310,7 @@ const block44: SourceText[] = [
     "protectedTokens": [
       "[[tezticatepetl-mountain-range|"
     ]
-  }
-];
-
-const block45: SourceText[] = [
+  },
   {
     "id": "term.genshin.brightcrown-canyon.name",
     "ja": "明冠峡谷",
@@ -42070,6 +44398,33 @@ const block45: SourceText[] = [
       "[[maiden-beloved|",
       "[[viridescent-venerer|"
     ]
+  },
+  {
+    "id": "term.genshin.fullmoon-egg.name",
+    "ja": "明月の玉子",
+    "context": "glossary genshin term fullmoon-egg: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fullmoon-egg.summary",
+    "ja": "璃月港の「新月軒」でレシピを買える、星3の通常料理である。",
+    "context": "glossary genshin term fullmoon-egg: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fullmoon-egg.body",
+    "ja": "明月の玉子は星3の通常料理で、レシピは璃月港の「新月軒」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fullmoon-egg: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.namecard.name",
@@ -42348,7 +44703,10 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.genshin.crimson-witch-of-flames.name",
     "ja": "燃え盛る炎の魔女",
@@ -42745,6 +45103,60 @@ const block45: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.yaki-kinoko-miito-piza.name",
+    "ja": "焼きキノコミートピザ",
+    "context": "glossary genshin term yaki-kinoko-miito-piza: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yaki-kinoko-miito-piza.summary",
+    "ja": "メールで配布された、星4の通常料理である。",
+    "context": "glossary genshin term yaki-kinoko-miito-piza: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yaki-kinoko-miito-piza.body",
+    "ja": "焼きキノコミートピザは星4の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yaki-kinoko-miito-piza: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yakisoba.name",
+    "ja": "焼きそば",
+    "context": "glossary genshin term yakisoba: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yakisoba.summary",
+    "ja": "稲妻の「志村屋」でレシピを買える、星2の復活料理である。",
+    "context": "glossary genshin term yakisoba: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yakisoba.body",
+    "ja": "焼きそばは復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを550回復する。材料は小麦粉x3、キャベツx2、獣肉x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yakisoba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.dreadshade-mire.name",
     "ja": "厄影の沼地",
     "context": "glossary genshin term dreadshade-mire: Japanese official term name",
@@ -42927,10 +45339,7 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block46: SourceText[] = [
+  },
   {
     "id": "term.genshin.veggie-pot-soup.summary",
     "ja": "ナド・クライの宝箱でレシピを得る、星3のHP回復料理である。",
@@ -43207,6 +45616,33 @@ const block46: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.mountainous-miscellany.name",
+    "ja": "山石閑談",
+    "context": "glossary genshin term mountainous-miscellany: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mountainous-miscellany.summary",
+    "ja": "魔神任務の合間に読める文書で、沈玉石と呼ばれる石にまつわる言い伝えを記したもの。",
+    "context": "glossary genshin term mountainous-miscellany: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.mountainous-miscellany.body",
+    "ja": "天衡山付近の湖にまつわる言い伝えなどが記された任務アイテムの文書である。Fandomの他言語表では日本語読みが Yamaishi Kandan と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term mountainous-miscellany: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.yamigakurenogeijuu.name",
     "ja": "山隠れの猊獣",
     "context": "glossary genshin term yamigakurenogeijuu: Japanese official term name",
@@ -43214,7 +45650,10 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block49: SourceText[] = [
   {
     "id": "term.genshin.yamigakurenogeijuu.summary",
     "ja": "強敵として戦うボスで、沈玉の谷の山中に隠れる猊獣と戦うフィールドボスである。",
@@ -43255,6 +45694,60 @@ const block46: SourceText[] = [
     "id": "term.genshin.yamasachi-no-men.body",
     "ja": "璃月の軽策荘にいるNPC小白からレシピを購入できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term yamasachi-no-men: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yama-to-umi-to-sora.name",
+    "ja": "山と海と空",
+    "context": "glossary genshin term yama-to-umi-to-sora: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yama-to-umi-to-sora.summary",
+    "ja": "ナタの宝箱でレシピを得る、星3の通常料理である。",
+    "context": "glossary genshin term yama-to-umi-to-sora: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yama-to-umi-to-sora.body",
+    "ja": "山と海と空は星3の通常料理で、レシピはオシカ・ナタの宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yama-to-umi-to-sora: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yama-to-umi-no-sho.name",
+    "ja": "山と海の書",
+    "context": "glossary genshin term yama-to-umi-no-sho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yama-to-umi-no-sho.summary",
+    "ja": "イベントで扱われる、古代冒険者レナードの手記。",
+    "context": "glossary genshin term yama-to-umi-no-sho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yama-to-umi-no-sho.body",
+    "ja": "イベント「帰らぬ熄星」や伝説任務「古星の運命の地」で扱われる手記である。古代冒険者レナードの手記で、長い時代を経て大部分は失われ、占星術で復元された版も存在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yama-to-umi-no-sho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -43315,6 +45808,33 @@ const block46: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.yamamori-kinoko.name",
+    "ja": "山盛りキノコ",
+    "context": "glossary genshin term yamamori-kinoko: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yamamori-kinoko.summary",
+    "ja": "世界任務でレシピを得る、星2の通常料理である。",
+    "context": "glossary genshin term yamamori-kinoko: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yamamori-kinoko.body",
+    "ja": "山盛りキノコは星2の通常料理で、レシピは世界任務「一炊の夢」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yamamori-kinoko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.archaic-petra.name",
@@ -43394,6 +45914,33 @@ const block46: SourceText[] = [
     "id": "term.genshin.yuugure-no-mi.body",
     "ja": "選択したキャラクターのHPを300回復する。料理や食材加工にも使える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term yuugure-no-mi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugure-berii-tii.name",
+    "ja": "夕暮れベリーティー",
+    "context": "glossary genshin term yuugure-berii-tii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugure-berii-tii.summary",
+    "ja": "メールで配布された、星3の通常料理である。",
+    "context": "glossary genshin term yuugure-berii-tii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yuugure-berii-tii.body",
+    "ja": "夕暮れベリーティーは星3の通常料理で、レシピはメールにて配布された。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yuugure-berii-tii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -43560,6 +46107,33 @@ const block46: SourceText[] = [
     "id": "term.genshin.mitternachts-waltz.body",
     "ja": "Lv.90時の基礎攻撃力は510。同レベルで物理ダメージを51.7%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term mitternachts-waltz: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-concealing-snow.name",
+    "ja": "雪隠れの翼",
+    "context": "glossary genshin term wings-of-concealing-snow: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-concealing-snow.summary",
+    "ja": "雪山を舞った猛禽が残した風の翼の外観で、冬忍びの樹への奉納報酬デザイン。",
+    "context": "glossary genshin term wings-of-concealing-snow: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-concealing-snow.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、ドラゴンスパインの冬忍びの樹への奉納レベルを上げることで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-concealing-snow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -43858,10 +46432,7 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block47: SourceText[] = [
+  },
   {
     "id": "term.genshin.molten-iron-fortress.body",
     "ja": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[nymphs-dream|水仙の夢]]」「[[vourukashas-glow|花海甘露の光]]」が入手でき、推奨元素は草である。地脈異常では草元素関連反応を起こすとチーム全員の元素熟知が150上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -43897,6 +46468,33 @@ const block47: SourceText[] = [
     "id": "term.genshin.old-mercs-pal.body",
     "ja": "最大レベル（Lv.70）の基礎攻撃力は243。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term old-mercs-pal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-leisurely-moments.name",
+    "ja": "余暇の翼",
+    "context": "glossary genshin term wings-of-leisurely-moments: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-leisurely-moments.summary",
+    "ja": "のんびりした食事を記念して作られた風の翼の外観で、コラボ配布デザイン。",
+    "context": "glossary genshin term wings-of-leisurely-moments: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-leisurely-moments.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、コラボ企画のゲーム内アイテムセットに含まれるデザインである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-leisurely-moments: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -43975,7 +46573,10 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block50: SourceText[] = [
   {
     "id": "term.genshin.nightweavers-looking-glass.body",
     "ja": "Lv.90時の基礎攻撃力は542。同レベルで[[elemental-mastery]]を265伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -44804,10 +47405,7 @@ const block47: SourceText[] = [
     "protectedTokens": [
       "[[tequemecan-valley|"
     ]
-  }
-];
-
-const block48: SourceText[] = [
+  },
   {
     "id": "term.genshin.people-of-the-springs.name",
     "ja": "流泉の衆",
@@ -44867,6 +47465,33 @@ const block48: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.wings-of-soaring-flame.name",
+    "ja": "燎原烈火の翼",
+    "context": "glossary genshin term wings-of-soaring-flame: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-soaring-flame.summary",
+    "ja": "ナタの認可と褒賞を示す風の翼の外観で、ナタの部族評判報酬デザイン。",
+    "context": "glossary genshin term wings-of-soaring-flame: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wings-of-soaring-flame.body",
+    "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、ナタの複数の部族で評判レベルを上げることで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wings-of-soaring-flame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ryoushi-toosuto.name",
     "ja": "漁師トースト",
     "context": "glossary genshin term ryoushi-toosuto: Japanese official term name",
@@ -44892,7 +47517,10 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block51: SourceText[] = [
   {
     "id": "term.genshin.ryocha-mangetsu.name",
     "ja": "良茶満月",
@@ -45091,6 +47719,33 @@ const block48: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.linling-anthology-poetry.name",
+    "ja": "霖鈴精選詩集",
+    "context": "glossary genshin term linling-anthology-poetry: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.linling-anthology-poetry.summary",
+    "ja": "霖鈴が自費出版した詩集で、依頼任務の完了後に得られる彼女のデビュー作。",
+    "context": "glossary genshin term linling-anthology-poetry: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.linling-anthology-poetry.body",
+    "ja": "霖鈴が自費で出版した詩集で、彼女のデビュー作であり自信作でもあるとされる任務アイテムである。Fandomの他言語表では日本語読みが Rinrei Seisen Shishuu と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term linling-anthology-poetry: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.rinretsu-dairei-no-keshin.name",
     "ja": "凛烈・大霊の化身",
     "context": "glossary genshin term rinretsu-dairei-no-keshin: Japanese official term name",
@@ -45232,6 +47887,33 @@ const block48: SourceText[] = [
     "protectedTokens": [
       "[[sumeru]]"
     ]
+  },
+  {
+    "id": "term.genshin.rune-no-chousa-note.name",
+    "ja": "ルネの調査ノート",
+    "context": "glossary genshin term rune-no-chousa-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rune-no-chousa-note.summary",
+    "ja": "世界任務に登場する、学者ルネが遺跡探索を記録したノート。",
+    "context": "glossary genshin term rune-no-chousa-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rune-no-chousa-note.body",
+    "ja": "世界任務「如是霊光一切示現」に登場する調査ノートである。地下遺跡を探索した過程や遺跡で得たさまざまな知識が詳しく記録されているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rune-no-chousa-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.lumidouce-elegy.name",
@@ -45754,10 +48436,7 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block49: SourceText[] = [
+  },
   {
     "id": "term.genshin.seasoned-hunters-bow.summary",
     "ja": "副ステータスを持たない★2の弓。",
@@ -45784,7 +48463,10 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block52: SourceText[] = [
   {
     "id": "term.genshin.retsuenkanozuishin.summary",
     "ja": "探索や製作に関係するアイテムで、燃える花の蕊で、烈焔花に水や氷元素を当てると採取できる素材である。",
@@ -46314,6 +48996,33 @@ const block49: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.roba-ni-natta-hito.name",
+    "ja": "ロバになった人",
+    "context": "glossary genshin term roba-ni-natta-hito: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.roba-ni-natta-hito.summary",
+    "ja": "世界任務で入手する、砂漠に伝わる話を載せた童話の本。",
+    "context": "glossary genshin term roba-ni-natta-hito: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.roba-ni-natta-hito.body",
+    "ja": "世界任務「かつて嘘をついた者」で入手する童話の本である。冒険者協会が集めたもので、砂漠に伝わる話が載っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term roba-ni-natta-hito: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.rohikeitto.name",
     "ja": "ロヒケイット",
     "context": "glossary genshin term rohikeitto: Japanese official term name",
@@ -46652,4 +49361,4 @@ const block49: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52];
