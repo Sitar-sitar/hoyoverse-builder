@@ -523,6 +523,37 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.city-of-gold.name",
+    "ja": "赤金の廃城",
+    "context": "glossary genshin term city-of-gold: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.city-of-gold.summary",
+    "ja": "スメールの聖遺物が入手できる祈聖秘境。拡散で風元素ダメージが上がる。",
+    "context": "glossary genshin term city-of-gold: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.city-of-gold.body",
+    "ja": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[desert-pavilion-chronicle|砂上の楼閣の史話]]」「[[flower-of-paradise-lost|楽園の絶花]]」が入手でき、推奨元素は風である。地脈異常では拡散反応を起こすとチーム全員の風元素ダメージが50%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term city-of-gold: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[desert-pavilion-chronicle|",
+      "[[flower-of-paradise-lost|",
+      "[[sumeru|"
+    ]
+  },
+  {
     "id": "term.genshin.staff-of-the-scarlet-sands.name",
     "ja": "赤砂の杖",
     "context": "glossary genshin term staff-of-the-scarlet-sands: Japanese official term name",
@@ -891,7 +922,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.ashavan-realm.summary",
     "ja": "スメール西部の雨林地域である。",
@@ -920,10 +954,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.ashapan.summary",
     "ja": "食材を使って作る料理。",
@@ -1132,6 +1163,114 @@ const block1: SourceText[] = [
     "id": "term.genshin.abisaruvishatsunomure.body",
     "ja": "アビサルヴィシャップの群れは、淵下宮の深海に棲むヴィシャップの群れと戦うフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term abisaruvishatsunomure: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-lector-fathomless-flames.name",
+    "ja": "アビスの詠唱者・淵炎",
+    "context": "glossary genshin term abyss-lector-fathomless-flames: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-lector-fathomless-flames.summary",
+    "ja": "アビス教団に属し、炎元素を操るアビスの詠唱者。",
+    "context": "glossary genshin term abyss-lector-fathomless-flames: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-lector-fathomless-flames.body",
+    "ja": "アビスの炎を駆使し経典の意義を追求している、アビス教団の魔物である。炎の烙印を付与する攻撃を持ち、烙印が爆発すると控えを含むチーム全員が侵蝕ダメージを受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term abyss-lector-fathomless-flames: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abisu-eishousha-shiden.name",
+    "ja": "アビスの詠唱者・紫電",
+    "context": "glossary genshin term abisu-eishousha-shiden: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abisu-eishousha-shiden.summary",
+    "ja": "アビス教団の詠唱者で、雷元素による攻撃を行う精鋭エネミー。",
+    "context": "glossary genshin term abisu-eishousha-shiden: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abisu-eishousha-shiden.body",
+    "ja": "アビス教団に属する詠唱者で、雷元素による攻撃を行う。雷球攻撃はキャラクターの元素エネルギーを消耗させ、体力が減ると元素シールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term abisu-eishousha-shiden: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abisu-no-shito-gekiryuu.name",
+    "ja": "アビスの使徒・激流",
+    "context": "glossary genshin term abisu-no-shito-gekiryuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abisu-no-shito-gekiryuu.summary",
+    "ja": "アビス教団の使徒で、水の刃による攻撃を行う精鋭エネミー。",
+    "context": "glossary genshin term abisu-no-shito-gekiryuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abisu-no-shito-gekiryuu.body",
+    "ja": "アビス教団に属する使徒で、水の刃による攻撃を行う。一部攻撃はキャラクターのクールタイムを増加させ、体力が減ると元素シールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term abisu-no-shito-gekiryuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-herald-frost-fall.name",
+    "ja": "アビスの使徒・落霜",
+    "context": "glossary genshin term abyss-herald-frost-fall: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-herald-frost-fall.summary",
+    "ja": "アビス教団に属し、氷元素を操るアビスの使徒。",
+    "context": "glossary genshin term abyss-herald-frost-fall: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-herald-frost-fall.body",
+    "ja": "氷霜の刃を操り戦う、アビス教団の魔物である。武器が暗く染まった状態で攻撃が命中すると、命中したキャラクターのスタミナが減少する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term abyss-herald-frost-fall: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -1702,7 +1841,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.amezaiku-furosutofin-iruka.body",
     "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1837,10 +1979,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.ameyalco-waters.body",
     "ja": "アメヤルコの水域は[[toyac-springs|トヤック源泉地]]にある小地域である。",
@@ -2134,6 +2273,64 @@ const block2: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[desert-of-hadramaveth|"
+    ]
+  },
+  {
+    "id": "term.genshin.relics-of-the-fallen-grace.name",
+    "ja": "荒れ果てた聖跡",
+    "context": "glossary genshin term relics-of-the-fallen-grace: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.relics-of-the-fallen-grace.summary",
+    "ja": "天賦育成素材が入手できる熟知秘境。超電導や星電導で雷ダメージを与える。",
+    "context": "glossary genshin term relics-of-the-fallen-grace: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.relics-of-the-fallen-grace.body",
+    "ja": "天賦育成素材の「慈愛」「不屈」「栄光」の教えの系統が曜日替わりで入手できる熟知秘境である。地脈異常では超電導や星電導を起こすと雷ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term relics-of-the-fallen-grace: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.derelict-masonry-dock.name",
+    "ja": "荒れ果てた創造の地",
+    "context": "glossary genshin term derelict-masonry-dock: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.derelict-masonry-dock.summary",
+    "ja": "ナタの聖遺物が入手できる祈聖秘境。落下攻撃で会心ダメージと攻撃力が上がる。",
+    "context": "glossary genshin term derelict-masonry-dock: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.derelict-masonry-dock.body",
+    "ja": "[[natlan|ナタ]]の祈聖秘境で、聖遺物「[[long-nights-oath|長き夜の誓い]]」「[[finale-of-the-deep-galleries|深廊の終曲]]」が入手できる。地脈異常では落下攻撃が命中したキャラクターの会心ダメージが30%、攻撃力が20%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term derelict-masonry-dock: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[finale-of-the-deep-galleries|",
+      "[[long-nights-oath|",
+      "[[natlan|"
     ]
   },
   {
@@ -2450,6 +2647,35 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.polychrome-tri-stars.name",
+    "ja": "異色三連星",
+    "context": "glossary genshin term polychrome-tri-stars: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.polychrome-tri-stars.summary",
+    "ja": "ナタの地方伝説で、ファデュイ先遣隊の3人から成る強敵の組。",
+    "context": "glossary genshin term polychrome-tri-stars: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.polychrome-tri-stars.body",
+    "ja": "[[natlan|ナタ]]の地方伝説で、ウィッツトリの丘の池の西に現れるファデュイ先遣隊である。氷銃・雷ハンマー・炎銃の3人全員を1回の戦闘で倒し切らないと撃破扱いにならない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term polychrome-tri-stars: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
+  },
+  {
     "id": "term.genshin.otherworldly-story.name",
     "ja": "異世界旅行記",
     "context": "glossary genshin term otherworldly-story: Japanese official term name",
@@ -2506,6 +2732,35 @@ const block2: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.iseki-juuki.name",
+    "ja": "遺跡重機",
+    "context": "glossary genshin term iseki-juuki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-juuki.summary",
+    "ja": "遺跡守衛より一回り大きい遺跡機械で、高出力のビームや強烈な近接攻撃を行う精鋭エネミー。",
+    "context": "glossary genshin term iseki-juuki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-juuki.body",
+    "ja": "古代文明の機械兵器である自律装置の一種で、[[ruin-guard|遺跡守衛]]より一回り大きい巨大な遺跡機械である。高出力のビームや巨体を活かした近接攻撃を行い、物理耐性が70％ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iseki-juuki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ruin-guard|"
+    ]
+  },
+  {
     "id": "term.genshin.ruin-guard.name",
     "ja": "遺跡守衛",
     "context": "glossary genshin term ruin-guard: Japanese official term name",
@@ -2527,6 +2782,90 @@ const block2: SourceText[] = [
     "id": "term.genshin.ruin-guard.body",
     "ja": "古代文明が残した人型の戦闘機械。腕を振り回す攻撃やミサイルを使う。頭部と背中のコアが弱点で、命中させると一定時間機能停止する。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term ruin-guard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block3: SourceText[] = [
+  {
+    "id": "term.genshin.iseki-junshisha.name",
+    "ja": "遺跡巡視者",
+    "context": "glossary genshin term iseki-junshisha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-junshisha.summary",
+    "ja": "蜂の行動を模した遺跡機兵で、3機のビットを従えて遠距離攻撃を行う精鋭エネミー。",
+    "context": "glossary genshin term iseki-junshisha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-junshisha.body",
+    "ja": "生物の形状を模した遺跡機兵の一種で、蜂の行動を模し、3機のビットを従える。遠距離攻撃がメインで、ビットを用いたレーザーやビームを撃つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iseki-junshisha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-senmetsusha.name",
+    "ja": "遺跡殲滅者",
+    "context": "glossary genshin term iseki-senmetsusha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-senmetsusha.summary",
+    "ja": "植物を模した遺跡機兵で、吸引爆破や潜行移動を行う精鋭エネミー。",
+    "context": "glossary genshin term iseki-senmetsusha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-senmetsusha.body",
+    "ja": "生物の形状を模した遺跡機兵の一種で、植物を模している。回転しながら地中へ潜る吸引爆破や、ダメージフィールドの展開などを行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iseki-senmetsusha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-teisatsusha.name",
+    "ja": "遺跡偵察者",
+    "context": "glossary genshin term iseki-teisatsusha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-teisatsusha.summary",
+    "ja": "クラゲを模した遺跡機兵で、持続ダメージを放つ玉のトラップを設置する精鋭エネミー。",
+    "context": "glossary genshin term iseki-teisatsusha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-teisatsusha.body",
+    "ja": "生物の形状を模した遺跡機兵の一種で、クラゲを模している。持続ダメージを放つ玉を設置するほか、爆発や回転攻撃などの近接攻撃を使用する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iseki-teisatsusha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -2558,6 +2897,62 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-boueisha.name",
+    "ja": "遺跡防衛者",
+    "context": "glossary genshin term iseki-boueisha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-boueisha.summary",
+    "ja": "節足動物を模した遺跡機兵で、シールドを張って防御を固める精鋭エネミー。",
+    "context": "glossary genshin term iseki-boueisha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iseki-boueisha.body",
+    "ja": "生物の形状を模した遺跡機兵の一種で、節足動物を模している。前脚にシールドを展開して身を守り、飛びかかりやレーザーで攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iseki-boueisha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yseult.name",
+    "ja": "イゾルト",
+    "context": "glossary genshin term yseult: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yseult.summary",
+    "ja": "「コールドハンド」の異名を持つ、フォンテーヌの地方伝説のファデュイ・氷霜の従者。",
+    "context": "glossary genshin term yseult: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yseult.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、イースト・エスス山麓にある滝の上の南東側に現れるファデュイ・氷霜の従者である。各攻撃をコンボのように連続で繰り出し、命の契約を付与する攻撃を使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yseult: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.heretics-molten-blade.name",
@@ -2732,6 +3127,35 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.ancient-watchtower.name",
+    "ja": "古の眺望台",
+    "context": "glossary genshin term ancient-watchtower: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-watchtower.summary",
+    "ja": "ナタの武器突破素材が入手できる煉武秘境。夜魂バーストで与ダメージが上がる。",
+    "context": "glossary genshin term ancient-watchtower: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-watchtower.body",
+    "ja": "[[natlan|ナタ]]の煉武秘境で、武器突破素材の灼心を捧げる恐怖・狂乱の聖主の腐敗・神秘なる煙の思考の系統が曜日替わりで入手できる。地脈異常では夜魂バーストが発生すると与ダメージが35%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ancient-watchtower: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
+  },
+  {
     "id": "term.genshin.inutonibunnoichi.name",
     "ja": "犬と二分の一",
     "context": "glossary genshin term inutonibunnoichi: Japanese official term name",
@@ -2784,10 +3208,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.genshin.bond-of-life.name",
     "ja": "命の契約",
@@ -3268,6 +3689,35 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.dobharcu.name",
+    "ja": "隠者の王・ドアーチュ",
+    "context": "glossary genshin term dobharcu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dobharcu.summary",
+    "ja": "伝説の守護者と称される、フォンテーヌの地方伝説のプクプク獣。",
+    "context": "glossary genshin term dobharcu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dobharcu.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、希望の道の外周部西側に現れるプクプク獣である。透明化して攻撃してくるため、プクプク獣亜種の音波を当てて姿を現させる必要がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dobharcu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.vanarana.name",
     "ja": "ヴァナラーナ",
     "context": "glossary genshin term vanarana: Japanese official term name",
@@ -3275,7 +3725,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.vanarana.summary",
     "ja": "アランナラが住む夢のような森である。",
@@ -3378,6 +3831,33 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.vishappu-iwa.name",
+    "ja": "ヴィシャップ・岩",
+    "context": "glossary genshin term vishappu-iwa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vishappu-iwa.summary",
+    "ja": "璃月に生息する岩元素のヴィシャップの成体で、採取物の元素の力を借りて攻撃する精鋭エネミー。",
+    "context": "glossary genshin term vishappu-iwa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vishappu-iwa.body",
+    "ja": "璃月に生息する岩元素のヴィシャップの成体である。霧氷花や電気水晶などの採取物付近に生息し、元素の力を借りて攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term vishappu-iwa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.vissudha-field.name",
@@ -3608,6 +4088,33 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.lost-mooncourt.name",
+    "ja": "失われた月の庭",
+    "context": "glossary genshin term lost-mooncourt: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lost-mooncourt.summary",
+    "ja": "武器突破素材が入手できる煉武秘境。開花系反応のダメージが大きく上がる。",
+    "context": "glossary genshin term lost-mooncourt: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lost-mooncourt.body",
+    "ja": "武器突破素材の奇妙な装置の欠片・長夜の灯火の余燼・極北の末裔の零落の系統が曜日替わりで入手できる煉武秘境である。地脈異常では開花・超開花・烈開花のダメージが150%、月開花のダメージが50%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term lost-mooncourt: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.lost-nursery.name",
     "ja": "失われた苗畑",
     "context": "glossary genshin term lost-nursery: Japanese official term name",
@@ -3724,6 +4231,36 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.tower-of-abject-pride.name",
+    "ja": "有頂の塔",
+    "context": "glossary genshin term tower-of-abject-pride: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tower-of-abject-pride.summary",
+    "ja": "スメールの武器突破素材が入手できる煉武秘境。原激化で敵の耐性が下がる。",
+    "context": "glossary genshin term tower-of-abject-pride: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tower-of-abject-pride.body",
+    "ja": "[[sumeru|スメール]]の[[ashavan-realm|アシャヴァンレルム]]南東部にある煉武秘境で、武器突破素材の静謐な森のしずく・オアシスガーデン・烈日権威の系統が曜日替わりで入手できる。地脈異常では原激化状態の敵の全元素耐性が20%下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tower-of-abject-pride: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ashavan-realm|",
+      "[[sumeru|"
+    ]
+  },
+  {
     "id": "term.genshin.udon.name",
     "ja": "うどん",
     "context": "glossary genshin term udon: Japanese official term name",
@@ -3731,10 +4268,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.udon.summary",
     "ja": "食材を使って作る料理。",
@@ -3924,6 +4458,35 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.everfrozen-earth.name",
+    "ja": "永結の凍土",
+    "context": "glossary genshin term everfrozen-earth: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.everfrozen-earth.summary",
+    "ja": "スネージナヤの地域の一つで、首都スネージナヤ・グラードやコロレフスキー劇場がある凍土。",
+    "context": "glossary genshin term everfrozen-earth: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.everfrozen-earth.body",
+    "ja": "[[snezhnaya|スネージナヤ]]の地域の一つである。最大の都市であるスネージナヤ・グラードやコロレフスキー劇場、セントラルステーション、スネージナヤパレスなどが所在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term everfrozen-earth: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
     "id": "term.genshin.flute-of-ezpitzal.name",
     "ja": "エズピツァルの笛",
     "context": "glossary genshin term flute-of-ezpitzal: Japanese official term name",
@@ -4106,7 +4669,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.erinnyes-forest.body",
     "ja": "エリニュス山林地区は[[fontaine|フォンテーヌ]]北東部の山林地域。湖の精霊の伝説が残る一帯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4175,6 +4741,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.eremite-akkusu.name",
+    "ja": "エルマイト旅団・アックス",
+    "context": "glossary genshin term eremite-akkusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-akkusu.summary",
+    "ja": "小さな斧を持ったエルマイト旅団の女傭兵で、斧による物理攻撃を行う敵。",
+    "context": "glossary genshin term eremite-akkusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-akkusu.body",
+    "ja": "エルマイト旅団に属する女傭兵で、小さな斧を振るって戦う。斧で攻撃してくるほか、時々砂をまいてくる行動も取る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term eremite-akkusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.eremite-crossbow.name",
     "ja": "エルマイト旅団・クロスボウ",
     "context": "glossary genshin term eremite-crossbow: Japanese official term name",
@@ -4223,6 +4816,60 @@ const block4: SourceText[] = [
     "id": "term.genshin.eremite-galehunter.body",
     "ja": "スメールの砂漠地帯を拠点とする傭兵集団「エルマイト旅団」の一員。風元素の矢を放ち、霊獣を呼び出すことがある上位の傭兵。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term eremite-galehunter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-sandouootaa.name",
+    "ja": "エルマイト旅団・サンドウォーター",
+    "context": "glossary genshin term eremite-sandouootaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-sandouootaa.summary",
+    "ja": "水元素攻撃を行うエルマイト旅団の上位種で、魔化状態になると攻撃が強化される敵。",
+    "context": "glossary genshin term eremite-sandouootaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-sandouootaa.body",
+    "ja": "エルマイト旅団の上位種の女傭兵で、水元素攻撃を行う近接攻撃がメインの敵である。HPが減ると悪霊解放で魔化状態となり、攻撃の威力と範囲が拡大する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term eremite-sandouootaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-sandoroamasutaa.name",
+    "ja": "エルマイト旅団・サンドロアマスター",
+    "context": "glossary genshin term eremite-sandoroamasutaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-sandoroamasutaa.summary",
+    "ja": "法器と炎を自在に操るエルマイト旅団の神託者で、遠隔攻撃を行う敵。",
+    "context": "glossary genshin term eremite-sandoroamasutaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-sandoroamasutaa.body",
+    "ja": "エルマイト旅団に属する神託者で、法器と炎を操って遠隔攻撃で相手を寄せ付けずに戦う。魔化状態になると炎の魔蠍を召喚し、同時攻撃を行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term eremite-sandoroamasutaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -4331,6 +4978,60 @@ const block4: SourceText[] = [
     "id": "term.genshin.eremite-days-thunder.body",
     "ja": "スメールの砂漠地帯を拠点とする傭兵集団「エルマイト旅団」の一員。雷元素の術を使い、霊獣を呼び出すことがある上位の傭兵。注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term eremite-days-thunder: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-furooraruringudansaa.name",
+    "ja": "エルマイト旅団・フローラルリングダンサー",
+    "context": "glossary genshin term eremite-furooraruringudansaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-furooraruringudansaa.summary",
+    "ja": "チャクラムを持つエルマイト旅団の女傭兵で、多彩な草元素攻撃を行う敵。",
+    "context": "glossary genshin term eremite-furooraruringudansaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-furooraruringudansaa.body",
+    "ja": "エルマイト旅団に属する女傭兵で、チャクラムで敵対者を斬り裂く。多彩な草元素攻撃を行い、遠近両用の攻撃やワープまで駆使する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term eremite-furooraruringudansaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-bekudokoruban.name",
+    "ja": "エルマイト旅団・ベクドコルバン",
+    "context": "glossary genshin term eremite-bekudokoruban: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-bekudokoruban.summary",
+    "ja": "ベクドコルバンを持ち、突進や薙ぎ払いからの振り下ろしで攻撃するエルマイト旅団の敵。",
+    "context": "glossary genshin term eremite-bekudokoruban: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremite-bekudokoruban.body",
+    "ja": "エルマイト旅団に属する敵で、ベクドコルバンと呼ばれる武器を持っている。距離に応じて、突進からの振り下ろしや、水平に薙ぎ払ってから振り下ろす攻撃を使い分ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term eremite-bekudokoruban: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -4617,6 +5318,35 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.flamefeather-valley.name",
+    "ja": "焔翼の谷",
+    "context": "glossary genshin term flamefeather-valley: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flamefeather-valley.summary",
+    "ja": "スネージナヤの地域の一つである谷。",
+    "context": "glossary genshin term flamefeather-valley: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flamefeather-valley.body",
+    "ja": "[[snezhnaya|スネージナヤ]]の地域の一つである。スネージナヤ西部にあり、白樺の雪葬地や霜つく峰などとともに地域共通のギミックが置かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flamefeather-valley: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
     "id": "term.genshin.oina-beach.name",
     "ja": "オイナ海岸",
     "context": "glossary genshin term oina-beach: Japanese official term name",
@@ -4662,10 +5392,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.ougonoujuu.body",
     "ja": "黄金王獣は、異界から来た獣域ウルブズの王で、稲妻の鶴観に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4873,7 +5600,10 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[element|"
     ]
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.genshin.large-electro-slime.name",
     "ja": "大型雷スライム",
@@ -5074,6 +5804,35 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ocean-circuit-judge.name",
+    "ja": "オーシャン巡回法官",
+    "context": "glossary genshin term ocean-circuit-judge: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ocean-circuit-judge.summary",
+    "ja": "「巨大なカニの敵」の異名を持つ、フォンテーヌの地方伝説の重甲ヤドカニ。",
+    "context": "glossary genshin term ocean-circuit-judge: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ocean-circuit-judge.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、水中のエリナスの頭部の近くに現れる重甲ヤドカニである。回転体当たりや弾の打ち返しによるカウンターなど、鉄皮の子爵と同様の戦い方をする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ocean-circuit-judge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.oowan-no-ocha.name",
@@ -5604,10 +6363,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.kaitoutonanteirenbooburoochinonazo.name",
     "ja": "怪盗と名探偵:レインボーブローチの謎",
@@ -5780,7 +6536,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.kausa.summary",
     "ja": "食材を使って作る料理。",
@@ -6521,10 +7280,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.kazeyaminohana.summary",
     "ja": "探索や製作に関係するアイテムで、モンド北部に自生する華やかな花で、調香の原料にもなる食材である。",
@@ -6702,7 +7458,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.old-vanarana.body",
     "ja": "かつてのヴァナラーナは[[sumeru|失われた苗畑]]にある小地域である。",
@@ -6769,6 +7528,35 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.crab-tsar.name",
+    "ja": "カニ皇帝",
+    "context": "glossary genshin term crab-tsar: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.crab-tsar.summary",
+    "ja": "「宮殿の主」と呼ばれる、ナド・クライの地方伝説の岩ヤドカニ。",
+    "context": "glossary genshin term crab-tsar: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.crab-tsar.body",
+    "ja": "[[nod-krai|ナド・クライ]]の地方伝説で、ヒーシ島地下のカニの王の宮殿で挑戦できる岩ヤドカニである。「寄生の種」をばら撒いて攻撃し、開花系の反応を当てた種をぶつけることで大技を阻止できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term crab-tsar: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
   },
   {
     "id": "term.genshin.kanimiso-doufu.name",
@@ -7461,10 +8249,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.karikarichikinbaagaa.body",
     "ja": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7560,6 +8345,33 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.shatterstone-breacher-primus.name",
+    "ja": "瓦礫ブリーチャープリムス",
+    "context": "glossary genshin term shatterstone-breacher-primus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shatterstone-breacher-primus.summary",
+    "ja": "フォンテーヌのエリナス一帯に現れる、岩元素のブリーチャープリムス。",
+    "context": "glossary genshin term shatterstone-breacher-primus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shatterstone-breacher-primus.body",
+    "ja": "瓦礫のような姿をした自律装置めいた奇妙な存在で、図鑑ではアビスに分類される。瓦礫は岩元素の個体で、ストレス状態以外の攻撃は物理属性である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shatterstone-breacher-primus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.withering-purpurbloom.name",
     "ja": "枯れ紫菖",
     "context": "glossary genshin term withering-purpurbloom: Japanese official term name",
@@ -7587,7 +8399,10 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[natlan]]"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.genshin.luxurious-sea-lord.name",
     "ja": "銜玉の海皇",
@@ -8065,6 +8880,35 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fading-veteran.name",
+    "ja": "消えゆく老兵",
+    "context": "glossary genshin term fading-veteran: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fading-veteran.summary",
+    "ja": "「大艦隊の墓守」の異名を持つ、フォンテーヌの地方伝説のプクプク獣。",
+    "context": "glossary genshin term fading-veteran: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fading-veteran.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、エルトン海溝南側に現れるプクプク獣である。透明化して攻撃してくる点など、戦い方は隠者の王・ドアーチュと同様である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fading-veteran: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.wish.name",
     "ja": "祈願",
     "context": "glossary genshin term wish: Japanese official term name",
@@ -8398,10 +9242,7 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[serenitea-pot]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.kipumaki-cliff.name",
     "ja": "キプマキの崖",
@@ -8495,7 +9336,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.retracing-bolide.summary",
     "ja": "シールドが強化され、シールド中の攻撃を伸ばせる聖遺物セット。",
@@ -9225,6 +10069,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.overgrown-breacher-primus.name",
+    "ja": "狂蔓ブリーチャープリムス",
+    "context": "glossary genshin term overgrown-breacher-primus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.overgrown-breacher-primus.summary",
+    "ja": "フォンテーヌのエリナス一帯に現れる、草元素のブリーチャープリムス。",
+    "context": "glossary genshin term overgrown-breacher-primus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.overgrown-breacher-primus.body",
+    "ja": "瓦礫のような姿をした自律装置めいた奇妙な存在で、図鑑ではアビスに分類される。狂蔓は草元素の個体で、元素反応やアルケーの攻撃で中断できるストレス状態（元素シールド）を取る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term overgrown-breacher-primus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.the-chasm-main-mining-area.name",
     "ja": "巨淵主鉱区",
     "context": "glossary genshin term the-chasm-main-mining-area: Japanese official term name",
@@ -9319,10 +10190,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.serpents-cave.summary",
     "ja": "層岩巨淵・地下鉱区にある小地域である。",
@@ -9387,7 +10255,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.gyoniku-no-yakimen.body",
     "ja": "星2の料理。レシピは璃月港の「新月軒」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10252,10 +11123,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.kujou-encampment.body",
     "ja": "九条陣屋は神無塚にある幕府軍の陣屋。海祇島の抵抗軍との戦いの前線拠点である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10318,7 +11186,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.guppii.name",
     "ja": "グッピー",
@@ -11175,10 +12046,7 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[bloom]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.lunar-charged.name",
     "ja": "月感電",
@@ -11245,7 +12113,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.crystallize.summary",
     "ja": "岩元素が特定の元素と反応して欠片を生む効果。",
@@ -11495,6 +12366,35 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kenzou-tokkagata-mashinarii.name",
+    "ja": "建造特化型マシナリー",
+    "context": "glossary genshin term kenzou-tokkagata-mashinarii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kenzou-tokkagata-mashinarii.summary",
+    "ja": "建築工事や発掘調査に用いられる重機のようなマシナリーで、マシナリーの中で最もHPが多い敵。",
+    "context": "glossary genshin term kenzou-tokkagata-mashinarii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kenzou-tokkagata-mashinarii.body",
+    "ja": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの一種で、建築工事や発掘調査に用いられる重機のような形状をしている。プネウマの個体は炎元素を纏った回転ノコギリを使い、ウーシアの個体は氷元素の弾丸を連続射出する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kenzou-tokkagata-mashinarii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.energy.name",
@@ -12146,10 +13046,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.koukatsunakonpore.summary",
     "ja": "図鑑に収められる書籍で、狡猾なコンポレを描く物語を扱う。",
@@ -12185,7 +13082,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.atk.body",
     "ja": "戦闘天賦のダメージ計算で基本的に参照されるステータスで、基礎攻撃力に割合や実数の補正を加えて算出される。一部の天賦は攻撃力ではなくHP上限や防御力、[[elemental-mastery|元素熟知]]を参照する。攻撃力への同種の補正は加算され、元素ダメージバフなど別種の補正とは乗算の関係になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12250,6 +13150,35 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kouken-tokkagata-mashinarii.name",
+    "ja": "攻堅特化型マシナリー",
+    "context": "glossary genshin term kouken-tokkagata-mashinarii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kouken-tokkagata-mashinarii.summary",
+    "ja": "近距離型の人間型戦闘マシナリーで、プネウマとウーシアで異なる元素攻撃を行う敵。",
+    "context": "glossary genshin term kouken-tokkagata-mashinarii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kouken-tokkagata-mashinarii.body",
+    "ja": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの上位種で、近距離型の人間型戦闘マシナリーである。プネウマの個体は炎元素を纏わせた棒状の武器を、ウーシアの個体は雷元素を伴う盾を用いて攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kouken-tokkagata-mashinarii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.kouzankokenroku.name",
@@ -12356,6 +13285,33 @@ const block13: SourceText[] = [
     "id": "term.genshin.koushinryou.body",
     "ja": "乾燥したハッラの実から作る、料理に豊かな風味を与える調味料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term koushinryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.synthetic-beast-flugel-leve.name",
+    "ja": "合成獣・フリューゲルレーヴェ",
+    "context": "glossary genshin term synthetic-beast-flugel-leve: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.synthetic-beast-flugel-leve.summary",
+    "ja": "雷・風を使うフィールドBOSS。Ver.7.0で実装された。",
+    "context": "glossary genshin term synthetic-beast-flugel-leve: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.synthetic-beast-flugel-leve.body",
+    "ja": "雷と風を使うフィールドBOSSで、Ver.7.0にて実装された。スレトモロスクから北西、あるいはザーリャ駅から南西に歩いた先におり、近くにワープポイントがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term synthetic-beast-flugel-leve: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -12558,6 +13514,37 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.domain-of-guyun.name",
+    "ja": "孤雲凌霄の処",
+    "context": "glossary genshin term domain-of-guyun: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.domain-of-guyun.summary",
+    "ja": "璃月の聖遺物が入手できる祈聖秘境。超電導で衝撃波を放つ。",
+    "context": "glossary genshin term domain-of-guyun: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.domain-of-guyun.body",
+    "ja": "[[liyue|璃月]]の[[guyun-stone-forest|孤雲閣]]にある祈聖秘境で、聖遺物「[[retracing-bolide|逆飛びの流星]]」などが入手でき、推奨元素は雷である。最高難度の地脈異常では超電導反応を起こすとエネルギー衝撃を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term domain-of-guyun: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[guyun-stone-forest|",
+      "[[liyue|",
+      "[[retracing-bolide|"
+    ]
+  },
+  {
     "id": "term.genshin.koohiibabaroa.name",
     "ja": "コーヒーババロア",
     "context": "glossary genshin term koohiibabaroa: Japanese official term name",
@@ -12751,6 +13738,35 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.homesick-lone-wolf.name",
+    "ja": "故郷を偲ぶ孤独の狼",
+    "context": "glossary genshin term homesick-lone-wolf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.homesick-lone-wolf.summary",
+    "ja": "「荒野の潦牙」の異名を持つ、ナド・クライの地方伝説の集光の凛狼。",
+    "context": "glossary genshin term homesick-lone-wolf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.homesick-lone-wolf.body",
+    "ja": "[[nod-krai|ナド・クライ]]の地方伝説で、煙雲の山の広間に現れる集光の凛狼である。通常種と異なり風元素を扱い、戦闘中は氷元素シールドを持つ「先祖の狼魂」を召喚して共に戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term homesick-lone-wolf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.black-tassel.name",
     "ja": "黒纓槍",
     "context": "glossary genshin term black-tassel: Japanese official term name",
@@ -12942,6 +13958,65 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.luachra-the-brilliant.name",
+    "ja": "極彩色のルケア",
+    "context": "glossary genshin term luachra-the-brilliant: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.luachra-the-brilliant.summary",
+    "ja": "「楽園」の守護者と呼ばれる、フォンテーヌの地方伝説のチェルビックアプリシア。",
+    "context": "glossary genshin term luachra-the-brilliant: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.luachra-the-brilliant.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、リフィー地区水中の「千年真珠の海駿王庭」への入り口の北西側に現れる。追尾する泡攻撃や回転突進を行い、力を溜めている間にボウシ爆弾を当てると攻撃を阻止できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term luachra-the-brilliant: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
+    "id": "term.genshin.black-serpent-knight-windcutter.name",
+    "ja": "黒蛇騎士・斬風の剣",
+    "context": "glossary genshin term black-serpent-knight-windcutter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.black-serpent-knight-windcutter.summary",
+    "ja": "黒蛇衆の頭領で、蛇腹剣と風元素を操る黒蛇騎士。",
+    "context": "glossary genshin term black-serpent-knight-windcutter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.black-serpent-knight-windcutter.body",
+    "ja": "かつて身分の高い衛兵であり、「至真の術」と呼ばれる剣術で王家の敵を薙ぎ払ってきた黒蛇衆の頭領である。全ての攻撃が風元素であり、攻撃がシールドに命中するとワープによる緊急回避の能力を得る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term black-serpent-knight-windcutter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block15: SourceText[] = [
+  {
     "id": "term.genshin.athame-artis.name",
     "ja": "黒蝕",
     "context": "glossary genshin term athame-artis: Japanese official term name",
@@ -13075,10 +14150,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.gogo-no-pankeeki.body",
     "ja": "モンドの「鹿狩り」でレシピを購入できる復活系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13087,6 +14159,36 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cocijo.name",
+    "ja": "コシーホ",
+    "context": "glossary genshin term cocijo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cocijo.summary",
+    "ja": "「雲から降り立った精霊」と呼ばれる、ナタの地方伝説のテントガメ。",
+    "context": "glossary genshin term cocijo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cocijo.body",
+    "ja": "[[natlan|ナタ]]の地方伝説で、[[ameyalco-waters|アメヤルコの水域]]の七天神像南東の広場に、付近の電気水晶をすべて破壊すると現れるテントガメである。雷攻撃を扱い、攻撃を当て続けると雷棘のバリアを展開して強化される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cocijo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ameyalco-waters|",
+      "[[natlan|"
+    ]
   },
   {
     "id": "term.genshin.sacrificial-jade.name",
@@ -13115,6 +14217,35 @@ const block14: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[crit-rate]]"
+    ]
+  },
+  {
+    "id": "term.genshin.volkodlak-tundra.name",
+    "ja": "古獣の氷原",
+    "context": "glossary genshin term volkodlak-tundra: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-tundra.summary",
+    "ja": "スネージナヤの地域の一つで、スレトモロスクやザーリャ駅がある氷原。",
+    "context": "glossary genshin term volkodlak-tundra: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-tundra.body",
+    "ja": "[[snezhnaya|スネージナヤ]]の地域の一つである。スレトモロスクや狩人の小屋、ザーリャ駅などがあり、一部地域は魔神任務第七章・第一幕の進行で探索できるようになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term volkodlak-tundra: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
     ]
   },
   {
@@ -13229,6 +14360,64 @@ const block14: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[erinnyes-forest|"
+    ]
+  },
+  {
+    "id": "term.genshin.vivianne-of-the-lake.name",
+    "ja": "湖辺のヴィヴィアン",
+    "context": "glossary genshin term vivianne-of-the-lake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vivianne-of-the-lake.summary",
+    "ja": "「裂け目を鎮圧した湖中の幻霊」と呼ばれる、フォンテーヌの地方伝説の濁水噴出の幻霊。",
+    "context": "glossary genshin term vivianne-of-the-lake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vivianne-of-the-lake.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、フォンテーヌ廷北側のアクアロード・カーレス線の切れ目のすぐ東に現れる遠距離型の濁水噴出の幻霊である。水塊大砲や水レーザーなどの攻撃が強化されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term vivianne-of-the-lake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
+    "id": "term.genshin.ninianne-of-the-lake.name",
+    "ja": "湖辺のニニアン",
+    "context": "glossary genshin term ninianne-of-the-lake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ninianne-of-the-lake.summary",
+    "ja": "「裂け目を鎮圧した湖中の幻霊」と呼ばれる、フォンテーヌの地方伝説の濁水粉砕の幻霊。",
+    "context": "glossary genshin term ninianne-of-the-lake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ninianne-of-the-lake.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、エリナス北西側に現れる近接型の濁水粉砕の幻霊である。ハンマーの回転や叩きつけから3方向へ水の衝撃波を放つなど、通常種より大幅に強化されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ninianne-of-the-lake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
     ]
   },
   {
@@ -13366,6 +14555,35 @@ const block14: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[minlin|"
+    ]
+  },
+  {
+    "id": "term.genshin.the-korolevskiy-theater.name",
+    "ja": "コロレフスキー劇場",
+    "context": "glossary genshin term the-korolevskiy-theater: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.the-korolevskiy-theater.summary",
+    "ja": "永結の凍土のスネージナヤ・グラードにある劇場。",
+    "context": "glossary genshin term the-korolevskiy-theater: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.the-korolevskiy-theater.body",
+    "ja": "[[everfrozen-earth|永結の凍土]]のスネージナヤ・グラードにある劇場である。劇場内にはスネージナヤ・ヴェストニーク日報のスタンドが置かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term the-korolevskiy-theater: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[everfrozen-earth|"
     ]
   },
   {
@@ -13747,7 +14965,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.zaitounmomo.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -13998,6 +15219,33 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.inverted-glacier.name",
+    "ja": "逆さまの氷河",
+    "context": "glossary genshin term inverted-glacier: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.inverted-glacier.summary",
+    "ja": "聖遺物が入手できる祈聖秘境。氷元素関連反応で元素熟知が大きく上がる。",
+    "context": "glossary genshin term inverted-glacier: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.inverted-glacier.body",
+    "ja": "聖遺物が入手できる祈聖秘境で、推奨元素は氷・雷・風である。地脈異常では氷元素関連反応を起こすと元素熟知が250上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term inverted-glacier: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sakufuushuu.name",
     "ja": "朔風集",
     "context": "glossary genshin term sakufuushuu: Japanese official term name",
@@ -14023,10 +15271,7 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.whispering-woods.name",
     "ja": "囁きの森",
@@ -14453,6 +15698,35 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.court-of-flowing-sand.name",
+    "ja": "砂流ノ庭",
+    "context": "glossary genshin term court-of-flowing-sand: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.court-of-flowing-sand.summary",
+    "ja": "稲妻の武器突破素材が入手できる煉武秘境。結晶の欠片の獲得で衝撃波を放つ。",
+    "context": "glossary genshin term court-of-flowing-sand: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.court-of-flowing-sand.body",
+    "ja": "[[inazuma|稲妻]]の煉武秘境で、武器突破素材の遠海夷地・鳴神御霊・今昔劇画の系統が曜日替わりで入手できる。地脈異常ではシールド強度が40%上がり、結晶の欠片を獲得すると衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term court-of-flowing-sand: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inazuma|"
+    ]
+  },
+  {
     "id": "term.genshin.the-sands-of-three-canals.name",
     "ja": "「三運河の地」",
     "context": "glossary genshin term the-sands-of-three-canals: Japanese official term name",
@@ -14641,7 +15915,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.sangonomiya-shrine.body",
     "ja": "珊瑚宮は海祇島の中心にある宮殿。現人神の巫女が治める海祇島の政庁である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14784,6 +16061,33 @@ const block15: SourceText[] = [
     "id": "term.genshin.wavebreakers-fin.body",
     "ja": "Lv.90の基礎攻撃力は620。同レベルで攻撃力を13.8%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term wavebreakers-fin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thorny-crown-of-the-mountain-wind.name",
+    "ja": "山風の荊冠",
+    "context": "glossary genshin term thorny-crown-of-the-mountain-wind: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thorny-crown-of-the-mountain-wind.summary",
+    "ja": "聖遺物が入手できる祈聖秘境。通常攻撃や重撃で重撃と元素スキルが強化される。",
+    "context": "glossary genshin term thorny-crown-of-the-mountain-wind: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thorny-crown-of-the-mountain-wind.body",
+    "ja": "聖遺物が入手できる祈聖秘境で、推奨元素は風・氷・炎である。地脈異常では通常攻撃や重撃に関連して重撃と元素スキルのダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term thorny-crown-of-the-mountain-wind: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -14963,10 +16267,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.jientoru-shiiburiizu.summary",
     "ja": "食材を使って作る料理。",
@@ -15039,6 +16340,35 @@ const block16: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[teyvat|"
+    ]
+  },
+  {
+    "id": "term.genshin.sigurd.name",
+    "ja": "シグルド",
+    "context": "glossary genshin term sigurd: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sigurd.summary",
+    "ja": "「ワイルドハント」を狩ると誓った者と呼ばれる、ナド・クライの地方伝説の荒地のワイルドハント。",
+    "context": "glossary genshin term sigurd: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sigurd.body",
+    "ja": "[[nod-krai|ナド・クライ]]の地方伝説で、レンポ島のボーンモス荒原東にある浜辺の墓場で挑戦できる荒地のワイルドハントである。剣技と雷元素を操る形態と、ワイルド・ワンダラーを召喚する形態を使い分けて戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sigurd: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
     ]
   },
   {
@@ -15266,6 +16596,35 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.cineas.name",
+    "ja": "シネアス",
+    "context": "glossary genshin term cineas: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cineas.summary",
+    "ja": "「帰らぬ特使」の異名を持つ、往日の海の地方伝説のアビサルヴィシャップ・原種。",
+    "context": "glossary genshin term cineas: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cineas.body",
+    "ja": "[[fontaine|フォンテーヌ]]の往日の海の地方伝説で、カピトリウムの宮殿の広場に現れるアビサルヴィシャップ・原種である。水シールドとともに周囲の元素エネルギーやHPを減らすフィールドを展開する攻撃が強力である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cineas: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.lost-prayer-to-the-sacred-winds.name",
     "ja": "四風原典",
     "context": "glossary genshin term lost-prayer-to-the-sacred-winds: Japanese official term name",
@@ -15320,6 +16679,62 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostladen-machinery.name",
+    "ja": "霜付く機軸",
+    "context": "glossary genshin term frostladen-machinery: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostladen-machinery.summary",
+    "ja": "聖遺物が入手できる祈聖秘境。月兆の段階に応じて元素熟知が上がる。",
+    "context": "glossary genshin term frostladen-machinery: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostladen-machinery.body",
+    "ja": "聖遺物が入手できる祈聖秘境で、推奨元素は草・雷・水である。地脈異常では月兆が初照以上のとき元素熟知が200上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term frostladen-machinery: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fellfrost-peak.name",
+    "ja": "霜つく峰",
+    "context": "glossary genshin term fellfrost-peak: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fellfrost-peak.summary",
+    "ja": "スネージナヤの地域の一つで、ヘスペリデスの館や霜の精の村がある峰。",
+    "context": "glossary genshin term fellfrost-peak: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fellfrost-peak.body",
+    "ja": "[[snezhnaya|スネージナヤ]]の地域の一つである。ヘスペリデスの館や霜の精の村、潮騒の洞窟などがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fellfrost-peak: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.covenant-of-frost-and-snow.name",
@@ -15428,7 +16843,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.genshin.brilliant-chrysanthemum.name",
     "ja": "シャクギク",
@@ -15600,6 +17018,35 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.chassanion.name",
+    "ja": "シャサニョン",
+    "context": "glossary genshin term chassanion: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chassanion.summary",
+    "ja": "「魔弾のトリック」の異名を持つ、フォンテーヌの地方伝説のボウシクラゲ。",
+    "context": "glossary genshin term chassanion: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chassanion.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、イプシシマスの塔下部の海底に現れるボウシクラゲである。高威力の追尾水球を発射し、この水球を押し返してダメージを与えることができる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chassanion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.serpents-heart.name",
     "ja": "蛇心の地",
     "context": "glossary genshin term serpents-heart: Japanese official term name",
@@ -15714,6 +17161,33 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[teyvat|"
     ]
+  },
+  {
+    "id": "term.genshin.shadowy-husk-standard-bearer.name",
+    "ja": "シャドウハスク・旗令",
+    "context": "glossary genshin term shadowy-husk-standard-bearer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shadowy-husk-standard-bearer.summary",
+    "ja": "不死の呪いを受けた騎士の成れの果てで、炎元素を操るシャドウハスク。",
+    "context": "glossary genshin term shadowy-husk-standard-bearer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shadowy-husk-standard-bearer.body",
+    "ja": "かつて栄えた国の騎士が不死の呪いを受け摩耗した抜け殻であり、赤く燃える幟の旗を持つ。攻撃がシールドに命中すると、自身を含む黒蛇衆に炎元素シールドを配る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shadowy-husk-standard-bearer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.shafurisabusushichuu.name",
@@ -15899,10 +17373,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.shuubonohonoo.body",
     "ja": "秋暮の炎は、ゲーム内の図鑑で読める書籍コレクションの一つ。秋の暮れと炎を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -15965,6 +17436,35 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hexadecatonic-mandragora.name",
+    "ja": "十六倍マンドラゴラ",
+    "context": "glossary genshin term hexadecatonic-mandragora: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hexadecatonic-mandragora.summary",
+    "ja": "「栽培された種」と呼ばれる、ナド・クライの地方伝説のマンドラゴラ。",
+    "context": "glossary genshin term hexadecatonic-mandragora: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hexadecatonic-mandragora.body",
+    "ja": "[[nod-krai|ナド・クライ]]の地方伝説で、海を望まぬ峰のピラミダ西の崖の下に現れる巨大なマンドラゴラである。巨大な集積状態と、大量に分裂した分裂状態を使い分けながら戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hexadecatonic-mandragora: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
   },
   {
     "id": "term.genshin.shukueika.name",
@@ -16276,7 +17776,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.crystal-marrow.summary",
     "ja": "稲妻の特産品。",
@@ -16520,6 +18023,35 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.white-birch-snowgrave.name",
+    "ja": "白樺の雪葬地",
+    "context": "glossary genshin term white-birch-snowgrave: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.white-birch-snowgrave.summary",
+    "ja": "スネージナヤの地域の一つで、聖地巡礼の谷やペールクラウンパレスがある雪葬地。",
+    "context": "glossary genshin term white-birch-snowgrave: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.white-birch-snowgrave.body",
+    "ja": "[[snezhnaya|スネージナヤ]]の地域の一つである。聖地巡礼の谷やペールクラウンパレスがあり、七天神像の北東には闇域遺物宝庫がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term white-birch-snowgrave: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.mt-shirikoro.name",
@@ -16821,10 +18353,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.genshin.shinsentouryuugyo.name",
     "ja": "深潜の闘流魚",
@@ -16851,6 +18380,35 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.echoes-of-the-deep-tides.name",
+    "ja": "深潮の余韻",
+    "context": "glossary genshin term echoes-of-the-deep-tides: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.echoes-of-the-deep-tides.summary",
+    "ja": "フォンテーヌの武器突破素材が入手できる煉武秘境。水元素関連反応で水ダメージが上がる。",
+    "context": "glossary genshin term echoes-of-the-deep-tides: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.echoes-of-the-deep-tides.body",
+    "ja": "[[fontaine|フォンテーヌ]]の煉武秘境で、武器突破素材の悠久の弦・純聖な雫・無垢な海の系統が曜日替わりで入手できる。地脈異常では水元素関連反応を起こすと水元素ダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term echoes-of-the-deep-tides: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.jindenju.name",
@@ -17153,7 +18711,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.genshin.shinrokkoden.body",
     "ja": "新六狐伝は、ゲーム内の図鑑で読める書籍コレクションの一つ。狐たちを描く稲妻の伝説集として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17748,10 +19309,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.starsand-shoal.summary",
     "ja": "レンポ島にある小地域である。",
@@ -17939,6 +19497,64 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.deianeira-of-snezhevna.name",
+    "ja": "スネージヴナのディアンナラ",
+    "context": "glossary genshin term deianeira-of-snezhevna: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deianeira-of-snezhevna.summary",
+    "ja": "「リスクマネジメント清算師」の肩書きを持つ、フォンテーヌの地方伝説のファデュイ・烈風の従者。",
+    "context": "glossary genshin term deianeira-of-snezhevna: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deianeira-of-snezhevna.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、イプシシマスの塔南東の水中遺跡「隠された研究室」に現れるファデュイ・烈風の従者である。風弾の発射数や範囲攻撃の連続回数が増えるなど、全ての攻撃が強化されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term deianeira-of-snezhevna: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
+    "id": "term.genshin.snezhnaya.name",
+    "ja": "スネージナヤ",
+    "context": "glossary genshin term snezhnaya: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snezhnaya.summary",
+    "ja": "テイワット最北に位置する氷の国で、ファデュイの本拠地でもある地域。",
+    "context": "glossary genshin term snezhnaya: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snezhnaya.body",
+    "ja": "[[teyvat|テイワット]]最北に位置する氷の国で、慈愛の国とも呼ばれる。領土内では列車が走り、極寒の地で生活するためのシステム「クルースニクの炉」が稼働している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term snezhnaya: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[teyvat|"
+    ]
+  },
+  {
     "id": "term.genshin.suneejinaya-guraado.name",
     "ja": "スネージナヤ・グラード",
     "context": "glossary genshin term suneejinaya-guraado: Japanese official term name",
@@ -18022,7 +19638,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.genshin.supaakuringu-berii-juusu.name",
     "ja": "スパークリングベリージュース",
@@ -18356,6 +19975,35 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.seiatsu-tokkagata-mashinarii.name",
+    "ja": "制圧特化型マシナリー",
+    "context": "glossary genshin term seiatsu-tokkagata-mashinarii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seiatsu-tokkagata-mashinarii.summary",
+    "ja": "遠距離型の人間型戦闘マシナリーで、大砲やガトリングガンによる攻撃を行う敵。",
+    "context": "glossary genshin term seiatsu-tokkagata-mashinarii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seiatsu-tokkagata-mashinarii.body",
+    "ja": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの上位種で、遠距離型の人間型戦闘マシナリーである。プネウマの個体は草元素のミサイルやレーザーを放ち、ウーシアの個体は炎元素の弾を撃ち出す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seiatsu-tokkagata-mashinarii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.artifact-box.name",
     "ja": "聖遺箱",
     "context": "glossary genshin term artifact-box: Japanese official term name",
@@ -18438,6 +20086,151 @@ const block19: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[artifact]]"
+    ]
+  },
+  {
+    "id": "term.genshin.consecrated-red-vulture.name",
+    "ja": "聖骸赤鷲",
+    "context": "glossary genshin term consecrated-red-vulture: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-red-vulture.summary",
+    "ja": "偉大なる生命体の遺骸を取り込み変異した、炎元素を操る赤鷲の聖骸獣。",
+    "context": "glossary genshin term consecrated-red-vulture: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-red-vulture.body",
+    "ja": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、鋭い嘴と炎で攻撃する赤鷲が原型である。戦闘開始時に喰魔状態となり耐性が上がり、大技の後に排出される喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term consecrated-red-vulture: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
+    ]
+  },
+  {
+    "id": "term.genshin.consecrated-fanged-beast.name",
+    "ja": "聖骸牙獣",
+    "context": "glossary genshin term consecrated-fanged-beast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-fanged-beast.summary",
+    "ja": "偉大なる生命体の遺骸を取り込み変異した、草元素を操る牙獣の聖骸獣。",
+    "context": "glossary genshin term consecrated-fanged-beast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-fanged-beast.body",
+    "ja": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、爪と尾による素早い近接攻撃を行う牙獣が原型である。世界任務の進行後にトゥニギの黒淵に1体のみ出現し、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term consecrated-fanged-beast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
+    ]
+  },
+  {
+    "id": "term.genshin.consecrated-scorpion.name",
+    "ja": "聖骸サソリ",
+    "context": "glossary genshin term consecrated-scorpion: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-scorpion.summary",
+    "ja": "偉大なる生命体の遺骸を取り込み変異した、雷元素を操るサソリの聖骸獣。",
+    "context": "glossary genshin term consecrated-scorpion: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-scorpion.body",
+    "ja": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、地中を泳ぎ雷をまとった鋏で近接攻撃を行うサソリが原型である。稲妻のヤシオリ島にも生息し、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term consecrated-scorpion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
+    ]
+  },
+  {
+    "id": "term.genshin.consecrated-horned-crocodile.name",
+    "ja": "聖骸ツノワニ",
+    "context": "glossary genshin term consecrated-horned-crocodile: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-horned-crocodile.summary",
+    "ja": "偉大なる生命体の遺骸を取り込み変異した、水元素を操るツノワニの聖骸獣。",
+    "context": "glossary genshin term consecrated-horned-crocodile: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-horned-crocodile.body",
+    "ja": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、変異により角を生やしたツノワニが原型である。鞭のような体を振るって戦い、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term consecrated-horned-crocodile: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
+    ]
+  },
+  {
+    "id": "term.genshin.consecrated-flying-serpent.name",
+    "ja": "聖骸トビヘビ",
+    "context": "glossary genshin term consecrated-flying-serpent: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-flying-serpent.summary",
+    "ja": "偉大なる生命体の遺骸を取り込み変異した、風元素を操る飛蛇の聖骸獣。",
+    "context": "glossary genshin term consecrated-flying-serpent: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consecrated-flying-serpent.body",
+    "ja": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、風の力を操る飛蛇が原型である。吸引や遠距離攻撃が多く、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term consecrated-flying-serpent: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
     ]
   },
   {
@@ -18683,10 +20476,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.genshin.artifact-transmuter.body",
     "ja": "[[artifact]]の抽出や、[[sanctifying-elixir]]を使った聖遺物との交換に使用する。",
@@ -18794,7 +20584,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.fragile-resin.summary",
     "ja": "樹脂の補充に関わるアイテム。",
@@ -18980,6 +20773,35 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pilgrimage-to-the-sacred-gorge.name",
+    "ja": "聖地巡礼の谷",
+    "context": "glossary genshin term pilgrimage-to-the-sacred-gorge: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pilgrimage-to-the-sacred-gorge.summary",
+    "ja": "白樺の雪葬地にある谷で、スネージナヤ・グラード北東から徒歩で到達できる場所。",
+    "context": "glossary genshin term pilgrimage-to-the-sacred-gorge: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pilgrimage-to-the-sacred-gorge.body",
+    "ja": "[[white-birch-snowgrave|白樺の雪葬地]]にある谷である。七天神像があり、フロストフラワーを集められる場所として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pilgrimage-to-the-sacred-gorge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[white-birch-snowgrave|"
+    ]
   },
   {
     "id": "term.genshin.apprentices-notes.name",
@@ -19632,10 +21454,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.genshin.emblem-of-severed-fate.name",
     "ja": "絶縁の旗印",
@@ -19711,7 +21530,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.genshin.snow-tombed-starsilver.body",
     "ja": "Lv.90時の基礎攻撃力は565。同レベルで物理ダメージを34.5%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -20456,6 +22278,35 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.senmetsu-tokkagata-mashinarii.name",
+    "ja": "殲滅特化型マシナリー",
+    "context": "glossary genshin term senmetsu-tokkagata-mashinarii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.senmetsu-tokkagata-mashinarii.summary",
+    "ja": "中距離型の人間型戦闘マシナリーで、執律庭の警備ロボとして採用されている敵。",
+    "context": "glossary genshin term senmetsu-tokkagata-mashinarii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.senmetsu-tokkagata-mashinarii.body",
+    "ja": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの上位種で、中距離型の人間型戦闘マシナリーである。プネウマの個体は雷元素を纏った突きを行い、ウーシアの個体は水元素を伴う回転蹴りで突っ込んでくる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term senmetsu-tokkagata-mashinarii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.senyamonogatari.name",
     "ja": "千夜物語",
     "context": "glossary genshin term senyamonogatari: Japanese official term name",
@@ -20575,10 +22426,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.genshin.the-chasm-underground-mines.summary",
     "ja": "層岩巨淵の地下に広がる鉱区である。",
@@ -20625,7 +22473,10 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.genshin.frostmoon-enclave.name",
     "ja": "霜月の里",
@@ -20830,6 +22681,35 @@ const block22: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.pale-forgotten-glory.name",
+    "ja": "蒼白の遺栄",
+    "context": "glossary genshin term pale-forgotten-glory: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pale-forgotten-glory.summary",
+    "ja": "フォンテーヌの天賦育成素材が入手できる熟知秘境。HP増減で通常攻撃などが強化される。",
+    "context": "glossary genshin term pale-forgotten-glory: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pale-forgotten-glory.body",
+    "ja": "[[fontaine|フォンテーヌ]]の熟知秘境で、天賦育成素材の「公平」「正義」「秩序」の教えの系統が曜日替わりで入手できる。地脈異常ではHPが増減すると通常攻撃・重撃・落下攻撃のダメージが70%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pale-forgotten-glory: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.pale-flame.name",
     "ja": "蒼白の炎",
     "context": "glossary genshin term pale-flame: Japanese official term name",
@@ -20942,6 +22822,35 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.souya-no-sora-wo-meguru-reishu.name",
+    "ja": "霜夜の空を巡る霊主",
+    "context": "glossary genshin term souya-no-sora-wo-meguru-reishu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.souya-no-sora-wo-meguru-reishu.summary",
+    "ja": "ヒーシ島北端にいるフィールドBOSS。全元素と物理を使う。",
+    "context": "glossary genshin term souya-no-sora-wo-meguru-reishu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.souya-no-sora-wo-meguru-reishu.body",
+    "ja": "[[hiisi-isle|ヒーシ島]]北端の半島の少し開けた場所にいるフィールドBOSSである。使用元素は炎・水・草・雷・風・氷・岩と物理に及ぶ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term souya-no-sora-wo-meguru-reishu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hiisi-isle|"
+    ]
   },
   {
     "id": "term.genshin.azurelight.name",
@@ -21509,7 +23418,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.genshin.wanderers-troupe.summary",
     "ja": "元素熟知に関わる聖遺物セット。",
@@ -21518,10 +23430,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.genshin.wanderers-troupe.body",
     "ja": "[[artifact]]のセットの一つ。2セット効果は元素熟知を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22441,7 +24350,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.genshin.flame-forged-insight.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで[[elemental-mastery]]を165伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22452,10 +24364,7 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.genshin.fillet-blade.name",
     "ja": "チ虎魚の刀",
@@ -23383,7 +25292,10 @@ const block24: SourceText[] = [
       "[[furnishing]]",
       "[[realm-depot]]"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.genshin.beyond-the-chrysalis.name",
     "ja": "蝶の羽化",
@@ -23392,10 +25304,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.genshin.beyond-the-chrysalis.summary",
     "ja": "会心ダメージが上がる★5の片手剣。",
@@ -24011,6 +25920,33 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.moonchilds-treasures.name",
+    "ja": "月の子の宝物",
+    "context": "glossary genshin term moonchilds-treasures: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonchilds-treasures.summary",
+    "ja": "聖遺物が入手できる祈聖秘境。月反応のダメージと防御力が上がる。",
+    "context": "glossary genshin term moonchilds-treasures: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonchilds-treasures.body",
+    "ja": "聖遺物が入手できる祈聖秘境で、推奨元素は水・岩・雷・草である。地脈異常では月反応のダメージが35%、防御力が30%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term moonchilds-treasures: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.name",
     "ja": "月を紡ぐ夜の歌",
     "context": "glossary genshin term tsuki-wo-tsumugu-yoru-no-uta: Japanese official term name",
@@ -24036,6 +25972,35 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wingspan-peak.name",
+    "ja": "翼の峰",
+    "context": "glossary genshin term wingspan-peak: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wingspan-peak.summary",
+    "ja": "スネージナヤの地域の一つで、ノヴォキッチェヴとともに後から追加された峰の地域。",
+    "context": "glossary genshin term wingspan-peak: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wingspan-peak.body",
+    "ja": "[[snezhnaya|スネージナヤ]]の地域の一つである。ノヴォキッチェヴとともに期間限定報酬イベントの探索対象となった地域で、聖地巡礼の谷へはグラード北東から徒歩で向かう途中で到達できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wingspan-peak: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.tsubutsubu-mirukupai.name",
@@ -24271,7 +26236,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.genshin.titi-tou.summary",
     "ja": "のびのびリゾートにある小地域である。",
@@ -24336,10 +26304,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.genshin.teyvat.body",
     "ja": "[[element|七つの元素]]が絡み合う世界。[[mondstadt]]や[[liyue]]など、それぞれ異なる文化を持つ地域がある。",
@@ -24771,6 +26736,35 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.iron-viscount.name",
+    "ja": "鉄皮の子爵",
+    "context": "glossary genshin term iron-viscount: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iron-viscount.summary",
+    "ja": "「勝つためのスピン」の異名を持つ、フォンテーヌの地方伝説の重甲ヤドカニ。",
+    "context": "glossary genshin term iron-viscount: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iron-viscount.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、エリナス東部の熱湯の湖の先にある「灼熱の洞窟・下層」に現れる重甲ヤドカニである。強力な回転体当たりに加え、コオニフグを投げつける遠距離攻撃も行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iron-viscount: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.iron-sting.name",
     "ja": "鉄蜂の刺し",
     "context": "glossary genshin term iron-sting: Japanese official term name",
@@ -25182,7 +27176,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.genshin.tiangong-gorge.body",
     "ja": "天工峡は[[the-chasm|層岩巨淵]]にある小地域である。",
@@ -25276,10 +27273,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.genshin.story-quest.name",
     "ja": "伝説任務",
@@ -25684,6 +27678,36 @@ const block27: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[gavireh-lajavard|"
+    ]
+  },
+  {
+    "id": "term.genshin.bronze-lock.name",
+    "ja": "銅の錠",
+    "context": "glossary genshin term bronze-lock: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bronze-lock.summary",
+    "ja": "「変化に富む巨獣」と呼ばれる、ナタの地方伝説の遺跡ドレイク・陸行。",
+    "context": "glossary genshin term bronze-lock: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bronze-lock.body",
+    "ja": "[[natlan|ナタ]]の地方伝説で、[[ochkanatlan|オシカ・ナタ]]北東の空中島に現れる遺跡ドレイク・陸行である。元素を吸収してその元素への耐性を大きく上げるため、複数元素で戦う編成が有効とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bronze-lock: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|",
+      "[[ochkanatlan|"
     ]
   },
   {
@@ -26098,7 +28122,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.genshin.grounded-hydroshroom.name",
     "ja": "トコトコ水マッシュロン",
@@ -26212,6 +28239,33 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.dottore.name",
+    "ja": "ドットーレ",
+    "context": "glossary genshin term dottore: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dottore.summary",
+    "ja": "偽月の研究所で「博士」として戦うウィークリーBOSS。",
+    "context": "glossary genshin term dottore: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dottore.body",
+    "ja": "征討領域「偽月の研究所」で「博士」として戦うウィークリーBOSSである。報酬では天賦育成素材の賢医の仮面・異端の薬瓶・狂人の誓約などが入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dottore: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.a-very-bright-place.name",
     "ja": "とても明るい場所",
     "context": "glossary genshin term a-very-bright-place: Japanese official term name",
@@ -26219,10 +28273,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.genshin.a-very-bright-place.summary",
     "ja": "ベリル地区にある小地域である。",
@@ -27000,7 +29051,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.genshin.nazuchi-beach.summary",
     "ja": "ヤシオリ島と神無塚の間の浜辺である。",
@@ -27146,10 +29200,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.genshin.nami-oi-no-touge.body",
     "ja": "波追いの峠は[[nod-krai|ナド・クライ]]にある地域である。",
@@ -27917,6 +29968,38 @@ const block29: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.hiljetta.name",
+    "ja": "ハイジェード",
+    "context": "glossary genshin term hiljetta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiljetta.summary",
+    "ja": "「黒槍のおばば」の異名を持つ、ナド・クライの地方伝説の宝盗団の老女。",
+    "context": "glossary genshin term hiljetta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block32: SourceText[] = [
+  {
+    "id": "term.genshin.hiljetta.body",
+    "ja": "[[nod-krai|ナド・クライ]]の地方伝説で、波追いの峠東部のキャンプに現れる宝盗団である。素早い動きから重いパンチを繰り出し、戦闘中はクーヴァキを搭載した戦闘装甲を装備しようとする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hiljetta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.bayda-harbor.name",
     "ja": "バイダ港",
     "context": "glossary genshin term bayda-harbor: Japanese official term name",
@@ -28083,10 +30166,7 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.genshin.white-tassel.name",
     "ja": "白纓槍",
@@ -28828,7 +30908,10 @@ const block30: SourceText[] = [
     "protectedTokens": [
       "[[sumeru]]"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.genshin.pateisarapurin.name",
     "ja": "パティサラプリン",
@@ -29003,10 +31086,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.genshin.talking-stick.summary",
     "ja": "会心率が上がる★4の両手剣。",
@@ -29304,6 +31384,35 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.balachko.name",
+    "ja": "バラチコ",
+    "context": "glossary genshin term balachko: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.balachko.summary",
+    "ja": "「重なる刀影」の異名を持つ、ナタの地方伝説のファデュイ・デットエージェント・炎。",
+    "context": "glossary genshin term balachko: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.balachko.body",
+    "ja": "[[natlan|ナタ]]の地方伝説で、「レインボースピリットの地」西の洞窟内に現れるファデュイ・デットエージェント・炎である。分身と連携して攻撃し、4体の分身に分かれて刃を飛ばしてくる刃影戦法を使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term balachko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
+  },
+  {
     "id": "term.genshin.haran-geppaku-futsu.name",
     "ja": "波乱月白経津",
     "context": "glossary genshin term haran-geppaku-futsu: Japanese official term name",
@@ -29534,6 +31643,35 @@ const block31: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.piiku.name",
+    "ja": "ピーク",
+    "context": "glossary genshin term piiku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piiku.summary",
+    "ja": "「かつて火山に落ちた亜種」と呼ばれる、ナタの地方伝説のライノ竜。",
+    "context": "glossary genshin term piiku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.piiku.body",
+    "ja": "[[natlan|ナタ]]の地方伝説で、星岩の墜落地から西の山の中腹に現れるライノ竜である。通常種とは異なり炎元素攻撃を行い、戦闘中に設置される岩を破壊すると大技を中断させられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term piiku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
+  },
+  {
     "id": "term.genshin.hiisi-isle.name",
     "ja": "ヒーシ島",
     "context": "glossary genshin term hiisi-isle: Japanese official term name",
@@ -29646,6 +31784,35 @@ const block31: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.blazing-ruins.name",
+    "ja": "秘炎の幽墟",
+    "context": "glossary genshin term blazing-ruins: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blazing-ruins.summary",
+    "ja": "ナタの天賦育成素材が入手できる熟知秘境。夜魂値の増減で会心ダメージが上がる。",
+    "context": "glossary genshin term blazing-ruins: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blazing-ruins.body",
+    "ja": "[[natlan|ナタ]]の熟知秘境で、天賦育成素材の「角逐」「焚燼」「紛争」の教えの系統が曜日替わりで入手できる。地脈異常では夜魂値が増減すると会心ダメージが60%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term blazing-ruins: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
+  },
+  {
     "id": "term.genshin.sakura-bloom.name",
     "ja": "緋櫻毬",
     "context": "glossary genshin term sakura-bloom: Japanese official term name",
@@ -29683,7 +31850,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.genshin.hikarabita-hoshitake.summary",
     "ja": "採集でき、食べるとHPを回復する食材。",
@@ -29697,6 +31867,33 @@ const block31: SourceText[] = [
     "id": "term.genshin.hikarabita-hoshitake.body",
     "ja": "選択したキャラクターのHPを1回復する。スメールの星茸に炎元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term hikarabita-hoshitake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lightless-capital.name",
+    "ja": "光なき深都",
+    "context": "glossary genshin term lightless-capital: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lightless-capital.summary",
+    "ja": "天賦育成素材が入手できる熟知秘境。感電や月感電で衝撃波を放つ。",
+    "context": "glossary genshin term lightless-capital: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lightless-capital.body",
+    "ja": "天賦育成素材の「月光」「楽園」「流浪」の教えの系統が曜日替わりで入手できる熟知秘境である。地脈異常では感電や月感電を起こすと衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term lightless-capital: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -29944,10 +32141,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.genshin.starsealed-edict.body",
     "ja": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。恒常枠「奔走世間」の対象外。",
@@ -30582,7 +32776,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.genshin.cryo-samachurl.body",
     "ja": "杖を持ち、元素力を扱う老齢のヒルチャール。後方からの支援や妨害を得意とする。氷柱を立てて周囲の敵を上に乗せ、地面の突き上げによる氷元素攻撃を行う。主にドラゴンスパインに出現する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30861,10 +33058,7 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.genshin.mitachurl-rock-shield.name",
     "ja": "ヒルチャール暴徒・岩盾",
@@ -31026,6 +33220,64 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-ranger-anemo.name",
+    "ja": "ヒルチャールレンジャー・風",
+    "context": "glossary genshin term hilichurl-ranger-anemo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-ranger-anemo.summary",
+    "ja": "特定の部族に属さず放浪する、風元素を操るヒルチャールの精鋭。",
+    "context": "glossary genshin term hilichurl-ranger-anemo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-ranger-anemo.body",
+    "ja": "特定の部族に属さず放浪する[[hilichurl|ヒルチャール]]で、「永遠の異邦人」とも呼ばれる。大鎌による近接攻撃や風の弾を用い、風スライムを利用して飛行し空中から攻撃してくる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hilichurl-ranger-anemo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hilichurl|"
+    ]
+  },
+  {
+    "id": "term.genshin.hilichurl-ranger-hydro.name",
+    "ja": "ヒルチャールレンジャー・水",
+    "context": "glossary genshin term hilichurl-ranger-hydro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-ranger-hydro.summary",
+    "ja": "特定の部族に属さず放浪する、水元素を操るヒルチャールの精鋭。",
+    "context": "glossary genshin term hilichurl-ranger-hydro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hilichurl-ranger-hydro.body",
+    "ja": "特定の部族に属さず単独で放浪することが多い[[hilichurl|ヒルチャール]]で、大鎌と大型スライムを用いて戦う。鎌による近接攻撃のほか、水スライムを三方向に投げたり拘束効果のある泡弾を用いたりする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hilichurl-ranger-hydro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hilichurl|"
+    ]
   },
   {
     "id": "term.genshin.fate.name",
@@ -31217,6 +33469,168 @@ const block33: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fatui-detto-eejento-honoo.name",
+    "ja": "ファデュイ・デットエージェント・炎",
+    "context": "glossary genshin term fatui-detto-eejento-honoo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-detto-eejento-honoo.summary",
+    "ja": "ファデュイのデットエージェントで、炎元素の刃や透明化を用いる精鋭エネミー。",
+    "context": "glossary genshin term fatui-detto-eejento-honoo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-detto-eejento-honoo.body",
+    "ja": "ファデュイに属するデットエージェントで、フードを被っている。回転する炎の刃を出現させて透明化するなどし、炎元素耐性が高い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-detto-eejento-honoo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-hyoukeijutsushi.name",
+    "ja": "ファデュイ・氷蛍術師",
+    "context": "glossary genshin term fatui-hyoukeijutsushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-hyoukeijutsushi.summary",
+    "ja": "氷蛍を召喚して戦うファデュイの術師で、攻撃は全て氷元素攻撃である精鋭エネミー。",
+    "context": "glossary genshin term fatui-hyoukeijutsushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-hyoukeijutsushi.body",
+    "ja": "ファデュイに属する術師で、氷蛍を召喚して戦う。氷元素のシールドをよく張って持久戦を狙い、氷元素耐性が高い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-hyoukeijutsushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-hyousou-no-juusha.name",
+    "ja": "ファデュイ・氷霜の従者",
+    "context": "glossary genshin term fatui-hyousou-no-juusha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-hyousou-no-juusha.summary",
+    "ja": "氷元素を操るファデュイの従者で、片手剣による素早い剣術を使う精鋭エネミー。",
+    "context": "glossary genshin term fatui-hyousou-no-juusha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-hyousou-no-juusha.body",
+    "ja": "ファデュイ執行官に仕える精鋭特別部隊の従者で、氷元素を操り片手剣を得物にしている。手数に優れた連続攻撃が多く、氷耐性が50％ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-hyousou-no-juusha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-miraa-meiden.name",
+    "ja": "ファデュイ・ミラーメイデン",
+    "context": "glossary genshin term fatui-miraa-meiden: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-miraa-meiden.summary",
+    "ja": "水元素を操るファデュイの特殊儀杖兵士で、水鏡による広範囲攻撃や拘束攻撃を行う精鋭エネミー。",
+    "context": "glossary genshin term fatui-miraa-meiden: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-miraa-meiden.body",
+    "ja": "ファデュイに属する特殊儀杖兵士で、水元素を自在に操る。水鏡を操り、広範囲攻撃や拘束攻撃を多用し、水耐性が50％ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-miraa-meiden: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-raikeijutsushi.name",
+    "ja": "ファデュイ・雷蛍術師",
+    "context": "glossary genshin term fatui-raikeijutsushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-raikeijutsushi.summary",
+    "ja": "雷蛍を召喚して戦うファデュイの術師で、攻撃は全て雷元素攻撃である精鋭エネミー。",
+    "context": "glossary genshin term fatui-raikeijutsushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-raikeijutsushi.body",
+    "ja": "ファデュイに属する術師で、カンテラから出す特殊な香により雷蛍を操って戦う。落雷や雷蛍発射などの雷元素攻撃を行い、雷元素耐性が高い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-raikeijutsushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-reppuu-no-juusha.name",
+    "ja": "ファデュイ・烈風の従者",
+    "context": "glossary genshin term fatui-reppuu-no-juusha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-reppuu-no-juusha.summary",
+    "ja": "風元素を操るファデュイの従者で、ハントダウンにより命の契約を付与する精鋭エネミー。",
+    "context": "glossary genshin term fatui-reppuu-no-juusha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-reppuu-no-juusha.body",
+    "ja": "ファデュイ執行官に仕える精鋭特別部隊の従者で、風元素を操りステッキを持っている。風の弾の連射などを行い、ハントダウンが命中すると命の契約が付与される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-reppuu-no-juusha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.realm-of-farakhkert.name",
     "ja": "ファラクケルトの園",
     "context": "glossary genshin term realm-of-farakhkert: Japanese official term name",
@@ -31273,7 +33687,10 @@ const block33: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.genshin.fisshuandochippusu.name",
     "ja": "フィッシュアンドチップス",
@@ -31781,10 +34198,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.genshin.fontaine-research-institute-region.summary",
     "ja": "研究院の施設が集まる地区である。",
@@ -31999,6 +34413,35 @@ const block34: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.pukupuku-juu.name",
+    "ja": "プクプク獣",
+    "context": "glossary genshin term pukupuku-juu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupuku-juu.summary",
+    "ja": "フォンテーヌの水生生物である原海アベラントの一種で、アザラシのような姿をした敵。",
+    "context": "glossary genshin term pukupuku-juu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pukupuku-juu.body",
+    "ja": "[[fontaine|フォンテーヌ]]の水中や水辺に生息する原海アベラントの一種で、アザラシのような生物である。身を翻して物理属性の波動を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pukupuku-juu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.pukupukushuukuriimu.name",
     "ja": "プクプクシュークリーム",
     "context": "glossary genshin term pukupukushuukuriimu: Japanese official term name",
@@ -32172,7 +34615,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.genshin.butaniku-no-abura-itame.summary",
     "ja": "食材を使って作る料理。",
@@ -32300,6 +34746,33 @@ const block34: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fumetsu-no-fukusanbutsu.name",
+    "ja": "不滅の副産物",
+    "context": "glossary genshin term fumetsu-no-fukusanbutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fumetsu-no-fukusanbutsu.summary",
+    "ja": "炎・物理を使うフィールドBOSS。Ver.7.0で実装された。",
+    "context": "glossary genshin term fumetsu-no-fukusanbutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fumetsu-no-fukusanbutsu.body",
+    "ja": "炎と物理を使うフィールドBOSSで、Ver.7.0にて実装された。スネージナヤ・セントラルステーションの西を下った先にある洞窟の中にいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fumetsu-no-fukusanbutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.frostbearer.name",
     "ja": "冬忍びの実",
     "context": "glossary genshin term frostbearer: Japanese official term name",
@@ -32321,6 +34794,87 @@ const block34: SourceText[] = [
     "id": "term.genshin.frostbearer.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで攻撃力を41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term frostbearer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-reshaper.name",
+    "ja": "プライマル構造体・再構築",
+    "context": "glossary genshin term primal-construct-reshaper: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-reshaper.summary",
+    "ja": "キングデシェレトの施設を守る自律装置プライマル構造体の一種で、ドリル型ユニットを持つ。",
+    "context": "glossary genshin term primal-construct-reshaper: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-reshaper.body",
+    "ja": "砂漠の王朝が製造した自律装置で、中心部のコアと2基の攻撃ユニットで構成される。再構築はドリル型ユニットを上空へ射出し、狙った地点へ落下させて衝撃波を発生させる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term primal-construct-reshaper: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-repulsor.name",
+    "ja": "プライマル構造体・重力場発生器",
+    "context": "glossary genshin term primal-construct-repulsor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-repulsor.summary",
+    "ja": "キングデシェレトの施設を守る自律装置プライマル構造体の一種で、シールド型ユニットを持つ。",
+    "context": "glossary genshin term primal-construct-repulsor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-repulsor.body",
+    "ja": "砂漠の王朝が製造した自律装置で、中心部のコアと2基の攻撃ユニットで構成される。重力場発生器はシールド型ユニットを重ねて横長の力場を形成し、前方へ押し出して攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term primal-construct-repulsor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-prospector.name",
+    "ja": "プライマル構造体・探査機",
+    "context": "glossary genshin term primal-construct-prospector: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-prospector.summary",
+    "ja": "キングデシェレトの施設を守る自律装置プライマル構造体の一種で、衛星型ユニットを持つ。",
+    "context": "glossary genshin term primal-construct-prospector: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.primal-construct-prospector.body",
+    "ja": "砂漠の王朝が製造した自律装置で、中心部のコアと2基の攻撃ユニットで構成される。探査機は衛星型ユニットからレーザーを放ち、コアがインビジブル状態の間はユニットを修復中に雷元素攻撃を与えると状態を解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term primal-construct-prospector: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -32698,10 +35252,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.genshin.peerukuraun-paresu.body",
     "ja": "ペールクラウンパレスは[[teyvat|テイワット]]にある小地域である。",
@@ -32855,6 +35406,35 @@ const block35: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.bebii-vishappu-iwa.name",
+    "ja": "ベビーヴィシャップ・岩",
+    "context": "glossary genshin term bebii-vishappu-iwa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bebii-vishappu-iwa.summary",
+    "ja": "璃月に生息するヴィシャップの幼体で、高速で転がりながら攻撃する精鋭エネミー。",
+    "context": "glossary genshin term bebii-vishappu-iwa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bebii-vishappu-iwa.body",
+    "ja": "璃月に生息する魔獣の子供で、[[enshentovishappu-iwa|エンシェントヴィシャップ・岩]]と同じヴィシャップの仲間である。地上を高速で転がって突進するほか、地中に潜って移動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bebii-vishappu-iwa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enshentovishappu-iwa|"
+    ]
+  },
+  {
     "id": "term.genshin.serpents-head.name",
     "ja": "蛇神の首",
     "context": "glossary genshin term serpents-head: Japanese official term name",
@@ -32956,7 +35536,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.genshin.perinheri.body",
     "ja": "ペリンヘリは、ゲーム内の図鑑で読める書籍コレクションの一つ。ペリンヘリという人物を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33626,10 +36209,7 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.genshin.treasure-hoarders-hydro-potioneer.name",
     "ja": "宝盗団・水の薬剤師",
@@ -33880,7 +36460,10 @@ const block36: SourceText[] = [
     "protectedTokens": [
       "[[lempo-isle|"
     ]
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.genshin.hokuchi-no-sumookuchikin.name",
     "ja": "北地のスモークチキン",
@@ -34545,10 +37128,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.genshin.philanemo-mushroom.summary",
     "ja": "モンドの特産品。",
@@ -34795,7 +37375,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.genshin.howaitoasshuzai.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -35465,10 +38048,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.genshin.matsutake-no-nikumaki.body",
     "ja": "魔神任務「留雲」でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -35717,7 +38297,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.genshin.miitosoosurazania.body",
     "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36280,6 +38863,36 @@ const block38: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.steeple-of-ignorance.name",
+    "ja": "無学の塔",
+    "context": "glossary genshin term steeple-of-ignorance: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.steeple-of-ignorance.summary",
+    "ja": "スメールの天賦育成素材が入手できる熟知秘境。元素ダメージで与ダメージが上がる。",
+    "context": "glossary genshin term steeple-of-ignorance: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.steeple-of-ignorance.body",
+    "ja": "[[sumeru|スメール]]の[[lokapala-jungle|ローカパーラ密林]]西部にある熟知秘境で、天賦育成素材の「忠言」「創意」「篤行」の教えの系統が曜日替わりで入手できる。地脈異常では元素ダメージが発生すると与ダメージが40%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term steeple-of-ignorance: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lokapala-jungle|",
+      "[[sumeru|"
+    ]
+  },
+  {
     "id": "term.genshin.the-unforged.name",
     "ja": "無工の剣",
     "context": "glossary genshin term the-unforged: Japanese official term name",
@@ -36386,10 +38999,7 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.genshin.mushounokaminari.name",
     "ja": "無相の雷",
@@ -36607,6 +39217,41 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block42: SourceText[] = [
+  {
+    "id": "term.genshin.hidden-palace-of-zhou-formula.name",
+    "ja": "無妄引責密宮",
+    "context": "glossary genshin term hidden-palace-of-zhou-formula: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hidden-palace-of-zhou-formula.summary",
+    "ja": "璃月の炎系聖遺物が入手できる祈聖秘境。水元素ダメージが大きく上がる。",
+    "context": "glossary genshin term hidden-palace-of-zhou-formula: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hidden-palace-of-zhou-formula.body",
+    "ja": "[[liyue|璃月]]の[[wuwang-hill|無妄の丘]]にある祈聖秘境で、聖遺物「[[crimson-witch-of-flames|燃え盛る炎の魔女]]」「[[lavawalker|烈火を渡る賢者]]」が入手でき、推奨元素は水である。地脈異常ではチーム全員の水元素ダメージが75%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hidden-palace-of-zhou-formula: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[crimson-witch-of-flames|",
+      "[[lavawalker|",
+      "[[liyue|",
+      "[[wuwang-hill|"
+    ]
   },
   {
     "id": "term.genshin.wuwang-hill.name",
@@ -37203,6 +39848,33 @@ const block39: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.scars-of-cursed-obsession.name",
+    "ja": "妄執の傷跡",
+    "context": "glossary genshin term scars-of-cursed-obsession: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.scars-of-cursed-obsession.summary",
+    "ja": "武器突破素材が入手できる煉武秘境。拡散ダメージが大きく上がる。",
+    "context": "glossary genshin term scars-of-cursed-obsession: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.scars-of-cursed-obsession.body",
+    "ja": "武器突破素材の蒼星軍勢の始動・蔵に眠る霊薬の酌量・氷の皇帝の復活の系統が曜日替わりで入手できる煉武秘境である。地脈異常では拡散ダメージが200%、星拡散の効果が60%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term scars-of-cursed-obsession: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.crimson-witch-of-flames.name",
     "ja": "燃え盛る炎の魔女",
     "context": "glossary genshin term crimson-witch-of-flames: Japanese official term name",
@@ -37327,10 +39999,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.genshin.moramiito.summary",
     "ja": "食材を使って作る料理。",
@@ -37498,7 +40167,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.genshin.mondojou.summary",
     "ja": "シードル湖に浮かぶモンドの中心都市である。",
@@ -38271,10 +40943,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.genshin.brave-heart.body",
     "ja": "2セット効果で攻撃力+18%。4セット効果では、HPが50%以上の敵に対するダメージ+30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38438,7 +41107,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.genshin.rust.body",
     "ja": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
@@ -38588,6 +41260,37 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.molten-iron-fortress.name",
+    "ja": "熔鉄の孤砦",
+    "context": "glossary genshin term molten-iron-fortress: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.molten-iron-fortress.summary",
+    "ja": "スメールの聖遺物が入手できる祈聖秘境。草元素関連反応で元素熟知が上がる。",
+    "context": "glossary genshin term molten-iron-fortress: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.molten-iron-fortress.body",
+    "ja": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[nymphs-dream|水仙の夢]]」「[[vourukashas-glow|花海甘露の光]]」が入手でき、推奨元素は草である。地脈異常では草元素関連反応を起こすとチーム全員の元素熟知が150上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term molten-iron-fortress: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nymphs-dream|",
+      "[[sumeru|",
+      "[[vourukashas-glow|"
+    ]
   },
   {
     "id": "term.genshin.old-mercs-pal.name",
@@ -38897,6 +41600,35 @@ const block41: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.raskolnikov.name",
+    "ja": "ラスコルニコフ",
+    "context": "glossary genshin term raskolnikov: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.raskolnikov.summary",
+    "ja": "「中尉」の肩書きを持つ、ナド・クライの地方伝説のファデュイ特務隊・突撃兵。",
+    "context": "glossary genshin term raskolnikov: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.raskolnikov.body",
+    "ja": "[[nod-krai|ナド・クライ]]の地方伝説で、パハ島のクーヴァキ実験設計局最上層で戦えるファデュイ特務隊・突撃兵・ファイアーブレイドである。定期的に多重シールドを展開して大技のチャージに入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term raskolnikov: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.razuberii.name",
     "ja": "ラズベリー",
     "context": "glossary genshin term razuberii: Japanese official term name",
@@ -39064,6 +41796,35 @@ const block41: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.liam.name",
+    "ja": "リアム",
+    "context": "glossary genshin term liam: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.liam.summary",
+    "ja": "「色褪せた虹」の異名を持つ、フォンテーヌの地方伝説の宝盗団の男。",
+    "context": "glossary genshin term liam: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.liam.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、湖中のウィーピングウィロー東の池付近の道沿いに現れる宝盗団である。炎と雷の薬剤を投擲して攻撃し、元素反応によるダメージが大きくなる高い元素熟知を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term liam: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.liyue.name",
     "ja": "璃月",
     "context": "glossary genshin term liyue: Japanese official term name",
@@ -39201,10 +41962,7 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.genshin.debate-club.name",
     "ja": "理屈責め",
@@ -39291,7 +42049,10 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.genshin.liffey-region.name",
     "ja": "リフィー地区",
@@ -39549,6 +42310,35 @@ const block42: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[windrest-peak|"
+    ]
+  },
+  {
+    "id": "term.genshin.rirai.name",
+    "ja": "リライ",
+    "context": "glossary genshin term rirai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rirai.summary",
+    "ja": "「フローズンカラー」の異名を持つ、ナタの地方伝説のイクトミ竜戦士・氷晶の砲手。",
+    "context": "glossary genshin term rirai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rirai.body",
+    "ja": "[[natlan|ナタ]]の地方伝説で、謎煙の主エリア南西の崖上の広場に現れるイクトミ竜戦士・氷晶の砲手である。遠距離から氷元素の追尾弾などを撃ち、謎霊体の爆弾樽による炎元素攻撃も扱う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rirai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
     ]
   },
   {
@@ -40155,10 +42945,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.genshin.mt-lingmeng.summary",
     "ja": "沈玉の谷・上谷にある小地域である。",
@@ -40205,6 +42992,40 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sanctum-of-rainbow-spirits.name",
+    "ja": "レインボースピリットの地",
+    "context": "glossary genshin term sanctum-of-rainbow-spirits: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block46: SourceText[] = [
+  {
+    "id": "term.genshin.sanctum-of-rainbow-spirits.summary",
+    "ja": "ナタの聖遺物が入手できる祈聖秘境。炎元素関連反応で衝撃波を放つ。",
+    "context": "glossary genshin term sanctum-of-rainbow-spirits: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sanctum-of-rainbow-spirits.body",
+    "ja": "[[natlan|ナタ]]の祈聖秘境で、聖遺物「[[scroll-of-hero|灰燼の都に立つ英雄の絵巻]]」「[[obsidian-codex|黒曜の秘典]]」が入手できる。地脈異常では炎元素関連反応を起こすと敵の位置に衝撃波が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sanctum-of-rainbow-spirits: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|",
+      "[[obsidian-codex|",
+      "[[scroll-of-hero|"
+    ]
   },
   {
     "id": "term.genshin.rainbow-rose.name",
@@ -40744,6 +43565,35 @@ const block43: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.rocky-avildsen.name",
+    "ja": "ロッキー・アヴィルドセン",
+    "context": "glossary genshin term rocky-avildsen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rocky-avildsen.summary",
+    "ja": "「紳士の品格」の異名を持つ、フォンテーヌの地方伝説の宝盗団の男。",
+    "context": "glossary genshin term rocky-avildsen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rocky-avildsen.body",
+    "ja": "[[fontaine|フォンテーヌ]]の地方伝説で、湖中のウィーピングウィロー北東の道沿いに現れる宝盗団である。鍛え上げられた拳で戦い、体力が減ると衝撃波を伴う大技が解禁される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rocky-avildsen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.rokku-dango-gyuunyuu.name",
     "ja": "ロック団子牛乳",
     "context": "glossary genshin term rokku-dango-gyuunyuu: Japanese official term name",
@@ -41055,4 +43905,4 @@ const block43: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46];
