@@ -490,7 +490,10 @@ export function normalizeEnkaPayload(payload: unknown, staticData: StaticIndex =
       const props = rawProps.map((prop) => propertyDisplay(staticData.properties, prop));
       const setId = str(flat.setID);
       const slots = [_providerDisplay.ja("guide.providerDisplay.enkaFallback.b00026"), _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00027"), _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00028"), _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00029"), _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00030"), _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00031")];
-      return { id: `${str(relic.tid, "relic")}-${str(relic.type, String(relicIndex))}`, name: _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00032", {v0:String(relicIndex + 1)}), slot: slots[relicIndex], setName: str(staticData.relicSets[setId]?.name) || _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00034", {v0:String(setId || _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00033"))}), level: num(relic.level), icon: null, main: props[0] ? { name: props[0].name, display: props[0].display } : null, subs: props.slice(1).map((item) => ({ name: item.name, display: item.display })) };
+      // 部位は Enka の type（1=頭部〜6=連結縄）で決める。配列順だと欠けた部位があるときにずれる。範囲外は推測しない。
+      const slotType = num(relic.type);
+      const slot = slotType !== null && Number.isInteger(slotType) && slotType >= 1 && slotType <= 6 ? slots[slotType - 1] : undefined;
+      return { id: `${str(relic.tid, "relic")}-${str(relic.type, String(relicIndex))}`, name: _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00032", {v0:String(relicIndex + 1)}), slot, setName: str(staticData.relicSets[setId]?.name) || _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00034", {v0:String(setId || _providerDisplay.ja("guide.providerDisplay.enkaFallback.b00033"))}), level: num(relic.level), icon: null, main: props[0] ? { name: props[0].name, display: props[0].display } : null, subs: props.slice(1).map((item) => ({ name: item.name, display: item.display })) };
     });
 
     const finalStats = computeFinalStats(avatar, staticData, relicContributions);

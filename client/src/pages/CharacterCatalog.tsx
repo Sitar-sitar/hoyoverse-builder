@@ -98,7 +98,8 @@ export default function CharacterCatalog() {
   const isShelf = useDisplayVariant("catalogShelf") === "shelf";
   const initialParams = useMemo(() => new URLSearchParams(window.location.search), []);
   const requestedGame = initialParams.get("game");
-  const initialGame = (requestedGame && requestedGame in GAMES ? requestedGame : "hsr") as GameId;
+  // `in` は constructor 等の継承した名前も通すため、GAMES 自身のキーだけを受け付ける。
+  const initialGame = (requestedGame && Object.hasOwn(GAMES, requestedGame) ? requestedGame : "hsr") as GameId;
   const [game, setGame] = useState<GameId>(initialGame);
   const [selectedName, setSelectedName] = useState(initialParams.get("character") ?? "");
   const [filter, setFilter] = useState("");

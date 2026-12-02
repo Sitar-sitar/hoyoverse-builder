@@ -756,6 +756,22 @@ describe("Enka経路の遺物サブ・セット効果（Phase D）", () => {
     expect(withSubs.characters[0]?.relics[0]?.subs.map((sub) => sub.display)).toEqual(["9.1%", "22.7%"]);
   });
 
+  it("再現テスト: 遺物の部位は配列順ではなく type で決まる（頭部が欠けてもずれない）", () => {
+    // 修正前は slots[配列の添字] だったため、部位2〜6だけだと「頭部・手部・胴体・脚部・次元界オーブ」とずれ、
+    // 部位名で遺物を照合する強化提案が別の遺物を見ていた。
+    const data = normalizeEnkaPayload(payloadWith([2, 3, 4, 5, 6].map((type) => relic("110", type, [{ type: "HPDelta", value: 1 }]))), STATIC);
+    expect(data.characters[0]?.relics.map((item) => item.slot)).toEqual(["手部", "胴体", "脚部", "次元界オーブ", "連結縄"]);
+  });
+
+  it("type が 1〜6 の整数でない遺物は部位を推測しない", () => {
+    const data = normalizeEnkaPayload(payloadWith([
+      relic("110", 1, [{ type: "HPDelta", value: 1 }]),
+      relic("110", 7, [{ type: "HPDelta", value: 1 }]),
+      { tid: 1, level: 15, _flat: { setID: "110", props: [{ type: "HPDelta", value: 1 }] } },
+    ]), STATIC);
+    expect(data.characters[0]?.relics.map((item) => item.slot)).toEqual(["頭部", undefined, undefined]);
+  });
+
   it("効果命中・効果抵抗・撃破特効・EP回復効率のサブも合算される（E1）", () => {
     const data = normalizeEnkaPayload(payloadWith([
       relic("110", 1, [{ type: "HPDelta", value: 1 }, { type: "StatusProbability", value: 0.1 }, { type: "StatusResistance", value: 0.2 }, { type: "BreakDamageAddedRatio", value: 0.3 }, { type: "SPRatio", value: 0.05 }]),
