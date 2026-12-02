@@ -4412,7 +4412,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "term.genshin.spire-of-solitary-enlightenment.body",
-    "ja": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[deepwood-memories|深林の記憶]]」「[[gilded-dreams|金メッキの夢]]」が入手できる。地脈異常ではチーム全員の元素熟知が10%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[deepwood-memories|深林の記憶]]」「[[gilded-dreams|金メッキの夢]]」が入手できる。地脈異常では、チーム全員の元素熟知の合計値の10%が各キャラクターに加算される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term spire-of-solitary-enlightenment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -5483,14 +5483,13 @@ const block5: SourceText[] = [
   },
   {
     "id": "term.genshin.crit-damage.body",
-    "ja": "会心が発生したときのダメージの伸びを表すステータスで、会心時は会心ダメージの割合だけダメージが大きくなる。[[crit-rate|会心率]]と並ぶ高級ステータスの一つで、キャラクター画面のステータス詳細情報で確認できる。通常の[[elemental-reaction|元素反応]]ダメージには原則として会心補正はかからない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "会心が発生したときのダメージの伸びを表すステータスで、会心時は会心ダメージの割合だけダメージが大きくなる。[[crit-rate|会心率]]と並ぶ高級ステータスの一つで、キャラクター画面のステータス詳細情報で確認できる。過負荷・感電・超電導・拡散などの反応ダメージには会心補正はかからない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term crit-damage: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "[[crit-rate|",
-      "[[elemental-reaction|"
+      "[[crit-rate|"
     ]
   },
   {
@@ -11873,7 +11872,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "term.genshin.elemental-infusion.body",
-    "ja": "攻撃による物理ダメージが元素ダメージに置換されることを指し、似た響きの元素付着とはゲーム内で明確に区別される。自身の攻撃を置換する効果のほか、ベネットの[[elemental-burst|元素爆発]]や重雲の[[elemental-skill|元素スキル]]のように他キャラクターへ付与する効果もある。付与された攻撃は対応する元素のダメージとして扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "攻撃による物理ダメージが元素ダメージに置換されることを指し、似た響きの元素付着とはゲーム内で明確に区別される。自身の攻撃を置換する効果のほか、ベネットの[[elemental-burst|元素爆発]]（命ノ星座6重で解放される効果）や重雲の[[elemental-skill|元素スキル]]のように他キャラクターへ付与する効果もある。付与された攻撃は対応する元素のダメージとして扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term elemental-infusion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -14726,7 +14725,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "term.genshin.ridge-watch.body",
-    "ja": "聖遺物「[[tenacity-of-the-millelith|千岩牢固]]」「[[pale-flame|蒼白の炎]]」が入手できる祈聖秘境で、推奨元素は岩である。地脈異常ではシールドを張ると衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "聖遺物「[[tenacity-of-the-millelith|千岩牢固]]」「[[pale-flame|蒼白の炎]]」が入手できる祈聖秘境で、推奨元素は岩である。地脈異常では、シールド状態のキャラクターが敵の攻撃を受けると衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term ridge-watch: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
