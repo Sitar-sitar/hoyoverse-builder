@@ -235,6 +235,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.aitou-no-seiiki.name": {
+    "text": "哀悼の聖域",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aitou-no-seiiki.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aitou-no-seiiki.body": {
+    "text": "哀悼の聖域は[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.autake-plains.name": {
     "text": "アウタケ平原",
     "sourceHash": null,
@@ -249,6 +267,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.autake-plains.body": {
     "text": "アウタケ平原は[[tsurumi-island|鶴観]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoi-kohaku.name": {
+    "text": "青い琥珀",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoi-kohaku.summary": {
+    "text": "レンポ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.aoi-kohaku.body": {
+    "text": "青い琥珀は[[lempo-isle|レンポ島]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -573,6 +609,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ashapan.body": {
     "text": "星4の料理。レシピの入手方法として「「七色のびのび像」の豪華な宝箱」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fane-of-ashvattha.name": {
+    "text": "アシュヴァッタ神殿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fane-of-ashvattha.summary": {
+    "text": "ヴィシュッダ辺土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fane-of-ashvattha.body": {
+    "text": "アシュヴァッタ神殿は[[vissudha-field|ヴィシュッダ辺土]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1261,6 +1315,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.palace-of-alcazarzaray.name": {
+    "text": "アルカサルザライパレス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.palace-of-alcazarzaray.summary": {
+    "text": "ローカパーラ密林にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.palace-of-alcazarzaray.body": {
+    "text": "アルカサルザライパレスは[[lokapala-jungle|ローカパーラ密林]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.alta-semita.name": {
     "text": "アルタ・セミタ",
     "sourceHash": null,
@@ -1329,6 +1401,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dark-iron-sword.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルで[[elemental-mastery]]を141伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.andrius.name": {
+    "text": "アンドリアス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.andrius.summary": {
+    "text": "奔狼領の領主である氷・風元素のウィークリーBOSS。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.andrius.body": {
+    "text": "「北風の大狼、奔狼の領主」と呼ばれるウィークリーBOSSで、[[wolvendom|奔狼領]]で戦い、使用元素は氷と風である。征討領域ではなくフィールドBOSS扱いのため、レベルや報酬は世界ランクに依存する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1657,6 +1747,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.inishie-no-seizan-ryu-no-su.name": {
+    "text": "古の聖山・龍の巣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inishie-no-seizan-ryu-no-su.summary": {
+    "text": "古の聖山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inishie-no-seizan-ryu-no-su.body": {
+    "text": "古の聖山・龍の巣は[[ancient-sacred-mountain|古の聖山]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.inutonibunnoichi.name": {
     "text": "犬と二分の一",
     "sourceHash": null,
@@ -1851,6 +1959,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.iru-furottanto.body": {
     "text": "星2の料理。レシピの入手方法として「フォンテーヌ廷「カフェ・リュテス」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faded-theater.name": {
+    "text": "色褪せた劇場",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faded-theater.summary": {
+    "text": "命の契約関連の聖遺物が入手できるフォンテーヌの祈聖秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faded-theater.body": {
+    "text": "[[fontaine|フォンテーヌ]]の祈聖秘境で、命の契約や燃焼に関連する聖遺物が入手できる。地脈異常では命の契約が増減した時に全元素ダメージと物理ダメージが60%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2053,6 +2179,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.vissudha-field.name": {
+    "text": "ヴィシュッダ辺土",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vissudha-field.summary": {
+    "text": "スメールにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vissudha-field.body": {
+    "text": "ヴィシュッダ辺土は[[sumeru|スメール]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.huitztli-hill.name": {
     "text": "ウィッツトリの丘",
     "sourceHash": null,
@@ -2179,6 +2323,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.lost-nursery.name": {
+    "text": "失われた苗畑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lost-nursery.summary": {
+    "text": "スメールにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lost-nursery.body": {
+    "text": "失われた苗畑は[[sumeru|スメール]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.blackmarrow-lantern.name": {
     "text": "烏髄の孤灯",
     "sourceHash": null,
@@ -2211,6 +2373,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.misty-shoal.body": {
     "text": "淡靄の渚は[[dunanna-no-fukaana|ドゥナナの深穴]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.utakata-no-chi.name": {
+    "text": "泡沫の地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.utakata-no-chi.summary": {
+    "text": "月の高地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.utakata-no-chi.body": {
+    "text": "泡沫の地は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2643,6 +2823,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.enun-no-yama.body": {
     "text": "煙雲の山は[[nod-krai|ナド・クライ]]にある地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spire-of-solitary-enlightenment.name": {
+    "text": "縁覚の塔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spire-of-solitary-enlightenment.summary": {
+    "text": "草・熟知系聖遺物が入手できるスメールの祈聖秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spire-of-solitary-enlightenment.body": {
+    "text": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[deepwood-memories|深林の記憶]]」「[[gilded-dreams|金メッキの夢]]」が入手できる。地脈異常ではチーム全員の元素熟知が10%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3309,6 +3507,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.bloom.body": {
     "text": "草と水の[[elemental-reaction]]で草原核が生成される。草原核は一定時間後に爆発し、雷や炎が作用するとそれぞれ[[hyperbloom]]や[[burgeon]]が起こる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crit-damage.name": {
+    "text": "会心ダメージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crit-damage.summary": {
+    "text": "会心ヒットが発生したときにダメージへ上乗せされる割合を表すステータス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crit-damage.body": {
+    "text": "会心が発生したときのダメージの伸びを表すステータスで、会心時は会心ダメージの割合だけダメージが大きくなる。[[crit-rate|会心率]]と並ぶ高級ステータスの一つで、キャラクター画面のステータス詳細情報で確認できる。通常の[[elemental-reaction|元素反応]]ダメージには原則として会心補正はかからない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4015,6 +4231,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pool-and-mountain-cavern.name": {
+    "text": "華池岩岫",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pool-and-mountain-cavern.summary": {
+    "text": "物理・爆発系聖遺物が入手できる祈聖秘境。推奨元素は岩。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pool-and-mountain-cavern.body": {
+    "text": "爆発アシストと物理強化の聖遺物「[[bloodstained-chivalry|血染めの騎士道]]」「[[noblesse-oblige|旧貴族のしつけ]]」が入手できる祈聖秘境で、推奨元素は岩である。地脈異常ではチーム全員の岩元素ダメージが75%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.clink-clank-krumkake-craftshop.name": {
     "text": "カチャカチャクルムカケ工房",
     "sourceHash": null,
@@ -4227,6 +4461,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.land-of-lower-setekh.body": {
     "text": "下風蝕地は[[sumeru|スメール]]砂漠地帯の南部の地域。アアル村を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.overloaded.name": {
+    "text": "過負荷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.overloaded.summary": {
+    "text": "炎元素と雷元素が接触して起こる元素反応で、爆発による炎元素の範囲ダメージを与える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.overloaded.body": {
+    "text": "炎元素と雷元素が接触すると発生する[[elemental-reaction|元素反応]]で、激しい爆発を起こして炎元素の範囲ダメージを与える。強いノックバック効果があり、軽い敵は吹き飛ばされ、敵の盾や鉱石も壊しやすい。ダメージは反応を起こしたキャラクターのレベルと[[elemental-mastery|元素熟知]]で決まる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4479,6 +4731,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.karamatsuzai.body": {
     "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kariudo-no-koya.name": {
+    "text": "狩人の小屋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kariudo-no-koya.summary": {
+    "text": "古獣の氷原にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kariudo-no-koya.body": {
+    "text": "狩人の小屋は[[teyvat|テイワット]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4753,6 +5023,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.electro-charged.name": {
+    "text": "感電",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.electro-charged.summary": {
+    "text": "水元素と雷元素が接触して起こる元素反応で、雷元素ダメージを持続的に与え周囲へ放電する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.electro-charged.body": {
+    "text": "水元素と雷元素が接触すると発生する[[elemental-reaction|元素反応]]で、発生期間中は雷元素ダメージを持続的に与える。周囲に水元素が付着した敵がいると断続的に放電し、敵の攻撃を中断させやすい。条件を満たすキャラクターを編成していると[[lunar-charged|月感電]]に変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mt-kanna.name": {
     "text": "カンナ山",
     "sourceHash": null,
@@ -4857,6 +5145,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kanroesa.body": {
     "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vourukasha-oasis.name": {
+    "text": "甘露花海",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vourukasha-oasis.summary": {
+    "text": "ファラクケルトの園にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vourukasha-oasis.body": {
+    "text": "甘露花海は[[realm-of-farakhkert|ファラクケルトの園]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6121,6 +6427,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cooldown.name": {
+    "text": "クールタイム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cooldown.summary": {
+    "text": "スキルなどを再び使えるようになるまでの待ち時間。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cooldown.body": {
+    "text": "[[elemental-skill|元素スキル]]や[[elemental-burst|元素爆発]]などを発動してから、再び使えるようになるまでの時間を指す。元素共鳴の迅速の風のようにクールタイムを短縮する効果もあれば、地脈異常のようにクールタイムを延ばす効果もある。各キャラクターの天賦欄でスキルのクールタイムを確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tome-of-the-eternal-flow.name": {
     "text": "久遠流転の大典",
     "sourceHash": null,
@@ -6459,6 +6783,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.whirling-pyro-fungus.body": {
     "text": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。回転しながら体当たりしてくる。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurupofu.name": {
+    "text": "グルポフ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurupofu.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gurupofu.body": {
+    "text": "グルポフは[[teyvat|テイワット]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7075,6 +7417,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.elemental-orb.name": {
+    "text": "元素オーブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-orb.summary": {
+    "text": "大型の敵を倒したときなどに発生する大きな球で、元素エネルギーを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-orb.body": {
+    "text": "大型モンスターを倒したときなどに発生する大きめの球で、獲得するとチーム全員の[[energy|元素エネルギー]]が回復する。元素粒子と同様に、オーブの元素とキャラクターの元素の一致や出場・控えの別で回復量が変わる。回復量は元素粒子より大きい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-resonance.name": {
+    "text": "元素共鳴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-resonance.summary": {
+    "text": "パーティの元素構成によってチーム全体へボーナスが発動する編成システム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-resonance.body": {
+    "text": "戦闘中の[[elemental-reaction|元素反応]]とは別に、パーティ編成時にキャラクターの元素タイプによってチーム全体へボーナスが発生する仕組み。同じ元素のキャラクターを2人入れるか、異なる4種類の元素を揃えることで発動し、最大で2つまでの効果を得られる。効果は元素ごとに異なり、攻撃力やHP上限、[[elemental-mastery|元素熟知]]などの上昇がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.elemental-dice.name": {
     "text": "元素サイコロ",
     "sourceHash": null,
@@ -7129,6 +7507,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.elemental-resistance.name": {
+    "text": "元素耐性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-resistance.summary": {
+    "text": "各元素のダメージをどれだけ軽減するかを示す、元素ごとの値。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-resistance.body": {
+    "text": "攻撃を受ける側が各元素のダメージをどれだけ軽減するかを示す値で、物理も含めて属性ごとに計算され、攻撃と同じ属性の耐性が参照される。基礎耐性に耐性バフと耐性デバフを加減して現在の耐性が決まり、耐性が負の領域では軽減のされ方が緩やかになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.energy-recharge.name": {
     "text": "元素チャージ効率",
     "sourceHash": null,
@@ -7179,6 +7575,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.elemental-reaction.body": {
     "text": "[[element]]の組み合わせにより、[[vaporize]]や[[melt]]のように攻撃を強めるもの、[[bloom]]のように別の効果を生むものなどがある。反応の効果には発動者の[[elemental-mastery]]が関わる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-application.name": {
+    "text": "元素付着",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-application.summary": {
+    "text": "元素攻撃などを受けた対象に元素が付着している状態で、元素反応の起点になる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-application.body": {
+    "text": "キャラクターや敵が元素攻撃を受けたり水や炎に触れたりすると、その元素が体に付着し頭上に元素マークが表示される状態。すでに元素が付着している対象に特定の組み合わせで別の元素が付着すると[[elemental-reaction|元素反応]]が起こり、一定の割合で元素が消費される。単独で影響があるのは氷元素で、移動速度と攻撃速度が下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.internal-cooldown.name": {
+    "text": "元素付着クールダウン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.internal-cooldown.summary": {
+    "text": "同じ攻撃では連続して元素を付着できない間隔を定める仕組みで、ICDとも呼ばれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.internal-cooldown.body": {
+    "text": "同一キャラクターの同一の攻撃を同じ敵に続けても、毎回は元素を付着できない仕組み。英語圏ではICDと呼ばれ、多くの元素攻撃は元素が付着してから一定時間経過するか、その間に攻撃が複数回命中することで再び付着できるようになる。通常攻撃や[[elemental-skill|元素スキル]]、[[elemental-burst|元素爆発]]では基本的にクールダウンが独立している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-infusion.name": {
+    "text": "元素付与",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-infusion.summary": {
+    "text": "攻撃の物理ダメージが元素ダメージに置換される効果で、元素付着とは区別される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-infusion.body": {
+    "text": "攻撃による物理ダメージが元素ダメージに置換されることを指し、似た響きの元素付着とはゲーム内で明確に区別される。自身の攻撃を置換する効果のほか、ベネットの[[elemental-burst|元素爆発]]や重雲の[[elemental-skill|元素スキル]]のように他キャラクターへ付与する効果もある。付与された攻撃は対応する元素のダメージとして扱われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-particle.name": {
+    "text": "元素粒子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-particle.summary": {
+    "text": "元素スキル命中時などに発生する小さな球で、拾うと元素エネルギーが回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-particle.body": {
+    "text": "元素スキルを当てたときなどに発生する小さめの球で、フィールド上のキャラクターが獲得するとチーム全員の[[energy|元素エネルギー]]が回復する。粒子の元素とキャラクターの元素が同じかどうかや、出場中か控えかによって回復量が変わり、[[energy-recharge|元素チャージ効率]]の影響も受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-gauge.name": {
+    "text": "元素量",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-gauge.summary": {
+    "text": "対象に付着する元素の量を表す概念で、単位にはUが用いられる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.elemental-gauge.body": {
+    "text": "敵味方やオブジェクトに付着する元素には量が存在するという概念で、英語圏ではGauge Unit Theoryと呼ばれる。量の単位にはUが用いられ、元素量によって付着時間が決まる。元素反応による元素の消費や残留も、元素量を用いることで統一的に説明できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7323,6 +7809,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.koukatsunakonpore.body": {
     "text": "狡猾なコンポレは、ゲーム内の図鑑で読める書籍コレクションの一つ。狡猾なコンポレを描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atk.name": {
+    "text": "攻撃力",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atk.summary": {
+    "text": "多くの攻撃ダメージの基準となる基本ステータス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atk.body": {
+    "text": "戦闘天賦のダメージ計算で基本的に参照されるステータスで、基礎攻撃力に割合や実数の補正を加えて算出される。一部の天賦は攻撃力ではなくHP上限や防御力、[[elemental-mastery|元素熟知]]を参照する。攻撃力への同種の補正は加算され、元素ダメージバフなど別種の補正とは乗算の関係になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8155,6 +8659,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.zaarya-eki.name": {
+    "text": "ザーリャ駅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zaarya-eki.summary": {
+    "text": "古獣の氷原にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zaarya-eki.body": {
+    "text": "ザーリャ駅は[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fleuve-cendre-ferryman.name": {
     "text": "サーンドルの渡し守",
     "sourceHash": null,
@@ -8169,6 +8691,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fleuve-cendre-ferryman.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denouement-of-sin.name": {
+    "text": "罪禍の終末",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denouement-of-sin.summary": {
+    "text": "会心・スキル系聖遺物が入手できるフォンテーヌの祈聖秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.denouement-of-sin.body": {
+    "text": "[[fontaine|フォンテーヌ]]の祈聖秘境で、聖遺物「[[marechaussee-hunter|ファントムハンター]]」「[[golden-troupe|黄金の劇団]]」が入手できる。地脈異常ではHPが増減した時に会心ダメージが70%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8205,6 +8745,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.saikouchi-kensaku.body": {
     "text": "モンドや璃月の鍛冶屋に尋ねると、採鉱地の情報がマップに表示される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saishou-no-itadaki.name": {
+    "text": "彩晶の頂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saishou-no-itadaki.summary": {
+    "text": "コアテペック山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saishou-no-itadaki.body": {
+    "text": "彩晶の頂は[[coatepec-mountain|コアテペック山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8479,6 +9037,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sajou-no-roukaku.name": {
+    "text": "砂上の楼閣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sajou-no-roukaku.summary": {
+    "text": "空の神殿にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sajou-no-roukaku.body": {
+    "text": "砂上の楼閣は[[kuu-no-shinden|空の神殿]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.desert-pavilion-chronicle.name": {
     "text": "砂上の楼閣の史話",
     "sourceHash": null,
@@ -8605,6 +9181,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.a-lonely-place.name": {
+    "text": "さみしい場所",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-lonely-place.summary": {
+    "text": "ベリル地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-lonely-place.body": {
+    "text": "さみしい場所は[[beryl-region|ベリル地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.skyfrost-nail.name": {
     "text": "寒天の釘",
     "sourceHash": null,
@@ -8709,6 +9303,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.prototype-rancour.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで物理ダメージを34.5%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lost-valley.name": {
+    "text": "山間幽谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lost-valley.summary": {
+    "text": "攻撃系聖遺物が入手できる層岩巨淵の祈聖秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lost-valley.body": {
+    "text": "[[the-chasm|層岩巨淵]]にある祈聖秘境で、聖遺物「[[vermillion-hereafter|辰砂往生録]]」「[[echoes-of-an-offering|来歆の余響]]」が入手できる。地脈異常では元素スキルを発動すると衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8821,6 +9433,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ridge-watch.name": {
+    "text": "山脊の見守り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ridge-watch.summary": {
+    "text": "HP・物理系聖遺物が入手できる祈聖秘境。推奨元素は岩。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ridge-watch.body": {
+    "text": "聖遺物「[[tenacity-of-the-millelith|千岩牢固]]」「[[pale-flame|蒼白の炎]]」が入手できる祈聖秘境で、推奨元素は岩である。地脈異常ではシールドを張ると衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nre-menu-30.name": {
     "text": "三〇式・携帯式栄養袋",
     "sourceHash": null,
@@ -8889,6 +9519,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cider-lake.body": {
     "text": "シードル湖は[[mondstadt|モンド城]]を囲む大きな湖。モンドの酒造りに使われる清らかな水の源とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shield.name": {
+    "text": "シールド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shield.summary": {
+    "text": "ダメージを肩代わりする防壁で、生成時に決められた量のHPを持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shield.body": {
+    "text": "生成時に決められた量のHPを持ち、シールド状態のキャラクターがダメージを受けると先にシールドのHPが減り、0になると破壊されて残りのダメージがキャラクターに入る。天賦や命ノ星座のほか、[[crystallize|結晶]]反応で生成される結晶を拾うことでも展開できる。シールド中は中断耐性が上がり、怯んだり吹き飛ばされたりしにくくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shield-strength.name": {
+    "text": "シールド強化",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shield-strength.summary": {
+    "text": "シールドがダメージを受けたときのHPの減少を軽減するステータス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shield-strength.body": {
+    "text": "シールド自体のHPを増やす効果ではなく、シールドがダメージを受けたときにHPの減少を小さくする効果。装備や元素共鳴、料理によって上昇し、効果は加算される。キャラクター画面のステータス詳細情報から現在の強化値を確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8965,6 +9631,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shiosai-no-doukutsu.name": {
+    "text": "潮騒の洞窟",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shiosai-no-doukutsu.summary": {
+    "text": "霜つく峰にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shiosai-no-doukutsu.body": {
+    "text": "潮騒の洞窟は[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.jijuukishinouta.name": {
     "text": "侍従騎士の歌",
     "sourceHash": null,
@@ -9015,6 +9699,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.genius-invokation-tcg.body": {
     "text": "キャラカードやアクションカード、元素サイコロを用いるカード対戦。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shichiyou-jakushou-himitsushu.name": {
+    "text": "七葉寂照秘密主",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shichiyou-jakushou-himitsushu.summary": {
+    "text": "淨琉璃工房で戦う「正機の神」のウィークリーBOSS。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shichiyou-jakushou-himitsushu.body": {
+    "text": "征討領域「淨琉璃工房」で戦う「正機の神」の姿で、使用元素は炎・水・氷・雷・風である。戦闘では新型アーカーシャ端末とパネルギミックを利用して戦うこととなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9361,6 +10063,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.jakkufurosuto-no-mura.name": {
+    "text": "霜の精の村",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jakkufurosuto-no-mura.summary": {
+    "text": "霜つく峰にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jakkufurosuto-no-mura.body": {
+    "text": "霜の精の村は[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shafurisabusushichuu.name": {
     "text": "シャフリサブスシチュー",
     "sourceHash": null,
@@ -9537,6 +10257,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shukueika.body": {
     "text": "野外で採集できる料理用の素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.la-signora.name": {
+    "text": "淑女",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.la-signora.summary": {
+    "text": "鳴神島・天守で戦う炎・氷元素のウィークリーBOSS。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.la-signora.body": {
+    "text": "征討領域「鳴神島・天守」で戦うウィークリーBOSSで、使用元素は炎と氷である。戦闘では極寒ゲージと、その亜種である灼熱ゲージによるスリップダメージが存在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.slumbering-court.name": {
+    "text": "熟眠ノ庭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.slumbering-court.summary": {
+    "text": "防御・回復系聖遺物が入手できる稲妻の祈聖秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.slumbering-court.body": {
+    "text": "聖遺物「[[husk-of-opulent-dreams|華館夢醒形骸記]]」「[[ocean-hued-clam|海染硨磲]]」が入手できる祈聖秘境である。地脈異常では雷元素ダメージが上がり、感電反応を起こすと衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10153,6 +10909,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hidden-palace-of-lianshan-formula.name": {
+    "text": "震雷連山密宮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hidden-palace-of-lianshan-formula.summary": {
+    "text": "璃月の武器突破素材が入手できる煉武秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hidden-palace-of-lianshan-formula.body": {
+    "text": "[[liyue|璃月]]の煉武秘境で、武器突破素材の孤雲寒林・霧海雲間・漆黒の隕鉄の系統が曜日替わりで入手できる。推奨元素は炎と氷で、地脈異常では氷元素ダメージが75%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.deepwood-memories.name": {
     "text": "深林の記憶",
     "sourceHash": null,
@@ -10567,6 +11341,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.suvetororedofuka.name": {
+    "text": "スヴェトロレドフカ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suvetororedofuka.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suvetororedofuka.body": {
+    "text": "スヴェトロレドフカは[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ultimate-overlords-mega-magic-sword.name": {
     "text": "スーパーアルティメット覇王魔剣",
     "sourceHash": null,
@@ -10729,6 +11521,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.suneejinaya-guraado.name": {
+    "text": "スネージナヤ・グラード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suneejinaya-guraado.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suneejinaya-guraado.body": {
+    "text": "スネージナヤ・グラードは[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suneejinaya-paresu.name": {
+    "text": "スネージナヤパレス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suneejinaya-paresu.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suneejinaya-paresu.body": {
+    "text": "スネージナヤパレスは[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sunoopopurazai.name": {
     "text": "スノーポプラ材",
     "sourceHash": null,
@@ -10837,6 +11665,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.violet-court.name": {
+    "text": "菫色ノ庭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.violet-court.summary": {
+    "text": "稲妻の天賦育成素材が入手できる熟知秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.violet-court.body": {
+    "text": "[[inazuma|稲妻]]の熟知秘境で、天賦育成素材の「浮世」「風雅」「天光」の教えの系統が曜日替わりで入手できる。地脈異常では雷元素ダメージが25%上がり、攻撃時に敵へ落雷が落ちる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sumireuri.name": {
     "text": "スミレウリ",
     "sourceHash": null,
@@ -10905,6 +11751,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sumeeruroozu.body": {
     "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suretomorosuku.name": {
+    "text": "スレトモロスク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suretomorosuku.summary": {
+    "text": "古獣の氷原にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.suretomorosuku.body": {
+    "text": "スレトモロスクは[[teyvat|テイワット]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10995,6 +11859,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.stadium-of-the-sacred-flame.body": {
     "text": "聖火競技場は[[natlan|ナタ]]の中心にある競技場。部族同士が競う帰火聖夜の巡礼の舞台である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seigan-no-tsuirakuchi.name": {
+    "text": "星岩の墜落地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seigan-no-tsuirakuchi.summary": {
+    "text": "アトクパンの大地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seigan-no-tsuirakuchi.body": {
+    "text": "星岩の墜落地は[[atocpan|アトクパンの大地]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11157,6 +12039,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sacrificers-staff.body": {
     "text": "Lv.90の基礎攻撃力は620。同レベルで[[crit-rate]]を9.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seizan-no-kokoro.name": {
+    "text": "聖山の心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seizan-no-kokoro.summary": {
+    "text": "古の聖山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seizan-no-kokoro.body": {
+    "text": "聖山の心は[[ancient-sacred-mountain|古の聖山]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11395,6 +12295,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.seiraimaru.name": {
+    "text": "セイライ丸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiraimaru.summary": {
+    "text": "セイライ島にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiraimaru.body": {
+    "text": "セイライ丸は[[seirai-island|セイライ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.world-quest.name": {
     "text": "世界任務",
     "sourceHash": null,
@@ -11539,6 +12457,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sekiboudai.name": {
+    "text": "赤望台",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sekiboudai.summary": {
+    "text": "来歆山にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sekiboudai.body": {
+    "text": "赤望台は[[mt-laixin|来歆山]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.stone-gate.name": {
     "text": "石門",
     "sourceHash": null,
@@ -11553,6 +12489,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.stone-gate.body": {
     "text": "石門は[[mondstadt|モンド]]と[[liyue|璃月]]の国境にある渓谷。両国を往く旅人や商人が通る関所である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cecilia-garden.name": {
+    "text": "セシリアの苗床",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cecilia-garden.summary": {
+    "text": "モンドの武器突破素材が入手できる煉武秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cecilia-garden.body": {
+    "text": "[[mondstadt|モンド]]の煉武秘境で、武器突破素材の高塔の王・凛風奔狼・獅牙戦士の系統が曜日替わりで入手できる。曜日ごとにステージと報酬の素材系統が入れ替わり、日曜日は全系統から選べる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12061,6 +13015,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.senchuu-chuuou-eria.name": {
+    "text": "千柱中央エリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senchuu-chuuou-eria.summary": {
+    "text": "空の神殿にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senchuu-chuuou-eria.body": {
+    "text": "千柱中央エリアは[[kuu-no-shinden|空の神殿]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.senchoujou.name": {
     "text": "仙跳牆",
     "sourceHash": null,
@@ -12075,6 +13047,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.senchoujou.body": {
     "text": "慶雲頂の浮島でレシピを入手できる、★5の攻撃・会心率強化料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.central-station.name": {
+    "text": "セントラルステーション",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.central-station.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.central-station.body": {
+    "text": "セントラルステーションは[[teyvat|テイワット]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12259,6 +13249,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dendro-core.name": {
+    "text": "草原核",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dendro-core.summary": {
+    "text": "開花反応で生成されるオブジェクトで、破裂すると草元素の範囲ダメージを与える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dendro-core.body": {
+    "text": "[[bloom|開花]]反応によってフィールドに生成されるオブジェクト。同時に存在できる数には上限があり、上限を超えた生成や時間経過で破裂して草元素の範囲ダメージを与える。炎元素に触れると[[burgeon|烈開花]]、雷元素に触れると[[hyperbloom|超開花]]へ変化する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.freedom-sworn.name": {
     "text": "蒼古なる自由への誓い",
     "sourceHash": null,
@@ -12435,6 +13443,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.azurelight.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで[[crit-rate]]を22.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.verdant-dew.name": {
+    "text": "草露",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.verdant-dew.summary": {
+    "text": "月開花反応を起こすとチームに提供される資源で、対応キャラクターが消費して戦う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.verdant-dew.body": {
+    "text": "[[lunar-bloom|月開花]]反応を起こした後にチームへ提供される資源で、最大で3滴まで蓄えられる。一部のキャラクターは草露を消費したり天賦の特性を利用したりして、月開花反応ダメージを与えるなどの効果を発揮する。使い道はキャラクターによって異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12709,6 +13735,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.taishan-mansion.name": {
+    "text": "太山府",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.taishan-mansion.summary": {
+    "text": "璃月の天賦育成素材が入手できる熟知秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.taishan-mansion.body": {
+    "text": "[[liyue|璃月]]の熟知秘境で、天賦育成素材の「繁栄」「勤労」「黄金」の教えの系統が曜日替わりで入手できる。地脈異常では炎元素が付着している間、継続的に炎ダメージを受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.taidaruga.name": {
     "text": "タイダルガ",
     "sourceHash": null,
@@ -12777,6 +13821,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dainichi-mikoshi.body": {
     "text": "大日御輿は[[enkanomiya|淵下宮]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daihoukou.name": {
+    "text": "大方広",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daihoukou.summary": {
+    "text": "空の神殿にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.daihoukou.body": {
+    "text": "大方広は[[kuu-no-shinden|空の神殿]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12903,6 +13965,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tanit-camps.body": {
     "text": "タニット露営地は[[desert-of-hadramaveth|千尋の砂漠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tabibito-no-kureetaa.name": {
+    "text": "旅人の大陥没地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tabibito-no-kureetaa.summary": {
+    "text": "月の高地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tabibito-no-kureetaa.body": {
+    "text": "旅人の大陥没地は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13681,6 +14761,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.midsummer-courtyard.name": {
+    "text": "仲夏の庭園",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.midsummer-courtyard.summary": {
+    "text": "雷系聖遺物が入手できるモンドの祈聖秘境。推奨元素は炎。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.midsummer-courtyard.body": {
+    "text": "雷属性の聖遺物「雷のような怒り」「雷を鎮める尊者」が入手できる祈聖秘境で、推奨元素は炎である。地脈異常では蒸発や過負荷などの反応で周囲の敵に追加ダメージを与える一方、超電導や感電では自身がダメージを受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.chuugen-no-motsuyaki.name": {
     "text": "中原のもつ焼き",
     "sourceHash": null,
@@ -13695,6 +14793,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chuugen-no-motsuyaki.body": {
     "text": "世界任務「懐かしい味」でレシピを入手できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.interruption-resistance.name": {
+    "text": "中断耐性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.interruption-resistance.summary": {
+    "text": "攻撃を受けた際に怯んだり吹き飛ばされたりしにくくなる性質。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.interruption-resistance.body": {
+    "text": "キャラクターが敵の攻撃を受けたときに、怯みや吹き飛ばしで行動を妨げられにくくなる性質を指す。シールドは中断耐性を上昇させる代表的な手段で、シールド状態で攻撃を受けても怯んだり吹き飛ばされたりしなくなる。一部の天賦や状態効果でも中断耐性が上がる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13825,6 +14941,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.superconduct.name": {
+    "text": "超電導",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.superconduct.summary": {
+    "text": "氷元素と雷元素が接触して起こる元素反応で、氷元素ダメージと物理耐性の低下をもたらす。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.superconduct.body": {
+    "text": "氷元素と雷元素が接触すると発生する[[elemental-reaction|元素反応]]で、氷元素の範囲ダメージを与える。影響を受けた生物は物理耐性が下がるため、物理ダメージ主体の攻撃と相性がよい。ダメージは反応を起こしたキャラクターのレベルと[[elemental-mastery|元素熟知]]で決まる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furnishing.name": {
     "text": "調度品",
     "sourceHash": null,
@@ -13875,6 +15009,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.beyond-the-chrysalis.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokotasutaun.name": {
+    "text": "チョコタスタウン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokotasutaun.summary": {
+    "text": "パイン峠にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chokotasutaun.body": {
+    "text": "チョコタスタウンは[[pain-touge|パイン峠]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14167,6 +15319,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tsukigomori.name": {
+    "text": "月籠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsukigomori.summary": {
+    "text": "月結晶反応で目標の近くに生成される岩元素の光を放つオブジェクト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsukigomori.body": {
+    "text": "[[lunar-crystallize|月結晶]]反応を起こすと目標の近くに3つ生成されるオブジェクト。月結晶反応を複数回起こすと月籠が共鳴し、周囲の敵に岩元素ダメージを与える。月籠は岩創造物として扱われ、岩元素や[[crystallize|結晶]]反応に関連する効果の発動にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.moonweavers-dawn.name": {
     "text": "月紡ぎの曙光",
     "sourceHash": null,
@@ -14379,6 +15549,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.teikunyuujinki.body": {
     "text": "帝君遊塵記は、ゲーム内の図鑑で読める書籍コレクションの一つ。岩王帝君が凡人の姿で人の世を旅する璃月のファンタジー小説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.titi-tou.name": {
+    "text": "ティティ島",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.titi-tou.summary": {
+    "text": "のびのびリゾートにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.titi-tou.body": {
+    "text": "ティティ島は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14653,6 +15841,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.temir-mountains.name": {
+    "text": "鉄和山",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.temir-mountains.summary": {
+    "text": "荒石の蒼漠にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.temir-mountains.body": {
+    "text": "鉄和山は[[gavireh-lajavard|荒石の蒼漠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tetsunokatamari.name": {
     "text": "鉄の塊",
     "sourceHash": null,
@@ -14793,6 +15999,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tenkyu-no-kengenseshi-yoru.body": {
     "text": "2セット効果で元素熟知+80。4セット効果では、月反応時に「月輝明光・蓄念」を得て、月兆レベルに応じて会心率+15%/30%。さらに月反応ダメージも上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tenkyuu-no-tani.name": {
+    "text": "天穹の谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tenkyuu-no-tani.summary": {
+    "text": "珉林にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tenkyuu-no-tani.body": {
+    "text": "天穹の谷は[[minlin|珉林]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14995,6 +16219,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.densetsu-no-tenja-no-fune.name": {
+    "text": "伝説の天蛇の船",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.densetsu-no-tenja-no-fune.summary": {
+    "text": "オシカ・ナタにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.densetsu-no-tenja-no-fune.body": {
+    "text": "伝説の天蛇の船は[[ochkanatlan|オシカ・ナタ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.original-resin.name": {
     "text": "天然樹脂",
     "sourceHash": null,
@@ -15081,6 +16323,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.polar-star.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで[[crit-rate]]を33.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frozen.name": {
+    "text": "凍結",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frozen.summary": {
+    "text": "水元素と氷元素が接触して起こる元素反応で、対象を行動不能にする。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frozen.body": {
+    "text": "水元素と氷元素が接触すると発生する[[elemental-reaction|元素反応]]で、対象を凍りつかせて行動不能にする。凍結状態の対象に岩元素攻撃や破砕効果のある攻撃を当てると氷砕きが起こり、物理ダメージを与えて凍結が解除される。ボスには凍結元素が付着せず、行動不能にはできない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15535,6 +16795,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.a-very-bright-place.name": {
+    "text": "とても明るい場所",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-very-bright-place.summary": {
+    "text": "ベリル地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-very-bright-place.body": {
+    "text": "とても明るい場所は[[beryl-region|ベリル地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-very-warm-place.name": {
+    "text": "とてもあったかい場所",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-very-warm-place.summary": {
+    "text": "ベリル地区にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-very-warm-place.body": {
+    "text": "とてもあったかい場所は[[beryl-region|ベリル地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dodoco-tales.name": {
     "text": "ドドコの物語",
     "sourceHash": null,
@@ -15841,6 +17137,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dorujiina-honbu.name": {
+    "text": "「冬契軍」本部",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dorujiina-honbu.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dorujiina-honbu.body": {
+    "text": "「冬契軍」本部は[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dunyu-ruins.name": {
     "text": "遁玉の丘",
     "sourceHash": null,
@@ -15873,6 +17187,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.donseinokujira.body": {
     "text": "呑星の鯨は、星を呑むと伝わる巨大な鯨と戦う、フォンテーヌの征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nursery-of-nightmares.name": {
+    "text": "ナーサリー・オブ・ナイトメア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nursery-of-nightmares.summary": {
+    "text": "オシカ・ナタにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nursery-of-nightmares.body": {
+    "text": "ナーサリー・オブ・ナイトメアは[[ochkanatlan|オシカ・ナタ]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16345,6 +17677,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.burning.name": {
+    "text": "燃焼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.burning.summary": {
+    "text": "草元素と炎元素が接触して起こる元素反応で、炎元素ダメージを持続的に与える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.burning.body": {
+    "text": "草元素と炎元素が接触すると発生する[[elemental-reaction|元素反応]]で、持続的に炎元素ダメージを与える。燃焼中は炎元素が付着し続けるため、草元素を追加で付着させると燃焼時間を延ばせる。燃えている敵や地面の草に密着すると味方もダメージを受ける点に注意がいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.novokicchevu.name": {
+    "text": "ノヴォキッチェヴ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.novokicchevu.summary": {
+    "text": "スネージナヤにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.novokicchevu.body": {
+    "text": "ノヴォキッチェヴは[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.noukou-masshupoteto.name": {
     "text": "濃厚マッシュポテト",
     "sourceHash": null,
@@ -16539,6 +17907,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.bayda-harbor.body": {
     "text": "バイダ港は[[sumeru|ローカパーラ密林]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pain-touge.name": {
+    "text": "パイン峠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pain-touge.summary": {
+    "text": "のびのびリゾートにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pain-touge.body": {
+    "text": "パイン峠は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pain-no-komichi.name": {
+    "text": "パインの小道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pain-no-komichi.summary": {
+    "text": "パイン峠にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pain-no-komichi.body": {
+    "text": "パインの小道は[[pain-touge|パイン峠]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17425,6 +18829,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pardis-dhyai.name": {
+    "text": "パルディスディアイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pardis-dhyai.summary": {
+    "text": "アシャヴァンレルムにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pardis-dhyai.body": {
+    "text": "パルディスディアイは[[ashavan-realm|アシャヴァンレルム]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.caesareum-palace.name": {
     "text": "パレス・カエサレウム",
     "sourceHash": null,
@@ -17565,6 +18987,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.biitsu.body": {
     "text": "寒い凍土でも育つ根菜で、スネージナヤで採集できる食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiu-himu-no-ori.name": {
+    "text": "非有非無の檻",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiu-himu-no-ori.summary": {
+    "text": "空の神殿にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiu-himu-no-ori.body": {
+    "text": "非有非無の檻は[[kuu-no-shinden|空の神殿]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18685,6 +20125,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.peak-of-vindagnyr.name": {
+    "text": "フィンドニールの頂上",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.peak-of-vindagnyr.summary": {
+    "text": "氷・水系聖遺物が入手できる祈聖秘境。極寒ゲージに注意が要る。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.peak-of-vindagnyr.body": {
+    "text": "氷・水系の聖遺物「[[blizzard-strayer|氷風を彷徨う勇士]]」「[[heart-of-depth|沈淪の心]]」が入手できる祈聖秘境である。秘境内では極寒ゲージが蓄積するため、暖を取る工夫が必要になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.windwheel-aster.name": {
     "text": "風車アスター",
     "sourceHash": null,
@@ -18771,6 +20229,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fuujin-hyuttsupotto.body": {
     "text": "モンドの「望風海角」で会話してレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormterror-dvalin.name": {
+    "text": "風魔龍・トワリン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormterror-dvalin.summary": {
+    "text": "征討領域「風龍廃墟」で戦う風元素のウィークリーBOSS。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormterror-dvalin.body": {
+    "text": "征討領域「[[stormterrors-lair|風龍廃墟]]」で戦うウィークリーBOSSで、使用元素は風である。ウィークリーBOSSでは唯一マルチプレイができない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18951,6 +20427,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.court-of-fontaine.body": {
     "text": "フォンテーヌ廷は[[fontaine|フォンテーヌ]]の首都。水路とエレベーターで結ばれた、水の都である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-fontaine-region.name": {
+    "text": "フォンテーヌ廷地区",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-fontaine-region.summary": {
+    "text": "フォンテーヌにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-fontaine-region.body": {
+    "text": "フォンテーヌ廷地区は[[fontaine|フォンテーヌ]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19185,6 +20679,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fuchinmitsutou.body": {
     "text": "桃を思わせるピンク色の体を持つコオニフグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.physical-resistance.name": {
+    "text": "物理耐性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.physical-resistance.summary": {
+    "text": "物理ダメージをどれだけ軽減するかを示す耐性。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.physical-resistance.body": {
+    "text": "物理属性のダメージに対する耐性で、元素耐性と同様に属性ごとに計算される仕組みの一つ。超電導反応を受けると物理耐性が大きく下がり、物理ダメージ主体の編成がダメージを伸ばしやすくなる。元素共鳴の交錯の護りでは物理耐性が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19477,6 +20989,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.peerukuraun-paresu.name": {
+    "text": "ペールクラウンパレス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.peerukuraun-paresu.summary": {
+    "text": "白樺の雪葬地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.peerukuraun-paresu.body": {
+    "text": "ペールクラウンパレスは[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.bishui-plain.name": {
     "text": "碧水の原",
     "sourceHash": null,
@@ -19509,6 +21039,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jadefalls-splendor.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルでHPを49.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hesuperidesu-no-yakata.name": {
+    "text": "ヘスペリデスの館",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hesuperidesu-no-yakata.summary": {
+    "text": "霜つく峰にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hesuperidesu-no-yakata.body": {
+    "text": "ヘスペリデスの館は[[teyvat|テイワット]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19689,6 +21237,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dune-of-feasts.body": {
     "text": "飽飲の丘は[[hypostyle-desert|列柱砂原]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forsaken-rift.name": {
+    "text": "忘却の峡谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forsaken-rift.summary": {
+    "text": "モンドの天賦育成素材が入手できる熟知秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forsaken-rift.body": {
+    "text": "[[mondstadt|モンド]]の熟知秘境で、天賦育成素材の「自由」「抗争」「詩文」の教えの系統が曜日替わりで入手できる。地脈異常では炎元素ダメージが75%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.defense.name": {
+    "text": "防御力",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.defense.summary": {
+    "text": "受けるダメージを軽減するステータスで、敵の防御力はレベルで決まる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.defense.body": {
+    "text": "ダメージを軽減する役割を持つステータスで、一部の天賦では攻撃力の代わりに防御力を参照してダメージが計算される。敵の防御力は敵のレベルによって決まり、防御デバフで下げたり、効果によって一部を無視したりできる。防御力は負の値にはならない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20971,6 +22555,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.magatsu-mitake-narukami-no-mikoto.name": {
+    "text": "禍津御建鳴神命",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.magatsu-mitake-narukami-no-mikoto.summary": {
+    "text": "夢想楽土の結末で戦う雷元素のウィークリーBOSS。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.magatsu-mitake-narukami-no-mikoto.body": {
+    "text": "征討領域「夢想楽土の結末」で戦うウィークリーBOSSで、使用元素は雷である。固有のゲージが溜まると形態変化し、形態変化中は操作キャラクターを一撃で戦闘不能にする攻撃も行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.maguukenki.name": {
     "text": "魔偶剣鬼",
     "sourceHash": null,
@@ -20985,6 +22587,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.maguukenki.body": {
     "text": "魔偶剣鬼は、からくりの剣客の姿をした、稲妻の蛇骨鉱坑付近に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makujou-kokushoku-jikkenshitsu.name": {
+    "text": "幕状黒色物質収容実験室",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makujou-kokushoku-jikkenshitsu.summary": {
+    "text": "遊月の海にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.makujou-kokushoku-jikkenshitsu.body": {
+    "text": "幕状黒色物質収容実験室は[[yuugetsu-no-umi|遊月の海]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21889,6 +23509,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.musou-no-ma.name": {
+    "text": "無想の間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.musou-no-ma.summary": {
+    "text": "空の神殿にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.musou-no-ma.body": {
+    "text": "無想の間は[[kuu-no-shinden|空の神殿]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mukuhyoukanozuishin.name": {
     "text": "霧氷花の花蕊",
     "sourceHash": null,
@@ -22101,6 +23739,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.brightcrown-mountains.body": {
     "text": "明冠山地は[[mondstadt|モンド]]北西部の山地地域。明冠峡谷と風龍廃墟を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-of-remembrance.name": {
+    "text": "銘記の谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-of-remembrance.summary": {
+    "text": "風系聖遺物が入手できる祈聖秘境。物理ダメージが大きく伸びる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valley-of-remembrance.body": {
+    "text": "風属性の聖遺物「[[viridescent-venerer|翠緑の影]]」「[[maiden-beloved|愛される少女]]」が入手できる祈聖秘境である。地脈異常でチーム全員の与える物理ダメージが75%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22321,6 +23977,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.momiji-dyed-court.name": {
+    "text": "紅葉ノ庭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.momiji-dyed-court.summary": {
+    "text": "攻撃・元素チャージ系聖遺物が入手できる稲妻の祈聖秘境。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.momiji-dyed-court.body": {
+    "text": "聖遺物「[[shimenawas-reminiscence|追憶のしめ縄]]」「[[emblem-of-severed-fate|絶縁の旗印]]」が入手できる祈聖秘境である。地脈異常はフィールドの状態により炎元素ダメージ60%または氷元素ダメージ60%の効果に切り替わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.moramiito.name": {
     "text": "モラミート",
     "sourceHash": null,
@@ -22389,6 +24063,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.morte-region.body": {
     "text": "モルテ地区は[[fontaine|フォンテーヌ]]東部の島々の地域。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morepesoku.name": {
+    "text": "モレペソク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morepesoku.summary": {
+    "text": "永結の凍土にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.morepesoku.body": {
+    "text": "モレペソクは[[teyvat|テイワット]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23347,6 +25039,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.plunging-attack.name": {
+    "text": "落下攻撃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.plunging-attack.summary": {
+    "text": "空中から落下しながら行う攻撃で、着地時に範囲ダメージを与える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.plunging-attack.body": {
+    "text": "空中で通常攻撃を行うと発動する攻撃で、落下しながら経路上の敵を攻撃し、着地時に範囲ダメージを与える。[[normal-attack|通常攻撃]]や[[charged-attack|重撃]]と並ぶ基本的な攻撃手段の一つで、天賦倍率は通常攻撃の天賦で扱われる。落下攻撃は破砕効果を持つ攻撃の一つとして氷砕きも起こせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.snare-hook.name": {
     "text": "羅網の針",
     "sourceHash": null,
@@ -23613,6 +25323,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.thrilling-tales-of-dragon-slayers.body": {
     "text": "Lv.90の基礎攻撃力は401。同レベルでHPを35.2%伸ばせる。装備者から別のキャラクターに切り替えると、出場したキャラクターの攻撃力が一定時間上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryusho-no-shimyaku.name": {
+    "text": "硫晶の支脈",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryusho-no-shimyaku.summary": {
+    "text": "テケメカンの谷にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryusho-no-shimyaku.body": {
+    "text": "硫晶の支脈は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24229,6 +25957,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.remunanto-iseki.name": {
+    "text": "レムナント遺跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.remunanto-iseki.summary": {
+    "text": "アトクパンの大地にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.remunanto-iseki.body": {
+    "text": "レムナント遺跡は[[atocpan|アトクパンの大地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.remuriaaishireki.name": {
     "text": "レムリア衰亡史",
     "sourceHash": null,
@@ -24355,6 +26101,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.lokapala-jungle.name": {
+    "text": "ローカパーラ密林",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lokapala-jungle.summary": {
+    "text": "スメールにある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lokapala-jungle.body": {
+    "text": "ローカパーラ密林は[[sumeru|スメール]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.roozushurikando.name": {
     "text": "ローズシュリカンド",
     "sourceHash": null,
@@ -24387,6 +26151,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.luhua-pool.body": {
     "text": "漉華の池は[[qiongji-estuary|瓊璣野]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokuyou-shoin.name": {
+    "text": "麓陽書院",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokuyou-shoin.summary": {
+    "text": "空の神殿にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rokuyou-shoin.body": {
+    "text": "麓陽書院は[[kuu-no-shinden|空の神殿]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24495,6 +26277,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wakukau-shoal.body": {
     "text": "ワクカウ浜は[[tsurumi-island|鶴観]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wasurerareta-sekai-e-no-michi.name": {
+    "text": "忘れられた世界への道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wasurerareta-sekai-e-no-michi.summary": {
+    "text": "空の神殿にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wasurerareta-sekai-e-no-michi.body": {
+    "text": "忘れられた世界への道は[[kuu-no-shinden|空の神殿]]にある小地域である。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
