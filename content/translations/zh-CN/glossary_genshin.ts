@@ -721,6 +721,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.atorato-no-shukufuku.name": {
+    "text": "アトラトの祝福",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atorato-no-shukufuku.summary": {
+    "text": "ナタの夜魂の試練の相手。古の発掘場の洞窟の奥にいる岩窟・大霊の化身。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.atorato-no-shukufuku.body": {
+    "text": "「尾羽の敏なる意志」と呼ばれる大霊の化身が相手の[[natlan|ナタ]]の夜魂の試練で、操作キャラクターが旅人に固定される。元素スキルと元素爆発の代わりに、ガードとジャストガードによる反撃で戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.apam-woods.name": {
     "text": "アパーム叢林",
     "sourceHash": null,
@@ -1531,6 +1549,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.undead.name": {
+    "text": "アンデッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.undead.summary": {
+    "text": "ナタの夜魂の試練の相手。先人の神殿東の高台の水辺にいる野生のカピバラ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.undead.body": {
+    "text": "「巨竜との対峙」と題された[[natlan|ナタ]]の夜魂の試練の相手で、非常に高いHPを持つ野生のカピバラ。高速で突進する「必殺技・巨大アンデッド激突」は、怯み値の高い攻撃で中断できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.andrius.name": {
     "text": "アンドリアス",
     "sourceHash": null,
@@ -1855,6 +1891,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ruin-drake-skywatch.name": {
+    "text": "遺跡ドレイク・飛空",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruin-drake-skywatch.summary": {
+    "text": "翼を持ち低空を飛行する、爬虫類のような形態の遺跡機械。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruin-drake-skywatch.body": {
+    "text": "長い首と尾に加えて翼を持つ機械兵器で、常に低空飛行しながら戦う。両翼のコアを射抜くと墜落してダウンし、陸行と同様に吸引した元素とその耐性が破棄される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruin-drake-earthguard.name": {
+    "text": "遺跡ドレイク・陸行",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruin-drake-earthguard.summary": {
+    "text": "陸上を移動する、爬虫類のような形態の遺跡機械。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruin-drake-earthguard.body": {
+    "text": "長い首と尾を持つ爬虫類に近い形態の機械兵器で、物理耐性が高い。特定の行動後に元素を吸引すると、その元素への耐性が上昇し同じ元素の攻撃を使うようになるが、頭部のコアを攻撃するとダウンして耐性が解除される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ruin-hunter.name": {
     "text": "遺跡ハンター",
     "sourceHash": null,
@@ -1923,6 +1995,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.heretics-molten-blade.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[crit-rate]]を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ichcahuipilli-no-higo.name": {
+    "text": "イチカウイピリの庇護",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ichcahuipilli-no-higo.summary": {
+    "text": "ナタの夜魂の試練の相手。ウィッツトリの丘の川辺にいる疾葉・大霊の化身。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ichcahuipilli-no-higo.body": {
+    "text": "「鱗甲の強き意志」と呼ばれる大霊の化身が相手の[[natlan|ナタ]]の夜魂の試練。戦闘中は周期的に「決断の試練の間」へ送られ、間では夜魂の戦士を倒すとバフを得られるが侵食ダメージも受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2553,6 +2643,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vimara-village.body": {
     "text": "ヴィマラ村は[[ardravi-valley|アルダラビ河谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.uindomiru-mooningu.name": {
+    "text": "ウィンドミル・モーニング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.uindomiru-mooningu.summary": {
+    "text": "世界任務でレシピを得る、星3の冒険系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.uindomiru-mooningu.body": {
+    "text": "ウィンドミル・モーニングは冒険系の通常料理で、美味しい品質ではスタミナを100回復する。材料は獣肉x3、ソーセージx1、鳥の卵x1、風止みの花x1で、レシピは世界任務「山と花畑にイノシシあり」で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3619,6 +3727,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.large-shatterstone-breacher-primus.name": {
+    "text": "大型瓦礫ブリーチャープリムス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.large-shatterstone-breacher-primus.summary": {
+    "text": "フォンテーヌのエリナス一帯に現れる、岩元素の大型ブリーチャープリムス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.large-shatterstone-breacher-primus.body": {
+    "text": "瓦礫のような姿をした自律装置めいた奇妙な存在の大型種で、図鑑ではアビスに分類される。岩元素の個体であり、通常種より高い耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.large-overgrown-breacher-primus.name": {
+    "text": "大型狂蔓ブリーチャープリムス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.large-overgrown-breacher-primus.summary": {
+    "text": "フォンテーヌのエリナス一帯に現れる、草元素の大型ブリーチャープリムス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.large-overgrown-breacher-primus.body": {
+    "text": "瓦礫のような姿をした自律装置めいた奇妙な存在の大型種で、図鑑ではアビスに分類される。草元素の個体であり、通常種より高い耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.large-dendro-slime.name": {
     "text": "大型草スライム",
     "sourceHash": null,
@@ -3781,6 +3925,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.okome-purin.name": {
+    "text": "お米プリン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.okome-purin.summary": {
+    "text": "イベント「韶光撫月」でレシピを得た、星3の冒険系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.okome-purin.body": {
+    "text": "お米プリンは冒険系の通常料理で、美味しい品質ではスタミナを100回復する。材料は鳥の卵x3、米x2、牛乳x2、砂糖x2で、レシピはイベント「韶光撫月」で得られた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ochkanatlan.name": {
     "text": "オシカ・ナタ",
     "sourceHash": null,
@@ -3867,6 +4029,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.onigiri.body": {
     "text": "星2の料理。レシピは世界任務「全能グルメチーム・ディープダイバー」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tappuri-zushi.name": {
+    "text": "お肉たっぷり寿司",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tappuri-zushi.summary": {
+    "text": "スシローコラボで配布された、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oniku-tappuri-zushi.body": {
+    "text": "お肉たっぷり寿司は回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料は獣肉x4、米x3、ダイコンx2で、スシローコラボの交換コードで配布された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4825,6 +5005,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.katsuryoku-nyanko-meshi.name": {
+    "text": "活力にゃんこ飯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsuryoku-nyanko-meshi.summary": {
+    "text": "世界任務でレシピを得る、星3の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.katsuryoku-nyanko-meshi.body": {
+    "text": "活力にゃんこ飯はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の30%を回復し、その後30秒間、5秒毎にHPを790回復する。材料は魚肉x4、獣肉x2、海草x2、米x1で、レシピは世界任務「寝子は猫である・神社レシピ」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kani.name": {
     "text": "カニ",
     "sourceHash": null,
@@ -5113,6 +5311,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kamoniku-no-konfi.name": {
+    "text": "鴨肉のコンフィ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kamoniku-no-konfi.summary": {
+    "text": "フォンテーヌ廷でレシピを買える、星1のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kamoniku-no-konfi.body": {
+    "text": "鴨肉のコンフィは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の10%を回復し、さらにHPを1200回復する。材料は鳥肉x1とジャガイモx1で、レシピはフォンテーヌ廷の「ホテル・ドゥボール」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.karouron.name": {
     "text": "遐葉論",
     "sourceHash": null,
@@ -5293,6 +5509,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.karikari-suteeki.name": {
+    "text": "カリカリステーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikari-suteeki.summary": {
+    "text": "ナド・クライの「スペランザ」でレシピを買える、星3の攻撃系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.karikari-suteeki.body": {
+    "text": "カリカリステーキは攻撃系の通常料理で、美味しい品質ではチーム全員の攻撃力が228上がり、効果は300秒続く。材料は獣肉x4、ジャガイモx3、塩x2、サワークリームx1で、レシピはナド・クライの「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.karikarichikinbaagaa.name": {
     "text": "カリカリチキンバーガー",
     "sourceHash": null,
@@ -5307,6 +5541,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.karikarichikinbaagaa.body": {
     "text": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crispy-spring-rolls.name": {
+    "text": "カリカリ春巻き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crispy-spring-rolls.summary": {
+    "text": "伝説任務でレシピを得る、星3の防御力強化料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crispy-spring-rolls.body": {
+    "text": "カリカリ春巻きは防御系の通常料理で、美味しい品質ではチーム全員の防御力が235上がり、300秒持続する。材料は鳥肉x3、タケノコx2、キノコx2、小麦粉x2で、レシピは伝説任務で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5415,6 +5667,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.luxurious-sea-lord.body": {
     "text": "Lv.90時の基礎攻撃力は454。同レベルで攻撃力を55.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iwakutsu-dairei-no-keshin.name": {
+    "text": "岩窟・大霊の化身",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iwakutsu-dairei-no-keshin.summary": {
+    "text": "ナタのワヨブがトーテムを通じて顕現した、岩元素の大霊の化身。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iwakutsu-dairei-no-keshin.body": {
+    "text": "ナタの六部族に対応する六元素の化身の一つで、意思疎通のできない防衛機能のような存在である。自身の元素への耐性が高くHPも非常に高く、「試練の刻」の領域内ではパーティのエネルギーが没収される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6085,6 +6355,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fireside-merriment.name": {
+    "text": "キャンプファイヤーの狂喜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fireside-merriment.summary": {
+    "text": "ナド・クライの宝箱でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fireside-merriment.body": {
+    "text": "キャンプファイヤーの狂喜は星3の通常料理で、レシピは「海を望めぬ峰」のベレナの精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.royal-greatsword.name": {
     "text": "旧貴族大剣",
     "sourceHash": null,
@@ -6477,6 +6765,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kyoudoryouteiken.body": {
     "text": "境土の征討領域などで得られる、両手剣を鍛造するための武器原型。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-the-maelstrom.name": {
+    "text": "狂風のコア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-the-maelstrom.summary": {
+    "text": "風元素を操るコア状の魔物で、風元素攻撃が無効。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eye-of-the-maelstrom.body": {
+    "text": "浮遊して戦うコア状の魔物で、モンドや璃月の任務・イベントのほか固定スポーンでも出現する。風域結界を生成して持続的に風元素ダメージを与えるが、本体へ攻撃を与えると中断され落下して気絶する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7363,6 +7669,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.glupov-rye-bread.name": {
+    "text": "グルポフ黒パン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.glupov-rye-bread.summary": {
+    "text": "古獣の氷原の宝箱でレシピを得る、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.glupov-rye-bread.body": {
+    "text": "グルポフ黒パンは星2の通常料理で、レシピは「古獣の氷原」の精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.gureishianomi.name": {
     "text": "グレイシアの実",
     "sourceHash": null,
@@ -7539,6 +7863,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kuwasu.body": {
     "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.smoked-fish-steak.name": {
+    "text": "燻製フィッシュステーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.smoked-fish-steak.summary": {
+    "text": "世界任務の後の宝箱でレシピを得る、星1のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.smoked-fish-steak.body": {
+    "text": "燻製フィッシュステーキは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の10%を回復し、さらにHPを1200回復する。材料は魚肉x1と塩x1で、レシピは世界任務「料理人の語り」完了後の精巧な宝箱から入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7863,6 +8205,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.quenepa-berry.body": {
     "text": "[[natlan]]で採れる育成素材。テケメカンの谷周辺などで採集でき、カチーナの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meatnado.name": {
+    "text": "獣肉ハリケーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meatnado.summary": {
+    "text": "モンドの「鹿狩り」でレシピを買える、星3の冒険系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meatnado.body": {
+    "text": "獣肉ハリケーンは冒険系の通常料理で、美味しい品質では敵を倒した後にスタミナを25回復する効果が900秒持続する。材料は獣肉x2、ベーコンx2、ジャガイモx1、玉ねぎx1で、レシピはモンドの「鹿狩り」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8299,6 +8659,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.xuanwen-beast.name": {
+    "text": "玄文獣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.xuanwen-beast.summary": {
+    "text": "璃月・沈玉の谷に棲む獣。黒い体の模様から名付けられ、地元の人々に恐れられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.xuanwen-beast.body": {
+    "text": "民話ではかつて仙人の眷属だったとも言われ、風元素と水元素を使い、両元素への耐性が高い。凍結させてから氷砕きや溶解などの反応で凍結を解除するとダウンさせられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mt-xuanlian.name": {
     "text": "懸練山",
     "sourceHash": null,
@@ -8637,6 +9015,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kouhakujuzai.body": {
     "text": "調度品の製作に使う木材。フォンテーヌの野外で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koumi-miito-rooru.name": {
+    "text": "香味ミートロール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koumi-miito-rooru.summary": {
+    "text": "スメールの酒場でレシピを買える、星3のランダムHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koumi-miito-rooru.body": {
+    "text": "香味ミートロールは回復系の通常料理で、美味しい品質では一定の確率で選択したキャラのHP上限の28%/34%/40%を回復し、さらにHPを1400/1900/2350回復する。材料は謎の肉x3、小麦x2、玉ねぎx2、香辛料x2で、レシピはスメールシティの「ランバド酒場」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8983,6 +9379,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.black-serpent-knight-rockbreaker.name": {
+    "text": "黒蛇騎士・砕岩の斧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.black-serpent-knight-rockbreaker.summary": {
+    "text": "岩元素を操り、両手の大斧で戦う黒蛇騎士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.black-serpent-knight-rockbreaker.body": {
+    "text": "かつて栄えた大国で名を馳せた騎士が、不死の呪いにより自我を失った姿である。基本は物理攻撃で戦い、攻撃がシールドに命中すると斧を合体させて強化状態に入り、岩元素攻撃を用いるようになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.black-serpent-knight-windcutter.name": {
     "text": "黒蛇騎士・斬風の剣",
     "sourceHash": null,
@@ -9181,6 +9595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kodaishu-kachikachi-nezumi.name": {
+    "text": "古代種・カチカチネズミ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kodaishu-kachikachi-nezumi.summary": {
+    "text": "スネージナヤの地方伝説。慈悲深き聖原の地下洞窟にいる、巨大なモコモコネズミ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kodaishu-kachikachi-nezumi.body": {
+    "text": "太古の血を引く個体が氷の中で保存されていたとされるモコモコネズミで、巨体で獰猛である。岩元素攻撃を行い、放たれた棘を打ち返すとダウンさせられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.children-of-echoes.name": {
     "text": "こだまの子",
     "sourceHash": null,
@@ -9325,6 +9757,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kome-manjuu.name": {
+    "text": "米まんじゅう",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kome-manjuu.summary": {
+    "text": "璃月港の万民堂でレシピを買える、星1のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kome-manjuu.body": {
+    "text": "米まんじゅうは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の10%を回復し、さらにHPを1200回復する。材料は米x1と馬尾x1で、レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mt-hulao.name": {
     "text": "琥牢山",
     "sourceHash": null,
@@ -9397,6 +9847,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.konda-cuisine.name": {
+    "text": "紺田煮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konda-cuisine.summary": {
+    "text": "稲妻の都市評判報酬でレシピを得る、星3の復活料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.konda-cuisine.body": {
+    "text": "紺田煮は復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを1500回復する。材料は鳥肉x3、キンギョソウx2、スミレウリx2、キノコx1で、レシピは稲妻の都市評判Lv.1報酬で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.konda-village.name": {
     "text": "紺田村",
     "sourceHash": null,
@@ -9465,6 +9933,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fleuve-cendre-ferryman.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saika-koju.name": {
+    "text": "災禍古樹",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saika-koju.summary": {
+    "text": "スネージナヤの地方伝説。ノヴォキッチェヴの晶鉱樹洞北西にいる、古の樹霊。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saika-koju.body": {
+    "text": "災禍晶鉱に侵食された太古の樹霊で、「災厄に呑み込まれし太古の意志」と呼ばれる。岩元素シールドを展開し、すべての攻撃が岩元素である。[[snezhnaya|スネージナヤ]]の「支流の隠れ家」にいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9771,6 +10257,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.inverted-glacier.body": {
     "text": "聖遺物が入手できる祈聖秘境で、推奨元素は氷・雷・風である。地脈異常では氷元素関連反応を起こすと元素熟知が250上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-no-kuriimu-soosu.name": {
+    "text": "魚のクリームソース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-no-kuriimu-soosu.summary": {
+    "text": "世界任務の報酬でレシピを得る、星2の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-no-kuriimu-soosu.body": {
+    "text": "魚のクリームソースはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の22%を回復し、その後30秒間、5秒毎にHPを470回復する。材料は魚肉x3、牛乳x2、ミントx1で、レシピは世界任務「全能グルメチーム・収束」で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-no-minto-soosu-guriru.name": {
+    "text": "魚のミントソースグリル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-no-minto-soosu-guriru.summary": {
+    "text": "ナタでレシピを買える、星1のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sakana-no-minto-soosu-guriru.body": {
+    "text": "魚のミントソースグリルは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の10%を回復し、さらにHPを1200回復する。材料は魚肉x1とミントx1で、レシピはナタの「聖火闘技場」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10243,6 +10765,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sanshoku-dango.name": {
+    "text": "三色団子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanshoku-dango.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanshoku-dango.body": {
+    "text": "三色団子は回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料は牛乳x2、キンギョソウx2、緋櫻毬x2、米x1で、レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ridge-watch.name": {
     "text": "山脊の見守り",
     "sourceHash": null,
@@ -10383,6 +10923,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shield-strength.body": {
     "text": "シールド自体のHPを増やす効果ではなく、シールドがダメージを受けたときにHPの減少を小さくする効果。装備や元素共鳴、料理によって上昇し、効果は加算される。キャラクター画面のステータス詳細情報から現在の強化値を確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shemari-no-kage.name": {
+    "text": "シェマリの陰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shemari-no-kage.summary": {
+    "text": "ナタの夜魂の試練の相手。先人の神殿北西の崖下にいる噴流・大霊の化身。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shemari-no-kage.body": {
+    "text": "「角盾の固き意志」と呼ばれる大霊の化身が相手の[[natlan|ナタ]]の夜魂の試練。水のバリアを展開し、バリアは「水流の創造物」の泡を氷元素で凍らせてぶつけることで破ることができる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10747,6 +11305,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shimoyo-no-keireisha-kiden.name": {
+    "text": "霜夜の継霊者・輝電",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-kiden.summary": {
+    "text": "霜夜の継霊者の雷元素個体。雷の玉や落雷で攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-kiden.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-gekiryu.name": {
+    "text": "霜夜の継霊者・激流",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-gekiryu.summary": {
+    "text": "霜夜の継霊者の水元素個体。体の大半が澄んだ水でできており、気性は比較的穏やか。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-gekiryu.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-shakunetsu.name": {
+    "text": "霜夜の継霊者・灼熱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-shakunetsu.summary": {
+    "text": "霜夜の継霊者の炎元素個体。翼を持ち、火球や急降下で攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-shakunetsu.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-hyosho.name": {
+    "text": "霜夜の継霊者・氷晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-hyosho.summary": {
+    "text": "霜夜の継霊者の氷元素個体。原初の姿に最も近いとされ、凍結が効かない。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-hyosho.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。氷晶は氷の玉や氷柱で攻撃し、「薄闇」状態は同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sharpshooters-oath.name": {
     "text": "シャープシューターの誓い",
     "sourceHash": null,
@@ -11017,6 +11647,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shadowy-husk-defender.name": {
+    "text": "シャドウハスク・守衛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-defender.summary": {
+    "text": "不死の呪いを受けた騎士の成れの果てで、氷元素を操るシャドウハスク。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-defender.body": {
+    "text": "かつて栄えた国の騎士が不死の呪いを受け摩耗した抜け殻であり、盾に可変する弓矢を持つ。攻撃がシールドに命中すると弓をシールドに変形させ、正面からの攻撃が通用しなくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-line-breaker.name": {
+    "text": "シャドウハスク・破陣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-line-breaker.summary": {
+    "text": "不死の呪いを受けた騎士の成れの果てで、水元素を操るシャドウハスク。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-line-breaker.body": {
+    "text": "かつて栄えた国の騎士が不死の呪いを受け摩耗した抜け殻であり、大きなランスを持つ。攻撃がシールドに命中すると、自身を含めた黒蛇衆をゆっくりと回復させる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shafurisabusushichuu.name": {
     "text": "シャフリサブスシチュー",
     "sourceHash": null,
@@ -11071,6 +11737,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.rockfond-rifthound-whelp.name": {
+    "text": "獣域ウェルプ・岩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rockfond-rifthound-whelp.summary": {
+    "text": "小型の獣域ウェルプの岩元素個体。下半身が未熟で、すべての攻撃に侵蝕を持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rockfond-rifthound-whelp.body": {
+    "text": "獣域ウェルプは数多く高速で、すべての攻撃がシールドを貫通する侵蝕を与える。同元素の攻撃を3回受けると喰魔状態になり、その元素への耐性が下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thundercraven-rifthound-whelp.name": {
+    "text": "獣域ウェルプ・雷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thundercraven-rifthound-whelp.summary": {
+    "text": "小型の獣域ウェルプの雷元素個体。下半身が未熟で、すべての攻撃に侵蝕を持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thundercraven-rifthound-whelp.body": {
+    "text": "獣域ウェルプは数多く高速で、すべての攻撃がシールドを貫通する侵蝕を与える。同元素の攻撃を3回受けると喰魔状態になり、その元素への耐性が下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rockfond-rifthound.name": {
+    "text": "獣域ハウンド・岩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rockfond-rifthound.summary": {
+    "text": "獣域ウェルプの大型個体である獣域ハウンドの岩元素個体。四肢が完全に形成され、攻撃も豊富。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rockfond-rifthound.body": {
+    "text": "同元素の攻撃を5回受けると喰魔状態になり耐性が下がるほか、咆哮で近くの獣域ウェルプを強化する。獣域の獣は錬金術師「黄金」レインドットが大獣の通り道を開く前衛として生み出したとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thundercraven-rifthound.name": {
+    "text": "獣域ハウンド・雷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thundercraven-rifthound.summary": {
+    "text": "獣域ウェルプの大型個体である獣域ハウンドの雷元素個体。四肢が完全に形成され、攻撃も豊富。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thundercraven-rifthound.body": {
+    "text": "同元素の攻撃を5回受けると喰魔状態になり耐性が下がるほか、咆哮で近くの獣域ウェルプを強化する。獣域の獣は錬金術師「黄金」レインドットが大獣の通り道を開く前衛として生み出したとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.elegy-for-the-end.name": {
     "text": "終焉を嘆く詩",
     "sourceHash": null,
@@ -11103,6 +11841,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.charged-attack.body": {
     "text": "[[normal-attack]]とは別の攻撃として扱われ、一部の[[artifact]]の効果の発動条件になる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jukotsu-ramen.name": {
+    "text": "獣骨ラーメン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jukotsu-ramen.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jukotsu-ramen.body": {
+    "text": "獣骨ラーメンは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料は獣肉x4、小麦粉x3、タケノコx2、鳥の卵x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11157,6 +11913,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.juumin-request.body": {
     "text": "都市評判に関わる活動。住民からのリクエストに応える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.landcruiser-battleship.name": {
+    "text": "重量級陸巡艦「バトルシップ」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.landcruiser-battleship.summary": {
+    "text": "ファデュイが運用する、複数の重量級武器を搭載した新型戦闘マシン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.landcruiser-battleship.body": {
+    "text": "オルジェイナヤ・パラタとクーヴァキ実験設計局が共同開発した戦闘マシンで、ナド・クライのパハ島訓練場に出現する。通常時は全耐性が高いが、炎元素攻撃で加熱ゲージを溜めると加熱状態となって耐性が低下する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11247,6 +12021,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.slumbering-court.body": {
     "text": "聖遺物「[[husk-of-opulent-dreams|華館夢醒形骸記]]」「[[ocean-hued-clam|海染硨磲]]」が入手できる祈聖秘境である。地脈異常では雷元素ダメージが上がり、感電反応を起こすと衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shugosha-daten.name": {
+    "text": "守護者・堕天",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shugosha-daten.summary": {
+    "text": "原初の大いなる者から溢れ出た影の造物で、モンドの風止みの山に現れる守護者。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shugosha-daten.body": {
+    "text": "かつて高天の主に仕えていた守護者で、俗世に降りた際に「開眼」し堕天したとされる。元素攻撃を検出して記録する「監視統制」を行い、記録した元素を帯びた元素星を召喚する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11593,6 +12385,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.automated-supercomputing-field-generator.name": {
+    "text": "自律スーパー・コンピューティング型力場生成装置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.automated-supercomputing-field-generator.summary": {
+    "text": "フォンテーヌの地方伝説。中央実験室跡地の北にいる、重力を操るマシナリー・演算力増幅器の個体。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.automated-supercomputing-field-generator.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、「検証型Aur001」と呼ばれるマシナリーの個体。戦闘開始時に岩元素シールドを展開し、ウーシアの力を持ち、重力を利用した重い岩元素攻撃を行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shirubaashidaazai.name": {
     "text": "シルバーシダー材",
     "sourceHash": null,
@@ -11679,6 +12489,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.spiral-abyss.body": {
     "text": "層ごとに敵や条件が設定された戦闘コンテンツ。更新により一部の層の敵や[[ley-line-disorder]]などが変わる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.swords-of-the-gorge.name": {
+    "text": "深谷の剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.swords-of-the-gorge.summary": {
+    "text": "フォンテーヌの地方伝説。タラッタ海底谷に棲む、コルタナとモーグレイの狩猟刀エイのペア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.swords-of-the-gorge.body": {
+    "text": "原海によって進化した生命とされる狩猟刀エイ2匹のペアで、双生妖精の騎士と同様の戦い方をする。[[fontaine|フォンテーヌ]]のタラッタ海底谷内のワープポイント西側に現れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinkotsu-no-hebihime.name": {
+    "text": "神骨の蛇姫",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinkotsu-no-hebihime.summary": {
+    "text": "ナタの夜魂の試練の相手。コアテペック山の高台から大砲を撃つユムカ竜戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinkotsu-no-hebihime.body": {
+    "text": "[[natlan|ナタ]]の夜魂の試練の一つで、かつてシバルバーの主と共に歩んだ者とされるユムカ竜戦士・鳴空の大砲。グラップルポイントに浮かびながら大砲を撃ち、ポイントの草を燃やすと落下させられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11877,6 +12723,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.beginners-protector.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は185。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinrai-dairei-no-keshin.name": {
+    "text": "震雷・大霊の化身",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinrai-dairei-no-keshin.summary": {
+    "text": "ナタのワヨブがトーテムを通じて顕現した、雷元素の大霊の化身。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shinrai-dairei-no-keshin.body": {
+    "text": "ナタの六部族に対応する六元素の化身の一つで、意思疎通のできない防衛機能のような存在である。自身の元素への耐性が高くHPも非常に高く、「試練の刻」の領域内ではパーティのエネルギーが没収される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12547,6 +13411,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.snezhnaya-shashliks.name": {
+    "text": "スネージナヤ串焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snezhnaya-shashliks.summary": {
+    "text": "ザーリャ駅でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snezhnaya-shashliks.body": {
+    "text": "スネージナヤ串焼きは星3の通常料理で、レシピはザーリャ駅のドゥスタヤから購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.suneejinaya-guraado.name": {
     "text": "スネージナヤ・グラード",
     "sourceHash": null,
@@ -12619,6 +13501,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.supaishii-sakusaku-chikin.name": {
+    "text": "スパイシーサクサクチキン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaishii-sakusaku-chikin.summary": {
+    "text": "Duolingoコラボで配布された、星4の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.supaishii-sakusaku-chikin.body": {
+    "text": "スパイシーサクサクチキンはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の35%を回復し、その後30秒間、5秒毎にHPを930回復する。材料は鳥肉x4、小麦粉x3、香辛料x2、ミントx2で、レシピは「原神 ✖ Duolingo」コラボで配布された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.supaisu-hanii.name": {
     "text": "スパイスハニー",
     "sourceHash": null,
@@ -12669,6 +13569,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.supinerunomi.body": {
     "text": "料理や製作に関係する素材。液体燃素エリアで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.birch-steamed-pork-ribs.name": {
+    "text": "スペアリブの樺蒸し",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.birch-steamed-pork-ribs.summary": {
+    "text": "ナシャタウンの「スペランザ」でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.birch-steamed-pork-ribs.body": {
+    "text": "スペアリブの樺蒸しは星3の通常料理で、レシピはナシャタウンの「スペランザ」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14095,6 +15013,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.stroganina.name": {
+    "text": "鮮魚のストロガニナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stroganina.summary": {
+    "text": "永結の凍土の宝箱でレシピを得る、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stroganina.body": {
+    "text": "鮮魚のストロガニナは星2の通常料理で、レシピは「永結の凍土」の精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.jade-vista.name": {
     "text": "千鈞懸黎",
     "sourceHash": null,
@@ -14163,6 +15099,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vial-of-adeptal-speed.body": {
     "text": "[[serenitea-pot]]の調度品製作で使用でき、製作中の品を受け取るために使う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.celestial-tea-crisp.name": {
+    "text": "仙茶酥",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.celestial-tea-crisp.summary": {
+    "text": "イベントでレシピを得る、星4の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.celestial-tea-crisp.body": {
+    "text": "仙茶酥は星4の通常料理で、レシピはイベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14527,6 +15481,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fairy-knight-twins.name": {
+    "text": "双生妖精の騎士",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fairy-knight-twins.summary": {
+    "text": "フォンテーヌの地方伝説。秘境「蒼白の遺栄」の東に棲む、アンジェリカとミドロの狩猟刀エイのペア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fairy-knight-twins.body": {
+    "text": "原海によって進化した生命とされる狩猟刀エイ2匹のペアで、水の刃を放つほか、エネルギーのリンクでつながりながらチャージ攻撃を行う。[[fontaine|フォンテーヌ]]の水域に現れる地方伝説である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pale-forgotten-glory.name": {
     "text": "蒼白の遺栄",
     "sourceHash": null,
@@ -14739,6 +15711,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sobek-oasis.body": {
     "text": "ソベクオアシスは[[hypostyle-desert|列柱砂原]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somaru-keeki.name": {
+    "text": "ソマルケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somaru-keeki.summary": {
+    "text": "ナド・クライの「スペランザ」でレシピを買える、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.somaru-keeki.body": {
+    "text": "ソマルケーキは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料はソマルの実x3、小麦粉x3、鳥の卵x2、サワークリームx1で、レシピはナシャタウンの「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15751,6 +16741,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chisoku-joraku.name": {
+    "text": "知足常楽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chisoku-joraku.summary": {
+    "text": "イベントでレシピを得る、星3の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chisoku-joraku.body": {
+    "text": "知足常楽はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の30%を回復し、その後30秒間、5秒毎にHPを790回復する。材料は豆腐x2、絶雲の唐辛子x2、小麦粉x1、砂糖x1で、レシピはイベント「遠方より来たる朋友」で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.bloodsoaked-ruins.name": {
     "text": "血染めの荒れ地",
     "sourceHash": null,
@@ -15801,6 +16809,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sal-terrae.body": {
     "text": "地中の塩は[[bishui-plain|碧水の原]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chibiryu-bisuketto.name": {
+    "text": "ちび竜ビスケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chibiryu-bisuketto.summary": {
+    "text": "ナタの宝箱でレシピを得る、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chibiryu-bisuketto.body": {
+    "text": "ちび竜ビスケットは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料は小麦粉x3、ショコアトゥルの種x3、グレインの実x2、バターx1で、レシピはトヤック源泉地の宝箱から入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16035,6 +17061,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chupe-de-kamaronesu.body": {
     "text": "星3の料理。レシピの入手方法として「のびのびマーケットの「魚たちの家」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.churin.name": {
+    "text": "チュリン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.churin.summary": {
+    "text": "スネージナヤの地方伝説。霜つく峰にいる、彫刻師見習いのドモヴォーイ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.churin.body": {
+    "text": "真氷の彫刻師ブラーギンの弟子で、速度重視の修行の結果、芸術家ではなく一流の武闘家になったとされる。氷元素と風元素を操り、氷の砲台「ビッグマウス・ジャックフロスト」を設置する。[[snezhnaya|スネージナヤ]]のスヴェトロレドフカ東にいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16363,6 +17407,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chingyoku-cha.name": {
+    "text": "沈玉茶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chingyoku-cha.summary": {
+    "text": "璃月の遺瓏埠でレシピを買える、星1の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chingyoku-cha.body": {
+    "text": "沈玉茶はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は沈玉仙茶x1で、レシピは遺瓏埠の連芳から購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.chenyu-vale-upper-vale.name": {
     "text": "沈玉の谷・上谷",
     "sourceHash": null,
@@ -16503,6 +17565,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shimenawas-reminiscence.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は攻撃力を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuin-berii-rooru.name": {
+    "text": "ツインベリーロール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuin-berii-rooru.summary": {
+    "text": "ナド・クライのリンプからレシピを買える、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tsuin-berii-rooru.body": {
+    "text": "ツインベリーロールは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料は小麦粉x3、ソマルの実x2、ホワイトベリーx2、砂糖x1で、レシピはナド・クライのリンプから購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17785,6 +18865,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tlacalhuazcuahuitl.name": {
+    "text": "トゥラカルワスクアウィトゥル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tlacalhuazcuahuitl.summary": {
+    "text": "ナタの夜魂の試練の相手。硫晶の支脈の崖下の洞窟にいるテペトル竜戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tlacalhuazcuahuitl.body": {
+    "text": "「黄金郷の探索者」と呼ばれるテペトル竜戦士・砕岩のブレードで、攻撃をジャスト回避すると反撃の機会が得られ、最大で6回まで重ねられる。名はアステカの吹き矢に由来するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.gate-of-zulqarnain.name": {
     "text": "ドゥル・カルナイン峠",
     "sourceHash": null,
@@ -18415,6 +19513,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.lakkaberry-madame.name": {
+    "text": "鳥肉のホワイトベリー漬け焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lakkaberry-madame.summary": {
+    "text": "ナシャタウンの「スペランザ」でレシピを買える、星2のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lakkaberry-madame.body": {
+    "text": "鳥肉のホワイトベリー漬け焼きは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の24%を回復し、さらにHPを1500回復する。材料は鳥肉x2、ホワイトベリーx1、サワークリームx1で、レシピは「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.torinotamago.name": {
     "text": "鳥の卵",
     "sourceHash": null,
@@ -18429,6 +19545,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.torinotamago.body": {
     "text": "野外で採集できる鳥類の卵で、幅広い料理に使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tori-no-tamago-zushi.name": {
+    "text": "鳥の玉子寿司",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tori-no-tamago-zushi.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星1のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tori-no-tamago-zushi.body": {
+    "text": "鳥の玉子寿司は回復系の通常料理で、美味しい品質では選択したキャラのHP上限の10%を回復し、さらにHPを1200回復する。材料は鳥の卵x1と米x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18667,6 +19801,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nado-kurai-hottodoggu.name": {
+    "text": "ナド・クライ・ホットドッグ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nado-kurai-hottodoggu.summary": {
+    "text": "ナド・クライの「スペランザ」でレシピを買える、星2の攻撃系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nado-kurai-hottodoggu.body": {
+    "text": "ナド・クライ・ホットドッグは攻撃系の通常料理で、美味しい品質ではチーム全員の会心率が12%上がり、効果は300秒続く。材料は小麦粉、玉ねぎ、トマト、ソーセージを各1つで、レシピはナシャタウンの「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nanazupainkeeki.name": {
     "text": "ナナズパインケーキ",
     "sourceHash": null,
@@ -18825,6 +19977,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nigateppoufugu.body": {
     "text": "苦味のフェロモンを帯びた水鉄砲を放つ鉄砲フグ類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stuffed-tofu-with-minced-meat.name": {
+    "text": "肉詰め豆腐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stuffed-tofu-with-minced-meat.summary": {
+    "text": "璃月港の万民堂でレシピを買える、星3のスタミナ回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stuffed-tofu-with-minced-meat.body": {
+    "text": "肉詰め豆腐は冒険系の通常料理で、美味しい品質ではスタミナを100回復する。材料は豆腐x4、獣肉x4、キノコx2、塩x1で、レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zharkoye.name": {
+    "text": "肉の壺焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zharkoye.summary": {
+    "text": "ザーリャ駅でレシピを買える、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.zharkoye.body": {
+    "text": "肉の壺焼きは星3の通常料理で、レシピはザーリャ駅のドゥスタヤから購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19167,6 +20355,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.paato-dou-furyui.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-obu-za-dei.name": {
+    "text": "ハーベスト・オブ・ザ・デイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-obu-za-dei.summary": {
+    "text": "霜月の里の宝箱からレシピを得る、星3の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.haabesuto-obu-za-dei.body": {
+    "text": "ハーベスト・オブ・ザ・デイはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の30%を回復し、その後30秒間、5秒毎にHPを790回復する。材料はソマルの実x3、ホワイトベリーx2、宿影花x2、キノコx1で、レシピは霜月の里の精巧な宝箱から入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19855,6 +21061,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hatou-no-toubyousha.name": {
+    "text": "波濤の投錨者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hatou-no-toubyousha.summary": {
+    "text": "水元素を用いるフィールドボスで、洞窟の最奥に出現する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hatou-no-toubyousha.body": {
+    "text": "ベロヴォディ港の西にある洞窟を進んだ最奥に出現するフィールドボスである。BOSS一覧では使用元素は水とされ、Ver.7.2にて実装された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hatouhachettouo.name": {
     "text": "波濤ハチェットウオ",
     "sourceHash": null,
@@ -20251,6 +21475,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bandersnatch.name": {
+    "text": "バンダースナッチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bandersnatch.summary": {
+    "text": "スネージナヤの地方伝説。永結の凍土の地下にいる、白い体色の合成獣・バロウビースト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bandersnatch.body": {
+    "text": "[[snezhnaya|スネージナヤ]]の生物錬金術の産物とされる合成獣で、体を巨大化させることができる。縮小状態では耐性が非常に高く、ゲージが満ちると巨大化し、雷元素でゲージの蓄積が速まる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushroom-phantasm.name": {
+    "text": "パンダフル・キノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushroom-phantasm.summary": {
+    "text": "ナド・クライのベレナのパン作りでレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mushroom-phantasm.body": {
+    "text": "パンダフル・キノコは星3の通常料理で、レシピは「海を望めぬ峰」のベレナのパン作りで入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.master-key.name": {
     "text": "万能の鍵",
     "sourceHash": null,
@@ -20643,6 +21903,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.skyrider-sword.body": {
     "text": "Lv.90の基礎攻撃力は354。同レベルで[[energy-recharge]]を52.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.himono-no-amiyaki.name": {
+    "text": "干物の網焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.himono-no-amiyaki.summary": {
+    "text": "稲妻の離島でレシピを買える、星1のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.himono-no-amiyaki.body": {
+    "text": "干物の網焼きは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の10%を回復し、さらにHPを1200回復する。材料は魚肉x1と塩x1で、レシピは稲妻の離島の涼子から購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22321,6 +23599,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.furiosa.name": {
+    "text": "フュリオサ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furiosa.summary": {
+    "text": "スネージナヤの地方伝説。永結の凍土の武器秘境前にいる、樹霊と融合した蒼狼の追跡者。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furiosa.body": {
+    "text": "瀕死の体を生物錬金術で樹霊と融合させられ、木を操る力を得た無法の異怪の獣。氷元素の弓で戦い、「流天の矢の雨」は「障りの根」を破壊すると止められる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.primal-construct-reshaper.name": {
     "text": "プライマル構造体・再構築",
     "sourceHash": null,
@@ -22375,6 +23671,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.furawaa-berii-kyandi.name": {
+    "text": "フラワーベリーキャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furawaa-berii-kyandi.summary": {
+    "text": "ナド・クライの「スペランザ」でレシピを買える、星3の防御系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.furawaa-berii-kyandi.body": {
+    "text": "フラワーベリーキャンディは防御系の通常料理で、美味しい品質ではチーム全員のHP上限が25%上がり、効果は300秒続く。材料は宿影花x2、ヴィンテル草x2、ソマルの実x2、ホワイトベリーx2で、レシピは「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furikasse-dou-puure.name": {
     "text": "フリカッセ・ドゥ・プーレ",
     "sourceHash": null,
@@ -22389,6 +23703,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.furikasse-dou-puure.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prism-slime.name": {
+    "text": "プリズムスライム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prism-slime.summary": {
+    "text": "ナド・クライの地方伝説。月の高地、泡沫の地の北西にいる、光界の力を帯びたスライム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prism-slime.body": {
+    "text": "「創造の光の残照」と呼ばれるスライムで、元素エネルギーを吸収し、通常状態では最後に吸収した元素を無効化する。集光状態に入ると耐性が下がり、攻撃の好機となる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22573,6 +23905,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.funsho-dairei-no-keshin.name": {
+    "text": "焚焼・大霊の化身",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.funsho-dairei-no-keshin.summary": {
+    "text": "大霊の化身の炎元素個体。炎元素シールドを展開し、追尾弾や火柱で攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.funsho-dairei-no-keshin.body": {
+    "text": "大霊の化身は[[natlan|ナタ]]のトーテムを通じて顕現するワヨブの化身で、理性や意思疎通はなく防御機能を持つ。「試練の刻」ではパーティのエネルギーを没収し白いシールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.funryu-dairei-no-keshin.name": {
+    "text": "噴流・大霊の化身",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.funryu-dairei-no-keshin.summary": {
+    "text": "大霊の化身の水元素個体。水元素シールドを展開し、ビームや渦巻き、泡で攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.funryu-dairei-no-keshin.body": {
+    "text": "大霊の化身は[[natlan|ナタ]]のトーテムを通じて顕現するワヨブの化身で、理性や意思疎通はなく防御機能を持つ。「試練の刻」ではパーティのエネルギーを没収し白いシールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.beekon.name": {
     "text": "ベーコン",
     "sourceHash": null,
@@ -22753,6 +24121,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.berii-to-oniku-no-sotee.name": {
+    "text": "ベリーとお肉のソテー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-to-oniku-no-sotee.summary": {
+    "text": "ナシャタウンの「フラッグシップ」で買える、星2のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.berii-to-oniku-no-sotee.body": {
+    "text": "ベリーとお肉のソテーは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の24%を回復し、さらにHPを1500回復する。材料は獣肉、ジャガイモ、ソマルの実、ホワイトベリーを各1つで、ナシャタウンの「フラッグシップ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.berii-no-komichi.name": {
     "text": "ベリーの小径",
     "sourceHash": null,
@@ -22803,6 +24189,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.perinheri.body": {
     "text": "ペリンヘリは、ゲーム内の図鑑で読める書籍コレクションの一つ。ペリンヘリという人物を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borderland-crispbread.name": {
+    "text": "辺境クリスプ・ブレッド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borderland-crispbread.summary": {
+    "text": "青い琥珀の宝箱でレシピを得る、星2の防御力強化料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.borderland-crispbread.body": {
+    "text": "辺境クリスプ・ブレッドは防御系の通常料理で、美味しい品質ではチーム全員の防御力が126上がり、300秒持続する。材料はライ麦粉x3、塩x2、寒波石x2で、レシピは「青い琥珀」の精巧な宝箱から入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23077,6 +24481,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.houjou-no-furuutsu-juusu.name": {
+    "text": "豊穣のフルーツジュース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.houjou-no-furuutsu-juusu.summary": {
+    "text": "ナタの農場で作れる、星3の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.houjou-no-furuutsu-juusu.body": {
+    "text": "豊穣のフルーツジュースはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の30%を回復し、その後30秒間、5秒毎にHPを790回復する。材料はショコアトゥルの種x3、グレインの実x2、ケネパベリーx1、鳥の卵x1で、ヴァレサの農場の機械で作れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.wangshu-inn.name": {
     "text": "望舒旅館",
     "sourceHash": null,
@@ -23091,6 +24513,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wangshu-inn.body": {
     "text": "望舒旅館は荻花洲の高台に建つ大きな旅館。旅人の休憩所であると同時に、璃月の防衛拠点の一面も持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hotodan-umi-no-danji.name": {
+    "text": "宝盗団・海の男児",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hotodan-umi-no-danji.summary": {
+    "text": "宝盗団の一員で、オールを武器に戦う。回転させながらの突進など攻撃的な動きを見せる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hotodan-umi-no-danji.body": {
+    "text": "オールスイングのほか、オールを回転させながら突進し、最後に大きく薙ぎ払う物理攻撃を行う。攻撃の後はしばらく疲労して隙を見せる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23361,6 +24801,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wolvendom.body": {
     "text": "奔狼領は蒼風の高地にある森林地帯。狼たちの領域で、北風の王狼ゆかりの地とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harbor-fish-burger.name": {
+    "text": "ポートフィッシュバーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harbor-fish-burger.summary": {
+    "text": "風止みの山の宝箱でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.harbor-fish-burger.body": {
+    "text": "ポートフィッシュバーガーは星3の通常料理で、レシピは「風止みの山」の精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24067,6 +25525,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.howaitoberii-kukko.name": {
+    "text": "ホワイトベリークッコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii-kukko.summary": {
+    "text": "ナド・クライの「スペランザ」でレシピを買える、星3の冒険系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii-kukko.body": {
+    "text": "ホワイトベリークッコは冒険系の通常料理で、美味しい品質ではスタミナを100回復する。材料はホワイトベリーx3、ソマルの実x3、ライ麦粉x2、サワークリームx1で、レシピは「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii-kurumukake.name": {
+    "text": "ホワイトベリークルムカケ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii-kurumukake.summary": {
+    "text": "イネファののんびり旅行記でレシピを得る、星3の防御系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.howaitoberii-kurumukake.body": {
+    "text": "ホワイトベリークルムカケは防御系の通常料理で、美味しい品質ではチーム全員のシールド強化が30%上がり、効果は300秒続く。材料はホワイトベリーx3、小麦粉x3、鳥の卵x3、サワークリームx1で、レシピはイネファののんびり旅行記で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.powasonshiifuudosuupu.name": {
     "text": "ポワソンシーフードスープ",
     "sourceHash": null,
@@ -24247,6 +25741,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.maguro-no-nigirizushi.name": {
+    "text": "マグロの握り寿司",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maguro-no-nigirizushi.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星2のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.maguro-no-nigirizushi.body": {
+    "text": "マグロの握り寿司は回復系の通常料理で、美味しい品質では選択したキャラのHP上限の24%を回復し、さらにHPを1500回復する。材料は魚肉x3と米x3で、レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mageblade-corrouge.name": {
+    "text": "魔剣クルージュ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mageblade-corrouge.summary": {
+    "text": "フォンテーヌの地方伝説。湖中のウィーピングウィロー南西の水中に現れるボウシクラゲ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mageblade-corrouge.body": {
+    "text": "「清水の潮と共に押し寄せる者」と呼ばれるボウシクラゲで、世界任務「エリニュスのはぐれ精霊」の進行で戦えるようになる。追跡する水の玉を跳ね返して戦う点はシャサニョンと同様である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.masarachiizubooru.name": {
     "text": "マサラチーズボール",
     "sourceHash": null,
@@ -24261,6 +25791,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.masarachiizubooru.body": {
     "text": "星2の料理。レシピの入手方法として「世界任務「一炊の夢」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.majikku-supesharu.name": {
+    "text": "マジックスペシャル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.majikku-supesharu.summary": {
+    "text": "ケンタッキーコラボイベントで獲得できた、星3の特殊な食べ物である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.majikku-supesharu.body": {
+    "text": "マジックスペシャルは「その他」に分類される特殊な食べ物で、選択したキャラのHPを20秒間、1秒毎に1回復する効果が確認されている。2024年のケンタッキーコラボイベントで獲得できたもので、通常のレシピ料理ではない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24315,6 +25863,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.musk-reef.body": {
     "text": "マスク礁は[[galesong-hill|風唸りの丘]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.praetorian-golem.name": {
+    "text": "魔像プラエトリアニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.praetorian-golem.summary": {
+    "text": "過ぎ去りし海と色褪せた城を守る、兵士の姿をした動く石像。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.praetorian-golem.body": {
+    "text": "炎をまとった大剣を振るう兵士の姿の石像で、岩元素シールドを展開している間は全耐性が高い。シールドを破壊すると約10秒間ダウンする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24607,6 +26173,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.meat-filled-rye-bun.name": {
+    "text": "ミートライ麦パン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meat-filled-rye-bun.summary": {
+    "text": "ナシャタウンのリンプからレシピを買える、星2の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.meat-filled-rye-bun.body": {
+    "text": "ミートライ麦パンは星2の通常料理で、レシピはナシャタウンの「リンプ」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.miitorabaafesuta.name": {
     "text": "ミートラバーフェスタ",
     "sourceHash": null,
@@ -24693,6 +26277,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hydro-specter.body": {
     "text": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miso-soup.name": {
+    "text": "味噌汁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miso-soup.summary": {
+    "text": "稲妻の「志村屋」でレシピを買える、星1の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.miso-soup.body": {
+    "text": "味噌汁はHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の10%を回復し、その後30秒間、5秒毎にHPを300回復する。材料は豆腐x1と海草x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24927,6 +26529,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.minlin.body": {
     "text": "珉林は[[liyue|璃月]]西部の山岳地域。絶雲の間や南天門、慶雲頂など仙人ゆかりの地を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muushu-tehiru.name": {
+    "text": "ムーシュ＝テヒル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muushu-tehiru.summary": {
+    "text": "ナド・クライの地方伝説。月の高地にいる、黒い体色の先駆秘源コマンダー陣形の個体。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.muushu-tehiru.body": {
+    "text": "「遥かなる星々を仰ぐ先駆者」と呼ばれる個体で、月に現存する同型機の最初の一つとされる試作機。水元素攻撃を行い、「抑制フィールド」で探査装置を4台召喚する。[[nod-krai|ナド・クライ]]のウージエン生態圏北西にいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25975,6 +27595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.veggie-pot-soup.name": {
+    "text": "野菜の缶詰スープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.veggie-pot-soup.summary": {
+    "text": "ナド・クライの宝箱でレシピを得る、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.veggie-pot-soup.body": {
+    "text": "野菜の缶詰スープは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料はキャベツx3、ニンジンx3、ジャガイモx2、サワークリームx2で、レシピはナド・クライの宝箱から入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.yazadaha-pool.name": {
     "text": "ヤザダハ池",
     "sourceHash": null,
@@ -26227,6 +27865,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yuugure-no-taiyaki.name": {
+    "text": "夕暮れの鯛焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-taiyaki.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星3の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yuugure-no-taiyaki.body": {
+    "text": "夕暮れの鯛焼きはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の30%を回復し、その後30秒間、5秒毎にHPを790回復する。材料は夕暮れの実x3、牛乳x3、小麦粉x2、砂糖x2で、レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.yuugure-no-mi.name": {
     "text": "夕暮れの実",
     "sourceHash": null,
@@ -26299,6 +27955,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yusetsu-no-blade-guardian.name": {
+    "text": "游雪のブレードガーディアン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yusetsu-no-blade-guardian.summary": {
+    "text": "スネージナヤのフィールドボス。潮騒の洞窟南西のワープポイントから東へ進んだ先にいる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yusetsu-no-blade-guardian.body": {
+    "text": "HPが一定以下になると自身を「氷の棺」に封じ、時間内に破壊できないとHPの一部を回復する。氷の棺は星反応の影響下で脆くなり、雷元素や風元素の攻撃で破壊しやすくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fluorescent-fungus.name": {
     "text": "ユウトウタケ",
     "sourceHash": null,
@@ -26331,6 +28005,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mitternachts-waltz.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルで物理ダメージを51.7%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowrealm-okroshkas.name": {
+    "text": "雪国スープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowrealm-okroshkas.summary": {
+    "text": "古獣の氷原の宝箱でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowrealm-okroshkas.body": {
+    "text": "雪国スープは星3の通常料理で、レシピは「古獣の氷原」の精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26749,6 +28441,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.razuberii-mizu-manjuu.name": {
+    "text": "ラズベリー水まんじゅう",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.razuberii-mizu-manjuu.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星2の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.razuberii-mizu-manjuu.body": {
+    "text": "ラズベリー水まんじゅうはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の22%を回復し、その後30秒間、5秒毎にHPを470回復する。材料は米x2、ラズベリーx2、砂糖x1で、レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ratatouiyu-tassesu.name": {
     "text": "ラタトゥイユ・タッセス",
     "sourceHash": null,
@@ -27145,6 +28855,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ryocha-mangetsu.name": {
+    "text": "良茶満月",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryocha-mangetsu.summary": {
+    "text": "世界任務でレシピを得る、星3のHP回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ryocha-mangetsu.body": {
+    "text": "良茶満月は回復系の通常料理で、美味しい品質では選択したキャラのHP上限の34%を回復し、さらにHPを1900回復する。材料は沈玉仙茶x3、鳥の卵x2、小麦粉x2、砂糖x1で、レシピは世界任務で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.old-sanatorium-site.name": {
     "text": "療養所跡地",
     "sourceHash": null,
@@ -27249,6 +28977,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cashflow-supervision.body": {
     "text": "Lv.90時の基礎攻撃力は674。同レベルで[[crit-rate]]を22.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rinretsu-dairei-no-keshin.name": {
+    "text": "凛烈・大霊の化身",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rinretsu-dairei-no-keshin.summary": {
+    "text": "大霊の化身の氷元素個体。氷元素シールドを展開し、試練の攻撃が他より多い。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rinretsu-dairei-no-keshin.body": {
+    "text": "大霊の化身は[[natlan|ナタ]]のトーテムを通じて顕現するワヨブの化身で、理性や意思疎通はなく防御機能を持つ。「試練の刻」ではパーティのエネルギーを没収し白いシールドを展開し、凛烈は試練の攻撃が4種類ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruuretto-kakuteru.name": {
+    "text": "ルーレットカクテル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruuretto-kakuteru.summary": {
+    "text": "ナシャタウンの「フラッグシップ」でレシピを買える、星3の冒険系料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ruuretto-kakuteru.body": {
+    "text": "ルーレットカクテルは冒険系の通常料理で、美味しい品質ではチーム全員の登りとダッシュのスタミナ消費が25%減り、効果は900秒続く。材料はホワイトベリーx3、ソマルの実x3、宿影花x2、ミントx1で、レシピは「フラッグシップ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27991,6 +29755,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.rohikeitto.name": {
+    "text": "ロヒケイット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rohikeitto.summary": {
+    "text": "ナド・クライの「スペランザ」でレシピを買える、星2の持続回復料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rohikeitto.body": {
+    "text": "ロヒケイットはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の22%を回復し、その後30秒間、5秒毎にHPを470回復する。材料は魚肉x2、ジャガイモx1、ニンジンx1、クリームx1で、レシピは「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.romaritime-harbor.name": {
     "text": "ロマリタイムハーバー",
     "sourceHash": null,
@@ -28041,6 +29823,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.waamunogijie.body": {
     "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wakatake-ni.name": {
+    "text": "若竹煮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wakatake-ni.summary": {
+    "text": "稲妻の「木南料亭」でレシピを買える、星2の防御力強化料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wakatake-ni.body": {
+    "text": "若竹煮は防御系の通常料理で、美味しい品質ではチーム全員の防御力が126上がり、300秒持続する。材料はタケノコx3と海草x2で、レシピは稲妻の「木南料亭」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
