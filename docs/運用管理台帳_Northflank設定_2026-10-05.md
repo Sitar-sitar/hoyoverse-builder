@@ -201,7 +201,8 @@ Pages公開時に必要なActions変数:
 - [x] 2026-11-23: 通常DBユーザーを事故後の新パスワードへ更新し、旧パスワードを破棄。APIの新規接続と管理者再ログインを確認（下記履歴参照）。
 - [x] 2026-11-24: Registry用API tokenを再発行し、`hoyoverse-image-pull` へ登録した（下記履歴参照）。
 - [x] 2026-11-24: 移行Job `hoyoverse-db-migrate-shared` の新パスワードでのDB接続を `SELECT 1` で確認した。
-- [ ] 管理者・root・残り2ユーザーのDB資格情報を、Northflankサポートの回答後に更新する。
+- [x] 2026-12-03: サポート回答に従い、NorthflankのRotate secretsで通常・管理者ユーザーを更新しFinalise（下記履歴参照）。
+- [ ] root・残り2ユーザー（内部パスワード）の更新要否を判断する。更新はアドオン再起動と全接続切断を伴う。
 - [ ] 旧Job `hoyoverse-db-migrate` に残る接続情報の扱いを確認する。
 
 設定変更時は、対象service/addon/job、変更前後の非秘密値、時刻、実行者、backup、revision、確認結果を更新履歴に追記する。秘密値は「更新済み / 未確認」のみ記録する。
@@ -461,7 +462,7 @@ Pages公開時に必要なActions変数:
 - 手動build・deploy・Pages dispatchなし。実UID・Job実行・復元・長時間監視は対象外で未実施。
 - 完了文書も通常PRで公開し、最終mainとAPI/Pagesの同SHAを確認する。skip設定はNorthflank再配備を防ぐ保証として使わない。
 
-## 2026-11-21〜23 Northflankセキュリティ事故対応（進行中）
+## 2026-11-21〜12-03 Northflankセキュリティ事故対応
 
 Northflankの2026-10-30事故（公式報告 https://northflank.com/blog/incident-report-october-30-security-incident ）を受けた資格情報更新の記録。本アプリの秘密値が実際に流出したかは未確認。DB名・ユーザー名・秘密値は記録しない。
 
@@ -474,11 +475,17 @@ Northflankの2026-10-30事故（公式報告 https://northflank.com/blog/inciden
 - 2026-11-24: 旧Registry token `hoyoverse-image-pull-2026-10-21` は画面でRevokedかつExpiredを確認。新token `hoyoverse-image-pull-2026-11-24`（専用role `hoyoverse-image-pull`、30日）を発行し、利用者がregistry認証 `hoyoverse-image-pull` のユーザー名とtokenを置き換えた。フォームは片方だけの置き換えを受け付けない。値は記録しない。
 - 2026-11-24 18:03 JST: 移行Jobを保存設定を変えない一時上書き（custom command）で実行。image取得に成功し、Run `b515d17f-7fe4-4cab-8efa-fd8a41df9f0d` はSuccess（12秒）。ログで64文字hex・host/DB設定あり・TLS接続の `SELECT 1` connection_okを確認。保存済みCMDは準備確認用のまま。
 
+- 2026-12-03 07:52 JST: 更新前のDisk backup `pre-rotate-secrets-20261203` を取得（6.00 GB、34秒、完了）。
+- 2026-12-03: 停止なしの手順でRotate secretsをやり直した。(1) 管理者接続で通常ユーザーをNorthflank保持値へ `RETAIN CURRENT PASSWORD` 付きで変更（11/23の値を一時併用）。(2) 移行JobとAPIのDATABASE_URLを保持値へ更新し、Job RunとAPI podで `SELECT 1` connection_okを確認。(3) `DISCARD OLD PASSWORD` 後もAPI接続を確認。
+- 2026-12-03 08:24:16〜08:32:48 JST: Rotate secrets（通常・管理者ユーザー、内部パスワードなし、再起動なし）がAwaiting finalisationまで成功。新しい通常ユーザーの値を移行JobとAPIへ保存し、パスワードのSHA-256先頭8文字の照合で両方が新値であることと connection_ok を確認（Job Run `7b2d5f27-5fc8-44cb-8c14-3939f17a6c21`、APIは新pod）。その後Finaliseし、Completed（8分31秒）。Finalise後もAPI接続を確認。
+- Finalise後の `mysql.user`: 通常・管理者ユーザーの `password_last_changed` が2026-12-02（UTC）、全ユーザーでsecondary passwordなし。root・残り2ユーザーは2026-10-04のまま。
+
 ### Rotate secrets失敗の調査
 
 - 2026-11-21 12:59:50〜13:01:53 JSTのNorthflank Rotate secretsはFailed。Finaliseは未実行。
 - 2026-11-23の `mysql.user` 確認で、失敗時刻以降のパスワード変更とsecondary passwordは全ユーザーでなし。部分変更の形跡なし。
-- 失敗原因は未確定。2026-10-08に通常ユーザーをSQLで直接変更したことによる、Northflank保持値とのずれを候補としてサポートへ確認する。
+- 原因（2026-12-03 サポート回答で確定）: 通常ユーザーのパスワードをMySQLで直接変更していたため、Northflank保持値と一致せず、ローテーションは最初の確認で何も変えずに停止した。対処は、管理者接続で通常ユーザーを保持値へ戻し、利用側を合わせてから再実行・Finaliseすること。
+- 再発防止: Northflankアドオンのユーザーのパスワードは、SQLで直接変えずRotate secretsで更新する。直接変えた場合は、次回のRotate前に保持値へ戻す。
 - 管理者パスワードはConnection detailsの値で接続可能。
 
 ### 2026-11-23 本番影響
@@ -490,6 +497,7 @@ Northflankの2026-10-30事故（公式報告 https://northflank.com/blog/inciden
 ### 未完了
 
 - 新Registry tokenの期限は発行から30日（2026-12-24頃）。期限前に再発行する。
-- 管理者・root・残り2ユーザーは事故前のパスワードのまま。Northflankの内部利用の有無が不明なため、サポート回答まで変更しない。
-- Northflankサポートの回答は未確認（確認時にGmail接続が無効）。追加調査結果の送付も利用者側で未確認。
+- root・残り2ユーザーは事故前のパスワードのまま。更新するには「Also rotate internal passwords」が必要で、アドオンの再起動と接続切断を伴う。
+- 旧Job `hoyoverse-db-migrate` の接続情報は無効な値のまま。扱いは未判断。
+- API serviceのCI/CDが画面上ON。台帳上の「API CI/CD OFF」と異なるため、意図を確認する。
 - 長時間の安定性、本アプリの秘密値流出の有無は未確認。
