@@ -343,6 +343,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.city-of-gold.name": {
+    "text": "赤金の廃城",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.city-of-gold.summary": {
+    "text": "スメールの聖遺物が入手できる祈聖秘境。拡散で風元素ダメージが上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.city-of-gold.body": {
+    "text": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[desert-pavilion-chronicle|砂上の楼閣の史話]]」「[[flower-of-paradise-lost|楽園の絶花]]」が入手でき、推奨元素は風である。地脈異常では拡散反応を起こすとチーム全員の風元素ダメージが50%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.staff-of-the-scarlet-sands.name": {
     "text": "赤砂の杖",
     "sourceHash": null,
@@ -735,6 +753,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.abisaruvishatsunomure.body": {
     "text": "アビサルヴィシャップの群れは、淵下宮の深海に棲むヴィシャップの群れと戦うフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyss-lector-fathomless-flames.name": {
+    "text": "アビスの詠唱者・淵炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyss-lector-fathomless-flames.summary": {
+    "text": "アビス教団に属し、炎元素を操るアビスの詠唱者。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyss-lector-fathomless-flames.body": {
+    "text": "アビスの炎を駆使し経典の意義を追求している、アビス教団の魔物である。炎の烙印を付与する攻撃を持ち、烙印が爆発すると控えを含むチーム全員が侵蝕ダメージを受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisu-eishousha-shiden.name": {
+    "text": "アビスの詠唱者・紫電",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisu-eishousha-shiden.summary": {
+    "text": "アビス教団の詠唱者で、雷元素による攻撃を行う精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisu-eishousha-shiden.body": {
+    "text": "アビス教団に属する詠唱者で、雷元素による攻撃を行う。雷球攻撃はキャラクターの元素エネルギーを消耗させ、体力が減ると元素シールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisu-no-shito-gekiryuu.name": {
+    "text": "アビスの使徒・激流",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisu-no-shito-gekiryuu.summary": {
+    "text": "アビス教団の使徒で、水の刃による攻撃を行う精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abisu-no-shito-gekiryuu.body": {
+    "text": "アビス教団に属する使徒で、水の刃による攻撃を行う。一部攻撃はキャラクターのクールタイムを増加させ、体力が減ると元素シールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyss-herald-frost-fall.name": {
+    "text": "アビスの使徒・落霜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyss-herald-frost-fall.summary": {
+    "text": "アビス教団に属し、氷元素を操るアビスの使徒。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyss-herald-frost-fall.body": {
+    "text": "氷霜の刃を操り戦う、アビス教団の魔物である。武器が暗く染まった状態で攻撃が命中すると、命中したキャラクターのスタミナが減少する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1387,6 +1477,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.relics-of-the-fallen-grace.name": {
+    "text": "荒れ果てた聖跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.relics-of-the-fallen-grace.summary": {
+    "text": "天賦育成素材が入手できる熟知秘境。超電導や星電導で雷ダメージを与える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.relics-of-the-fallen-grace.body": {
+    "text": "天賦育成素材の「慈愛」「不屈」「栄光」の教えの系統が曜日替わりで入手できる熟知秘境である。地脈異常では超電導や星電導を起こすと雷ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.derelict-masonry-dock.name": {
+    "text": "荒れ果てた創造の地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.derelict-masonry-dock.summary": {
+    "text": "ナタの聖遺物が入手できる祈聖秘境。落下攻撃で会心ダメージと攻撃力が上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.derelict-masonry-dock.body": {
+    "text": "[[natlan|ナタ]]の祈聖秘境で、聖遺物「[[long-nights-oath|長き夜の誓い]]」「[[finale-of-the-deep-galleries|深廊の終曲]]」が入手できる。地脈異常では落下攻撃が命中したキャラクターの会心ダメージが30%、攻撃力が20%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dark-iron-sword.name": {
     "text": "暗鉄剣",
     "sourceHash": null,
@@ -1585,6 +1711,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.polychrome-tri-stars.name": {
+    "text": "異色三連星",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.polychrome-tri-stars.summary": {
+    "text": "ナタの地方伝説で、ファデュイ先遣隊の3人から成る強敵の組。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.polychrome-tri-stars.body": {
+    "text": "[[natlan|ナタ]]の地方伝説で、ウィッツトリの丘の池の西に現れるファデュイ先遣隊である。氷銃・雷ハンマー・炎銃の3人全員を1回の戦闘で倒し切らないと撃破扱いにならない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.otherworldly-story.name": {
     "text": "異世界旅行記",
     "sourceHash": null,
@@ -1621,6 +1765,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.iseki-juuki.name": {
+    "text": "遺跡重機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-juuki.summary": {
+    "text": "遺跡守衛より一回り大きい遺跡機械で、高出力のビームや強烈な近接攻撃を行う精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-juuki.body": {
+    "text": "古代文明の機械兵器である自律装置の一種で、[[ruin-guard|遺跡守衛]]より一回り大きい巨大な遺跡機械である。高出力のビームや巨体を活かした近接攻撃を行い、物理耐性が70％ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ruin-guard.name": {
     "text": "遺跡守衛",
     "sourceHash": null,
@@ -1639,6 +1801,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.iseki-junshisha.name": {
+    "text": "遺跡巡視者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-junshisha.summary": {
+    "text": "蜂の行動を模した遺跡機兵で、3機のビットを従えて遠距離攻撃を行う精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-junshisha.body": {
+    "text": "生物の形状を模した遺跡機兵の一種で、蜂の行動を模し、3機のビットを従える。遠距離攻撃がメインで、ビットを用いたレーザーやビームを撃つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-senmetsusha.name": {
+    "text": "遺跡殲滅者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-senmetsusha.summary": {
+    "text": "植物を模した遺跡機兵で、吸引爆破や潜行移動を行う精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-senmetsusha.body": {
+    "text": "生物の形状を模した遺跡機兵の一種で、植物を模している。回転しながら地中へ潜る吸引爆破や、ダメージフィールドの展開などを行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-teisatsusha.name": {
+    "text": "遺跡偵察者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-teisatsusha.summary": {
+    "text": "クラゲを模した遺跡機兵で、持続ダメージを放つ玉のトラップを設置する精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-teisatsusha.body": {
+    "text": "生物の形状を模した遺跡機兵の一種で、クラゲを模している。持続ダメージを放つ玉を設置するほか、爆発や回転攻撃などの近接攻撃を使用する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ruin-hunter.name": {
     "text": "遺跡ハンター",
     "sourceHash": null,
@@ -1653,6 +1869,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ruin-hunter.body": {
     "text": "古代文明が残した飛行型の戦闘機械。空中から爆撃や斬撃を行う。飛行中に目玉のコアを狙うと墜落させられる。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-boueisha.name": {
+    "text": "遺跡防衛者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-boueisha.summary": {
+    "text": "節足動物を模した遺跡機兵で、シールドを張って防御を固める精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iseki-boueisha.body": {
+    "text": "生物の形状を模した遺跡機兵の一種で、節足動物を模している。前脚にシールドを展開して身を守り、飛びかかりやレーザーで攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yseult.name": {
+    "text": "イゾルト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yseult.summary": {
+    "text": "「コールドハンド」の異名を持つ、フォンテーヌの地方伝説のファデュイ・氷霜の従者。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yseult.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、イースト・エスス山麓にある滝の上の南東側に現れるファデュイ・氷霜の従者である。各攻撃をコンボのように連続で繰り出し、命の契約を付与する攻撃を使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1761,6 +2013,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.inishie-no-seizan-ryu-no-su.body": {
     "text": "古の聖山・龍の巣は[[ancient-sacred-mountain|古の聖山]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancient-watchtower.name": {
+    "text": "古の眺望台",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancient-watchtower.summary": {
+    "text": "ナタの武器突破素材が入手できる煉武秘境。夜魂バーストで与ダメージが上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ancient-watchtower.body": {
+    "text": "[[natlan|ナタ]]の煉武秘境で、武器突破素材の灼心を捧げる恐怖・狂乱の聖主の腐敗・神秘なる煙の思考の系統が曜日替わりで入手できる。地脈異常では夜魂バーストが発生すると与ダメージが35%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2107,6 +2377,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dobharcu.name": {
+    "text": "隠者の王・ドアーチュ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dobharcu.summary": {
+    "text": "伝説の守護者と称される、フォンテーヌの地方伝説のプクプク獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dobharcu.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、希望の道の外周部西側に現れるプクプク獣である。透明化して攻撃してくるため、プクプク獣亜種の音波を当てて姿を現させる必要がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.vanarana.name": {
     "text": "ヴァナラーナ",
     "sourceHash": null,
@@ -2175,6 +2463,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vivid-notions.body": {
     "text": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。同祈願の軌定対象に選べる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vishappu-iwa.name": {
+    "text": "ヴィシャップ・岩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vishappu-iwa.summary": {
+    "text": "璃月に生息する岩元素のヴィシャップの成体で、採取物の元素の力を借りて攻撃する精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vishappu-iwa.body": {
+    "text": "璃月に生息する岩元素のヴィシャップの成体である。霧氷花や電気水晶などの採取物付近に生息し、元素の力を借りて攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2323,6 +2629,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.lost-mooncourt.name": {
+    "text": "失われた月の庭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lost-mooncourt.summary": {
+    "text": "武器突破素材が入手できる煉武秘境。開花系反応のダメージが大きく上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lost-mooncourt.body": {
+    "text": "武器突破素材の奇妙な装置の欠片・長夜の灯火の余燼・極北の末裔の零落の系統が曜日替わりで入手できる煉武秘境である。地脈異常では開花・超開花・烈開花のダメージが150%、月開花のダメージが50%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lost-nursery.name": {
     "text": "失われた苗畑",
     "sourceHash": null,
@@ -2391,6 +2715,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.utakata-no-chi.body": {
     "text": "泡沫の地は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tower-of-abject-pride.name": {
+    "text": "有頂の塔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tower-of-abject-pride.summary": {
+    "text": "スメールの武器突破素材が入手できる煉武秘境。原激化で敵の耐性が下がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tower-of-abject-pride.body": {
+    "text": "[[sumeru|スメール]]の[[ashavan-realm|アシャヴァンレルム]]南東部にある煉武秘境で、武器突破素材の静謐な森のしずく・オアシスガーデン・烈日権威の系統が曜日替わりで入手できる。地脈異常では原激化状態の敵の全元素耐性が20%下がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2517,6 +2859,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sea-of-clouds.body": {
     "text": "雲来の海は[[liyue|璃月]]南東部の臨海地域。璃月港や天衡山、孤雲閣を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everfrozen-earth.name": {
+    "text": "永結の凍土",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everfrozen-earth.summary": {
+    "text": "スネージナヤの地域の一つで、首都スネージナヤ・グラードやコロレフスキー劇場がある凍土。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everfrozen-earth.body": {
+    "text": "[[snezhnaya|スネージナヤ]]の地域の一つである。最大の都市であるスネージナヤ・グラードやコロレフスキー劇場、セントラルステーション、スネージナヤパレスなどが所在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2683,6 +3043,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.eremite-akkusu.name": {
+    "text": "エルマイト旅団・アックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-akkusu.summary": {
+    "text": "小さな斧を持ったエルマイト旅団の女傭兵で、斧による物理攻撃を行う敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-akkusu.body": {
+    "text": "エルマイト旅団に属する女傭兵で、小さな斧を振るって戦う。斧で攻撃してくるほか、時々砂をまいてくる行動も取る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.eremite-crossbow.name": {
     "text": "エルマイト旅団・クロスボウ",
     "sourceHash": null,
@@ -2715,6 +3093,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.eremite-galehunter.body": {
     "text": "スメールの砂漠地帯を拠点とする傭兵集団「エルマイト旅団」の一員。風元素の矢を放ち、霊獣を呼び出すことがある上位の傭兵。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-sandouootaa.name": {
+    "text": "エルマイト旅団・サンドウォーター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-sandouootaa.summary": {
+    "text": "水元素攻撃を行うエルマイト旅団の上位種で、魔化状態になると攻撃が強化される敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-sandouootaa.body": {
+    "text": "エルマイト旅団の上位種の女傭兵で、水元素攻撃を行う近接攻撃がメインの敵である。HPが減ると悪霊解放で魔化状態となり、攻撃の威力と範囲が拡大する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-sandoroamasutaa.name": {
+    "text": "エルマイト旅団・サンドロアマスター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-sandoroamasutaa.summary": {
+    "text": "法器と炎を自在に操るエルマイト旅団の神託者で、遠隔攻撃を行う敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-sandoroamasutaa.body": {
+    "text": "エルマイト旅団に属する神託者で、法器と炎を操って遠隔攻撃で相手を寄せ付けずに戦う。魔化状態になると炎の魔蠍を召喚し、同時攻撃を行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2787,6 +3201,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.eremite-days-thunder.body": {
     "text": "スメールの砂漠地帯を拠点とする傭兵集団「エルマイト旅団」の一員。雷元素の術を使い、霊獣を呼び出すことがある上位の傭兵。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-furooraruringudansaa.name": {
+    "text": "エルマイト旅団・フローラルリングダンサー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-furooraruringudansaa.summary": {
+    "text": "チャクラムを持つエルマイト旅団の女傭兵で、多彩な草元素攻撃を行う敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-furooraruringudansaa.body": {
+    "text": "エルマイト旅団に属する女傭兵で、チャクラムで敵対者を斬り裂く。多彩な草元素攻撃を行い、遠近両用の攻撃やワープまで駆使する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-bekudokoruban.name": {
+    "text": "エルマイト旅団・ベクドコルバン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-bekudokoruban.summary": {
+    "text": "ベクドコルバンを持ち、突進や薙ぎ払いからの振り下ろしで攻撃するエルマイト旅団の敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eremite-bekudokoruban.body": {
+    "text": "エルマイト旅団に属する敵で、ベクドコルバンと呼ばれる武器を持っている。距離に応じて、突進からの振り下ろしや、水平に薙ぎ払ってから振り下ろす攻撃を使い分ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2967,6 +3417,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.song-of-the-vigil.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[elemental-mastery]]を110伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flamefeather-valley.name": {
+    "text": "焔翼の谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flamefeather-valley.summary": {
+    "text": "スネージナヤの地域の一つである谷。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flamefeather-valley.body": {
+    "text": "[[snezhnaya|スネージナヤ]]の地域の一つである。スネージナヤ西部にあり、白樺の雪葬地や霜つく峰などとともに地域共通のギミックが置かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3255,6 +3723,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wolfs-gravestone.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで攻撃力を49.6%伸ばせる。残りHPが少ない敵に命中すると、一定時間チーム全体の攻撃力が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ocean-circuit-judge.name": {
+    "text": "オーシャン巡回法官",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ocean-circuit-judge.summary": {
+    "text": "「巨大なカニの敵」の異名を持つ、フォンテーヌの地方伝説の重甲ヤドカニ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ocean-circuit-judge.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、水中のエリナスの頭部の近くに現れる重甲ヤドカニである。回転体当たりや弾の打ち返しによるカウンターなど、鉄皮の子爵と同様の戦い方をする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4357,6 +4843,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.crab-tsar.name": {
+    "text": "カニ皇帝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crab-tsar.summary": {
+    "text": "「宮殿の主」と呼ばれる、ナド・クライの地方伝説の岩ヤドカニ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crab-tsar.body": {
+    "text": "[[nod-krai|ナド・クライ]]の地方伝説で、ヒーシ島地下のカニの王の宮殿で挑戦できる岩ヤドカニである。「寄生の種」をばら撒いて攻撃し、開花系の反応を当てた種をぶつけることで大技を阻止できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kanimiso-doufu.name": {
     "text": "かにみそ豆腐",
     "sourceHash": null,
@@ -4861,6 +5365,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shatterstone-breacher-primus.name": {
+    "text": "瓦礫ブリーチャープリムス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shatterstone-breacher-primus.summary": {
+    "text": "フォンテーヌのエリナス一帯に現れる、岩元素のブリーチャープリムス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shatterstone-breacher-primus.body": {
+    "text": "瓦礫のような姿をした自律装置めいた奇妙な存在で、図鑑ではアビスに分類される。瓦礫は岩元素の個体で、ストレス状態以外の攻撃は物理属性である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.withering-purpurbloom.name": {
     "text": "枯れ紫菖",
     "sourceHash": null,
@@ -5181,6 +5703,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kiironosenryou.body": {
     "text": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fading-veteran.name": {
+    "text": "消えゆく老兵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fading-veteran.summary": {
+    "text": "「大艦隊の墓守」の異名を持つ、フォンテーヌの地方伝説のプクプク獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fading-veteran.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、エルトン海溝南側に現れるプクプク獣である。透明化して攻撃してくる点など、戦い方は隠者の王・ドアーチュと同様である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5937,6 +6477,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kyoudoryouteiken.body": {
     "text": "境土の征討領域などで得られる、両手剣を鍛造するための武器原型。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.overgrown-breacher-primus.name": {
+    "text": "狂蔓ブリーチャープリムス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.overgrown-breacher-primus.summary": {
+    "text": "フォンテーヌのエリナス一帯に現れる、草元素のブリーチャープリムス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.overgrown-breacher-primus.body": {
+    "text": "瓦礫のような姿をした自律装置めいた奇妙な存在で、図鑑ではアビスに分類される。狂蔓は草元素の個体で、元素反応やアルケーの攻撃で中断できるストレス状態（元素シールド）を取る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7399,6 +7957,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kenzou-tokkagata-mashinarii.name": {
+    "text": "建造特化型マシナリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kenzou-tokkagata-mashinarii.summary": {
+    "text": "建築工事や発掘調査に用いられる重機のようなマシナリーで、マシナリーの中で最もHPが多い敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kenzou-tokkagata-mashinarii.body": {
+    "text": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの一種で、建築工事や発掘調査に用いられる重機のような形状をしている。プネウマの個体は炎元素を纏った回転ノコギリを使い、ウーシアの個体は氷元素の弾丸を連続射出する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.energy.name": {
     "text": "元素エネルギー",
     "sourceHash": null,
@@ -7867,6 +8443,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.kouken-tokkagata-mashinarii.name": {
+    "text": "攻堅特化型マシナリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouken-tokkagata-mashinarii.summary": {
+    "text": "近距離型の人間型戦闘マシナリーで、プネウマとウーシアで異なる元素攻撃を行う敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kouken-tokkagata-mashinarii.body": {
+    "text": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの上位種で、近距離型の人間型戦闘マシナリーである。プネウマの個体は炎元素を纏わせた棒状の武器を、ウーシアの個体は雷元素を伴う盾を用いて攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kouzankokenroku.name": {
     "text": "荒山孤剣録",
     "sourceHash": null,
@@ -7935,6 +8529,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.koushinryou.body": {
     "text": "乾燥したハッラの実から作る、料理に豊かな風味を与える調味料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.synthetic-beast-flugel-leve.name": {
+    "text": "合成獣・フリューゲルレーヴェ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.synthetic-beast-flugel-leve.summary": {
+    "text": "雷・風を使うフィールドBOSS。Ver.7.0で実装された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.synthetic-beast-flugel-leve.body": {
+    "text": "雷と風を使うフィールドBOSSで、Ver.7.0にて実装された。スレトモロスクから北西、あるいはザーリャ駅から南西に歩いた先におり、近くにワープポイントがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8065,6 +8677,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.domain-of-guyun.name": {
+    "text": "孤雲凌霄の処",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.domain-of-guyun.summary": {
+    "text": "璃月の聖遺物が入手できる祈聖秘境。超電導で衝撃波を放つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.domain-of-guyun.body": {
+    "text": "[[liyue|璃月]]の[[guyun-stone-forest|孤雲閣]]にある祈聖秘境で、聖遺物「[[retracing-bolide|逆飛びの流星]]」などが入手でき、推奨元素は雷である。最高難度の地脈異常では超電導反応を起こすとエネルギー衝撃を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.koohiibabaroa.name": {
     "text": "コーヒーババロア",
     "sourceHash": null,
@@ -8187,6 +8817,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.prototype-archaic.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.homesick-lone-wolf.name": {
+    "text": "故郷を偲ぶ孤独の狼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.homesick-lone-wolf.summary": {
+    "text": "「荒野の潦牙」の異名を持つ、ナド・クライの地方伝説の集光の凛狼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.homesick-lone-wolf.body": {
+    "text": "[[nod-krai|ナド・クライ]]の地方伝説で、煙雲の山の広間に現れる集光の凛狼である。通常種と異なり風元素を扱い、戦闘中は氷元素シールドを持つ「先祖の狼魂」を召喚して共に戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8317,6 +8965,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.luachra-the-brilliant.name": {
+    "text": "極彩色のルケア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.luachra-the-brilliant.summary": {
+    "text": "「楽園」の守護者と呼ばれる、フォンテーヌの地方伝説のチェルビックアプリシア。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.luachra-the-brilliant.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、リフィー地区水中の「千年真珠の海駿王庭」への入り口の北西側に現れる。追尾する泡攻撃や回転突進を行い、力を溜めている間にボウシ爆弾を当てると攻撃を阻止できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.black-serpent-knight-windcutter.name": {
+    "text": "黒蛇騎士・斬風の剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.black-serpent-knight-windcutter.summary": {
+    "text": "黒蛇衆の頭領で、蛇腹剣と風元素を操る黒蛇騎士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.black-serpent-knight-windcutter.body": {
+    "text": "かつて身分の高い衛兵であり、「至真の術」と呼ばれる剣術で王家の敵を薙ぎ払ってきた黒蛇衆の頭領である。全ての攻撃が風元素であり、攻撃がシールドに命中するとワープによる緊急回避の能力を得る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.athame-artis.name": {
     "text": "黒蝕",
     "sourceHash": null,
@@ -8407,6 +9091,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cocijo.name": {
+    "text": "コシーホ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cocijo.summary": {
+    "text": "「雲から降り立った精霊」と呼ばれる、ナタの地方伝説のテントガメ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cocijo.body": {
+    "text": "[[natlan|ナタ]]の地方伝説で、[[ameyalco-waters|アメヤルコの水域]]の七天神像南東の広場に、付近の電気水晶をすべて破壊すると現れるテントガメである。雷攻撃を扱い、攻撃を当て続けると雷棘のバリアを展開して強化される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sacrificial-jade.name": {
     "text": "古祠の瓏",
     "sourceHash": null,
@@ -8421,6 +9123,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sacrificial-jade.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで[[crit-rate]]を36.8%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.volkodlak-tundra.name": {
+    "text": "古獣の氷原",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.volkodlak-tundra.summary": {
+    "text": "スネージナヤの地域の一つで、スレトモロスクやザーリャ駅がある氷原。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.volkodlak-tundra.body": {
+    "text": "[[snezhnaya|スネージナヤ]]の地域の一つである。スレトモロスクや狩人の小屋、ザーリャ駅などがあり、一部地域は魔神任務第七章・第一幕の進行で探索できるようになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8493,6 +9213,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.weeping-willow-of-the-lake.body": {
     "text": "湖中のウィーピングウィローは[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vivianne-of-the-lake.name": {
+    "text": "湖辺のヴィヴィアン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vivianne-of-the-lake.summary": {
+    "text": "「裂け目を鎮圧した湖中の幻霊」と呼ばれる、フォンテーヌの地方伝説の濁水噴出の幻霊。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.vivianne-of-the-lake.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、フォンテーヌ廷北側のアクアロード・カーレス線の切れ目のすぐ東に現れる遠距離型の濁水噴出の幻霊である。水塊大砲や水レーザーなどの攻撃が強化されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninianne-of-the-lake.name": {
+    "text": "湖辺のニニアン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninianne-of-the-lake.summary": {
+    "text": "「裂け目を鎮圧した湖中の幻霊」と呼ばれる、フォンテーヌの地方伝説の濁水粉砕の幻霊。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ninianne-of-the-lake.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、エリナス北西側に現れる近接型の濁水粉砕の幻霊である。ハンマーの回転や叩きつけから3方向へ水の衝撃波を放つなど、通常種より大幅に強化されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8583,6 +9339,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mt-hulao.body": {
     "text": "琥牢山は[[minlin|珉林]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-korolevskiy-theater.name": {
+    "text": "コロレフスキー劇場",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-korolevskiy-theater.summary": {
+    "text": "永結の凍土のスネージナヤ・グラードにある劇場。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-korolevskiy-theater.body": {
+    "text": "[[everfrozen-earth|永結の凍土]]のスネージナヤ・グラードにある劇場である。劇場内にはスネージナヤ・ヴェストニーク日報のスタンドが置かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8983,6 +9757,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.inverted-glacier.name": {
+    "text": "逆さまの氷河",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inverted-glacier.summary": {
+    "text": "聖遺物が入手できる祈聖秘境。氷元素関連反応で元素熟知が大きく上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.inverted-glacier.body": {
+    "text": "聖遺物が入手できる祈聖秘境で、推奨元素は氷・雷・風である。地脈異常では氷元素関連反応を起こすと元素熟知が250上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sakufuushuu.name": {
     "text": "朔風集",
     "sourceHash": null,
@@ -9271,6 +10063,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.court-of-flowing-sand.name": {
+    "text": "砂流ノ庭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-flowing-sand.summary": {
+    "text": "稲妻の武器突破素材が入手できる煉武秘境。結晶の欠片の獲得で衝撃波を放つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.court-of-flowing-sand.body": {
+    "text": "[[inazuma|稲妻]]の煉武秘境で、武器突破素材の遠海夷地・鳴神御霊・今昔劇画の系統が曜日替わりで入手できる。地脈異常ではシールド強度が40%上がり、結晶の欠片を獲得すると衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-sands-of-three-canals.name": {
     "text": "「三運河の地」",
     "sourceHash": null,
@@ -9487,6 +10297,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.thorny-crown-of-the-mountain-wind.name": {
+    "text": "山風の荊冠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thorny-crown-of-the-mountain-wind.summary": {
+    "text": "聖遺物が入手できる祈聖秘境。通常攻撃や重撃で重撃と元素スキルが強化される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thorny-crown-of-the-mountain-wind.body": {
+    "text": "聖遺物が入手できる祈聖秘境で、推奨元素は風・氷・炎である。地脈異常では通常攻撃や重撃に関連して重撃と元素スキルのダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.parametric-transformer.name": {
     "text": "参量物質変化器",
     "sourceHash": null,
@@ -9649,6 +10477,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sigurd.name": {
+    "text": "シグルド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sigurd.summary": {
+    "text": "「ワイルドハント」を狩ると誓った者と呼ばれる、ナド・クライの地方伝説の荒地のワイルドハント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sigurd.body": {
+    "text": "[[nod-krai|ナド・クライ]]の地方伝説で、レンポ島のボーンモス荒原東にある浜辺の墓場で挑戦できる荒地のワイルドハントである。剣技と雷元素を操る形態と、ワイルド・ワンダラーを召喚する形態を使い分けて戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.jijuukishinouta.name": {
     "text": "侍従騎士の歌",
     "sourceHash": null,
@@ -9793,6 +10639,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cineas.name": {
+    "text": "シネアス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cineas.summary": {
+    "text": "「帰らぬ特使」の異名を持つ、往日の海の地方伝説のアビサルヴィシャップ・原種。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cineas.body": {
+    "text": "[[fontaine|フォンテーヌ]]の往日の海の地方伝説で、カピトリウムの宮殿の広場に現れるアビサルヴィシャップ・原種である。水シールドとともに周囲の元素エネルギーやHPを減らすフィールドを展開する攻撃が強力である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lost-prayer-to-the-sacred-winds.name": {
     "text": "四風原典",
     "sourceHash": null,
@@ -9825,6 +10689,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shihou-heiwa.body": {
     "text": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostladen-machinery.name": {
+    "text": "霜付く機軸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostladen-machinery.summary": {
+    "text": "聖遺物が入手できる祈聖秘境。月兆の段階に応じて元素熟知が上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostladen-machinery.body": {
+    "text": "聖遺物が入手できる祈聖秘境で、推奨元素は草・雷・水である。地脈異常では月兆が初照以上のとき元素熟知が200上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fellfrost-peak.name": {
+    "text": "霜つく峰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fellfrost-peak.summary": {
+    "text": "スネージナヤの地域の一つで、ヘスペリデスの館や霜の精の村がある峰。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fellfrost-peak.body": {
+    "text": "[[snezhnaya|スネージナヤ]]の地域の一つである。ヘスペリデスの館や霜の精の村、潮騒の洞窟などがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10009,6 +10909,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chassanion.name": {
+    "text": "シャサニョン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chassanion.summary": {
+    "text": "「魔弾のトリック」の異名を持つ、フォンテーヌの地方伝説のボウシクラゲ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chassanion.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、イプシシマスの塔下部の海底に現れるボウシクラゲである。高威力の追尾水球を発射し、この水球を押し返してダメージを与えることができる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.serpents-heart.name": {
     "text": "蛇心の地",
     "sourceHash": null,
@@ -10077,6 +10995,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jakkufurosuto-no-mura.body": {
     "text": "霜の精の村は[[teyvat|テイワット]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-standard-bearer.name": {
+    "text": "シャドウハスク・旗令",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-standard-bearer.summary": {
+    "text": "不死の呪いを受けた騎士の成れの果てで、炎元素を操るシャドウハスク。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadowy-husk-standard-bearer.body": {
+    "text": "かつて栄えた国の騎士が不死の呪いを受け摩耗した抜け殻であり、赤く燃える幟の旗を持つ。攻撃がシールドに命中すると、自身を含む黒蛇衆に炎元素シールドを配る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10239,6 +11175,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shuuren-point.body": {
     "text": "任務や探索、イベントなどで獲得し、一定量を集めると依頼任務の報酬枠を利用できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hexadecatonic-mandragora.name": {
+    "text": "十六倍マンドラゴラ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hexadecatonic-mandragora.summary": {
+    "text": "「栽培された種」と呼ばれる、ナド・クライの地方伝説のマンドラゴラ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hexadecatonic-mandragora.body": {
+    "text": "[[nod-krai|ナド・クライ]]の地方伝説で、海を望まぬ峰のピラミダ西の崖の下に現れる巨大なマンドラゴラである。巨大な集積状態と、大量に分裂した分裂状態を使い分けながら戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10603,6 +11557,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.white-birch-snowgrave.name": {
+    "text": "白樺の雪葬地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.white-birch-snowgrave.summary": {
+    "text": "スネージナヤの地域の一つで、聖地巡礼の谷やペールクラウンパレスがある雪葬地。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.white-birch-snowgrave.body": {
+    "text": "[[snezhnaya|スネージナヤ]]の地域の一つである。聖地巡礼の谷やペールクラウンパレスがあり、七天神像の北東には闇域遺物宝庫がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mt-shirikoro.name": {
     "text": "シリコロ山",
     "sourceHash": null,
@@ -10815,6 +11787,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shinsentouryuugyo.body": {
     "text": "やや青色を帯び深めの水域にも潜れる闘流魚と呼ばれる両生類。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.echoes-of-the-deep-tides.name": {
+    "text": "深潮の余韻",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.echoes-of-the-deep-tides.summary": {
+    "text": "フォンテーヌの武器突破素材が入手できる煉武秘境。水元素関連反応で水ダメージが上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.echoes-of-the-deep-tides.body": {
+    "text": "[[fontaine|フォンテーヌ]]の煉武秘境で、武器突破素材の悠久の弦・純聖な雫・無垢な海の系統が曜日替わりで入手できる。地脈異常では水元素関連反応を起こすと水元素ダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11521,6 +12511,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.deianeira-of-snezhevna.name": {
+    "text": "スネージヴナのディアンナラ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deianeira-of-snezhevna.summary": {
+    "text": "「リスクマネジメント清算師」の肩書きを持つ、フォンテーヌの地方伝説のファデュイ・烈風の従者。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deianeira-of-snezhevna.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、イプシシマスの塔南東の水中遺跡「隠された研究室」に現れるファデュイ・烈風の従者である。風弾の発射数や範囲攻撃の連続回数が増えるなど、全ての攻撃が強化されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snezhnaya.name": {
+    "text": "スネージナヤ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snezhnaya.summary": {
+    "text": "テイワット最北に位置する氷の国で、ファデュイの本拠地でもある地域。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snezhnaya.body": {
+    "text": "[[teyvat|テイワット]]最北に位置する氷の国で、慈愛の国とも呼ばれる。領土内では列車が走り、極寒の地で生活するためのシステム「クルースニクの炉」が稼働している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.suneejinaya-guraado.name": {
     "text": "スネージナヤ・グラード",
     "sourceHash": null,
@@ -11791,6 +12817,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.seiatsu-tokkagata-mashinarii.name": {
+    "text": "制圧特化型マシナリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiatsu-tokkagata-mashinarii.summary": {
+    "text": "遠距離型の人間型戦闘マシナリーで、大砲やガトリングガンによる攻撃を行う敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seiatsu-tokkagata-mashinarii.body": {
+    "text": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの上位種で、遠距離型の人間型戦闘マシナリーである。プネウマの個体は草元素のミサイルやレーザーを放ち、ウーシアの個体は炎元素の弾を撃ち出す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.artifact-box.name": {
     "text": "聖遺箱",
     "sourceHash": null,
@@ -11841,6 +12885,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.artifact-strongbox.body": {
     "text": "[[artifact]]のセットを入手するシステム。交換対象のセットは更新によって追加される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-red-vulture.name": {
+    "text": "聖骸赤鷲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-red-vulture.summary": {
+    "text": "偉大なる生命体の遺骸を取り込み変異した、炎元素を操る赤鷲の聖骸獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-red-vulture.body": {
+    "text": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、鋭い嘴と炎で攻撃する赤鷲が原型である。戦闘開始時に喰魔状態となり耐性が上がり、大技の後に排出される喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-fanged-beast.name": {
+    "text": "聖骸牙獣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-fanged-beast.summary": {
+    "text": "偉大なる生命体の遺骸を取り込み変異した、草元素を操る牙獣の聖骸獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-fanged-beast.body": {
+    "text": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、爪と尾による素早い近接攻撃を行う牙獣が原型である。世界任務の進行後にトゥニギの黒淵に1体のみ出現し、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-scorpion.name": {
+    "text": "聖骸サソリ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-scorpion.summary": {
+    "text": "偉大なる生命体の遺骸を取り込み変異した、雷元素を操るサソリの聖骸獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-scorpion.body": {
+    "text": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、地中を泳ぎ雷をまとった鋏で近接攻撃を行うサソリが原型である。稲妻のヤシオリ島にも生息し、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-horned-crocodile.name": {
+    "text": "聖骸ツノワニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-horned-crocodile.summary": {
+    "text": "偉大なる生命体の遺骸を取り込み変異した、水元素を操るツノワニの聖骸獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-horned-crocodile.body": {
+    "text": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、変異により角を生やしたツノワニが原型である。鞭のような体を振るって戦い、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-flying-serpent.name": {
+    "text": "聖骸トビヘビ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-flying-serpent.summary": {
+    "text": "偉大なる生命体の遺骸を取り込み変異した、風元素を操る飛蛇の聖骸獣。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consecrated-flying-serpent.body": {
+    "text": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、風の力を操る飛蛇が原型である。吸引や遠距離攻撃が多く、喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12183,6 +13317,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.seisennokokoro.body": {
     "text": "清泉の心は、ゲーム内の図鑑で読める書籍コレクションの一つ。清泉町に伝わる、泉の精霊と少年の出会いの伝説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pilgrimage-to-the-sacred-gorge.name": {
+    "text": "聖地巡礼の谷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pilgrimage-to-the-sacred-gorge.summary": {
+    "text": "白樺の雪葬地にある谷で、スネージナヤ・グラード北東から徒歩で到達できる場所。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pilgrimage-to-the-sacred-gorge.body": {
+    "text": "[[white-birch-snowgrave|白樺の雪葬地]]にある谷である。七天神像があり、フロストフラワーを集められる場所として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13123,6 +14275,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.senmetsu-tokkagata-mashinarii.name": {
+    "text": "殲滅特化型マシナリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senmetsu-tokkagata-mashinarii.summary": {
+    "text": "中距離型の人間型戦闘マシナリーで、執律庭の警備ロボとして採用されている敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.senmetsu-tokkagata-mashinarii.body": {
+    "text": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの上位種で、中距離型の人間型戦闘マシナリーである。プネウマの個体は雷元素を纏った突きを行い、ウーシアの個体は水元素を伴う回転蹴りで突っ込んでくる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.senyamonogatari.name": {
     "text": "千夜物語",
     "sourceHash": null,
@@ -13357,6 +14527,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pale-forgotten-glory.name": {
+    "text": "蒼白の遺栄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pale-forgotten-glory.summary": {
+    "text": "フォンテーヌの天賦育成素材が入手できる熟知秘境。HP増減で通常攻撃などが強化される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pale-forgotten-glory.body": {
+    "text": "[[fontaine|フォンテーヌ]]の熟知秘境で、天賦育成素材の「公平」「正義」「秩序」の教えの系統が曜日替わりで入手できる。地脈異常ではHPが増減すると通常攻撃・重撃・落下攻撃のダメージが70%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pale-flame.name": {
     "text": "蒼白の炎",
     "sourceHash": null,
@@ -13425,6 +14613,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ash-graven-drinking-horn.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルでHPを41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.souya-no-sora-wo-meguru-reishu.name": {
+    "text": "霜夜の空を巡る霊主",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.souya-no-sora-wo-meguru-reishu.summary": {
+    "text": "ヒーシ島北端にいるフィールドBOSS。全元素と物理を使う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.souya-no-sora-wo-meguru-reishu.body": {
+    "text": "[[hiisi-isle|ヒーシ島]]北端の半島の少し開けた場所にいるフィールドBOSSである。使用元素は炎・水・草・雷・風・氷・岩と物理に及ぶ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15391,6 +16597,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.moonchilds-treasures.name": {
+    "text": "月の子の宝物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonchilds-treasures.summary": {
+    "text": "聖遺物が入手できる祈聖秘境。月反応のダメージと防御力が上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonchilds-treasures.body": {
+    "text": "聖遺物が入手できる祈聖秘境で、推奨元素は水・岩・雷・草である。地脈異常では月反応のダメージが35%、防御力が30%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.name": {
     "text": "月を紡ぐ夜の歌",
     "sourceHash": null,
@@ -15405,6 +16629,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.body": {
     "text": "2セット効果で元素チャージ効率+20%。4セット効果では、元素ダメージを与えた時に「月輝明光・崇拝」を得て、月兆レベルに応じてチーム全員の元素熟知+60/120。さらに月反応ダメージも上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wingspan-peak.name": {
+    "text": "翼の峰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wingspan-peak.summary": {
+    "text": "スネージナヤの地域の一つで、ノヴォキッチェヴとともに後から追加された峰の地域。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wingspan-peak.body": {
+    "text": "[[snezhnaya|スネージナヤ]]の地域の一つである。ノヴォキッチェヴとともに期間限定報酬イベントの探索対象となった地域で、聖地巡礼の谷へはグラード北東から徒歩で向かう途中で到達できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15873,6 +17115,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tetsunokatamari.body": {
     "text": "野外で採集でき、鍛造や調度品の製作に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iron-viscount.name": {
+    "text": "鉄皮の子爵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iron-viscount.summary": {
+    "text": "「勝つためのスピン」の異名を持つ、フォンテーヌの地方伝説の重甲ヤドカニ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iron-viscount.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、エリナス東部の熱湯の湖の先にある「灼熱の洞窟・下層」に現れる重甲ヤドカニである。強力な回転体当たりに加え、コオニフグを投げつける遠距離攻撃も行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16453,6 +17713,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bronze-lock.name": {
+    "text": "銅の錠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bronze-lock.summary": {
+    "text": "「変化に富む巨獣」と呼ばれる、ナタの地方伝説の遺跡ドレイク・陸行。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bronze-lock.body": {
+    "text": "[[natlan|ナタ]]の地方伝説で、[[ochkanatlan|オシカ・ナタ]]北東の空中島に現れる遺跡ドレイク・陸行である。元素を吸収してその元素への耐性を大きく上げるため、複数元素で戦う編成が有効とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.toubatsu-kenshou.name": {
     "text": "討伐懸賞",
     "sourceHash": null,
@@ -16791,6 +18069,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.twin-nephrite.body": {
     "text": "Lv.90の基礎攻撃力は448。同レベルで[[crit-rate]]を15.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dottore.name": {
+    "text": "ドットーレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dottore.summary": {
+    "text": "偽月の研究所で「博士」として戦うウィークリーBOSS。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dottore.body": {
+    "text": "征討領域「偽月の研究所」で「博士」として戦うウィークリーBOSSである。報酬では天賦育成素材の賢医の仮面・異端の薬瓶・狂人の誓約などが入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17893,6 +19189,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hiljetta.name": {
+    "text": "ハイジェード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiljetta.summary": {
+    "text": "「黒槍のおばば」の異名を持つ、ナド・クライの地方伝説の宝盗団の老女。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hiljetta.body": {
+    "text": "[[nod-krai|ナド・クライ]]の地方伝説で、波追いの峠東部のキャンプに現れる宝盗団である。素早い動きから重いパンチを繰り出し、戦闘中はクーヴァキを搭載した戦闘装甲を装備しようとする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.bayda-harbor.name": {
     "text": "バイダ港",
     "sourceHash": null,
@@ -18793,6 +20107,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.balachko.name": {
+    "text": "バラチコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.balachko.summary": {
+    "text": "「重なる刀影」の異名を持つ、ナタの地方伝説のファデュイ・デットエージェント・炎。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.balachko.body": {
+    "text": "[[natlan|ナタ]]の地方伝説で、「レインボースピリットの地」西の洞窟内に現れるファデュイ・デットエージェント・炎である。分身と連携して攻撃し、4体の分身に分かれて刃を飛ばしてくる刃影戦法を使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.haran-geppaku-futsu.name": {
     "text": "波乱月白経津",
     "sourceHash": null,
@@ -18937,6 +20269,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.piiku.name": {
+    "text": "ピーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piiku.summary": {
+    "text": "「かつて火山に落ちた亜種」と呼ばれる、ナタの地方伝説のライノ竜。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.piiku.body": {
+    "text": "[[natlan|ナタ]]の地方伝説で、星岩の墜落地から西の山の中腹に現れるライノ竜である。通常種とは異なり炎元素攻撃を行い、戦闘中に設置される岩を破壊すると大技を中断させられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hiisi-isle.name": {
     "text": "ヒーシ島",
     "sourceHash": null,
@@ -19009,6 +20359,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.blazing-ruins.name": {
+    "text": "秘炎の幽墟",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.blazing-ruins.summary": {
+    "text": "ナタの天賦育成素材が入手できる熟知秘境。夜魂値の増減で会心ダメージが上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.blazing-ruins.body": {
+    "text": "[[natlan|ナタ]]の熟知秘境で、天賦育成素材の「角逐」「焚燼」「紛争」の教えの系統が曜日替わりで入手できる。地脈異常では夜魂値が増減すると会心ダメージが60%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sakura-bloom.name": {
     "text": "緋櫻毬",
     "sourceHash": null,
@@ -19041,6 +20409,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hikarabita-hoshitake.body": {
     "text": "選択したキャラクターのHPを1回復する。スメールの星茸に炎元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-capital.name": {
+    "text": "光なき深都",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-capital.summary": {
+    "text": "天賦育成素材が入手できる熟知秘境。感電や月感電で衝撃波を放つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-capital.body": {
+    "text": "天賦育成素材の「月光」「楽園」「流浪」の教えの系統が曜日替わりで入手できる熟知秘境である。地脈異常では感電や月感電を起こすと衝撃波を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19909,6 +21295,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hilichurl-ranger-anemo.name": {
+    "text": "ヒルチャールレンジャー・風",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-ranger-anemo.summary": {
+    "text": "特定の部族に属さず放浪する、風元素を操るヒルチャールの精鋭。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-ranger-anemo.body": {
+    "text": "特定の部族に属さず放浪する[[hilichurl|ヒルチャール]]で、「永遠の異邦人」とも呼ばれる。大鎌による近接攻撃や風の弾を用い、風スライムを利用して飛行し空中から攻撃してくる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-ranger-hydro.name": {
+    "text": "ヒルチャールレンジャー・水",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-ranger-hydro.summary": {
+    "text": "特定の部族に属さず放浪する、水元素を操るヒルチャールの精鋭。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hilichurl-ranger-hydro.body": {
+    "text": "特定の部族に属さず単独で放浪することが多い[[hilichurl|ヒルチャール]]で、大鎌と大型スライムを用いて戦う。鎌による近接攻撃のほか、水スライムを三方向に投げたり拘束効果のある泡弾を用いたりする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fate.name": {
     "text": "ファテ",
     "sourceHash": null,
@@ -20031,6 +21453,114 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fatui-pyroslinger-bracer.body": {
     "text": "スネージナヤの組織ファデュイの先遣隊員。元素の力を引き出すと反動で自身もダメージを受ける。炎元素の銃で遠距離から狙撃してくる。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-detto-eejento-honoo.name": {
+    "text": "ファデュイ・デットエージェント・炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-detto-eejento-honoo.summary": {
+    "text": "ファデュイのデットエージェントで、炎元素の刃や透明化を用いる精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-detto-eejento-honoo.body": {
+    "text": "ファデュイに属するデットエージェントで、フードを被っている。回転する炎の刃を出現させて透明化するなどし、炎元素耐性が高い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-hyoukeijutsushi.name": {
+    "text": "ファデュイ・氷蛍術師",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-hyoukeijutsushi.summary": {
+    "text": "氷蛍を召喚して戦うファデュイの術師で、攻撃は全て氷元素攻撃である精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-hyoukeijutsushi.body": {
+    "text": "ファデュイに属する術師で、氷蛍を召喚して戦う。氷元素のシールドをよく張って持久戦を狙い、氷元素耐性が高い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-hyousou-no-juusha.name": {
+    "text": "ファデュイ・氷霜の従者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-hyousou-no-juusha.summary": {
+    "text": "氷元素を操るファデュイの従者で、片手剣による素早い剣術を使う精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-hyousou-no-juusha.body": {
+    "text": "ファデュイ執行官に仕える精鋭特別部隊の従者で、氷元素を操り片手剣を得物にしている。手数に優れた連続攻撃が多く、氷耐性が50％ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-miraa-meiden.name": {
+    "text": "ファデュイ・ミラーメイデン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-miraa-meiden.summary": {
+    "text": "水元素を操るファデュイの特殊儀杖兵士で、水鏡による広範囲攻撃や拘束攻撃を行う精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-miraa-meiden.body": {
+    "text": "ファデュイに属する特殊儀杖兵士で、水元素を自在に操る。水鏡を操り、広範囲攻撃や拘束攻撃を多用し、水耐性が50％ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-raikeijutsushi.name": {
+    "text": "ファデュイ・雷蛍術師",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-raikeijutsushi.summary": {
+    "text": "雷蛍を召喚して戦うファデュイの術師で、攻撃は全て雷元素攻撃である精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-raikeijutsushi.body": {
+    "text": "ファデュイに属する術師で、カンテラから出す特殊な香により雷蛍を操って戦う。落雷や雷蛍発射などの雷元素攻撃を行い、雷元素耐性が高い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-reppuu-no-juusha.name": {
+    "text": "ファデュイ・烈風の従者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-reppuu-no-juusha.summary": {
+    "text": "風元素を操るファデュイの従者で、ハントダウンにより命の契約を付与する精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fatui-reppuu-no-juusha.body": {
+    "text": "ファデュイ執行官に仕える精鋭特別部隊の従者で、風元素を操りステッキを持っている。風の弾の連射などを行い、ハントダウンが命中すると命の契約が付与される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20539,6 +22069,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pukupuku-juu.name": {
+    "text": "プクプク獣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupuku-juu.summary": {
+    "text": "フォンテーヌの水生生物である原海アベラントの一種で、アザラシのような姿をした敵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pukupuku-juu.body": {
+    "text": "[[fontaine|フォンテーヌ]]の水中や水辺に生息する原海アベラントの一種で、アザラシのような生物である。身を翻して物理属性の波動を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pukupukushuukuriimu.name": {
     "text": "プクプクシュークリーム",
     "sourceHash": null,
@@ -20737,6 +22285,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fumetsu-no-fukusanbutsu.name": {
+    "text": "不滅の副産物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fumetsu-no-fukusanbutsu.summary": {
+    "text": "炎・物理を使うフィールドBOSS。Ver.7.0で実装された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fumetsu-no-fukusanbutsu.body": {
+    "text": "炎と物理を使うフィールドBOSSで、Ver.7.0にて実装された。スネージナヤ・セントラルステーションの西を下った先にある洞窟の中にいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.frostbearer.name": {
     "text": "冬忍びの実",
     "sourceHash": null,
@@ -20751,6 +22317,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.frostbearer.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで攻撃力を41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-reshaper.name": {
+    "text": "プライマル構造体・再構築",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-reshaper.summary": {
+    "text": "キングデシェレトの施設を守る自律装置プライマル構造体の一種で、ドリル型ユニットを持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-reshaper.body": {
+    "text": "砂漠の王朝が製造した自律装置で、中心部のコアと2基の攻撃ユニットで構成される。再構築はドリル型ユニットを上空へ射出し、狙った地点へ落下させて衝撃波を発生させる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-repulsor.name": {
+    "text": "プライマル構造体・重力場発生器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-repulsor.summary": {
+    "text": "キングデシェレトの施設を守る自律装置プライマル構造体の一種で、シールド型ユニットを持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-repulsor.body": {
+    "text": "砂漠の王朝が製造した自律装置で、中心部のコアと2基の攻撃ユニットで構成される。重力場発生器はシールド型ユニットを重ねて横長の力場を形成し、前方へ押し出して攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-prospector.name": {
+    "text": "プライマル構造体・探査機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-prospector.summary": {
+    "text": "キングデシェレトの施設を守る自律装置プライマル構造体の一種で、衛星型ユニットを持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primal-construct-prospector.body": {
+    "text": "砂漠の王朝が製造した自律装置で、中心部のコアと2基の攻撃ユニットで構成される。探査機は衛星型ユニットからレーザーを放ち、コアがインビジブル状態の間はユニットを修復中に雷元素攻撃を与えると状態を解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21093,6 +22713,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.petrichor.body": {
     "text": "ペトリコール町は[[nostoi-region|ノストイ地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bebii-vishappu-iwa.name": {
+    "text": "ベビーヴィシャップ・岩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bebii-vishappu-iwa.summary": {
+    "text": "璃月に生息するヴィシャップの幼体で、高速で転がりながら攻撃する精鋭エネミー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bebii-vishappu-iwa.body": {
+    "text": "璃月に生息する魔獣の子供で、[[enshentovishappu-iwa|エンシェントヴィシャップ・岩]]と同じヴィシャップの仲間である。地上を高速で転がって突進するほか、地中に潜って移動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23329,6 +24967,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.steeple-of-ignorance.name": {
+    "text": "無学の塔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.steeple-of-ignorance.summary": {
+    "text": "スメールの天賦育成素材が入手できる熟知秘境。元素ダメージで与ダメージが上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.steeple-of-ignorance.body": {
+    "text": "[[sumeru|スメール]]の[[lokapala-jungle|ローカパーラ密林]]西部にある熟知秘境で、天賦育成素材の「忠言」「創意」「篤行」の教えの系統が曜日替わりで入手できる。地脈異常では元素ダメージが発生すると与ダメージが40%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-unforged.name": {
     "text": "無工の剣",
     "sourceHash": null,
@@ -23541,6 +25197,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mukuhyoukanozuishin.body": {
     "text": "氷に閉ざされた花の蕊で、霧氷花に炎元素を当てると採取できる素材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hidden-palace-of-zhou-formula.name": {
+    "text": "無妄引責密宮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hidden-palace-of-zhou-formula.summary": {
+    "text": "璃月の炎系聖遺物が入手できる祈聖秘境。水元素ダメージが大きく上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hidden-palace-of-zhou-formula.body": {
+    "text": "[[liyue|璃月]]の[[wuwang-hill|無妄の丘]]にある祈聖秘境で、聖遺物「[[crimson-witch-of-flames|燃え盛る炎の魔女]]」「[[lavawalker|烈火を渡る賢者]]」が入手でき、推奨元素は水である。地脈異常ではチーム全員の水元素ダメージが75%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23919,6 +25593,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.passage-of-ghouls.body": {
     "text": "亡者狭路は[[desert-of-hadramaveth|千尋の砂漠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scars-of-cursed-obsession.name": {
+    "text": "妄執の傷跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scars-of-cursed-obsession.summary": {
+    "text": "武器突破素材が入手できる煉武秘境。拡散ダメージが大きく上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scars-of-cursed-obsession.body": {
+    "text": "武器突破素材の蒼星軍勢の始動・蔵に眠る霊薬の酌量・氷の皇帝の復活の系統が曜日替わりで入手できる煉武秘境である。地脈異常では拡散ダメージが200%、星拡散の効果が60%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24805,6 +26497,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.molten-iron-fortress.name": {
+    "text": "熔鉄の孤砦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.molten-iron-fortress.summary": {
+    "text": "スメールの聖遺物が入手できる祈聖秘境。草元素関連反応で元素熟知が上がる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.molten-iron-fortress.body": {
+    "text": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[nymphs-dream|水仙の夢]]」「[[vourukashas-glow|花海甘露の光]]」が入手でき、推奨元素は草である。地脈異常では草元素関連反応を起こすとチーム全員の元素熟知が150上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.old-mercs-pal.name": {
     "text": "傭兵の重剣",
     "sourceHash": null,
@@ -25003,6 +26713,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.raskolnikov.name": {
+    "text": "ラスコルニコフ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raskolnikov.summary": {
+    "text": "「中尉」の肩書きを持つ、ナド・クライの地方伝説のファデュイ特務隊・突撃兵。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.raskolnikov.body": {
+    "text": "[[nod-krai|ナド・クライ]]の地方伝説で、パハ島のクーヴァキ実験設計局最上層で戦えるファデュイ特務隊・突撃兵・ファイアーブレイドである。定期的に多重シールドを展開して大技のチャージに入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.razuberii.name": {
     "text": "ラズベリー",
     "sourceHash": null,
@@ -25107,6 +26835,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ranbadofisshurooru.body": {
     "text": "星1の料理。レシピの入手方法として「スメールシティ「ランバド酒場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liam.name": {
+    "text": "リアム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liam.summary": {
+    "text": "「色褪せた虹」の異名を持つ、フォンテーヌの地方伝説の宝盗団の男。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.liam.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、湖中のウィーピングウィロー東の池付近の道沿いに現れる宝盗団である。炎と雷の薬剤を投擲して攻撃し、元素反応によるダメージが大きくなる高い元素熟知を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25413,6 +27159,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.old-sanatorium-site.body": {
     "text": "療養所跡地は[[windrest-peak|風止みの山]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rirai.name": {
+    "text": "リライ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rirai.summary": {
+    "text": "「フローズンカラー」の異名を持つ、ナタの地方伝説のイクトミ竜戦士・氷晶の砲手。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rirai.body": {
+    "text": "[[natlan|ナタ]]の地方伝説で、謎煙の主エリア南西の崖上の広場に現れるイクトミ竜戦士・氷晶の砲手である。遠距離から氷元素の追尾弾などを撃ち、謎霊体の爆弾樽による炎元素攻撃も扱う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25831,6 +27595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.sanctum-of-rainbow-spirits.name": {
+    "text": "レインボースピリットの地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanctum-of-rainbow-spirits.summary": {
+    "text": "ナタの聖遺物が入手できる祈聖秘境。炎元素関連反応で衝撃波を放つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sanctum-of-rainbow-spirits.body": {
+    "text": "[[natlan|ナタ]]の祈聖秘境で、聖遺物「[[scroll-of-hero|灰燼の都に立つ英雄の絵巻]]」「[[obsidian-codex|黒曜の秘典]]」が入手できる。地脈異常では炎元素関連反応を起こすと敵の位置に衝撃波が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.rainbow-rose.name": {
     "text": "レインボーローズ",
     "sourceHash": null,
@@ -26169,6 +27951,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rokuyou-shoin.body": {
     "text": "麓陽書院は[[kuu-no-shinden|空の神殿]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rocky-avildsen.name": {
+    "text": "ロッキー・アヴィルドセン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rocky-avildsen.summary": {
+    "text": "「紳士の品格」の異名を持つ、フォンテーヌの地方伝説の宝盗団の男。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rocky-avildsen.body": {
+    "text": "[[fontaine|フォンテーヌ]]の地方伝説で、湖中のウィーピングウィロー北東の道沿いに現れる宝盗団である。鍛え上げられた拳で戦い、体力が減ると衝撃波を伴う大技が解禁される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
