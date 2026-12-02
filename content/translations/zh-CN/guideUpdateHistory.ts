@@ -1,5 +1,9 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261202d.title": {"text": "原神の用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261202d.summary": {"text": "全地域の小地域、元素反応などの戦闘システム、秘境とボスを追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261202d.change": {"text": "原神に100件を追加し、収録数はスターレイル1327件、原神1465件、ゼンレスゾーンゼロ1111件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.glossary.20261202d.rationale": {"text": "ゲーム中のアイテムや効果を調べやすくするため。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261202c.title": {"text": "原神の用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261202c.summary": {"text": "フォンテーヌ、ナタ、ノド・クライとモンドの地名を追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261202c.change": {"text": "原神に100件を追加し、収録数はスターレイル1327件、原神1365件、ゼンレスゾーンゼロ1111件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
