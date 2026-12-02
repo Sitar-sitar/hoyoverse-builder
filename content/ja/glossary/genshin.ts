@@ -29,6 +29,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.arch-gate-mondstadt-building.name",
+    "ja": "アーチ門を複数持つモンド建築",
+    "context": "glossary genshin term arch-gate-mondstadt-building: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.arch-gate-mondstadt-building.summary",
+    "ja": "塵歌壺に配置できるモンド風の屋外調度品で、3つの大きなアーチ門を持つ広々とした建物。",
+    "context": "glossary genshin term arch-gate-mondstadt-building: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.arch-gate-mondstadt-building.body",
+    "ja": "人や物が出入りしやすい3つの大きな門を持つモンドの建物を模した屋外調度品である。倉庫として使うことも想定された造りで、信頼ランク報酬で設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term arch-gate-mondstadt-building: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.amsvartnir.name",
     "ja": "アームスヴァルトニル湖",
     "context": "glossary genshin term amsvartnir: Japanese official term name",
@@ -720,6 +747,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.red-iron-coral.name",
+    "ja": "「赤鉄珊瑚」",
+    "context": "glossary genshin term red-iron-coral: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-iron-coral.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term red-iron-coral: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-iron-coral.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term red-iron-coral: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.akatoropikarukinoko.name",
     "ja": "赤トロピカルキノコ",
     "context": "glossary genshin term akatoropikarukinoko: Japanese official term name",
@@ -862,7 +916,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.action-card.summary",
     "ja": "七聖召喚で使用するカードの種類。",
@@ -918,10 +975,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.asase-shrine.summary",
     "ja": "セイライ島にある小地域である。",
@@ -1789,7 +1843,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.amezaiku-getsurei.body",
     "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1843,10 +1900,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.amezaiku-tsunoshika.body",
     "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2728,7 +2782,10 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt]]"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.ishisurouto.name",
     "ja": "石素人",
@@ -2784,10 +2841,7 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[artifact|"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.genshin.polychrome-tri-stars.name",
     "ja": "異色三連星",
@@ -2816,6 +2870,33 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[natlan|"
     ]
+  },
+  {
+    "id": "term.genshin.two-tone-checkered-tile.name",
+    "ja": "異色の格子柄タイル",
+    "context": "glossary genshin term two-tone-checkered-tile: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.two-tone-checkered-tile.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（床）。",
+    "context": "glossary genshin term two-tone-checkered-tile: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.two-tone-checkered-tile.body",
+    "ja": "原神 Wiki*の屋内調度品ページで床に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term two-tone-checkered-tile: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.otherworldly-story.name",
@@ -3606,6 +3687,33 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.imashime-no-hokora.name",
+    "ja": "「戒めの祠」",
+    "context": "glossary genshin term imashime-no-hokora: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.imashime-no-hokora.summary",
+    "ja": "塵歌壺に配置できる屋外調度品で、御伽材で作られた普通の祠。",
+    "context": "glossary genshin term imashime-no-hokora: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.imashime-no-hokora.body",
+    "ja": "御伽材で作られた祠を模した屋外調度品で、稲妻の民の雷電将軍への信仰が託されているとされる。海祇島の世界任務に関わる隠し宝箱から設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term imashime-no-hokora: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.dream-solvent.name",
     "ja": "異夢の溶媒",
     "context": "glossary genshin term dream-solvent: Japanese official term name",
@@ -3613,7 +3721,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.dream-solvent.summary",
     "ja": "合成台の変転に使う素材。",
@@ -3723,10 +3834,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.faded-castle.summary",
     "ja": "ノストイ地区にある小地域である。",
@@ -4140,6 +4248,33 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.viparyas.name",
+    "ja": "「ヴィパリャス」",
+    "context": "glossary genshin term viparyas: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.viparyas.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "context": "glossary genshin term viparyas: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.viparyas.body",
+    "ja": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term viparyas: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.viparyasu.name",
     "ja": "ヴィパリャス",
     "context": "glossary genshin term viparyasu: Japanese official term name",
@@ -4526,7 +4661,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.udon.body",
     "ja": "星2の料理。レシピの入手方法として「稲妻「志村屋」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4663,10 +4801,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.umi-o-nozomenu-mine.body",
     "ja": "海を望めぬ峰は[[nod-krai|ナド・クライ]]にある地域である。",
@@ -5447,7 +5582,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.genshin.enun-no-yama.name",
     "ja": "煙雲の山",
@@ -5588,10 +5726,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.entokusen.name",
     "ja": "腌篤鮮",
@@ -6298,6 +6433,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.large-birch-wardrobe.name",
+    "ja": "大きな樺の衣装棚",
+    "context": "glossary genshin term large-birch-wardrobe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.large-birch-wardrobe.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term large-birch-wardrobe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.large-birch-wardrobe.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term large-birch-wardrobe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ocean-circuit-judge.name",
     "ja": "オーシャン巡回法官",
     "context": "glossary genshin term ocean-circuit-judge: Japanese official term name",
@@ -6361,7 +6523,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.mt-aocang.summary",
     "ja": "珉林にある小地域である。",
@@ -6527,10 +6692,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.onikabuto.summary",
     "ja": "稲妻の特産品。",
@@ -6714,6 +6876,33 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.gratitude-vase.name",
+    "ja": "「恩返しの花瓶」",
+    "context": "glossary genshin term gratitude-vase: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gratitude-vase.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "context": "glossary genshin term gratitude-vase: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.gratitude-vase.body",
+    "ja": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term gratitude-vase: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.onsen-taimu.name",
     "ja": "温泉タイム",
     "context": "glossary genshin term onsen-taimu: Japanese official term name",
@@ -6824,6 +7013,33 @@ const block7: SourceText[] = [
       "[[elemental-reaction]]",
       "[[hyperbloom]]"
     ]
+  },
+  {
+    "id": "term.genshin.seashell-hard-desk-lamp.name",
+    "ja": "貝殻の硬質机上灯",
+    "context": "glossary genshin term seashell-hard-desk-lamp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seashell-hard-desk-lamp.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term seashell-hard-desk-lamp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.seashell-hard-desk-lamp.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term seashell-hard-desk-lamp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.crit-damage.name",
@@ -6962,6 +7178,33 @@ const block7: SourceText[] = [
     "id": "term.genshin.kaisou.body",
     "ja": "料理や製作に関係する素材。稲妻の海域で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kaisou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.comfortable-light.name",
+    "ja": "「快適な光」",
+    "context": "glossary genshin term comfortable-light: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.comfortable-light.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term comfortable-light: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.comfortable-light.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term comfortable-light: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -7186,6 +7429,117 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.kaede-arch-wall.name",
+    "ja": "楓のアーチ形壁",
+    "context": "glossary genshin term kaede-arch-wall: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-arch-wall.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（壁）。",
+    "context": "glossary genshin term kaede-arch-wall: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block8: SourceText[] = [
+  {
+    "id": "term.genshin.kaede-arch-wall.body",
+    "ja": "原神 Wiki*の屋内調度品ページで壁に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaede-arch-wall: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-l-shaped-stairs.name",
+    "ja": "楓のかね折れ階段",
+    "context": "glossary genshin term kaede-l-shaped-stairs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-l-shaped-stairs.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（階段）。",
+    "context": "glossary genshin term kaede-l-shaped-stairs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-l-shaped-stairs.body",
+    "ja": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaede-l-shaped-stairs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-checkered-ceiling.name",
+    "ja": "楓の格子柄天井",
+    "context": "glossary genshin term kaede-checkered-ceiling: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-checkered-ceiling.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（天井）。",
+    "context": "glossary genshin term kaede-checkered-ceiling: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-checkered-ceiling.body",
+    "ja": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaede-checkered-ceiling: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-drum-banquet-performance.name",
+    "ja": "楓の太鼓-「宴奏」",
+    "context": "glossary genshin term kaede-drum-banquet-performance: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-drum-banquet-performance.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（工芸品）。",
+    "context": "glossary genshin term kaede-drum-banquet-performance: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kaede-drum-banquet-performance.body",
+    "ja": "原神 Wiki*の屋内調度品ページで工芸品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kaede-drum-banquet-performance: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kaeru.name",
     "ja": "カエル",
     "context": "glossary genshin term kaeru: Japanese official term name",
@@ -7379,6 +7733,33 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.hidden-pattern-ceiling.name",
+    "ja": "隠し模様の格子柄天井",
+    "context": "glossary genshin term hidden-pattern-ceiling: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hidden-pattern-ceiling.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（天井）。",
+    "context": "glossary genshin term hidden-pattern-ceiling: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hidden-pattern-ceiling.body",
+    "ja": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hidden-pattern-ceiling: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.scholar.name",
     "ja": "学者",
     "context": "glossary genshin term scholar: Japanese official term name",
@@ -7400,6 +7781,33 @@ const block7: SourceText[] = [
     "id": "term.genshin.scholar.body",
     "ja": "2セット効果で元素チャージ効率+20%。4セット効果では、元素エネルギーを獲得する時、チームの弓・法器キャラの元素エネルギーを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term scholar: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.scholars-sloth.name",
+    "ja": "「学者の怠惰」",
+    "context": "glossary genshin term scholars-sloth: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.scholars-sloth.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term scholars-sloth: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.scholars-sloth.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term scholars-sloth: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -7449,10 +7857,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.kaguras-verity.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7957,7 +8362,10 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt|"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.genshin.kaze-yuuki-to-tsubasa.name",
     "ja": "風、勇気と翼",
@@ -8373,10 +8781,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.kabazai.name",
     "ja": "樺材",
@@ -8399,6 +8804,33 @@ const block9: SourceText[] = [
     "id": "term.genshin.kabazai.body",
     "ja": "調度品の製作に使う木材。蒼風の高地で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kabazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.birch-nightstand.name",
+    "ja": "樺のナイトテーブル",
+    "context": "glossary genshin term birch-nightstand: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.birch-nightstand.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "context": "glossary genshin term birch-nightstand: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.birch-nightstand.body",
+    "ja": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term birch-nightstand: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -8432,6 +8864,33 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[sea-of-bygone-eras|"
     ]
+  },
+  {
+    "id": "term.genshin.vase-light-blue-calm.name",
+    "ja": "花瓶-「水色の落着き」",
+    "context": "glossary genshin term vase-light-blue-calm: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vase-light-blue-calm.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "context": "glossary genshin term vase-light-blue-calm: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vase-light-blue-calm.body",
+    "ja": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term vase-light-blue-calm: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.land-of-lower-setekh.name",
@@ -8837,7 +9296,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.colorfall-cliffs.summary",
     "ja": "のびのびリゾートにある小地域である。",
@@ -9247,6 +9709,33 @@ const block9: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.simple-medical-bed.name",
+    "ja": "簡易医療ベッド",
+    "context": "glossary genshin term simple-medical-bed: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.simple-medical-bed.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（ベッド）。",
+    "context": "glossary genshin term simple-medical-bed: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.simple-medical-bed.body",
+    "ja": "原神 Wiki*の屋内調度品ページでベッドに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term simple-medical-bed: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.luxurious-sea-lord.name",
     "ja": "銜玉の海皇",
     "context": "glossary genshin term luxurious-sea-lord: Japanese official term name",
@@ -9308,10 +9797,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.kangetsushanotyokoku.summary",
     "ja": "図鑑に収められる書籍で、観月者の彫刻を題材とする物語を扱う。",
@@ -9742,7 +10228,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.kiironosenryou.body",
     "ja": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9919,6 +10408,222 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.adorned-peaceful-sleep-bed.name",
+    "ja": "輝光の「安眠」ベット",
+    "context": "glossary genshin term adorned-peaceful-sleep-bed: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-peaceful-sleep-bed.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（ベッド）。",
+    "context": "glossary genshin term adorned-peaceful-sleep-bed: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-peaceful-sleep-bed.body",
+    "ja": "原神 Wiki*の屋内調度品ページでベッドに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-peaceful-sleep-bed: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-hidden-pattern-floor.name",
+    "ja": "輝光の隠し模様床",
+    "context": "glossary genshin term adorned-hidden-pattern-floor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-hidden-pattern-floor.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（床）。",
+    "context": "glossary genshin term adorned-hidden-pattern-floor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-hidden-pattern-floor.body",
+    "ja": "原神 Wiki*の屋内調度品ページで床に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-hidden-pattern-floor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-l-shaped-stairs.name",
+    "ja": "輝光のかね折れ階段",
+    "context": "glossary genshin term adorned-l-shaped-stairs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-l-shaped-stairs.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（階段）。",
+    "context": "glossary genshin term adorned-l-shaped-stairs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-l-shaped-stairs.body",
+    "ja": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-l-shaped-stairs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-simple-carved-wall.name",
+    "ja": "輝光の簡素な彫刻壁",
+    "context": "glossary genshin term adorned-simple-carved-wall: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-simple-carved-wall.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（壁）。",
+    "context": "glossary genshin term adorned-simple-carved-wall: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-simple-carved-wall.body",
+    "ja": "原神 Wiki*の屋内調度品ページで壁に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-simple-carved-wall: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-white-storage-stand.name",
+    "ja": "輝光の白地物置台",
+    "context": "glossary genshin term adorned-white-storage-stand: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-white-storage-stand.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term adorned-white-storage-stand: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-white-storage-stand.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-white-storage-stand: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-carved-ceiling.name",
+    "ja": "輝光の彫刻天井",
+    "context": "glossary genshin term adorned-carved-ceiling: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-carved-ceiling.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（天井）。",
+    "context": "glossary genshin term adorned-carved-ceiling: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-carved-ceiling.body",
+    "ja": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-carved-ceiling: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-study-desk.name",
+    "ja": "騎士団の書斎机",
+    "context": "glossary genshin term knights-study-desk: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-study-desk.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term knights-study-desk: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-study-desk.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term knights-study-desk: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-meeting-desk.name",
+    "ja": "騎士団のミーティングデスク",
+    "context": "glossary genshin term knights-meeting-desk: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-meeting-desk.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term knights-meeting-desk: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-meeting-desk.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term knights-meeting-desk: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sanctifying-elixir.name",
     "ja": "祈聖のエリクシル",
     "context": "glossary genshin term sanctifying-elixir: Japanese official term name",
@@ -10028,6 +10733,33 @@ const block10: SourceText[] = [
     "id": "term.genshin.kitanohatetoinorinouta.body",
     "ja": "北の果て、祈りの歌は、ゲーム内の図鑑で読める書籍コレクションの一つ。北の果てに伝わる祈りの歌として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kitanohatetoinorinouta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.neatly-placed-books.name",
+    "ja": "きちんと置かれた本",
+    "context": "glossary genshin term neatly-placed-books: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.neatly-placed-books.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term neatly-placed-books: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.neatly-placed-books.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term neatly-placed-books: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -10245,14 +10977,65 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.kyakusazai.body",
     "ja": "調度品の製作に使う木材。珉林で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kyakusazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sand-wardrobe.name",
+    "ja": "却砂の衣装棚",
+    "context": "glossary genshin term sand-wardrobe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sand-wardrobe.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term sand-wardrobe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sand-wardrobe.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sand-wardrobe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sand-nightstand.name",
+    "ja": "却砂のナイトテーブル",
+    "context": "glossary genshin term sand-nightstand: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sand-nightstand.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "context": "glossary genshin term sand-nightstand: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sand-nightstand.body",
+    "ja": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sand-nightstand: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -10369,7 +11152,10 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[ashavan-realm|"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.candle-cap.name",
     "ja": "キャンドルキノコ",
@@ -11158,10 +11944,7 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[the-chasm-underground-mines|"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.the-maw.name",
     "ja": "巨淵洞口",
@@ -11221,6 +12004,33 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.far-north-birch-corner-counter.name",
+    "ja": "極北樺のコーナーカウンター",
+    "context": "glossary genshin term far-north-birch-corner-counter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.far-north-birch-corner-counter.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（カウンター）。",
+    "context": "glossary genshin term far-north-birch-corner-counter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.far-north-birch-corner-counter.body",
+    "ja": "原神 Wiki*の屋内調度品ページでカウンターに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term far-north-birch-corner-counter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.serpents-cave.name",
     "ja": "巨蛇岩穴",
     "context": "glossary genshin term serpents-cave: Japanese official term name",
@@ -11257,7 +12067,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.gyoniku.summary",
     "ja": "探索や製作に関係するアイテムで、魚類から得られる新鮮な肉で、魚料理の基本となる食材である。",
@@ -12093,10 +12906,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.engulfing-lightning.summary",
     "ja": "元素チャージ効率が上がる★5の長柄武器。",
@@ -12188,11 +12998,41 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.kujakuzai.body",
     "ja": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kujakuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.peacock-multi-tier-box.name",
+    "ja": "孔雀の多段木箱",
+    "context": "glossary genshin term peacock-multi-tier-box: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.peacock-multi-tier-box.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term peacock-multi-tier-box: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.peacock-multi-tier-box.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term peacock-multi-tier-box: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -12357,6 +13197,33 @@ const block13: SourceText[] = [
     "id": "term.genshin.kubinashinokokuitao.body",
     "ja": "首無しのコクイタオは、ゲーム内の図鑑で読める書籍コレクションの一つ。首無しのコクイタオを題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kubinashinokokuitao: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cloud-boat-chair.name",
+    "ja": "「雲の船」",
+    "context": "glossary genshin term cloud-boat-chair: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cloud-boat-chair.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "context": "glossary genshin term cloud-boat-chair: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cloud-boat-chair.body",
+    "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cloud-boat-chair: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -13006,10 +13873,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.the-glowing-narrows.body",
     "ja": "蛍光隘路は[[the-chasm-underground-mines|層岩巨淵・地下鉱区]]にある小地域である。",
@@ -13049,7 +13913,10 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[natlan]]"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.genshin.qingce-village.name",
     "ja": "軽策荘",
@@ -13134,6 +14001,33 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.portable-stove.name",
+    "ja": "携帯型コンロ",
+    "context": "glossary genshin term portable-stove: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.portable-stove.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term portable-stove: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.portable-stove.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term portable-stove: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.portable-power-saw.name",
     "ja": "携帯型チェーンソー",
     "context": "glossary genshin term portable-power-saw: Japanese official term name",
@@ -13161,6 +14055,33 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.portable-universal-grill.name",
+    "ja": "携帯型汎用グリル",
+    "context": "glossary genshin term portable-universal-grill: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.portable-universal-grill.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "context": "glossary genshin term portable-universal-grill: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.portable-universal-grill.body",
+    "ja": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term portable-universal-grill: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.wing-of-keres.name",
@@ -13957,7 +14878,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.elemental-infusion.summary",
     "ja": "攻撃の物理ダメージが元素ダメージに置換される効果で、元素付着とは区別される。",
@@ -13978,10 +14902,7 @@ const block14: SourceText[] = [
       "[[elemental-burst|",
       "[[elemental-skill|"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.elemental-particle.name",
     "ja": "元素粒子",
@@ -14893,7 +15814,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.cryo-slime.body",
     "ja": "氷元素の[[element|元素]]生物スライムの一種。テイワット全域に生息する元素生物で、同じ元素の攻撃は無効になる。寒冷な地域に現れることが多い。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14913,10 +15837,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.frostbreath.summary",
     "ja": "元素チャージ効率が上がる★4の長柄武器。",
@@ -15718,6 +16639,60 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.old-house-annex-garden-day.name",
+    "ja": "古宅の別棟-「庭園の一日」",
+    "context": "glossary genshin term old-house-annex-garden-day: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-house-annex-garden-day.summary",
+    "ja": "塵歌壺に配置できる璃月風の屋外調度品で、邸宅の両側に建つ星4の別棟。",
+    "context": "glossary genshin term old-house-annex-garden-day: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-house-annex-garden-day.body",
+    "ja": "璃月の邸宅の両側にある建物を模した星4の屋外調度品である。璃月の習わしでは別棟は東と西に面し、建物の軸と影が日時計のように機能するとされる。設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term old-house-annex-garden-day: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-house-pavilion-stargazing.name",
+    "ja": "古宅の涼亭-「星空を見上げて」",
+    "context": "glossary genshin term old-house-pavilion-stargazing: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-house-pavilion-stargazing.summary",
+    "ja": "塵歌壺に配置できる璃月風の屋外調度品で、星を見るのに最適な星4の涼亭。",
+    "context": "glossary genshin term old-house-pavilion-stargazing: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-house-pavilion-stargazing.body",
+    "ja": "夏の涼しさを楽しんだり星を見たり詩を唱えたりするのに最適な場所とされる星4の屋外調度品である。設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term old-house-pavilion-stargazing: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.children-of-echoes.name",
     "ja": "こだまの子",
     "context": "glossary genshin term children-of-echoes: Japanese official term name",
@@ -15774,6 +16749,36 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[erinnyes-forest|"
     ]
+  }
+];
+
+const block18: SourceText[] = [
+  {
+    "id": "term.genshin.old-fashioned-country-house.name",
+    "ja": "古風な田舎の家屋",
+    "context": "glossary genshin term old-fashioned-country-house: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-fashioned-country-house.summary",
+    "ja": "塵歌壺に配置できる屋外調度品で、古くからあるデザインと大きな暖炉を備えた田舎の家屋。",
+    "context": "glossary genshin term old-fashioned-country-house: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-fashioned-country-house.body",
+    "ja": "モンドの田舎の家屋を模した屋外調度品で、大きなサイズの暖炉を備えている。洞天宝鑑の報酬で設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term old-fashioned-country-house: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.vivianne-of-the-lake.name",
@@ -15850,10 +16855,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.yakshas-the-guardian-adepti.body",
     "ja": "岩王帝君に召し出されて魔神の残滓と戦った夜叉たちについて記した任務アイテムの書物である。Fandomの他言語表では日本語読みが Gohou Senshuu Yasha Roku と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16689,7 +17691,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.sacrificial-bow.summary",
     "ja": "★4の弓。",
@@ -16794,10 +17799,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.genshin.sakana-to-daikon-no-nikomi.name",
     "ja": "魚とダイコンの煮込み",
@@ -17630,7 +18632,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.genshin.summit-shaper.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで攻撃力を49.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17732,10 +18737,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.nre-menu-30.summary",
     "ja": "バッグを開かずに料理を使うための道具。",
@@ -18114,6 +19116,33 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.porcelain-precept-vase.name",
+    "ja": "「磁器の掟」",
+    "context": "glossary genshin term porcelain-precept-vase: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.porcelain-precept-vase.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（盆栽）。",
+    "context": "glossary genshin term porcelain-precept-vase: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.porcelain-precept-vase.body",
+    "ja": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term porcelain-precept-vase: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sigurd.name",
     "ja": "シグルド",
     "context": "glossary genshin term sigurd: Japanese official term name",
@@ -18280,6 +19309,33 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.sturdy-birch-dressing-table.name",
+    "ja": "しっかりとした樺の化粧台",
+    "context": "glossary genshin term sturdy-birch-dressing-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sturdy-birch-dressing-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term sturdy-birch-dressing-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sturdy-birch-dressing-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sturdy-birch-dressing-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shikkyaku-valley.name",
     "ja": "失脚の谷",
     "context": "glossary genshin term shikkyaku-valley: Japanese official term name",
@@ -18309,6 +19365,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.shikke-mondstadt-apartment.name",
+    "ja": "湿気を恐れないモンドアパート",
+    "context": "glossary genshin term shikke-mondstadt-apartment: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shikke-mondstadt-apartment.summary",
+    "ja": "塵歌壺に配置できるモンド風の屋外調度品で、底面を高くして1階の湿気を緩和する建物。",
+    "context": "glossary genshin term shikke-mondstadt-apartment: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shikke-mondstadt-apartment.body",
+    "ja": "よく見かけるモンドの建物を模した屋外調度品である。合理的な部屋割りで利用面積を確保しており住居としてよく使われる建物とされ、設計図は信頼ランク報酬で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shikke-mondstadt-apartment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.jikkenyofiirudo.name",
     "ja": "実験用フィールド生成装置",
     "context": "glossary genshin term jikkenyofiirudo: Japanese official term name",
@@ -18330,6 +19413,33 @@ const block19: SourceText[] = [
     "id": "term.genshin.jikkenyofiirudo.body",
     "ja": "実験用フィールド生成装置は、フォンテーヌ科学院の実験装置が暴走したフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term jikkenyofiirudo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.indoor-desk-lamp-soft-light.name",
+    "ja": "室内卓上ランプ-「柔らかい光」",
+    "context": "glossary genshin term indoor-desk-lamp-soft-light: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.indoor-desk-lamp-soft-light.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term indoor-desk-lamp-soft-light: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.indoor-desk-lamp-soft-light.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term indoor-desk-lamp-soft-light: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -18450,7 +19560,10 @@ const block19: SourceText[] = [
     "protectedTokens": [
       "[[crit-rate]]"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.genshin.shihou-heiwa.name",
     "ja": "四方平和",
@@ -18665,10 +19778,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.genshin.shimoyo-no-keireisha-hyosho.body",
     "ja": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。氷晶は氷の玉や氷柱で攻撃し、「薄闇」状態は同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19383,7 +20493,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.charged-attack.summary",
     "ja": "キャラクターが行う攻撃の種類の一つ。",
@@ -19593,10 +20706,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.genshin.shuuren-point.name",
     "ja": "修練ポイント",
@@ -20012,6 +21122,33 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.shoukou-no-suien-to-hyakumi.name",
+    "ja": "「商港の炊煙と百味」",
+    "context": "glossary genshin term shoukou-no-suien-to-hyakumi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shoukou-no-suien-to-hyakumi.summary",
+    "ja": "塵歌壺に配置できる屋外調度品で、陶器製の雨よけが付いた精巧で優美な小型の竈。",
+    "context": "glossary genshin term shoukou-no-suien-to-hyakumi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shoukou-no-suien-to-hyakumi.body",
+    "ja": "遺瓏埠の町商人が設置した竈を模した屋外調度品である。雨の日でも店を出せるよう陶器製の雨よけが取り付けられており、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shoukou-no-suien-to-hyakumi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shougozai.name",
     "ja": "証悟材",
     "context": "glossary genshin term shougozai: Japanese official term name",
@@ -20033,6 +21170,33 @@ const block21: SourceText[] = [
     "id": "term.genshin.shougozai.body",
     "ja": "調度品の製作に使う木材。スメールの森で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term shougozai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-rounded-long-table.name",
+    "ja": "証悟材の角丸長テーブル",
+    "context": "glossary genshin term adorned-rounded-long-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-rounded-long-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term adorned-rounded-long-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-rounded-long-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-rounded-long-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -20252,7 +21416,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.genshin.white-birch-snowgrave.body",
     "ja": "[[snezhnaya|スネージナヤ]]の地域の一つである。聖地巡礼の谷やペールクラウンパレスがあり、七天神像の北東には闇域遺物宝庫がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -20523,10 +21690,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.genshin.shinkotsu-no-hebihime.summary",
     "ja": "ナタの夜魂の試練の相手。コアテペック山の高台から大砲を撃つユムカ竜戦士。",
@@ -20822,6 +21986,33 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[fontaine-research-institute-region|"
     ]
+  },
+  {
+    "id": "term.genshin.simple-lamp-right-place.name",
+    "ja": "シンプルなランプ-「適材適所」",
+    "context": "glossary genshin term simple-lamp-right-place: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.simple-lamp-right-place.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term simple-lamp-right-place: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.simple-lamp-right-place.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term simple-lamp-right-place: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.beginners-protector.name",
@@ -21156,7 +22347,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.genshin.suikazai.name",
     "ja": "萃華材",
@@ -21179,6 +22373,60 @@ const block22: SourceText[] = [
     "id": "term.genshin.suikazai.body",
     "ja": "調度品の製作に使う木材。星落ちの谷で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term suikazai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-budget-bookshelf.name",
+    "ja": "萃華の格安本棚",
+    "context": "glossary genshin term cuihua-budget-bookshelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-budget-bookshelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "context": "glossary genshin term cuihua-budget-bookshelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-budget-bookshelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-budget-bookshelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-luxury-bookshelf.name",
+    "ja": "萃華の高級本棚",
+    "context": "glossary genshin term cuihua-luxury-bookshelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-luxury-bookshelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "context": "glossary genshin term cuihua-luxury-bookshelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-luxury-bookshelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-luxury-bookshelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -21405,6 +22653,87 @@ const block22: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.cuihua-round-table.name",
+    "ja": "垂香の円卓",
+    "context": "glossary genshin term cuihua-round-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-round-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term cuihua-round-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-round-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-round-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-l-shaped-stairs.name",
+    "ja": "垂香のかね折れ階段",
+    "context": "glossary genshin term cuihua-l-shaped-stairs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-l-shaped-stairs.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（階段）。",
+    "context": "glossary genshin term cuihua-l-shaped-stairs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-l-shaped-stairs.body",
+    "ja": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-l-shaped-stairs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-checkered-ceiling.name",
+    "ja": "垂香の格子柄天井",
+    "context": "glossary genshin term cuihua-checkered-ceiling: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-checkered-ceiling.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（天井）。",
+    "context": "glossary genshin term cuihua-checkered-ceiling: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-checkered-ceiling.body",
+    "ja": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-checkered-ceiling: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.light-of-foliar-incision.name",
     "ja": "萃光の裁葉",
     "context": "glossary genshin term light-of-foliar-incision: Japanese official term name",
@@ -21432,6 +22761,114 @@ const block22: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.cuihua-storage-shelf.name",
+    "ja": "垂香の収納棚",
+    "context": "glossary genshin term cuihua-storage-shelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-storage-shelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "context": "glossary genshin term cuihua-storage-shelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-storage-shelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-storage-shelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-kitchen-shelf.name",
+    "ja": "垂香の厨房棚",
+    "context": "glossary genshin term cuihua-kitchen-shelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-kitchen-shelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term cuihua-kitchen-shelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-kitchen-shelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-kitchen-shelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-traditional-floor.name",
+    "ja": "垂香の伝統床",
+    "context": "glossary genshin term cuihua-traditional-floor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-traditional-floor.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（床）。",
+    "context": "glossary genshin term cuihua-traditional-floor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-traditional-floor.body",
+    "ja": "原神 Wiki*の屋内調度品ページで床に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-traditional-floor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-window-door.name",
+    "ja": "垂香の窓付きドア",
+    "context": "glossary genshin term cuihua-window-door: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-window-door.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（ドア）。",
+    "context": "glossary genshin term cuihua-window-door: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cuihua-window-door.body",
+    "ja": "原神 Wiki*の屋内調度品ページでドアに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cuihua-window-door: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.suishou-ebi.name",
     "ja": "水晶蝦",
     "context": "glossary genshin term suishou-ebi: Japanese official term name",
@@ -21448,10 +22885,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.genshin.suishou-ebi.body",
     "ja": "璃月港の「万民堂」でレシピを購入できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21684,6 +23118,141 @@ const block23: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fir-open-shelf.name",
+    "ja": "杉のオープン商品棚",
+    "context": "glossary genshin term fir-open-shelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-open-shelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term fir-open-shelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-open-shelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fir-open-shelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-l-shaped-stairs.name",
+    "ja": "杉のかね折れ階段",
+    "context": "glossary genshin term fir-l-shaped-stairs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-l-shaped-stairs.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（階段）。",
+    "context": "glossary genshin term fir-l-shaped-stairs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-l-shaped-stairs.body",
+    "ja": "原神 Wiki*の屋内調度品ページで階段に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fir-l-shaped-stairs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-knights-door.name",
+    "ja": "杉の騎士団ドア",
+    "context": "glossary genshin term fir-knights-door: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-knights-door.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（ドア）。",
+    "context": "glossary genshin term fir-knights-door: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-knights-door.body",
+    "ja": "原神 Wiki*の屋内調度品ページでドアに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fir-knights-door: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-combination-shelf.name",
+    "ja": "杉の組み合わせ式商品棚",
+    "context": "glossary genshin term fir-combination-shelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-combination-shelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term fir-combination-shelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-combination-shelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fir-combination-shelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-storage-shelf.name",
+    "ja": "杉の収納棚",
+    "context": "glossary genshin term fir-storage-shelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-storage-shelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term fir-storage-shelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fir-storage-shelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fir-storage-shelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.starsand-shoal.name",
     "ja": "スターダストビーチ",
     "context": "glossary genshin term starsand-shoal: Japanese official term name",
@@ -21691,7 +23260,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.genshin.starsand-shoal.summary",
     "ja": "レンポ島にある小地域である。",
@@ -22238,6 +23810,33 @@ const block23: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.adorned-dwelling-door.name",
+    "ja": "住まいの輝光の扉",
+    "context": "glossary genshin term adorned-dwelling-door: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-dwelling-door.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（ドア）。",
+    "context": "glossary genshin term adorned-dwelling-door: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-dwelling-door.body",
+    "ja": "原神 Wiki*の屋内調度品ページでドアに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-dwelling-door: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.violet-court.name",
     "ja": "菫色ノ庭",
     "context": "glossary genshin term violet-court: Japanese official term name",
@@ -22377,10 +23976,7 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.genshin.suretomorosuku.name",
     "ja": "スレトモロスク",
@@ -22595,7 +24191,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.genshin.consecrated-red-vulture.body",
     "ja": "「偉大なる生命体」の遺骸を蝕んで変異した[[sumeru|スメール]]の動物の一種で、鋭い嘴と炎で攻撃する赤鷲が原型である。戦闘開始時に喰魔状態となり耐性が上がり、大技の後に排出される喰骸エネルギーブロックを破壊するとダウンを奪える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22980,6 +24579,33 @@ const block24: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.exquisite-hourglass-ornament.name",
+    "ja": "精巧な砂時計の置物",
+    "context": "glossary genshin term exquisite-hourglass-ornament: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.exquisite-hourglass-ornament.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term exquisite-hourglass-ornament: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.exquisite-hourglass-ornament.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term exquisite-hourglass-ornament: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.seikou-no-sakyu.name",
     "ja": "精鋼の砂丘",
     "context": "glossary genshin term seikou-no-sakyu: Japanese official term name",
@@ -23325,10 +24951,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.genshin.apprentices-notes.summary",
     "ja": "副ステータスを持たない★1の法器。",
@@ -23518,7 +25141,10 @@ const block25: SourceText[] = [
     "protectedTokens": [
       "[[seirai-island|"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.genshin.seiro-dyuetto.name",
     "ja": "清露デュエット",
@@ -24269,10 +25895,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.genshin.favonius-greatsword.body",
     "ja": "Ver.7.0 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
@@ -24462,7 +26085,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.genshin.lithic-blade.summary",
     "ja": "攻撃力が上がる★4の両手剣。",
@@ -25208,10 +26834,7 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[hiisi-isle|"
     ]
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.genshin.dendro-core.name",
     "ja": "草原核",
@@ -25403,7 +27026,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.genshin.fairy-knight-twins.body",
     "ja": "原海によって進化した生命とされる狩猟刀エイ2匹のペアで、水の刃を放つほか、エネルギーのリンクでつながりながらチャージ攻撃を行う。[[fontaine|フォンテーヌ]]の水域に現れる地方伝説である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25891,6 +27517,33 @@ const block27: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.breeze-guarded-bed.name",
+    "ja": "そよ風に守られたベッド",
+    "context": "glossary genshin term breeze-guarded-bed: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.breeze-guarded-bed.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（ベッド）。",
+    "context": "glossary genshin term breeze-guarded-bed: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.breeze-guarded-bed.body",
+    "ja": "原神 Wiki*の屋内調度品ページでベッドに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term breeze-guarded-bed: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.alley-hunter.name",
     "ja": "ダークアレイの狩人",
     "context": "glossary genshin term alley-hunter: Japanese official term name",
@@ -25974,6 +27627,33 @@ const block27: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
+  },
+  {
+    "id": "term.genshin.dark-arch-wooden-wall.name",
+    "ja": "ダーク色のアーチ形木質壁",
+    "context": "glossary genshin term dark-arch-wooden-wall: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dark-arch-wooden-wall.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（壁）。",
+    "context": "glossary genshin term dark-arch-wooden-wall: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dark-arch-wooden-wall.body",
+    "ja": "原神 Wiki*の屋内調度品ページで壁に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dark-arch-wooden-wall: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.dahri-ruins.name",
@@ -26151,10 +27831,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.genshin.taishan-mansion.summary",
     "ja": "璃月の天賦育成素材が入手できる熟知秘境。",
@@ -26284,7 +27961,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.genshin.dainichi-mikoshi.name",
     "ja": "大日御輿",
@@ -26564,6 +28244,60 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.valley-pavilion-sun-and-rain.name",
+    "ja": "谷の亭-「晴れの日も雨の日も」",
+    "context": "glossary genshin term valley-pavilion-sun-and-rain: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.valley-pavilion-sun-and-rain.summary",
+    "ja": "塵歌壺に配置できる璃月風の屋外調度品で、六角形の二重構造を持つ沈玉の谷風の涼亭。",
+    "context": "glossary genshin term valley-pavilion-sun-and-rain: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.valley-pavilion-sun-and-rain.body",
+    "ja": "沈玉の谷にある涼亭と似た構造の屋外調度品である。晴れた日も小雨の日も軒先の景色が美しいと讃えられる造りで、珍奇な宝箱から設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term valley-pavilion-sun-and-rain: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.valley-stage-sea-of-clouds.name",
+    "ja": "谷の舞台-「雲海の波」",
+    "context": "glossary genshin term valley-stage-sea-of-clouds: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.valley-stage-sea-of-clouds.summary",
+    "ja": "塵歌壺に配置できる璃月風の屋外調度品で、遺瓏埠の茶館の舞台と同じ構造の星4の舞台。",
+    "context": "glossary genshin term valley-stage-sea-of-clouds: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.valley-stage-sea-of-clouds.body",
+    "ja": "荘厳さと華やかさを併せ持つ大きな舞台を模した星4の屋外調度品である。屋根の形が壮大な雲海に似ていることから名付けられ、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term valley-stage-sea-of-clouds: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.tabibito-no-kureetaa.name",
     "ja": "旅人の大陥没地",
     "context": "glossary genshin term tabibito-no-kureetaa: Japanese official term name",
@@ -26780,6 +28514,87 @@ const block28: SourceText[] = [
     "id": "term.genshin.tamarisukuzai.body",
     "ja": "調度品の製作に使う木材。スメールの砂漠で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term tamarisukuzai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-three-drawer-chest.name",
+    "ja": "タマリスクの三段タンス",
+    "context": "glossary genshin term tamarisk-three-drawer-chest: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-three-drawer-chest.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term tamarisk-three-drawer-chest: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-three-drawer-chest.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tamarisk-three-drawer-chest: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-pottery-shelf.name",
+    "ja": "タマリスクの陶器棚",
+    "context": "glossary genshin term tamarisk-pottery-shelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-pottery-shelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（棚）。",
+    "context": "glossary genshin term tamarisk-pottery-shelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-pottery-shelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tamarisk-pottery-shelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-low-table.name",
+    "ja": "タマリスクのローテーブル",
+    "context": "glossary genshin term tamarisk-low-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-low-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term tamarisk-low-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tamarisk-low-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tamarisk-low-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -27071,7 +28886,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.genshin.subdetection-unit.summary",
     "ja": "フォンテーヌの特産品。",
@@ -27080,10 +28898,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.genshin.subdetection-unit.body",
     "ja": "[[fontaine]]で採れる育成素材。フォンテーヌ科学院周辺などにいる機械の子機。リオセスリの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27180,6 +28995,33 @@ const block29: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.small-candlestick-small-sun.name",
+    "ja": "小さな燭台-「小さな太陽」",
+    "context": "glossary genshin term small-candlestick-small-sun: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.small-candlestick-small-sun.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term small-candlestick-small-sun: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.small-candlestick-small-sun.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term small-candlestick-small-sun: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.chiisanamajotonakienaihonoo.name",
     "ja": "小さな魔女と消えない炎",
     "context": "glossary genshin term chiisanamajotonakienaihonoo: Japanese official term name",
@@ -27201,6 +29043,33 @@ const block29: SourceText[] = [
     "id": "term.genshin.chiisanamajotonakienaihonoo.body",
     "ja": "小さな魔女と消えない炎は、ゲーム内の図鑑で読める書籍コレクションの一つ。小さな魔女と消えない炎を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term chiisanamajotonakienaihonoo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.small-pine-hut.name",
+    "ja": "小さな松の小屋",
+    "context": "glossary genshin term small-pine-hut: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.small-pine-hut.summary",
+    "ja": "塵歌壺に配置できる屋外調度品で、短期間で建てられる2人用の小さな松の小屋。",
+    "context": "glossary genshin term small-pine-hut: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.small-pine-hut.body",
+    "ja": "比較的短期間で建てられる小さな松の小屋を模した屋外調度品である。戦地に赴く騎士たちが臨時休憩所として利用することが多いとされ、洞天宝鑑の報酬で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term small-pine-hut: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -27951,7 +29820,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.genshin.midsummer-courtyard.body",
     "ja": "雷属性の聖遺物「雷のような怒り」「雷を鎮める尊者」が入手できる祈聖秘境で、推奨元素は炎である。地脈異常では蒸発や過負荷などの反応で周囲の敵に追加ダメージを与える一方、超電導や感電では自身がダメージを受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28014,10 +29886,7 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.genshin.chupe-de-kamaronesu.name",
     "ja": "チュペ・デ・カマロネス",
@@ -28885,7 +30754,10 @@ const block30: SourceText[] = [
     "protectedTokens": [
       "[[avidya-forest|"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.genshin.shimenawas-reminiscence.name",
     "ja": "追憶のしめ縄",
@@ -28943,6 +30815,33 @@ const block30: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.two-way-cast-iron-lantern.name",
+    "ja": "ツーウェイ鋳鉄置き灯籠",
+    "context": "glossary genshin term two-way-cast-iron-lantern: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.two-way-cast-iron-lantern.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term two-way-cast-iron-lantern: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.two-way-cast-iron-lantern.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term two-way-cast-iron-lantern: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.normal-attack.name",
     "ja": "通常攻撃",
     "context": "glossary genshin term normal-attack: Japanese official term name",
@@ -28950,10 +30849,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.genshin.normal-attack.summary",
     "ja": "キャラクターが行う基本的な攻撃。",
@@ -29196,6 +31092,33 @@ const block31: SourceText[] = [
     "id": "term.genshin.tsubutsubu-mirukupai.body",
     "ja": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term tsubutsubu-mirukupai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.strong-will-chair.name",
+    "ja": "「強い意志」",
+    "context": "glossary genshin term strong-will-chair: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.strong-will-chair.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "context": "glossary genshin term strong-will-chair: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.strong-will-chair.body",
+    "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term strong-will-chair: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -29625,6 +31548,33 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.letter-etiquette.name",
+    "ja": "「手紙の礼儀」",
+    "context": "glossary genshin term letter-etiquette: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.letter-etiquette.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term letter-etiquette: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.letter-etiquette.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term letter-etiquette: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.dihua-marsh.name",
     "ja": "荻花洲",
     "context": "glossary genshin term dihua-marsh: Japanese official term name",
@@ -29746,7 +31696,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.genshin.ferrous-shadow.summary",
     "ja": "HPが上がる★3の両手剣。",
@@ -29894,10 +31847,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.genshin.tetsunokatamari.body",
     "ja": "野外で採集でき、鍛造や調度品の製作に使う鉱石。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30692,7 +32642,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.genshin.frozen.body",
     "ja": "水元素と氷元素が接触すると発生する[[elemental-reaction|元素反応]]で、対象を凍りつかせて行動不能にする。凍結状態の対象に岩元素攻撃や破砕効果のある攻撃を当てると氷砕きが起こり、物理ダメージを与えて凍結が解除される。ボスには凍結元素が付着せず、行動不能にはできない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30846,10 +32799,7 @@ const block32: SourceText[] = [
     "protectedTokens": [
       "[[nod-krai|"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.genshin.tunigi-hollow.name",
     "ja": "トゥニギの黒淵",
@@ -31433,6 +33383,33 @@ const block33: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.library-two-tier-bookshelf.name",
+    "ja": "図書館の二段本棚",
+    "context": "glossary genshin term library-two-tier-bookshelf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.library-two-tier-bookshelf.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（本棚）。",
+    "context": "glossary genshin term library-two-tier-bookshelf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.library-two-tier-bookshelf.body",
+    "ja": "原神 Wiki*の屋内調度品ページで本棚に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term library-two-tier-bookshelf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.twin-nephrite.name",
     "ja": "特級の宝玉",
     "context": "glossary genshin term twin-nephrite: Japanese official term name",
@@ -31601,7 +33578,10 @@ const block33: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt]]"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.genshin.dodorian-kaisen-suupu.name",
     "ja": "ドドリアン海鮮スープ",
@@ -31774,10 +33754,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.genshin.dragonspine.summary",
     "ja": "モンド南部の雪山地域である。",
@@ -32524,7 +34501,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.genshin.sprayfeather-gill.summary",
     "ja": "ナタの特産品。",
@@ -32703,10 +34683,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.genshin.nantianmen.body",
     "ja": "南天門は珉林の南部にある地名。伏龍の樹がある一帯として知られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -32846,6 +34823,33 @@ const block35: SourceText[] = [
     "id": "term.genshin.nijuushi.body",
     "ja": "二銃士は、ゲーム内の図鑑で読める書籍コレクションの一つ。二人の銃士を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term nijuushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.two-tier-candle-chandelier.name",
+    "ja": "二段式キャンドルシャンデリア",
+    "context": "glossary genshin term two-tier-candle-chandelier: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.two-tier-candle-chandelier.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（天井照明）。",
+    "context": "glossary genshin term two-tier-candle-chandelier: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.two-tier-candle-chandelier.body",
+    "ja": "原神 Wiki*の屋内調度品ページで天井照明に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term two-tier-candle-chandelier: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -33045,6 +35049,33 @@ const block35: SourceText[] = [
     "protectedTokens": [
       "[[elemental-reaction|"
     ]
+  },
+  {
+    "id": "term.genshin.phlogiston-lamp-umbrella-cover.name",
+    "ja": "燃素ランプ-「傘型カバー」",
+    "context": "glossary genshin term phlogiston-lamp-umbrella-cover: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.phlogiston-lamp-umbrella-cover.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term phlogiston-lamp-umbrella-cover: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.phlogiston-lamp-umbrella-cover.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term phlogiston-lamp-umbrella-cover: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.novokicchevu.name",
@@ -33399,7 +35430,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.genshin.hiljetta.body",
     "ja": "[[nod-krai|ナド・クライ]]の地方伝説で、波追いの峠東部のキャンプに現れる宝盗団である。素早い動きから重いパンチを繰り出し、戦闘中はクーヴァキを搭載した戦闘装甲を装備しようとする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33635,10 +35669,7 @@ const block35: SourceText[] = [
       "[[charged-attack]]",
       "[[normal-attack]]"
     ]
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.genshin.bakuenju.name",
     "ja": "爆炎樹",
@@ -33970,6 +36001,33 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.evil-cleansing-arrow.name",
+    "ja": "破邪の矢",
+    "context": "glossary genshin term evil-cleansing-arrow: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.evil-cleansing-arrow.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term evil-cleansing-arrow: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.evil-cleansing-arrow.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term evil-cleansing-arrow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.pasuteru-de-haiba.name",
     "ja": "パステル・デ・ハイバ",
     "context": "glossary genshin term pasuteru-de-haiba: Japanese official term name",
@@ -34294,7 +36352,10 @@ const block36: SourceText[] = [
     "protectedTokens": [
       "[[fontaine]]"
     ]
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.genshin.harranomi.name",
     "ja": "ハッラの実",
@@ -34552,10 +36613,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.genshin.talking-stick.summary",
     "ja": "会心率が上がる★4の両手剣。",
@@ -35227,7 +37285,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.genshin.master-key.summary",
     "ja": "元素チャージ効率が上がる★4の両手剣。",
@@ -35247,6 +37308,33 @@ const block37: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
+  },
+  {
+    "id": "term.genshin.pumpkin-carnival-night.name",
+    "ja": "「パンプキンのカーニバルナイト」",
+    "context": "glossary genshin term pumpkin-carnival-night: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pumpkin-carnival-night.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（天井照明）。",
+    "context": "glossary genshin term pumpkin-carnival-night: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pumpkin-carnival-night.body",
+    "ja": "原神 Wiki*の屋内調度品ページで天井照明に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pumpkin-carnival-night: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.piiku.name",
@@ -35492,10 +37580,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.genshin.hiou-tempura.body",
     "ja": "緋櫻天ぷらは星3の通常料理で、レシピは世界任務「全能グルメチーム！」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -35554,6 +37639,33 @@ const block38: SourceText[] = [
     "id": "term.genshin.hikarabita-hoshitake.body",
     "ja": "選択したキャラクターのHPを1回復する。スメールの星茸に炎元素を作用させると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term hikarabita-hoshitake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.everlasting-lantern.name",
+    "ja": "光り続く提灯",
+    "context": "glossary genshin term everlasting-lantern: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.everlasting-lantern.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term everlasting-lantern: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.everlasting-lantern.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term everlasting-lantern: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -35777,6 +37889,33 @@ const block38: SourceText[] = [
     "id": "term.genshin.hikou-shinan.body",
     "ja": "伝説任務「小兎の章」第一幕に登場する本で、風の翼の初心者のために書かれている。モンドの飛行免許の取得には必読とされ、風の翼を使う際の注意事項が記載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term hikou-shinan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.diamond-tablecloth-long-table.name",
+    "ja": "ひし形卓布の長テーブル",
+    "context": "glossary genshin term diamond-tablecloth-long-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.diamond-tablecloth-long-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term diamond-tablecloth-long-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.diamond-tablecloth-long-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term diamond-tablecloth-long-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -36075,7 +38214,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.genshin.hyakkantouryuugyo.body",
     "ja": "鮮やかなピンク色をした、急流を泳ぐ闘流魚と呼ばれる両生類。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36418,10 +38560,7 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.genshin.hirucha-rugosishisaku.name",
     "ja": "ヒルチャール語詩試作",
@@ -36988,7 +39127,10 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block42: SourceText[] = [
   {
     "id": "term.genshin.mitachurl-thunder-axe.name",
     "ja": "ヒルチャール暴徒・雷斧",
@@ -37127,6 +39269,60 @@ const block39: SourceText[] = [
     "protectedTokens": [
       "[[hilichurl|"
     ]
+  },
+  {
+    "id": "term.genshin.hiroi-yaneura-inaka-kaoku.name",
+    "ja": "広い屋根裏部屋のある田舎の家屋",
+    "context": "glossary genshin term hiroi-yaneura-inaka-kaoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiroi-yaneura-inaka-kaoku.summary",
+    "ja": "塵歌壺に配置できるモンド風の屋外調度品で、物を収納できる屋根裏部屋を持つ田舎の家屋。",
+    "context": "glossary genshin term hiroi-yaneura-inaka-kaoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hiroi-yaneura-inaka-kaoku.body",
+    "ja": "モンドの田舎にある建物を模した屋外調度品である。大量の物を収納できる屋根裏部屋がある点が特徴で、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hiroi-yaneura-inaka-kaoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thick-library-long-table.name",
+    "ja": "分厚い図書館の長テーブル",
+    "context": "glossary genshin term thick-library-long-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thick-library-long-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term thick-library-long-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thick-library-long-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term thick-library-long-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.fate.name",
@@ -37325,10 +39521,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.genshin.fatui-detto-eejento-honoo.summary",
     "ja": "ファデュイのデットエージェントで、炎元素の刃や透明化を用いる精鋭エネミー。",
@@ -37854,7 +40047,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.genshin.stormterrors-lair.summary",
     "ja": "旧モンドの都の廃墟である。",
@@ -38251,10 +40447,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.genshin.floating-hydro-fungus.body",
     "ja": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。水の泡を吐いて攻撃する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38514,6 +40707,33 @@ const block41: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.rimmed-star-multi-bottle.name",
+    "ja": "ふちあり星型マルチ瓶",
+    "context": "glossary genshin term rimmed-star-multi-bottle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rimmed-star-multi-bottle.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（器物）。",
+    "context": "glossary genshin term rimmed-star-multi-bottle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rimmed-star-multi-bottle.body",
+    "ja": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rimmed-star-multi-bottle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.fuchinmitsutou.name",
     "ja": "浮沈蜜桃",
     "context": "glossary genshin term fuchinmitsutou: Japanese official term name",
@@ -38746,7 +40966,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.genshin.primal-construct-repulsor.body",
     "ja": "砂漠の王朝が製造した自律装置で、中心部のコアと2基の攻撃ユニットで構成される。重力場発生器はシールド型ユニットを重ねて横長の力場を形成し、前方へ押し出して攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39164,10 +41387,7 @@ const block41: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.genshin.funsho-dairei-no-keshin.name",
     "ja": "焚焼・大霊の化身",
@@ -39671,7 +41891,10 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.genshin.henkyou-no-chi.name",
     "ja": "辺境の地",
@@ -39781,6 +42004,33 @@ const block42: SourceText[] = [
     "protectedTokens": [
       "[[hypostyle-desert|"
     ]
+  },
+  {
+    "id": "term.genshin.record-of-tomb-of-carouses.name",
+    "ja": "飽飲の霊廟の記録",
+    "context": "glossary genshin term record-of-tomb-of-carouses: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.record-of-tomb-of-carouses.summary",
+    "ja": "飽飲の霊廟で見つけた、失われた文明の記録とされる石版。",
+    "context": "glossary genshin term record-of-tomb-of-carouses: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.record-of-tomb-of-carouses.body",
+    "ja": "世界任務「記憶の中の砂丘」で見つかる任務アイテムの石版である。飽飲の霊廟はFandomの他言語表で Houin no Reibyou と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term record-of-tomb-of-carouses: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.forsaken-rift.name",
@@ -40098,10 +42348,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.genshin.houjou-no-furuutsu-juusu.summary",
     "ja": "ナタの農場で作れる、星3の持続回復料理である。",
@@ -40564,7 +42811,10 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.genshin.wolvendom.summary",
     "ja": "狼が棲む蒼風の高地の森林地帯である。",
@@ -41009,10 +43259,7 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block44: SourceText[] = [
+  },
   {
     "id": "term.genshin.starfell-valley.body",
     "ja": "星落ちの谷は[[mondstadt|モンド]]北部の地域で、旅人が最初に足を踏み入れる一帯。[[mondstadt|モンド城]]や星落としの湖、千風の神殿などを含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -41073,6 +43320,60 @@ const block44: SourceText[] = [
     "id": "term.genshin.prototype-starglitter.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで元素チャージ効率を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term prototype-starglitter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hay-house.name",
+    "ja": "干し草の家屋",
+    "context": "glossary genshin term hay-house: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hay-house.summary",
+    "ja": "塵歌壺に配置できる屋外調度品で、樺材で作られたシンプルな家屋。",
+    "context": "glossary genshin term hay-house: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hay-house.body",
+    "ja": "樺材で作られたシンプルな家屋を模した屋外調度品である。見栄えは控えめだが通常の風雨では倒れないとされ、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hay-house: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hay-cargo-warehouse.name",
+    "ja": "干し草の貨物倉庫",
+    "context": "glossary genshin term hay-cargo-warehouse: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hay-cargo-warehouse.summary",
+    "ja": "塵歌壺に配置できる屋外調度品で、乾燥保存が必要な商品のために基盤を高くした木製倉庫。",
+    "context": "glossary genshin term hay-cargo-warehouse: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hay-cargo-warehouse.body",
+    "ja": "乾燥保存を必要とする商品のために作られた簡素な木製倉庫を模した屋外調度品である。設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hay-cargo-warehouse: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -41425,7 +43726,10 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.genshin.philanemo-mushroom.body",
     "ja": "[[mondstadt]]で採れる育成素材。建物の壁や屋根の縁に生えるキノコ。バーバラやモナの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -41926,10 +44230,7 @@ const block44: SourceText[] = [
     "protectedTokens": [
       "[[belleau-region|"
     ]
-  }
-];
-
-const block45: SourceText[] = [
+  },
   {
     "id": "term.genshin.ponkoro-wakkaringu.name",
     "ja": "ポンコロ・ワッカリング",
@@ -42091,6 +44392,33 @@ const block45: SourceText[] = [
     "id": "term.genshin.magatsu-mitake-narukami-no-mikoto.body",
     "ja": "征討領域「夢想楽土の結末」で戦うウィークリーBOSSで、使用元素は雷である。固有のゲージが溜まると形態変化し、形態変化中は操作キャラクターを一撃で戦闘不能にする攻撃も行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term magatsu-mitake-narukami-no-mikoto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bent-mushroom-lamp.name",
+    "ja": "「曲がりキノコ」",
+    "context": "glossary genshin term bent-mushroom-lamp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bent-mushroom-lamp.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（照明具）。",
+    "context": "glossary genshin term bent-mushroom-lamp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bent-mushroom-lamp.body",
+    "ja": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bent-mushroom-lamp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -42316,7 +44644,10 @@ const block45: SourceText[] = [
       "[[liyue]]",
       "[[teyvat]]"
     ]
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.genshin.musk-reef.name",
     "ja": "マスク礁",
@@ -42590,6 +44921,168 @@ const block45: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.pine-round-table-with-seats.name",
+    "ja": "松の座席付き円卓",
+    "context": "glossary genshin term pine-round-table-with-seats: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-round-table-with-seats.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term pine-round-table-with-seats: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-round-table-with-seats.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pine-round-table-with-seats: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-tea-chair-with-backrest.name",
+    "ja": "松の背もたれ付きお茶椅子",
+    "context": "glossary genshin term pine-tea-chair-with-backrest: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-tea-chair-with-backrest.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "context": "glossary genshin term pine-tea-chair-with-backrest: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-tea-chair-with-backrest.body",
+    "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pine-tea-chair-with-backrest: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-dining-chair.name",
+    "ja": "松のダイニングチェア",
+    "context": "glossary genshin term pine-dining-chair: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-dining-chair.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "context": "glossary genshin term pine-dining-chair: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-dining-chair.body",
+    "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pine-dining-chair: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-square-tea-table.name",
+    "ja": "松の方形お茶机",
+    "context": "glossary genshin term pine-square-tea-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-square-tea-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term pine-square-tea-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-square-tea-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pine-square-tea-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-round-chair.name",
+    "ja": "松の円椅子",
+    "context": "glossary genshin term pine-round-chair: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-round-chair.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "context": "glossary genshin term pine-round-chair: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-round-chair.body",
+    "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pine-round-chair: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-inn-reception.name",
+    "ja": "松の旅館受付",
+    "context": "glossary genshin term pine-inn-reception: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-inn-reception.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（カウンター）。",
+    "context": "glossary genshin term pine-inn-reception: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pine-inn-reception.body",
+    "ja": "原神 Wiki*の屋内調度品ページでカウンターに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pine-inn-reception: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.magic-guide.name",
     "ja": "魔導緒論",
     "context": "glossary genshin term magic-guide: Japanese official term name",
@@ -42846,10 +45339,7 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block46: SourceText[] = [
+  },
   {
     "id": "term.genshin.miitorabaafesuta.summary",
     "ja": "食材を使って作る料理。",
@@ -42896,6 +45386,33 @@ const block46: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.immature-painting.name",
+    "ja": "「未熟な絵」",
+    "context": "glossary genshin term immature-painting: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.immature-painting.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "context": "glossary genshin term immature-painting: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.immature-painting.body",
+    "ja": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term immature-painting: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.hydro-slime.name",
@@ -43042,7 +45559,10 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block49: SourceText[] = [
   {
     "id": "term.genshin.mitsujuu-chaashuu.summary",
     "ja": "璃月港の「万民堂」でレシピを買える、星1の持続回復料理である。",
@@ -43766,10 +46286,7 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block47: SourceText[] = [
+  },
   {
     "id": "term.genshin.mushounokaminari.body",
     "ja": "無相の雷は、雷元素の高純度元素生命体で、モンドの達達ウパ山地に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -43960,7 +46477,10 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block50: SourceText[] = [
   {
     "id": "term.genshin.mukuhyoukanozuishin.body",
     "ja": "氷に閉ざされた花の蕊で、霧氷花に炎元素を当てると採取できる素材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -44703,10 +47223,7 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block48: SourceText[] = [
+  },
   {
     "id": "term.genshin.crimson-witch-of-flames.name",
     "ja": "燃え盛る炎の魔女",
@@ -44904,7 +47421,10 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block51: SourceText[] = [
   {
     "id": "term.genshin.morte-region.name",
     "ja": "モルテ地区",
@@ -45587,6 +48107,33 @@ const block48: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.yaneura-mondstadt-house.name",
+    "ja": "屋根裏部屋が突き出したモンド民居",
+    "context": "glossary genshin term yaneura-mondstadt-house: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yaneura-mondstadt-house.summary",
+    "ja": "塵歌壺に配置できるモンド風の屋外調度品で、屋根裏部屋と最上階が広い高い民居。",
+    "context": "glossary genshin term yaneura-mondstadt-house: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yaneura-mondstadt-house.body",
+    "ja": "高いモンドの建物を模した屋外調度品で、屋根裏部屋と最上階が広い点が特徴である。バルコニーの手すりが低いと説明され、設計図は信頼ランク報酬で得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yaneura-mondstadt-house: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.noctilucous-jade.name",
     "ja": "夜泊石",
     "context": "glossary genshin term noctilucous-jade: Japanese official term name",
@@ -45650,10 +48197,7 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block49: SourceText[] = [
+  },
   {
     "id": "term.genshin.yamigakurenogeijuu.summary",
     "ja": "強敵として戦うボスで、沈玉の谷の山中に隠れる猊獣と戦うフィールドボスである。",
@@ -45817,7 +48361,10 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block52: SourceText[] = [
   {
     "id": "term.genshin.yamamori-kinoko.summary",
     "ja": "世界任務でレシピを得る、星2の通常料理である。",
@@ -45831,6 +48378,60 @@ const block49: SourceText[] = [
     "id": "term.genshin.yamamori-kinoko.body",
     "ja": "山盛りキノコは星2の通常料理で、レシピは世界任務「一炊の夢」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term yamamori-kinoko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.soft-lounge-sofa.name",
+    "ja": "柔らかいラウンジソファ",
+    "context": "glossary genshin term soft-lounge-sofa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.soft-lounge-sofa.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "context": "glossary genshin term soft-lounge-sofa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.soft-lounge-sofa.body",
+    "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term soft-lounge-sofa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elegant-grain-calligraphy-desk.name",
+    "ja": "優雅な木目の書道机",
+    "context": "glossary genshin term elegant-grain-calligraphy-desk: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elegant-grain-calligraphy-desk.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term elegant-grain-calligraphy-desk: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.elegant-grain-calligraphy-desk.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term elegant-grain-calligraphy-desk: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -46304,6 +48905,60 @@ const block49: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.yumemi-stool.name",
+    "ja": "夢見材の腰掛け",
+    "context": "glossary genshin term yumemi-stool: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumemi-stool.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（椅子）。",
+    "context": "glossary genshin term yumemi-stool: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumemi-stool.body",
+    "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yumemi-stool: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumemi-long-table.name",
+    "ja": "夢見材の長テーブル",
+    "context": "glossary genshin term yumemi-long-table: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumemi-long-table.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（テーブル）。",
+    "context": "glossary genshin term yumemi-long-table: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumemi-long-table.body",
+    "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yumemi-long-table: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.final-night-cemetery.name",
     "ja": "夜明かしの墓",
     "context": "glossary genshin term final-night-cemetery: Japanese official term name",
@@ -46573,10 +49228,7 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block50: SourceText[] = [
+  },
   {
     "id": "term.genshin.nightweavers-looking-glass.body",
     "ja": "Lv.90時の基礎攻撃力は542。同レベルで[[elemental-mastery]]を265伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -46632,7 +49284,10 @@ const block50: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block53: SourceText[] = [
   {
     "id": "term.genshin.mt-laixin.body",
     "ja": "来歆山は[[liyue|沈玉の谷]]にある小地域である。",
@@ -47148,6 +49803,33 @@ const block50: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.liyue-house-inkyo-yashiki.name",
+    "ja": "璃月民居-「隠居屋敷」",
+    "context": "glossary genshin term liyue-house-inkyo-yashiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.liyue-house-inkyo-yashiki.summary",
+    "ja": "塵歌壺に配置できる璃月風の屋外調度品で、厨房と煙突が独立した広々とした民居。",
+    "context": "glossary genshin term liyue-house-inkyo-yashiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.liyue-house-inkyo-yashiki.body",
+    "ja": "広々とした璃月の民居を模した屋外調度品で、隠居する人の間で人気とされる。設備の整った厨房で温かい料理を作る璃月の習慣にふさわしい造りで、設計図は洞天百貨で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term liyue-house-inkyo-yashiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.recurve-bow.name",
     "ja": "リカーブボウ",
     "context": "glossary genshin term recurve-bow: Japanese official term name",
@@ -47517,10 +50199,7 @@ const block50: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block51: SourceText[] = [
+  },
   {
     "id": "term.genshin.ryocha-mangetsu.name",
     "ja": "良茶満月",
@@ -47547,7 +50226,10 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block54: SourceText[] = [
   {
     "id": "term.genshin.old-sanatorium-site.name",
     "ja": "療養所跡地",
@@ -48456,6 +51138,33 @@ const block51: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.restaurant-wooden-sign.name",
+    "ja": "レストランの木製看板",
+    "context": "glossary genshin term restaurant-wooden-sign: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.restaurant-wooden-sign.summary",
+    "ja": "塵歌壺で配置できる屋内調度品（装飾品）。",
+    "context": "glossary genshin term restaurant-wooden-sign: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.restaurant-wooden-sign.body",
+    "ja": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term restaurant-wooden-sign: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.retsuenkanozuishin.name",
     "ja": "烈焔花の花蕊",
     "context": "glossary genshin term retsuenkanozuishin: Japanese official term name",
@@ -48466,7 +51175,7 @@ const block51: SourceText[] = [
   }
 ];
 
-const block52: SourceText[] = [
+const block55: SourceText[] = [
   {
     "id": "term.genshin.retsuenkanozuishin.summary",
     "ja": "探索や製作に関係するアイテムで、燃える花の蕊で、烈焔花に水や氷元素を当てると採取できる素材である。",
@@ -49361,4 +52070,4 @@ const block52: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52, ...block53, ...block54, ...block55];
