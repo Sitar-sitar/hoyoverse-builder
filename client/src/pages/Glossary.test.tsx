@@ -64,6 +64,8 @@ describe("用語集の画面", () => {
     expect(within(screen.getByTestId("glossary-list")).getAllByRole("link").map((link) => link.textContent)).toEqual(["テスト用語乙乙の要約。"]);
     fireEvent.change(search, { target: { value: "甲" } });
     expect(within(screen.getByTestId("glossary-list")).getAllByRole("link")).toHaveLength(1);
+    fireEvent.change(search, { target: { value: "ﾃｽﾄ・用語 乙" } });
+    expect(within(screen.getByTestId("glossary-list")).getAllByRole("link").map((link) => link.textContent)).toEqual(["テスト用語乙乙の要約。"]);
     fireEvent.change(search, { target: { value: "該当なし" } });
     expect(screen.getByText("条件に合う用語はありません。")).toBeTruthy();
   });

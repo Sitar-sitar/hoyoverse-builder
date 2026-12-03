@@ -1,6 +1,7 @@
 import { Input } from "@/components/ui/input";
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
+import { matchesSearchQuery, normalizeSearchText } from "@/lib/searchNormalize";
 import { Loader2, RotateCw, Search } from "lucide-react";
 import React, { type ReactNode, type RefObject } from "react";
 
@@ -27,9 +28,9 @@ export function shelfBatchOptions(entries: readonly ShelfEntry[]) {
 
 /** 名前・精査状態・バッチの AND で絞り込み、並び順を適用する。同値は元の順、バッチ未設定は末尾。 */
 export function shelfEntries(entries: readonly ShelfEntry[], filters: { keyword: string; status: ShelfStatusFilter; batch: number | null; sort: ShelfSort }) {
-  const keyword = filters.keyword.trim().toLocaleLowerCase();
+  const keyword = normalizeSearchText(filters.keyword);
   const matched = entries.filter((entry) =>
-    (!keyword || entry.name.toLocaleLowerCase().includes(keyword))
+    (!keyword || normalizeSearchText(entry.name).includes(keyword))
     && (filters.status === "all" || entry.status === filters.status)
     && (filters.batch === null || entry.batch === filters.batch));
   if (filters.sort === "catalog") return matched;

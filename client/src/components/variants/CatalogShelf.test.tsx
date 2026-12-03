@@ -33,4 +33,11 @@ describe("CatalogShelf の絞り込みと並び順", () => {
     expect(names(shelfEntries(entries, { keyword: "", status: "all", batch: null, sort: "batch" }))).toEqual(["エレン", "アンドー", "アンビー", "ソウカク", "ライカン", "アンナ"]);
     expect(names(shelfEntries([entry("B", "reviewed", 2), entry("A", "reviewed", 10)], { keyword: "", status: "all", batch: null, sort: "batch" }))).toEqual(["A", "B"]);
   });
+
+  it("Phase 2-1: ひらがな・半角カタカナ・中黒なしでも一致する", () => {
+    const base = { status: "all", batch: null, sort: "catalog" } as const;
+    expect(names(shelfEntries(entries, { ...base, keyword: "あんびー" }))).toEqual(["アンビー"]);
+    expect(names(shelfEntries(entries, { ...base, keyword: "ｴﾚﾝ" }))).toEqual(["エレン"]);
+    expect(names(shelfEntries([entry("ルアン・メェイ", "reviewed", 1)], { ...base, keyword: "るあん メェイ" }))).toEqual(["ルアン・メェイ"]);
+  });
 });
