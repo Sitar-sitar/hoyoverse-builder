@@ -7,6 +7,7 @@ import { Route, Router as WouterRouter, Switch, useLocation } from "wouter";
 import React, { Suspense, lazy, useEffect } from "react";
 import DisplayPreviewBanner from "./components/DisplayPreviewBanner";
 import ErrorBoundary from "./components/ErrorBoundary";
+import GlobalCommandPalette from "./components/GlobalCommandPalette";
 import PublicCatalogShortcut from "./components/PublicCatalogShortcut";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import PublishedLanguageProvider from "./contexts/PublishedLanguageProvider";
@@ -30,6 +31,12 @@ function AdminLogoutGate() {
   const [location] = useLocation();
   if (!location.startsWith("/admin/") || location === "/admin") return null;
   return <Suspense fallback={null}><AdminLogoutButton /></Suspense>;
+}
+
+function CommandPaletteGate() {
+  const chromeVariant = useDisplayVariant("siteChrome");
+  if (chromeVariant !== "unified") return null;
+  return <GlobalCommandPalette />;
 }
 
 /** テーマを切り替えられる公開画面（案 E-2）。管理画面と 404 はライト固定。 */
@@ -106,6 +113,7 @@ function App() {
                 <Router />
                 <PublicCatalogShortcut />
                 <AdminLogoutGate />
+                <CommandPaletteGate />
               </TooltipProvider>
             </ThemeGate>
           </WouterRouter>

@@ -70,10 +70,90 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "HoYoverse Builder",
     "zh-CN": "HoYoverse Builder"
   },
+  "ui.components_SiteHeader_glossary1.commandPalette.description": {
+    "ja": "キャラ図鑑・用語集・最近のUIDを横断検索します",
+    "en": "Search across characters, glossary terms, and recent UIDs",
+    "zh-CN": "全局搜索角色图鉴、术语表与最近查询的 UID"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.empty": {
+    "ja": "一致するキャラ・用語・UIDがありません",
+    "en": "No matching characters, terms, or UIDs",
+    "zh-CN": "没有匹配的角色、术语或 UID"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.gameGenshin": {
+    "ja": "GI",
+    "en": "GI",
+    "zh-CN": "GI"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.gameHsr": {
+    "ja": "HSR",
+    "en": "HSR",
+    "zh-CN": "HSR"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.gameZzz": {
+    "ja": "ZZZ",
+    "en": "ZZZ",
+    "zh-CN": "ZZZ"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.groupCharacters": {
+    "ja": "キャラ図鑑",
+    "en": "Characters",
+    "zh-CN": "角色图鉴"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.groupRecentUids": {
+    "ja": "最近のUID",
+    "en": "Recent UIDs",
+    "zh-CN": "最近的 UID"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.groupTerms": {
+    "ja": "用語集",
+    "en": "Glossary",
+    "zh-CN": "术语表"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.loadFailed": {
+    "ja": "検索インデックスの読み込みに失敗しました",
+    "en": "Failed to load search index",
+    "zh-CN": "搜索索引加载失败"
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.loading": {
+    "ja": "検索インデックスを読み込み中...",
+    "en": "Loading search index...",
+    "zh-CN": "正在加载搜索索引..."
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.placeholder": {
+    "ja": "キャラ名・用語・よみ・UID で検索...",
+    "en": "Search characters, terms, readings, or UID...",
+    "zh-CN": "搜索角色名、术语、读音或 UID..."
+  },
+  "ui.components_SiteHeader_glossary1.commandPalette.title": {
+    "ja": "横断クイック検索",
+    "en": "Quick Search",
+    "zh-CN": "全局快捷搜索"
+  },
   "ui.components_SiteHeader_glossary1.dictionary1.nav": {
     "ja": "用語集",
     "en": "用語集",
     "zh-CN": "用語集"
+  },
+  "ui.components_SiteHeader_glossary1.search.button": {
+    "ja": "検索",
+    "en": "Search",
+    "zh-CN": "搜索"
+  },
+  "ui.components_SiteHeader_glossary1.search.buttonAria": {
+    "ja": "キャラ・用語・UIDを横断検索",
+    "en": "Search characters, glossary, and UIDs",
+    "zh-CN": "全局搜索角色、术语与 UID"
+  },
+  "ui.components_SiteHeader_glossary1.search.shortcutMac": {
+    "ja": "⌘K",
+    "en": "⌘K",
+    "zh-CN": "⌘K"
+  },
+  "ui.components_SiteHeader_glossary1.search.shortcutOther": {
+    "ja": "Ctrl K",
+    "en": "Ctrl K",
+    "zh-CN": "Ctrl K"
   },
   "ui.components_TranslationFeedbackForm_brand1.literal1": {
     "ja": "TRANSLATION QUALITY",
