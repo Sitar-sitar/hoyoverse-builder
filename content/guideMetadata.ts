@@ -5714,6 +5714,48 @@ export const records:GuideMetadataAuthoring[]=[
       "updatedAt",
       "sourceLabel"
     ]
+  },
+  {
+    "identityKey": "zzz:1601",
+    "game": "zzz",
+    "name": {
+      "kind": "textRef",
+      "id": "character.zzz.1601.name"
+    },
+    "profileId": "curated:batch32:zzz:サンブリンガー",
+    "dataAsOf": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "sourceLabel": {
+      "kind": "textRef",
+      "id": "guide.legacy.metadataMaster.b00036"
+    },
+    "legacyFieldOrder": [
+      "profileId",
+      "dataAsOf",
+      "updatedAt",
+      "sourceLabel"
+    ]
+  },
+  {
+    "identityKey": "zzz:1661",
+    "game": "zzz",
+    "name": {
+      "kind": "textRef",
+      "id": "character.zzz.1661.name"
+    },
+    "profileId": "curated:batch32:zzz:ロビン",
+    "dataAsOf": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "sourceLabel": {
+      "kind": "textRef",
+      "id": "guide.legacy.metadataMaster.b00037"
+    },
+    "legacyFieldOrder": [
+      "profileId",
+      "dataAsOf",
+      "updatedAt",
+      "sourceLabel"
+    ]
   }
 ];
 export const defaults:Record<Game,GuideMetadataFields>={

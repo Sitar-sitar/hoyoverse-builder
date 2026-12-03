@@ -18788,6 +18788,15 @@ const block19: SourceText[] = [
     "protectedTokens": [
       "8"
     ]
+  },
+  {
+    "id": "guide.legacy.gameProviders.b01936",
+    "ja": "燎源",
+    "context": "gameProviders: label; preserved legacy display field",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
 export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19];
