@@ -507,5 +507,59 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sampleBuild.bannerBadge",
+    "ja": "サンプル表示中",
+    "context": "Badge shown on sample build preview banner",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sampleBuild.bannerText",
+    "ja": "代表キャラクターのサンプルビルドを表示しています。ご自身のビルドを診断するにはUIDを入力してください。",
+    "context": "Explanation shown in sample build preview banner",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sampleBuild.bannerPrivacyNote",
+    "ja": "サンプルUID・プレイヤー名はブラウザの履歴へ保存されません。",
+    "context": "Privacy note in sample build preview banner",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sampleBuild.focusUidButton",
+    "ja": "自分のUIDを入力する",
+    "context": "Button in sample banner to focus UID input",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sampleBuild.exitSampleButton",
+    "ja": "サンプルを閉じる",
+    "context": "Button to exit sample build preview",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sampleBuild.loadingSample",
+    "ja": "サンプルを読み込み中...",
+    "context": "Loading label while sample build chunk loads",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

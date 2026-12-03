@@ -2345,6 +2345,36 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "The external data source may be busy or under maintenance. Please wait a moment before retrying.",
     "zh-CN": "外部数据源可能正忙或正在维护中。请稍候再重试。"
   },
+  "ui.pages_Home.sampleBuild.bannerBadge": {
+    "ja": "サンプル表示中",
+    "en": "Sample preview",
+    "zh-CN": "正在查看示例数据"
+  },
+  "ui.pages_Home.sampleBuild.bannerPrivacyNote": {
+    "ja": "サンプルUID・プレイヤー名はブラウザの履歴へ保存されません。",
+    "en": "Sample UIDs and names are never saved to your browser history.",
+    "zh-CN": "示例 UID 与名称不会保存到浏览器历史记录中。"
+  },
+  "ui.pages_Home.sampleBuild.bannerText": {
+    "ja": "代表キャラクターのサンプルビルドを表示しています。ご自身のビルドを診断するにはUIDを入力してください。",
+    "en": "Viewing a sample character build. Enter your own UID to diagnose your personal roster.",
+    "zh-CN": "当前展示的是代表角色的示例配装数据。请输入你的 UID 以查看个人角色诊断。"
+  },
+  "ui.pages_Home.sampleBuild.exitSampleButton": {
+    "ja": "サンプルを閉じる",
+    "en": "Exit sample",
+    "zh-CN": "退出示例"
+  },
+  "ui.pages_Home.sampleBuild.focusUidButton": {
+    "ja": "自分のUIDを入力する",
+    "en": "Enter my UID",
+    "zh-CN": "输入我的 UID"
+  },
+  "ui.pages_Home.sampleBuild.loadingSample": {
+    "ja": "サンプルを読み込み中...",
+    "en": "Loading sample...",
+    "zh-CN": "正在加载示例..."
+  },
   "ui.pages_Home.uidHistory.cancelLabel": {
     "ja": "キャンセル",
     "en": "Cancel",

@@ -335,5 +335,41 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.bannerBadge": {
+    "text": "Sample preview",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.bannerText": {
+    "text": "Viewing a sample character build. Enter your own UID to diagnose your personal roster.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.bannerPrivacyNote": {
+    "text": "Sample UIDs and names are never saved to your browser history.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.focusUidButton": {
+    "text": "Enter my UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.exitSampleButton": {
+    "text": "Exit sample",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.loadingSample": {
+    "text": "Loading sample...",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };
