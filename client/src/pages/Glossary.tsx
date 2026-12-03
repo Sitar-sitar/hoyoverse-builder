@@ -6,6 +6,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { Input } from "@/components/ui/input";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
+import { matchesSearchQuery, normalizeSearchText } from "@/lib/searchNormalize";
 import { cn } from "@/lib/utils";
 import type { GlossaryEntryDTO } from "@shared/content/glossary";
 import { ArrowLeft, Loader2, Search } from "lucide-react";
@@ -75,8 +76,7 @@ function writeUrl(game: GameId, term: string, mode: "push" | "replace") {
 }
 
 function matches(entry: GlossaryEntryDTO, keyword: string) {
-  if (!keyword) return true;
-  return [entry.name, entry.reading, entry.summary, ...entry.aliases].some((value) => value.toLocaleLowerCase().includes(keyword));
+  return matchesSearchQuery([entry.name, entry.reading, entry.summary, ...entry.aliases], keyword);
 }
 
 function charactersHref(game: GameId, name: string) {
@@ -154,7 +154,7 @@ export default function Glossary() {
     writeUrl(game, "", "push");
   };
 
-  const normalized = keyword.trim().toLocaleLowerCase();
+  const normalized = normalizeSearchText(keyword);
   const entries = useMemo(() => (data?.entries ?? []).filter((entry) => (category === "all" || entry.category === category) && matches(entry, normalized)), [data, category, normalized]);
   const categoryLabel = useMemo(() => new Map((data?.categories ?? []).map((item) => [item.id, item.label])), [data]);
   const hrefFor = useCallback((id: string) => glossaryHref(game, id), [game]);

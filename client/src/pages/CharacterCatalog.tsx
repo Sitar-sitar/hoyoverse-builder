@@ -13,6 +13,7 @@ import { useDisplayVariant } from "@/contexts/DisplaySettingsContext";
 import { Input } from "@/components/ui/input";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { applyCatalogGameSwitch, buildCatalogUrl, parseCatalogUrl, type CatalogGameId, type CatalogUrlState } from "@/lib/catalogUrl";
+import { matchesSearchQuery, normalizeSearchText } from "@/lib/searchNormalize";
 import { cn } from "@/lib/utils";
 import { trpc } from "@/lib/trpc";
 import { ArrowLeft, BookOpen, CheckCircle2, Loader2, Search, Users } from "lucide-react";
@@ -142,9 +143,9 @@ export default function CharacterCatalog() {
   const entries = catalog?.games[game] ?? [];
   const batchOptions = useMemo(() => shelfBatchOptions(entries), [entries]);
   const filteredEntries = useMemo(() => {
-    const keyword = filter.trim().toLocaleLowerCase();
+    const keyword = normalizeSearchText(filter);
     if (!keyword) return entries;
-    return entries.filter((entry) => entry.name.toLocaleLowerCase().includes(keyword));
+    return entries.filter((entry) => normalizeSearchText(entry.name).includes(keyword));
   }, [entries, filter]);
   const shelfVisibleEntries = useMemo(
     () => shelfEntries(entries, { keyword: filter, status: statusFilter, batch: batchFilter, sort: sortOrder }),
