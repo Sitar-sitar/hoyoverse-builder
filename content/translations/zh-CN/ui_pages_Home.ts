@@ -485,5 +485,41 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.roster.addDisplayedToOwned": {
+    "text": "将当前角色加入已拥有（{count}人）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.roster.addedDisplayedToast": {
+    "text": "已将 {added} 名角色加入已拥有",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.roster.alreadyAllOwnedToast": {
+    "text": "当前展示的角色均已标记为已拥有",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.roster.showcaseCaveat": {
+    "text": "※仅添加公开展示栏中显示的角色",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.party.sufficiency": {
+    "text": "已有成员 {owned}/{total}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.party.unownedMember": {
+    "text": "未拥有",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

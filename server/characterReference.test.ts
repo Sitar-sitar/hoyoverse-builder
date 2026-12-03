@@ -13,6 +13,9 @@ describe("character reference catalog", () => {
     expect(catalog.games.hsr).toHaveLength(87);
     expect(catalog.games.genshin).toHaveLength(123);
     expect(catalog.games.zzz).toHaveLength(62);
+    for (const game of ["hsr", "genshin", "zzz"] as const) {
+      expect(catalog.games[game].every((entry) => typeof entry.identityKey === "string" && entry.identityKey.startsWith(`${game}:`))).toBe(true);
+    }
   });
 
   it.each([

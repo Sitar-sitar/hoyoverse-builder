@@ -1,4 +1,4 @@
-import { uiText } from "@/content/ui";
+import { uiFormat, uiText } from "@/content/ui";
 import { useLanguage, type AppLanguage } from "@/contexts/LanguageContext";
 import { cn } from "@/lib/utils";
 import React, { useId, useRef, type KeyboardEvent } from "react";
@@ -88,9 +88,11 @@ type Props = {
   language: AppLanguage;
   tone: "dark" | "light";
   labels: FormationLabels;
+  ownedKeys?: ReadonlySet<string>;
+  identityKeyByName?: ReadonlyMap<string, string | null>;
 };
 
-export default function PartyFormation({ options, selectedId, onSelect, selectedName, baseTargets, language, tone, labels }: Props) {
+export default function PartyFormation({ options, selectedId, onSelect, selectedName, baseTargets, language, tone, labels, ownedKeys, identityKeyByName }: Props) {
   const { t } = useLanguage();
   const idBase = useId();
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
@@ -122,6 +124,13 @@ export default function PartyFormation({ options, selectedId, onSelect, selected
   const accent = dark ? "text-amber-200" : "text-amber-800";
   const body = dark ? "text-stone-200" : "text-stone-700";
   const rule = dark ? "border-stone-700" : "border-stone-200";
+  const showRosterSufficiency = Boolean(ownedKeys && ownedKeys.size > 0 && identityKeyByName && identityKeyByName.size > 0);
+  const ownedMemberCount = showRosterSufficiency
+    ? selected.members.filter((member) => {
+        const key = identityKeyByName?.get(member.name.ja);
+        return Boolean(key && ownedKeys?.has(key));
+      }).length
+    : 0;
 
   return (
     <div className="mt-5" data-testid="party-formation">
@@ -155,11 +164,26 @@ export default function PartyFormation({ options, selectedId, onSelect, selected
       </div>
 
       <div role="tabpanel" id={panelId} aria-labelledby={tabId(selectedIndex)} className="mt-5">
-        <p className={cn("detail-mono text-[11px]", accent)}>{labels.members}</p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className={cn("detail-mono text-[11px]", accent)}>{labels.members}</p>
+          {showRosterSufficiency && (
+            <span
+              data-testid="party-sufficiency-badge"
+              className={cn(
+                "detail-mono border px-2 py-0.5 text-[10px]",
+                dark ? "border-amber-200/40 bg-amber-100/10 text-amber-100" : "border-stone-400 bg-stone-100 text-stone-800"
+              )}
+            >
+              {uiFormat("ui.pages_Home.party.sufficiency", { owned: ownedMemberCount, total: selected.members.length })}
+            </span>
+          )}
+        </div>
         <ol className="mt-3 flex gap-2 overflow-x-auto pb-1" data-testid="party-formation-members">
           {selected.members.map((member, index) => {
             const isCurrent = member.name.ja === selectedName;
             const group = roleGroupFor(member.role.ja);
+            const memberIdentityKey = showRosterSufficiency ? identityKeyByName?.get(member.name.ja) ?? null : null;
+            const isMemberUnowned = Boolean(showRosterSufficiency && memberIdentityKey && !ownedKeys?.has(memberIdentityKey));
             return (
               <li
                 key={`${member.name.ja}-${index}`}
@@ -173,7 +197,14 @@ export default function PartyFormation({ options, selectedId, onSelect, selected
                     : dark ? "border-y-stone-700 border-r-stone-700 bg-stone-800/70" : "border-y-stone-300 border-r-stone-300",
                 )}
               >
-                <p className={cn("text-[11px]", muted)}>{local(member.role)}</p>
+                <div className="flex items-center justify-between gap-2">
+                  <p className={cn("text-[11px]", muted)}>{local(member.role)}</p>
+                  {isMemberUnowned && (
+                    <span className={cn("detail-mono text-[10px]", dark ? "text-stone-400" : "text-stone-500")}>
+                      {uiText("ui.pages_Home.party.unownedMember")}
+                    </span>
+                  )}
+                </div>
                 <p className={cn("mt-1 font-serif text-base font-semibold", dark ? "text-stone-50" : "text-stone-900")}>{local(member.name)}</p>
                 {isCurrent && <p className={cn("detail-mono mt-1 text-[11px]", accent)}>{t("formationCurrentCharacter")}</p>}
               </li>

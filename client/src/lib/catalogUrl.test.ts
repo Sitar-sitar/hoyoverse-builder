@@ -77,4 +77,23 @@ describe("catalogUrl", () => {
     );
     expect(next).toBe("/characters?game=hsr&status=reviewed&batch=5&sort=batch&character=%E3%83%9B%E3%82%BF%E3%83%AB#top");
   });
+
+  it("parses and builds owned=1 and fav=1 filter parameters in both modes", () => {
+    expect(parseCatalogUrl("?game=hsr&owned=1&fav=1")).toEqual({
+      game: "hsr",
+      character: "",
+      q: "",
+      status: "all",
+      batch: null,
+      sort: "catalog",
+      owned: true,
+      fav: true,
+    });
+    const next = buildCatalogUrl(
+      "https://example.com/characters?game=hsr",
+      { game: "hsr", character: "", q: "", status: "all", batch: null, sort: "catalog", owned: true, fav: true },
+      { includeShelfParams: false },
+    );
+    expect(next).toBe("/characters?game=hsr&owned=1&fav=1");
+  });
 });

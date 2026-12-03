@@ -517,5 +517,146 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.ownedFilter",
+    "ja": "所持のみ",
+    "context": "CharacterCatalog owned filter toggle",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.favoriteFilter",
+    "ja": "お気に入りのみ",
+    "context": "CharacterCatalog favorite filter toggle",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.ownedCount",
+    "ja": "所持 {owned} / {total}",
+    "context": "CharacterCatalog owned count summary",
+    "audience": "public",
+    "placeholders": {
+      "owned": "number",
+      "total": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.ownedBadge",
+    "ja": "所持",
+    "context": "CharacterCatalog owned badge label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.toggleOwnedAdd",
+    "ja": "所持にする",
+    "context": "CharacterCatalog mark character owned action",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.toggleOwnedRemove",
+    "ja": "所持済みを解除",
+    "context": "CharacterCatalog unmark character owned action",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.favoriteAdd",
+    "ja": "お気に入りに追加",
+    "context": "CharacterCatalog add favorite aria-label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.favoriteRemove",
+    "ja": "お気に入りを解除",
+    "context": "CharacterCatalog remove favorite aria-label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.backupTitle",
+    "ja": "所持・お気に入りバックアップ",
+    "context": "CharacterCatalog roster backup section heading",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.exportCopy",
+    "ja": "バックアップJSONをコピー",
+    "context": "CharacterCatalog export roster JSON button",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.copiedToast",
+    "ja": "所持・お気に入りデータをコピーしました",
+    "context": "CharacterCatalog export copy toast",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.importLabel",
+    "ja": "JSONを貼り付けて復元",
+    "context": "CharacterCatalog import roster textarea label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.importApply",
+    "ja": "復元する",
+    "context": "CharacterCatalog apply imported JSON button",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.importSuccess",
+    "ja": "所持 {owned} 件・お気に入り {favorites} 件を復元しました",
+    "context": "CharacterCatalog import success feedback",
+    "audience": "public",
+    "placeholders": {
+      "owned": "number",
+      "favorites": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.importError",
+    "ja": "JSONの形式が正しくありません",
+    "context": "CharacterCatalog import validation error",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

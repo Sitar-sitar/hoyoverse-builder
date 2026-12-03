@@ -341,5 +341,95 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedFilter": {
+    "text": "仅已拥有",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteFilter": {
+    "text": "仅收藏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedCount": {
+    "text": "已拥有 {owned} / {total}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedBadge": {
+    "text": "已拥有",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.toggleOwnedAdd": {
+    "text": "设为已拥有",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.toggleOwnedRemove": {
+    "text": "取消已拥有",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteAdd": {
+    "text": "加入收藏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteRemove": {
+    "text": "取消收藏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.backupTitle": {
+    "text": "拥有/收藏备份",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.exportCopy": {
+    "text": "复制备份 JSON",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.copiedToast": {
+    "text": "已复制备份 JSON",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importLabel": {
+    "text": "粘贴 JSON 恢复",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importApply": {
+    "text": "恢复",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importSuccess": {
+    "text": "已恢复 {owned} 个已拥有、{favorites} 个收藏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importError": {
+    "text": "备份 JSON 格式无效",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };
