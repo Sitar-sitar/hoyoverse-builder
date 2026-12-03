@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { createElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import Home from "./Home";
@@ -73,12 +73,16 @@ function lookupWithMiyabiMindscape() {
   return result;
 }
 
-const mocks = vi.hoisted(() => ({ queryEnabled: [] as boolean[] }));
-vi.mock("@/lib/trpc", () => ({ trpc: { build: { lookup: { useQuery: (_input: unknown, options: { enabled?: boolean }) => { mocks.queryEnabled.push(Boolean(options.enabled)); return { data: options.enabled ? activeLookupResult : undefined, isFetching: false, error: null }; } } } } }));
+const mocks = vi.hoisted(() => ({ queryEnabled: [] as boolean[], variants: {} as Record<string, string> }));
+vi.mock("@/contexts/DisplaySettingsContext", () => ({ useDisplayVariant: (key: string) => mocks.variants[key] ?? "legacy" }));
+vi.mock("@/lib/trpc", () => ({ trpc: { build: { lookup: { useQuery: (_input: unknown, options: { enabled?: boolean }) => { mocks.queryEnabled.push(Boolean(options.enabled)); return { data: options.enabled ? activeLookupResult : undefined, isFetching: false, error: null }; } }, referenceCatalog: { useQuery: () => ({ data: undefined, isError: false, refetch: () => undefined }) } } } }));
 vi.mock("@/lib/uidHistory", () => ({ MAX_UID_LABEL_LENGTH: 20, isValidUidForGame: () => true, loadLastUid: () => "", loadUidHistory: () => [], saveLastUid: () => undefined, updateUidLabel: () => [], removeUidHistoryEntry: () => ({ entries: [], removed: null, previousIndex: -1 }), restoreUidHistoryEntry: () => [] }));
 
 describe("優先強化項目の画面統合", () => {
-  afterEach(() => cleanup());
+  afterEach(() => {
+    mocks.variants = {};
+    cleanup();
+  });
 
   beforeEach(() => {
     window.localStorage.setItem("starrail-build-advisor.language", "ja");
@@ -230,5 +234,53 @@ describe("優先強化項目の画面統合", () => {
     expect(screen.getByText("IV：会心ダメ")).toBeTruthy();
     expect(screen.getByText("IV is currently HP%. Replacing it with a 会心ダメ main-stat piece is the most direct way to close this gap.")).toBeTruthy();
     window.localStorage.setItem("starrail-build-advisor.language", "ja");
+  });
+
+  it("Phase 2-2: 追従セクションナビとTop 3要約（クリック時スクロール＋1.5秒ハイライト）とコミュニティ照合detailsが動く", () => {
+    vi.useFakeTimers();
+    try {
+      activeLookupResult = structuredClone(lookupResult);
+      mocks.variants = { statGauge: "gauge", siteChrome: "unified", partyFormation: "formation" };
+      cleanup();
+      const view = render(createElement(LanguageProvider, { enabledLanguages: ["ja", "en", "zh-CN"] }, createElement(Home)));
+      fireEvent.click(screen.getByRole("button", { name: "照会する" }));
+
+      // overflow-x-clip で sticky が効くルート構造になっている
+      const rootDiv = view.container.firstElementChild as HTMLElement;
+      expect(rootDiv.className).toContain("overflow-x-clip");
+      expect(rootDiv.className).not.toContain("overflow-hidden");
+
+      // 6項目の追従セクションナビ
+      const nav = screen.getByTestId("home-section-nav");
+      expect(within(nav).getAllByRole("button").map((b) => b.textContent)).toEqual([
+        "現在のビルド",
+        "目標値・推奨構成",
+        "凸",
+        "推奨PT",
+        "次の強化",
+        "装備",
+      ]);
+
+      // Top 3 要約クリックで該当強化カードを 1.5 秒ハイライト
+      const summary = screen.getByTestId("upgrade-top-summary");
+      const scrollSpy = vi.fn();
+      const targetCard = document.getElementById("upgrade-card-critDmg")!;
+      targetCard.scrollIntoView = scrollSpy;
+
+      fireEvent.click(within(summary).getByTestId("top-summary-card-critDmg"));
+      expect(scrollSpy).toHaveBeenCalledTimes(1);
+      expect(targetCard.dataset.highlighted).toBe("true");
+
+      act(() => {
+        vi.advanceTimersByTime(1500);
+      });
+      expect(targetCard.dataset.highlighted).toBeUndefined();
+
+      // コミュニティ照合が初期閉の <details> になっている
+      const communityDetails = screen.getByTestId("party-formation-community-details") as HTMLDetailsElement;
+      expect(communityDetails.open).toBe(false);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

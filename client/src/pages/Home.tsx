@@ -17,6 +17,7 @@ import {
   updateUidLabel,
   type UidHistoryEntry,
 } from "@/lib/uidHistory";
+import { HOME_SECTION_IDS, resolveActiveSectionId, type HomeSectionId } from "@/lib/sectionNav";
 import { localText, partyAdjustedComparisons, recommendationsFromComparisons, type Comparison, type LocalizedText, type PartyTargetChange, type PriorityRecommendation, type TierName } from "@/lib/buildComparisons";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { ProfileSetupGuide } from "@/components/ProfileSetupGuide";
@@ -81,9 +82,21 @@ function TierMark({ passed }: { passed: boolean | null }) {
 }
 
 function RelicCard({ relic }: { relic: Character["relics"][number] }) {
+  const { language } = useLanguage();
+  const substatsLabel = uiDictionary({ relicSubstats: "ui.pages_Home.topSummary.relicSubstats" })[language].relicSubstats;
+  const subs = relic.subs.slice(0, 4);
   return <article className="border-t border-stone-300 pt-4">
     <div className="flex gap-3"><div className="flex h-12 w-12 shrink-0 items-center justify-center bg-stone-200/70">{relic.icon ? <img src={relic.icon} alt="" className="h-11 w-11 object-contain" /> : <Sparkles className="h-4 w-4 text-stone-500" />}</div><div className="min-w-0 flex-1"><p className="detail-mono text-[9px] text-stone-500">+{relic.level ?? "—"} / {relic.setName || uiText("ui.pages_Home_displayflow1.display1")}</p><h4 className="mt-1 truncate text-sm font-bold">{relic.name}</h4>{relic.main && <p className="mt-1 text-xs text-stone-600">{uiText("ui.pages_Home_literals1.literal26")}<span className="font-semibold text-stone-900">{relic.main.name} {relic.main.display}</span></p>}</div></div>
-    <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-1 pl-[60px] text-[11px] text-stone-600">{relic.subs.slice(0, 4).map((sub, index) => <p key={`${sub.name}-${index}`} className="flex justify-between gap-2"><span>{sub.name}</span><span className="font-medium text-stone-950">{sub.display}</span></p>)}</div>
+    {subs.length > 0 && (
+      <details className="mt-2 pl-[60px]" data-testid="relic-substats-details">
+        <summary className="cursor-pointer text-[11px] font-medium text-stone-600">
+          {substatsLabel} ({subs.length})
+        </summary>
+        <div className="mt-1.5 grid grid-cols-2 gap-x-3 gap-y-1 text-[11px] text-stone-600">
+          {subs.map((sub, index) => <p key={`${sub.name}-${index}`} className="flex justify-between gap-2"><span>{sub.name}</span><span className="font-medium text-stone-950">{sub.display}</span></p>)}
+        </div>
+      </details>
+    )}
   </article>;
 }
 
@@ -288,7 +301,97 @@ export default function Home() {
     }
   }
 
-  return <div className="min-h-screen overflow-hidden" data-site-chrome={chromeVariant === "unified" ? "unified" : undefined} data-game={chromeVariant === "unified" ? game : undefined}>
+  const navCopy = uiDictionary({
+    navAriaLabel: "ui.pages_Home.sectionNav.navAriaLabel",
+    build: "ui.pages_Home.sectionNav.build",
+    targets: "ui.pages_Home.sectionNav.targets",
+    constellations: "ui.pages_Home.sectionNav.constellations",
+    parties: "ui.pages_Home.sectionNav.parties",
+    upgrades: "ui.pages_Home.sectionNav.upgrades",
+    relics: "ui.pages_Home.sectionNav.relics",
+  })[language];
+  const summaryCopy = uiDictionary({
+    eyebrow: "ui.pages_Home.topSummary.eyebrow",
+    title: "ui.pages_Home.topSummary.title",
+    jumpHint: "ui.pages_Home.topSummary.jumpHint",
+  })[language];
+
+  const [activeSection, setActiveSection] = useState<HomeSectionId>("section-build");
+  const [highlightedUpgradeKey, setHighlightedUpgradeKey] = useState<string | null>(null);
+  const highlightTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    setHighlightedUpgradeKey(null);
+  }, [selected?.id]);
+
+  useEffect(() => {
+    return () => {
+      if (highlightTimerRef.current !== null) {
+        window.clearTimeout(highlightTimerRef.current);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    if (chromeVariant !== "unified" || !selected) return;
+    const visibleIds = new Set<string>();
+    const updateActive = () => {
+      const next = resolveActiveSectionId({
+        visibleIds: Array.from(visibleIds),
+        sectionOrder: HOME_SECTION_IDS,
+        scrollY: window.scrollY,
+        innerHeight: window.innerHeight,
+        scrollHeight: document.documentElement.scrollHeight,
+      }) as HomeSectionId;
+      setActiveSection(next);
+    };
+
+    const observer = typeof IntersectionObserver !== "undefined"
+      ? new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) visibleIds.add(entry.target.id);
+              else visibleIds.delete(entry.target.id);
+            }
+            updateActive();
+          },
+          { rootMargin: "-15% 0px -65% 0px" },
+        )
+      : null;
+
+    if (observer) {
+      for (const id of HOME_SECTION_IDS) {
+        const element = document.getElementById(id);
+        if (element) observer.observe(element);
+      }
+    }
+
+    window.addEventListener("scroll", updateActive, { passive: true });
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("scroll", updateActive);
+    };
+  }, [chromeVariant, selected?.id]);
+
+  function jumpToSection(sectionId: HomeSectionId) {
+    setActiveSection(sectionId);
+    const el = document.getElementById(sectionId);
+    el?.scrollIntoView?.({ behavior: "smooth", block: "start" });
+  }
+
+  function jumpToUpgradeCard(key: string) {
+    setHighlightedUpgradeKey(key);
+    if (highlightTimerRef.current !== null) {
+      window.clearTimeout(highlightTimerRef.current);
+    }
+    highlightTimerRef.current = window.setTimeout(() => {
+      setHighlightedUpgradeKey(null);
+      highlightTimerRef.current = null;
+    }, 1500);
+    document.getElementById(`upgrade-card-${key}`)?.scrollIntoView?.({ behavior: "smooth", block: "center" });
+  }
+
+  return <div className="min-h-screen overflow-x-clip" data-site-chrome={chromeVariant === "unified" ? "unified" : undefined} data-game={chromeVariant === "unified" ? game : undefined}>
     {chromeVariant === "unified" ? <SiteHeader activePage="lookup" game={game}><LanguageSwitcher /></SiteHeader> : <header className="container pt-6 sm:pt-8"><div className="flex flex-wrap items-center justify-between gap-3 border-y border-stone-400 py-3"><div className="flex items-center gap-3"><span className="inline-block h-2 w-2 rounded-full bg-amber-700" /><p className="detail-mono text-[9px] text-stone-600">{t("publicBuildIntelligence")}</p></div><div className="flex flex-wrap items-center justify-end gap-2 sm:gap-4"><LanguageSwitcher /><Link href="/updates" className="detail-mono text-[9px] text-amber-800 underline-offset-4 hover:underline">{t("updates")}</Link><Link href="/feedback?source=/" className="detail-mono text-[9px] text-amber-800 underline-offset-4 hover:underline">{t("translationFeedback")}</Link><Link href="/admin/feedback" className="detail-mono inline-flex h-7 items-center border border-stone-400 px-2 text-[9px] text-stone-700 transition-colors hover:border-stone-900 hover:bg-stone-900 hover:text-stone-50">{t("adminAccess")}</Link><p className="hidden detail-mono text-[9px] text-stone-500 sm:block">01 — {activeGame.short} / {t("uidOnly")}</p></div></div></header>}
     <main className="container pb-20 pt-10 sm:pt-16">
       {portalVariant === "portal" ? <TopPortal game={game} uid={uid} validUid={validUid} uidHint={activeGame.uidHint} isFetching={query.isFetching} hasResults={characters.length > 0} onUidChange={setUid} onSubmit={handleSubmit} onSelectGame={selectGame} showGuide={!lookupUid && !query.isFetching && !sampleData} historyEntries={historyEntries} onSelectHistoryUid={startLookup} onCopyUid={sampleData ? undefined : handleCopyUid} onUpdateUidLabel={handleUpdateUidLabel} onRemoveHistoryUid={handleRemoveHistoryUid} onTrySample={() => void handleTrySample()} isLoadingSample={loadingSample} focusUidSignal={focusUidSignal} /> : <section className="grid gap-10 lg:grid-cols-[1.12fr_.88fr] lg:items-end"><div><p className="detail-mono mb-4 text-[10px] text-amber-800">{activeGame.eyebrow}</p><h1 className="display-serif max-w-3xl text-5xl font-bold leading-[.98] tracking-[-.055em] text-stone-900 sm:text-7xl">{uiText("ui.pages_Home_brand1.literal1")}<br /><em className="font-medium">{uiText("ui.pages_Home_brand1.literal2")}</em></h1><p className="mt-6 max-w-xl font-serif text-base leading-7 text-stone-600">{gameDescription}</p></div>
@@ -380,8 +483,103 @@ export default function Home() {
       {characters.length > 0 && <><section className="mt-12 border-y border-stone-400 py-3"><div className="flex flex-wrap items-center justify-between gap-3"><div className="flex items-center gap-3"><p className="detail-mono text-[9px] text-stone-500">{t("archive")} / {activeBuildData?.player.name}</p><span className="h-1 w-1 rounded-full bg-stone-400" /><p className="detail-mono text-[9px] text-stone-500">{uiText("ui.pages_Home_brand1.literal4")}{activeBuildData?.player.uid}</p>{!sampleData && activeBuildData?.player.uid && <button type="button" onClick={() => handleCopyUid(activeBuildData.player.uid)} aria-label={historyCopy.copyUid} data-testid="archive-copy-uid" className="inline-flex h-6 w-6 items-center justify-center border border-stone-300 text-stone-600 hover:border-stone-900 hover:text-stone-900"><Copy className="h-3 w-3" /></button>}{game === "hsr" && activeBuildData?.dataSource === "Enka" && <><span className="h-1 w-1 rounded-full bg-amber-700" /><p className="detail-mono text-[9px] text-amber-800">{uiText("ui.pages_Home_brand1.literal5")}</p></>}</div><div className="flex items-center gap-2 text-[10px] text-stone-500"><Clock3 className="h-3.5 w-3.5" />{activeBuildData?.cached ? t("cached") : t("updated")} {formatTime(activeBuildData?.fetchedAt)}</div></div></section>
         <section className="mt-7"><div className="mb-4 flex items-end justify-between"><div><p className="detail-mono text-[9px] text-stone-500">{t("characterSelector")}</p><h2 className="display-serif mt-1 text-3xl font-semibold">{t("publicCharacters")}</h2></div><p className="detail-mono text-[9px] text-stone-500">{characters.length.toString().padStart(2, "0")} {t("records")}</p></div><div className="flex gap-3 overflow-x-auto pb-2">{characters.map((character, index) => <button type="button" key={character.id} onClick={() => setSelectedId(character.id)} className={cn("group relative min-w-36 overflow-hidden border p-3 text-left transition-all duration-200", selected?.id === character.id ? "border-stone-900 bg-stone-900 text-stone-50" : "border-stone-300 bg-stone-50/30 hover:border-stone-700")}><p className={cn("detail-mono text-[8px]", selected?.id === character.id ? "text-stone-300" : "text-stone-500")}>{String(index + 1).padStart(2, "0")} / {character.path || uiText("ui.pages_Home_displayflow1.display3")}</p><div className="mt-3 flex items-center gap-2"><div className="h-8 w-8 overflow-hidden rounded-full bg-stone-200">{character.portrait && <img src={character.portrait} alt="" className="h-full w-full object-cover" />}</div><p className="truncate text-sm font-semibold">{character.name}</p></div></button>)}</div></section></>}
       {selected && (
-        <section className="mt-10">
-          <div className="grid gap-7 lg:grid-cols-[.78fr_1.22fr]">
+        <section className="mt-8">
+          {chromeVariant === "unified" && (
+            <nav
+              aria-label={navCopy.navAriaLabel}
+              data-testid="home-section-nav"
+              className="sticky top-0 z-30 -mx-4 mb-6 border-y border-stone-300 bg-stone-50/95 px-4 py-2 backdrop-blur-xs sm:mx-0"
+            >
+              <div className="flex gap-1.5 overflow-x-auto pb-0.5">
+                {([
+                  ["section-build", navCopy.build],
+                  ["section-targets", navCopy.targets],
+                  ["section-constellations", navCopy.constellations],
+                  ["section-parties", navCopy.parties],
+                  ["section-upgrades", navCopy.upgrades],
+                  ["section-relics", navCopy.relics],
+                ] as const).map(([id, label]) => {
+                  const isActive = activeSection === id;
+                  return (
+                    <button
+                      key={id}
+                      type="button"
+                      onClick={() => jumpToSection(id)}
+                      aria-current={isActive ? "true" : undefined}
+                      className={cn(
+                        "min-h-9 shrink-0 border px-3 text-xs font-medium transition-colors",
+                        isActive
+                          ? "border-stone-900 bg-stone-900 text-stone-50"
+                          : "border-stone-300 bg-white/80 text-stone-700 hover:border-stone-900",
+                      )}
+                    >
+                      {label}
+                    </button>
+                  );
+                })}
+              </div>
+            </nav>
+          )}
+
+          {gaugeVariant === "gauge" && (
+            <section
+              className="mb-7 border border-amber-800/40 bg-amber-50/70 p-4 sm:p-5"
+              data-testid="upgrade-top-summary"
+            >
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <p className="detail-mono text-[9px] text-amber-800">{summaryCopy.eyebrow}</p>
+                  <p className="display-serif mt-0.5 text-xl font-semibold text-stone-900">{summaryCopy.title}</p>
+                </div>
+                {activeRecommendations.length > 0 && selected.statsStatus !== "unavailable" && (
+                  <p className="detail-mono text-[9px] text-stone-600">{summaryCopy.jumpHint}</p>
+                )}
+              </div>
+              {selected.statsStatus === "unavailable" ? (
+                <p className="mt-3 border-l-2 border-amber-800 pl-3 text-sm leading-6 text-stone-700">{t("comparisonPending")}</p>
+              ) : activeRecommendations.length === 0 ? (
+                <p className={cn("mt-3 border-l-2 pl-3 text-sm leading-6 text-stone-700", activeComparisons.length ? "border-emerald-800" : "border-amber-800")}>
+                  {t(activeComparisons.length ? "allTargetsMet" : "noRegisteredTargets")}
+                </p>
+              ) : (
+                <div className="mt-3 grid gap-2.5 sm:grid-cols-3">
+                  {activeRecommendations.slice(0, 3).map((item, index) => {
+                    const digits = item.unit === "%" ? 1 : 0;
+                    const eqAction = (selected.equipmentActions ?? []).find((action) => action.recommendationKey === item.key);
+                    return (
+                      <button
+                        key={item.key}
+                        type="button"
+                        onClick={() => jumpToUpgradeCard(item.key)}
+                        data-testid={`top-summary-card-${item.key}`}
+                        className="flex flex-col items-start border border-amber-900/25 bg-stone-50/90 p-3 text-left transition-colors hover:border-amber-800 hover:bg-amber-50"
+                      >
+                        <div className="flex w-full items-center justify-between gap-2">
+                          <span className="detail-mono text-[10px] text-amber-800">
+                            {String(index + 1).padStart(2, "0")} / {priorityLabel(item.priority)}
+                          </span>
+                          <span className="text-xs font-semibold text-rose-800">
+                            -{item.deficit.toFixed(digits)}{item.unit}
+                          </span>
+                        </div>
+                        <p className="mt-1.5 font-serif text-base font-semibold text-stone-900">{item.label}</p>
+                        <p className="mt-0.5 text-[11px] text-stone-600">
+                          {t("current")} {item.current.toFixed(digits)}{item.unit} → {item.target}{item.unit}
+                        </p>
+                        {eqAction && (
+                          <p className="mt-1.5 text-[11px] font-medium text-amber-900">
+                            {actionSlotLabel(eqAction)}：{eqAction.desiredStat}
+                          </p>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </section>
+          )}
+
+          <div id="section-build" className="grid gap-7 scroll-mt-20 lg:grid-cols-[.78fr_1.22fr]">
             <aside data-surface="dark" className="relative min-h-[390px] overflow-hidden bg-stone-900 p-6 text-stone-50 sm:p-8">
               {selected.portrait && <img src={selected.portrait} alt="" className="absolute inset-0 h-full w-full object-cover object-top opacity-55 mix-blend-screen" />}
               <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/50 to-stone-800/10" />
@@ -397,14 +595,14 @@ export default function Home() {
               <div className="mt-6 grid gap-6 sm:grid-cols-2"><div><p className="detail-mono text-[9px] text-stone-500">{t("currentEquipment")} / {equipmentLabel}</p>{selected.lightCone ? <div className="mt-3 flex gap-3"><div className="h-14 w-11 shrink-0 bg-stone-200">{selected.lightCone.icon && <img src={selected.lightCone.icon} alt="" className="h-full w-full object-contain" />}</div><div><p className="font-serif font-semibold">{selected.lightCone.name}</p><p className="detail-mono mt-1 text-[9px] text-stone-500">{uiText("ui.pages_Home_brand1.literal8")}{selected.lightCone.level ?? "—"} / {activeGame.weaponRank}{selected.lightCone.rank ?? "—"}</p></div></div> : <p className="mt-3 text-sm text-stone-500">{t("currentEquipment")} —</p>}</div><div><p className="detail-mono text-[9px] text-stone-500">{game === "zzz" ? t("estimatedFinalStats") : t("currentStats")}</p><div className="mt-3 grid grid-cols-2 gap-x-5 gap-y-2">{selected.allStats.slice(0, 12).map((stat) => <p key={stat.name} className="flex min-w-0 items-baseline justify-between gap-2 border-b border-stone-200 pb-1 text-xs"><span className="min-w-0 text-stone-500">{stat.name}</span><span className="shrink-0 font-semibold text-stone-900">{stat.display}</span></p>)}</div>{statsNote && <p className="mt-3 border-l-2 border-amber-700 pl-3 text-[11px] leading-5 text-stone-600">{statsNote}</p>}</div></div>
             </div>
           </div>
-          <div className="mt-7 grid gap-7 lg:grid-cols-[1.22fr_.78fr]">
+          <div id="section-targets" className="mt-7 grid gap-7 scroll-mt-20 lg:grid-cols-[1.22fr_.78fr]">
             <section className="paper-card border border-stone-300 p-5 sm:p-8"><div><p className="detail-mono text-[9px] text-amber-800">{t("targetMatrix")}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{t("targetMatrix")}</h3></div><p className="mt-3 max-w-2xl text-sm leading-6 text-stone-600">{language === "ja" && game === "zzz" ? uiText("ui.home.zzz.statsNote") : game === "hsr" ? statsNote ?? t("targetDescription") : t("targetDescription")}</p>{selected.guide.targetContext && <p className="mt-4 border-l-2 border-amber-700 bg-amber-50/70 py-2 pl-3 text-xs leading-5 text-stone-700"><span className="detail-mono mr-2 text-[9px] text-amber-800">{t("individualPriority")}</span>{selected.guide.targetContext}</p>}<div className="mt-4 border-y border-stone-200 py-3 text-[10px] leading-5 text-stone-600"><p><span className="detail-mono mr-2 text-[9px] text-amber-800">{t("guideDataAsOf")}</span>{selected.guide.dataAsOf ?? "—"}{uiText("ui.pages_Home_brand1.literal9")}</p><p><span className="detail-mono mr-2 text-[9px] text-amber-800">{t("lastCurated")}</span>{selected.guide.updatedAt ?? "—"}{uiText("ui.pages_Home_brand1.literal10")}</p>{selected.guide.sourceLabel && <p><span className="detail-mono mr-2 text-[9px] text-amber-800">{t("referenceScope")}</span>{selected.guide.sourceLabel}</p>}</div>{gaugeVariant === "gauge" ? <StatGauge comparisons={activeComparisons} baseComparisons={selected.comparisons} statsUnavailable={selected.statsStatus === "unavailable"} tierLabel={tierLabel} /> : <><div className="mt-6 hidden overflow-x-auto sm:block"><table className="w-full min-w-[560px] border-collapse text-left"><thead><tr className="border-y border-stone-400"><th className="py-3 detail-mono text-[9px] font-medium text-stone-500">{t("stat")}</th><th className="py-3 text-right detail-mono text-[9px] font-medium text-stone-500">{t("current")}</th>{TIERS.map((tier) => <th key={tier} className="py-3 text-right detail-mono text-[9px] font-medium text-stone-500">{tierLabel(tier)}</th>)}</tr></thead><tbody>{activeComparisons.map((comparison) => <tr key={comparison.key} className="border-b border-stone-200"><td className="py-4 font-serif font-semibold">{comparison.label}</td><td className="py-4 text-right font-semibold">{comparison.currentDisplay}</td>{TIERS.map((tier) => <td key={tier} className="py-4"><div className="flex items-center justify-end gap-2"><span className={cn("text-xs", comparison.achieved[tier] === false ? "text-rose-800" : "text-stone-700")}>{comparison.targets[tier]}{comparison.unit}</span><TierMark passed={comparison.achieved[tier]} /></div></td>)}</tr>)}</tbody></table></div><div className="mt-5 space-y-3 sm:hidden">{activeComparisons.map((comparison) => <article key={comparison.key} className="border-t border-stone-300 pt-4"><div className="flex items-end justify-between gap-3"><p className="font-serif text-lg font-semibold">{comparison.label}</p><p className="text-lg font-bold">{comparison.currentDisplay}</p></div><div className="mt-3 grid grid-cols-3 gap-2">{TIERS.map((tier) => <div key={tier} className="border border-stone-200 bg-stone-50/70 p-2"><p className="detail-mono text-[8px] text-stone-500">{tierLabel(tier)}</p><div className="mt-1 flex items-center justify-between gap-1"><span className={cn("text-xs font-medium", comparison.achieved[tier] === false ? "text-rose-800" : "text-stone-700")}>{comparison.targets[tier]}{comparison.unit}</span><TierMark passed={comparison.achieved[tier]} /></div></div>)}</div></article>)}</div></>}</section>
             <section data-surface="dark" className="border border-stone-900 bg-amber-950 p-6 text-stone-50 sm:p-8"><p className="detail-mono text-[9px] text-amber-200">{t("curatedRecommendation")}</p><h3 className="display-serif mt-2 text-3xl font-semibold">{t("curatedRecommendation")}</h3><div className="mt-6 space-y-5"><div className="border-l border-amber-300 pl-4"><p className="detail-mono text-[9px] text-amber-200">{activeGame.setPrimary.toUpperCase()}</p><p className="mt-1 font-serif text-lg">{selected.guide.relicSet}</p></div><div className="border-l border-amber-300 pl-4"><p className="detail-mono text-[9px] text-amber-200">{activeGame.setSecondary.toUpperCase()}</p><p className="mt-1 font-serif text-lg">{selected.guide.planarSet}</p></div></div><div className="mt-8 border-t border-amber-200/40 pt-5"><p className="detail-mono text-[9px] text-amber-200">{t("mainStats")}</p><div className="mt-3 space-y-2">{selected.guide.mainStats.map((stat) => <div key={stat.slot} className="flex items-start justify-between gap-4 text-sm"><span className="text-stone-300">{stat.slot}</span><span className="text-right font-semibold">{stat.value}</span></div>)}</div></div></section>
           </div>
-          <section data-surface="dark" className="mt-7 border border-stone-900 bg-stone-900 p-5 text-stone-50 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-200">{constellationUi.eyebrow}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{constellationUi.title}</h3></div>{selected.constellations && <p className="detail-mono text-[9px] text-stone-300">{localText(selected.constellations.rankLabel, language)} {selected.constellations.acquiredRank}/6</p>}</div>{progressionVariant === "stepper" ? <ProgressionStepper game={game} tone="dark" mode="lookup" profile={selected.constellations} resetKey={selected.id} emptyText={constellationUi.noData} note={constellationUi.battleNote} footnoteLabels={{ version: constellationUi.version, asOf: constellationUi.asOf, updated: constellationUi.updated, source: constellationUi.source }} /> : selected.constellations?.dataStatus === "curated" ? <><p className="mt-3 text-sm leading-6 text-stone-200">{constellationUi.battleNote}</p><div className="mt-5 grid gap-3 lg:grid-cols-2">{selected.constellations.effects.filter((item) => item.level <= selected.constellations!.acquiredRank).map((item) => <article key={item.level} className="border border-stone-700 bg-stone-800/70 p-4"><p className="detail-mono text-[9px] text-amber-200">{constellationUi.unlocked} / {localText(selected.constellations!.rankLabel, language)} {item.level}</p><h4 className="mt-2 font-serif text-lg font-semibold">{localText(item.name, language)}</h4><p className="mt-2 text-xs leading-5 text-stone-200">{localText(item.description, language)}</p>{item.targetChanges?.map((change) => <div key={change.key} className="mt-3 border-l border-amber-200 pl-3"><p className="detail-mono text-[8px] text-amber-200">{constellationUi.target} / {localText(change.label, language)} {change.targets["目標"]}{change.unit}</p><p className="mt-1 text-[11px] leading-5 text-stone-300">{localText(change.reason, language)}</p></div>)}{item.caution && <p className="mt-3 border-l border-rose-300 pl-3 text-[11px] leading-5 text-rose-100">{localText(item.caution, language)}</p>}</article>)}</div><details className="mt-4 border border-stone-700"><summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-amber-100">{constellationUi.locked}</summary><div className="grid gap-3 border-t border-stone-700 p-4 lg:grid-cols-2">{selected.constellations.effects.filter((item) => item.level > selected.constellations!.acquiredRank).map((item) => <article key={item.level} className="border border-stone-700 bg-stone-800/40 p-4"><p className="detail-mono text-[9px] text-stone-400">{localText(selected.constellations!.rankLabel, language)} {item.level}</p><h4 className="mt-2 font-serif text-base font-semibold">{localText(item.name, language)}</h4><p className="mt-2 text-xs leading-5 text-stone-300">{localText(item.description, language)}</p>{item.caution && <p className="mt-3 border-l border-rose-300 pl-3 text-[11px] leading-5 text-rose-100">{localText(item.caution, language)}</p>}</article>)}</div></details><div className="mt-4 border-t border-stone-700 pt-3 text-[10px] leading-5 text-stone-300"><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.version}</span>{selected.constellations.gameVersion}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.asOf}</span>{selected.constellations.dataAsOf}{uiText("ui.pages_Home_brand1.literal11")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.updated}</span>{selected.constellations.updatedAt}{uiText("ui.pages_Home_brand1.literal12")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.source}</span><a className="underline underline-offset-2 hover:text-amber-100" href={selected.constellations.sourceUrl} target="_blank" rel="noreferrer">{localText(selected.constellations.sourceLabel, language)}</a></p></div></> : <p className="mt-5 border-l border-amber-200 pl-3 text-sm leading-6 text-stone-200">{constellationUi.noData}</p>}</section>
-          <section data-surface="dark" className="mt-7 border border-stone-900 bg-stone-900 p-5 text-stone-50 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.eyebrow}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{partyUi.title}</h3></div>{selected.partyRecommendations?.options.length ? <p className="detail-mono text-[9px] text-stone-300">{partyUi.version} {selected.partyRecommendations.gameVersion}</p> : null}</div>{formationVariant === "formation" ? <PartyFormation options={selected.partyRecommendations?.options ?? []} selectedId={selectedParty?.id ?? ""} onSelect={setSelectedPartyId} selectedName={selected.name} baseTargets={selected.comparisons} language={language} tone="dark" labels={partyUi} /> : selected.partyRecommendations?.options.length ? <><div className="mt-5 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label={partyUi.select}>{selected.partyRecommendations.options.map((option) => <button type="button" key={option.id} onClick={() => setSelectedPartyId(option.id)} className={cn("min-w-28 border px-3 py-2 text-left transition-colors", selectedParty?.id === option.id ? "border-amber-200 bg-amber-100 text-stone-950" : "border-stone-600 text-stone-200 hover:border-stone-300")} aria-pressed={selectedParty?.id === option.id}><p className="detail-mono text-[8px] opacity-70">{uiText("ui.pages_Home_brand1.literal13")}{String(option.rank).padStart(2, "0")}</p><p className="mt-1 text-xs font-semibold">{localText(option.title, language)}</p></button>)}</div>{selectedParty && <div className="mt-6 grid gap-6 lg:grid-cols-[.92fr_1.08fr]"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.members}</p><div className="mt-3 grid gap-2 sm:grid-cols-2">{selectedParty.members.map((partyMember) => <div key={`${partyMember.name.ja}-${partyMember.role.ja}`} className="border border-stone-700 bg-stone-800/70 p-3"><p className="detail-mono text-[8px] text-stone-400">{localText(partyMember.role, language)}</p><p className="mt-1 font-serif text-base font-semibold">{localText(partyMember.name, language)}</p></div>)}</div><div className="mt-5 border-t border-stone-700 pt-4"><p className="detail-mono text-[9px] text-amber-200">{partyUi.synergy}</p><ul className="mt-2 space-y-2 text-sm leading-6 text-stone-200">{selectedParty.synergy.map((synergy, index) => <li key={index} className="border-l border-amber-200 pl-3">{localText(synergy, language)}</li>)}</ul></div></div><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.targets}</p><p className="mt-2 text-sm leading-6 text-stone-200">{localText(selectedParty.targetSummary, language)}</p>{selectedParty.targetChanges.length ? <div className="mt-4 space-y-3">{selectedParty.targetChanges.map((change) => <div key={change.key} className="border border-amber-200/30 bg-amber-50/10 p-3"><div className="flex items-center justify-between gap-3"><p className="font-serif font-semibold text-amber-100">{localText(change.label, language)}</p><p className="detail-mono text-[9px] text-amber-200">{t("target")} {change.targets["目標"]}{change.unit}</p></div><p className="mt-2 text-xs leading-5 text-stone-200">{localText(change.reason, language)}</p></div>)}</div> : <p className="mt-4 border-l border-amber-200 pl-3 text-xs leading-5 text-stone-300">{partyUi.battleNote}</p>}<div className="mt-5 border-t border-stone-700 pt-3 text-[10px] leading-5 text-stone-300"><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.version}</span>{selectedParty.gameVersion}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.dataAsOf}</span>{selectedParty.dataAsOf}{uiText("ui.pages_Home_brand1.literal14")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.updated}</span>{selectedParty.updatedAt}{uiText("ui.pages_Home_brand1.literal15")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.source}</span><a className="underline underline-offset-2 hover:text-amber-100" href={selectedParty.sourceUrl} target="_blank" rel="noreferrer">{localText(selectedParty.sourceLabel, language)}</a></p>{selectedParty.communitySources.map((source) => <div key={source.url} className="mt-3 border-l border-stone-600 pl-3"><p className="detail-mono text-[8px] text-amber-200">{partyUi.community} / {partyUi.checked} {source.checkedAt}{uiText("ui.pages_Home_brand1.literal16")}</p><a className="mt-1 block underline underline-offset-2 hover:text-amber-100" href={source.url} target="_blank" rel="noreferrer">{localText(source.label, language)}</a><p className="mt-1 text-[10px] leading-4 text-stone-300">{localText(source.note, language)}</p></div>)}</div></div></div>}</> : <p className="mt-5 border-l border-amber-200 pl-3 text-sm leading-6 text-stone-200">{partyUi.noData}</p>}</section>
-          <section className="mt-7 border border-amber-800 bg-amber-50/70 p-5 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-800">{t("nextUpgrade")}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{t("nextUpgrade")}</h3></div><p className="detail-mono text-[9px] text-stone-600">{t("relativeDeficit")}</p></div>{gaugeVariant === "gauge" ? <UpgradePriorities recommendations={activeRecommendations} equipmentActions={selected.equipmentActions ?? []} statsUnavailable={selected.statsStatus === "unavailable"} hasComparisons={activeComparisons.length > 0} rationale={recommendationRationale} priorityLabel={priorityLabel} actionLabel={actionLabel} actionSlotLabel={actionSlotLabel} actionReason={actionReason} /> : selected.statsStatus === "unavailable" ? <p className="mt-5 border-l-2 border-amber-800 pl-3 text-sm leading-6 text-stone-700">{t("comparisonPending")}</p> : activeRecommendations.length ? <div className="mt-6 grid gap-3 md:grid-cols-3">{activeRecommendations.map((item, index) => { const equipmentAction = (selected.equipmentActions ?? []).find((action) => action.recommendationKey === item.key); return <article key={item.key} className="border border-amber-900/30 bg-stone-50/80 p-4"><div className="flex items-center justify-between gap-3"><p className="detail-mono text-[9px] text-amber-800">{String(index + 1).padStart(2, "0")} / {priorityLabel(item.priority)}</p><span className="text-xs font-semibold text-rose-800">-{item.deficit.toFixed(item.unit === "%" ? 1 : 0)}{item.unit}</span></div><h4 className="mt-3 font-serif text-xl font-semibold">{item.label}</h4><p className="mt-2 text-xs leading-5 text-stone-600">{t("current")} {item.current.toFixed(item.unit === "%" ? 1 : 0)}{item.unit}　→　{t("target")} {item.target}{item.unit}</p><p className="mt-2 text-xs leading-5 text-stone-700">{language === "ja" ? item.rationale : uiFormat("ui.pages_Home_displayflow1.display4", {v0:String(t("target")),v1:String(item.target),v2:String(item.unit),v3:String(item.deficit.toFixed(item.unit === "%" ? 1 : 0)),v4:String(item.unit)})}</p>{equipmentAction && <div className="mt-4 border-t border-amber-900/20 pt-3"><p className="detail-mono text-[9px] text-amber-800">{t("equipmentAction")} / {actionLabel(equipmentAction.action)}</p><p className="mt-1 font-serif text-base font-semibold text-stone-900">{actionSlotLabel(equipmentAction)}：{equipmentAction.desiredStat}</p><p className="mt-1 text-[11px] leading-5 text-stone-600">{actionReason(equipmentAction)}</p></div>}</article>; })}</div> : <p className={`mt-5 border-l-2 pl-3 text-sm leading-6 text-stone-700 ${activeComparisons.length ? "border-emerald-800" : "border-amber-800"}`}>{t(activeComparisons.length ? "allTargetsMet" : "noRegisteredTargets")}</p>}</section>
-          <section className="mt-7 paper-card border border-stone-300 p-6 sm:p-8"><div className="flex items-end justify-between"><div><p className="detail-mono text-[9px] text-amber-800">{t("equippedSets")}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{t("equippedSets")} / {primarySetLabel}</h3></div><p className="detail-mono text-[9px] text-stone-500">{selected.relics.length.toString().padStart(2, "0")} {t("pieces")}</p></div><div className="mt-7 grid gap-x-6 gap-y-7 sm:grid-cols-2 xl:grid-cols-3">{selected.relics.map((relic) => <RelicCard key={relic.id} relic={relic} />)}</div></section>
+          <section id="section-constellations" data-surface="dark" className="mt-7 scroll-mt-20 border border-stone-900 bg-stone-900 p-5 text-stone-50 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-200">{constellationUi.eyebrow}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{constellationUi.title}</h3></div>{selected.constellations && <p className="detail-mono text-[9px] text-stone-300">{localText(selected.constellations.rankLabel, language)} {selected.constellations.acquiredRank}/6</p>}</div>{progressionVariant === "stepper" ? <ProgressionStepper game={game} tone="dark" mode="lookup" profile={selected.constellations} resetKey={selected.id} emptyText={constellationUi.noData} note={constellationUi.battleNote} footnoteLabels={{ version: constellationUi.version, asOf: constellationUi.asOf, updated: constellationUi.updated, source: constellationUi.source }} /> : selected.constellations?.dataStatus === "curated" ? <><p className="mt-3 text-sm leading-6 text-stone-200">{constellationUi.battleNote}</p><div className="mt-5 grid gap-3 lg:grid-cols-2">{selected.constellations.effects.filter((item) => item.level <= selected.constellations!.acquiredRank).map((item) => <article key={item.level} className="border border-stone-700 bg-stone-800/70 p-4"><p className="detail-mono text-[9px] text-amber-200">{constellationUi.unlocked} / {localText(selected.constellations!.rankLabel, language)} {item.level}</p><h4 className="mt-2 font-serif text-lg font-semibold">{localText(item.name, language)}</h4><p className="mt-2 text-xs leading-5 text-stone-200">{localText(item.description, language)}</p>{item.targetChanges?.map((change) => <div key={change.key} className="mt-3 border-l border-amber-200 pl-3"><p className="detail-mono text-[8px] text-amber-200">{constellationUi.target} / {localText(change.label, language)} {change.targets["目標"]}{change.unit}</p><p className="mt-1 text-[11px] leading-5 text-stone-300">{localText(change.reason, language)}</p></div>)}{item.caution && <p className="mt-3 border-l border-rose-300 pl-3 text-[11px] leading-5 text-rose-100">{localText(item.caution, language)}</p>}</article>)}</div><details className="mt-4 border border-stone-700"><summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-amber-100">{constellationUi.locked}</summary><div className="grid gap-3 border-t border-stone-700 p-4 lg:grid-cols-2">{selected.constellations.effects.filter((item) => item.level > selected.constellations!.acquiredRank).map((item) => <article key={item.level} className="border border-stone-700 bg-stone-800/40 p-4"><p className="detail-mono text-[9px] text-stone-400">{localText(selected.constellations!.rankLabel, language)} {item.level}</p><h4 className="mt-2 font-serif text-base font-semibold">{localText(item.name, language)}</h4><p className="mt-2 text-xs leading-5 text-stone-300">{localText(item.description, language)}</p>{item.caution && <p className="mt-3 border-l border-rose-300 pl-3 text-[11px] leading-5 text-rose-100">{localText(item.caution, language)}</p>}</article>)}</div></details><div className="mt-4 border-t border-stone-700 pt-3 text-[10px] leading-5 text-stone-300"><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.version}</span>{selected.constellations.gameVersion}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.asOf}</span>{selected.constellations.dataAsOf}{uiText("ui.pages_Home_brand1.literal11")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.updated}</span>{selected.constellations.updatedAt}{uiText("ui.pages_Home_brand1.literal12")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.source}</span><a className="underline underline-offset-2 hover:text-amber-100" href={selected.constellations.sourceUrl} target="_blank" rel="noreferrer">{localText(selected.constellations.sourceLabel, language)}</a></p></div></> : <p className="mt-5 border-l border-amber-200 pl-3 text-sm leading-6 text-stone-200">{constellationUi.noData}</p>}</section>
+          <section id="section-parties" data-surface="dark" className="mt-7 scroll-mt-20 border border-stone-900 bg-stone-900 p-5 text-stone-50 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.eyebrow}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{partyUi.title}</h3></div>{selected.partyRecommendations?.options.length ? <p className="detail-mono text-[9px] text-stone-300">{partyUi.version} {selected.partyRecommendations.gameVersion}</p> : null}</div>{formationVariant === "formation" ? <PartyFormation options={selected.partyRecommendations?.options ?? []} selectedId={selectedParty?.id ?? ""} onSelect={setSelectedPartyId} selectedName={selected.name} baseTargets={selected.comparisons} language={language} tone="dark" labels={partyUi} /> : selected.partyRecommendations?.options.length ? <><div className="mt-5 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label={partyUi.select}>{selected.partyRecommendations.options.map((option) => <button type="button" key={option.id} onClick={() => setSelectedPartyId(option.id)} className={cn("min-w-28 border px-3 py-2 text-left transition-colors", selectedParty?.id === option.id ? "border-amber-200 bg-amber-100 text-stone-950" : "border-stone-600 text-stone-200 hover:border-stone-300")} aria-pressed={selectedParty?.id === option.id}><p className="detail-mono text-[8px] opacity-70">{uiText("ui.pages_Home_brand1.literal13")}{String(option.rank).padStart(2, "0")}</p><p className="mt-1 text-xs font-semibold">{localText(option.title, language)}</p></button>)}</div>{selectedParty && <div className="mt-6 grid gap-6 lg:grid-cols-[.92fr_1.08fr]"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.members}</p><div className="mt-3 grid gap-2 sm:grid-cols-2">{selectedParty.members.map((partyMember) => <div key={`${partyMember.name.ja}-${partyMember.role.ja}`} className="border border-stone-700 bg-stone-800/70 p-3"><p className="detail-mono text-[8px] text-stone-400">{localText(partyMember.role, language)}</p><p className="mt-1 font-serif text-base font-semibold">{localText(partyMember.name, language)}</p></div>)}</div><div className="mt-5 border-t border-stone-700 pt-4"><p className="detail-mono text-[9px] text-amber-200">{partyUi.synergy}</p><ul className="mt-2 space-y-2 text-sm leading-6 text-stone-200">{selectedParty.synergy.map((synergy, index) => <li key={index} className="border-l border-amber-200 pl-3">{localText(synergy, language)}</li>)}</ul></div></div><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.targets}</p><p className="mt-2 text-sm leading-6 text-stone-200">{localText(selectedParty.targetSummary, language)}</p>{selectedParty.targetChanges.length ? <div className="mt-4 space-y-3">{selectedParty.targetChanges.map((change) => <div key={change.key} className="border border-amber-200/30 bg-amber-50/10 p-3"><div className="flex items-center justify-between gap-3"><p className="font-serif font-semibold text-amber-100">{localText(change.label, language)}</p><p className="detail-mono text-[9px] text-amber-200">{t("target")} {change.targets["目標"]}{change.unit}</p></div><p className="mt-2 text-xs leading-5 text-stone-200">{localText(change.reason, language)}</p></div>)}</div> : <p className="mt-4 border-l border-amber-200 pl-3 text-xs leading-5 text-stone-300">{partyUi.battleNote}</p>}<div className="mt-5 border-t border-stone-700 pt-3 text-[10px] leading-5 text-stone-300"><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.version}</span>{selectedParty.gameVersion}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.dataAsOf}</span>{selectedParty.dataAsOf}{uiText("ui.pages_Home_brand1.literal14")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.updated}</span>{selectedParty.updatedAt}{uiText("ui.pages_Home_brand1.literal15")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.source}</span><a className="underline underline-offset-2 hover:text-amber-100" href={selectedParty.sourceUrl} target="_blank" rel="noreferrer">{localText(selectedParty.sourceLabel, language)}</a></p>{selectedParty.communitySources.map((source) => <div key={source.url} className="mt-3 border-l border-stone-600 pl-3"><p className="detail-mono text-[8px] text-amber-200">{partyUi.community} / {partyUi.checked} {source.checkedAt}{uiText("ui.pages_Home_brand1.literal16")}</p><a className="mt-1 block underline underline-offset-2 hover:text-amber-100" href={source.url} target="_blank" rel="noreferrer">{localText(source.label, language)}</a><p className="mt-1 text-[10px] leading-4 text-stone-300">{localText(source.note, language)}</p></div>)}</div></div></div>}</> : <p className="mt-5 border-l border-amber-200 pl-3 text-sm leading-6 text-stone-200">{partyUi.noData}</p>}</section>
+          <section id="section-upgrades" className="mt-7 scroll-mt-20 border border-amber-800 bg-amber-50/70 p-5 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-800">{t("nextUpgrade")}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{t("nextUpgrade")}</h3></div><p className="detail-mono text-[9px] text-stone-600">{t("relativeDeficit")}</p></div>{gaugeVariant === "gauge" ? <UpgradePriorities recommendations={activeRecommendations} equipmentActions={selected.equipmentActions ?? []} statsUnavailable={selected.statsStatus === "unavailable"} hasComparisons={activeComparisons.length > 0} rationale={recommendationRationale} priorityLabel={priorityLabel} actionLabel={actionLabel} actionSlotLabel={actionSlotLabel} actionReason={actionReason} highlightedKey={highlightedUpgradeKey} /> : selected.statsStatus === "unavailable" ? <p className="mt-5 border-l-2 border-amber-800 pl-3 text-sm leading-6 text-stone-700">{t("comparisonPending")}</p> : activeRecommendations.length ? <div className="mt-6 grid gap-3 md:grid-cols-3">{activeRecommendations.map((item, index) => { const equipmentAction = (selected.equipmentActions ?? []).find((action) => action.recommendationKey === item.key); return <article key={item.key} className="border border-amber-900/30 bg-stone-50/80 p-4"><div className="flex items-center justify-between gap-3"><p className="detail-mono text-[9px] text-amber-800">{String(index + 1).padStart(2, "0")} / {priorityLabel(item.priority)}</p><span className="text-xs font-semibold text-rose-800">-{item.deficit.toFixed(item.unit === "%" ? 1 : 0)}{item.unit}</span></div><h4 className="mt-3 font-serif text-xl font-semibold">{item.label}</h4><p className="mt-2 text-xs leading-5 text-stone-600">{t("current")} {item.current.toFixed(item.unit === "%" ? 1 : 0)}{item.unit}　→　{t("target")} {item.target}{item.unit}</p><p className="mt-2 text-xs leading-5 text-stone-700">{language === "ja" ? item.rationale : uiFormat("ui.pages_Home_displayflow1.display4", {v0:String(t("target")),v1:String(item.target),v2:String(item.unit),v3:String(item.deficit.toFixed(item.unit === "%" ? 1 : 0)),v4:String(item.unit)})}</p>{equipmentAction && <div className="mt-4 border-t border-amber-900/20 pt-3"><p className="detail-mono text-[9px] text-amber-800">{t("equipmentAction")} / {actionLabel(equipmentAction.action)}</p><p className="mt-1 font-serif text-base font-semibold text-stone-900">{actionSlotLabel(equipmentAction)}：{equipmentAction.desiredStat}</p><p className="mt-1 text-[11px] leading-5 text-stone-600">{actionReason(equipmentAction)}</p></div>}</article>; })}</div> : <p className={`mt-5 border-l-2 pl-3 text-sm leading-6 text-stone-700 ${activeComparisons.length ? "border-emerald-800" : "border-amber-800"}`}>{t(activeComparisons.length ? "allTargetsMet" : "noRegisteredTargets")}</p>}</section>
+          <section id="section-relics" className="mt-7 scroll-mt-20 paper-card border border-stone-300 p-6 sm:p-8"><div className="flex items-end justify-between"><div><p className="detail-mono text-[9px] text-amber-800">{t("equippedSets")}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{t("equippedSets")} / {primarySetLabel}</h3></div><p className="detail-mono text-[9px] text-stone-500">{selected.relics.length.toString().padStart(2, "0")} {t("pieces")}</p></div><div className="mt-7 grid gap-x-6 gap-y-7 sm:grid-cols-2 xl:grid-cols-3">{selected.relics.map((relic) => <RelicCard key={relic.id} relic={relic} />)}</div></section>
         </section>
       )}
     </main>

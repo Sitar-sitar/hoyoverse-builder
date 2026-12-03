@@ -223,13 +223,22 @@ export default function PartyFormation({ options, selectedId, onSelect, selected
           <p><span className={cn("detail-mono mr-2", accent)}>{labels.dataAsOf}</span>{selected.dataAsOf}{uiText("ui.components_variants_PartyFormation_brand1.literal2")}</p>
           <p><span className={cn("detail-mono mr-2", accent)}>{labels.updated}</span>{selected.updatedAt}{uiText("ui.components_variants_PartyFormation_brand1.literal3")}</p>
           <p><span className={cn("detail-mono mr-2", accent)}>{labels.source}</span><a className="underline underline-offset-2" href={selected.sourceUrl} target="_blank" rel="noreferrer">{local(selected.sourceLabel)}</a></p>
-          {selected.communitySources.map((source) => (
-            <div key={source.url} className={cn("mt-3 border-l pl-3", dark ? "border-stone-600" : "border-stone-300")}>
-              <p className={cn("detail-mono", accent)}>{labels.community} / {labels.checked} {source.checkedAt}{uiText("ui.components_variants_PartyFormation_brand1.literal4")}</p>
-              <a className="mt-1 block underline underline-offset-2" href={source.url} target="_blank" rel="noreferrer">{local(source.label)}</a>
-              <p className="mt-1">{local(source.note)}</p>
-            </div>
-          ))}
+          {selected.communitySources.length > 0 && (
+            <details className="mt-3" data-testid="party-formation-community-details">
+              <summary className={cn("cursor-pointer detail-mono", accent)}>
+                {labels.community} ({selected.communitySources.length})
+              </summary>
+              <div className="mt-2 space-y-2">
+                {selected.communitySources.map((source) => (
+                  <div key={source.url} className={cn("border-l pl-3", dark ? "border-stone-600" : "border-stone-300")}>
+                    <p className={cn("detail-mono", accent)}>{labels.community} / {labels.checked} {source.checkedAt}{uiText("ui.components_variants_PartyFormation_brand1.literal4")}</p>
+                    <a className="mt-1 block underline underline-offset-2" href={source.url} target="_blank" rel="noreferrer">{local(source.label)}</a>
+                    <p className="mt-1">{local(source.note)}</p>
+                  </div>
+                ))}
+              </div>
+            </details>
+          )}
         </div>
       </div>
     </div>
