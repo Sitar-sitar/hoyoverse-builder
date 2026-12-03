@@ -26,6 +26,8 @@ export type GlossaryEntry = {
   related?: string[];
   /** 関連キャラクターの identityKey（例 "hsr:1305"）。図鑑へのリンクになる。 */
   characters?: string[];
+  /** 図鑑に無い関係者（NPC など）の名前。関連キャラクター欄に併記する。同名の「人物・存在」の用語があればリンクになる。 */
+  otherCharacters?: string[];
   /** true のとき本文を折りたたんで表示する（ストーリーの核心に触れる用語）。 */
   spoiler?: boolean;
   /** 根拠にした出典。1 件以上。 */
@@ -57,6 +59,8 @@ export type GlossaryEntryDTO = {
   /** 本文で自分へリンクしている用語（related と重複するものは除く） */
   mentionedBy: Array<{ id: string; name: string }>;
   characters: Array<{ identityKey: string; name: string }>;
+  /** 図鑑に無い関係者。termId があれば同じゲームの用語へリンクする */
+  otherCharacters: Array<{ name: string; termId?: string }>;
   spoiler: boolean;
   sources: Array<{ label: string; url: string }>;
   gameVersion: string;

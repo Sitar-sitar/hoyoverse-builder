@@ -171,6 +171,8 @@ export default function Glossary() {
       }}>{item.name}</a>
     </li>
   );
+  // 図鑑に無い関係者。API が古い（切り戻し中）と項目が無いので空にする。
+  const others = selected?.otherCharacters ?? [];
 
   const detail = selected ? (
     <article className="paper-card border border-stone-300 p-5 sm:p-7" data-testid="glossary-detail">
@@ -201,7 +203,17 @@ export default function Glossary() {
       )}
       {selected.related.length > 0 && <section className="mt-8"><h3 className="detail-mono border-b border-stone-300 pb-2 text-[10px] text-stone-500">{copy.related}</h3><ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">{selected.related.map(termLink)}</ul></section>}
       {selected.mentionedBy.length > 0 && <section className="mt-6"><h3 className="detail-mono border-b border-stone-300 pb-2 text-[10px] text-stone-500">{copy.mentionedBy}</h3><ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">{selected.mentionedBy.map(termLink)}</ul></section>}
-      {selected.characters.length > 0 && <section className="mt-6"><h3 className="detail-mono border-b border-stone-300 pb-2 text-[10px] text-stone-500">{copy.characters}</h3><ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">{selected.characters.map((character) => <li key={character.identityKey}><a href={charactersHref(game, character.name)} className="text-sm font-semibold text-stone-800 underline underline-offset-4">{character.name}</a></li>)}</ul></section>}
+      {(selected.characters.length > 0 || others.length > 0) && (
+        <section className="mt-6" data-testid="glossary-characters">
+          <h3 className="detail-mono border-b border-stone-300 pb-2 text-[10px] text-stone-500">{copy.characters}</h3>
+          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+            {selected.characters.map((character) => <li key={character.identityKey}><a href={charactersHref(game, character.name)} className="text-sm font-semibold text-stone-800 underline underline-offset-4">{character.name}</a></li>)}
+            {others.map((other) => other.termId !== undefined
+              ? termLink({ id: other.termId, name: other.name })
+              : <li key={other.name} className="text-sm text-stone-600">{other.name}</li>)}
+          </ul>
+        </section>
+      )}
       <section className="mt-8 border-t border-stone-300 pt-4 text-xs leading-5 text-stone-600">
         <h3 className="detail-mono text-[10px] text-stone-500">{copy.sources}</h3>
         <ul className="mt-2 space-y-1">{selected.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer noopener" className="underline underline-offset-4">{source.label}</a></li>)}</ul>

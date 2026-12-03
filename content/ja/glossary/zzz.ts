@@ -1429,7 +1429,7 @@ const block1: SourceText[] = [
   },
   {
     "id": "term.zzz.victoria-housekeeping.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、ライカンやエレンが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、ライカンやエレンが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term victoria-housekeeping: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -1863,7 +1863,7 @@ const block1: SourceText[] = [
   },
   {
     "id": "term.zzz.yunkui-summit.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、儀玄や橘福福などが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、儀玄や橘福福などが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term yunkui-summit: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -3553,7 +3553,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "term.zzz.obol-squad.body",
-    "ja": "公式キャラクター一覧で、11号やオルペウス＆「鬼火」などが所属する陣営として紹介される。",
+    "ja": "公式キャラクター一覧で、11号やオルペウス＆「鬼火」などが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term obol-squad: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -4303,7 +4303,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "term.zzz.spook-shack.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、リュシアや浮波柚葉などが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、リュシアや浮波柚葉などが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term spook-shack: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -5487,7 +5487,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "term.zzz.sons-of-calydon.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、シーザーやバーニスなどが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、シーザーやバーニスなどが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term sons-of-calydon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -8472,7 +8472,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "term.zzz.krampus-compliance-authority.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、盤岳や照などが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、盤岳や照などが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term krampus-compliance-authority: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -9971,7 +9971,7 @@ const block10: SourceText[] = [
   },
   {
     "id": "term.zzz.high-ambitions-corp.body",
-    "ja": "ロスカリファ編で暗躍する企業勢力。ボンプの侵蝕事故に続いてロスカリファへ侵入し、プロキシたちと対立する。総帥の令嬢は、プロキシの昔なじみである[[trivia|トリヴィア]]。",
+    "ja": "ロスカリファ編で暗躍する企業勢力。ボンプの侵蝕事故に続いてロスカリファへ侵入し、プロキシたちと対立する。総帥の令嬢は、プロキシの昔なじみである[[trivia|トリヴィア]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term high-ambitions-corp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -12873,7 +12873,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "term.zzz.cunning-hares.body",
-    "ja": "[[hollow]]の調査などの依頼を引き受ける。公式紹介ではニコやアンビーが所属している。",
+    "ja": "[[hollow]]の調査などの依頼を引き受ける。公式紹介ではニコやアンビーが所属している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term cunning-hares: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -14534,7 +14534,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "term.zzz.belobog-heavy-industries.body",
-    "ja": "公式紹介ではクレタが社長で、アンドーが工事現場の責任者として紹介されている。",
+    "ja": "公式紹介ではクレタが社長で、アンドーが工事現場の責任者として紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term belobog-heavy-industries: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -15509,7 +15509,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "term.zzz.stars-of-lyra.body",
-    "ja": "公式キャラクター一覧で、アストラ・ヤオやイヴリンが所属する陣営として紹介される。",
+    "ja": "公式キャラクター一覧で、アストラ・ヤオやイヴリンが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term stars-of-lyra: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -17132,7 +17132,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "term.zzz.hollow-special-operations-section-6.body",
-    "ja": "公式キャラクター紹介に登場する組織。月城柳は副課長として紹介されている。",
+    "ja": "公式キャラクター紹介に登場する組織。月城柳は副課長として紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term hollow-special-operations-section-6: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -20310,7 +20310,7 @@ const block21: SourceText[] = [
   },
   {
     "id": "term.zzz.special-response-team.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、朱鳶や青衣などが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、朱鳶や青衣などが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term special-response-team: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -26444,7 +26444,7 @@ const block27: SourceText[] = [
   },
   {
     "id": "term.zzz.defense-force-silver-squad.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、0号・アンビーが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、0号・アンビーが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term defense-force-silver-squad: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -29646,7 +29646,7 @@ const block30: SourceText[] = [
   },
   {
     "id": "term.zzz.angels-of-delusion.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、アリアや千夏が所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、アリアや千夏が所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term angels-of-delusion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -29821,7 +29821,7 @@ const block30: SourceText[] = [
   },
   {
     "id": "term.zzz.mockingbird.body",
-    "ja": "公式の[[agent|キャラクター]]一覧で、ヒューゴやビビアンが所属する陣営として紹介される。",
+    "ja": "公式の[[agent|キャラクター]]一覧で、ヒューゴやビビアンが所属する陣営として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term mockingbird: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},

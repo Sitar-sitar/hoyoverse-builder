@@ -14,10 +14,11 @@ const dto: GlossaryDTO = {
     { id: "alpha", category: "world", name: "テスト用語甲", reading: "てすとこう", aliases: ["甲"], summary: "甲の要約。",
       body: [[{ type: "text", text: "甲は" }, { type: "term", id: "beta", label: "乙たち" }, { type: "text", text: "と関係する。" }]],
       related: [{ id: "beta", name: "テスト用語乙" }], mentionedBy: [], characters: [{ identityKey: "hsr:9001", name: "テスト開拓者" }],
+      otherCharacters: [{ name: "テスト案内人" }, { name: "テスト星神", termId: "beta" }],
       spoiler: false, sources: [{ label: "テスト出典", url: "https://example.com/" }], gameVersion: "1.0", dataAsOf: "2026-11-01" },
     { id: "beta", category: "battle", name: "テスト用語乙", reading: "てすとおつ", aliases: [], summary: "乙の要約。",
       body: [[{ type: "text", text: "乙の本文。" }]],
-      related: [{ id: "alpha", name: "テスト用語甲" }], mentionedBy: [], characters: [],
+      related: [{ id: "alpha", name: "テスト用語甲" }], mentionedBy: [], characters: [], otherCharacters: [],
       spoiler: true, sources: [{ label: "テスト出典", url: "https://example.com/" }], gameVersion: "1.0", dataAsOf: "2026-11-01" },
   ],
   redirects: { "old-alpha": "alpha" },
@@ -25,7 +26,7 @@ const dto: GlossaryDTO = {
 // 原神は HSR に無いカテゴリ（地名）だけを持つ。
 const genshinDto: GlossaryDTO = {
   ...dto, game: "genshin", categories: [{ id: "place", label: "地名" }], redirects: {},
-  entries: [{ ...dto.entries[0]!, id: "delta", category: "place", name: "テスト用語丁", reading: "てすとてい", aliases: [], related: [], characters: [] }],
+  entries: [{ ...dto.entries[0]!, id: "delta", category: "place", name: "テスト用語丁", reading: "てすとてい", aliases: [], related: [], characters: [], otherCharacters: [] }],
 };
 
 vi.mock("@/content/manifest", () => ({ CONTENT_MANIFEST: { schemaVersion: 1, contentRevision: "rev", translationMode: "preparation", readyLanguages: ["ja"], glossaryGames: ["hsr", "genshin"] } }));
@@ -101,6 +102,15 @@ describe("用語集の画面", () => {
     expect(within(detail()).getByRole("link", { name: "テスト用語乙" }).getAttribute("href")).toBe("/glossary?game=hsr&term=beta");
     expect(within(detail()).getByRole("link", { name: "テスト開拓者" }).getAttribute("href")).toBe("/characters?game=hsr&character=%E3%83%86%E3%82%B9%E3%83%88%E9%96%8B%E6%8B%93%E8%80%85");
     expect(within(detail()).getByRole("link", { name: "テスト出典" }).getAttribute("href")).toBe("https://example.com/");
+  });
+
+  it("関連キャラクター欄に図鑑に無い関係者も並べ、用語がある人物だけリンクにする", () => {
+    renderAt("?game=hsr&term=alpha");
+    const section = within(detail()).getByTestId("glossary-characters");
+    expect(within(section).getAllByRole("listitem").map((item) => item.textContent)).toEqual(["テスト開拓者", "テスト案内人", "テスト星神"]);
+    expect(within(section).queryByRole("link", { name: "テスト案内人" })).toBeNull();
+    fireEvent.click(within(section).getByRole("link", { name: "テスト星神" }));
+    expect(window.location.search).toBe("?game=hsr&term=beta");
   });
 
   it("旧IDは現在の用語へ置き換え、存在しない用語は案内を出す", () => {
