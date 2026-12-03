@@ -13,6 +13,8 @@ import React, { type MouseEvent } from "react";
 
 export type GlossaryTextProps = {
   paragraphs: GlossaryNode[][];
+  /** 表示中の用語自身の ID（自己リンクを抑止する場合に指定） */
+  currentTermId?: string;
   /** 用語ID → リンク先 URL */
   hrefFor: (id: string) => string;
   /** 用語ID → 要約（Tooltip 用）。無ければ Tooltip を出さない。 */
@@ -30,13 +32,19 @@ function isPlainClick(event: MouseEvent) {
   return event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
 }
 
-export default function GlossaryText({ paragraphs, hrefFor, summaryFor, onNavigate, className }: GlossaryTextProps) {
+export default function GlossaryText({ paragraphs, currentTermId, hrefFor, summaryFor, onNavigate, className }: GlossaryTextProps) {
+  const seenTermIds = new Set<string>();
+
   return (
     <div className={cn("space-y-4", className)}>
       {paragraphs.map((nodes, paragraphIndex) => (
         <p key={paragraphIndex} className="whitespace-pre-line">
           {nodes.map((node, index) => {
             if (node.type === "text") return <React.Fragment key={index}>{node.text}</React.Fragment>;
+            if ((currentTermId && node.id === currentTermId) || seenTermIds.has(node.id)) {
+              return <React.Fragment key={index}>{node.label}</React.Fragment>;
+            }
+            seenTermIds.add(node.id);
             const link = (
               <a
                 href={hrefFor(node.id)}
