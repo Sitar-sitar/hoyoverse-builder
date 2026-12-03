@@ -535,3 +535,96 @@ for (const [key, skipped] of Object.entries(BATCH31_PARTY_SKIPS)) {
   const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
   entry.skipped = [...(entry.skipped ?? []), ...skipped];
 }
+
+const BATCH32_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = {
+  "zzz:ロクシー": [
+    {
+      "team": "team-zzz-サンブリンガー-b32-1",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783042",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "team": "team-zzz-ロビン-b32-2",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "team": "team-zzz-ロビン-b32-3",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "zzz:ノルムー": [
+    {
+      "team": "team-zzz-サンブリンガー-b32-2",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "zzz:クラレッタ": [
+    {
+      "team": "team-zzz-ロビン-b32-1",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "team": "team-zzz-ロビン-b32-2",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "zzz:「トリガー」": [
+    {
+      "team": "team-zzz-サンブリンガー-b32-3",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783042",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "zzz:ヴェリナ": [
+    {
+      "team": "team-zzz-ロビン-b32-3",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "zzz:ロビン": [
+    {
+      "team": "team-zzz-サンブリンガー-b32-1",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783042",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "team": "team-zzz-サンブリンガー-b32-2",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "team": "team-zzz-サンブリンガー-b32-3",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783042",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "zzz:サンブリンガー": [
+    {
+      "team": "team-zzz-ロビン-b32-1",
+      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
+      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
+      "checkedAt": "2026-12-04"
+    }
+  ]
+};
+for (const [key, skipped] of Object.entries(BATCH32_PARTY_SKIPS)) {
+  const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
+  entry.skipped = [...(entry.skipped ?? []), ...skipped];
+}

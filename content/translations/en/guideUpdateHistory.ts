@@ -1,10 +1,5 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
-  "guide.glossary.20261204.title": {"text":"用語集の組織・勢力に関係者を追加","sourceHash":null,"origin":"legacy","review":"pending"},
-  "guide.glossary.20261204.summary": {"text":"組織・勢力の用語に、所属するキャラクターと関係者を追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
-  "guide.glossary.20261204.change": {"text":"組織・勢力の用語53件（スターレイル22件、ゼンレスゾーンゼロ31件）の関連キャラクターを拡充しました。","sourceHash":null,"origin":"legacy","review":"pending"},
-  "guide.glossary.20261204.change2": {"text":"図鑑にいない人物の名前も、関連キャラクター欄に表示するようにしました。","sourceHash":null,"origin":"legacy","review":"pending"},
-  "guide.glossary.20261204.rationale": {"text":"組織ごとの顔ぶれをまとめて確認できるようにするため。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261202h.title": {"text": "原神の用語集を更新", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261202h.summary": {"text": "塵歌壺の調度品を中心に追加しました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.glossary.20261202h.change": {"text": "原神に100件を追加し、収録数はスターレイル1327件、原神1865件、ゼンレスゾーンゼロ1111件になりました。", "sourceHash": null, "origin": "legacy", "review": "pending"},
@@ -173,5 +168,9 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
-  }
+  },
+  "guide.batch32.b00094": { "text": "第32バッチ：サンブリンガーとロビン", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.batch32.b00095": { "text": "{v0}の個別ガイド・推奨編成・心象映画を新規登録。", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.batch32.b00096": { "text": "正式版の性能と装備・編成の根拠を照合した。", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.batch32.b00097": { "text": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。", "sourceHash": null, "origin": "legacy", "review": "pending" }
 };

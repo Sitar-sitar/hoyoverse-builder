@@ -1,4 +1,5 @@
 import { records as batch31Guides } from "../content/guideDefinitions_batch31";
+import { records as batch32Guides } from "../content/guideDefinitions_batch32";
 import { BATCH29_ZZZ_CHARACTER } from "../content/characterBatch29";
 import {records as batch29GuideRecords} from "../content/guideDefinitions_batch29";
 import {createLegacyTexts as createremainingDisplaysTexts} from "./content/legacyTexts";
@@ -372,7 +373,7 @@ export function normalizeGenshinPayload(payload: unknown, catalog: GenshinCatalo
 }
 
 const ZZZ_ELEMENTS: Record<string, { label: string; color: string }> = {
-  Wind: { label: _content.ja("guide.legacy.gameProviders.b00003"), color: "#65ba9a" },
+  Wind: { label: _content.ja("guide.legacy.gameProviders.b00003"), color: "#65ba9a" }, GenesisFlare: { label: _content.ja("guide.legacy.gameProviders.b01936"), color: "#e07b39" },
   Fire: { label: _content.ja("guide.legacy.gameProviders.b01117"), color: "#d45b48" }, Ice: { label: _content.ja("guide.legacy.gameProviders.b01118"), color: "#76c8dc" }, Elec: { label: _content.ja("guide.legacy.gameProviders.b01119"), color: "#a278d2" }, Electric: { label: _content.ja("guide.legacy.gameProviders.b01120"), color: "#a278d2" }, Physical: { label: _content.ja("guide.legacy.gameProviders.b01121"), color: "#a6a6a6" }, Physics: { label: _content.ja("guide.legacy.gameProviders.b01122"), color: "#a6a6a6" }, Ether: { label: _content.ja("guide.legacy.gameProviders.b01123"), color: "#d875ce" },
 };
 const ZZZ_PROFESSIONS: Record<string, string> = { Attack: _providerDisplay.ja("guide.providerDisplay.gameProviders.b00030"), Anomaly: _providerDisplay.ja("guide.providerDisplay.gameProviders.b00031"), Stun: _providerDisplay.ja("guide.providerDisplay.gameProviders.b00032"), Support: _providerDisplay.ja("guide.providerDisplay.gameProviders.b00033"), Defense: _providerDisplay.ja("guide.providerDisplay.gameProviders.b00034"), Rupture: _providerDisplay.ja("guide.providerDisplay.gameProviders.b00035"), Armorer: _providerDisplay.ja("guide.providerDisplay.gameProviders.b00036") };
@@ -518,12 +519,13 @@ const ZZZ_CHARACTER_GUIDES: Record<string, GuideDefinition> = projectGuideRegist
 
 
 const ZZZ_BATCH31_GUIDES = projectGuideRegistry(batch31Guides, "ZZZ_BATCH31_GUIDES");
+const ZZZ_BATCH32_GUIDES = projectGuideRegistry(batch32Guides, "ZZZ_BATCH32_GUIDES");
 
 export function zzzGuide(name: string, profession: string, identity?: CharacterIdentity): GuideDefinition {
   if (name === BATCH29_ZZZ_CHARACTER.name && identity && (identity.key !== `zzz:${BATCH29_ZZZ_CHARACTER.id}` || identity.variantOf || !identity.resolved)) {
     return {headline: _content.ja("guide.legacy.gameProviders.b01112"), relicSet: "", planarSet: "", mainStats: [], targets: [], targetContext: _content.ja("guide.legacy.gameProviders.b01115")};
   }
-  const guideById = identity?.resolved && !identity.variantOf ? ZZZ_BATCH31_GUIDES[identity.sourceId] : undefined;
+  const guideById = identity?.resolved && !identity.variantOf ? (ZZZ_BATCH32_GUIDES[identity.sourceId] ?? ZZZ_BATCH31_GUIDES[identity.sourceId]) : undefined;
   const characterGuide = guideById ?? ZZZ_CHARACTER_GUIDES[name];
   if (characterGuide) return withGuideMetadata("zzz", characterGuide, name);
   return withGuideMetadata("zzz", generatedZzzGuide(name, profession), name);
@@ -538,7 +540,9 @@ export function normalizeZzzPayload(payload: unknown, catalog: ZzzCatalog): Norm
   const characters = asArray(showcase.AvatarList).map(asRecord).map((avatar): CharacterProfile => {
     const id = text(avatar.Id);
     const metadata: RawRecord = { ...(id === BATCH29_ZZZ_CHARACTER.id ? BATCH29_ZZZ_CHARACTER.metadata : {}),
-      ...(id === "1631" ? { ElementTypes: ["Wind"], ProfessionType: "Attack", Image: "/ui/zzz/IconRole1631.png" } : {}), ...asRecord(catalog.avatars[id]) };
+      ...(id === "1631" ? { ElementTypes: ["Wind"], ProfessionType: "Attack", Image: "/ui/zzz/IconRole1631.png" } : {}),
+      ...(id === "1601" ? { ElementTypes: ["GenesisFlare", "Fire"], ProfessionType: "Armorer", Image: "/ui/zzz/IconRole1601.png" } : {}),
+      ...(id === "1661" ? { ElementTypes: ["Ether"], ProfessionType: "Defense", Image: "/ui/zzz/IconRole1661.png" } : {}), ...asRecord(catalog.avatars[id]) };
     const elements = asArray(metadata.ElementTypes).map((value) => text(value)).map((key) => ZZZ_ELEMENTS[key]).filter(Boolean);
     const profession = text(metadata.ProfessionType);
     const identity = resolveCharacterIdentity("zzz", id, zzzName(catalog, metadata.Name, ""));

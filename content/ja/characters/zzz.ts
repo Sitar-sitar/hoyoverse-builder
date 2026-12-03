@@ -559,6 +559,24 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "character.zzz.1601.name",
+    "ja": "サンブリンガー",
+    "context": "batch32 zzz:1601 Japanese catalog name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "character.zzz.1661.name",
+    "ja": "ロビン",
+    "context": "batch32 zzz:1661 Japanese catalog name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
 export const records: Array<CharacterContent & {order:number}> = [
@@ -2522,6 +2540,70 @@ export const records: Array<CharacterContent & {order:number}> = [
     "name": {
       "kind": "textRef",
       "id": "character.zzz.1631.name"
+    },
+    "elementKey": null,
+    "roleKey": null,
+    "introduction": {
+      "status": "notCollected",
+      "reason": "独立した紹介文が未登録",
+      "requiredKinds": [
+        "introduction"
+      ]
+    },
+    "skills": {
+      "status": "notCollected",
+      "reason": "通常スキルの独立した詳細データは現行カタログに未登録。種類・派生技・効果数値の個別確認が必要。",
+      "requiredKinds": [
+        "basic",
+        "dodge",
+        "assist",
+        "special",
+        "chain",
+        "ultimate",
+        "core",
+        "additionalAbility"
+      ]
+    }
+  },
+  {
+    "identityKey": "zzz:1601",
+    "game": "zzz",
+    "order": 63,
+    "name": {
+      "kind": "textRef",
+      "id": "character.zzz.1601.name"
+    },
+    "elementKey": null,
+    "roleKey": null,
+    "introduction": {
+      "status": "notCollected",
+      "reason": "独立した紹介文が未登録",
+      "requiredKinds": [
+        "introduction"
+      ]
+    },
+    "skills": {
+      "status": "notCollected",
+      "reason": "通常スキルの独立した詳細データは現行カタログに未登録。種類・派生技・効果数値の個別確認が必要。",
+      "requiredKinds": [
+        "basic",
+        "dodge",
+        "assist",
+        "special",
+        "chain",
+        "ultimate",
+        "core",
+        "additionalAbility"
+      ]
+    }
+  },
+  {
+    "identityKey": "zzz:1661",
+    "game": "zzz",
+    "order": 64,
+    "name": {
+      "kind": "textRef",
+      "id": "character.zzz.1661.name"
     },
     "elementKey": null,
     "roleKey": null,

@@ -95,3 +95,9 @@ ACTIVE_CATALOG_IDENTITIES.push(
   { game: "hsr", sourceId: "1511", providerName: "星神★アッハ", portrait: "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1511.png" },
   { game: "zzz", sourceId: "1631", providerName: "セヴェリアン", portrait: "/ui/zzz/IconRole1631.png" },
 );
+
+// 第32バッチ。正式版ゲームデータとEnka画像配信で照合。
+ACTIVE_CATALOG_IDENTITIES.push(
+  { game: "zzz", sourceId: "1601", providerName: "サンブリンガー", portrait: "/ui/zzz/IconRole1601.png" },
+  { game: "zzz", sourceId: "1661", providerName: "ロビン", portrait: "/ui/zzz/IconRole1661.png" },
+);
