@@ -5,14 +5,14 @@ import { HSR_RUNTIME_PATHS } from "./characterGuideCatalog";
 import { catalogSourceIdFor } from "./characterConstellations";
 
 describe("character reference catalog", () => {
-  it("全270キャラクターをゲーム別に公開する（第31バッチで2名を追加）", () => {
+  it("全274キャラクターをゲーム別に公開する（第32バッチで2名を追加）", () => {
     const catalog = characterReferenceCatalog();
-    expect(catalog.total).toBe(272);
-    expect(catalog.reviewed).toBe(272);
+    expect(catalog.total).toBe(274);
+    expect(catalog.reviewed).toBe(274);
     expect(catalog.pending).toBe(0);
     expect(catalog.games.hsr).toHaveLength(87);
     expect(catalog.games.genshin).toHaveLength(123);
-    expect(catalog.games.zzz).toHaveLength(62);
+    expect(catalog.games.zzz).toHaveLength(64);
     for (const game of ["hsr", "genshin", "zzz"] as const) {
       expect(catalog.games[game].every((entry) => typeof entry.identityKey === "string" && entry.identityKey.startsWith(`${game}:`))).toBe(true);
     }
