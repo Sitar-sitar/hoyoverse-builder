@@ -1,5 +1,7 @@
+import { uiDictionary, uiFormat } from "@/content/ui";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { cn } from "@/lib/utils";
+import { AlertCircle, AlertTriangle, ArrowDownRight, CheckCircle2 } from "lucide-react";
 import React from "react";
 
 /**
@@ -78,16 +80,50 @@ export function changedBaseTargets(comparison: GaugeComparison, baseComparisons:
   return GAUGE_TIERS.some((tier) => base.targets[tier] !== comparison.targets[tier]) ? base.targets : null;
 }
 
-type StatGaugeProps = {
+export type GaugeRowStatus = "achieved" | "near" | "needsWork" | "unknown";
+
+export function evaluateGaugeRowStatus(
+  comparison: GaugeComparison,
+): { status: GaugeRowStatus; delta: number | null; target: number } {
+  const goalTier = TIERS_HIGH_TO_LOW[1]!;
+  const target = comparison.targets[goalTier];
+  const hasCurrent = comparison.current !== null && Number.isFinite(comparison.current);
+  const goalAchieved = comparison.achieved[goalTier];
+  if (!hasCurrent || goalAchieved === null) {
+    return { status: "unknown", delta: null, target };
+  }
+  const current = comparison.current as number;
+  const delta = current - target;
+  if (goalAchieved) {
+    return { status: "achieved", delta, target };
+  }
+  const deficit = Math.max(0, target - current);
+  const ratio = target > 0 ? deficit / target : 1;
+  return {
+    status: ratio < 0.1 ? "near" : "needsWork",
+    delta,
+    target,
+  };
+}
+
+export type StatGaugeProps = {
   comparisons: GaugeComparison[];
   baseComparisons: GaugeComparison[];
   statsUnavailable: boolean;
   tierLabel: (tier: GaugeTier) => string;
+  onSelectMetric?: (key: string) => void;
 };
 
-export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tierLabel }: StatGaugeProps) {
-  const { t } = useLanguage();
+export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tierLabel, onSelectMetric }: StatGaugeProps) {
+  const { t, language } = useLanguage();
   const summary = summarizeComparisons(comparisons, statsUnavailable);
+  const gaugeUi = uiDictionary({
+    statusAchieved: "ui.pages_Home.statGauge.statusAchieved",
+    statusNear: "ui.pages_Home.statGauge.statusNear",
+    statusNeedsWork: "ui.pages_Home.statGauge.statusNeedsWork",
+    deltaExact: "ui.pages_Home.statGauge.deltaExact",
+    jumpToUpgrade: "ui.pages_Home.statGauge.jumpToUpgrade",
+  })[language];
 
   if (summary.kind === "unavailable") {
     return <p data-testid="stat-gauge-message" className="mt-6 border-l-2 border-amber-800 pl-3 text-sm leading-6 text-stone-700">{t("comparisonPending")}</p>;
@@ -122,23 +158,97 @@ export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tier
             ...(baseTargets ? GAUGE_TIERS.map((tier) => baseTargets[tier]) : []),
           ]);
           const currentPercent = hasCurrent ? gaugePercent(comparison.current as number, maximum) : null;
+          const rowStatus = evaluateGaugeRowStatus(comparison);
+          const digits = comparison.unit === "%" ? 1 : 0;
+          const statusLabel =
+            rowStatus.status === "achieved"
+              ? gaugeUi.statusAchieved
+              : rowStatus.status === "near"
+                ? gaugeUi.statusNear
+                : rowStatus.status === "needsWork"
+                  ? gaugeUi.statusNeedsWork
+                  : t("gaugeUnknown");
+          const deltaText =
+            rowStatus.delta === null
+              ? ""
+              : Math.abs(rowStatus.delta) < (digits === 1 ? 0.05 : 0.5)
+                ? gaugeUi.deltaExact
+                : rowStatus.delta > 0
+                  ? uiFormat("ui.pages_Home.statGauge.deltaAhead", { delta: rowStatus.delta.toFixed(digits), unit: comparison.unit }, language)
+                  : uiFormat("ui.pages_Home.statGauge.deltaShort", { delta: Math.abs(rowStatus.delta).toFixed(digits), unit: comparison.unit }, language);
+          const currentText = hasCurrent ? comparison.currentDisplay : t("gaugeMissing");
+          const meterValueText = uiFormat(
+            "ui.pages_Home.statGauge.meterValueText",
+            { current: currentText, target: String(rowStatus.target), unit: comparison.unit, status: statusLabel },
+            language,
+          );
+
           return (
             <li key={comparison.key} className="py-4" data-testid={`stat-gauge-row-${comparison.key}`}>
-              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <p className="font-serif text-base font-semibold text-stone-900">{comparison.label}</p>
-                <p className="text-sm font-semibold text-stone-900" data-testid="stat-gauge-current">
-                  <span className="detail-mono mr-2 text-[11px] font-normal text-stone-500">{t("current")}</span>
-                  {hasCurrent ? comparison.currentDisplay : t("gaugeMissing")}
-                </p>
+              <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5">
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="font-serif text-base font-semibold text-stone-900">{comparison.label}</p>
+                  <span
+                    data-testid={`stat-gauge-status-${comparison.key}`}
+                    data-status={rowStatus.status}
+                    className={cn(
+                      "inline-flex items-center gap-1 border px-1.5 py-0.5 text-[11px] font-semibold",
+                      rowStatus.status === "achieved"
+                        ? "border-emerald-700/30 bg-emerald-50 text-emerald-800"
+                        : rowStatus.status === "near"
+                          ? "border-amber-700/40 bg-amber-50 text-amber-900"
+                          : rowStatus.status === "needsWork"
+                            ? "border-rose-700/30 bg-rose-50 text-rose-800"
+                            : "border-stone-300 bg-stone-100 text-stone-600",
+                    )}
+                  >
+                    {rowStatus.status === "achieved" && <CheckCircle2 className="h-3 w-3 shrink-0" aria-hidden="true" />}
+                    {rowStatus.status === "near" && <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden="true" />}
+                    {rowStatus.status === "needsWork" && <AlertCircle className="h-3 w-3 shrink-0" aria-hidden="true" />}
+                    <span>{statusLabel}</span>
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="text-sm font-semibold text-stone-900" data-testid="stat-gauge-current">
+                    <span className="detail-mono mr-2 text-[11px] font-normal text-stone-500">{t("current")}</span>
+                    {currentText}
+                  </p>
+                  {deltaText && (
+                    <span className="text-xs text-stone-600" data-testid={`stat-gauge-delta-${comparison.key}`}>
+                      {deltaText}
+                    </span>
+                  )}
+                  {onSelectMetric && (rowStatus.status === "near" || rowStatus.status === "needsWork") && (
+                    <button
+                      type="button"
+                      onClick={() => onSelectMetric(comparison.key)}
+                      data-testid={`stat-gauge-jump-${comparison.key}`}
+                      className="inline-flex min-h-7 items-center gap-1 border border-stone-400 bg-stone-50 px-2 text-[11px] font-medium text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100"
+                    >
+                      <ArrowDownRight className="h-3 w-3" aria-hidden="true" />
+                      {gaugeUi.jumpToUpgrade}
+                    </button>
+                  )}
+                </div>
               </div>
 
-              <div aria-hidden="true" className="relative mt-3 h-3 border border-stone-300 bg-stone-100" data-testid="stat-gauge-bar">
+              <div
+                role="meter"
+                aria-label={comparison.label}
+                aria-valuemin={0}
+                aria-valuemax={maximum}
+                aria-valuenow={hasCurrent ? (comparison.current as number) : 0}
+                aria-valuetext={meterValueText}
+                className="relative mt-3 h-3 border border-stone-300 bg-stone-100"
+                data-testid="stat-gauge-bar"
+              >
                 {currentPercent !== null && (
-                  <span className="absolute inset-y-0 left-0 bg-amber-800/25" style={{ width: `${currentPercent}%` }} />
+                  <span aria-hidden="true" className="absolute inset-y-0 left-0 bg-amber-800/25" style={{ width: `${currentPercent}%` }} />
                 )}
                 {baseTargets && GAUGE_TIERS.map((tier) => (
                   <span
                     key={`base-${tier}`}
+                    aria-hidden="true"
                     data-testid="stat-gauge-base-mark"
                     className="absolute -inset-y-1 border-l-2 border-dotted border-stone-400"
                     style={{ left: `${gaugePercent(baseTargets[tier], maximum)}%` }}
@@ -147,6 +257,7 @@ export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tier
                 {GAUGE_TIERS.map((tier) => (
                   <span
                     key={tier}
+                    aria-hidden="true"
                     data-testid="stat-gauge-mark"
                     className={cn("absolute -inset-y-1 border-l-2", tier === "厳選" ? "border-stone-900" : tier === "目標" ? "border-amber-800" : "border-stone-500")}
                     style={{ left: `${gaugePercent(comparison.targets[tier], maximum)}%` }}
@@ -154,6 +265,7 @@ export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tier
                 ))}
                 {currentPercent !== null && (
                   <span
+                    aria-hidden="true"
                     data-testid="stat-gauge-marker"
                     className="absolute -inset-y-1.5 w-1 -translate-x-1/2 bg-stone-950"
                     style={{ left: `${currentPercent}%` }}

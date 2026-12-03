@@ -114,7 +114,10 @@ describe("A1 全体の到達と異常系", () => {
     }
     // 右端は旧厳選175×1.1。旧厳選の目印は100%未満に描かれる。
     expect(Math.max(...within(row).getAllByTestId("stat-gauge-base-mark").map(leftPercent))).toBeCloseTo((175 / 192.5) * 100);
-    expect(within(row).getByTestId("stat-gauge-bar").getAttribute("aria-hidden")).toBe("true");
+    const meter = within(row).getByTestId("stat-gauge-bar");
+    expect(meter.getAttribute("role")).toBe("meter");
+    expect(meter.getAttribute("aria-valuenow")).toBe("150");
+    expect(meter.getAttribute("aria-valuetext")).toContain("150");
   });
 });
 
@@ -202,5 +205,43 @@ describe("A3 次の強化", () => {
     cleanup();
     renderUpgrades({ recommendations: [], hasComparisons: false });
     expect(screen.getByText(/比較可能な固定目標値が登録されていません/)).toBeTruthy();
+  });
+});
+
+describe("Phase 2-3: StatGauge の3状態・差分・meter・強化ジャンプ", () => {
+  beforeEach(() => window.localStorage.setItem("starrail-build-advisor.language", "ja"));
+  afterEach(() => cleanup());
+
+  it("達成 / あと少し (<10%) / 要改善 (>=10%) のバッジ・差分・role=meter・別ボタンのジャンプを出し、行全体のクリックには反応しない", () => {
+    const met = comparison("atk", 2200, [1800, 2000, 2400], { "妥協": true, "目標": true, "厳選": false }, "");
+    const near = comparison("critRate", 75, [60, 80, 90], { "妥協": true, "目標": false, "厳選": false }, "%");
+    const needs = comparison("critDmg", 140, [130, 180, 210], { "妥協": true, "目標": false, "厳選": false }, "%");
+    const jumped: string[] = [];
+
+    renderGauge({
+      comparisons: [met, near, needs],
+      onSelectMetric: (key: string) => jumped.push(key),
+    });
+
+    expect(screen.getByTestId("stat-gauge-status-atk").getAttribute("data-status")).toBe("achieved");
+    expect(screen.getByTestId("stat-gauge-status-atk").textContent).toBe("達成");
+    expect(screen.getByTestId("stat-gauge-delta-atk").textContent).toBe("目標より +200");
+    expect(screen.queryByTestId("stat-gauge-jump-atk")).toBeNull();
+
+    expect(screen.getByTestId("stat-gauge-status-critRate").getAttribute("data-status")).toBe("near");
+    expect(screen.getByTestId("stat-gauge-status-critRate").textContent).toBe("あと少し");
+    expect(screen.getByTestId("stat-gauge-delta-critRate").textContent).toBe("目標まであと 5.0%");
+
+    expect(screen.getByTestId("stat-gauge-status-critDmg").getAttribute("data-status")).toBe("needsWork");
+    expect(screen.getByTestId("stat-gauge-status-critDmg").textContent).toBe("要改善");
+    expect(screen.getByTestId("stat-gauge-delta-critDmg").textContent).toBe("目標まであと 40.0%");
+
+    // 行そのものをクリックしてもジャンプしない
+    fireEvent.click(screen.getByTestId("stat-gauge-row-critDmg"));
+    expect(jumped).toEqual([]);
+
+    // 別ボタンを押したときだけ onSelectMetric が呼ばれる
+    fireEvent.click(screen.getByTestId("stat-gauge-jump-critDmg"));
+    expect(jumped).toEqual(["critDmg"]);
   });
 });

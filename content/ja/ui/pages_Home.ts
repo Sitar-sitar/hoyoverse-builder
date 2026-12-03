@@ -660,5 +660,88 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.statusAchieved",
+    "ja": "達成",
+    "context": "StatGauge row badge when target is achieved",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.statusNear",
+    "ja": "あと少し",
+    "context": "StatGauge row badge when < 10% below target",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.statusNeedsWork",
+    "ja": "要改善",
+    "context": "StatGauge row badge when >= 10% below target",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.deltaAhead",
+    "ja": "目標より +{delta}{unit}",
+    "context": "StatGauge delta text when above target",
+    "audience": "public",
+    "placeholders": {
+      "delta": "string",
+      "unit": "string"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.deltaExact",
+    "ja": "目標ちょうど",
+    "context": "StatGauge delta text when equal to target",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.deltaShort",
+    "ja": "目標まであと {delta}{unit}",
+    "context": "StatGauge delta text when below target",
+    "audience": "public",
+    "placeholders": {
+      "delta": "string",
+      "unit": "string"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.jumpToUpgrade",
+    "ja": "強化提案を見る",
+    "context": "StatGauge separate button to jump to matching UpgradePriorities card",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.statGauge.meterValueText",
+    "ja": "{current} / 目標 {target}{unit}（{status}）",
+    "context": "StatGauge aria-valuetext string",
+    "audience": "public",
+    "placeholders": {
+      "current": "string",
+      "target": "string",
+      "unit": "string",
+      "status": "string"
+    },
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
