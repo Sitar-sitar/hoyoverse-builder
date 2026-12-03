@@ -5,7 +5,11 @@ import { LanguageProvider } from "@/contexts/LanguageContext";
 import TranslationFeedback from "./TranslationFeedback";
 import React from "react";
 
-const mocks = vi.hoisted(() => ({ mutate: vi.fn() }));
+const mocks = vi.hoisted(() => ({ mutate: vi.fn(), toastSuccess: vi.fn() }));
+
+vi.mock("sonner", () => ({
+  toast: { success: mocks.toastSuccess },
+}));
 
 vi.mock("@/lib/trpc", () => ({
   trpc: {
@@ -22,6 +26,7 @@ describe("翻訳フィードバック画面", () => {
     window.localStorage.setItem("starrail-build-advisor.language", "en");
     window.history.replaceState({}, "", "/feedback?source=/");
     mocks.mutate.mockReset();
+    mocks.toastSuccess.mockReset();
     mocks.mutate.mockImplementation((_input, options) => options?.onSuccess?.({ success: true }));
   });
 
@@ -39,17 +44,25 @@ describe("翻訳フィードバック画面", () => {
     fireEvent.click(screen.getByRole("button", { name: "Send feedback" }));
     expect(mocks.mutate).toHaveBeenCalledWith(expect.objectContaining({ locale: "en", pagePath: "/", suggestedText: "Use a consistent title." }), expect.any(Object));
     expect(screen.getByRole("status").textContent).toContain("Your report has been received");
+    expect(mocks.toastSuccess).toHaveBeenCalledTimes(1);
 
     fireEvent.click(screen.getByRole("button", { name: "简体中文" }));
     expect(screen.getByRole("heading", { name: "帮助改进翻译" })).toBeTruthy();
     expect(window.localStorage.getItem("starrail-build-advisor.language")).toBe("zh-CN");
   });
 
-  it("更新履歴からの報告を対象画面として保存する", () => {
+  it("更新履歴・図鑑・用語集からの報告を対象画面として保存する", () => {
     window.history.replaceState({}, "", "/feedback?source=/updates");
-    render(<LanguageProvider enabledLanguages={["ja", "en", "zh-CN"]}><TranslationFeedback /></LanguageProvider>);
+    const updates = render(<LanguageProvider enabledLanguages={["ja", "en", "zh-CN"]}><TranslationFeedback /></LanguageProvider>);
     fireEvent.change(screen.getByLabelText("Suggested wording"), { target: { value: "Make this label clearer." } });
     fireEvent.click(screen.getByRole("button", { name: "Send feedback" }));
     expect(mocks.mutate).toHaveBeenCalledWith(expect.objectContaining({ pagePath: "/updates" }), expect.any(Object));
+    updates.unmount();
+
+    window.history.replaceState({}, "", "/feedback?source=/glossary");
+    render(<LanguageProvider enabledLanguages={["ja", "en", "zh-CN"]}><TranslationFeedback /></LanguageProvider>);
+    fireEvent.change(screen.getByLabelText("Suggested wording"), { target: { value: "Update glossary label." } });
+    fireEvent.click(screen.getByRole("button", { name: "Send feedback" }));
+    expect(mocks.mutate).toHaveBeenCalledWith(expect.objectContaining({ pagePath: "/glossary" }), expect.any(Object));
   });
 });

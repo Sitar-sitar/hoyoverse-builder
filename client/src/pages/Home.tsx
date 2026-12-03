@@ -23,6 +23,7 @@ import CharacterQuickPreviewSheet from "@/components/CharacterQuickPreviewSheet"
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { ProfileSetupGuide } from "@/components/ProfileSetupGuide";
 import SiteHeader from "@/components/SiteHeader";
+import TranslationFeedbackModal from "@/components/TranslationFeedbackModal";
 import PartyFormation, { type FormationBaseTarget, type FormationLabels, type FormationOption, type PartyMemberPreviewSelection } from "@/components/variants/PartyFormation";
 import ProgressionStepper from "@/components/variants/ProgressionStepper";
 import TopPortal from "@/components/variants/TopPortal";
@@ -741,6 +742,9 @@ export default function Home() {
         </section>
       )}
     </main>
+    <footer className="container flex flex-wrap items-center justify-end gap-3 border-t border-stone-300 py-5">
+      <TranslationFeedbackModal pagePath="/" triggerTestId="home-footer-feedback-trigger" />
+    </footer>
     {previewTarget && (
       <CharacterQuickPreviewSheet
         open

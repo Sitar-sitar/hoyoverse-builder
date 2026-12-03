@@ -6,6 +6,7 @@ import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { selectPresentation } from "@/content/presentation";
 import PartyAppearances from "@/components/PartyAppearances";
 import SiteHeader from "@/components/SiteHeader";
+import TranslationFeedbackModal from "@/components/TranslationFeedbackModal";
 import CatalogShelf, { SHELF_SECTION_IDS, shelfBatchOptions, shelfEntries, type ShelfSort, type ShelfStatusFilter } from "@/components/variants/CatalogShelf";
 import PartyFormation, { type FormationOption } from "@/components/variants/PartyFormation";
 import ProgressionStepper, { type ProgressionProfile } from "@/components/variants/ProgressionStepper";
@@ -305,6 +306,11 @@ export default function CharacterCatalog() {
               {reference.status === "reviewed" && <CheckCircle2 className="h-3.5 w-3.5" />}
               {reference.status === "reviewed" ? uiFormat("ui.pages_CharacterCatalog_displayflow1.display2", {v0:String(copy.reviewed),v1:String(copy.batch),v2:String(reference.batch)}) : copy.pending}
             </span>
+            <TranslationFeedbackModal
+              pagePath="/characters"
+              initialOriginalText={reference.name}
+              triggerTestId="catalog-detail-feedback-trigger"
+            />
           </div>
         </div>
         <p className="mt-5 max-w-3xl font-serif text-base leading-7 text-stone-700">{reference.guide.headline}</p>
@@ -812,6 +818,9 @@ export default function CharacterCatalog() {
         </section>
         )}
       </main>
+      <footer className="container flex flex-wrap items-center justify-end gap-3 border-t border-stone-300 py-5">
+        <TranslationFeedbackModal pagePath="/characters" triggerTestId="catalog-footer-feedback-trigger" />
+      </footer>
     </div>
   );
 }

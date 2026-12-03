@@ -3,6 +3,7 @@ import { CONTENT_MANIFEST } from "@/content/manifest";
 import GlossaryText, { glossaryHref } from "@/components/GlossaryText";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import SiteHeader from "@/components/SiteHeader";
+import TranslationFeedbackModal from "@/components/TranslationFeedbackModal";
 import { Input } from "@/components/ui/input";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
@@ -176,7 +177,14 @@ export default function Glossary() {
       <button type="button" onClick={backToList} className="detail-mono mb-4 inline-flex min-h-9 items-center gap-1 text-[11px] text-stone-600 underline-offset-4 hover:underline lg:hidden">
         <ArrowLeft className="h-3.5 w-3.5" />{copy.backToList}
       </button>
-      <h2 ref={headingRef} tabIndex={-1} className="display-serif text-3xl font-bold outline-none sm:text-4xl">{selected.name}</h2>
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <h2 ref={headingRef} tabIndex={-1} className="display-serif text-3xl font-bold outline-none sm:text-4xl">{selected.name}</h2>
+        <TranslationFeedbackModal
+          pagePath="/glossary"
+          initialOriginalText={selected.name}
+          triggerTestId="glossary-detail-feedback-trigger"
+        />
+      </div>
       <dl className="mt-3 flex flex-wrap gap-x-5 gap-y-1 detail-mono text-[10px] text-stone-500">
         <div className="flex gap-1"><dt>{copy.reading}</dt><dd>{selected.reading}</dd></div>
         <div className="flex gap-1"><dt>{copy.category}</dt><dd>{categoryLabel.get(selected.category) ?? selected.category}</dd></div>
@@ -269,6 +277,9 @@ export default function Glossary() {
           </div>
         )}
       </main>
+      <footer className="container flex flex-wrap items-center justify-end gap-3 border-t border-stone-300 py-5">
+        <TranslationFeedbackModal pagePath="/glossary" triggerTestId="glossary-footer-feedback-trigger" />
+      </footer>
     </div>
   );
 }
