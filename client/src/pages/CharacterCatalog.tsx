@@ -14,10 +14,12 @@ import { Input } from "@/components/ui/input";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { applyCatalogGameSwitch, buildCatalogUrl, parseCatalogUrl, type CatalogGameId, type CatalogUrlState } from "@/lib/catalogUrl";
 import { matchesSearchQuery, normalizeSearchText } from "@/lib/searchNormalize";
+import { useUserRoster } from "@/lib/userRoster";
 import { cn } from "@/lib/utils";
 import { trpc } from "@/lib/trpc";
-import { ArrowLeft, BookOpen, CheckCircle2, Loader2, Search, Users } from "lucide-react";
+import { ArrowLeft, BookOpen, Check, CheckCircle2, Copy, Loader2, Search, Star, Users } from "lucide-react";
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import { toast } from "sonner";
 import { Link } from "wouter";
 
 type GameId = CatalogGameId;
@@ -109,10 +111,15 @@ export default function CharacterCatalog() {
   const [statusFilter, setStatusFilter] = useState<ShelfStatusFilter>(initialState.status);
   const [batchFilter, setBatchFilter] = useState<number | null>(initialState.batch);
   const [sortOrder, setSortOrder] = useState<ShelfSort>(initialState.sort);
+  const [ownedOnly, setOwnedOnly] = useState<boolean>(Boolean(initialState.owned));
+  const [favOnly, setFavOnly] = useState<boolean>(Boolean(initialState.fav));
+  const [importDraft, setImportDraft] = useState("");
+  const [importStatus, setImportStatus] = useState<{ tone: "ok" | "error"; text: string } | null>(null);
   const [notFound, setNotFound] = useState(false);
   const [openerName, setOpenerName] = useState("");
   const searchRef = useRef<HTMLInputElement>(null);
   const qDebounceRef = useRef<number | null>(null);
+  const roster = useUserRoster();
   const urlStateRef = useRef<CatalogUrlState>({
     game,
     character: selectedName,
@@ -120,6 +127,8 @@ export default function CharacterCatalog() {
     status: statusFilter,
     batch: batchFilter,
     sort: sortOrder,
+    owned: ownedOnly,
+    fav: favOnly,
   });
   urlStateRef.current = {
     game,
@@ -128,6 +137,8 @@ export default function CharacterCatalog() {
     status: statusFilter,
     batch: batchFilter,
     sort: sortOrder,
+    owned: ownedOnly,
+    fav: favOnly,
   };
 
   function writeUrl(nextState: CatalogUrlState, mode: "push" | "replace", includeShelf = isShelf) {
@@ -142,17 +153,30 @@ export default function CharacterCatalog() {
   const catalog = useMemo(() => selectPresentation(catalogQuery.data), [catalogQuery.data]);
   const entries = catalog?.games[game] ?? [];
   const batchOptions = useMemo(() => shelfBatchOptions(entries), [entries]);
+  const identityKeyByName = useMemo(
+    () => new Map(entries.map((entry) => [entry.name, (entry as { identityKey?: string | null }).identityKey ?? null])),
+    [entries]
+  );
   const filteredEntries = useMemo(() => {
     const keyword = normalizeSearchText(filter);
-    if (!keyword) return entries;
-    return entries.filter((entry) => normalizeSearchText(entry.name).includes(keyword));
-  }, [entries, filter]);
+    return entries.filter((entry) => {
+      if (keyword && !matchesSearchQuery([entry.name], filter)) return false;
+      const key = (entry as { identityKey?: string | null }).identityKey ?? null;
+      if (ownedOnly && !roster.isOwned(key)) return false;
+      if (favOnly && !roster.isFavorite(key)) return false;
+      return true;
+    });
+  }, [entries, filter, ownedOnly, favOnly, roster]);
   const shelfVisibleEntries = useMemo(
     () => shelfEntries(entries, { keyword: filter, status: statusFilter, batch: batchFilter, sort: sortOrder }),
     [entries, filter, statusFilter, batchFilter, sortOrder],
   );
   const hasShelfFilters = Boolean(filter.trim()) || statusFilter !== "all" || batchFilter !== null;
-  const hasLegacyFilters = Boolean(filter.trim());
+  const hasLegacyFilters = Boolean(filter.trim()) || ownedOnly || favOnly;
+  const gameOwnedCount = useMemo(
+    () => entries.filter((entry) => roster.isOwned((entry as { identityKey?: string | null }).identityKey ?? null)).length,
+    [entries, roster]
+  );
 
   useEffect(() => {
     const onPopState = () => {
@@ -167,6 +191,8 @@ export default function CharacterCatalog() {
       setStatusFilter(next.status);
       setBatchFilter(next.batch);
       setSortOrder(next.sort);
+      setOwnedOnly(Boolean(next.owned));
+      setFavOnly(Boolean(next.fav));
       setNotFound(false);
       setOpenerName("");
     };
@@ -224,6 +250,14 @@ export default function CharacterCatalog() {
   );
   const reference = selectPresentation(referenceQuery.data);
 
+  const selectedEntry = useMemo(
+    () => entries.find((entry) => entry.name === (reference?.name ?? selectedName)) ?? null,
+    [entries, reference?.name, selectedName]
+  );
+  const selectedIdentityKey = (selectedEntry as { identityKey?: string | null } | null)?.identityKey ?? null;
+  const selectedIsOwned = roster.isOwned(selectedIdentityKey);
+  const selectedIsFavorite = roster.isFavorite(selectedIdentityKey);
+
   const detail = reference ? (
     <div className="space-y-8">
       <section className="paper-card border border-stone-300 p-5 sm:p-7">
@@ -232,10 +266,46 @@ export default function CharacterCatalog() {
             <p className="detail-mono text-[9px] text-stone-500">{GAMES[game].short} / {reference.guide.profileId ?? resolveUiText("ui.pages_CharacterCatalog_displayflow1.display1")}</p>
             <h2 className="display-serif mt-2 text-3xl font-bold sm:text-4xl">{reference.name}</h2>
           </div>
-          <span className={cn("inline-flex items-center gap-1.5 border px-2.5 py-1 detail-mono text-[9px]", reference.status === "reviewed" ? "border-emerald-700 text-emerald-800" : "border-stone-400 text-stone-500")}>
-            {reference.status === "reviewed" && <CheckCircle2 className="h-3.5 w-3.5" />}
-            {reference.status === "reviewed" ? uiFormat("ui.pages_CharacterCatalog_displayflow1.display2", {v0:String(copy.reviewed),v1:String(copy.batch),v2:String(reference.batch)}) : copy.pending}
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            {selectedIdentityKey && (
+              <>
+                <button
+                  type="button"
+                  data-testid="catalog-detail-owned-toggle"
+                  aria-pressed={selectedIsOwned}
+                  onClick={() => roster.toggleOwned(selectedIdentityKey)}
+                  className={cn(
+                    "detail-mono inline-flex min-h-9 items-center gap-1.5 border px-2.5 py-1 text-[10px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700",
+                    selectedIsOwned
+                      ? "border-emerald-700 bg-emerald-50 text-emerald-800 dark:border-emerald-500 dark:bg-emerald-950/60 dark:text-emerald-200"
+                      : "border-stone-400 text-stone-700 hover:border-stone-900 dark:border-stone-600 dark:text-stone-200"
+                  )}
+                >
+                  <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                  {resolveUiText(selectedIsOwned ? "ui.pages_CharacterCatalog.dictionary1.toggleOwnedRemove" : "ui.pages_CharacterCatalog.dictionary1.toggleOwnedAdd")}
+                </button>
+                <button
+                  type="button"
+                  data-testid="catalog-detail-favorite-toggle"
+                  aria-pressed={selectedIsFavorite}
+                  aria-label={resolveUiText(selectedIsFavorite ? "ui.pages_CharacterCatalog.dictionary1.favoriteRemove" : "ui.pages_CharacterCatalog.dictionary1.favoriteAdd")}
+                  onClick={() => roster.toggleFavorite(selectedIdentityKey)}
+                  className={cn(
+                    "inline-flex min-h-9 min-w-9 items-center justify-center border px-2 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700",
+                    selectedIsFavorite
+                      ? "border-amber-600 bg-amber-50 text-amber-800 dark:border-amber-400 dark:bg-amber-950/60 dark:text-amber-200"
+                      : "border-stone-400 text-stone-600 hover:border-stone-900 dark:border-stone-600 dark:text-stone-300"
+                  )}
+                >
+                  <Star className={cn("h-4 w-4", selectedIsFavorite && "fill-current")} aria-hidden="true" />
+                </button>
+              </>
+            )}
+            <span className={cn("inline-flex items-center gap-1.5 border px-2.5 py-1 detail-mono text-[9px]", reference.status === "reviewed" ? "border-emerald-700 text-emerald-800" : "border-stone-400 text-stone-500")}>
+              {reference.status === "reviewed" && <CheckCircle2 className="h-3.5 w-3.5" />}
+              {reference.status === "reviewed" ? uiFormat("ui.pages_CharacterCatalog_displayflow1.display2", {v0:String(copy.reviewed),v1:String(copy.batch),v2:String(reference.batch)}) : copy.pending}
+            </span>
+          </div>
         </div>
         <p className="mt-5 max-w-3xl font-serif text-base leading-7 text-stone-700">{reference.guide.headline}</p>
       </section>
@@ -309,6 +379,8 @@ export default function CharacterCatalog() {
             language={language}
             tone="light"
             labels={{ select: copy.partySelect, members: copy.partyMembers, synergy: copy.synergy, targets: copy.partyTargets, version: copy.partyVersion, dataAsOf: copy.partyDataAsOf, updated: copy.partyUpdated, source: copy.partySource, community: copy.partyCommunity, checked: copy.partyChecked, noData: copy.partyNone }}
+            ownedKeys={roster.ownedSet}
+            identityKeyByName={identityKeyByName}
           />
         ) : (
         <div className="mt-4 grid gap-4 xl:grid-cols-3">
@@ -394,18 +466,58 @@ export default function CharacterCatalog() {
     writeUrl({ ...urlStateRef.current, sort: nextSort }, "replace", true);
   };
 
+  const toggleOwnedFilter = () => {
+    const next = !ownedOnly;
+    setOwnedOnly(next);
+    writeUrl({ ...urlStateRef.current, owned: next }, "replace", isShelf);
+  };
+
+  const toggleFavFilter = () => {
+    const next = !favOnly;
+    setFavOnly(next);
+    writeUrl({ ...urlStateRef.current, fav: next }, "replace", isShelf);
+  };
+
+  const handleCopyRosterBackup = async () => {
+    const json = roster.exportJson();
+    try {
+      await navigator.clipboard?.writeText(json);
+    } catch {
+      // Fallback: fill import box for manual copy if clipboard unavailable
+      setImportDraft(json);
+    }
+    toast.success(resolveUiText("ui.pages_CharacterCatalog.dictionary1.copiedToast"));
+  };
+
+  const handleApplyRosterImport = () => {
+    const result = roster.importJson(importDraft);
+    if (!result.ok) {
+      setImportStatus({ tone: "error", text: resolveUiText("ui.pages_CharacterCatalog.dictionary1.importError") });
+      return;
+    }
+    const text = uiFormat(
+      "ui.pages_CharacterCatalog.dictionary1.importSuccess",
+      { owned: result.ownedCount, favorites: result.favoriteCount },
+      language
+    );
+    setImportStatus({ tone: "ok", text });
+    toast.success(text);
+  };
+
   const clearAllFilters = () => {
     if (qDebounceRef.current !== null) {
       window.clearTimeout(qDebounceRef.current);
       qDebounceRef.current = null;
     }
     setFilter("");
+    setOwnedOnly(false);
+    setFavOnly(false);
     if (isShelf) {
       setStatusFilter("all");
       setBatchFilter(null);
-      writeUrl({ ...urlStateRef.current, q: "", status: "all", batch: null }, "replace", true);
+      writeUrl({ ...urlStateRef.current, q: "", status: "all", batch: null, owned: false, fav: false }, "replace", true);
     } else {
-      writeUrl({ ...urlStateRef.current, q: "" }, "replace", false);
+      writeUrl({ ...urlStateRef.current, q: "", owned: false, fav: false }, "replace", false);
     }
   };
 
@@ -531,6 +643,38 @@ export default function CharacterCatalog() {
               />
             </div>
 
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+              <p className="detail-mono text-[10px] text-stone-600" data-testid="catalog-owned-count">
+                {uiFormat("ui.pages_CharacterCatalog.dictionary1.ownedCount", { owned: gameOwnedCount, total: entries.length }, language)}
+              </p>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <button
+                  type="button"
+                  data-testid="catalog-filter-owned"
+                  aria-pressed={ownedOnly}
+                  onClick={toggleOwnedFilter}
+                  className={cn(
+                    "detail-mono min-h-9 border px-2 text-[10px] transition-colors",
+                    ownedOnly ? "border-stone-900 bg-stone-900 text-stone-50" : "border-stone-300 text-stone-700 hover:border-stone-700"
+                  )}
+                >
+                  {resolveUiText("ui.pages_CharacterCatalog.dictionary1.ownedFilter")}
+                </button>
+                <button
+                  type="button"
+                  data-testid="catalog-filter-fav"
+                  aria-pressed={favOnly}
+                  onClick={toggleFavFilter}
+                  className={cn(
+                    "detail-mono min-h-9 border px-2 text-[10px] transition-colors",
+                    favOnly ? "border-amber-700 bg-amber-800 text-stone-50" : "border-stone-300 text-stone-700 hover:border-stone-700"
+                  )}
+                >
+                  {resolveUiText("ui.pages_CharacterCatalog.dictionary1.favoriteFilter")}
+                </button>
+              </div>
+            </div>
+
             <div className="mt-3 max-h-[560px] overflow-y-auto border-y border-stone-300">
               {catalogQuery.isLoading && <div className="flex items-center gap-2 px-3 py-5 text-xs text-stone-500"><Loader2 className="h-4 w-4 animate-spin" />{resolveUiText("ui.pages_CharacterCatalog_brand1.literal4")}</div>}
               {!catalogQuery.isLoading && filteredEntries.length === 0 && (
@@ -547,20 +691,108 @@ export default function CharacterCatalog() {
                   )}
                 </div>
               )}
-              {filteredEntries.map((entry) => (
-                <button
-                  key={`${entry.game}:${entry.name}`}
-                  type="button"
-                  onClick={() => selectLegacyCharacter(entry.name)}
-                  className={cn("flex w-full items-center justify-between gap-3 border-b border-stone-200 px-3 py-3 text-left transition-colors last:border-b-0", selectedName === entry.name ? "bg-stone-900 text-white" : "hover:bg-stone-100")}
-                >
-                  <span className="text-sm font-semibold">{entry.name}</span>
-                  <span className={cn("detail-mono shrink-0 text-[8px]", selectedName === entry.name ? "text-stone-300" : entry.status === "reviewed" ? "text-emerald-800" : "text-stone-400")}>
-                    {entry.status === "reviewed" ? uiFormat("ui.pages_CharacterCatalog_displayflow1.display3", {v0:String(entry.batch)}) : resolveUiText("ui.pages_CharacterCatalog_displayflow1.display4")}
-                  </span>
-                </button>
-              ))}
+              {filteredEntries.map((entry) => {
+                const key = (entry as { identityKey?: string | null }).identityKey ?? null;
+                const isSelected = selectedName === entry.name;
+                const entryOwned = roster.isOwned(key);
+                const entryFav = roster.isFavorite(key);
+                return (
+                  <div
+                    key={`${entry.game}:${entry.name}`}
+                    className={cn(
+                      "flex items-center border-b border-stone-200 transition-colors last:border-b-0",
+                      isSelected ? "bg-stone-900 text-white" : "hover:bg-stone-100"
+                    )}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => selectLegacyCharacter(entry.name)}
+                      className="flex min-w-0 flex-1 items-center justify-between gap-2 px-3 py-3 text-left"
+                    >
+                      <span className="flex min-w-0 items-center gap-1.5">
+                        <span className="truncate text-sm font-semibold">{entry.name}</span>
+                        {entryOwned && (
+                          <span
+                            className={cn(
+                              "detail-mono shrink-0 border px-1 py-0.5 text-[9px]",
+                              isSelected ? "border-emerald-300/60 text-emerald-200" : "border-emerald-700/40 text-emerald-800"
+                            )}
+                          >
+                            {resolveUiText("ui.pages_CharacterCatalog.dictionary1.ownedBadge")}
+                          </span>
+                        )}
+                      </span>
+                      <span className={cn("detail-mono shrink-0 text-[8px]", isSelected ? "text-stone-300" : entry.status === "reviewed" ? "text-emerald-800" : "text-stone-400")}>
+                        {entry.status === "reviewed" ? uiFormat("ui.pages_CharacterCatalog_displayflow1.display3", {v0:String(entry.batch)}) : resolveUiText("ui.pages_CharacterCatalog_displayflow1.display4")}
+                      </span>
+                    </button>
+                    {key && (
+                      <button
+                        type="button"
+                        data-testid={`catalog-fav-${entry.name}`}
+                        aria-pressed={entryFav}
+                        aria-label={`${entry.name} ${resolveUiText(entryFav ? "ui.pages_CharacterCatalog.dictionary1.favoriteRemove" : "ui.pages_CharacterCatalog.dictionary1.favoriteAdd")}`}
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          roster.toggleFavorite(key);
+                        }}
+                        className={cn(
+                          "inline-flex min-h-10 min-w-10 shrink-0 items-center justify-center pr-2 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700",
+                          entryFav
+                            ? isSelected ? "text-amber-300" : "text-amber-600"
+                            : isSelected ? "text-stone-300 hover:text-white" : "text-stone-400 hover:text-stone-700"
+                        )}
+                      >
+                        <Star className={cn("h-4 w-4", entryFav && "fill-current")} aria-hidden="true" />
+                      </button>
+                    )}
+                  </div>
+                );
+              })}
             </div>
+
+            <details className="mt-4 border border-stone-300 bg-stone-50/70 p-3 text-xs" data-testid="catalog-roster-backup">
+              <summary className="detail-mono cursor-pointer text-[10px] font-semibold text-stone-700">
+                {resolveUiText("ui.pages_CharacterCatalog.dictionary1.backupTitle")}
+              </summary>
+              <div className="mt-3 space-y-2.5">
+                <button
+                  type="button"
+                  onClick={() => void handleCopyRosterBackup()}
+                  className="detail-mono inline-flex min-h-9 w-full items-center justify-center gap-1.5 border border-stone-400 bg-white px-2.5 py-1.5 text-[10px] text-stone-800 hover:border-stone-900"
+                >
+                  <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                  {resolveUiText("ui.pages_CharacterCatalog.dictionary1.exportCopy")}
+                </button>
+                <div className="space-y-1.5">
+                  <textarea
+                    value={importDraft}
+                    onChange={(event) => {
+                      setImportDraft(event.target.value);
+                      if (importStatus) setImportStatus(null);
+                    }}
+                    rows={3}
+                    aria-label={resolveUiText("ui.pages_CharacterCatalog.dictionary1.importLabel")}
+                    className="w-full border border-stone-400 bg-white p-2 font-mono text-[11px] text-stone-900 focus-visible:outline-2 focus-visible:outline-amber-700"
+                  />
+                  <button
+                    type="button"
+                    onClick={handleApplyRosterImport}
+                    className="detail-mono inline-flex min-h-9 w-full items-center justify-center border border-stone-900 bg-stone-900 px-2.5 py-1.5 text-[10px] text-stone-50 hover:bg-amber-900"
+                  >
+                    {resolveUiText("ui.pages_CharacterCatalog.dictionary1.importApply")}
+                  </button>
+                  {importStatus && (
+                    <p
+                      data-testid="catalog-roster-import-status"
+                      className={cn("text-[11px]", importStatus.tone === "error" ? "text-rose-700" : "text-emerald-800")}
+                    >
+                      {importStatus.text}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </details>
           </aside>
 
           <div className="min-w-0">

@@ -341,5 +341,95 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedFilter": {
+    "text": "Owned only",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteFilter": {
+    "text": "Favorites only",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedCount": {
+    "text": "Owned {owned} / {total}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedBadge": {
+    "text": "Owned",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.toggleOwnedAdd": {
+    "text": "Mark owned",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.toggleOwnedRemove": {
+    "text": "Unmark owned",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteAdd": {
+    "text": "Add to favorites",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteRemove": {
+    "text": "Remove from favorites",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.backupTitle": {
+    "text": "Roster backup",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.exportCopy": {
+    "text": "Copy backup JSON",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.copiedToast": {
+    "text": "Copied roster backup JSON",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importLabel": {
+    "text": "Paste JSON to restore",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importApply": {
+    "text": "Restore",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importSuccess": {
+    "text": "Restored {owned} owned and {favorites} favorites",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importError": {
+    "text": "Invalid roster backup JSON",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

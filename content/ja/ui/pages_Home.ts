@@ -743,5 +743,66 @@ export const sources: SourceText[] = [
     },
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.roster.addDisplayedToOwned",
+    "ja": "表示中のキャラを所持に追加（{count}人）",
+    "context": "Home UID lookup bulk-add displayed characters to owned roster button",
+    "audience": "public",
+    "placeholders": {
+      "count": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.roster.addedDisplayedToast",
+    "ja": "{added}人を所持キャラに追加しました",
+    "context": "Home toast when displayed characters are added to owned roster",
+    "audience": "public",
+    "placeholders": {
+      "added": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.roster.alreadyAllOwnedToast",
+    "ja": "表示中のキャラはすべて所持済みです",
+    "context": "Home toast when displayed characters are already owned",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.roster.showcaseCaveat",
+    "ja": "※公開プロフィール枠に表示中のキャラのみ追加されます",
+    "context": "Home caveat explaining showcase-only character scope",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.party.sufficiency",
+    "ja": "手持ち充足 {owned}/{total}",
+    "context": "PartyFormation owned team sufficiency badge",
+    "audience": "public",
+    "placeholders": {
+      "owned": "number",
+      "total": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.party.unownedMember",
+    "ja": "未所持",
+    "context": "PartyFormation subtle unowned member label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

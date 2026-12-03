@@ -11,6 +11,7 @@ import { resolveCharacterIdentity } from "./characterIdentity";
 export type CharacterReferenceCatalogEntry = {
   game: CatalogGameId;
   name: string;
+  identityKey: string | null;
   status: "reviewed" | "pending";
   batch: number | null;
 };
@@ -54,9 +55,11 @@ function buildReferenceCatalog() {
     game,
     CHARACTER_GUIDE_CATALOG[game].map((name): CharacterReferenceCatalogEntry => {
       const entry = entryByKey.get(`${game}:${name}`);
+      const sourceId = catalogSourceIdFor(game, name);
       return {
         game,
         name,
+        identityKey: sourceId ? `${game}:${sourceId}` : null,
         status: entry?.status ?? "pending",
         batch: entry?.batch ?? null,
       };

@@ -166,4 +166,52 @@ describe("PartyFormation", () => {
     expect(screen.queryByTestId("party-formation")).toBeNull();
     expect(screen.getByText("推奨PTは準備中です。")).toBeTruthy();
   });
+
+  it("所持キャラが1件以上のときだけ手持ち充足バッジと未所持表示を出す", () => {
+    const keyMap = new Map<string, string | null>([
+      ["ホタル", "hsr:1310"],
+      ["ルアン・メェイ", "hsr:1303"],
+      ["霊砂", "hsr:1222"],
+      ["ギャラガー", "hsr:1301"],
+    ]);
+
+    const emptyView = render(
+      <LanguageProvider>
+        <PartyFormation
+          options={options}
+          selectedId="plan-1"
+          onSelect={() => undefined}
+          selectedName="ホタル"
+          baseTargets={[]}
+          language="ja"
+          tone="dark"
+          labels={labels}
+          ownedKeys={new Set()}
+          identityKeyByName={keyMap}
+        />
+      </LanguageProvider>
+    );
+    expect(screen.queryByTestId("party-sufficiency-badge")).toBeNull();
+    expect(screen.queryByText("未所持")).toBeNull();
+    emptyView.unmount();
+
+    render(
+      <LanguageProvider>
+        <PartyFormation
+          options={options}
+          selectedId="plan-1"
+          onSelect={() => undefined}
+          selectedName="ホタル"
+          baseTargets={[]}
+          language="ja"
+          tone="dark"
+          labels={labels}
+          ownedKeys={new Set(["hsr:1310", "hsr:1303"])}
+          identityKeyByName={keyMap}
+        />
+      </LanguageProvider>
+    );
+    expect(screen.getByTestId("party-sufficiency-badge").textContent).toBe("手持ち充足 2/4");
+    expect(screen.getAllByText("未所持")).toHaveLength(2);
+  });
 });

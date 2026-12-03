@@ -11,6 +11,8 @@ export interface CatalogUrlState {
   status: ShelfStatusFilter;
   batch: number | null;
   sort: ShelfSort;
+  owned?: boolean;
+  fav?: boolean;
 }
 
 export function isCatalogGameId(value: string | null): value is CatalogGameId {
@@ -40,7 +42,10 @@ export function parseCatalogUrl(search: string): CatalogUrlState {
   const rawSort = params.get("sort");
   const sort: ShelfSort = rawSort === "batch" || rawSort === "catalog" ? rawSort : "catalog";
 
-  return { game, character, q, status, batch, sort };
+  const owned = params.get("owned") === "1";
+  const fav = params.get("fav") === "1";
+
+  return { game, character, q, status, batch, sort, owned, fav };
 }
 
 export interface BuildCatalogUrlOptions {
@@ -67,6 +72,18 @@ export function buildCatalogUrl(
     url.searchParams.set("q", trimmedQ);
   } else {
     url.searchParams.delete("q");
+  }
+
+  if (state.owned) {
+    url.searchParams.set("owned", "1");
+  } else {
+    url.searchParams.delete("owned");
+  }
+
+  if (state.fav) {
+    url.searchParams.set("fav", "1");
+  } else {
+    url.searchParams.delete("fav");
   }
 
   if (options.includeShelfParams) {
@@ -101,5 +118,7 @@ export function applyCatalogGameSwitch(state: CatalogUrlState, nextGame: Catalog
     status: "all",
     batch: null,
     sort: state.sort,
+    ...(state.owned ? { owned: true } : {}),
+    ...(state.fav ? { fav: true } : {}),
   };
 }

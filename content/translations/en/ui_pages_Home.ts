@@ -485,5 +485,41 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.roster.addDisplayedToOwned": {
+    "text": "Add displayed characters to owned ({count})",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.roster.addedDisplayedToast": {
+    "text": "Added {added} character(s) to owned roster",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.roster.alreadyAllOwnedToast": {
+    "text": "All displayed characters are already owned",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.roster.showcaseCaveat": {
+    "text": "*Only characters shown in your public showcase are added.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.party.sufficiency": {
+    "text": "Owned {owned}/{total}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.party.unownedMember": {
+    "text": "Not owned",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

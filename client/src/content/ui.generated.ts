@@ -1480,6 +1480,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "Back to UID lookup",
     "zh-CN": "返回UID查询"
   },
+  "ui.pages_CharacterCatalog.dictionary1.backupTitle": {
+    "ja": "所持・お気に入りバックアップ",
+    "en": "Roster backup",
+    "zh-CN": "拥有/收藏备份"
+  },
   "ui.pages_CharacterCatalog.dictionary1.baseline": {
     "ja": "妥協",
     "en": "Baseline",
@@ -1530,6 +1535,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "Target assumptions",
     "zh-CN": "目标值前提"
   },
+  "ui.pages_CharacterCatalog.dictionary1.copiedToast": {
+    "ja": "所持・お気に入りデータをコピーしました",
+    "en": "Copied roster backup JSON",
+    "zh-CN": "已复制备份 JSON"
+  },
   "ui.pages_CharacterCatalog.dictionary1.detailDescription": {
     "ja": "推奨ビルド・ステータス・推奨PT・凸",
     "en": "Build, stats, teams, and progression",
@@ -1545,15 +1555,55 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "Character details could not be loaded.",
     "zh-CN": "无法获取角色详情。"
   },
+  "ui.pages_CharacterCatalog.dictionary1.exportCopy": {
+    "ja": "バックアップJSONをコピー",
+    "en": "Copy backup JSON",
+    "zh-CN": "复制备份 JSON"
+  },
   "ui.pages_CharacterCatalog.dictionary1.eyebrow": {
     "ja": "CHARACTER BUILD CATALOG",
     "en": "CHARACTER BUILD CATALOG",
     "zh-CN": "CHARACTER BUILD CATALOG"
   },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteAdd": {
+    "ja": "お気に入りに追加",
+    "en": "Add to favorites",
+    "zh-CN": "加入收藏"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteFilter": {
+    "ja": "お気に入りのみ",
+    "en": "Favorites only",
+    "zh-CN": "仅收藏"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.favoriteRemove": {
+    "ja": "お気に入りを解除",
+    "en": "Remove from favorites",
+    "zh-CN": "取消收藏"
+  },
   "ui.pages_CharacterCatalog.dictionary1.goal": {
     "ja": "目標",
     "en": "Goal",
     "zh-CN": "目标"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importApply": {
+    "ja": "復元する",
+    "en": "Restore",
+    "zh-CN": "恢复"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importError": {
+    "ja": "JSONの形式が正しくありません",
+    "en": "Invalid roster backup JSON",
+    "zh-CN": "备份 JSON 格式无效"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importLabel": {
+    "ja": "JSONを貼り付けて復元",
+    "en": "Paste JSON to restore",
+    "zh-CN": "粘贴 JSON 恢复"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.importSuccess": {
+    "ja": "所持 {owned} 件・お気に入り {favorites} 件を復元しました",
+    "en": "Restored {owned} owned and {favorites} favorites",
+    "zh-CN": "已恢复 {owned} 个已拥有、{favorites} 个收藏"
   },
   "ui.pages_CharacterCatalog.dictionary1.jump": {
     "ja": "詳細の項目へ移動",
@@ -1584,6 +1634,21 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "ja": "該当キャラクターが見つかりません。",
     "en": "The requested character was not found.",
     "zh-CN": "未找到对应角色。"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedBadge": {
+    "ja": "所持",
+    "en": "Owned",
+    "zh-CN": "已拥有"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedCount": {
+    "ja": "所持 {owned} / {total}",
+    "en": "Owned {owned} / {total}",
+    "zh-CN": "已拥有 {owned} / {total}"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedFilter": {
+    "ja": "所持のみ",
+    "en": "Owned only",
+    "zh-CN": "仅已拥有"
   },
   "ui.pages_CharacterCatalog.dictionary1.parties": {
     "ja": "推奨PT",
@@ -1749,6 +1814,16 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "ja": "キャラ図鑑",
     "en": "Character Catalog",
     "zh-CN": "角色图鉴"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.toggleOwnedAdd": {
+    "ja": "所持にする",
+    "en": "Mark owned",
+    "zh-CN": "设为已拥有"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.toggleOwnedRemove": {
+    "ja": "所持済みを解除",
+    "en": "Unmark owned",
+    "zh-CN": "取消已拥有"
   },
   "ui.pages_CharacterCatalog.dictionary1.uidFree": {
     "ja": "UID不要",
@@ -2425,6 +2500,36 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "The external data source may be busy or under maintenance. Please wait a moment before retrying.",
     "zh-CN": "外部数据源可能正忙或正在维护中。请稍候再重试。"
   },
+  "ui.pages_Home.party.sufficiency": {
+    "ja": "手持ち充足 {owned}/{total}",
+    "en": "Owned {owned}/{total}",
+    "zh-CN": "已有成员 {owned}/{total}"
+  },
+  "ui.pages_Home.party.unownedMember": {
+    "ja": "未所持",
+    "en": "Not owned",
+    "zh-CN": "未拥有"
+  },
+  "ui.pages_Home.roster.addDisplayedToOwned": {
+    "ja": "表示中のキャラを所持に追加（{count}人）",
+    "en": "Add displayed characters to owned ({count})",
+    "zh-CN": "将当前角色加入已拥有（{count}人）"
+  },
+  "ui.pages_Home.roster.addedDisplayedToast": {
+    "ja": "{added}人を所持キャラに追加しました",
+    "en": "Added {added} character(s) to owned roster",
+    "zh-CN": "已将 {added} 名角色加入已拥有"
+  },
+  "ui.pages_Home.roster.alreadyAllOwnedToast": {
+    "ja": "表示中のキャラはすべて所持済みです",
+    "en": "All displayed characters are already owned",
+    "zh-CN": "当前展示的角色均已标记为已拥有"
+  },
+  "ui.pages_Home.roster.showcaseCaveat": {
+    "ja": "※公開プロフィール枠に表示中のキャラのみ追加されます",
+    "en": "*Only characters shown in your public showcase are added.",
+    "zh-CN": "※仅添加公开展示栏中显示的角色"
+  },
   "ui.pages_Home.sampleBuild.bannerBadge": {
     "ja": "サンプル表示中",
     "en": "Sample preview",
@@ -2678,6 +2783,14 @@ export const UI_VARIABLES: Record<string, Record<string, "string" | "number">> =
   "ui.pages_CharacterCatalog.dictionary1.catalogStatus": {
     "count": "number"
   },
+  "ui.pages_CharacterCatalog.dictionary1.importSuccess": {
+    "owned": "number",
+    "favorites": "number"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.ownedCount": {
+    "owned": "number",
+    "total": "number"
+  },
   "ui.pages_CharacterCatalog.dictionary1.showingCount": {
     "shown": "number",
     "total": "number"
@@ -2694,6 +2807,16 @@ export const UI_VARIABLES: Record<string, Record<string, "string" | "number">> =
     "v2": "string",
     "v3": "string",
     "v4": "string"
+  },
+  "ui.pages_Home.party.sufficiency": {
+    "owned": "number",
+    "total": "number"
+  },
+  "ui.pages_Home.roster.addDisplayedToOwned": {
+    "count": "number"
+  },
+  "ui.pages_Home.roster.addedDisplayedToast": {
+    "added": "number"
   },
   "ui.pages_Home.statGauge.deltaAhead": {
     "delta": "string",
