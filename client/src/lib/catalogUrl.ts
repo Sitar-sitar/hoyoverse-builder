@@ -45,7 +45,16 @@ export function parseCatalogUrl(search: string): CatalogUrlState {
   const owned = params.get("owned") === "1";
   const fav = params.get("fav") === "1";
 
-  return { game, character, q, status, batch, sort, owned, fav };
+  return {
+    game,
+    character,
+    q,
+    status,
+    batch,
+    sort,
+    ...(owned ? { owned: true } : {}),
+    ...(fav ? { fav: true } : {}),
+  };
 }
 
 export interface BuildCatalogUrlOptions {
