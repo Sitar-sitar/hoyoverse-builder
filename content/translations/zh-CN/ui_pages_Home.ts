@@ -149,5 +149,113 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.uidLengthNineToTen": {
+    "text": "请输入 9–10 位数字 UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.uidLengthEightToTen": {
+    "text": "请输入 8–10 位数字 UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep1": {
+    "text": "从菜单打开「漫游签证」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep2": {
+    "text": "在「支援角色」或展示栏位中配置角色",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep3": {
+    "text": "确认已开启角色详情公开设置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep1": {
+    "text": "从菜单打开个人资料页面",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep2": {
+    "text": "在「角色展柜」中添加要查看的角色",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep3": {
+    "text": "开启「显示角色详情」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep1": {
+    "text": "从菜单打开个人资料页面",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep2": {
+    "text": "配置要展示的代理人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep3": {
+    "text": "确认已开启详细信息公开设置",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupVersionNote": {
+    "text": "※ 菜单和选项名称可能因游戏版本而异。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupSyncWait": {
+    "text": "更改设置后，可能需要几分钟才会同步到公开数据。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.retryLookup": {
+    "text": "重试",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.rateLimitWaitNote": {
+    "text": "由于访问集中，请求已被临时限制。请等待约 30 秒后再重试。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.upstreamWaitNote": {
+    "text": "外部数据源可能正忙或正在维护中。请稍候再重试。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.offlineNotice": {
+    "text": "当前处于离线状态。请检查网络连接后重试。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.trySampleButton": {
+    "text": "使用示例数据体验",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

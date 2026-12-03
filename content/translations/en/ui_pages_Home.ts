@@ -149,5 +149,113 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.uidLengthNineToTen": {
+    "text": "Enter a 9–10 digit numeric UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.uidLengthEightToTen": {
+    "text": "Enter an 8–10 digit numeric UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep1": {
+    "text": "Open the Starfaring Visa from the menu",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep2": {
+    "text": "Set characters in Support Characters or Showcase",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep3": {
+    "text": "Confirm that public character details are enabled",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep1": {
+    "text": "Open your Profile screen from the menu",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep2": {
+    "text": "Add characters you want to check to the Character Showcase",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep3": {
+    "text": "Turn on Show Character Details",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep1": {
+    "text": "Open your Profile screen from the menu",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep2": {
+    "text": "Place the Agents you want to display in the showcase",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep3": {
+    "text": "Confirm that public Agent details are enabled",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupVersionNote": {
+    "text": "* Menu and option labels may vary depending on the game version.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.setupSyncWait": {
+    "text": "Changes may take a few minutes to reflect in public profile data.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.retryLookup": {
+    "text": "Retry",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.rateLimitWaitNote": {
+    "text": "Requests are temporarily limited due to high traffic. Please wait about 30 seconds before retrying.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.upstreamWaitNote": {
+    "text": "The external data source may be busy or under maintenance. Please wait a moment before retrying.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.offlineNotice": {
+    "text": "You appear to be offline. Check your internet connection and try again.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.errorRecovery.trySampleButton": {
+    "text": "Try with sample data",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

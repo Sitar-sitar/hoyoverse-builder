@@ -224,5 +224,167 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.uidLengthNineToTen",
+    "ja": "9〜10桁の数字を入力してください",
+    "context": "Home UID input digit length hint for HSR and Genshin",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["9", "10"]
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.uidLengthEightToTen",
+    "ja": "8〜10桁の数字を入力してください",
+    "context": "Home UID input digit length hint for ZZZ",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["8", "10"]
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupHsrStep1",
+    "ja": "メニューから「巡星ビザ」を開く",
+    "context": "HSR profile setup step 1",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupHsrStep2",
+    "ja": "「サポートキャラ」または展示枠にキャラを設定する",
+    "context": "HSR profile setup step 2",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupHsrStep3",
+    "ja": "キャラ詳細の公開設定が有効になっていることを確認する",
+    "context": "HSR profile setup step 3",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupGenshinStep1",
+    "ja": "メニューからプロフィール画面を開く",
+    "context": "Genshin profile setup step 1",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupGenshinStep2",
+    "ja": "「キャラクターラインナップ」に確認したいキャラを追加する",
+    "context": "Genshin profile setup step 2",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupGenshinStep3",
+    "ja": "キャラ詳細の公開設定をオンにする",
+    "context": "Genshin profile setup step 3",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupZzzStep1",
+    "ja": "メニューからプロフィール画面を開く",
+    "context": "ZZZ profile setup step 1",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupZzzStep2",
+    "ja": "展示したいエージェントを設定する",
+    "context": "ZZZ profile setup step 2",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupZzzStep3",
+    "ja": "詳細情報の公開設定が有効になっていることを確認する",
+    "context": "ZZZ profile setup step 3",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupVersionNote",
+    "ja": "※メニューや項目の表記はバージョンにより異なる場合があります。",
+    "context": "Profile setup wording caveat note",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.setupSyncWait",
+    "ja": "設定変更後、公開データへ反映されるまで数分かかる場合があります。",
+    "context": "Profile setup sync delay note",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.retryLookup",
+    "ja": "再試行",
+    "context": "Retry UID lookup button label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.rateLimitWaitNote",
+    "ja": "アクセスが集中したため一時的に制限されています。30秒ほど待ってから再試行してください。",
+    "context": "Rate limit 30s retry guidance",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["30"]
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.upstreamWaitNote",
+    "ja": "外部データ取得元が混雑またはメンテナンス中の可能性があります。少し待ってから再試行してください。",
+    "context": "Upstream unavailable retry guidance",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.offlineNotice",
+    "ja": "現在オフラインです。インターネット接続を確認してから再試行してください。",
+    "context": "Offline lookup notice",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.errorRecovery.trySampleButton",
+    "ja": "サンプルデータで試す",
+    "context": "Try with sample data button",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
