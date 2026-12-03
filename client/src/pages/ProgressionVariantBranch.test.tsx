@@ -44,7 +44,7 @@ const reference = {
 const mocks = vi.hoisted(() => ({ variant: "legacy" }));
 
 vi.mock("@/contexts/DisplaySettingsContext", () => ({ useDisplayVariant: () => mocks.variant }));
-vi.mock("@/lib/uidHistory", () => ({ isValidUidForGame: () => true, loadLastUid: () => "", saveLastUid: () => undefined }));
+vi.mock("@/lib/uidHistory", () => ({ MAX_UID_LABEL_LENGTH: 20, isValidUidForGame: () => true, loadLastUid: () => "", loadUidHistory: () => [], saveLastUid: () => undefined, updateUidLabel: () => [], removeUidHistoryEntry: () => ({ entries: [], removed: null, previousIndex: -1 }), restoreUidHistoryEntry: () => [] }));
 vi.mock("@/lib/trpc", () => ({
   trpc: {
     build: {

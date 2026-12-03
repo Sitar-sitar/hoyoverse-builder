@@ -386,5 +386,126 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.recentUids",
+    "ja": "最近のUID",
+    "context": "Recent UID history chips heading",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.copyUid",
+    "ja": "UIDをコピー",
+    "context": "Copy UID button label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.uidCopied",
+    "ja": "UIDをコピーしました",
+    "context": "Toast shown when UID is copied",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.copyFailed",
+    "ja": "コピーに失敗しました",
+    "context": "Toast shown when clipboard copy fails",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.lookupComplete",
+    "ja": "読み込み完了：{count}件のキャラクターを取得しました",
+    "context": "Toast shown when UID lookup completes",
+    "audience": "public",
+    "placeholders": {
+      "count": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.editLabel",
+    "ja": "ラベルを編集",
+    "context": "Edit label action on UID history chip",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.removeEntry",
+    "ja": "履歴から削除",
+    "context": "Remove UID from history action",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.removedToast",
+    "ja": "UID {uid} を履歴から削除しました",
+    "context": "Toast shown when UID is removed from history",
+    "audience": "public",
+    "placeholders": {
+      "uid": "string"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.undo",
+    "ja": "元に戻す",
+    "context": "Undo action label in toast",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.labelPlaceholder",
+    "ja": "メモ（最大20文字）",
+    "context": "Input placeholder for UID label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["20"]
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.saveLabel",
+    "ja": "保存",
+    "context": "Save UID label button",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.cancelLabel",
+    "ja": "キャンセル",
+    "context": "Cancel UID label edit button",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.uidHistory.moreActions",
+    "ja": "履歴メニュー",
+    "context": "More actions button aria-label on UID chip",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
