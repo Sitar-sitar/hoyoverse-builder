@@ -12,13 +12,14 @@ import ProgressionStepper, { type ProgressionProfile } from "@/components/varian
 import { useDisplayVariant } from "@/contexts/DisplaySettingsContext";
 import { Input } from "@/components/ui/input";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { applyCatalogGameSwitch, buildCatalogUrl, parseCatalogUrl, type CatalogGameId, type CatalogUrlState } from "@/lib/catalogUrl";
 import { cn } from "@/lib/utils";
 import { trpc } from "@/lib/trpc";
 import { ArrowLeft, BookOpen, CheckCircle2, Loader2, Search, Users } from "lucide-react";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "wouter";
 
-type GameId = "hsr" | "genshin" | "zzz";
+type GameId = CatalogGameId;
 type LocalizedText = { ja: string; en: string; "zh-CN": string };
 
 const GAMES: Record<GameId, { short: string; name: string }> = {
@@ -36,6 +37,7 @@ const uiText = uiDictionary({
   "build": "ui.pages_CharacterCatalog.dictionary1.build",
   "catalogFailed": "ui.pages_CharacterCatalog.dictionary1.catalogFailed",
   "catalogStatus": "ui.pages_CharacterCatalog.dictionary1.catalogStatus",
+  "clearFilters": "ui.pages_CharacterCatalog.dictionary1.clearFilters",
   "close": "ui.pages_CharacterCatalog.dictionary1.close",
   "context": "ui.pages_CharacterCatalog.dictionary1.context",
   "detailDescription": "ui.pages_CharacterCatalog.dictionary1.detailDescription",
@@ -96,63 +98,119 @@ export default function CharacterCatalog() {
   const formationVariant = useDisplayVariant("partyFormation");
   const chromeVariant = useDisplayVariant("siteChrome");
   const isShelf = useDisplayVariant("catalogShelf") === "shelf";
-  const initialParams = useMemo(() => new URLSearchParams(window.location.search), []);
-  const requestedGame = initialParams.get("game");
-  // `in` は constructor 等の継承した名前も通すため、GAMES 自身のキーだけを受け付ける。
-  const initialGame = (requestedGame && Object.hasOwn(GAMES, requestedGame) ? requestedGame : "hsr") as GameId;
-  const [game, setGame] = useState<GameId>(initialGame);
-  const [selectedName, setSelectedName] = useState(initialParams.get("character") ?? "");
-  const [filter, setFilter] = useState("");
+  const initialState = useMemo(() => parseCatalogUrl(window.location.search), []);
+  const [game, setGame] = useState<GameId>(initialState.game);
+  const [selectedName, setSelectedName] = useState(initialState.character);
+  const [filter, setFilter] = useState(initialState.q);
   // 案 C の図鑑だけで使う推奨PTの選択。legacy の全案一覧では使わない。
   const [selectedPartyId, setSelectedPartyId] = useState("");
   // 案 B のカード棚だけで使う絞り込み・並び順・不正な直リンクの案内・閉じたあとのフォーカス先。
-  const [statusFilter, setStatusFilter] = useState<ShelfStatusFilter>("all");
-  const [batchFilter, setBatchFilter] = useState<number | null>(null);
-  const [sortOrder, setSortOrder] = useState<ShelfSort>("catalog");
+  const [statusFilter, setStatusFilter] = useState<ShelfStatusFilter>(initialState.status);
+  const [batchFilter, setBatchFilter] = useState<number | null>(initialState.batch);
+  const [sortOrder, setSortOrder] = useState<ShelfSort>(initialState.sort);
   const [notFound, setNotFound] = useState(false);
   const [openerName, setOpenerName] = useState("");
   const searchRef = useRef<HTMLInputElement>(null);
+  const qDebounceRef = useRef<number | null>(null);
+  const urlStateRef = useRef<CatalogUrlState>({
+    game,
+    character: selectedName,
+    q: filter,
+    status: statusFilter,
+    batch: batchFilter,
+    sort: sortOrder,
+  });
+  urlStateRef.current = {
+    game,
+    character: selectedName,
+    q: filter,
+    status: statusFilter,
+    batch: batchFilter,
+    sort: sortOrder,
+  };
+
+  function writeUrl(nextState: CatalogUrlState, mode: "push" | "replace", includeShelf = isShelf) {
+    const next = buildCatalogUrl(window.location.href, nextState, { includeShelfParams: includeShelf });
+    const current = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (next === current) return;
+    if (mode === "push") window.history.pushState(null, "", next);
+    else window.history.replaceState(null, "", next);
+  }
 
   const catalogQuery = trpc.build.referenceCatalog.useQuery(undefined, { staleTime: 10 * 60_000 });
   const catalog = useMemo(() => selectPresentation(catalogQuery.data), [catalogQuery.data]);
   const entries = catalog?.games[game] ?? [];
+  const batchOptions = useMemo(() => shelfBatchOptions(entries), [entries]);
   const filteredEntries = useMemo(() => {
     const keyword = filter.trim().toLocaleLowerCase();
     if (!keyword) return entries;
     return entries.filter((entry) => entry.name.toLocaleLowerCase().includes(keyword));
   }, [entries, filter]);
+  const shelfVisibleEntries = useMemo(
+    () => shelfEntries(entries, { keyword: filter, status: statusFilter, batch: batchFilter, sort: sortOrder }),
+    [entries, filter, statusFilter, batchFilter, sortOrder],
+  );
+  const hasShelfFilters = Boolean(filter.trim()) || statusFilter !== "all" || batchFilter !== null;
+  const hasLegacyFilters = Boolean(filter.trim());
 
   useEffect(() => {
-    // カード棚は自動で選ばない。取得できた一覧に無い名前だけを不正と判断し、取得中・失敗中は断定しない。
+    const onPopState = () => {
+      if (qDebounceRef.current !== null) {
+        window.clearTimeout(qDebounceRef.current);
+        qDebounceRef.current = null;
+      }
+      const next = parseCatalogUrl(window.location.search);
+      setGame(next.game);
+      setSelectedName(next.character);
+      setFilter(next.q);
+      setStatusFilter(next.status);
+      setBatchFilter(next.batch);
+      setSortOrder(next.sort);
+      setNotFound(false);
+      setOpenerName("");
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => {
+      window.removeEventListener("popstate", onPopState);
+      if (qDebounceRef.current !== null) window.clearTimeout(qDebounceRef.current);
+    };
+  }, []);
+
+  useEffect(() => {
+    // カード棚は自動で選ばない。取得できた一覧に無い名前・バッチだけを不正と判断し、取得中・失敗中は断定しない。
     if (isShelf) {
-      if (selectedName && catalogQuery.isSuccess && !entries.some((entry) => entry.name === selectedName)) {
+      if (!catalogQuery.isSuccess) return;
+      let nextCharacter = selectedName;
+      let nextBatch = batchFilter;
+      let changed = false;
+      if (selectedName && !entries.some((entry) => entry.name === selectedName)) {
+        nextCharacter = "";
         setSelectedName("");
         setNotFound(true);
+        changed = true;
+      }
+      if (batchFilter !== null && !batchOptions.includes(batchFilter)) {
+        nextBatch = null;
+        setBatchFilter(null);
+        changed = true;
+      }
+      if (changed) {
+        writeUrl({ ...urlStateRef.current, character: nextCharacter, batch: nextBatch }, "replace", true);
       }
       return;
     }
     if (!entries.length) return;
     if (!entries.some((entry) => entry.name === selectedName)) {
-      setSelectedName(entries[0]?.name ?? "");
+      const fallback = entries[0]?.name ?? "";
+      setSelectedName(fallback);
+      writeUrl({ ...urlStateRef.current, character: fallback }, "replace", false);
+    } else {
+      const currentUrlGame = new URLSearchParams(window.location.search).get("game");
+      if (currentUrlGame !== game) {
+        writeUrl({ ...urlStateRef.current, character: selectedName }, "replace", false);
+      }
     }
-  }, [entries, selectedName, isShelf, catalogQuery.isSuccess]);
-
-  useEffect(() => {
-    if (!selectedName) {
-      // カード棚で閉じたときは character だけを消し、game・他のパラメータ・hash は残す。
-      if (!isShelf) return;
-      const url = new URL(window.location.href);
-      if (!url.searchParams.has("character") && url.searchParams.get("game") === game) return;
-      url.searchParams.set("game", game);
-      url.searchParams.delete("character");
-      window.history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
-      return;
-    }
-    const url = new URL(window.location.href);
-    url.searchParams.set("game", game);
-    url.searchParams.set("character", selectedName);
-    window.history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
-  }, [game, selectedName, isShelf]);
+  }, [entries, batchOptions, selectedName, batchFilter, isShelf, catalogQuery.isSuccess, game]);
 
   // ゲーム・キャラクターが変わったら先頭の案へ戻す（存在しない id も部品側で先頭に戻る）。
   useEffect(() => {
@@ -293,19 +351,83 @@ export default function CharacterCatalog() {
   ) : null;
 
   const changeGame = (next: GameId) => {
-    setGame(next);
+    if (next === game) return;
+    if (qDebounceRef.current !== null) {
+      window.clearTimeout(qDebounceRef.current);
+      qDebounceRef.current = null;
+    }
+    const nextState = applyCatalogGameSwitch(urlStateRef.current, next);
+    setGame(nextState.game);
     setSelectedName("");
     setFilter("");
     setStatusFilter("all");
     setBatchFilter(null);
     setNotFound(false);
     setOpenerName("");
+    writeUrl(nextState, "push");
   };
+
+  const handleFilterChange = (nextFilter: string) => {
+    setFilter(nextFilter);
+    if (qDebounceRef.current !== null) {
+      window.clearTimeout(qDebounceRef.current);
+    }
+    qDebounceRef.current = window.setTimeout(() => {
+      qDebounceRef.current = null;
+      writeUrl({ ...urlStateRef.current, q: nextFilter }, "replace");
+    }, 300);
+  };
+
+  const handleStatusChange = (nextStatus: ShelfStatusFilter) => {
+    setStatusFilter(nextStatus);
+    writeUrl({ ...urlStateRef.current, status: nextStatus }, "replace", true);
+  };
+
+  const handleBatchChange = (nextBatch: number | null) => {
+    setBatchFilter(nextBatch);
+    writeUrl({ ...urlStateRef.current, batch: nextBatch }, "replace", true);
+  };
+
+  const handleSortChange = (nextSort: ShelfSort) => {
+    setSortOrder(nextSort);
+    writeUrl({ ...urlStateRef.current, sort: nextSort }, "replace", true);
+  };
+
+  const clearAllFilters = () => {
+    if (qDebounceRef.current !== null) {
+      window.clearTimeout(qDebounceRef.current);
+      qDebounceRef.current = null;
+    }
+    setFilter("");
+    if (isShelf) {
+      setStatusFilter("all");
+      setBatchFilter(null);
+      writeUrl({ ...urlStateRef.current, q: "", status: "all", batch: null }, "replace", true);
+    } else {
+      writeUrl({ ...urlStateRef.current, q: "" }, "replace", false);
+    }
+  };
+
   const openShelfCard = (name: string) => {
     setOpenerName(name);
     setNotFound(false);
     setSelectedName(name);
+    writeUrl({ ...urlStateRef.current, character: name }, "push", true);
   };
+
+  const closeShelfCard = () => {
+    setSelectedName("");
+    writeUrl({ ...urlStateRef.current, character: "" }, "push", true);
+  };
+
+  const selectLegacyCharacter = (name: string) => {
+    if (name === selectedName) return;
+    setSelectedName(name);
+    writeUrl({ ...urlStateRef.current, character: name }, "push", false);
+  };
+
+  const shelfShowingText = uiFormat("ui.pages_CharacterCatalog.dictionary1.showingCount", { shown: shelfVisibleEntries.length, total: entries.length }, language);
+  const legacyShowingText = uiFormat("ui.pages_CharacterCatalog.dictionary1.showingCount", { shown: filteredEntries.length, total: entries.length }, language);
 
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900" data-site-chrome={chromeVariant === "unified" ? "unified" : undefined} data-game={chromeVariant === "unified" ? game : undefined}>
@@ -344,27 +466,29 @@ export default function CharacterCatalog() {
             games={GAMES}
             onGameChange={changeGame}
             totalInGame={entries.length}
-            entries={shelfEntries(entries, { keyword: filter, status: statusFilter, batch: batchFilter, sort: sortOrder })}
-            batchOptions={shelfBatchOptions(entries)}
+            entries={shelfVisibleEntries}
+            batchOptions={batchOptions}
             keyword={filter}
-            onKeywordChange={setFilter}
+            onKeywordChange={handleFilterChange}
             status={statusFilter}
-            onStatusChange={setStatusFilter}
+            onStatusChange={handleStatusChange}
             batch={batchFilter}
-            onBatchChange={setBatchFilter}
+            onBatchChange={handleBatchChange}
             sort={sortOrder}
-            onSortChange={setSortOrder}
+            onSortChange={handleSortChange}
+            hasActiveFilters={hasShelfFilters}
+            onClearFilters={clearAllFilters}
             catalogState={catalogQuery.isError ? "error" : catalogQuery.isSuccess ? "ready" : "loading"}
             onCatalogRetry={() => void catalogQuery.refetch()}
             notFound={notFound}
             selectedName={selectedName}
             onSelect={openShelfCard}
-            onClose={() => setSelectedName("")}
+            onClose={closeShelfCard}
             detailState={referenceQuery.error ? "error" : reference ? "ready" : referenceQuery.isFetching || referenceQuery.isLoading ? "loading" : "empty"}
             onDetailRetry={() => void referenceQuery.refetch()}
             searchRef={searchRef}
             openerName={openerName}
-            labels={{ search: copy.search, noMatch: copy.noMatch, reviewed: copy.reviewed, pending: copy.pending, batch: copy.batch, statusFilter: copy.statusFilter, statusAll: copy.statusAll, batchFilter: copy.batchFilter, batchAll: copy.batchAll, sort: copy.sort, sortCatalog: copy.sortCatalog, sortBatch: copy.sortBatch, catalogFailed: copy.catalogFailed, retry: copy.retry, loading: copy.loading, notFound: copy.notFound, close: copy.close, jump: copy.jump, sections: [copy.build, copy.sectionStats, copy.parties, copy.sectionProgression], detailFailed: copy.detailFailed, detailEmpty: copy.detailEmpty, detailDescription: copy.detailDescription }}
+            labels={{ search: copy.search, noMatch: copy.noMatch, reviewed: copy.reviewed, pending: copy.pending, batch: copy.batch, statusFilter: copy.statusFilter, statusAll: copy.statusAll, batchFilter: copy.batchFilter, batchAll: copy.batchAll, sort: copy.sort, sortCatalog: copy.sortCatalog, sortBatch: copy.sortBatch, catalogFailed: copy.catalogFailed, retry: copy.retry, loading: copy.loading, notFound: copy.notFound, close: copy.close, jump: copy.jump, sections: [copy.build, copy.sectionStats, copy.parties, copy.sectionProgression], detailFailed: copy.detailFailed, detailEmpty: copy.detailEmpty, detailDescription: copy.detailDescription, showingCount: shelfShowingText, clearFilters: copy.clearFilters }}
           >
             {detail}
           </CatalogShelf>
@@ -384,13 +508,23 @@ export default function CharacterCatalog() {
                 </button>
               ))}
             </div>
-            <p className="detail-mono mt-2 text-[9px] text-stone-500">{GAMES[game].name} / {entries.length}</p>
+            <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+              <p className="detail-mono text-[10px] text-stone-500">{GAMES[game].name} / {legacyShowingText}</p>
+              <button
+                type="button"
+                onClick={clearAllFilters}
+                disabled={!hasLegacyFilters}
+                className="detail-mono min-h-9 border border-stone-300 px-2 text-[10px] text-stone-700 transition-colors hover:border-stone-900 disabled:cursor-not-allowed disabled:opacity-45"
+              >
+                {copy.clearFilters}
+              </button>
+            </div>
 
-            <div className="relative mt-5">
+            <div className="relative mt-4">
               <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400" />
               <Input
                 value={filter}
-                onChange={(event) => setFilter(event.target.value)}
+                onChange={(event) => handleFilterChange(event.target.value)}
                 placeholder={copy.search}
                 className="h-11 rounded-none border-stone-400 bg-transparent pl-9 shadow-none focus-visible:ring-amber-700"
               />
@@ -398,12 +532,25 @@ export default function CharacterCatalog() {
 
             <div className="mt-3 max-h-[560px] overflow-y-auto border-y border-stone-300">
               {catalogQuery.isLoading && <div className="flex items-center gap-2 px-3 py-5 text-xs text-stone-500"><Loader2 className="h-4 w-4 animate-spin" />{resolveUiText("ui.pages_CharacterCatalog_brand1.literal4")}</div>}
-              {!catalogQuery.isLoading && filteredEntries.length === 0 && <p className="px-3 py-5 text-xs text-stone-500">{copy.noMatch}</p>}
+              {!catalogQuery.isLoading && filteredEntries.length === 0 && (
+                <div className="px-3 py-5">
+                  <p className="text-xs text-stone-500">{copy.noMatch}</p>
+                  {hasLegacyFilters && (
+                    <button
+                      type="button"
+                      onClick={clearAllFilters}
+                      className="mt-3 inline-flex min-h-9 items-center border border-stone-900 bg-stone-900 px-3 text-xs font-semibold text-stone-50 hover:bg-amber-900"
+                    >
+                      {copy.clearFilters}
+                    </button>
+                  )}
+                </div>
+              )}
               {filteredEntries.map((entry) => (
                 <button
                   key={`${entry.game}:${entry.name}`}
                   type="button"
-                  onClick={() => setSelectedName(entry.name)}
+                  onClick={() => selectLegacyCharacter(entry.name)}
                   className={cn("flex w-full items-center justify-between gap-3 border-b border-stone-200 px-3 py-3 text-left transition-colors last:border-b-0", selectedName === entry.name ? "bg-stone-900 text-white" : "hover:bg-stone-100")}
                 >
                   <span className="text-sm font-semibold">{entry.name}</span>

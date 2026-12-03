@@ -75,6 +75,15 @@ export const sources: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "ui.pages_CharacterCatalog.dictionary1.clearFilters",
+    "ja": "絞り込みをすべて解除",
+    "context": "pages_CharacterCatalog UI dictionary field clearFilters",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "ui.pages_CharacterCatalog.dictionary1.close",
     "ja": "閉じる",
     "context": "pages_CharacterCatalog UI dictionary field close",
@@ -377,6 +386,18 @@ export const sources: SourceText[] = [
     "context": "pages_CharacterCatalog UI dictionary field sectionStats",
     "audience": "public",
     "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_CharacterCatalog.dictionary1.showingCount",
+    "ja": "{shown}件表示中 / 全{total}件",
+    "context": "pages_CharacterCatalog UI dictionary field showingCount",
+    "audience": "public",
+    "placeholders": {
+      "shown": "number",
+      "total": "number"
+    },
     "dependencies": [],
     "protectedTokens": []
   },

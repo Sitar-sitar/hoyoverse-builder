@@ -329,5 +329,17 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.clearFilters": {
+    "text": "Clear all filters",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.showingCount": {
+    "text": "Showing {shown} / {total}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };
