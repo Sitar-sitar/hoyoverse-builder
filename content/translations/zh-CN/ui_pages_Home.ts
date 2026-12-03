@@ -521,5 +521,65 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.description": {
+    "text": "推荐配队成员简要配装预览",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.loading": {
+    "text": "正在加载角色简要信息...",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.error": {
+    "text": "无法加载角色简要信息。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.relicPrimary": {
+    "text": "推荐主套装",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.relicSecondary": {
+    "text": "推荐副套装",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.mainStats": {
+    "text": "推荐主属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.targets": {
+    "text": "目标属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.openCatalog": {
+    "text": "在图鉴中查看详情",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.close": {
+    "text": "关闭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.openPreviewAria": {
+    "text": "预览 {name} 的简要信息",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

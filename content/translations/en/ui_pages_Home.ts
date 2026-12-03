@@ -521,5 +521,65 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.description": {
+    "text": "Quick recommended build summary for party teammate",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.loading": {
+    "text": "Loading character summary...",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.error": {
+    "text": "Failed to load character summary.",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.relicPrimary": {
+    "text": "Primary set",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.relicSecondary": {
+    "text": "Secondary set",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.mainStats": {
+    "text": "Recommended main stats",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.targets": {
+    "text": "Target stats",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.openCatalog": {
+    "text": "View full guide in Catalog",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.close": {
+    "text": "Close",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.quickPreview.openPreviewAria": {
+    "text": "Preview summary for {name}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

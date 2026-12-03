@@ -135,6 +135,22 @@ describe("表示キー partyFormation の分岐", () => {
       expect(baseGoalCell()).toBe("120%");
       const summary = partySection().querySelector("[data-testid='party-formation-targets'] summary")?.textContent;
       expect(summary).toBe("会心ダメージ 基礎目標 120% → 編成目標 160%");
+      expect(within(partySection()).queryByTestId("party-member-preview-エレン")).toBeNull();
+    });
+
+    it("Phase 3-2 UID照会の formation カード押下でクイックプレビューを開き、図鑑は読み取り専用を保つ", () => {
+      mocks.variants = { partyFormation: "formation" };
+      window.history.replaceState({}, "", "/?game=zzz&uid=1300000001&character=eren");
+      render(<LanguageProvider><Home /></LanguageProvider>);
+      fireEvent.click(screen.getByRole("button", { name: "照会する" }));
+
+      const memberBtn = screen.getByTestId("party-member-preview-ライカン");
+      fireEvent.click(memberBtn);
+      expect(screen.getByTestId("character-quick-preview-sheet")).toBeTruthy();
+      expect(window.location.search).toContain("preview=");
+
+      fireEvent.click(screen.getByTestId("quick-preview-close-button"));
+      expect(screen.queryByTestId("character-quick-preview-sheet")).toBeNull();
     });
   });
 });

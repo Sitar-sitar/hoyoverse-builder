@@ -804,5 +804,97 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.description",
+    "ja": "編成候補キャラクターの推奨ビルド概要プレビュー",
+    "context": "CharacterQuickPreviewSheet accessible description",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.loading",
+    "ja": "キャラクター概要を読み込み中...",
+    "context": "CharacterQuickPreviewSheet loading state",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.error",
+    "ja": "キャラクター概要を読み込めませんでした。",
+    "context": "CharacterQuickPreviewSheet error state",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.relicPrimary",
+    "ja": "推奨メインセット",
+    "context": "CharacterQuickPreviewSheet primary set heading",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.relicSecondary",
+    "ja": "推奨サブセット",
+    "context": "CharacterQuickPreviewSheet secondary set heading",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.mainStats",
+    "ja": "推奨メインステータス",
+    "context": "CharacterQuickPreviewSheet main stats heading",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.targets",
+    "ja": "目標ステータス",
+    "context": "CharacterQuickPreviewSheet targets heading",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.openCatalog",
+    "ja": "図鑑で詳しく見る",
+    "context": "CharacterQuickPreviewSheet footer open catalog link",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.close",
+    "ja": "閉じる",
+    "context": "CharacterQuickPreviewSheet footer close button",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.quickPreview.openPreviewAria",
+    "ja": "{name}の概要をプレビュー",
+    "context": "PartyFormation clickable member aria-label",
+    "audience": "public",
+    "placeholders": {
+      "name": "string"
+    },
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
