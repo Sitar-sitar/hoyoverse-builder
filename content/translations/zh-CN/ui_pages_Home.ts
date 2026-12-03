@@ -335,5 +335,41 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.bannerBadge": {
+    "text": "正在查看示例数据",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.bannerText": {
+    "text": "当前展示的是代表角色的示例配装数据。请输入你的 UID 以查看个人角色诊断。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.bannerPrivacyNote": {
+    "text": "示例 UID 与名称不会保存到浏览器历史记录中。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.focusUidButton": {
+    "text": "输入我的 UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.exitSampleButton": {
+    "text": "退出示例",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sampleBuild.loadingSample": {
+    "text": "正在加载示例...",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

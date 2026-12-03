@@ -19,6 +19,7 @@ const mocks = vi.hoisted(() => ({
   variants: {} as Record<string, string>,
   lastUid: "",
   history: [] as Array<{ uid: string; label?: string; updatedAt: number }>,
+  saveLastUidCalls: 0,
   toastFn: Object.assign(vi.fn(), { success: vi.fn(), error: vi.fn() }),
   lookupMode: "ok" as LookupMode,
   lookupError: null as unknown,
@@ -35,6 +36,7 @@ vi.mock("@/lib/uidHistory", () => ({
   loadLastUid: () => mocks.history[0]?.uid ?? mocks.lastUid,
   loadUidHistory: () => mocks.history,
   saveLastUid: (_game: string, uid: string) => {
+    mocks.saveLastUidCalls += 1;
     const existing = mocks.history.find((entry) => entry.uid === uid);
     mocks.history = [
       { uid, ...(existing?.label ? { label: existing.label } : {}), updatedAt: Date.now() },
@@ -92,6 +94,7 @@ describe("表示キー topPortal の分岐", () => {
     mocks.variants = {};
     mocks.lastUid = "";
     mocks.history = [];
+    mocks.saveLastUidCalls = 0;
     mocks.toastFn.mockClear();
     mocks.toastFn.success.mockClear();
     mocks.toastFn.error.mockClear();
@@ -325,5 +328,35 @@ describe("表示キー topPortal の分岐", () => {
     });
     expect(writeText).toHaveBeenCalledWith("800000002");
     expect(mocks.toastFn.success).toHaveBeenCalledWith("UIDをコピーしました");
+  });
+
+  it("Phase 1-4: サンプルデータで試す・UID不保存・フォーカス復帰・外部エラー時のサンプル導線が動く", async () => {
+    mocks.variants = { topPortal: "portal" };
+    renderHome("/?game=hsr");
+
+    // 初期状態から「サンプルデータで試す」をクリック
+    fireEvent.click(screen.getByTestId("portal-try-sample"));
+    const banner = await screen.findByTestId("sample-build-banner");
+    expect(banner.textContent).toContain("サンプル表示中");
+    expect(screen.getByRole("heading", { level: 2, name: "ホタル" })).toBeTruthy();
+    // 履歴保存・リモートUID照会・完了トーストは走らない
+    expect(mocks.saveLastUidCalls).toBe(0);
+    expect(mocks.lookupInputs).toHaveLength(0);
+    expect(mocks.toastFn.success).not.toHaveBeenCalled();
+
+    // 「自分のUIDを入力する」でサンプルを閉じて入力欄にフォーカスが戻る
+    fireEvent.click(screen.getByTestId("sample-focus-uid"));
+    expect(screen.queryByTestId("sample-build-banner")).toBeNull();
+    expect(document.activeElement).toBe(screen.getByRole("textbox"));
+
+    // upstreamUnavailable エラー時にもサンプルボタンが出る
+    mocks.lookupMode = "error";
+    mocks.lookupError = { message: "ignored", data: { contentErrorCode: "public.serviceUnavailable" } };
+    fireEvent.change(screen.getByRole("textbox"), { target: { value: "800000003" } });
+    submit();
+    const errorTrySample = await screen.findByTestId("error-try-sample");
+    fireEvent.click(errorTrySample);
+    expect(await screen.findByTestId("sample-build-banner")).toBeTruthy();
+    expect(screen.queryByTestId("lookup-error-panel")).toBeNull();
   });
 });

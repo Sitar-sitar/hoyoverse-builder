@@ -7,7 +7,7 @@ import { useLanguage, type TranslationKey } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
 import type { UidHistoryEntry } from "@/lib/uidHistory";
 import { cn } from "@/lib/utils";
-import { Copy, RotateCw, Search, ShieldCheck } from "lucide-react";
+import { Copy, RotateCw, Search, ShieldCheck, Sparkles } from "lucide-react";
 import React, { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { Link } from "wouter";
 
@@ -32,6 +32,8 @@ const portalUidHints = uiDictionary({
   nineToTen: "ui.pages_Home.errorRecovery.uidLengthNineToTen",
   eightToTen: "ui.pages_Home.errorRecovery.uidLengthEightToTen",
   copyUid: "ui.pages_Home.uidHistory.copyUid",
+  trySampleButton: "ui.pages_Home.errorRecovery.trySampleButton",
+  loadingSample: "ui.pages_Home.sampleBuild.loadingSample",
 });
 
 export type TopPortalProps = {
@@ -52,6 +54,9 @@ export type TopPortalProps = {
   onCopyUid?: (uid: string) => void;
   onUpdateUidLabel?: (uid: string, label: string) => void;
   onRemoveHistoryUid?: (uid: string) => void;
+  onTrySample?: () => void;
+  isLoadingSample?: boolean;
+  focusUidSignal?: number;
 };
 
 export default function TopPortal({
@@ -70,6 +75,9 @@ export default function TopPortal({
   onCopyUid,
   onUpdateUidLabel,
   onRemoveHistoryUid,
+  onTrySample,
+  isLoadingSample = false,
+  focusUidSignal = 0,
 }: TopPortalProps) {
   const { t, language } = useLanguage();
   const catalogQuery = trpc.build.referenceCatalog.useQuery(undefined, { staleTime: 10 * 60_000 });
@@ -80,6 +88,13 @@ export default function TopPortal({
   const collapsed = hasResults && !editing;
 
   useEffect(() => { setEditing(false); }, [game]);
+  useEffect(() => {
+    if (focusUidSignal > 0) {
+      focusAfterSelect.current = true;
+      setEditing(true);
+      inputRef.current?.focus();
+    }
+  }, [focusUidSignal]);
   useEffect(() => {
     if (focusAfterSelect.current && !collapsed) {
       focusAfterSelect.current = false;
@@ -186,6 +201,20 @@ export default function TopPortal({
                         onUpdateLabel={onUpdateUidLabel}
                         onRemoveUid={onRemoveHistoryUid}
                       />
+                    )}
+                    {onTrySample && (
+                      <div className="mt-3 border-t border-stone-200 pt-2.5">
+                        <button
+                          type="button"
+                          onClick={onTrySample}
+                          disabled={isLoadingSample || isFetching}
+                          data-testid="portal-try-sample"
+                          className="inline-flex min-h-9 items-center gap-1.5 border border-stone-400 px-3 text-xs font-medium text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100 disabled:opacity-50"
+                        >
+                          <Sparkles className="h-3.5 w-3.5 text-amber-800" />
+                          {isLoadingSample ? portalUidHints[language].loadingSample : portalUidHints[language].trySampleButton}
+                        </button>
+                      </div>
                     )}
                   </div>
                 )}
