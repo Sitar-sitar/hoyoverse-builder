@@ -39,7 +39,7 @@ const lookupResult = {
 
 const mocks = vi.hoisted(() => ({ variants: {} as Record<string, string> }));
 vi.mock("@/contexts/DisplaySettingsContext", () => ({ useDisplayVariant: (key: string) => mocks.variants[key] ?? "legacy" }));
-vi.mock("@/lib/uidHistory", () => ({ isValidUidForGame: () => true, loadLastUid: () => "", saveLastUid: () => undefined }));
+vi.mock("@/lib/uidHistory", () => ({ MAX_UID_LABEL_LENGTH: 20, isValidUidForGame: () => true, loadLastUid: () => "", loadUidHistory: () => [], saveLastUid: () => undefined, updateUidLabel: () => [], removeUidHistoryEntry: () => ({ entries: [], removed: null, previousIndex: -1 }), restoreUidHistoryEntry: () => [] }));
 vi.mock("@/lib/trpc", () => ({
   trpc: { build: { lookup: { useQuery: (_input: unknown, options: { enabled?: boolean }) => ({ data: options.enabled ? lookupResult : undefined, isFetching: false, error: null }) } } },
 }));

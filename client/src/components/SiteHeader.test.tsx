@@ -17,7 +17,7 @@ const BASE = "/hoyoverse-builder";
 const idle = { data: undefined, isLoading: false, isFetching: false, isError: false, error: null, refetch: () => undefined };
 const mocks = vi.hoisted(() => ({ variants: {} as Record<string, string> }));
 vi.mock("@/contexts/DisplaySettingsContext", () => ({ useDisplayVariant: (key: string) => mocks.variants[key] ?? "legacy" }));
-vi.mock("@/lib/uidHistory", () => ({ isValidUidForGame: () => false, loadLastUid: () => "", saveLastUid: () => undefined }));
+vi.mock("@/lib/uidHistory", () => ({ MAX_UID_LABEL_LENGTH: 20, isValidUidForGame: () => false, loadLastUid: () => "", loadUidHistory: () => [], saveLastUid: () => undefined, updateUidLabel: () => [], removeUidHistoryEntry: () => ({ entries: [], removed: null, previousIndex: -1 }), restoreUidHistoryEntry: () => [] }));
 vi.mock("@/lib/trpc", () => ({
   trpc: {
     build: {

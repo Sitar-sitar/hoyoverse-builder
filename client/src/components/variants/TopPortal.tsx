@@ -1,11 +1,13 @@
 import { uiDictionary, uiFormat, uiText } from "@/content/ui";
 import { ProfileSetupGuide } from "@/components/ProfileSetupGuide";
+import { UidHistoryChips } from "@/components/UidHistoryChips";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useLanguage, type TranslationKey } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
+import type { UidHistoryEntry } from "@/lib/uidHistory";
 import { cn } from "@/lib/utils";
-import { RotateCw, Search, ShieldCheck } from "lucide-react";
+import { Copy, RotateCw, Search, ShieldCheck } from "lucide-react";
 import React, { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { Link } from "wouter";
 
@@ -29,6 +31,7 @@ const PORTAL_GAMES: Record<PortalGameId, { name: TranslationKey; mark: string; e
 const portalUidHints = uiDictionary({
   nineToTen: "ui.pages_Home.errorRecovery.uidLengthNineToTen",
   eightToTen: "ui.pages_Home.errorRecovery.uidLengthEightToTen",
+  copyUid: "ui.pages_Home.uidHistory.copyUid",
 });
 
 export type TopPortalProps = {
@@ -44,9 +47,30 @@ export type TopPortalProps = {
   onSelectGame: (game: PortalGameId) => void;
   /** 利用手順を出すか（Home の現行条件をそのまま渡す） */
   showGuide: boolean;
+  historyEntries?: UidHistoryEntry[];
+  onSelectHistoryUid?: (uid: string) => void;
+  onCopyUid?: (uid: string) => void;
+  onUpdateUidLabel?: (uid: string, label: string) => void;
+  onRemoveHistoryUid?: (uid: string) => void;
 };
 
-export default function TopPortal({ game, uid, validUid, uidHint, isFetching, hasResults, onUidChange, onSubmit, onSelectGame, showGuide }: TopPortalProps) {
+export default function TopPortal({
+  game,
+  uid,
+  validUid,
+  uidHint,
+  isFetching,
+  hasResults,
+  onUidChange,
+  onSubmit,
+  onSelectGame,
+  showGuide,
+  historyEntries = [],
+  onSelectHistoryUid,
+  onCopyUid,
+  onUpdateUidLabel,
+  onRemoveHistoryUid,
+}: TopPortalProps) {
   const { t, language } = useLanguage();
   const catalogQuery = trpc.build.referenceCatalog.useQuery(undefined, { staleTime: 10 * 60_000 });
   const [editing, setEditing] = useState(false);
@@ -107,7 +131,22 @@ export default function TopPortal({ game, uid, validUid, uidHint, isFetching, ha
       {collapsed ? (
         <div className="mt-6" data-testid="portal-strip">
           <div className="portal-panel flex flex-wrap items-center justify-between gap-3 border border-stone-300 px-4 py-3" style={accentStyle(game)} data-game={game}>
-            <div className="flex items-center gap-3"><span className={cn("portal-deco h-6 w-6 shrink-0", `portal-deco-${game}`)} aria-hidden="true" /><p className="font-serif text-lg font-semibold">{gameName(game)}</p><p className="detail-mono text-[11px] text-stone-600">{uiText("ui.components_variants_TopPortal_brand1.literal2")}{uid}</p></div>
+            <div className="flex items-center gap-3">
+              <span className={cn("portal-deco h-6 w-6 shrink-0", `portal-deco-${game}`)} aria-hidden="true" />
+              <p className="font-serif text-lg font-semibold">{gameName(game)}</p>
+              <p className="detail-mono text-[11px] text-stone-600">{uiText("ui.components_variants_TopPortal_brand1.literal2")}{uid}</p>
+              {onCopyUid && uid && (
+                <button
+                  type="button"
+                  onClick={() => onCopyUid(uid)}
+                  aria-label={portalUidHints[language].copyUid}
+                  data-testid="portal-copy-uid"
+                  className="inline-flex h-7 w-7 items-center justify-center border border-stone-300 text-stone-600 hover:border-stone-900 hover:text-stone-900"
+                >
+                  <Copy className="h-3.5 w-3.5" />
+                </button>
+              )}
+            </div>
             <button type="button" onClick={() => choose(game)} className="detail-mono min-h-9 border border-stone-400 px-3 text-[11px] text-stone-800 hover:border-stone-900">{t("portalChangeUid")}</button>
           </div>
           <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t("portalOtherGames")}>
@@ -120,8 +159,10 @@ export default function TopPortal({ game, uid, validUid, uidHint, isFetching, ha
             const active = id === game;
             const count = countOf(id);
             return (
-              <article key={id} data-testid={`portal-panel-${id}`} data-game={id} aria-current={active ? "true" : undefined} className={cn("portal-panel paper-card relative overflow-hidden border p-5", active ? "border-[var(--portal-accent)]" : "border-stone-300")} style={accentStyle(id)}>
-                <span className={cn("portal-deco", `portal-deco-${id}`)} aria-hidden="true" />
+              <article key={id} data-testid={`portal-panel-${id}`} data-game={id} aria-current={active ? "true" : undefined} className={cn("portal-panel paper-card relative border p-5", active ? "border-[var(--portal-accent)]" : "border-stone-300")} style={accentStyle(id)}>
+                <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                  <span className={cn("portal-deco", `portal-deco-${id}`)} />
+                </div>
                 <p className="detail-mono relative text-[11px] text-[var(--portal-accent)]">{PORTAL_GAMES[id].mark}</p>
                 <h2 className="display-serif relative mt-1 text-2xl font-semibold">{gameName(id)}</h2>
                 <p className="relative mt-2 text-xs leading-5 text-stone-600">{t(PORTAL_GAMES[id].set)} / {t(PORTAL_GAMES[id].equipment)}</p>
@@ -130,7 +171,24 @@ export default function TopPortal({ game, uid, validUid, uidHint, isFetching, ha
                   <button type="button" onClick={() => choose(id)} aria-pressed={active} className={cn("min-h-10 border px-3 text-xs font-semibold transition-colors", active ? "border-stone-900 bg-stone-900 text-stone-50" : "border-stone-400 text-stone-800 hover:border-stone-900")}>{t("portalLookup")}</button>
                   <Link href={`/characters?game=${id}`} className="inline-flex min-h-10 items-center border border-stone-400 px-3 text-xs font-semibold text-stone-800 hover:border-stone-900">{t("portalCatalog")}</Link>
                 </div>
-                {active && <div className="relative">{form}</div>}
+                {active && (
+                  <div className="relative">
+                    {form}
+                    {onSelectHistoryUid && onCopyUid && onUpdateUidLabel && onRemoveHistoryUid && (
+                      <UidHistoryChips
+                        entries={historyEntries}
+                        activeUid={uid}
+                        onSelectUid={(selectedUid) => {
+                          setEditing(false);
+                          onSelectHistoryUid(selectedUid);
+                        }}
+                        onCopyUid={onCopyUid}
+                        onUpdateLabel={onUpdateUidLabel}
+                        onRemoveUid={onRemoveHistoryUid}
+                      />
+                    )}
+                  </div>
+                )}
               </article>
             );
           })}

@@ -257,5 +257,83 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.recentUids": {
+    "text": "最近查询的 UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.copyUid": {
+    "text": "复制 UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.uidCopied": {
+    "text": "已复制 UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.copyFailed": {
+    "text": "复制失败",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.lookupComplete": {
+    "text": "加载完成：已获取 {count} 名角色",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.editLabel": {
+    "text": "编辑标签",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.removeEntry": {
+    "text": "从历史中删除",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.removedToast": {
+    "text": "已从历史中删除 UID {uid}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.undo": {
+    "text": "撤销",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.labelPlaceholder": {
+    "text": "备注（最多20字）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.saveLabel": {
+    "text": "保存",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.cancelLabel": {
+    "text": "取消",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.moreActions": {
+    "text": "历史选项",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

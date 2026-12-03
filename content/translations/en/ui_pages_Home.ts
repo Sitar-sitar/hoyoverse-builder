@@ -257,5 +257,83 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.recentUids": {
+    "text": "Recent UIDs",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.copyUid": {
+    "text": "Copy UID",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.uidCopied": {
+    "text": "UID copied",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.copyFailed": {
+    "text": "Failed to copy",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.lookupComplete": {
+    "text": "Loaded {count} characters",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.editLabel": {
+    "text": "Edit label",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.removeEntry": {
+    "text": "Remove from history",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.removedToast": {
+    "text": "Removed UID {uid} from history",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.undo": {
+    "text": "Undo",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.labelPlaceholder": {
+    "text": "Label (max 20 chars)",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.saveLabel": {
+    "text": "Save",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.cancelLabel": {
+    "text": "Cancel",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.uidHistory.moreActions": {
+    "text": "History options",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

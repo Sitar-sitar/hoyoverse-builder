@@ -2345,6 +2345,71 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "The external data source may be busy or under maintenance. Please wait a moment before retrying.",
     "zh-CN": "外部数据源可能正忙或正在维护中。请稍候再重试。"
   },
+  "ui.pages_Home.uidHistory.cancelLabel": {
+    "ja": "キャンセル",
+    "en": "Cancel",
+    "zh-CN": "取消"
+  },
+  "ui.pages_Home.uidHistory.copyFailed": {
+    "ja": "コピーに失敗しました",
+    "en": "Failed to copy",
+    "zh-CN": "复制失败"
+  },
+  "ui.pages_Home.uidHistory.copyUid": {
+    "ja": "UIDをコピー",
+    "en": "Copy UID",
+    "zh-CN": "复制 UID"
+  },
+  "ui.pages_Home.uidHistory.editLabel": {
+    "ja": "ラベルを編集",
+    "en": "Edit label",
+    "zh-CN": "编辑标签"
+  },
+  "ui.pages_Home.uidHistory.labelPlaceholder": {
+    "ja": "メモ（最大20文字）",
+    "en": "Label (max 20 chars)",
+    "zh-CN": "备注（最多20字）"
+  },
+  "ui.pages_Home.uidHistory.lookupComplete": {
+    "ja": "読み込み完了：{count}件のキャラクターを取得しました",
+    "en": "Loaded {count} characters",
+    "zh-CN": "加载完成：已获取 {count} 名角色"
+  },
+  "ui.pages_Home.uidHistory.moreActions": {
+    "ja": "履歴メニュー",
+    "en": "History options",
+    "zh-CN": "历史选项"
+  },
+  "ui.pages_Home.uidHistory.recentUids": {
+    "ja": "最近のUID",
+    "en": "Recent UIDs",
+    "zh-CN": "最近查询的 UID"
+  },
+  "ui.pages_Home.uidHistory.removedToast": {
+    "ja": "UID {uid} を履歴から削除しました",
+    "en": "Removed UID {uid} from history",
+    "zh-CN": "已从历史中删除 UID {uid}"
+  },
+  "ui.pages_Home.uidHistory.removeEntry": {
+    "ja": "履歴から削除",
+    "en": "Remove from history",
+    "zh-CN": "从历史中删除"
+  },
+  "ui.pages_Home.uidHistory.saveLabel": {
+    "ja": "保存",
+    "en": "Save",
+    "zh-CN": "保存"
+  },
+  "ui.pages_Home.uidHistory.uidCopied": {
+    "ja": "UIDをコピーしました",
+    "en": "UID copied",
+    "zh-CN": "已复制 UID"
+  },
+  "ui.pages_Home.uidHistory.undo": {
+    "ja": "元に戻す",
+    "en": "Undo",
+    "zh-CN": "撤销"
+  },
   "ui.pages_NotFound_brand1.literal1": {
     "ja": "Page Not Found",
     "en": "Page Not Found",
@@ -2424,6 +2489,12 @@ export const UI_VARIABLES: Record<string, Record<string, "string" | "number">> =
     "v2": "string",
     "v3": "string",
     "v4": "string"
+  },
+  "ui.pages_Home.uidHistory.lookupComplete": {
+    "count": "number"
+  },
+  "ui.pages_Home.uidHistory.removedToast": {
+    "uid": "string"
   }
 };
 export const UI_ERROR_FALLBACK = "公開プロフィールを取得できませんでした。";

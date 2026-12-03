@@ -18,6 +18,8 @@ type LookupMode = "ok" | "empty" | "error" | "fetching";
 const mocks = vi.hoisted(() => ({
   variants: {} as Record<string, string>,
   lastUid: "",
+  history: [] as Array<{ uid: string; label?: string; updatedAt: number }>,
+  toastFn: Object.assign(vi.fn(), { success: vi.fn(), error: vi.fn() }),
   lookupMode: "ok" as LookupMode,
   lookupError: null as unknown,
   lookupRefetch: (() => undefined) as () => unknown,
@@ -25,8 +27,40 @@ const mocks = vi.hoisted(() => ({
   catalogCalls: 0,
   catalog: { data: undefined as unknown, isError: false, refetch: () => undefined as unknown },
 }));
+vi.mock("sonner", () => ({ toast: mocks.toastFn }));
 vi.mock("@/contexts/DisplaySettingsContext", () => ({ useDisplayVariant: (key: string) => mocks.variants[key] ?? "legacy" }));
-vi.mock("@/lib/uidHistory", () => ({ isValidUidForGame: (_game: string, uid: string) => /^\d{9,10}$/.test(uid), loadLastUid: () => mocks.lastUid, saveLastUid: () => undefined }));
+vi.mock("@/lib/uidHistory", () => ({
+  MAX_UID_LABEL_LENGTH: 20,
+  isValidUidForGame: (_game: string, uid: string) => /^\d{9,10}$/.test(uid),
+  loadLastUid: () => mocks.history[0]?.uid ?? mocks.lastUid,
+  loadUidHistory: () => mocks.history,
+  saveLastUid: (_game: string, uid: string) => {
+    const existing = mocks.history.find((entry) => entry.uid === uid);
+    mocks.history = [
+      { uid, ...(existing?.label ? { label: existing.label } : {}), updatedAt: Date.now() },
+      ...mocks.history.filter((entry) => entry.uid !== uid),
+    ].slice(0, 5);
+  },
+  updateUidLabel: (_game: string, uid: string, label: string) => {
+    const clean = label.trim().slice(0, 20);
+    mocks.history = mocks.history.map((entry) =>
+      entry.uid === uid ? (clean ? { uid: entry.uid, label: clean, updatedAt: entry.updatedAt } : { uid: entry.uid, updatedAt: entry.updatedAt }) : entry,
+    );
+    return mocks.history;
+  },
+  removeUidHistoryEntry: (_game: string, uid: string) => {
+    const previousIndex = mocks.history.findIndex((entry) => entry.uid === uid);
+    if (previousIndex === -1) return { entries: mocks.history, removed: null, previousIndex: -1 };
+    const removed = mocks.history[previousIndex];
+    mocks.history = mocks.history.filter((entry) => entry.uid !== uid);
+    return { entries: mocks.history, removed, previousIndex };
+  },
+  restoreUidHistoryEntry: (_game: string, entry: { uid: string; label?: string; updatedAt: number }, index = 0) => {
+    const rest = mocks.history.filter((item) => item.uid !== entry.uid);
+    mocks.history = [...rest.slice(0, index), entry, ...rest.slice(index)].slice(0, 5);
+    return mocks.history;
+  },
+}));
 vi.mock("@/lib/trpc", () => ({
   trpc: {
     build: {
@@ -57,6 +91,10 @@ describe("表示キー topPortal の分岐", () => {
     window.localStorage.setItem("starrail-build-advisor.language", "ja");
     mocks.variants = {};
     mocks.lastUid = "";
+    mocks.history = [];
+    mocks.toastFn.mockClear();
+    mocks.toastFn.success.mockClear();
+    mocks.toastFn.error.mockClear();
     mocks.lookupMode = "ok";
     mocks.lookupError = null;
     mocks.lookupRefetch = vi.fn();
@@ -234,5 +272,58 @@ describe("表示キー topPortal の分岐", () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+
+  it("Phase 1-3: UID履歴チップ・ラベル編集・削除取り消し・コピーと完了トーストが動く", async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: { writeText },
+    });
+
+    mocks.variants = { topPortal: "portal" };
+    mocks.history = [
+      { uid: "800000001", label: "Main", updatedAt: 20 },
+      { uid: "800000002", updatedAt: 10 },
+    ];
+    renderHome("/?game=hsr");
+
+    // 履歴チップがラベルとUIDで出ている
+    const mainChip = screen.getByTestId("uid-chip-800000001");
+    expect(mainChip.textContent).toBe("Main");
+    expect(mainChip.getAttribute("title")).toBe("800000001");
+    expect(screen.getByTestId("uid-chip-800000002").textContent).toBe("800000002");
+
+    // メニューからラベル編集して保存
+    fireEvent.click(screen.getByTestId("uid-chip-menu-800000002"));
+    fireEvent.click(screen.getByRole("menuitem", { name: "ラベルを編集" }));
+    const labelForm = screen.getByTestId("uid-label-form-800000002");
+    fireEvent.change(within(labelForm).getByRole("textbox"), { target: { value: "SubAcc" } });
+    fireEvent.click(within(labelForm).getByRole("button", { name: "保存" }));
+    expect(screen.getByTestId("uid-chip-800000002").textContent).toBe("SubAcc");
+
+    // メニューから削除すると Undo トーストが出て、元に戻すで復元される
+    fireEvent.click(screen.getByTestId("uid-chip-menu-800000002"));
+    fireEvent.click(screen.getByRole("menuitem", { name: "履歴から削除" }));
+    expect(screen.queryByTestId("uid-chip-800000002")).toBeNull();
+    expect(mocks.toastFn).toHaveBeenCalledTimes(1);
+    const toastOptions = mocks.toastFn.mock.calls[0]?.[1] as { action?: { label: string; onClick: () => void } };
+    expect(toastOptions?.action?.label).toBe("元に戻す");
+    act(() => {
+      toastOptions.action?.onClick();
+    });
+    expect(screen.getByTestId("uid-chip-800000002").textContent).toBe("SubAcc");
+
+    // チップクリックで即座に照会が走り、完了トーストとアーカイブUIDコピーが動く
+    fireEvent.click(screen.getByTestId("uid-chip-800000002"));
+    expect(mocks.lookupInputs.at(-1)).toEqual({ game: "hsr", uid: "800000002" });
+    expect(mocks.toastFn.success).toHaveBeenCalledWith("読み込み完了：1件のキャラクターを取得しました");
+
+    fireEvent.click(screen.getByTestId("archive-copy-uid"));
+    await act(async () => {
+      await Promise.resolve();
+    });
+    expect(writeText).toHaveBeenCalledWith("800000002");
+    expect(mocks.toastFn.success).toHaveBeenCalledWith("UIDをコピーしました");
   });
 });
