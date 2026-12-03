@@ -437,5 +437,53 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.statGauge.statusAchieved": {
+    "text": "Met",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.statusNear": {
+    "text": "Almost there",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.statusNeedsWork": {
+    "text": "Needs work",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.deltaAhead": {
+    "text": "+{delta}{unit} above target",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.deltaExact": {
+    "text": "On target",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.deltaShort": {
+    "text": "{delta}{unit} to target",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.jumpToUpgrade": {
+    "text": "View upgrade tip",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.meterValueText": {
+    "text": "{current} / Target {target}{unit} ({status})",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

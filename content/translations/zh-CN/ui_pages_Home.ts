@@ -437,5 +437,53 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.statGauge.statusAchieved": {
+    "text": "已达标",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.statusNear": {
+    "text": "接近达标",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.statusNeedsWork": {
+    "text": "需提升",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.deltaAhead": {
+    "text": "超出目标 +{delta}{unit}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.deltaExact": {
+    "text": "正好达标",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.deltaShort": {
+    "text": "距目标还差 {delta}{unit}",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.jumpToUpgrade": {
+    "text": "查看强化建议",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.statGauge.meterValueText": {
+    "text": "{current} / 目标 {target}{unit}（{status}）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

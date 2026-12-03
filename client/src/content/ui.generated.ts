@@ -2410,6 +2410,46 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "Next upgrades",
     "zh-CN": "下一步强化"
   },
+  "ui.pages_Home.statGauge.deltaAhead": {
+    "ja": "目標より +{delta}{unit}",
+    "en": "+{delta}{unit} above target",
+    "zh-CN": "超出目标 +{delta}{unit}"
+  },
+  "ui.pages_Home.statGauge.deltaExact": {
+    "ja": "目標ちょうど",
+    "en": "On target",
+    "zh-CN": "正好达标"
+  },
+  "ui.pages_Home.statGauge.deltaShort": {
+    "ja": "目標まであと {delta}{unit}",
+    "en": "{delta}{unit} to target",
+    "zh-CN": "距目标还差 {delta}{unit}"
+  },
+  "ui.pages_Home.statGauge.jumpToUpgrade": {
+    "ja": "強化提案を見る",
+    "en": "View upgrade tip",
+    "zh-CN": "查看强化建议"
+  },
+  "ui.pages_Home.statGauge.meterValueText": {
+    "ja": "{current} / 目標 {target}{unit}（{status}）",
+    "en": "{current} / Target {target}{unit} ({status})",
+    "zh-CN": "{current} / 目标 {target}{unit}（{status}）"
+  },
+  "ui.pages_Home.statGauge.statusAchieved": {
+    "ja": "達成",
+    "en": "Met",
+    "zh-CN": "已达标"
+  },
+  "ui.pages_Home.statGauge.statusNear": {
+    "ja": "あと少し",
+    "en": "Almost there",
+    "zh-CN": "接近达标"
+  },
+  "ui.pages_Home.statGauge.statusNeedsWork": {
+    "ja": "要改善",
+    "en": "Needs work",
+    "zh-CN": "需提升"
+  },
   "ui.pages_Home.topSummary.eyebrow": {
     "ja": "TOP 3 PRIORITIES",
     "en": "TOP 3 PRIORITIES",
@@ -2574,6 +2614,20 @@ export const UI_VARIABLES: Record<string, Record<string, "string" | "number">> =
     "v2": "string",
     "v3": "string",
     "v4": "string"
+  },
+  "ui.pages_Home.statGauge.deltaAhead": {
+    "delta": "string",
+    "unit": "string"
+  },
+  "ui.pages_Home.statGauge.deltaShort": {
+    "delta": "string",
+    "unit": "string"
+  },
+  "ui.pages_Home.statGauge.meterValueText": {
+    "current": "string",
+    "target": "string",
+    "unit": "string",
+    "status": "string"
   },
   "ui.pages_Home.uidHistory.lookupComplete": {
     "count": "number"
