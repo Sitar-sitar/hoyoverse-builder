@@ -189,7 +189,7 @@ export default function Glossary() {
           <button type="button" onClick={() => setRevealed(true)} className="mt-3 min-h-9 border border-stone-500 px-3 text-xs font-semibold text-stone-800 hover:bg-stone-100">{copy.showBody}</button>
         </div>
       ) : (
-        <GlossaryText paragraphs={selected.body} hrefFor={hrefFor} summaryFor={summaryFor} onNavigate={navigate} className="mt-6 text-sm leading-7 text-stone-700" />
+        <GlossaryText paragraphs={selected.body} currentTermId={selected.id} hrefFor={hrefFor} summaryFor={summaryFor} onNavigate={navigate} className="mt-6 text-sm leading-7 text-stone-700" />
       )}
       {selected.related.length > 0 && <section className="mt-8"><h3 className="detail-mono border-b border-stone-300 pb-2 text-[10px] text-stone-500">{copy.related}</h3><ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">{selected.related.map(termLink)}</ul></section>}
       {selected.mentionedBy.length > 0 && <section className="mt-6"><h3 className="detail-mono border-b border-stone-300 pb-2 text-[10px] text-stone-500">{copy.mentionedBy}</h3><ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">{selected.mentionedBy.map(termLink)}</ul></section>}
