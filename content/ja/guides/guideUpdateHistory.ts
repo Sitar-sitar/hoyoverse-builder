@@ -1,5 +1,10 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id":"guide.glossary.20261204.title","ja":"用語集の組織・勢力に関係者を追加","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261204.summary","ja":"組織・勢力の用語に、所属するキャラクターと関係者を追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261204.change","ja":"組織・勢力の用語53件（スターレイル22件、ゼンレスゾーンゼロ31件）の関連キャラクターを拡充しました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["22","31","53"]},
+  {"id":"guide.glossary.20261204.change2","ja":"図鑑にいない人物の名前も、関連キャラクター欄に表示するようにしました。","context":"用語集の追加更新 change2","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261204.rationale","ja":"組織ごとの顔ぶれをまとめて確認できるようにするため。","context":"用語集の追加更新 rationale","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id": "guide.glossary.20261202h.title", "ja": "原神の用語集を更新", "context": "用語集の追加更新 title", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261202h.summary", "ja": "塵歌壺の調度品を中心に追加しました。", "context": "用語集の追加更新 summary", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": []},
   {"id": "guide.glossary.20261202h.change", "ja": "原神に100件を追加し、収録数はスターレイル1327件、原神1865件、ゼンレスゾーンゼロ1111件になりました。", "context": "用語集の追加更新 change", "audience": "public", "placeholders": {}, "dependencies": [], "protectedTokens": ["100", "1111", "1327", "1865"]},

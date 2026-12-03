@@ -88,6 +88,10 @@ describe("検査エラー（§4.6.2）", () => {
     ["related の重複", [base("alpha", { related: ["beta", "beta"] }), base("beta", { name: "ベータ" })], "related", "2回書いています"],
     ["図鑑に無いキャラ", [base("alpha", { characters: ["hsr:1"] })], "characters", "図鑑"],
     ["別ゲームのキャラ", [base("alpha", { characters: ["genshin:9002"] })], "characters", "別のゲーム"],
+    ["関係者名が空", [base("alpha", { otherCharacters: [" "] })], "otherCharacters", "空か"],
+    ["関係者の重複", [base("alpha", { otherCharacters: ["案内人", "案内人"] })], "otherCharacters", "2回書いています"],
+    ["関係者名の記号", [base("alpha", { otherCharacters: ["[[beta]]"] })], "otherCharacters", "書けません"],
+    ["図鑑にいる関係者", [base("alpha", { otherCharacters: ["テスト開拓者"] })], "otherCharacters", "hsr:9001"],
     ["出典が無い", [base("alpha", { sources: [] })], "sources", "1件以上"],
     ["出典が https でない", [base("alpha", { sources: [{ label: "x", url: "http://example.com" }] })], "sources", "https://"],
     ["日付の形式", [base("alpha", { dataAsOf: "2026-02-30" })], "dataAsOf", "YYYY-MM-DD"],
@@ -160,6 +164,21 @@ describe("公開 DTO と逆引き", () => {
     expect(entry("alpha").characters).toEqual([{ identityKey: "hsr:9001", name: "テスト開拓者" }]);
     expect(entry("beta").spoiler).toBe(true);
     expect(entry("alpha").spoiler).toBe(false);
+  });
+});
+
+describe("図鑑に無い関係者", () => {
+  it("同名・別名の「人物・存在」の用語だけをリンクにする", () => {
+    const dto = buildGlossaryDTO("hsr", [
+      base("alpha", { name: "組織", category: "faction", otherCharacters: ["星の神", "別名の人", "地名と同じ", "用語の無い人"] }),
+      base("god", { name: "星の神", category: "being" }),
+      base("person", { name: "本名", aliases: ["別名の人"], category: "being" }),
+      base("place", { name: "地名と同じ", category: "place" }),
+    ], characters, "rev");
+    expect(dto.entries.find(item => item.id === "alpha")!.otherCharacters).toEqual([
+      { name: "星の神", termId: "god" }, { name: "別名の人", termId: "person" }, { name: "地名と同じ" }, { name: "用語の無い人" },
+    ]);
+    expect(dto.entries.find(item => item.id === "god")!.otherCharacters).toEqual([]);
   });
 });
 

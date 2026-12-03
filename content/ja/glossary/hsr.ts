@@ -2886,7 +2886,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "term.hsr.cloud-knights.body",
-    "ja": "[[xianzhou-alliance]]の軍。各仙舟に軍があり、公式紹介では素裳や彦卿が所属する。",
+    "ja": "[[xianzhou-alliance]]の軍。各仙舟に軍があり、公式紹介では素裳や彦卿が所属する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term cloud-knights: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -2945,7 +2945,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "term.hsr.high-cloud-quintet.body",
-    "ja": "[[xianzhou-alliance]]の歴史に名を残す集まり。公式紹介では鏡流が一人として紹介される。",
+    "ja": "[[xianzhou-alliance]]の歴史に名を残す集まり。公式紹介では鏡流が一人として紹介される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term high-cloud-quintet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -5076,7 +5076,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "term.hsr.garden-of-recollection.body",
-    "ja": "「[[remembrance|記憶]]」の[[aeon|星神]]・浮黎を信仰し、宇宙の記憶を収集・保存する組織。所属するメモキーパーは肉体を捨て、ミームとして宇宙を行き来しながら、人々の記憶を集める。ブラックスワンはその一人。",
+    "ja": "「[[remembrance|記憶]]」の[[aeon|星神]]・浮黎を信仰し、宇宙の記憶を収集・保存する組織。所属するメモキーパーは肉体を捨て、ミームとして宇宙を行き来しながら、人々の記憶を集める。ブラックスワンはその一人。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term garden-of-recollection: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -6646,7 +6646,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "term.hsr.masked-fools.body",
-    "ja": "宇宙のさまざまな勢力とともに物語に登場する集まり。[[planarcadia|二相楽園]]に関する公式発表でもその名が紹介されている。",
+    "ja": "宇宙のさまざまな勢力とともに物語に登場する集まり。[[planarcadia|二相楽園]]に関する公式発表でもその名が紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term masked-fools: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -11510,7 +11510,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "term.hsr.artisanship-commission.body",
-    "ja": "[[xianzhou-luofu]]にある組織で、[[stargazer-navalia]]は[[starskiff]]の製造に関わる場所。",
+    "ja": "[[xianzhou-luofu]]にある組織で、[[stargazer-navalia]]は[[starskiff]]の製造に関わる場所。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term artisanship-commission: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -14932,7 +14932,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "term.hsr.ten-lords-commission.body",
-    "ja": "[[xianzhou-luofu]]の組織。雪衣や寒鴉、見習い判官のフォフォが公式紹介に登場する。",
+    "ja": "[[xianzhou-luofu]]の組織。雪衣や寒鴉、見習い判官のフォフォが公式紹介に登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term ten-lords-commission: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -15421,7 +15421,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "term.hsr.galaxy-rangers.body",
-    "ja": "「[[the-hunt|巡狩]]」の[[aeon|星神]]・嵐を信仰し、悪を討ち弱きを助けることを信条とする放浪者たちの集団。組織としての統制は緩く、メンバーは宇宙各地を単独で放浪しながら活動する。ブートヒルや乱破が所属している。",
+    "ja": "「[[the-hunt|巡狩]]」の[[aeon|星神]]・嵐を信仰し、悪を討ち弱きを助けることを信条とする放浪者たちの集団。組織としての統制は緩く、メンバーは宇宙各地を単独で放浪しながら活動する。ブートヒルや乱破が所属している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term galaxy-rangers: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -17292,7 +17292,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "term.hsr.interastral-peace-corporation.body",
-    "ja": "通称「カンパニー」。公式発表ではジェイドがその高級幹部として紹介されている。\n\n[[astral-express]]や[[xianzhou-alliance]]など、さまざまな勢力とともに物語に登場する。",
+    "ja": "通称「カンパニー」。公式発表ではジェイドがその高級幹部として紹介されている。\n\n[[astral-express]]や[[xianzhou-alliance]]など、さまざまな勢力とともに物語に登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term interastral-peace-corporation: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -17748,7 +17748,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "term.hsr.stellaron-hunters.body",
-    "ja": "カフカや銀狼などが所属する、謎の多い組織。公式紹介では銀狼がその一員として紹介されている。\n\n[[stellaron|星核]]に関わる組織で、その詳しい目的は物語を進めながら確かめられる。",
+    "ja": "カフカや銀狼などが所属する、謎の多い組織。公式紹介では銀狼がその一員として紹介されている。\n\n[[stellaron|星核]]に関わる組織で、その詳しい目的は物語を進めながら確かめられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term stellaron-hunters: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -19123,7 +19123,7 @@ const block19: SourceText[] = [
   },
   {
     "id": "term.hsr.xianzhou-alliance.body",
-    "ja": "[[xianzhou-luofu|仙舟「羅浮」]]などに関わる勢力。[[astral-express]]や[[interastral-peace-corporation|カンパニー]]とともに、さまざまな世界の物語に登場する。",
+    "ja": "[[xianzhou-luofu|仙舟「羅浮」]]などに関わる勢力。[[astral-express]]や[[interastral-peace-corporation|カンパニー]]とともに、さまざまな世界の物語に登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term xianzhou-alliance: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -20666,7 +20666,7 @@ const block21: SourceText[] = [
   },
   {
     "id": "term.hsr.divination-commission.body",
-    "ja": "[[xianzhou-luofu]]では符玄が長を務める。航路や出来事を占う仕事に携わる。",
+    "ja": "[[xianzhou-luofu]]では符玄が長を務める。航路や出来事を占う仕事に携わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term divination-commission: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -21309,7 +21309,7 @@ const block22: SourceText[] = [
   },
   {
     "id": "term.hsr.alchemy-commission.body",
-    "ja": "[[xianzhou-luofu]]では医士の霊砂が司鼎を務める。",
+    "ja": "[[xianzhou-luofu]]では医士の霊砂が司鼎を務める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term alchemy-commission: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -23073,7 +23073,7 @@ const block24: SourceText[] = [
   },
   {
     "id": "term.hsr.seven-arbiter-generals.body",
-    "ja": "公式紹介では[[xianzhou-luofu]]の景元や[[xianzhou-yaoqing]]の飛霄が名を連ねる。",
+    "ja": "公式紹介では[[xianzhou-luofu]]の景元や[[xianzhou-yaoqing]]の飛霄が名を連ねる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term seven-arbiter-generals: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -23474,7 +23474,7 @@ const block24: SourceText[] = [
   },
   {
     "id": "term.hsr.genius-society.body",
-    "ja": "「知恵」の[[aeon|星神]]ヌースの目に留まった天才が会員になる集まり。会員には番号があり、公式の紹介ではマダム・ヘルタが#83、ルアン・メェイが#81とされている。\n\n会員の出身や研究分野、目指すものはそれぞれ異なり、多くはひとりで研究を続けている。組織として一緒に活動するというより、ヌースに選ばれたという点でつながった集まりに近い。\n\n[[simulated-universe]]は、ヘルタ、ルアン・メェイ、スクリューガム、スティーブンという天才クラブの会員たちが共同で開発したものとされている。",
+    "ja": "「知恵」の[[aeon|星神]]ヌースの目に留まった天才が会員になる集まり。会員には番号があり、公式の紹介ではマダム・ヘルタが#83、ルアン・メェイが#81とされている。\n\n会員の出身や研究分野、目指すものはそれぞれ異なり、多くはひとりで研究を続けている。組織として一緒に活動するというより、ヌースに選ばれたという点でつながった集まりに近い。\n\n[[simulated-universe]]は、ヘルタ、ルアン・メェイ、スクリューガム、スティーブンという天才クラブの会員たちが共同で開発したものとされている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term genius-society: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -23763,7 +23763,7 @@ const block24: SourceText[] = [
   },
   {
     "id": "term.hsr.sky-faring-commission.body",
-    "ja": "[[xianzhou-luofu]]では御空が主司を務める。停雲が代表を務める商団も関係する。",
+    "ja": "[[xianzhou-luofu]]では御空が主司を務める。停雲が代表を務める商団も関係する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term sky-faring-commission: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -25435,7 +25435,7 @@ const block26: SourceText[] = [
   },
   {
     "id": "term.hsr.nameless.body",
-    "ja": "開拓の旅に出て、さまざまな世界をつなぐ者たち。[[astral-express]]の仲間と関わりが深い。",
+    "ja": "開拓の旅に出て、さまざまな世界をつなぐ者たち。[[astral-express]]の仲間と関わりが深い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term nameless: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -29273,7 +29273,7 @@ const block30: SourceText[] = [
   },
   {
     "id": "term.hsr.antimatter-legion.body",
-    "ja": "「[[destruction|壊滅]]」の[[aeon|星神]]ナヌークに仕える軍団。文明と生命の破壊を目的として宇宙各地を襲い、物語の序盤では[[herta-space-station|宇宙ステーション「ヘルタ」]]への襲撃が描かれた。指揮官格として、ナヌークから力を分け与えられた「絶滅大君」と呼ばれる[[emanator|使令]]がいる。",
+    "ja": "「[[destruction|壊滅]]」の[[aeon|星神]]ナヌークに仕える軍団。文明と生命の破壊を目的として宇宙各地を襲い、物語の序盤では[[herta-space-station|宇宙ステーション「ヘルタ」]]への襲撃が描かれた。指揮官格として、ナヌークから力を分け与えられた「絶滅大君」と呼ばれる[[emanator|使令]]がいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term antimatter-legion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},

@@ -140,6 +140,15 @@ export function glossaryErrors(game: GlossaryGame, entries: readonly GlossaryEnt
       if (!character) add(entry.id, "characters", `"${key}" は図鑑（content/characters.ts）にありません。identityKey（例 "${game}:1305"）を確認してください`);
       else if (character.game !== game) add(entry.id, "characters", `"${key}" は別のゲームのキャラクターです。同じゲームのキャラクターだけを書いてください`);
     }
+    const others = new Set<string>();
+    for (const name of entry.otherCharacters ?? []) {
+      if (!name.trim() || name !== name.trim()) { add(entry.id, "otherCharacters", `"${name}" が空か、前後に空白があります。名前だけを書いてください`); continue; }
+      if (others.has(name)) add(entry.id, "otherCharacters", `「${name}」を2回書いています。1回にしてください`);
+      others.add(name);
+      if (/[{}[\]]/.test(name)) add(entry.id, "otherCharacters", `「${name}」に「{」「}」「[」「]」は書けません。名前だけを書いてください`);
+      const playable = [...characters.values()].find(character => character.game === game && character.name === name);
+      if (playable) add(entry.id, "otherCharacters", `「${name}」は図鑑にいます。characters に "${playable.identityKey}" を書いてください`);
+    }
     if (!entry.sources.length) add(entry.id, "sources", "出典がありません。根拠にした出典を1件以上書いてください");
     for (const source of entry.sources) {
       if (!source.label.trim()) add(entry.id, "sources", "出典の label が空です。出典名を書いてください");
@@ -209,6 +218,8 @@ export function buildGlossaryDTO(game: GlossaryGame, entries: readonly GlossaryE
   }
   const refs = (ids: Iterable<string>) => [...ids].sort((a, b) => order.get(a)! - order.get(b)!).map(id => ({ id, name: byId.get(id)!.name }));
   const used = new Set(sorted.map(entry => entry.category));
+  // 図鑑に無い関係者は、同名（name・aliases）の「人物・存在」の用語があればリンクにする。
+  const personIds = new Map(sorted.filter(entry => entry.category === "being").flatMap(entry => [entry.name, ...(entry.aliases ?? [])].map(name => [name, entry.id] as const)));
   return {
     schemaVersion: 1,
     contentRevision,
@@ -230,6 +241,10 @@ export function buildGlossaryDTO(game: GlossaryGame, entries: readonly GlossaryE
         characters: (entry.characters ?? []).flatMap(identityKey => {
           const character = characters.get(identityKey);
           return character ? [{ identityKey, name: character.name }] : [];
+        }),
+        otherCharacters: (entry.otherCharacters ?? []).map(name => {
+          const termId = personIds.get(name);
+          return termId !== undefined && termId !== entry.id ? { name, termId } : { name };
         }),
         spoiler: entry.spoiler === true,
         sources: entry.sources.map(source => ({ label: source.label, url: source.url })),
