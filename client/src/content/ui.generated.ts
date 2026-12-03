@@ -2255,6 +2255,96 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "Game version",
     "zh-CN": "适用版本"
   },
+  "ui.pages_Home.errorRecovery.offlineNotice": {
+    "ja": "現在オフラインです。インターネット接続を確認してから再試行してください。",
+    "en": "You appear to be offline. Check your internet connection and try again.",
+    "zh-CN": "当前处于离线状态。请检查网络连接后重试。"
+  },
+  "ui.pages_Home.errorRecovery.rateLimitWaitNote": {
+    "ja": "アクセスが集中したため一時的に制限されています。30秒ほど待ってから再試行してください。",
+    "en": "Requests are temporarily limited due to high traffic. Please wait about 30 seconds before retrying.",
+    "zh-CN": "由于访问集中，请求已被临时限制。请等待约 30 秒后再重试。"
+  },
+  "ui.pages_Home.errorRecovery.retryLookup": {
+    "ja": "再試行",
+    "en": "Retry",
+    "zh-CN": "重试"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep1": {
+    "ja": "メニューからプロフィール画面を開く",
+    "en": "Open your Profile screen from the menu",
+    "zh-CN": "从菜单打开个人资料页面"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep2": {
+    "ja": "「キャラクターラインナップ」に確認したいキャラを追加する",
+    "en": "Add characters you want to check to the Character Showcase",
+    "zh-CN": "在「角色展柜」中添加要查看的角色"
+  },
+  "ui.pages_Home.errorRecovery.setupGenshinStep3": {
+    "ja": "キャラ詳細の公開設定をオンにする",
+    "en": "Turn on Show Character Details",
+    "zh-CN": "开启「显示角色详情」"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep1": {
+    "ja": "メニューから「巡星ビザ」を開く",
+    "en": "Open the Starfaring Visa from the menu",
+    "zh-CN": "从菜单打开「漫游签证」"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep2": {
+    "ja": "「サポートキャラ」または展示枠にキャラを設定する",
+    "en": "Set characters in Support Characters or Showcase",
+    "zh-CN": "在「支援角色」或展示栏位中配置角色"
+  },
+  "ui.pages_Home.errorRecovery.setupHsrStep3": {
+    "ja": "キャラ詳細の公開設定が有効になっていることを確認する",
+    "en": "Confirm that public character details are enabled",
+    "zh-CN": "确认已开启角色详情公开设置"
+  },
+  "ui.pages_Home.errorRecovery.setupSyncWait": {
+    "ja": "設定変更後、公開データへ反映されるまで数分かかる場合があります。",
+    "en": "Changes may take a few minutes to reflect in public profile data.",
+    "zh-CN": "更改设置后，可能需要几分钟才会同步到公开数据。"
+  },
+  "ui.pages_Home.errorRecovery.setupVersionNote": {
+    "ja": "※メニューや項目の表記はバージョンにより異なる場合があります。",
+    "en": "* Menu and option labels may vary depending on the game version.",
+    "zh-CN": "※ 菜单和选项名称可能因游戏版本而异。"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep1": {
+    "ja": "メニューからプロフィール画面を開く",
+    "en": "Open your Profile screen from the menu",
+    "zh-CN": "从菜单打开个人资料页面"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep2": {
+    "ja": "展示したいエージェントを設定する",
+    "en": "Place the Agents you want to display in the showcase",
+    "zh-CN": "配置要展示的代理人"
+  },
+  "ui.pages_Home.errorRecovery.setupZzzStep3": {
+    "ja": "詳細情報の公開設定が有効になっていることを確認する",
+    "en": "Confirm that public Agent details are enabled",
+    "zh-CN": "确认已开启详细信息公开设置"
+  },
+  "ui.pages_Home.errorRecovery.trySampleButton": {
+    "ja": "サンプルデータで試す",
+    "en": "Try with sample data",
+    "zh-CN": "使用示例数据体验"
+  },
+  "ui.pages_Home.errorRecovery.uidLengthEightToTen": {
+    "ja": "8〜10桁の数字を入力してください",
+    "en": "Enter an 8–10 digit numeric UID",
+    "zh-CN": "请输入 8–10 位数字 UID"
+  },
+  "ui.pages_Home.errorRecovery.uidLengthNineToTen": {
+    "ja": "9〜10桁の数字を入力してください",
+    "en": "Enter a 9–10 digit numeric UID",
+    "zh-CN": "请输入 9–10 位数字 UID"
+  },
+  "ui.pages_Home.errorRecovery.upstreamWaitNote": {
+    "ja": "外部データ取得元が混雑またはメンテナンス中の可能性があります。少し待ってから再試行してください。",
+    "en": "The external data source may be busy or under maintenance. Please wait a moment before retrying.",
+    "zh-CN": "外部数据源可能正忙或正在维护中。请稍候再重试。"
+  },
   "ui.pages_NotFound_brand1.literal1": {
     "ja": "Page Not Found",
     "en": "Page Not Found",

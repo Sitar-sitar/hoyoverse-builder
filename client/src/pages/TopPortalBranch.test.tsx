@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { LanguageProvider } from "@/contexts/LanguageContext";
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import React from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import Home from "./Home";
@@ -19,6 +19,8 @@ const mocks = vi.hoisted(() => ({
   variants: {} as Record<string, string>,
   lastUid: "",
   lookupMode: "ok" as LookupMode,
+  lookupError: null as unknown,
+  lookupRefetch: (() => undefined) as () => unknown,
   lookupInputs: [] as Array<{ game: string; uid: string }>,
   catalogCalls: 0,
   catalog: { data: undefined as unknown, isError: false, refetch: () => undefined as unknown },
@@ -30,11 +32,11 @@ vi.mock("@/lib/trpc", () => ({
     build: {
       lookup: {
         useQuery: (input: { game: string; uid: string }, options: { enabled?: boolean }) => {
-          if (!options.enabled) return { data: undefined, isFetching: false, error: null };
+          if (!options.enabled) return { data: undefined, isFetching: false, error: null, refetch: mocks.lookupRefetch };
           mocks.lookupInputs.push(input);
-          if (mocks.lookupMode === "fetching") return { data: undefined, isFetching: true, error: null };
-          if (mocks.lookupMode === "error") return { data: undefined, isFetching: false, error: { message: "照会できませんでした" } };
-          return { data: { player: { uid: input.uid, name: "検証用", level: 60 }, cached: false, fetchedAt: "2026-09-15T08:00:00.000Z", characters: mocks.lookupMode === "ok" ? [character] : [] }, isFetching: false, error: null };
+          if (mocks.lookupMode === "fetching") return { data: undefined, isFetching: true, error: null, refetch: mocks.lookupRefetch };
+          if (mocks.lookupMode === "error") return { data: undefined, isFetching: false, error: mocks.lookupError ?? { message: "照会できませんでした" }, refetch: mocks.lookupRefetch };
+          return { data: { player: { uid: input.uid, name: "検証用", level: 60 }, cached: false, fetchedAt: "2026-09-15T08:00:00.000Z", characters: mocks.lookupMode === "ok" ? [character] : [] }, isFetching: false, error: null, refetch: mocks.lookupRefetch };
         },
       },
       referenceCatalog: { useQuery: () => { mocks.catalogCalls += 1; return mocks.catalog; } },
@@ -56,6 +58,8 @@ describe("表示キー topPortal の分岐", () => {
     mocks.variants = {};
     mocks.lastUid = "";
     mocks.lookupMode = "ok";
+    mocks.lookupError = null;
+    mocks.lookupRefetch = vi.fn();
     mocks.lookupInputs = [];
     mocks.catalogCalls = 0;
     mocks.catalog = { data: catalogData, isError: false, refetch: vi.fn() };
@@ -181,5 +185,54 @@ describe("表示キー topPortal の分岐", () => {
     view.rerender(<LanguageProvider enabledLanguages={["ja", "en", "zh-CN"]}><Home /></LanguageProvider>);
     expect((screen.getByRole("textbox") as HTMLInputElement).value).toBe("800000009");
     expect(screen.queryByTestId("top-portal")).toBeNull();
+  });
+
+  it("Phase 1-2: 入力欄直下の桁数案内と初期設定手順を出し、エラー種別ごとにガイドと再試行を制御する", () => {
+    vi.useFakeTimers();
+    try {
+      mocks.variants = { topPortal: "portal" };
+      const initial = renderHome("/?game=genshin&uid=800000001");
+      expect(screen.getByText("9〜10桁の数字を入力してください")).toBeTruthy();
+      expect(within(screen.getByTestId("profile-setup-guide")).getByText(/キャラクターラインナップ/)).toBeTruthy();
+      initial.unmount();
+
+      // profileNotFound: 設定手順3ステップ + 反映待ち注記 + 即時再試行
+      mocks.lookupMode = "error";
+      mocks.lookupError = { message: "ignored", data: { contentErrorCode: "public.profileNotFound" } };
+      const notFoundView = renderHome("/?game=hsr&uid=800000001");
+      submit();
+      const errorPanel = screen.getByTestId("lookup-error-panel");
+      expect(within(errorPanel).getByTestId("profile-setup-guide").textContent).toContain("巡星ビザ");
+      expect(within(errorPanel).getByText(/反映されるまで数分かかる/)).toBeTruthy();
+      const retryBtn = within(errorPanel).getByRole("button", { name: "再試行" });
+      expect(retryBtn.getAttribute("aria-disabled")).toBe("false");
+      fireEvent.click(retryBtn);
+      expect(mocks.lookupRefetch).toHaveBeenCalledTimes(1);
+      notFoundView.unmount();
+
+      // busy (429): 固定30秒待機、aria-disabled="true" と aria-describedby 説明
+      mocks.lookupRefetch = vi.fn();
+      mocks.lookupError = { message: "ignored", data: { contentErrorCode: "public.busy" } };
+      const busyView = renderHome("/?game=hsr&uid=800000001");
+      submit();
+      const busyRetry = within(screen.getByTestId("lookup-error-panel")).getByRole("button", { name: "再試行" });
+      expect(busyRetry.getAttribute("aria-disabled")).toBe("true");
+      const describedBy = busyRetry.getAttribute("aria-describedby");
+      expect(describedBy).toBeTruthy();
+      expect(document.getElementById(describedBy!)?.textContent).toContain("30秒ほど待ってから再試行");
+      fireEvent.click(busyRetry);
+      expect(mocks.lookupRefetch).not.toHaveBeenCalled();
+
+      // 30秒経過後は再試行できる
+      act(() => {
+        vi.advanceTimersByTime(30_000);
+      });
+      expect(busyRetry.getAttribute("aria-disabled")).toBe("false");
+      fireEvent.click(busyRetry);
+      expect(mocks.lookupRefetch).toHaveBeenCalledTimes(1);
+      busyView.unmount();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

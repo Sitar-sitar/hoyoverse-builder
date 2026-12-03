@@ -6,9 +6,11 @@ import { selectPresentation } from "@/content/presentation";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 import { trpc } from "@/lib/trpc";
+import { classifyLookupError } from "@/lib/errorRecovery";
 import { isValidUidForGame, loadLastUid, saveLastUid } from "@/lib/uidHistory";
 import { localText, partyAdjustedComparisons, recommendationsFromComparisons, type Comparison, type LocalizedText, type PartyTargetChange, type PriorityRecommendation, type TierName } from "@/lib/buildComparisons";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import { ProfileSetupGuide } from "@/components/ProfileSetupGuide";
 import SiteHeader from "@/components/SiteHeader";
 import PartyFormation from "@/components/variants/PartyFormation";
 import ProgressionStepper from "@/components/variants/ProgressionStepper";
@@ -16,8 +18,8 @@ import TopPortal from "@/components/variants/TopPortal";
 import { StatGauge, UpgradePriorities } from "@/components/variants/StatGauge";
 import { useDisplayVariant } from "@/contexts/DisplaySettingsContext";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { ArrowDownRight, Check, CircleAlert, Clock3, Database, Loader2, Search, ShieldCheck, Sparkles, X } from "lucide-react";
-import React, { FormEvent, useEffect, useMemo, useState } from "react";
+import { ArrowDownRight, Check, CircleAlert, Clock3, Database, Loader2, RotateCw, Search, ShieldCheck, Sparkles, X } from "lucide-react";
+import React, { FormEvent, useEffect, useId, useMemo, useState } from "react";
 import { Link } from "wouter";
 
 type GameId = "hsr" | "genshin" | "zzz";
@@ -157,6 +159,27 @@ export default function Home() {
   "updated": "ui.pages_Home.dictionary2.updated",
   "version": "ui.pages_Home.dictionary2.version"
 })[language];
+  const errorCopy = uiDictionary({
+  "offlineNotice": "ui.pages_Home.errorRecovery.offlineNotice",
+  "rateLimitWaitNote": "ui.pages_Home.errorRecovery.rateLimitWaitNote",
+  "retryLookup": "ui.pages_Home.errorRecovery.retryLookup",
+  "upstreamWaitNote": "ui.pages_Home.errorRecovery.upstreamWaitNote"
+})[language];
+  const errorWaitNoteId = useId();
+  const errorPlan = useMemo(
+    () => (query.error ? classifyLookupError(query.error, typeof navigator === "undefined" ? true : navigator.onLine) : null),
+    [query.error],
+  );
+  const [retryWaiting, setRetryWaiting] = useState(false);
+  useEffect(() => {
+    if (!query.error || !errorPlan || errorPlan.retryDelaySeconds <= 0) {
+      setRetryWaiting(false);
+      return;
+    }
+    setRetryWaiting(true);
+    const timer = window.setTimeout(() => setRetryWaiting(false), errorPlan.retryDelaySeconds * 1000);
+    return () => window.clearTimeout(timer);
+  }, [query.error, errorPlan]);
 
   return <div className="min-h-screen overflow-hidden" data-site-chrome={chromeVariant === "unified" ? "unified" : undefined} data-game={chromeVariant === "unified" ? game : undefined}>
     {chromeVariant === "unified" ? <SiteHeader activePage="lookup" game={game}><LanguageSwitcher /></SiteHeader> : <header className="container pt-6 sm:pt-8"><div className="flex flex-wrap items-center justify-between gap-3 border-y border-stone-400 py-3"><div className="flex items-center gap-3"><span className="inline-block h-2 w-2 rounded-full bg-amber-700" /><p className="detail-mono text-[9px] text-stone-600">{t("publicBuildIntelligence")}</p></div><div className="flex flex-wrap items-center justify-end gap-2 sm:gap-4"><LanguageSwitcher /><Link href="/updates" className="detail-mono text-[9px] text-amber-800 underline-offset-4 hover:underline">{t("updates")}</Link><Link href="/feedback?source=/" className="detail-mono text-[9px] text-amber-800 underline-offset-4 hover:underline">{t("translationFeedback")}</Link><Link href="/admin/feedback" className="detail-mono inline-flex h-7 items-center border border-stone-400 px-2 text-[9px] text-stone-700 transition-colors hover:border-stone-900 hover:bg-stone-900 hover:text-stone-50">{t("adminAccess")}</Link><p className="hidden detail-mono text-[9px] text-stone-500 sm:block">01 — {activeGame.short} / {t("uidOnly")}</p></div></div></header>}
@@ -165,7 +188,42 @@ export default function Home() {
         <form onSubmit={handleSubmit} className="paper-card border border-stone-300 p-5 sm:p-6"><div className="flex items-start justify-between gap-4"><div><p className="detail-mono text-[9px] text-stone-500">{t("archiveAccess")}</p><h2 className="display-serif mt-1 text-2xl font-semibold">{t("lookupUid")}</h2></div><Database className="h-5 w-5 text-amber-800" /></div><div className="mt-5 grid grid-cols-3 gap-1 border border-stone-300 bg-stone-100/60 p-1" role="group" aria-label={t("lookup")}>{(Object.keys(GAMES) as GameId[]).map((id) => <button key={id} type="button" onClick={() => selectGame(id)} className={cn("min-h-11 px-2 text-center text-[10px] font-semibold transition-colors", game === id ? "bg-stone-900 text-stone-50" : "text-stone-600 hover:bg-stone-200")} aria-pressed={game === id}>{GAMES[id].short}</button>)}</div><p className="detail-mono mt-2 text-[9px] text-stone-500">{activeGame.name}</p><div className="mt-4 flex gap-2"><Input value={uid} onChange={(event) => setUid(event.target.value.replace(/\D/g, ""))} inputMode="numeric" maxLength={10} placeholder={activeGame.uidHint} aria-label={uiFormat("ui.pages_Home_displayflow1.display2", {v0:String(activeGame.name)})} className="h-12 rounded-none border-stone-400 bg-transparent font-mono text-sm shadow-none focus-visible:ring-amber-700" /><Button type="submit" disabled={!validUid || query.isFetching} className="h-12 rounded-none bg-stone-900 px-4 text-stone-50 hover:bg-amber-900"><Search className="h-4 w-4" /><span className="sr-only">{t("retrieve")}</span></Button></div><div className="mt-3 flex items-center gap-2 text-[11px] text-stone-500"><ShieldCheck className="h-3.5 w-3.5 text-emerald-800" />{t("publicOnly")}</div><p className="mt-2 text-[10px] leading-4 text-stone-500">{t("uidSaved")}</p><p className="mt-1 text-[10px] leading-4 text-stone-500">{t("thirdParty")}</p></form>
       </section>}
       {query.isFetching && <section className="mt-10 flex min-h-56 items-center justify-center border-y border-stone-300"><Loader2 className="mr-3 h-5 w-5 animate-spin text-amber-800" /><p className="detail-mono text-[10px] text-stone-500">{t("retrieving")}</p></section>}
-      {query.error && <section className="mt-10 border border-rose-300 bg-rose-50/50 p-5"><div className="flex gap-3"><CircleAlert className="mt-0.5 h-5 w-5 text-rose-700" /><div><p className="detail-mono text-[10px] text-rose-700">{uiText("ui.pages_Home_brand1.literal3")}</p><p className="mt-1 text-sm text-stone-700">{uiErrorText(query.error)}</p></div></div></section>}
+      {query.error && errorPlan && (
+        <section className="mt-10 border border-rose-300 bg-rose-50/50 p-5" data-testid="lookup-error-panel">
+          <div className="flex gap-3">
+            <CircleAlert className="mt-0.5 h-5 w-5 shrink-0 text-rose-700" />
+            <div className="min-w-0 flex-1">
+              <p className="detail-mono text-[10px] text-rose-700">{uiText("ui.pages_Home_brand1.literal3")}</p>
+              <p className="mt-1 text-sm text-stone-700">{errorPlan.kind === "offline" ? errorCopy.offlineNotice : uiErrorText(query.error)}</p>
+              {errorPlan.showSetupGuide && <ProfileSetupGuide game={game} includeSyncWait />}
+              {errorPlan.kind === "rateLimited" && (
+                <p id={errorWaitNoteId} className="mt-2 text-xs leading-5 text-stone-700">{errorCopy.rateLimitWaitNote}</p>
+              )}
+              {errorPlan.kind === "upstreamUnavailable" && (
+                <p id={errorWaitNoteId} className="mt-2 text-xs leading-5 text-stone-700">{errorCopy.upstreamWaitNote}</p>
+              )}
+              <div className="mt-3 flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  aria-disabled={retryWaiting || query.isFetching}
+                  aria-describedby={errorPlan.retryDelaySeconds > 0 ? errorWaitNoteId : undefined}
+                  onClick={() => {
+                    if (retryWaiting || query.isFetching) return;
+                    void query.refetch?.();
+                  }}
+                  className={cn(
+                    "inline-flex min-h-10 items-center gap-1.5 border border-stone-900 bg-stone-900 px-3 text-xs font-semibold text-stone-50 transition-colors hover:bg-amber-900",
+                    (retryWaiting || query.isFetching) && "cursor-not-allowed opacity-50 hover:bg-stone-900",
+                  )}
+                >
+                  <RotateCw className="h-3.5 w-3.5" />
+                  {errorCopy.retryLookup}
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
       {portalVariant !== "portal" && !lookupUid && !query.isFetching && <section className="mt-16 grid gap-8 border-t border-stone-400 pt-6 lg:grid-cols-[.7fr_1.3fr]"><p className="detail-mono text-[10px] text-stone-500">{t("howItWorks")}</p><div className="grid gap-6 sm:grid-cols-3">{[["01", t("profileSetup"), t("profileSetupBody")], ["02", t("inputUid"), t("inputUidBody")], ["03", t("nextStep"), t("nextStepBody")]].map(([number, title, body]) => <article key={number} className="border-t border-stone-300 pt-3"><p className="detail-mono text-[9px] text-amber-800">{number}</p><h3 className="mt-3 font-serif text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-stone-600">{body}</p></article>)}</div></section>}
       {characters.length > 0 && <><section className="mt-12 border-y border-stone-400 py-3"><div className="flex flex-wrap items-center justify-between gap-3"><div className="flex items-center gap-3"><p className="detail-mono text-[9px] text-stone-500">{t("archive")} / {query.data?.player.name}</p><span className="h-1 w-1 rounded-full bg-stone-400" /><p className="detail-mono text-[9px] text-stone-500">{uiText("ui.pages_Home_brand1.literal4")}{query.data?.player.uid}</p>{game === "hsr" && query.data?.dataSource === "Enka" && <><span className="h-1 w-1 rounded-full bg-amber-700" /><p className="detail-mono text-[9px] text-amber-800">{uiText("ui.pages_Home_brand1.literal5")}</p></>}</div><div className="flex items-center gap-2 text-[10px] text-stone-500"><Clock3 className="h-3.5 w-3.5" />{query.data?.cached ? t("cached") : t("updated")} {formatTime(query.data?.fetchedAt)}</div></div></section>
         <section className="mt-7"><div className="mb-4 flex items-end justify-between"><div><p className="detail-mono text-[9px] text-stone-500">{t("characterSelector")}</p><h2 className="display-serif mt-1 text-3xl font-semibold">{t("publicCharacters")}</h2></div><p className="detail-mono text-[9px] text-stone-500">{characters.length.toString().padStart(2, "0")} {t("records")}</p></div><div className="flex gap-3 overflow-x-auto pb-2">{characters.map((character, index) => <button type="button" key={character.id} onClick={() => setSelectedId(character.id)} className={cn("group relative min-w-36 overflow-hidden border p-3 text-left transition-all duration-200", selected?.id === character.id ? "border-stone-900 bg-stone-900 text-stone-50" : "border-stone-300 bg-stone-50/30 hover:border-stone-700")}><p className={cn("detail-mono text-[8px]", selected?.id === character.id ? "text-stone-300" : "text-stone-500")}>{String(index + 1).padStart(2, "0")} / {character.path || uiText("ui.pages_Home_displayflow1.display3")}</p><div className="mt-3 flex items-center gap-2"><div className="h-8 w-8 overflow-hidden rounded-full bg-stone-200">{character.portrait && <img src={character.portrait} alt="" className="h-full w-full object-cover" />}</div><p className="truncate text-sm font-semibold">{character.name}</p></div></button>)}</div></section></>}

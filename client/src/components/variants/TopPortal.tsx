@@ -1,12 +1,12 @@
-import {uiFormat} from "@/content/ui";
-import { uiText } from "@/content/ui";
+import { uiDictionary, uiFormat, uiText } from "@/content/ui";
+import { ProfileSetupGuide } from "@/components/ProfileSetupGuide";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useLanguage, type TranslationKey } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
 import { cn } from "@/lib/utils";
 import { RotateCw, Search, ShieldCheck } from "lucide-react";
-import React, { useEffect, useRef, useState, type FormEvent } from "react";
+import React, { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { Link } from "wouter";
 
 /**
@@ -26,6 +26,11 @@ const PORTAL_GAMES: Record<PortalGameId, { name: TranslationKey; mark: string; e
   zzz: { name: "portalGameZzz", mark: "ZZZ", equipment: "wEngine", set: "driveDiscs", accent: "#854d0e" },
 };
 
+const portalUidHints = uiDictionary({
+  nineToTen: "ui.pages_Home.errorRecovery.uidLengthNineToTen",
+  eightToTen: "ui.pages_Home.errorRecovery.uidLengthEightToTen",
+});
+
 export type TopPortalProps = {
   game: PortalGameId;
   uid: string;
@@ -42,11 +47,12 @@ export type TopPortalProps = {
 };
 
 export default function TopPortal({ game, uid, validUid, uidHint, isFetching, hasResults, onUidChange, onSubmit, onSelectGame, showGuide }: TopPortalProps) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const catalogQuery = trpc.build.referenceCatalog.useQuery(undefined, { staleTime: 10 * 60_000 });
   const [editing, setEditing] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const focusAfterSelect = useRef(false);
+  const uidHintId = useId();
   const collapsed = hasResults && !editing;
 
   useEffect(() => { setEditing(false); }, [game]);
@@ -60,6 +66,7 @@ export default function TopPortal({ game, uid, validUid, uidHint, isFetching, ha
   const countOf = (id: PortalGameId) => catalogQuery.data?.games[id]?.length;
   const gameName = (id: PortalGameId) => t(PORTAL_GAMES[id].name);
   const accentStyle = (id: PortalGameId) => ({ "--portal-accent": PORTAL_GAMES[id].accent }) as React.CSSProperties;
+  const digitHint = game === "zzz" ? portalUidHints[language].eightToTen : portalUidHints[language].nineToTen;
 
   function choose(id: PortalGameId) {
     focusAfterSelect.current = true;
@@ -75,9 +82,10 @@ export default function TopPortal({ game, uid, validUid, uidHint, isFetching, ha
   const form = (
     <form onSubmit={submit} className="mt-4" data-testid="portal-form">
       <div className="flex gap-2">
-        <Input ref={inputRef} value={uid} onChange={(event) => onUidChange(event.target.value.replace(/\D/g, ""))} inputMode="numeric" maxLength={10} placeholder={uidHint} aria-label={uiFormat("ui.components_variants_TopPortal_displayflow1.display1", {v0:String(gameName(game))})} className="h-12 rounded-none border-stone-400 bg-stone-50/80 font-mono text-sm shadow-none focus-visible:ring-amber-700" />
+        <Input ref={inputRef} value={uid} onChange={(event) => onUidChange(event.target.value.replace(/\D/g, ""))} inputMode="numeric" maxLength={10} placeholder={uidHint} aria-label={uiFormat("ui.components_variants_TopPortal_displayflow1.display1", {v0:String(gameName(game))})} aria-describedby={uidHintId} className="h-12 rounded-none border-stone-400 bg-stone-50/80 font-mono text-sm shadow-none focus-visible:ring-amber-700" />
         <Button type="submit" disabled={!validUid || isFetching} className="h-12 rounded-none bg-stone-900 px-4 text-stone-50 hover:bg-amber-900"><Search className="h-4 w-4" /><span className="sr-only">{t("retrieve")}</span></Button>
       </div>
+      <p id={uidHintId} className="mt-1.5 text-[11px] leading-4 text-stone-500">{digitHint}</p>
     </form>
   );
 
@@ -132,7 +140,7 @@ export default function TopPortal({ game, uid, validUid, uidHint, isFetching, ha
       {catalogQuery.isError && <p className="mt-3 flex items-center gap-2 text-[11px] text-stone-600">{t("portalCountFailed")}<button type="button" onClick={() => void catalogQuery.refetch()} className="inline-flex min-h-8 items-center gap-1 border border-stone-400 px-2 text-[11px] text-stone-800 hover:border-stone-900"><RotateCw className="h-3 w-3" />{t("portalCountRetry")}</button></p>}
       {notes}
 
-      {showGuide && <section className="mt-12 grid gap-8 border-t border-stone-400 pt-6 lg:grid-cols-[.7fr_1.3fr]"><p className="detail-mono text-[10px] text-stone-500">{t("howItWorks")}</p><div className="grid gap-6 sm:grid-cols-3">{[["01", t("profileSetup"), t("profileSetupBody")], ["02", t("inputUid"), t("inputUidBody")], ["03", t("nextStep"), t("nextStepBody")]].map(([number, title, body]) => <article key={number} className="border-t border-stone-300 pt-3"><p className="detail-mono text-[9px] text-amber-800">{number}</p><h3 className="mt-3 font-serif text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-stone-600">{body}</p></article>)}</div></section>}
+      {showGuide && <section className="mt-12 grid gap-8 border-t border-stone-400 pt-6 lg:grid-cols-[.7fr_1.3fr]"><p className="detail-mono text-[10px] text-stone-500">{t("howItWorks")}</p><div className="grid gap-6 sm:grid-cols-3">{[["01", t("profileSetup"), t("profileSetupBody")], ["02", t("inputUid"), t("inputUidBody")], ["03", t("nextStep"), t("nextStepBody")]].map(([number, title, body]) => <article key={number} className="border-t border-stone-300 pt-3"><p className="detail-mono text-[9px] text-amber-800">{number}</p><h3 className="mt-3 font-serif text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-stone-600">{body}</p>{number === "01" && <ProfileSetupGuide game={game} compact />}</article>)}</div></section>}
     </section>
   );
 }
