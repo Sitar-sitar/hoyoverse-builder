@@ -1435,6 +1435,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "{count} characters",
     "zh-CN": "收录{count}名角色"
   },
+  "ui.pages_CharacterCatalog.dictionary1.clearFilters": {
+    "ja": "絞り込みをすべて解除",
+    "en": "Clear all filters",
+    "zh-CN": "清除全部筛选"
+  },
   "ui.pages_CharacterCatalog.dictionary1.close": {
     "ja": "閉じる",
     "en": "Close",
@@ -1604,6 +1609,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "ja": "ステータス",
     "en": "Stats",
     "zh-CN": "属性"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.showingCount": {
+    "ja": "{shown}件表示中 / 全{total}件",
+    "en": "Showing {shown} / {total}",
+    "zh-CN": "正在显示 {shown} / 共 {total} 项"
   },
   "ui.pages_CharacterCatalog.dictionary1.sort": {
     "ja": "並び順",
@@ -2307,6 +2317,10 @@ export const UI_VARIABLES: Record<string, Record<string, "string" | "number">> =
   },
   "ui.pages_CharacterCatalog.dictionary1.catalogStatus": {
     "count": "number"
+  },
+  "ui.pages_CharacterCatalog.dictionary1.showingCount": {
+    "shown": "number",
+    "total": "number"
   },
   "ui.pages_Glossary.dictionary1.count": {
     "count": "number"

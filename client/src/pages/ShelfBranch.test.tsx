@@ -238,4 +238,52 @@ describe("表示キー catalogShelf の分岐", () => {
       });
     }
   });
+
+  it("Phase 1-1: shelf の絞り込み解除・件数表示・popstate を同期する", () => {
+    renderCatalog("/characters?game=zzz&q=%E3%82%A8&status=reviewed&batch=3");
+    expect(cardNames()).toEqual(["エレン"]);
+    expect(screen.getByText(/1件表示中 \/ 全3件/)).toBeTruthy();
+
+    fireEvent.click(screen.getByRole("button", { name: "絞り込みをすべて解除" }));
+    expect(cardNames()).toEqual(["エレン", "ライカン", "ソウカク"]);
+    expect(params().has("q")).toBe(false);
+    expect(params().has("status")).toBe(false);
+    expect(params().has("batch")).toBe(false);
+
+    act(() => {
+      window.history.pushState(null, "", "/characters?game=zzz&character=%E3%82%BD%E3%82%A6%E3%82%AB%E3%82%AF&q=%E3%82%BD%E3%82%A6");
+      window.dispatchEvent(new PopStateEvent("popstate"));
+    });
+    expect(screen.getByRole("dialog", { name: "ソウカク" })).toBeTruthy();
+    expect((screen.getByPlaceholderText("キャラクター名を検索") as HTMLInputElement).value).toBe("ソウ");
+  });
+
+  it("Phase 1-1: legacy では自動選択は replace、キャラ選択は push、status/batch/sort は読み捨てて URL に残す", () => {
+    mocks.variants = {};
+    const pushSpy = vi.spyOn(window.history, "pushState");
+    const replaceSpy = vi.spyOn(window.history, "replaceState");
+
+    renderCatalog("/characters?game=zzz&status=reviewed&batch=3&sort=batch");
+    expect(screen.getByRole("heading", { level: 2, name: "エレン" })).toBeTruthy();
+    expect(params().get("status")).toBe("reviewed");
+    expect(params().get("batch")).toBe("3");
+    expect(params().get("sort")).toBe("batch");
+    expect(pushSpy).not.toHaveBeenCalled();
+    expect(replaceSpy).toHaveBeenCalled();
+
+    fireEvent.click(screen.getByRole("button", { name: /ソウカク/ }));
+    expect(screen.getByRole("heading", { level: 2, name: "ソウカク" })).toBeTruthy();
+    expect(params().get("character")).toBe("ソウカク");
+    expect(params().get("status")).toBe("reviewed");
+    expect(pushSpy).toHaveBeenCalledTimes(1);
+
+    act(() => {
+      window.history.replaceState(null, "", "/characters?game=zzz&character=%E3%82%A8%E3%83%AC%E3%83%B3&status=reviewed&batch=3&sort=batch");
+      window.dispatchEvent(new PopStateEvent("popstate"));
+    });
+    expect(screen.getByRole("heading", { level: 2, name: "エレン" })).toBeTruthy();
+
+    pushSpy.mockRestore();
+    replaceSpy.mockRestore();
+  });
 });

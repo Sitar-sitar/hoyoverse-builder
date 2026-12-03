@@ -67,6 +67,8 @@ export type ShelfLabels = {
   detailFailed: string;
   detailEmpty: string;
   detailDescription: string;
+  showingCount: string;
+  clearFilters: string;
 };
 
 export type CatalogShelfProps = {
@@ -84,6 +86,8 @@ export type CatalogShelfProps = {
   onBatchChange: (value: number | null) => void;
   sort: ShelfSort;
   onSortChange: (value: ShelfSort) => void;
+  hasActiveFilters: boolean;
+  onClearFilters: () => void;
   catalogState: "loading" | "error" | "ready";
   onCatalogRetry: () => void;
   notFound: boolean;
@@ -123,7 +127,17 @@ export default function CatalogShelf(props: CatalogShelfProps) {
               <button key={id} type="button" onClick={() => props.onGameChange(id)} aria-pressed={game === id} className={cn("min-h-11 px-4 text-[11px] font-semibold transition-colors", game === id ? "bg-stone-900 text-white" : "text-stone-600 hover:bg-stone-200")}>{games[id].short}</button>
             ))}
           </div>
-          <p className="detail-mono mt-2 text-[11px] text-stone-500">{games[game].name} / {entries.length} / {props.totalInGame}</p>
+          <div className="mt-2 flex flex-wrap items-center gap-3">
+            <p className="detail-mono text-[11px] text-stone-500">{games[game].name} / {labels.showingCount}</p>
+            <button
+              type="button"
+              onClick={props.onClearFilters}
+              disabled={!props.hasActiveFilters}
+              className="detail-mono min-h-9 border border-stone-300 px-2.5 text-[11px] text-stone-700 transition-colors hover:border-stone-900 disabled:cursor-not-allowed disabled:opacity-45"
+            >
+              {labels.clearFilters}
+            </button>
+          </div>
         </div>
         <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           <label className="relative block">
@@ -156,7 +170,20 @@ export default function CatalogShelf(props: CatalogShelfProps) {
       {props.notFound && <p role="status" className="mt-4 border-l-2 border-rose-700 bg-rose-50 px-3 py-2 text-sm text-rose-800">{labels.notFound}</p>}
       {props.catalogState === "loading" && <div className="mt-6 flex items-center gap-2 text-sm text-stone-500"><Loader2 className="h-4 w-4 animate-spin" />{labels.loading}</div>}
       {props.catalogState === "error" && <div className="mt-6 flex flex-wrap items-center gap-3 border border-rose-300 bg-rose-50 p-4 text-sm text-rose-800">{labels.catalogFailed}<button type="button" onClick={props.onCatalogRetry} className="inline-flex min-h-9 items-center gap-1 border border-rose-400 px-3 text-xs"><RotateCw className="h-3.5 w-3.5" />{labels.retry}</button></div>}
-      {props.catalogState === "ready" && entries.length === 0 && <p className="mt-6 text-sm text-stone-500">{labels.noMatch}</p>}
+      {props.catalogState === "ready" && entries.length === 0 && (
+        <div className="mt-6 border border-dashed border-stone-300 p-6 text-center">
+          <p className="text-sm text-stone-600">{labels.noMatch}</p>
+          {props.hasActiveFilters && (
+            <button
+              type="button"
+              onClick={props.onClearFilters}
+              className="mt-4 inline-flex min-h-11 items-center border border-stone-900 bg-stone-900 px-4 text-xs font-semibold text-stone-50 hover:bg-amber-900"
+            >
+              {labels.clearFilters}
+            </button>
+          )}
+        </div>
+      )}
 
       <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" data-testid="catalog-shelf-cards">
         {entries.map((entry) => (
