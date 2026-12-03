@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { trpc } from "@/lib/trpc";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import SiteHeader from "@/components/SiteHeader";
+import TranslationFeedbackModal from "@/components/TranslationFeedbackModal";
 import { useDisplayVariant } from "@/contexts/DisplaySettingsContext";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { ArrowLeft, Clock3, Database, Search } from "lucide-react";
@@ -37,5 +38,8 @@ export default function GuideHistory() {
           <div className="mt-5 overflow-x-auto"><table className="w-full min-w-[840px] border-collapse text-left"><thead><tr className="border-y border-stone-400"><th className="py-3 detail-mono text-[9px] font-medium text-stone-500">{t("character")}</th><th className="py-3 detail-mono text-[9px] font-medium text-stone-500">{t("profile")}</th><th className="py-3 detail-mono text-[9px] font-medium text-stone-500">{t("dataAsOf")}</th><th className="py-3 detail-mono text-[9px] font-medium text-stone-500">{t("reference")}</th><th className="py-3 detail-mono text-[9px] font-medium text-stone-500">{t("history")}</th></tr></thead><tbody>{characters.map((item) => <tr key={`${item.game}-${item.name}`} className="border-b border-stone-200"><td className="py-4"><p className="font-serif text-base font-semibold">{item.name}</p><p className="detail-mono mt-1 text-[9px] text-stone-500">{GAME_LABELS[item.game]}</p></td><td className="py-4 text-sm text-stone-700">{item.profileId}</td><td className="py-4 text-sm text-stone-700">{item.dataAsOf}{uiText("ui.pages_GuideHistory_brand1.literal7")}</td><td className="max-w-64 py-4 text-xs leading-5 text-stone-600">{item.sourceLabel}</td><td className="py-4 text-xs leading-5 text-stone-600">{item.events.map((event) => <div key={`${event.date}-${event.title}`} className="mb-3 last:mb-0"><p><Clock3 className="mr-1 inline h-3.5 w-3.5 text-amber-800" />{event.date} / {event.title}</p><p className="mt-1 text-stone-500">{event.changes.join("・")}</p><p className="mt-1 text-stone-500">{t("rationale")}：{event.rationale}</p></div>)}</td></tr>)}</tbody></table></div></section>
       </>}
     </main>
+    <footer className="container flex flex-wrap items-center justify-end gap-3 border-t border-stone-300 py-5">
+      <TranslationFeedbackModal pagePath="/updates" triggerTestId="updates-footer-feedback-trigger" />
+    </footer>
   </div>;
 }

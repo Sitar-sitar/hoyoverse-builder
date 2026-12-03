@@ -160,6 +160,16 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "TRANSLATION QUALITY",
     "zh-CN": "TRANSLATION QUALITY"
   },
+  "ui.components_TranslationFeedbackForm_brand1.modalDescription": {
+    "ja": "誤訳や不自然な表現を匿名で送信できます。",
+    "en": "Anonymously report mistranslations or wording issues.",
+    "zh-CN": "可匿名反馈翻译错误或不自然的表述。"
+  },
+  "ui.components_TranslationFeedbackForm_brand1.triggerLabel": {
+    "ja": "翻訳・表記を報告",
+    "en": "Report translation issue",
+    "zh-CN": "反馈翻译问题"
+  },
   "ui.components_ui_breadcrumb_brand1.literal1": {
     "ja": "breadcrumb",
     "en": "breadcrumb",
