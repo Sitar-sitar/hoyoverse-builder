@@ -371,5 +371,71 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.navAriaLabel": {
+    "text": "Section navigation",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.build": {
+    "text": "Current build",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.targets": {
+    "text": "Targets & guide",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.constellations": {
+    "text": "Constellations",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.parties": {
+    "text": "Teams",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.upgrades": {
+    "text": "Next upgrades",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.relics": {
+    "text": "Gear",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.eyebrow": {
+    "text": "TOP 3 PRIORITIES",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.title": {
+    "text": "Top 3 upgrade priorities",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.jumpHint": {
+    "text": "Click to jump to details",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.relicSubstats": {
+    "text": "Substats",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };

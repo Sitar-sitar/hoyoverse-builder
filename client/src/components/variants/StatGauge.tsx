@@ -211,10 +211,11 @@ type UpgradePrioritiesProps<R extends GaugeRecommendation, A extends GaugeEquipm
   actionLabel: (action: A["action"]) => string;
   actionSlotLabel: (action: A) => string;
   actionReason: (action: A) => string;
+  highlightedKey?: string | null;
 };
 
 /** 次の強化。順位・不足量・理由は既存の算出結果をそのまま出し、装備提案だけを初期閉の details にする。 */
-export function UpgradePriorities<R extends GaugeRecommendation, A extends GaugeEquipmentAction>({ recommendations, equipmentActions, statsUnavailable, hasComparisons, rationale, priorityLabel, actionLabel, actionSlotLabel, actionReason }: UpgradePrioritiesProps<R, A>) {
+export function UpgradePriorities<R extends GaugeRecommendation, A extends GaugeEquipmentAction>({ recommendations, equipmentActions, statsUnavailable, hasComparisons, rationale, priorityLabel, actionLabel, actionSlotLabel, actionReason, highlightedKey }: UpgradePrioritiesProps<R, A>) {
   const { t } = useLanguage();
   if (statsUnavailable) {
     return <p className="mt-5 border-l-2 border-amber-800 pl-3 text-sm leading-6 text-stone-700">{t("comparisonPending")}</p>;
@@ -227,8 +228,19 @@ export function UpgradePriorities<R extends GaugeRecommendation, A extends Gauge
       {recommendations.map((item, index) => {
         const digits = item.unit === "%" ? 1 : 0;
         const equipmentAction = equipmentActions.find((action) => action.recommendationKey === item.key);
+        const isHighlighted = highlightedKey === item.key;
         return (
-          <li key={item.key} className="min-w-0 border border-amber-900/30 bg-stone-50/80 p-4">
+          <li
+            key={item.key}
+            id={`upgrade-card-${item.key}`}
+            data-highlighted={isHighlighted ? "true" : undefined}
+            className={cn(
+              "min-w-0 scroll-mt-24 border p-4 transition-colors duration-300",
+              isHighlighted
+                ? "border-amber-700 bg-amber-100/90 ring-2 ring-amber-600/40"
+                : "border-amber-900/30 bg-stone-50/80",
+            )}
+          >
             <div className="flex items-center justify-between gap-3">
               <p className="detail-mono text-[11px] text-amber-800">{String(index + 1).padStart(2, "0")} / {priorityLabel(item.priority)}</p>
               <span className="text-xs font-semibold text-rose-800">-{item.deficit.toFixed(digits)}{item.unit}</span>

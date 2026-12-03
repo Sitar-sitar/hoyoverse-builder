@@ -2375,6 +2375,61 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "Loading sample...",
     "zh-CN": "正在加载示例..."
   },
+  "ui.pages_Home.sectionNav.build": {
+    "ja": "現在のビルド",
+    "en": "Current build",
+    "zh-CN": "当前配装"
+  },
+  "ui.pages_Home.sectionNav.constellations": {
+    "ja": "凸",
+    "en": "Constellations",
+    "zh-CN": "命座/星魂"
+  },
+  "ui.pages_Home.sectionNav.navAriaLabel": {
+    "ja": "診断セクションの目次",
+    "en": "Section navigation",
+    "zh-CN": "章节导航"
+  },
+  "ui.pages_Home.sectionNav.parties": {
+    "ja": "推奨PT",
+    "en": "Teams",
+    "zh-CN": "推荐配队"
+  },
+  "ui.pages_Home.sectionNav.relics": {
+    "ja": "装備",
+    "en": "Gear",
+    "zh-CN": "装备详情"
+  },
+  "ui.pages_Home.sectionNav.targets": {
+    "ja": "目標値・推奨構成",
+    "en": "Targets & guide",
+    "zh-CN": "目标与推荐"
+  },
+  "ui.pages_Home.sectionNav.upgrades": {
+    "ja": "次の強化",
+    "en": "Next upgrades",
+    "zh-CN": "下一步强化"
+  },
+  "ui.pages_Home.topSummary.eyebrow": {
+    "ja": "TOP 3 PRIORITIES",
+    "en": "TOP 3 PRIORITIES",
+    "zh-CN": "TOP 3 PRIORITIES"
+  },
+  "ui.pages_Home.topSummary.jumpHint": {
+    "ja": "押すと下の詳細カードへ移動",
+    "en": "Click to jump to details",
+    "zh-CN": "点击跳转至详情卡片"
+  },
+  "ui.pages_Home.topSummary.relicSubstats": {
+    "ja": "サブステータス詳細",
+    "en": "Substats",
+    "zh-CN": "副词条详情"
+  },
+  "ui.pages_Home.topSummary.title": {
+    "ja": "いま優先したい強化 Top 3",
+    "en": "Top 3 upgrade priorities",
+    "zh-CN": "当前优先强化 Top 3"
+  },
   "ui.pages_Home.uidHistory.cancelLabel": {
     "ja": "キャンセル",
     "en": "Cancel",

@@ -561,5 +561,104 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sectionNav.navAriaLabel",
+    "ja": "診断セクションの目次",
+    "context": "Sticky section navigation aria-label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sectionNav.build",
+    "ja": "現在のビルド",
+    "context": "Sticky section nav item: current build",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sectionNav.targets",
+    "ja": "目標値・推奨構成",
+    "context": "Sticky section nav item: target values & guide",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sectionNav.constellations",
+    "ja": "凸",
+    "context": "Sticky section nav item: constellations",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sectionNav.parties",
+    "ja": "推奨PT",
+    "context": "Sticky section nav item: recommended teams",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sectionNav.upgrades",
+    "ja": "次の強化",
+    "context": "Sticky section nav item: next upgrade priorities",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.sectionNav.relics",
+    "ja": "装備",
+    "context": "Sticky section nav item: equipped relics/artifacts/discs",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.topSummary.eyebrow",
+    "ja": "TOP 3 PRIORITIES",
+    "context": "Top 3 summary card eyebrow",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.topSummary.title",
+    "ja": "いま優先したい強化 Top 3",
+    "context": "Top 3 summary card title",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.topSummary.jumpHint",
+    "ja": "押すと下の詳細カードへ移動",
+    "context": "Top 3 summary card interaction hint",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.pages_Home.topSummary.relicSubstats",
+    "ja": "サブステータス詳細",
+    "context": "Collapsible relic substats summary label",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

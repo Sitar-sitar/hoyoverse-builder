@@ -371,5 +371,71 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.navAriaLabel": {
+    "text": "章节导航",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.build": {
+    "text": "当前配装",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.targets": {
+    "text": "目标与推荐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.constellations": {
+    "text": "命座/星魂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.parties": {
+    "text": "推荐配队",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.upgrades": {
+    "text": "下一步强化",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.sectionNav.relics": {
+    "text": "装备详情",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.eyebrow": {
+    "text": "TOP 3 PRIORITIES",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.title": {
+    "text": "当前优先强化 Top 3",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.jumpHint": {
+    "text": "点击跳转至详情卡片",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.pages_Home.topSummary.relicSubstats": {
+    "text": "副词条详情",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
   }
 };
