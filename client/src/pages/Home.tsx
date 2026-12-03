@@ -19,16 +19,18 @@ import {
 } from "@/lib/uidHistory";
 import { HOME_SECTION_IDS, resolveActiveSectionId, type HomeSectionId } from "@/lib/sectionNav";
 import { localText, partyAdjustedComparisons, recommendationsFromComparisons, type Comparison, type LocalizedText, type PartyTargetChange, type PriorityRecommendation, type TierName } from "@/lib/buildComparisons";
+import CharacterQuickPreviewSheet from "@/components/CharacterQuickPreviewSheet";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { ProfileSetupGuide } from "@/components/ProfileSetupGuide";
 import SiteHeader from "@/components/SiteHeader";
-import PartyFormation, { type FormationBaseTarget, type FormationLabels, type FormationOption } from "@/components/variants/PartyFormation";
+import PartyFormation, { type FormationBaseTarget, type FormationLabels, type FormationOption, type PartyMemberPreviewSelection } from "@/components/variants/PartyFormation";
 import ProgressionStepper from "@/components/variants/ProgressionStepper";
 import TopPortal from "@/components/variants/TopPortal";
 import { StatGauge, UpgradePriorities } from "@/components/variants/StatGauge";
 import { useDisplayVariant } from "@/contexts/DisplaySettingsContext";
 import { useLanguage, type AppLanguage } from "@/contexts/LanguageContext";
 import { consumePendingCommandUidSelection, SELECT_UID_COMMAND_EVENT, type CommandUidSelection } from "@/lib/commandPaletteEvents";
+import { closePreviewHistory, pushPreviewHistory, readPreviewParam, stripPreviewParamFromUrl } from "@/lib/previewUrl";
 import { isValidRosterIdentityKey, useUserRoster } from "@/lib/userRoster";
 import { ArrowDownRight, Check, CircleAlert, Clock3, Copy, Database, Loader2, RotateCw, Search, ShieldCheck, Sparkles, X } from "lucide-react";
 import React, { FormEvent, useEffect, useId, useMemo, useRef, useState } from "react";
@@ -103,6 +105,12 @@ function RelicCard({ relic }: { relic: Character["relics"][number] }) {
 }
 
 
+type PreviewTarget = {
+  name: string;
+  roleLabel?: string;
+  identityKey?: string | null;
+};
+
 function HomePartyFormation({
   game,
   options,
@@ -113,6 +121,7 @@ function HomePartyFormation({
   language,
   labels,
   ownedKeys,
+  onSelectMember,
 }: {
   game: GameId;
   options: FormationOption[];
@@ -123,12 +132,21 @@ function HomePartyFormation({
   language: AppLanguage;
   labels: FormationLabels;
   ownedKeys: ReadonlySet<string>;
+  onSelectMember: (member: PartyMemberPreviewSelection & { identityKey: string | null }) => void;
 }) {
   const catalogQuery = trpc.build.referenceCatalog.useQuery(undefined, { staleTime: 10 * 60_000 });
-  const identityKeyByName = useMemo(() => {
-    const entries = selectPresentation(catalogQuery.data)?.games[game] ?? [];
-    return new Map(entries.map((entry) => [entry.name, (entry as { identityKey?: string | null }).identityKey ?? null]));
-  }, [catalogQuery.data, game]);
+  const catalogEntries = useMemo(
+    () => selectPresentation(catalogQuery.data)?.games[game] ?? [],
+    [catalogQuery.data, game]
+  );
+  const identityKeyByName = useMemo(
+    () => new Map(catalogEntries.map((entry) => [entry.name, (entry as { identityKey?: string | null }).identityKey ?? null])),
+    [catalogEntries]
+  );
+  const resolvableNames = useMemo(
+    () => new Set(catalogEntries.map((entry) => entry.name)),
+    [catalogEntries]
+  );
 
   return (
     <PartyFormation
@@ -142,6 +160,13 @@ function HomePartyFormation({
       labels={labels}
       ownedKeys={ownedKeys}
       identityKeyByName={identityKeyByName}
+      resolvableNames={resolvableNames}
+      onSelectMember={(member) =>
+        onSelectMember({
+          ...member,
+          identityKey: identityKeyByName.get(member.name) ?? null,
+        })
+      }
     />
   );
 }
@@ -149,6 +174,7 @@ function HomePartyFormation({
 export default function Home() {
   const { t, language } = useLanguage();
   const roster = useUserRoster();
+  const [previewTarget, setPreviewTarget] = useState<PreviewTarget | null>(null);
   const progressionVariant = useDisplayVariant("progressionStepper");
   const gaugeVariant = useDisplayVariant("statGauge");
   const formationVariant = useDisplayVariant("partyFormation");
@@ -194,10 +220,43 @@ export default function Home() {
 
   useEffect(() => { if (characters.length && !characters.some((character) => character.id === selectedId)) setSelectedId(characters[0]?.id ?? ""); }, [characters, selectedId]);
   useEffect(() => { setSelectedPartyId(selected?.partyRecommendations?.options[0]?.id ?? ""); }, [selected?.id]);
+  useEffect(() => {
+    if (characters.length === 0 && !sampleData) {
+      if (readPreviewParam(window.location.search)) {
+        stripPreviewParamFromUrl();
+      }
+      setPreviewTarget(null);
+    }
+  }, [characters.length, sampleData]);
+  useEffect(() => {
+    const handlePopState = () => {
+      const nextPreview = readPreviewParam(window.location.search);
+      if (!nextPreview) {
+        setPreviewTarget(null);
+      } else if (characters.length > 0 || sampleData) {
+        setPreviewTarget((previous) => (previous?.name === nextPreview ? previous : { name: nextPreview }));
+      } else {
+        stripPreviewParamFromUrl();
+        setPreviewTarget(null);
+      }
+    };
+    window.addEventListener("popstate", handlePopState);
+    return () => window.removeEventListener("popstate", handlePopState);
+  }, [characters.length, sampleData]);
+  function openMemberPreview(member: PartyMemberPreviewSelection & { identityKey: string | null }) {
+    pushPreviewHistory(member.name);
+    setPreviewTarget({ name: member.name, roleLabel: member.roleLabel, identityKey: member.identityKey });
+  }
+  function closeMemberPreview() {
+    setPreviewTarget(null);
+    closePreviewHistory();
+  }
   function startLookup(targetUid: string) {
     const normalized = targetUid.trim();
     if (!isValidUidForGame(game, normalized)) return;
     toastedLookupRef.current = "";
+    setPreviewTarget(null);
+    stripPreviewParamFromUrl();
     setSampleData(null);
     saveLastUid(game, normalized);
     setHistoryEntries(loadUidHistory?.(game) ?? []);
@@ -208,6 +267,8 @@ export default function Home() {
     const normalized = targetUid.trim();
     if (!isValidUidForGame(targetGame, normalized)) return;
     toastedLookupRef.current = "";
+    setPreviewTarget(null);
+    stripPreviewParamFromUrl();
     setSampleData(null);
     setGame(targetGame);
     setSelectedId("");
@@ -232,6 +293,8 @@ export default function Home() {
   }, []);
   function handleSubmit(event: FormEvent) { event.preventDefault(); startLookup(uid); }
   function selectGame(nextGame: GameId) {
+    setPreviewTarget(null);
+    stripPreviewParamFromUrl();
     setSampleData(null);
     setGame(nextGame);
     setUid(loadLastUid(nextGame));
@@ -672,11 +735,21 @@ export default function Home() {
             <section data-surface="dark" className="border border-stone-900 bg-amber-950 p-6 text-stone-50 sm:p-8"><p className="detail-mono text-[9px] text-amber-200">{t("curatedRecommendation")}</p><h3 className="display-serif mt-2 text-3xl font-semibold">{t("curatedRecommendation")}</h3><div className="mt-6 space-y-5"><div className="border-l border-amber-300 pl-4"><p className="detail-mono text-[9px] text-amber-200">{activeGame.setPrimary.toUpperCase()}</p><p className="mt-1 font-serif text-lg">{selected.guide.relicSet}</p></div><div className="border-l border-amber-300 pl-4"><p className="detail-mono text-[9px] text-amber-200">{activeGame.setSecondary.toUpperCase()}</p><p className="mt-1 font-serif text-lg">{selected.guide.planarSet}</p></div></div><div className="mt-8 border-t border-amber-200/40 pt-5"><p className="detail-mono text-[9px] text-amber-200">{t("mainStats")}</p><div className="mt-3 space-y-2">{selected.guide.mainStats.map((stat) => <div key={stat.slot} className="flex items-start justify-between gap-4 text-sm"><span className="text-stone-300">{stat.slot}</span><span className="text-right font-semibold">{stat.value}</span></div>)}</div></div></section>
           </div>
           <section id="section-constellations" data-surface="dark" className="mt-7 scroll-mt-20 border border-stone-900 bg-stone-900 p-5 text-stone-50 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-200">{constellationUi.eyebrow}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{constellationUi.title}</h3></div>{selected.constellations && <p className="detail-mono text-[9px] text-stone-300">{localText(selected.constellations.rankLabel, language)} {selected.constellations.acquiredRank}/6</p>}</div>{progressionVariant === "stepper" ? <ProgressionStepper game={game} tone="dark" mode="lookup" profile={selected.constellations} resetKey={selected.id} emptyText={constellationUi.noData} note={constellationUi.battleNote} footnoteLabels={{ version: constellationUi.version, asOf: constellationUi.asOf, updated: constellationUi.updated, source: constellationUi.source }} /> : selected.constellations?.dataStatus === "curated" ? <><p className="mt-3 text-sm leading-6 text-stone-200">{constellationUi.battleNote}</p><div className="mt-5 grid gap-3 lg:grid-cols-2">{selected.constellations.effects.filter((item) => item.level <= selected.constellations!.acquiredRank).map((item) => <article key={item.level} className="border border-stone-700 bg-stone-800/70 p-4"><p className="detail-mono text-[9px] text-amber-200">{constellationUi.unlocked} / {localText(selected.constellations!.rankLabel, language)} {item.level}</p><h4 className="mt-2 font-serif text-lg font-semibold">{localText(item.name, language)}</h4><p className="mt-2 text-xs leading-5 text-stone-200">{localText(item.description, language)}</p>{item.targetChanges?.map((change) => <div key={change.key} className="mt-3 border-l border-amber-200 pl-3"><p className="detail-mono text-[8px] text-amber-200">{constellationUi.target} / {localText(change.label, language)} {change.targets["目標"]}{change.unit}</p><p className="mt-1 text-[11px] leading-5 text-stone-300">{localText(change.reason, language)}</p></div>)}{item.caution && <p className="mt-3 border-l border-rose-300 pl-3 text-[11px] leading-5 text-rose-100">{localText(item.caution, language)}</p>}</article>)}</div><details className="mt-4 border border-stone-700"><summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-amber-100">{constellationUi.locked}</summary><div className="grid gap-3 border-t border-stone-700 p-4 lg:grid-cols-2">{selected.constellations.effects.filter((item) => item.level > selected.constellations!.acquiredRank).map((item) => <article key={item.level} className="border border-stone-700 bg-stone-800/40 p-4"><p className="detail-mono text-[9px] text-stone-400">{localText(selected.constellations!.rankLabel, language)} {item.level}</p><h4 className="mt-2 font-serif text-base font-semibold">{localText(item.name, language)}</h4><p className="mt-2 text-xs leading-5 text-stone-300">{localText(item.description, language)}</p>{item.caution && <p className="mt-3 border-l border-rose-300 pl-3 text-[11px] leading-5 text-rose-100">{localText(item.caution, language)}</p>}</article>)}</div></details><div className="mt-4 border-t border-stone-700 pt-3 text-[10px] leading-5 text-stone-300"><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.version}</span>{selected.constellations.gameVersion}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.asOf}</span>{selected.constellations.dataAsOf}{uiText("ui.pages_Home_brand1.literal11")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.updated}</span>{selected.constellations.updatedAt}{uiText("ui.pages_Home_brand1.literal12")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{constellationUi.source}</span><a className="underline underline-offset-2 hover:text-amber-100" href={selected.constellations.sourceUrl} target="_blank" rel="noreferrer">{localText(selected.constellations.sourceLabel, language)}</a></p></div></> : <p className="mt-5 border-l border-amber-200 pl-3 text-sm leading-6 text-stone-200">{constellationUi.noData}</p>}</section>
-          <section id="section-parties" data-surface="dark" className="mt-7 scroll-mt-20 border border-stone-900 bg-stone-900 p-5 text-stone-50 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.eyebrow}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{partyUi.title}</h3></div>{selected.partyRecommendations?.options.length ? <p className="detail-mono text-[9px] text-stone-300">{partyUi.version} {selected.partyRecommendations.gameVersion}</p> : null}</div>{formationVariant === "formation" ? <HomePartyFormation game={game} options={selected.partyRecommendations?.options ?? []} selectedId={selectedParty?.id ?? ""} onSelect={setSelectedPartyId} selectedName={selected.name} baseTargets={selected.comparisons} language={language} labels={partyUi} ownedKeys={roster.ownedSet} /> : selected.partyRecommendations?.options.length ? <><div className="mt-5 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label={partyUi.select}>{selected.partyRecommendations.options.map((option) => <button type="button" key={option.id} onClick={() => setSelectedPartyId(option.id)} className={cn("min-w-28 border px-3 py-2 text-left transition-colors", selectedParty?.id === option.id ? "border-amber-200 bg-amber-100 text-stone-950" : "border-stone-600 text-stone-200 hover:border-stone-300")} aria-pressed={selectedParty?.id === option.id}><p className="detail-mono text-[8px] opacity-70">{uiText("ui.pages_Home_brand1.literal13")}{String(option.rank).padStart(2, "0")}</p><p className="mt-1 text-xs font-semibold">{localText(option.title, language)}</p></button>)}</div>{selectedParty && <div className="mt-6 grid gap-6 lg:grid-cols-[.92fr_1.08fr]"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.members}</p><div className="mt-3 grid gap-2 sm:grid-cols-2">{selectedParty.members.map((partyMember) => <div key={`${partyMember.name.ja}-${partyMember.role.ja}`} className="border border-stone-700 bg-stone-800/70 p-3"><p className="detail-mono text-[8px] text-stone-400">{localText(partyMember.role, language)}</p><p className="mt-1 font-serif text-base font-semibold">{localText(partyMember.name, language)}</p></div>)}</div><div className="mt-5 border-t border-stone-700 pt-4"><p className="detail-mono text-[9px] text-amber-200">{partyUi.synergy}</p><ul className="mt-2 space-y-2 text-sm leading-6 text-stone-200">{selectedParty.synergy.map((synergy, index) => <li key={index} className="border-l border-amber-200 pl-3">{localText(synergy, language)}</li>)}</ul></div></div><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.targets}</p><p className="mt-2 text-sm leading-6 text-stone-200">{localText(selectedParty.targetSummary, language)}</p>{selectedParty.targetChanges.length ? <div className="mt-4 space-y-3">{selectedParty.targetChanges.map((change) => <div key={change.key} className="border border-amber-200/30 bg-amber-50/10 p-3"><div className="flex items-center justify-between gap-3"><p className="font-serif font-semibold text-amber-100">{localText(change.label, language)}</p><p className="detail-mono text-[9px] text-amber-200">{t("target")} {change.targets["目標"]}{change.unit}</p></div><p className="mt-2 text-xs leading-5 text-stone-200">{localText(change.reason, language)}</p></div>)}</div> : <p className="mt-4 border-l border-amber-200 pl-3 text-xs leading-5 text-stone-300">{partyUi.battleNote}</p>}<div className="mt-5 border-t border-stone-700 pt-3 text-[10px] leading-5 text-stone-300"><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.version}</span>{selectedParty.gameVersion}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.dataAsOf}</span>{selectedParty.dataAsOf}{uiText("ui.pages_Home_brand1.literal14")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.updated}</span>{selectedParty.updatedAt}{uiText("ui.pages_Home_brand1.literal15")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.source}</span><a className="underline underline-offset-2 hover:text-amber-100" href={selectedParty.sourceUrl} target="_blank" rel="noreferrer">{localText(selectedParty.sourceLabel, language)}</a></p>{selectedParty.communitySources.map((source) => <div key={source.url} className="mt-3 border-l border-stone-600 pl-3"><p className="detail-mono text-[8px] text-amber-200">{partyUi.community} / {partyUi.checked} {source.checkedAt}{uiText("ui.pages_Home_brand1.literal16")}</p><a className="mt-1 block underline underline-offset-2 hover:text-amber-100" href={source.url} target="_blank" rel="noreferrer">{localText(source.label, language)}</a><p className="mt-1 text-[10px] leading-4 text-stone-300">{localText(source.note, language)}</p></div>)}</div></div></div>}</> : <p className="mt-5 border-l border-amber-200 pl-3 text-sm leading-6 text-stone-200">{partyUi.noData}</p>}</section>
+          <section id="section-parties" data-surface="dark" className="mt-7 scroll-mt-20 border border-stone-900 bg-stone-900 p-5 text-stone-50 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.eyebrow}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{partyUi.title}</h3></div>{selected.partyRecommendations?.options.length ? <p className="detail-mono text-[9px] text-stone-300">{partyUi.version} {selected.partyRecommendations.gameVersion}</p> : null}</div>{formationVariant === "formation" ? <HomePartyFormation game={game} options={selected.partyRecommendations?.options ?? []} selectedId={selectedParty?.id ?? ""} onSelect={setSelectedPartyId} selectedName={selected.name} baseTargets={selected.comparisons} language={language} labels={partyUi} ownedKeys={roster.ownedSet} onSelectMember={openMemberPreview} /> : selected.partyRecommendations?.options.length ? <><div className="mt-5 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label={partyUi.select}>{selected.partyRecommendations.options.map((option) => <button type="button" key={option.id} onClick={() => setSelectedPartyId(option.id)} className={cn("min-w-28 border px-3 py-2 text-left transition-colors", selectedParty?.id === option.id ? "border-amber-200 bg-amber-100 text-stone-950" : "border-stone-600 text-stone-200 hover:border-stone-300")} aria-pressed={selectedParty?.id === option.id}><p className="detail-mono text-[8px] opacity-70">{uiText("ui.pages_Home_brand1.literal13")}{String(option.rank).padStart(2, "0")}</p><p className="mt-1 text-xs font-semibold">{localText(option.title, language)}</p></button>)}</div>{selectedParty && <div className="mt-6 grid gap-6 lg:grid-cols-[.92fr_1.08fr]"><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.members}</p><div className="mt-3 grid gap-2 sm:grid-cols-2">{selectedParty.members.map((partyMember) => <div key={`${partyMember.name.ja}-${partyMember.role.ja}`} className="border border-stone-700 bg-stone-800/70 p-3"><p className="detail-mono text-[8px] text-stone-400">{localText(partyMember.role, language)}</p><p className="mt-1 font-serif text-base font-semibold">{localText(partyMember.name, language)}</p></div>)}</div><div className="mt-5 border-t border-stone-700 pt-4"><p className="detail-mono text-[9px] text-amber-200">{partyUi.synergy}</p><ul className="mt-2 space-y-2 text-sm leading-6 text-stone-200">{selectedParty.synergy.map((synergy, index) => <li key={index} className="border-l border-amber-200 pl-3">{localText(synergy, language)}</li>)}</ul></div></div><div><p className="detail-mono text-[9px] text-amber-200">{partyUi.targets}</p><p className="mt-2 text-sm leading-6 text-stone-200">{localText(selectedParty.targetSummary, language)}</p>{selectedParty.targetChanges.length ? <div className="mt-4 space-y-3">{selectedParty.targetChanges.map((change) => <div key={change.key} className="border border-amber-200/30 bg-amber-50/10 p-3"><div className="flex items-center justify-between gap-3"><p className="font-serif font-semibold text-amber-100">{localText(change.label, language)}</p><p className="detail-mono text-[9px] text-amber-200">{t("target")} {change.targets["目標"]}{change.unit}</p></div><p className="mt-2 text-xs leading-5 text-stone-200">{localText(change.reason, language)}</p></div>)}</div> : <p className="mt-4 border-l border-amber-200 pl-3 text-xs leading-5 text-stone-300">{partyUi.battleNote}</p>}<div className="mt-5 border-t border-stone-700 pt-3 text-[10px] leading-5 text-stone-300"><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.version}</span>{selectedParty.gameVersion}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.dataAsOf}</span>{selectedParty.dataAsOf}{uiText("ui.pages_Home_brand1.literal14")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.updated}</span>{selectedParty.updatedAt}{uiText("ui.pages_Home_brand1.literal15")}</p><p><span className="detail-mono mr-2 text-[8px] text-amber-200">{partyUi.source}</span><a className="underline underline-offset-2 hover:text-amber-100" href={selectedParty.sourceUrl} target="_blank" rel="noreferrer">{localText(selectedParty.sourceLabel, language)}</a></p>{selectedParty.communitySources.map((source) => <div key={source.url} className="mt-3 border-l border-stone-600 pl-3"><p className="detail-mono text-[8px] text-amber-200">{partyUi.community} / {partyUi.checked} {source.checkedAt}{uiText("ui.pages_Home_brand1.literal16")}</p><a className="mt-1 block underline underline-offset-2 hover:text-amber-100" href={source.url} target="_blank" rel="noreferrer">{localText(source.label, language)}</a><p className="mt-1 text-[10px] leading-4 text-stone-300">{localText(source.note, language)}</p></div>)}</div></div></div>}</> : <p className="mt-5 border-l border-amber-200 pl-3 text-sm leading-6 text-stone-200">{partyUi.noData}</p>}</section>
           <section id="section-upgrades" className="mt-7 scroll-mt-20 border border-amber-800 bg-amber-50/70 p-5 sm:p-7"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="detail-mono text-[9px] text-amber-800">{t("nextUpgrade")}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{t("nextUpgrade")}</h3></div><p className="detail-mono text-[9px] text-stone-600">{t("relativeDeficit")}</p></div>{gaugeVariant === "gauge" ? <UpgradePriorities recommendations={activeRecommendations} equipmentActions={selected.equipmentActions ?? []} statsUnavailable={selected.statsStatus === "unavailable"} hasComparisons={activeComparisons.length > 0} rationale={recommendationRationale} priorityLabel={priorityLabel} actionLabel={actionLabel} actionSlotLabel={actionSlotLabel} actionReason={actionReason} highlightedKey={highlightedUpgradeKey} /> : selected.statsStatus === "unavailable" ? <p className="mt-5 border-l-2 border-amber-800 pl-3 text-sm leading-6 text-stone-700">{t("comparisonPending")}</p> : activeRecommendations.length ? <div className="mt-6 grid gap-3 md:grid-cols-3">{activeRecommendations.map((item, index) => { const equipmentAction = (selected.equipmentActions ?? []).find((action) => action.recommendationKey === item.key); return <article key={item.key} className="border border-amber-900/30 bg-stone-50/80 p-4"><div className="flex items-center justify-between gap-3"><p className="detail-mono text-[9px] text-amber-800">{String(index + 1).padStart(2, "0")} / {priorityLabel(item.priority)}</p><span className="text-xs font-semibold text-rose-800">-{item.deficit.toFixed(item.unit === "%" ? 1 : 0)}{item.unit}</span></div><h4 className="mt-3 font-serif text-xl font-semibold">{item.label}</h4><p className="mt-2 text-xs leading-5 text-stone-600">{t("current")} {item.current.toFixed(item.unit === "%" ? 1 : 0)}{item.unit}　→　{t("target")} {item.target}{item.unit}</p><p className="mt-2 text-xs leading-5 text-stone-700">{language === "ja" ? item.rationale : uiFormat("ui.pages_Home_displayflow1.display4", {v0:String(t("target")),v1:String(item.target),v2:String(item.unit),v3:String(item.deficit.toFixed(item.unit === "%" ? 1 : 0)),v4:String(item.unit)})}</p>{equipmentAction && <div className="mt-4 border-t border-amber-900/20 pt-3"><p className="detail-mono text-[9px] text-amber-800">{t("equipmentAction")} / {actionLabel(equipmentAction.action)}</p><p className="mt-1 font-serif text-base font-semibold text-stone-900">{actionSlotLabel(equipmentAction)}：{equipmentAction.desiredStat}</p><p className="mt-1 text-[11px] leading-5 text-stone-600">{actionReason(equipmentAction)}</p></div>}</article>; })}</div> : <p className={`mt-5 border-l-2 pl-3 text-sm leading-6 text-stone-700 ${activeComparisons.length ? "border-emerald-800" : "border-amber-800"}`}>{t(activeComparisons.length ? "allTargetsMet" : "noRegisteredTargets")}</p>}</section>
           <section id="section-relics" className="mt-7 scroll-mt-20 paper-card border border-stone-300 p-6 sm:p-8"><div className="flex items-end justify-between"><div><p className="detail-mono text-[9px] text-amber-800">{t("equippedSets")}</p><h3 className="display-serif mt-1 text-3xl font-semibold">{t("equippedSets")} / {primarySetLabel}</h3></div><p className="detail-mono text-[9px] text-stone-500">{selected.relics.length.toString().padStart(2, "0")} {t("pieces")}</p></div><div className="mt-7 grid gap-x-6 gap-y-7 sm:grid-cols-2 xl:grid-cols-3">{selected.relics.map((relic) => <RelicCard key={relic.id} relic={relic} />)}</div></section>
         </section>
       )}
     </main>
+    {previewTarget && (
+      <CharacterQuickPreviewSheet
+        open
+        game={game}
+        memberName={previewTarget.name}
+        roleLabel={previewTarget.roleLabel}
+        identityKey={previewTarget.identityKey}
+        onClose={closeMemberPreview}
+      />
+    )}
   </div>;
 }

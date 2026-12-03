@@ -2510,6 +2510,56 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "Not owned",
     "zh-CN": "未拥有"
   },
+  "ui.pages_Home.quickPreview.close": {
+    "ja": "閉じる",
+    "en": "Close",
+    "zh-CN": "关闭"
+  },
+  "ui.pages_Home.quickPreview.description": {
+    "ja": "編成候補キャラクターの推奨ビルド概要プレビュー",
+    "en": "Quick recommended build summary for party teammate",
+    "zh-CN": "推荐配队成员简要配装预览"
+  },
+  "ui.pages_Home.quickPreview.error": {
+    "ja": "キャラクター概要を読み込めませんでした。",
+    "en": "Failed to load character summary.",
+    "zh-CN": "无法加载角色简要信息。"
+  },
+  "ui.pages_Home.quickPreview.loading": {
+    "ja": "キャラクター概要を読み込み中...",
+    "en": "Loading character summary...",
+    "zh-CN": "正在加载角色简要信息..."
+  },
+  "ui.pages_Home.quickPreview.mainStats": {
+    "ja": "推奨メインステータス",
+    "en": "Recommended main stats",
+    "zh-CN": "推荐主属性"
+  },
+  "ui.pages_Home.quickPreview.openCatalog": {
+    "ja": "図鑑で詳しく見る",
+    "en": "View full guide in Catalog",
+    "zh-CN": "在图鉴中查看详情"
+  },
+  "ui.pages_Home.quickPreview.openPreviewAria": {
+    "ja": "{name}の概要をプレビュー",
+    "en": "Preview summary for {name}",
+    "zh-CN": "预览 {name} 的简要信息"
+  },
+  "ui.pages_Home.quickPreview.relicPrimary": {
+    "ja": "推奨メインセット",
+    "en": "Primary set",
+    "zh-CN": "推荐主套装"
+  },
+  "ui.pages_Home.quickPreview.relicSecondary": {
+    "ja": "推奨サブセット",
+    "en": "Secondary set",
+    "zh-CN": "推荐副套装"
+  },
+  "ui.pages_Home.quickPreview.targets": {
+    "ja": "目標ステータス",
+    "en": "Target stats",
+    "zh-CN": "目标属性"
+  },
   "ui.pages_Home.roster.addDisplayedToOwned": {
     "ja": "表示中のキャラを所持に追加（{count}人）",
     "en": "Add displayed characters to owned ({count})",
@@ -2811,6 +2861,9 @@ export const UI_VARIABLES: Record<string, Record<string, "string" | "number">> =
   "ui.pages_Home.party.sufficiency": {
     "owned": "number",
     "total": "number"
+  },
+  "ui.pages_Home.quickPreview.openPreviewAria": {
+    "name": "string"
   },
   "ui.pages_Home.roster.addDisplayedToOwned": {
     "count": "number"

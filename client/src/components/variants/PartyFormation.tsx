@@ -78,6 +78,12 @@ export function baseGoalFor(key: string, baseTargets: FormationBaseTarget[]) {
   return typeof value === "number" && Number.isFinite(value) ? value : null;
 }
 
+export type PartyMemberPreviewSelection = {
+  name: string;
+  displayName: string;
+  roleLabel: string;
+};
+
 type Props = {
   options: FormationOption[];
   selectedId: string;
@@ -90,9 +96,24 @@ type Props = {
   labels: FormationLabels;
   ownedKeys?: ReadonlySet<string>;
   identityKeyByName?: ReadonlyMap<string, string | null>;
+  resolvableNames?: ReadonlySet<string>;
+  onSelectMember?: (member: PartyMemberPreviewSelection) => void;
 };
 
-export default function PartyFormation({ options, selectedId, onSelect, selectedName, baseTargets, language, tone, labels, ownedKeys, identityKeyByName }: Props) {
+export default function PartyFormation({
+  options,
+  selectedId,
+  onSelect,
+  selectedName,
+  baseTargets,
+  language,
+  tone,
+  labels,
+  ownedKeys,
+  identityKeyByName,
+  resolvableNames,
+  onSelectMember,
+}: Props) {
   const { t } = useLanguage();
   const idBase = useId();
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
@@ -184,19 +205,9 @@ export default function PartyFormation({ options, selectedId, onSelect, selected
             const group = roleGroupFor(member.role.ja);
             const memberIdentityKey = showRosterSufficiency ? identityKeyByName?.get(member.name.ja) ?? null : null;
             const isMemberUnowned = Boolean(showRosterSufficiency && memberIdentityKey && !ownedKeys?.has(memberIdentityKey));
-            return (
-              <li
-                key={`${member.name.ja}-${index}`}
-                data-role-group={group}
-                data-current={isCurrent ? "true" : undefined}
-                className={cn(
-                  "min-w-[9rem] flex-1 border border-l-4 p-3",
-                  dark ? ROLE_BAND[group].dark : ROLE_BAND[group].light,
-                  isCurrent
-                    ? dark ? "border-y-amber-200 border-r-amber-200 bg-amber-50/15" : "border-y-stone-900 border-r-stone-900 bg-stone-100"
-                    : dark ? "border-y-stone-700 border-r-stone-700 bg-stone-800/70" : "border-y-stone-300 border-r-stone-300",
-                )}
-              >
+            const canPreview = Boolean(onSelectMember && resolvableNames?.has(member.name.ja));
+            const cardInner = (
+              <>
                 <div className="flex items-center justify-between gap-2">
                   <p className={cn("text-[11px]", muted)}>{local(member.role)}</p>
                   {isMemberUnowned && (
@@ -207,6 +218,46 @@ export default function PartyFormation({ options, selectedId, onSelect, selected
                 </div>
                 <p className={cn("mt-1 font-serif text-base font-semibold", dark ? "text-stone-50" : "text-stone-900")}>{local(member.name)}</p>
                 {isCurrent && <p className={cn("detail-mono mt-1 text-[11px]", accent)}>{t("formationCurrentCharacter")}</p>}
+              </>
+            );
+            return (
+              <li
+                key={`${member.name.ja}-${index}`}
+                data-role-group={group}
+                data-current={isCurrent ? "true" : undefined}
+                className={cn(
+                  "min-w-[9rem] flex-1 border border-l-4",
+                  !canPreview && "p-3",
+                  dark ? ROLE_BAND[group].dark : ROLE_BAND[group].light,
+                  isCurrent
+                    ? dark ? "border-y-amber-200 border-r-amber-200 bg-amber-50/15" : "border-y-stone-900 border-r-stone-900 bg-stone-100"
+                    : dark ? "border-y-stone-700 border-r-stone-700 bg-stone-800/70" : "border-y-stone-300 border-r-stone-300",
+                )}
+              >
+                {canPreview ? (
+                  <button
+                    type="button"
+                    data-testid={`party-member-preview-${member.name.ja}`}
+                    aria-label={uiFormat("ui.pages_Home.quickPreview.openPreviewAria", { name: local(member.name) })}
+                    onClick={() =>
+                      onSelectMember?.({
+                        name: member.name.ja,
+                        displayName: local(member.name),
+                        roleLabel: local(member.role),
+                      })
+                    }
+                    className={cn(
+                      "block h-full w-full p-3 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px]",
+                      dark
+                        ? "hover:bg-stone-700/60 focus-visible:outline-amber-200"
+                        : "hover:bg-stone-100 focus-visible:outline-amber-700"
+                    )}
+                  >
+                    {cardInner}
+                  </button>
+                ) : (
+                  cardInner
+                )}
               </li>
             );
           })}
