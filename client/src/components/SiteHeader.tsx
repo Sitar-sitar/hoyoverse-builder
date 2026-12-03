@@ -1,8 +1,9 @@
 import { uiText } from "@/content/ui";
 import { CONTENT_MANIFEST } from "@/content/manifest";
 import { useLanguage, type TranslationKey } from "@/contexts/LanguageContext";
+import { openCommandPalette } from "@/lib/commandPaletteEvents";
 import { cn } from "@/lib/utils";
-import { Menu, X } from "lucide-react";
+import { Menu, Search, X } from "lucide-react";
 import React, { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { Link } from "wouter";
 
@@ -62,6 +63,23 @@ export default function SiteHeader({ activePage, game, children }: SiteHeaderPro
             {game && <p className="detail-mono truncate text-[11px] text-[var(--game-accent,var(--site-accent-fallback,#92400e))]" data-testid="site-header-game">{GAME_MARKS[game].mark} / {t(GAME_MARKS[game].name)}</p>}
           </div>
           <div className="flex items-center gap-2">
+            <button
+              type="button"
+              data-testid="global-search-trigger"
+              aria-label={uiText("ui.components_SiteHeader_glossary1.search.buttonAria")}
+              onClick={openCommandPalette}
+              className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 border border-stone-400 bg-transparent px-2.5 text-xs text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 sm:min-h-9 sm:min-w-0"
+            >
+              <Search className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span className="hidden sm:inline">{uiText("ui.components_SiteHeader_glossary1.search.button")}</span>
+              <kbd className="hidden rounded border border-stone-300 bg-stone-100 px-1 font-mono text-[10px] text-stone-600 lg:inline-block">
+                {uiText(
+                  typeof navigator !== "undefined" && /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent)
+                    ? "ui.components_SiteHeader_glossary1.search.shortcutMac"
+                    : "ui.components_SiteHeader_glossary1.search.shortcutOther"
+                )}
+              </kbd>
+            </button>
             {children}
             <button ref={buttonRef} type="button" className="inline-flex h-9 w-9 items-center justify-center border border-stone-400 text-stone-800 lg:hidden" aria-expanded={open} aria-controls={menuId} aria-label={open ? t("siteMenuClose") : t("siteMenu")} onClick={() => setOpen((value) => !value)}>
               {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}

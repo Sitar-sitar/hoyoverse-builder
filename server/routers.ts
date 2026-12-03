@@ -19,6 +19,7 @@ import { adminProcedure, createProcedureRateLimiter, enforceRateLimit, publicPro
 import { logFailure } from "./_core/safeLog";
 import { contentManifest } from "./content/repository";
 import { GLOSSARY_INPUTS, buildGlossaryDTO, glossaryCharacterIndex, type GlossaryGame } from "./content/glossary";
+import { getSearchIndex } from "./searchIndex";
 import type { GlossaryDTO } from "@shared/content/glossary";
 
 // procedure 別のレート制限（設計: docs/修正設計書_公開API保護と外部API耐障害性_2026-09-19.md Phase 43(C)）。
@@ -117,6 +118,8 @@ export const appRouter = router({
     glossary: publicProcedure
       .input(z.object({ game: z.enum(["hsr", "genshin", "zzz"]) }))
       .query(({ input }) => publicGlossary(input.game)),
+    // 横断クイック検索インデックス（設計: docs/実装設計書_UIUX改善Phase1-3_2026-12-03.md §3.3）。
+    searchIndex: publicProcedure.query(() => getSearchIndex()),
     lookup: publicProcedure
       .input(z.object({ game: z.enum(["hsr", "genshin", "zzz"]), uid: z.string().trim().regex(/^\d{8,10}$/, errorMessage("public.uidInvalid")) }).superRefine(({ game, uid }, ctx) => {
         if (game !== "zzz" && !/^\d{9,10}$/.test(uid)) {

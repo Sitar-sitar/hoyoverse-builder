@@ -25,6 +25,7 @@ vi.mock("@/lib/trpc", () => ({
       referenceCatalog: { useQuery: () => ({ ...idle, data: { total: 0, reviewed: 0, games: { hsr: [], genshin: [], zzz: [] } } }) },
       reference: { useQuery: () => idle },
       guideHistory: { useQuery: () => ({ ...idle, data: { currentBaseline: "2026-09-15", characters: [], siteEvents: [], updateLedger: { total: 0, reviewed: 0, pending: 0, nextBatch: { id: 1, names: [] }, criteria: "" } } }) },
+      searchIndex: { useQuery: () => idle },
     },
     feedback: { submit: { useMutation: () => ({ mutate: () => undefined, isPending: false }) } },
   },
@@ -117,5 +118,16 @@ describe("表示キー siteChrome の分岐", () => {
       expect(screen.queryByTestId("site-header-game")).toBeNull();
       neutral.unmount();
     }
+  });
+
+  it("unified ヘッダーには横断検索トリガーが表示され、押下でパレットを開くイベントを発火する", () => {
+    const spy = vi.fn();
+    window.addEventListener("stellar-atelier:open-command-palette", spy);
+    mocks.variants = { siteChrome: "unified" };
+    renderAt("/updates", "", <GuideHistory />);
+    const trigger = screen.getByTestId("global-search-trigger");
+    fireEvent.click(trigger);
+    expect(spy).toHaveBeenCalledTimes(1);
+    window.removeEventListener("stellar-atelier:open-command-palette", spy);
   });
 });

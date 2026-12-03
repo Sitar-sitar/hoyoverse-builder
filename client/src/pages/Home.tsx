@@ -28,6 +28,7 @@ import TopPortal from "@/components/variants/TopPortal";
 import { StatGauge, UpgradePriorities } from "@/components/variants/StatGauge";
 import { useDisplayVariant } from "@/contexts/DisplaySettingsContext";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { consumePendingCommandUidSelection, SELECT_UID_COMMAND_EVENT, type CommandUidSelection } from "@/lib/commandPaletteEvents";
 import { ArrowDownRight, Check, CircleAlert, Clock3, Copy, Database, Loader2, RotateCw, Search, ShieldCheck, Sparkles, X } from "lucide-react";
 import React, { FormEvent, useEffect, useId, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
@@ -158,6 +159,32 @@ export default function Home() {
     setUid(normalized);
     setLookupUid(normalized);
   }
+  function runExplicitLookupForGame(targetGame: GameId, targetUid: string) {
+    const normalized = targetUid.trim();
+    if (!isValidUidForGame(targetGame, normalized)) return;
+    toastedLookupRef.current = "";
+    setSampleData(null);
+    setGame(targetGame);
+    setSelectedId("");
+    saveLastUid(targetGame, normalized);
+    setHistoryEntries(loadUidHistory?.(targetGame) ?? []);
+    setUid(normalized);
+    setLookupUid(normalized);
+  }
+  useEffect(() => {
+    const pending = consumePendingCommandUidSelection();
+    if (pending) {
+      runExplicitLookupForGame(pending.game, pending.uid);
+    }
+    const handleCommandUid = (event: Event) => {
+      const detail = (event as CustomEvent<CommandUidSelection>).detail;
+      if (!detail) return;
+      consumePendingCommandUidSelection();
+      runExplicitLookupForGame(detail.game, detail.uid);
+    };
+    window.addEventListener(SELECT_UID_COMMAND_EVENT, handleCommandUid);
+    return () => window.removeEventListener(SELECT_UID_COMMAND_EVENT, handleCommandUid);
+  }, []);
   function handleSubmit(event: FormEvent) { event.preventDefault(); startLookup(uid); }
   function selectGame(nextGame: GameId) {
     setSampleData(null);
