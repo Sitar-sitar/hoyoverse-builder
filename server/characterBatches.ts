@@ -33,6 +33,7 @@ export const REVIEWED_BATCHES: Record<number, BatchNames> = {
   28: { hsr: [], genshin: [], zzz: ["フィオニー"] },
   30: { hsr: [], genshin: ["ミティヤ", "バレリー"], zzz: [] },
   31: { hsr: ["星神★アッハ"], genshin: [], zzz: ["セヴェリアン"] },
+  32: { hsr: [], genshin: [], zzz: ["サンブリンガー", "ロビン"] },
 };
 
 const EMPTY: BatchNames = { hsr: [], genshin: [], zzz: [] };

@@ -48,6 +48,8 @@ const CURATED_IDENTITIES: Partial<Record<CharacterGameId, Record<string, Curated
   zzz: {
     [BATCH29_ZZZ_CHARACTER.id]: { displayName: BATCH29_ZZZ_CHARACTER.name, variantOf: null },
     "1631": { displayName: "セヴェリアン", variantOf: null },
+    "1601": { displayName: "サンブリンガー", variantOf: null },
+    "1661": { displayName: "ロビン", variantOf: null },
   },
   genshin: {
     ...Object.fromEntries(Object.entries(BATCH30_CHARACTER_METADATA).map(([id, entry]) => [id, { displayName: entry.name, variantOf: null }])),
@@ -71,9 +73,11 @@ export function resolveCharacterIdentity(game: CharacterGameId, sourceId: string
   const id = String(sourceId).trim() || "unknown";
   const curated = CURATED_IDENTITIES[game]?.[id];
   const rawName = providerName?.trim() ?? "";
-  // この2名は正式版で照合したIDからのみ個別データへ接続する。
+  // これらのキャラは正式版で照合したIDからのみ個別データへ接続する。
   const conflictsWithBatch31 = (game === "hsr" && rawName === CURATED_IDENTITIES.hsr?.["1511"]?.displayName && id !== "1511")
-    || (game === "zzz" && rawName === CURATED_IDENTITIES.zzz?.["1631"]?.displayName && id !== "1631");
+    || (game === "zzz" && rawName === CURATED_IDENTITIES.zzz?.["1631"]?.displayName && id !== "1631")
+    || (game === "zzz" && rawName === CURATED_IDENTITIES.zzz?.["1601"]?.displayName && id !== "1601")
+    || (game === "zzz" && rawName === CURATED_IDENTITIES.zzz?.["1661"]?.displayName && id !== "1661");
   const usableName = !conflictsWithBatch31 && isUsableProviderName(rawName);
   const displayName = curated?.displayName ?? (usableName ? rawName : `未解決のキャラクター（ID ${id}）`);
   return {

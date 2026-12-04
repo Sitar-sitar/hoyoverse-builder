@@ -382,5 +382,23 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "guide.legacy.metadataMaster.b00036",
+    "ja": "GameWith・Game8の個別ガイドと正式版ゲームデータ",
+    "context": "第32バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "guide.legacy.metadataMaster.b00037",
+    "ja": "GameWith・Game8の個別ガイドと正式版ゲームデータ",
+    "context": "第32バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

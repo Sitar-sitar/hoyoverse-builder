@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "sourceRevision": "dbd66e80141d4c4922bf95eaa413420ae692d679",
-  "characterCount": 272,
+  "characterCount": 274,
   "unresolved": [],
   "sections": {
-    "catalog": "a6be490594f71c8ab6647b087349d470492d29b60a790ce7ecbbb983cebb5cb4",
-    "ledger": "d00c3565e6c51b074936e43b05e1273fed0ee7f925d3658b1e01a765327fd25c",
-    "history": "c9735d9307e4e1e7129e9f89167a911f3834839c48dde637e1935648f5d4895f"
+    "catalog": "e1d95aeb804bab12cf15ba3484d82094fd43aa3fa6f5b8facf05a1e7d728e65f",
+    "ledger": "49c68ca00f74c90c02cb78d1b31a76ed315c54a68dfc2e3a7ec68605888bd613",
+    "history": "f4ca4025d8a39cfabfc3804d12f1b3a092d346a848167029cfbb318377fe2a1f"
   },
   "characters": {
     "hsr:1305": {
@@ -1070,7 +1070,7 @@
       "constellations": "ea0c6c89cf89899f82879c47ee9b41cdab0de7c593ea9e57c216380518a245a9"
     },
     "zzz:1361": {
-      "reference": "e8332e135e89d87a0effec1321e45758becb32d14ad037a46955e486c9636ba4",
+      "reference": "0d3fbd6d703bf9f4dd24ec06097fb2492e7fc46321cf54889b39b83d11bb9d3b",
       "guide": "38b211f5e308986d1527782351397ad232e59a976975e051ff9cc704f6b24611",
       "constellations": "ae1baf2414b56dc492686afb6b619ae12998ffd4ccf5785157d16888752a0a30"
     },
@@ -1115,7 +1115,7 @@
       "constellations": "3121d63a6ae0e4683f55316ae1370bf9c12229551fe77c525fb756110354191c"
     },
     "zzz:1561": {
-      "reference": "ee93787ddb9d13f130ef415dbf6389e09142b20f6d232978c348c61b810464b9",
+      "reference": "b20181f24231514d7f135042c9c8478d9587b75e792c131962cc1682325d97f4",
       "guide": "78a688b684e70d5a0158a32b0bb484e4a76bf9a27a028fd101bc88551f868678",
       "constellations": "d9abefe9746d61d0420368d1ecb59f13f7525831f07c8ccff2ad9a8c093d580c"
     },
@@ -1140,7 +1140,7 @@
       "constellations": "a7d68f2b13e633c937e4a05c51d33a4a7650af185824b100b69c3e358b9b76dc"
     },
     "zzz:1611": {
-      "reference": "dbeaebe832cf9dafabb36ab598721e3a53a141a1fd8ddd362c9dff22940046c1",
+      "reference": "d3817abc5bcf0ddedf368a6e31e6a4221ede94232ecd08749d82515a94be7e2f",
       "guide": "8551b7a51707064a86dbdf1234184d7c14d6542640f69de7e79b3cf4c16e4196",
       "constellations": "b41ddc6ee680e3283fd3e1e4633256aab113e95949848d07554f20f38c546255"
     },
@@ -1190,7 +1190,7 @@
       "constellations": "5d2419566f18a44cd4517cbe6db4d597ce976d1c61a95b59002c8b5dcbeaa073"
     },
     "zzz:1571": {
-      "reference": "80af99d4ed1ab4f5034845975841fefed1ab4d5aff06e5dcc03d69f827b5da3d",
+      "reference": "f0be56072ff686798d969539d25d96b12d78e0e04d7e8dbb2b79e60e34dd83a5",
       "guide": "c9f9bffe723ca7cd6b5f3af85ecbd13e3c30269f30121a40f43c92c740f8b1e6",
       "constellations": "5ad57e803194810c84b564ac24cbd77145bd56c8ecc36c974b1aa142464acb15"
     },
@@ -1360,7 +1360,7 @@
       "constellations": "21b309264791d3edbfbcfc6a14637770d7134e4fdfb64186bfb7a9e71342504a"
     },
     "zzz:1621": {
-      "reference": "7e5e7994625f3a33286fb1aba0e6d635fccc321fbcad423852eb7c4d0d5dff36",
+      "reference": "613645560cd5cda6bfbc88d52bd2e068271ec467700d83670a77eae2a0c74c39",
       "guide": "694a85c3a1ce0fd948059cc30adc63ff22608851d35d7b7de57f5151a64943cb",
       "constellations": "27ea203c7f4c4434d59f8c0ad01722338461871c838c7a559c1f9f91401a1d40"
     },
@@ -1368,6 +1368,16 @@
       "reference": "812da48ae909ea74bb1be75c5388ce4d9e85be721eda8b339ecd628be0990043",
       "guide": "e353915efc22a0c90aef76bb9f8b22fa9d252cf88dc6bf3c8460d66af0e24239",
       "constellations": "916fd174087a8f921e523e3f62eaff2fc7bc9f55e5ddf77c79c952c455c8cfdd"
+    },
+    "zzz:1601": {
+      "reference": "58615489a4ee91f8a38376e4ac6d3a12b02fc670be4418aab15f17310db0ffce",
+      "guide": "ab195e4af27274f8aa16ee0ed2b27a0b805d1f23e4eb25b4e0228a102852eb1a",
+      "constellations": "ab277f92f44a9d7a2083b982ce8869cae2e35628d8e6ffc25ee69af7e0472035"
+    },
+    "zzz:1661": {
+      "reference": "f3041a3fd1eb8da385cc7f68a4c1e8b486cd12dbf4fc3b633632d1449489f76f",
+      "guide": "44e21ebf4af903db7e6bec8d8fdb16bd1d3ba0b371841171cb6f49073de20ed4",
+      "constellations": "a0771f6660a33be94dc8c28c1e63b0d5627620048ea7fa9e3897ea1b0b87e860"
     }
   }
 }

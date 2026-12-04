@@ -173,5 +173,9 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
-  }
+  },
+  "guide.batch32.b00094": { "text": "第32バッチ：サンブリンガーとロビン", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.batch32.b00095": { "text": "{v0}の個別ガイド・推奨編成・心象映画を新規登録。", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.batch32.b00096": { "text": "正式版の性能と装備・編成の根拠を照合した。", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.batch32.b00097": { "text": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。", "sourceHash": null, "origin": "legacy", "review": "pending" }
 };
