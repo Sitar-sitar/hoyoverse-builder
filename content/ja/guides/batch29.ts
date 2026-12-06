@@ -29,7 +29,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00004",
-    ja: "白銀の湖を舞う翼。代替は導炎の源／星鋒の剣。会心系＞攻撃力＞元素熟知。",
+    ja: "2セット候補：炉炎溶錬の心 ×2 / 影に沈む幻 ×2",
     context: "genshin:10000150 equipment 1",
     audience: "public",
     placeholders: {},
@@ -92,7 +92,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00011",
-    ja: "シルエット設置後に控えへ交代して味方へバフを移す。星電導と星拡散の併用時は星電導が優先。戦闘外の3水準を裏付ける数値が揃わないため固定目標は設けない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "シルエット設置後に控えへ交代して味方へバフを移す。星電導と星拡散の併用時は星電導が優先。戦闘外の3水準を裏付ける数値が揃わないため固定目標は設けない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：白銀の湖を舞う翼。代替は導炎の源／星鋒の剣。会心系＞攻撃力＞元素熟知。",
     context: "genshin:10000150 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -227,7 +227,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00026",
-    ja: "香りのシンフォニスト。代替は遠望の歌／西風長槍。元素チャージ効率＞攻撃力＞会心率。",
+    ja: "2セット候補：旧貴族のしつけ ×2 / 炉炎溶錬の心 ×2",
     context: "genshin:10000148 equipment 1",
     audience: "public",
     placeholders: {},
@@ -290,7 +290,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00033",
-    ja: "スキルで印を付与し、爆発の継続雷攻撃で発動させる。元素エネルギー回復を優先し、武器効果の会心条件も確認する。固定目標の3水準は未確認。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "スキルで印を付与し、爆発の継続雷攻撃で発動させる。元素エネルギー回復を優先し、武器効果の会心条件も確認する。固定目標の3水準は未確認。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：香りのシンフォニスト。代替は遠望の歌／西風長槍。元素チャージ効率＞攻撃力＞会心率。",
     context: "genshin:10000148 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -425,7 +425,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00048",
-    ja: "超越の鍵。代替は救済の剣。会心系＞攻撃力＞元素熟知。",
+    ja: "2セット候補：影に沈む幻 ×2 / 金メッキの夢 ×2",
     context: "genshin:10000133 equipment 1",
     audience: "public",
     placeholders: {},
@@ -488,7 +488,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00055",
-    ja: "元素スキルで演算負荷を下げて重撃を継続する。攻撃力2000以上は天賦の参照閾値だが、記事は戦闘外値かを明示しないため固定比較には採用しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "元素スキルで演算負荷を下げて重撃を継続する。攻撃力2000以上は天賦の参照閾値だが、記事は戦闘外値かを明示しないため固定比較には採用しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：超越の鍵。代替は救済の剣。会心系＞攻撃力＞元素熟知。",
     context: "genshin:10000133 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -623,7 +623,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00070",
-    ja: "塵と光の七つの誓約。所持していればイベント限定の誓いの明瞳も代替候補。攻撃力と元素チャージ効率を優先する。",
+    ja: "2セット候補：天からの贈り物 ×2 / 剣闘士のフィナーレ ×2 / 追憶のしめ縄 ×2",
     context: "genshin:10000131 equipment 1",
     audience: "public",
     placeholders: {},
@@ -686,7 +686,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00077",
-    ja: "攻撃力4000はバフ上限の参照閾値。編成・戦闘中の攻撃力増加を公開値へ加算しない。戦闘外の3水準の根拠が不足するため固定比較は行わない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "攻撃力4000はバフ上限の参照閾値。編成・戦闘中の攻撃力増加を公開値へ加算しない。戦闘外の3水準の根拠が不足するため固定比較は行わない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：塵と光の七つの誓約。所持していればイベント限定の誓いの明瞳も代替候補。攻撃力と元素チャージ効率を優先する。",
     context: "genshin:10000131 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -821,7 +821,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00092",
-    ja: "塵と光の七つの誓約／鶴鳴の余韻。代替は白辰の輪。回復が必要なら金珀・試作。攻撃力＞元素チャージ効率。",
+    ja: "2セット候補：翠緑の影 ×2 / 天からの贈り物 ×2",
     context: "genshin:10000132 equipment 1",
     audience: "public",
     placeholders: {},
@@ -884,7 +884,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00099",
-    ja: "拡散と元素爆発を維持する。攻撃力4000のバフ上限は魔導秘儀・2凸・炎共鳴等の条件で到達が変わるため、戦闘外の固定比較には使わない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "拡散と元素爆発を維持する。攻撃力4000のバフ上限は魔導秘儀・2凸・炎共鳴等の条件で到達が変わるため、戦闘外の固定比較には使わない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：塵と光の七つの誓約／鶴鳴の余韻。代替は白辰の輪。回復が必要なら金珀・試作。攻撃力＞元素チャージ効率。",
     context: "genshin:10000132 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -1019,7 +1019,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00114",
-    ja: "災憾。代替は喜多院十文字槍。会心系＞攻撃力。元素熟知は溶解利用時に検討する。",
+    ja: "2セット候補：風立ちの日 ×2 / 氷風を彷徨う勇士 ×2",
     context: "genshin:10000129 equipment 1",
     audience: "public",
     placeholders: {},
@@ -1082,7 +1082,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00121",
-    ja: "闘争心の獲得は味方の控え攻撃のダメージと本人の基礎攻撃力に依存する。溶解と凍結の前提を混ぜない。戦闘外の3水準は未確認。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "闘争心の獲得は味方の控え攻撃のダメージと本人の基礎攻撃力に依存する。溶解と凍結の前提を混ぜない。戦闘外の3水準は未確認。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：災憾。代替は喜多院十文字槍。会心系＞攻撃力。元素熟知は溶解利用時に検討する。",
     context: "genshin:10000129 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -1217,7 +1217,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00136",
-    ja: "霜契の金枝。代替は弾弓／霜雪の契。会心系＞防御力＞元素熟知＞元素チャージ効率。",
+    ja: "2セット候補：暁の星と月の歌 ×2 / 華館夢醒形骸記 ×2",
     context: "genshin:10000130 equipment 1",
     audience: "public",
     placeholders: {},
@@ -1280,7 +1280,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00143",
-    ja: "月兆満照でルミの岩耐性低下を強化する。防御力は支援と回復にも関与する。戦闘外の3水準が未確認のため数値を創作しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "月兆満照でルミの岩耐性低下を強化する。防御力は支援と回復にも関与する。戦闘外の3水準が未確認のため数値を創作しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：霜契の金枝。代替は弾弓／霜雪の契。会心系＞防御力＞元素熟知＞元素チャージ効率。",
     context: "genshin:10000130 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -1415,7 +1415,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00158",
-    ja: "狼の武勲詩。回復役ありならタイダル・シャドー、回復役なしなら古華・試作。会心系＞攻撃力。",
+    ja: "2セット候補：風立ちの日 ×2 / ファントムハンター ×2",
     context: "genshin:10000128 equipment 1",
     audience: "public",
     placeholders: {},
@@ -1478,7 +1478,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00165",
-    ja: "風2名＋炎・水・雷・氷の同元素2名と魔導秘儀を基本とする。攻撃力2500は天賦上限の参照値だが戦闘外値か不明のため固定比較は設けない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "風2名＋炎・水・雷・氷の同元素2名と魔導秘儀を基本とする。攻撃力2500は天賦上限の参照値だが戦闘外値か不明のため固定比較は設けない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 運用メモ：狼の武勲詩。回復役ありならタイダル・シャドー、回復役なしなら古華・試作。会心系＞攻撃力。",
     context: "genshin:10000128 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -1613,7 +1613,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00180",
-    ja: "三日月の含光。代替は黎明の神剣／エズピツァルの笛。防御力と会心系を重視し、黎明の神剣はHP条件を維持する。",
+    ja: "2セット候補：天穹の顕現せし夜 ×2",
     context: "genshin:10000126 equipment 1",
     audience: "public",
     placeholders: {},
@@ -1676,7 +1676,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00187",
-    ja: "月結晶が主なダメージ源のため岩元素ダメージ杯と混同しない。防御力2000の天賦閾値は戦闘外値か未確認なので固定比較へ登録しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "月結晶が主なダメージ源のため岩元素ダメージ杯と混同しない。防御力2000の天賦閾値は戦闘外値か未確認なので固定比較へ登録しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：三日月の含光。代替は黎明の神剣／エズピツァルの笛。防御力と会心系を重視し、黎明の神剣はHP条件を維持する。",
     context: "genshin:10000126 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -1811,7 +1811,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00202",
-    ja: "西風長槍（会心率を確保）。代替は喜多院十文字槍。元素チャージ効率＞元素熟知＞会心率。",
+    ja: "2セット候補：月を紡ぐ夜の歌 ×2 / 大地を流浪する楽団 ×2 / 天穹の顕現せし夜 ×2 / 教官 ×2",
     context: "genshin:10000127 equipment 1",
     audience: "public",
     placeholders: {},
@@ -1874,7 +1874,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00209",
-    ja: "岩・水キャラ中心で月兆満照を整え、元素爆発を維持する。記事の元素チャージ効率200%程度は編成条件で変わる目安であり、戦闘外3水準が未確認のため固定比較は設けない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "岩・水キャラ中心で月兆満照を整え、元素爆発を維持する。記事の元素チャージ効率200%程度は編成条件で変わる目安であり、戦闘外3水準が未確認のため固定比較は設けない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：西風長槍（会心率を確保）。代替は喜多院十文字槍。元素チャージ効率＞元素熟知＞会心率。",
     context: "genshin:10000127 comparison boundary",
     audience: "public",
     placeholders: {},
@@ -2009,7 +2009,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00224",
-    ja: "緋月の銀棺。代替はまな板の鯉。会心率を優先し、エネルギー自動回復と衝撃力を確保する。",
+    ja: "2セット候補：スイングジャズ ×2 / 月光騎士の讃歌 ×2",
     context: "zzz:1621 equipment 1",
     audience: "public",
     placeholders: {},
@@ -2072,7 +2072,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00231",
-    ja: "会心率100%は戦闘時の値。音動機等の戦闘時会心上昇を公開プロフィールへ加えない。エネルギー回復3.12も装備条件付きのため固定3水準は登録しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。",
+    ja: "会心率100%は戦闘時の値。音動機等の戦闘時会心上昇を公開プロフィールへ加えない。エネルギー回復3.12も装備条件付きのため固定3水準は登録しない。 凸・装備・編成の戦闘中効果は現在値にも目標値にも加算しない。 武器・音動機の目安：緋月の銀棺。代替はまな板の鯉。会心率を優先し、エネルギー自動回復と衝撃力を確保する。",
     context: "zzz:1621 comparison boundary",
     audience: "public",
     placeholders: {},

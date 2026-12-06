@@ -22,7 +22,7 @@ describe("第6バッチの個別ビルド", () => {
       expect(guide.dataAsOf).toBe("2026-08-26");
       expect(guide.targetContext).toContain("公開プロフィール");
     });
-    expect(silverWolf.targetContext).toContain("hsr:1506");
+    expect(silverWolf.targetContext).toContain("銀狼Lv.999"); // 内部IDではなく表示名で別実装を区別する
   });
 
   it("原神3名を個別の公開プロフィール比較で正規化する", () => {

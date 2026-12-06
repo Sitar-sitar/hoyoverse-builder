@@ -5768,7 +5768,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00604",
-    "ja": "Dr.レイシオ専用：Summationの会心率+15%・会心ダメージ+30%、敵デバフ数、味方・光円錐・星魂の条件付き効果は戦闘中にのみ適用されるため、公開プロフィールへ加算しない。",
+    "ja": "Dr.レイシオ専用：帰納の会心率+15%・会心ダメージ+30%、敵デバフ数、味方・光円錐・星魂の条件付き効果は戦闘中にのみ適用されるため、公開プロフィールへ加算しない。",
     "context": "buildAdvisor: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5934,7 +5934,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00621",
-    "ja": "カフカ専用：EP回復効率は基礎100%込みの表記で、縄のメインステータスをEP回復効率にした場合の119.4%を目標にする（出典の19.4%は上乗せ分）。DoT即時起爆、追加能力Tortureの効果命中75%達成時の味方攻撃力、光円錐・味方・星魂の効果は戦闘中・編成条件であり、公開プロフィールへ加算しない。本人火力型の攻撃力3,600以上は別ビルドとして扱う。",
+    "ja": "カフカ専用：EP回復効率は基礎100%込みの表記で、縄のメインステータスをEP回復効率にした場合の119.4%を目標にする（出典の19.4%は上乗せ分）。DoT即時起爆、追加能力の効果命中75%達成時の味方攻撃力、光円錐・味方・星魂の効果は戦闘中・編成条件であり、公開プロフィールへ加算しない。本人火力型の攻撃力3,600以上は別ビルドとして扱う。",
     "context": "buildAdvisor: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6103,7 +6103,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00638",
-    "ja": "ブラックスワン専用：Candleflame's Portent、アルカナ蓄積、悟りによる被ダメージ増加、カフカより先行する行動順、味方・星魂の条件付き効果は公開プロフィールへ加算しない。",
+    "ja": "ブラックスワン専用：味方全体の与ダメージ上昇（追加能力）、アルカナ蓄積、悟りによる被ダメージ増加、カフカより先行する行動順、味方・星魂の条件付き効果は公開プロフィールへ加算しない。",
     "context": "buildAdvisor: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6572,14 +6572,13 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00686",
-    "ja": "銀狼専用：専用光円錐を使う高速型は速度170を目安にする。弱点埋め込み・耐性低下・防御力低下、星魂のEP・与ダメージ効果は戦闘中または敵依存であり、公開プロフィールへ加算しない。hsr:1506の銀狼Lv.999にはこの基礎銀狼用ガイドを適用しない。",
+    "ja": "銀狼専用：専用光円錐を使う高速型は速度170を目安にする。弱点埋め込み・耐性低下・防御力低下、星魂のEP・与ダメージ効果は戦闘中または敵依存であり、公開プロフィールへ加算しない。別実装の銀狼Lv.999にはこの基礎銀狼用ガイドを適用しない。",
     "context": "buildAdvisor: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
       "170",
-      "1506",
       "999"
     ]
   },
@@ -7889,7 +7888,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00818",
-    "ja": "記憶精霊とChrysos支援の回転を支えるため、公開値の速度180・HP4,000・会心率50%を整える。",
+    "ja": "記憶精霊と黄金裔支援の回転を支えるため、公開値の速度180・HP4,000・会心率50%を整える。",
     "context": "buildAdvisor: headline; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8023,7 +8022,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00832",
-    "ja": "キュレネ専用：速度180到達時の全体与ダメージ、必殺技後の会心率、記憶霊・Chrysos Heirへの固有バフ、真ダメージ、耐性貫通、行動順操作は戦闘中・条件付きのため公開プロフィールへ加算しない。",
+    "ja": "キュレネ専用：速度180到達時の全体与ダメージ、必殺技後の会心率、記憶霊・黄金裔への固有バフ、真ダメージ、耐性貫通、行動順操作は戦闘中・条件付きのため公開プロフィールへ加算しない。",
     "context": "buildAdvisor: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8045,7 +8044,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00834",
-    "ja": "Interestを消費する雷火力を支えるため、公開値の攻撃力2,800・会心ダメージ120%を優先する。",
+    "ja": "興を消費する雷火力を支えるため、公開値の攻撃力2,800・会心ダメージ120%を優先する。",
     "context": "buildAdvisor: headline; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8169,7 +8168,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00847",
-    "ja": "ギルガメッシュ専用：会心率100%と速度上昇はInterestを含む戦闘中自己バフとして公開値には加えない。王の承認の防御無視、共同追撃、EP回復、味方耐性貫通、E1〜E6の条件付き効果も公開プロフィールへ加算しない。",
+    "ja": "ギルガメッシュ専用：会心率100%と速度上昇は興を含む戦闘中自己バフとして公開値には加えない。王の承認の防御無視、共同追撃、EP回復、味方耐性貫通、E1〜E6の条件付き効果も公開プロフィールへ加算しない。",
     "context": "buildAdvisor: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
