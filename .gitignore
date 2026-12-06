@@ -117,3 +117,6 @@ client/public/__manus__/version.json
 
 # Local production monitor result (Actions retains its own sanitized artifact)
 production-health.json
+
+# Personal Claude Code permission settings (never commit)
+.claude/settings.local.json
