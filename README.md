@@ -34,6 +34,10 @@
 - 同じ日に複数のPRで更新した場合は、1日1件にまとめてもかまいません。件数は追加件数と更新後の収録数を書きます。
 - 追加後は `pnpm content:generate` → `pnpm content:check` を実行し、`server/content/history.test.ts` の件数も合わせます。履歴が変わると `content/coverage/baseline.v1.json` の `history` digest も変わるため、差分が履歴だけであることを確かめてから baseline を作り直します（ファイルを削除 → `pnpm content:baseline snapshot` → `compare` が PASS）。
 
+## エージェント向けの運用スキル
+
+データ更新（キャラクター・PT・用語集・品質是正）を AI エージェントで進めるための手順書は、本リポジトリ内にあります。入口は [AGENTS.md](AGENTS.md)、スキルの正本は `.agents/skills/`（監査・キャラクター更新・用語集更新の 3 本）です。更新種別ごとに触るファイルの一覧は [共通原則と依存マトリクス](.agents/skills/hoyoverse-character-update/references/common-rules-and-matrix.md) を見てください。スキルや手順書を変えたら `node scripts/check-skill-drift.mjs` で記載のパス・コマンドの実在を検査します（CI でも実行されます）。
+
 ## デプロイ
 
 手順の正本は[本番運用ガイド](docs/northflank-production.md)です（現行運用・通常更新・migrationを伴う更新・切戻し）。
