@@ -74,7 +74,7 @@
 | 日付・出典ラベル | `content/guideMetadata.ts` の `records` | `identityKey` 単位で `profileId`（新キャラは `curated:batch<N>:<game>:<名前>`）/ `dataAsOf` / `updatedAt` / `sourceLabel`（textRef）/ `legacyFieldOrder`。出典ラベル文は既存の `metadataMaster` の文を共有できる。新キャラは1行追加、更新キャラは日付・ラベルだけ差し替える |
 | メタデータの移行 baseline | `content/coverage/guideMetadata.baseline.json` | `guideMetadata.test.ts` が投影結果と完全一致を検査する。新キャラは `records.<game>.<名前>` に投影値（profileId・dataAsOf・updatedAt・sourceLabel の日本語）を末尾へ1件足す。更新キャラは同じ値に差し替える |
 | バッチの履歴文言 | `content/historyBatches.ts` | `batch: N` の `HistoryBatchRecord`（eventId `history.batch.N`、title / summary / changes[blockId] / rationale、`summaryBindings: { v0: "characterName" }`）。summary の SourceText は `placeholders: { v0: "string" }`、他の文は変数なし |
-| サイト全体の履歴 | `content/historyRecords.ts` | PT連動を含むバッチは1件足す（既存 site イベントが雛形） |
+| サイト全体の履歴 | `content/historyRecords.ts` | サイト全体の告知イベント（`scope: "site"`）を別途出す場合（PT 共有化のみのバッチ等）に 1 件足す（既存 site イベントが雛形）。通常のキャラ追加バッチでの既存キャラ PT 参照変更は下の `content/linkHistoryRecords.ts` で記録する |
 | PT変更記録の履歴文言 | `content/linkHistoryRecords.ts` | [party-linkage.md](party-linkage.md) §4 |
 
 **履歴の文章は固定モジュールに追記する**: 検査が特定モジュールの `sources` だけを見るため、バッチ履歴・サイト履歴の文は `content/ja/guides/guideUpdateHistory.ts`、PT変更記録の文は `content/ja/guides/parties_linkRecords.ts`（各 en / zh-CN 同名ファイルも）へ、既存の最終番号の続き（`guide.legacy.guideUpdateHistory.bNNNNN` 形式）で足す。新モジュールに置くと `Unknown history batch reference` で落ちる。

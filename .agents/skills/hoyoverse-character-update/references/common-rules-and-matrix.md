@@ -27,7 +27,7 @@
 
 公開データ（キャラ・PT・用語集・品質是正）を変更したら、**必ず同じ PR で更新履歴を記録する**。
 
-- キャラ更新: `content/historyBatches.ts` ＋ `content/ja/guides/guideUpdateHistory.ts` ＋ `content/translations/{en,zh-CN}/guideUpdateHistory.ts`。PT 連動を含むバッチは `content/historyRecords.ts` にも 1 件追記する。
+- キャラ更新: `content/historyBatches.ts` ＋ `content/ja/guides/guideUpdateHistory.ts` ＋ `content/translations/{en,zh-CN}/guideUpdateHistory.ts`。サイト全体の告知イベント（`scope: "site"`）を別途出す場合（PT 共有化のみのバッチ等）は `content/historyRecords.ts` にも 1 件追記する（通常のキャラ追加バッチでの既存キャラ PT 参照変更は `content/linkHistoryRecords.ts` で記録）。
 - サイト全体（用語集・一括是正など）: `content/historyRecords.ts` の先頭に `scope: "site"` を追記し、日英中の `guideUpdateHistory.ts` を更新する（文言内の数字は `protectedTokens` へ）。
 - 未翻訳の英中レコードは日本語原文を `legacy` / `pending` で置く（新規翻訳・承認は別工程）。
 
@@ -127,7 +127,7 @@
 
 ### 層 4. メタデータ・履歴
 
-**A**: `content/guideMetadata.ts`、`content/ja/guides/metadataMaster.ts`、`content/translations/{en,zh-CN}/metadataMaster.ts`、`content/coverage/guideMetadata.baseline.json`、`content/historyBatches.ts`、`content/historyRecords.ts`（PT 連動を含むバッチは 1 件追記）、`content/ja/guides/guideUpdateHistory.ts`、`content/translations/{en,zh-CN}/guideUpdateHistory.ts`
+**A**: `content/guideMetadata.ts`、`content/ja/guides/metadataMaster.ts`、`content/translations/{en,zh-CN}/metadataMaster.ts`、`content/coverage/guideMetadata.baseline.json`、`content/historyBatches.ts`、`content/historyRecords.ts`（サイト全体の告知イベント `scope: "site"` を別途出す場合〔PT 共有化のみのバッチ等〕のみ 1 件追記）、`content/ja/guides/guideUpdateHistory.ts`、`content/translations/{en,zh-CN}/guideUpdateHistory.ts`
 
 **B**: `content/guideMetadata.ts`（`dataAsOf` など）、`content/historyBatches.ts` または `content/historyRecords.ts`、日英中の `guideUpdateHistory.ts`
 
