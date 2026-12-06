@@ -105,6 +105,16 @@ describe("表示キー colorTheme の分岐", () => {
     }
   });
 
+  it("E2a 末尾スラッシュ付きの /glossary/ や /characters/ でもテーマ切替が有効になる", () => {
+    mocks.variants = { colorTheme: "switchable" };
+    const view = setup("/glossary/");
+    expect(probe()).toBe("light/light/true");
+    expect(toggle()).not.toBeNull();
+    view.navigate("/characters/");
+    expect(probe()).toBe("light/light/true");
+    expect(toggle()).not.toBeNull();
+  });
+
   it("E2a 管理画面・404 はライト固定で切替を出さず、公開画面へ戻ると好みの dark に戻る", () => {
     mocks.variants = { colorTheme: "switchable" };
     window.localStorage.setItem(THEME_STORAGE_KEY, "dark");

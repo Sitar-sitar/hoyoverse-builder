@@ -108,6 +108,12 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "ui.contexts_LanguageContext.dictionary1.baselineNote": {
+    "text": "Character roster snapshot date",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "ui.contexts_LanguageContext.dictionary1.cacheHitRate": {
     "text": "Cache hit rate",
     "sourceHash": null,
@@ -536,6 +542,12 @@ export const records: Record<string, TranslationRecord> = {
   },
   "ui.contexts_LanguageContext.dictionary1.lastCurated": {
     "text": "LAST CURATED",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "ui.contexts_LanguageContext.dictionary1.latestUpdatedAt": {
+    "text": "LATEST UPDATE",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

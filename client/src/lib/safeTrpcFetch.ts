@@ -20,11 +20,20 @@ export async function safeTrpcFetch(
   input: RequestInfo | URL,
   init?: RequestInit,
   implementation: FetchImplementation = fetch,
+  options?: { timeoutMs?: number },
 ): Promise<Response> {
+  const timeoutSignal = options?.timeoutMs !== undefined ? AbortSignal.timeout(options.timeoutMs) : undefined;
+  const signal = timeoutSignal
+    ? (init?.signal ? AbortSignal.any([init.signal, timeoutSignal]) : timeoutSignal)
+    : init?.signal;
+
   let response: Response;
   try {
-    response = await implementation(input, { ...(init ?? {}), credentials: "include" });
-  } catch {
+    response = await implementation(input, { ...(init ?? {}), ...(signal ? { signal } : {}), credentials: "include" });
+  } catch (error) {
+    if (timeoutSignal?.aborted || (options?.timeoutMs !== undefined && error instanceof Error && (error.name === "TimeoutError" || error.name === "AbortError"))) {
+      throw new Error(uiText("ui.lib_safeTrpcFetch_literals1.literal4"));
+    }
     throw new Error(uiText("ui.lib_safeTrpcFetch_literals1.literal1"));
   }
 

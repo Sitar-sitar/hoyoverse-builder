@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
-import { createTRPCClient, httpBatchLink, TRPCClientError } from "@trpc/client";
+import { createTRPCClient, httpBatchLink, splitLink, TRPCClientError } from "@trpc/client";
+import { QueryClient } from "@tanstack/react-query";
 import superjson from "superjson";
 import { safeTrpcFetch } from "./safeTrpcFetch";
 import type { AppRouter } from "../../../server/routers";
@@ -49,6 +50,23 @@ describe("safeTrpcFetch", () => {
     const implementation = vi.fn().mockResolvedValue(new Response("{}", { status: 200, headers: { "content-type": "application/json" } }));
     await safeTrpcFetch("https://example.test/api/trpc/build.guideHistory", { method: "POST" }, implementation as unknown as typeof fetch);
     expect(implementation.mock.calls[0][1]).toMatchObject({ method: "POST", credentials: "include" });
+  });
+
+  it("timeoutMs 未指定では AbortSignal を自動付与しない（UID 照会を打ち切らない）", async () => {
+    const implementation = vi.fn().mockResolvedValue(new Response("{}", { status: 200, headers: { "content-type": "application/json" } }));
+    await safeTrpcFetch("https://example.test/api/trpc/build.lookup", { method: "POST" }, implementation as unknown as typeof fetch);
+    expect(implementation.mock.calls[0][1]?.signal).toBeUndefined();
+  });
+
+  it("timeoutMs 指定時にタイムアウトすると用語集専用メッセージで reject する", async () => {
+    const implementation = vi.fn((_input: RequestInfo | URL, init?: RequestInit) => new Promise<Response>((_resolve, reject) => {
+      init?.signal?.addEventListener("abort", () => {
+        reject(init.signal?.reason ?? new DOMException("Timed out", "TimeoutError"));
+      }, { once: true });
+    }));
+    await expect(
+      safeTrpcFetch("https://example.test/api/trpc/build.glossaryIndex", undefined, implementation as unknown as typeof fetch, { timeoutMs: 10 }),
+    ).rejects.toThrow("用語集の読み込みがタイムアウトしました。通信環境を確認して再試行してください。");
   });
 });
 
@@ -102,6 +120,103 @@ describe("httpBatchLink との組み合わせ", () => {
     for (const result of results) {
       expect(result.status).toBe("rejected");
       expect(String((result as PromiseRejectedResult).reason.message)).toContain("接続できませんでした");
+    }
+  });
+
+  it("splitLink により用語集クエリは通常バッチと分離され、用語集だけ 10 秒タイムアウトになる", async () => {
+    const timeoutSpy = vi.spyOn(AbortSignal, "timeout");
+    const implementation = vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      if (url.includes("build.glossaryIndex")) {
+        return new Response(JSON.stringify([{ result: { data: { json: { entries: [] } } } }]), {
+          status: 200,
+          headers: { "content-type": "application/json" },
+        });
+      }
+      return new Response(JSON.stringify([{ result: { data: { json: { currentBaseline: "2026-08-18" } } } }]), {
+        status: 200,
+        headers: { "content-type": "application/json" },
+      });
+    });
+
+    try {
+      const glossaryPaths = new Set(["build.glossary", "build.glossaryIndex", "build.glossaryEntry"]);
+      const client = createTRPCClient<AppRouter>({
+        links: [
+          splitLink({
+            condition: (op) => glossaryPaths.has(op.path),
+            true: httpBatchLink({
+              url: "http://localhost/api/trpc",
+              transformer: superjson,
+              methodOverride: "POST",
+              fetch: (input, init) => safeTrpcFetch(input, init, implementation as unknown as typeof fetch, { timeoutMs: 10_000 }),
+            }),
+            false: httpBatchLink({
+              url: "http://localhost/api/trpc",
+              transformer: superjson,
+              methodOverride: "POST",
+              fetch: (input, init) => safeTrpcFetch(input, init, implementation as unknown as typeof fetch),
+            }),
+          }),
+        ],
+      });
+
+      await Promise.all([
+        client.build.glossaryIndex.query({ game: "hsr" }),
+        client.build.guideHistory.query(),
+      ]);
+
+      expect(implementation).toHaveBeenCalledTimes(2);
+      expect(timeoutSpy).toHaveBeenCalledTimes(1);
+      expect(timeoutSpy).toHaveBeenCalledWith(10_000);
+    } finally {
+      timeoutSpy.mockRestore();
+    }
+  });
+
+  it("用語集のタイムアウト(10s) + retry: 1 はフェイクタイマーで25秒以内にエラーへ遷移する", async () => {
+    vi.useFakeTimers();
+    const timeoutSpy = vi.spyOn(AbortSignal, "timeout").mockImplementation((ms) => {
+      const controller = new AbortController();
+      setTimeout(() => controller.abort(new DOMException("Timed out", "TimeoutError")), ms);
+      return controller.signal;
+    });
+
+    try {
+      const implementation = vi.fn((_input: RequestInfo | URL, init?: RequestInit) => new Promise<Response>((_resolve, reject) => {
+        init?.signal?.addEventListener("abort", () => {
+          reject(init.signal?.reason ?? new DOMException("Timed out", "TimeoutError"));
+        }, { once: true });
+      }));
+      const queryClient = new QueryClient();
+      const promise = queryClient.fetchQuery({
+        queryKey: ["glossaryIndex", "hsr"],
+        retry: 1,
+        retryDelay: 1000,
+        queryFn: () => safeTrpcFetch(
+          "http://localhost/api/trpc/build.glossaryIndex",
+          { method: "POST" },
+          implementation as unknown as typeof fetch,
+          { timeoutMs: 10_000 },
+        ),
+      });
+      const settled = promise.then(
+        () => ({ ok: true as const }),
+        (error: unknown) => ({ ok: false as const, message: error instanceof Error ? error.message : String(error) }),
+      );
+
+      // 1回目 10s + 再試行待機 1s + 2回目 10s = 21s (< 25s)
+      await vi.advanceTimersByTimeAsync(25_000);
+      const outcome = await settled;
+      expect(implementation).toHaveBeenCalledTimes(2);
+      expect(outcome.ok).toBe(false);
+      if (!outcome.ok) {
+        expect(outcome.message).toBe("用語集の読み込みがタイムアウトしました。通信環境を確認して再試行してください。");
+      }
+      queryClient.clear();
+    } finally {
+      timeoutSpy.mockRestore();
+      vi.useRealTimers();
     }
   });
 });

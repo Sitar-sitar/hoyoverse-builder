@@ -222,3 +222,17 @@ describe("生成（§4.6.1）", () => {
     expect(text).toContain('...(s2.length ? [{id:"legacy.glossary_hsr"');
   });
 });
+
+describe("用語集 Index 分割 DTO（実データサイズ上限）", () => {
+  it("全ゲームの buildGlossaryIndexDTO は 1MiB 未満に収まる", async () => {
+    const { GLOSSARY_INPUTS, buildGlossaryIndexDTO, glossaryCharacterIndex } = await import("./glossary");
+    const indexChars = glossaryCharacterIndex();
+    for (const game of ["hsr", "genshin", "zzz"] as const) {
+      const full = buildGlossaryDTO(game, GLOSSARY_INPUTS[game], indexChars, "rev");
+      const indexDto = buildGlossaryIndexDTO(full);
+      const bytes = Buffer.byteLength(JSON.stringify(indexDto), "utf8");
+      expect(indexDto.entries).toHaveLength(full.entries.length);
+      expect(bytes).toBeLessThan(1024 * 1024);
+    }
+  });
+});

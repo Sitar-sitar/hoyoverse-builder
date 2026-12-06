@@ -165,6 +165,15 @@ export const sources: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "ui.contexts_LanguageContext.dictionary1.baselineNote",
+    "ja": "キャラ一覧の取得日",
+    "context": "contexts_LanguageContext UI dictionary field baselineNote",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "ui.contexts_LanguageContext.dictionary1.cacheHitRate",
     "ja": "キャッシュ利用率",
     "context": "contexts_LanguageContext UI dictionary field cacheHitRate",
@@ -807,6 +816,15 @@ export const sources: SourceText[] = [
     "id": "ui.contexts_LanguageContext.dictionary1.lastCurated",
     "ja": "最終更新日",
     "context": "contexts_LanguageContext UI dictionary field lastCurated",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "ui.contexts_LanguageContext.dictionary1.latestUpdatedAt",
+    "ja": "最終更新日",
+    "context": "contexts_LanguageContext UI dictionary field latestUpdatedAt",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],

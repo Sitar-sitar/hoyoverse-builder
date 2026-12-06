@@ -49,7 +49,8 @@ export const THEME_SWITCHABLE_PATHS = ["/", "/characters", "/glossary", "/update
 export function ThemeGate({ children }: { children: React.ReactNode }) {
   const [location] = useLocation();
   const colorTheme = useDisplayVariant("colorTheme");
-  const switchable = colorTheme === "switchable" && (THEME_SWITCHABLE_PATHS as readonly string[]).includes(location);
+  const normalizedLocation = location === "/" ? "/" : location.replace(/\/+$/, "") || "/";
+  const switchable = colorTheme === "switchable" && (THEME_SWITCHABLE_PATHS as readonly string[]).includes(normalizedLocation);
   return <ThemeProvider switchable={switchable}>{children}</ThemeProvider>;
 }
 

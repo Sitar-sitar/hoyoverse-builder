@@ -56,7 +56,11 @@ function buildGuideUpdateHistory() {
       events: mergeLinkEvents(baseEvents, links.map((entry) => linkEventFor(game, name, entry))),
     };
   }));
-  return { currentBaseline: CURRENT_BASELINE, siteEvents: SITE_EVENTS, characters, updateLedger: characterUpdateLedger() };
+  const latestUpdatedAt = characters.reduce(
+    (latest, character) => (character.updatedAt > latest ? character.updatedAt : latest),
+    CURRENT_BASELINE,
+  );
+  return { currentBaseline: CURRENT_BASELINE, latestUpdatedAt, siteEvents: SITE_EVENTS, characters, updateLedger: characterUpdateLedger() };
 }
 
 let cachedHistory: ReturnType<typeof buildGuideUpdateHistory> | undefined;
