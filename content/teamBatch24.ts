@@ -34,10 +34,8 @@ export const teams: TeamAuthoring[] = [
           kind: "textRef",
           id: "guide.legacy.parties_batch24Helpers.b00011",
         },
-        identityKey: "legacy:hsr:銀狼Lv.999",
-        identityResolution: "legacy",
-        identityReason:
-          "Existing team member name has no single confirmed catalog identity; preserve the name without guessing a variant or source ID",
+        identityKey: "hsr:1506",
+        identityResolution: "confirmed",
       },
       {
         name: {

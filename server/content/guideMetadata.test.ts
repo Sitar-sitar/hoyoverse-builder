@@ -14,8 +14,8 @@ import { guideMetadataFor } from "../characterGuideMetadata";
 
 describe("character guide metadata authority", () => {
   it("preserves all independent old records, defaults and serialization order", () => {
-    expect(guideMetadataRecords).toHaveLength(274);
-    expect(guideMetadataSections()).toHaveLength(277);
+    expect(guideMetadataRecords).toHaveLength(275);
+    expect(guideMetadataSections()).toHaveLength(278);
     expect(JSON.stringify(projectGuideMetadataRegistry())).toBe(
       JSON.stringify(baseline.records)
     );

@@ -400,5 +400,14 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "guide.legacy.metadataMaster.b00038",
+    "ja": "Game8・GameWithの個別ガイド",
+    "context": "第33バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

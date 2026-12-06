@@ -301,7 +301,7 @@ export const records: Record<string, TranslationRecord> = {
     "review": "pending"
   },
   "guide.batch31.b00054": {
-    "text": "量子愉悦の主力",
+    "text": "虚数愉悦の主力",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

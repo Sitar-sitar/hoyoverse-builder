@@ -33,9 +33,8 @@ export const teams: TeamAuthoring[] = [
           "kind": "textRef",
           "id": "guide.batch31.b00054"
         },
-        "identityKey": "legacy:hsr:銀狼Lv.999",
-        "identityResolution": "legacy",
-        "identityReason": "UIDではhsr:1506。独立した図鑑項目のない既存参加者として表示名を保持する。"
+        "identityKey": "hsr:1506",
+        "identityResolution": "confirmed"
       },
       {
         "name": {

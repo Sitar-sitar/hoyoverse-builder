@@ -3,9 +3,9 @@ import { resolveCharacterIdentity } from "./characterIdentity";
 import { ACTIVE_CATALOG_IDENTITIES, EXCLUDED_EMPTY_GENSHIN_CATALOG_IDS } from "./fixtures/identityCatalogSnapshot";
 
 describe("ゲーム横断キャラクター識別", () => {
-  it("HSRの別ID実装を基礎キャラクターの銀狼へ統合しない", () => {
+  it("HSRの銀狼Lv.999（1506）は基礎の銀狼へ統合せず、独立キャラクターとして解決する", () => {
     expect(resolveCharacterIdentity("hsr", "1506", "銀狼LV.999")).toMatchObject({
-      key: "hsr:1506", displayName: "銀狼Lv.999", variantOf: "銀狼", resolved: true, resolution: "curated-id-map",
+      key: "hsr:1506", displayName: "銀狼Lv.999", variantOf: null, resolved: true, resolution: "curated-id-map",
     });
   });
 

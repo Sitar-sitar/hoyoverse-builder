@@ -452,7 +452,7 @@ export const sources: SourceText[] = [
   },
   {
     "id": "guide.batch31.b00054",
-    "ja": "量子愉悦の主力",
+    "ja": "虚数愉悦の主力",
     "context": "第31バッチの公開ガイド",
     "audience": "public",
     "placeholders": {},

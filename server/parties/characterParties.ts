@@ -628,3 +628,21 @@ for (const [key, skipped] of Object.entries(BATCH32_PARTY_SKIPS)) {
   const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
   entry.skipped = [...(entry.skipped ?? []), ...skipped];
 }
+
+// 第33バッチ：銀狼Lv.999（hsr:1506）。自分起点の編成に加え、同じ4名構成のアッハ起点編成と、GameWith・Game8が挙げる火花入りのパール起点編成を表示する。
+CHARACTER_PARTIES["hsr:銀狼Lv.999"] = {
+  refs: [{ team: "team-hsr-星神★アッハ-b31-1" }, { team: "team-hsr-銀狼Lv.999-b33-1" }, { team: "team-hsr-パール-b24-1" }],
+};
+const BATCH33_SKIP_REASON = "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。";
+const BATCH33_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = Object.fromEntries(
+  ["パール", "爻光", "緋英"].map((owner) => [`hsr:${owner}`, [{
+    team: "team-hsr-銀狼Lv.999-b33-1",
+    reason: BATCH33_SKIP_REASON,
+    sourceUrl: "https://gamewith.jp/houkaistarrail/article/show/572184",
+    checkedAt: "2026-12-06",
+  }]]),
+);
+for (const [key, skipped] of Object.entries(BATCH33_PARTY_SKIPS)) {
+  const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
+  entry.skipped = [...(entry.skipped ?? []), ...skipped];
+}

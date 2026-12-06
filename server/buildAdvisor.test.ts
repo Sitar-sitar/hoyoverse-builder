@@ -499,8 +499,9 @@ describe("Enkaフォールバック正規化", () => {
     expect(data.characters[0]?.comparisons.map((item) => item.key)).toEqual(["breakEffect", "speed", "attackPercent"]);
     expect(data.characters[0]?.guide.targetContext).toContain("ホタル専用");
     expect(data.characters[0]?.comparisons.find((item) => item.label === "速度")?.current).toBe(112.9);
-    expect(data.characters[1]).toMatchObject({ id: "1506", name: "銀狼Lv.999", element: "虚数", path: "歓楽", identity: { key: "hsr:1506", variantOf: "銀狼", resolution: "curated-id-map" } });
-    expect(data.characters[1]?.guide.targetContext).toContain("銀狼Lv.999");
+    expect(data.characters[1]).toMatchObject({ id: "1506", name: "銀狼Lv.999", element: "虚数", path: "歓楽", identity: { key: "hsr:1506", variantOf: null, resolution: "curated-id-map" } });
+    // 第33バッチで独立キャラクターとして1506専用の個別ガイドを返す。基礎の銀狼のガイドは混ぜない。
+    expect(data.characters[1]?.guide.targetContext).toContain("速度160以上");
     expect(data.characters[1]?.guide.targetContext).not.toContain("銀狼専用");
     // 静的なキャラクター基礎値（character_promotions）が欠落している場合、名称等は解決できる範囲で表示しつつ、最終値の算出は保留する。
     expect(data.characters[1]?.statsStatus).toBe("unavailable");
@@ -579,7 +580,7 @@ describe("全キャラクターガイドの網羅性", () => {
     (Object.keys(CHARACTER_GUIDE_METADATA) as Array<keyof typeof CHARACTER_GUIDE_METADATA>).forEach((game) => {
       expect(Object.keys(CHARACTER_GUIDE_METADATA[game])).toHaveLength(CHARACTER_GUIDE_CATALOG[game].length);
       CHARACTER_GUIDE_CATALOG[game].forEach((name) => {
-        expect(CHARACTER_GUIDE_METADATA[game][name]).toMatchObject({ profileId: expect.any(String), dataAsOf: expect.stringMatching(/^2026-(05-31|06-05|07-31|08-(11|13|14|18|19|21|24|25|26|27)|09-(01|05|07|08|11|12|24|28)|10-(01|23|26)|11-(05|11)|12-04)$/), updatedAt: expect.stringMatching(/^2026-(08-(18|25|26|27)|09-(05|07|08|11|13|24|28)|10-(01|23|26)|11-(05|11)|12-04)$/) });
+        expect(CHARACTER_GUIDE_METADATA[game][name]).toMatchObject({ profileId: expect.any(String), dataAsOf: expect.stringMatching(/^2026-(05-31|06-05|07-31|08-(11|13|14|18|19|21|24|25|26|27)|09-(01|05|07|08|11|12|24|28)|10-(01|23|26)|11-(05|11)|12-(04|06))$/), updatedAt: expect.stringMatching(/^2026-(08-(18|25|26|27)|09-(05|07|08|11|13|24|28)|10-(01|23|26)|11-(05|11)|12-(04|06))$/) });
       });
     });
     CHARACTER_GUIDE_CATALOG.hsr.forEach((name, index) => {

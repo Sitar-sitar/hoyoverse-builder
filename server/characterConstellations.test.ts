@@ -169,7 +169,7 @@ describe("constellationProfileFor", () => {
 });
 
 describe("図鑑（カタログ名）経路の凸解決", () => {
-  const TIEBREAK: Record<string, string> = { "hsr:三月なのか": "1001", "genshin:旅人": "10000005", "genshin:イネファ": "10000116", "genshin:コロンビーナ": "10000125" };
+  const TIEBREAK: Record<string, string> = { "hsr:三月なのか": "1001", "genshin:旅人": "10000005", "genshin:イネファ": "10000116", "genshin:コロンビーナ": "10000125", "hsr:銀狼Lv.999": "1506" };
   const expectedSourceId = (game: string, name: string): string | undefined => {
     if (TIEBREAK[`${game}:${name}`]) return TIEBREAK[`${game}:${name}`];
     const entry = ACTIVE_CATALOG_IDENTITIES.find((candidate) => candidate.game === game && candidate.providerName === name && !String(candidate.sourceId).includes("-"));
