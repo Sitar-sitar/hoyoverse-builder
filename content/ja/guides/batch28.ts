@@ -12,7 +12,7 @@ export const sources: SourceText[] = [
   },
   {
     "id": "guide.batch28.b00002",
-    "ja": "フリーダム・ブルース ×4 / パエトーンの歌 ×2",
+    "ja": "フリーダム・ブルース ×4 / 「パエトーン」の歌 ×2",
     "context": "zzz 1641 フィオニー drive disc set (Game8 primary)",
     "audience": "public",
     "placeholders": {},
@@ -21,7 +21,7 @@ export const sources: SourceText[] = [
   },
   {
     "id": "guide.batch28.b00003",
-    "ja": "代替：ケイオス・ジャズ ×4 / パエトーンの歌 ×2（GameWith の第一推奨）",
+    "ja": "代替：ケイオス・ジャズ ×4 / 「パエトーン」の歌 ×2（GameWith の第一推奨）",
     "context": "zzz 1641 フィオニー alternative drive disc set",
     "audience": "public",
     "placeholders": {},

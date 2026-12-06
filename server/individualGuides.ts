@@ -89,6 +89,9 @@ const HSR_HP = new Set([
   "長夜月",
 ]);
 const HSR_DEF = new Set(["アベンチュリン"]);
+/** 運命が「記憶」でも自身がメインアタッカーのキャラクター。記憶 = 支援の既定分類より優先して強攻（crit）にする。 */
+const HSR_MEMORY_ATTACKER = new Set(["アグライア"]);
+
 const HSR_SUSTAIN = new Set([
   "白露",
   "羅刹",
@@ -113,7 +116,9 @@ export function hsrProfileIdFor(name: string, path: string): HsrProfileId {
           ? "def"
           : HSR_SUSTAIN.has(name)
             ? "sustain"
-            : normalizedPath === "調和" || normalizedPath === "記憶"
+            : HSR_MEMORY_ATTACKER.has(name)
+              ? "crit"
+              : normalizedPath === "調和" || normalizedPath === "記憶"
               ? "support"
               : normalizedPath === "存護"
                 ? "tank"

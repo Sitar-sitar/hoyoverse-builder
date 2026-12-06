@@ -272,7 +272,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00031",
-    "ja": "鉄騎の執行者 ×4",
+    "ja": "蝗害を一掃せし鉄騎 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -283,7 +283,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00032",
-    "ja": "劫火と灯鋒 ×2",
+    "ja": "劫火と蓮灯の鋳煉宮 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -1079,7 +1079,7 @@ const block1: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00116",
-    "ja": "流雲無痕の過客 ×4 / 仮想空間を漫遊するメッセンジャー ×2・過客 ×2",
+    "ja": "流雲無痕の過客 ×4 / 仮想空間を漫遊するメッセンジャー ×2・流雲無痕の過客 ×2",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2024,7 +2024,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00215",
-    "ja": "出雲顕世と高天神国 ×2",
+    "ja": "顕世の出雲と高天の神国 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2498,7 +2498,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00264",
-    "ja": "蝗害を掃討せし鉄騎 ×4",
+    "ja": "蝗害を一掃せし鉄騎 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2860,7 +2860,7 @@ const block2: SourceText[] = [
 const block3: SourceText[] = [
   {
     "id": "guide.legacy.buildAdvisor.b00301",
-    "ja": "竜骨の守護者 ×2",
+    "ja": "折れた竜骨 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2963,7 +2963,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00312",
-    "ja": "ベロブルグの建築家 ×2",
+    "ja": "建創者のベロブルグ ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3212,7 +3212,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00339",
-    "ja": "詩人のサルソー ×4",
+    "ja": "亡国の悲哀を詠う詩人 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3223,7 +3223,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00340",
-    "ja": "巨樹の葉を掴む静謐な荘園 ×2",
+    "ja": "静謐な拾骨地 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3366,7 +3366,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00355",
-    "ja": "流星を追う怪盗 ×4",
+    "ja": "凱歌を揚げる英雄 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3853,7 +3853,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00405",
-    "ja": "蝗害を掃討せし鉄騎 ×4 / 流雲無痕の過客 ×2・メッセンジャー ×2",
+    "ja": "蝗害を一掃せし鉄騎 ×4 / 流雲無痕の過客 ×2・仮想空間を漫遊するメッセンジャー ×2",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4152,7 +4152,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00436",
-    "ja": "囚われの歌姫 ×2",
+    "ja": "酩酊の海域 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4431,7 +4431,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00465",
-    "ja": "仮想空間を漫遊するメッセンジャー ×2 / 野穂伴う快走の盗賊 ×2",
+    "ja": "仮想空間を漫遊するメッセンジャー ×2 / 草の穂ガンマン ×2",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5000,7 +5000,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00525",
-    "ja": "ベロブルグの建築家 ×2 / 奔狼の都藍王朝 ×2",
+    "ja": "建創者のベロブルグ ×2 / 奔狼の都藍王朝 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5468,7 +5468,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00573",
-    "ja": "荒海を歩む旅人 ×4 / 死水に潜る先駆者 ×4",
+    "ja": "荒地で盗みを働く廃土客 ×4 / 死水に潜る先駆者 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5479,7 +5479,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00574",
-    "ja": "ルサカの海中世界 ×2 / 自転が止まったサルソット ×2",
+    "ja": "海に沈んだルサカ ×2 / 自転が止まったサルソット ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5635,7 +5635,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00590",
-    "ja": "荒海を歩む旅人 ×4 / 灰燼を燃やし尽くす大公 ×4",
+    "ja": "死水に潜る先駆者 ×4 / 灰燼を燃やし尽くす大公 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5984,7 +5984,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00625",
-    "ja": "囚われの歌姫 ×2 / 蒼穹戦線グラモス ×2",
+    "ja": "酩酊の海域 ×2 / 蒼穹戦線グラモス ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6789,7 +6789,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00707",
-    "ja": "巨樹の葉を掴む静謐な荘園 ×2",
+    "ja": "深慮に浸る巨樹 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7595,7 +7595,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00788",
-    "ja": "汎銀河商事 ×2",
+    "ja": "汎銀河商事会社 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8068,7 +8068,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00836",
-    "ja": "宇宙生命科学研究所 ×2",
+    "ja": "宇宙生命科学研究院 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8612,7 +8612,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b00892",
-    "ja": "死水に潜る先駆者 ×4 / 風雲を薙ぎ払う勇烈 ×2・メッセンジャー ×2",
+    "ja": "死水に潜る先駆者 ×4 / 風雲を薙ぎ払う勇烈 ×2・仮想空間を漫遊するメッセンジャー ×2",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9721,7 +9721,7 @@ const block10: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b01004",
-    "ja": "星巡るナビゲーター「シケン」 ×4",
+    "ja": "星巡るナビゲーター『シケン』 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11281,7 +11281,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b01164",
-    "ja": "司宰す、航海の標 ×4 / 荒海を越える船長 ×4",
+    "ja": "荒海を越える船長 ×4",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15340,7 +15340,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b01583",
-    "ja": "純庭教会の聖騎士 ×4 / 雪の密林の狩人 ×2・聖騎士 ×2",
+    "ja": "純庭教会の聖騎士 ×4 / 雪の密林の狩人 ×2・純庭教会の聖騎士 ×2",
     "context": "buildAdvisor: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15352,7 +15352,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.buildAdvisor.b01584",
-    "ja": "ベロブルグの建築家 ×2 / 折れた竜骨 ×2",
+    "ja": "建創者のベロブルグ ×2 / 折れた竜骨 ×2",
     "context": "buildAdvisor: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},

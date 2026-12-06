@@ -2000,7 +2000,7 @@ export const sources: SourceText[] = [
   },
   {
     id: "guide.batch29.b00223",
-    ja: "スイング・ジャズ ×4＋月光騎士の讃歌 ×2。会心不足時はスイング・月光騎士・ウッドペッカーを各2セットも検討。",
+    ja: "スイングジャズ ×4＋月光騎士の讃歌 ×2。会心不足時はスイング・月光騎士・ウッドペッカーを各2セットも検討。",
     context: "zzz:1621 equipment 0",
     audience: "public",
     placeholders: {},
