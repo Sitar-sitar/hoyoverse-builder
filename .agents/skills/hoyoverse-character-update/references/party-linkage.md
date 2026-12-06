@@ -77,6 +77,10 @@ corepack pnpm exec tsx scripts/audit/party-links.mjs --out tmp/party-links-b<N>.
 - 見送りは出典更新で変わり得る。同じゲームバージョンの間に一度は再確認する（`party-links.mjs` 末尾の見送り一覧に確認日が出る）
 - 推薦は非対称でよい。起点側で第2案でも参加者側で第1案にしてよく、採否も本人ガイドで決める
 
+## 4.1 解決表（`server/partyMemberAliases.ts`）
+
+キャラ追加で新たにカタログへ入る名前は、`UPCOMING_PARTY_MEMBERS`（未実装・未登録の表記）から削除する。カタログに無い正当な派生表記（別実装名など）は `NON_CATALOG_PARTY_MEMBERS` に登録済みで、独立化するときだけ削除する。更新手順の全体は `hoyoverse-character-update` の `SKILL.md`、登録点は `common-rules-and-matrix.md` の層 2 を参照する。
+
 ## 5. 研究メモ「推奨PT連動レビュー」節
 
 `docs/batch-27-research-notes.md` の「参加者ごとの採用・見送り」表の形で、`party-links.mjs` の全行を「参加者 / 本人出典（URL） / 判断（参照：外した案、または見送り：理由）」で埋める。あわせて次を書く。

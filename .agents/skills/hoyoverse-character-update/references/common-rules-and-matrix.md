@@ -153,7 +153,7 @@
 - 件数・整合テストを更新する: `server/buildAdvisor.test.ts`、`server/characterIdentity.test.ts`、`server/characterReference.test.ts`、`server/characterUpdateLedger.test.ts`、`server/characterConstellations.test.ts`、`server/batch6CuratedGuides.test.ts`、`server/batch29Characters.test.ts`、`server/batch30Characters.test.ts`、`server/content/*.test.ts`、`server/parties/*.test.ts`（値は実データで確認してから直す）。Batch 33 型（独立化）のときは `server/auditRules.test.ts` も。
 - `scripts/content/improvementBacklog.ts`（`GUIDE_MODULES`）
 - `scripts/audit/audit-characters.mjs --offline` で再監査する。
-- `docs/batch-NN-research-notes.md`、`docs/all-character-update-ledger.md`、`docs/実装ログ.md`、必要に応じて `docs/設計書インデックス.md`
+- `docs/batch-NN-research-notes.md`、`docs/all-character-update-ledger.md`、`docs/実装ログ.md`、必要に応じて `docs/設計書インデックス.md` と、進行中の該当する設計書（修正設計書など）
 
 **B**: 該当テストと `server/content/history.test.ts`、`scripts/audit/audit-characters.mjs --offline`、`docs/batch-NN-research-notes.md`（必要時）、`docs/all-character-update-ledger.md`（必要時）、`docs/実装ログ.md`
 

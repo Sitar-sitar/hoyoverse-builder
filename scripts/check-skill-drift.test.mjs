@@ -67,6 +67,11 @@ describe("check-skill-drift 負系", () => {
     assert.match(errors[0], /scripts\/ghost\.mjs/);
   });
 
+  it("CRLF 改行の本文でも存在しないパスを検出する", () => {
+    const body = ["説明", "```bash", "node scripts/ghost.mjs", "```", "`content/ghost.ts`", ""].join("\r\n");
+    assert.equal(checkSkillDrift(makeRepo(body)).length, 2);
+  });
+
   it("package.json に無い pnpm コマンドを検出する", () => {
     const errors = checkSkillDrift(makeRepo("`corepack pnpm ghost:run` を実行する"));
     assert.equal(errors.length, 1);
