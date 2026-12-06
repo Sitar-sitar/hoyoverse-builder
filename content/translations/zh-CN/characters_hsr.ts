@@ -5,4 +5,11 @@ export const records: Record<string, TranslationRecord> = {
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
-  },};
+  },
+  "character.hsr.1506.name": {
+    "text": "银狼LV.999",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+};

@@ -29,5 +29,6 @@ export const records:Record<string,TranslationRecord>={
   "sourceHash": null,
   "origin": "legacy",
   "review": "pending"
-}
+},
+  "guide.legacy.metadataMaster.b00038": { "text": "Game8・GameWithの個別ガイド", "sourceHash": null, "origin": "legacy", "review": "pending" }
 };

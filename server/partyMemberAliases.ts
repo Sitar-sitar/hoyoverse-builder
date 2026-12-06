@@ -29,7 +29,6 @@ export const NON_CATALOG_PARTY_MEMBERS: Record<string, string> = {
   "hsr:愉悦主人公": "開拓者（愉悦）の別表記",
   // 同名・別 source ID の派生実装（公開メタデータで実在を確認）
   "hsr:三月なのか（巡狩）": "三月なのかの巡狩実装（hsr:1224）。存護（hsr:1001）とは別データ",
-  "hsr:銀狼Lv.999": "銀狼の別実装（hsr:1506）",
   "genshin:旅人（草）": "旅人の草元素実装。カタログは元素を持たない基礎名（旅人）だけを載せる",
 };
 
@@ -53,7 +52,8 @@ export const VARIANT_ROSTER_CANONICAL: Record<string, string> = {
 
 /** 監査用の名前正規化。NFKC で全角/半角差を吸収し、空白を除く。 */
 export function normalizeMemberName(name: string): string {
-  return name.normalize("NFKC").replace(/\s+/g, "");
+  // 公開メタデータの「銀狼LV.999」と既存表記「銀狼Lv.999」のような大文字小文字の揺れを同一視する。
+  return name.normalize("NFKC").replace(/\s+/g, "").toLowerCase();
 }
 
 const catalogIndex = new Map<string, string>();

@@ -117,7 +117,6 @@ export function routeMismatches(): RouteMismatch[] {
  * ここに無い未登録名はすべて「新規候補」として P0 に出し、公開ガイドで実装・独立性を確認してから追加する。
  */
 export const EXCLUDED_METADATA_NAMES: Record<string, string> = {
-  "hsr:銀狼LV.999": "銀狼の別実装（hsr:1506）。characterIdentity.ts の CURATED_IDENTITIES で variantOf: 銀狼 として扱う既存判断を維持",
   "genshin:炎神": "genshin:11000046。ジンのアイコンを流用した物語・イベント用の特殊IDで、プレイアブルの公開ガイドが無い（docs/batch-18-research-notes.md 区分2）",
 };
 const excludedIndex = new Set(Object.keys(EXCLUDED_METADATA_NAMES).map((key) => {

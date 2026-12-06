@@ -47,8 +47,8 @@ describe("監査の判定ロジック", () => {
     expect(classifyMissingName("genshin", "旅人（お試し）")).toBe("derived");
     // 調査で対象外と確定した名前だけを明示的に除外する（NFKC で全角/半角の揺れは吸収する）。
     expect(classifyMissingName("genshin", "炎神")).toBe("derived");
-    expect(classifyMissingName("hsr", "銀狼LV.999")).toBe("derived");
-    expect(classifyMissingName("hsr", "銀狼ＬＶ．999")).toBe("derived");
+    // 銀狼LV.999（hsr:1506）は第33バッチで独立キャラクターとして登録したため、除外対象ではない。
+    expect(classifyMissingName("hsr", "銀狼LV.999")).toBe("new");
   });
 
   it("推奨PTのメンバー名に未解決が無く、実装待ちの言及を件数付きで集計する", () => {

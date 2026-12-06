@@ -1,4 +1,5 @@
 import { records as batch31 } from "./constellationBatch31";
+import { records as batch33 } from "./constellationBatch33";
 import { records as batch32 } from "./constellationBatch32";
 import { records as batch29 } from "./constellationBatch29";
 import { records as batch30 } from "./constellationBatch30";
@@ -72,7 +73,7 @@ export function validateConstellations(values: ConstellationAuthoring[]) {
   const identities = new Set<string>();
   for (const record of values) {
     if (
-      !/^constellation\.(batch17|batch23|batch28|batch29|batch30|batch31|batch32|curated)\.entry\d+$/.test(
+      !/^constellation\.(batch17|batch23|batch28|batch29|batch30|batch31|batch32|batch33|curated)\.entry\d+$/.test(
         record.entryId
       ) ||
       ids.has(record.entryId)
@@ -124,7 +125,7 @@ export function validateConstellations(values: ConstellationAuthoring[]) {
     constellationRefs(record);
   }
 }
-export const constellationRecords = [...records, ...curated, ...batch23, ...batch28, ...batch29, ...batch30, ...batch31, ...batch32];
+export const constellationRecords = [...records, ...curated, ...batch23, ...batch28, ...batch29, ...batch30, ...batch31, ...batch32, ...batch33];
 export function unresolvedConstellationIdentities() {
   return constellationRecords
     .flatMap(record =>
