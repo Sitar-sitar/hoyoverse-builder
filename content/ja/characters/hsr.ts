@@ -783,6 +783,17 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "character.hsr.1506.name",
+    "ja": "銀狼Lv.999",
+    "context": "batch33 hsr:1506 Japanese catalog name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "999"
+    ]
   }
 ];
 export const records: Array<CharacterContent & {order:number}> = [
@@ -3373,6 +3384,36 @@ export const records: Array<CharacterContent & {order:number}> = [
     "name": {
       "kind": "textRef",
       "id": "character.hsr.1511.name"
+    },
+    "elementKey": null,
+    "roleKey": null,
+    "introduction": {
+      "status": "notCollected",
+      "reason": "独立した紹介文が未登録",
+      "requiredKinds": [
+        "introduction"
+      ]
+    },
+    "skills": {
+      "status": "notCollected",
+      "reason": "通常スキルの独立した詳細データは現行カタログに未登録。種類・派生技・効果数値の個別確認が必要。",
+      "requiredKinds": [
+        "basic",
+        "skill",
+        "ultimate",
+        "talent",
+        "technique",
+        "traces"
+      ]
+    }
+  },
+  {
+    "identityKey": "hsr:1506",
+    "game": "hsr",
+    "order": 88,
+    "name": {
+      "kind": "textRef",
+      "id": "character.hsr.1506.name"
     },
     "elementKey": null,
     "roleKey": null,

@@ -3755,5 +3755,46 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "guide.batch33.b00035",
+    "ja": "第33バッチ：銀狼Lv.999",
+    "context": "第33バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "33",
+      "999"
+    ]
+  },
+  {
+    "id": "guide.batch33.b00036",
+    "ja": "{v0}の個別ガイド・推奨編成・星魂を新規登録。",
+    "context": "第33バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {
+      "v0": "string"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "guide.batch33.b00037",
+    "ja": "独立キャラクターとして出典を照合した。",
+    "context": "第33バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "guide.batch33.b00038",
+    "ja": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。",
+    "context": "第33バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

@@ -143,7 +143,7 @@ describe("fixed history authoring", () => {
     ).toThrow("event field");
   });
   it("validates every batch template and binds only the existing name/profile variables", () => {
-    expect(historyBatches).toHaveLength(27);
+    expect(historyBatches).toHaveLength(28);
     const templates = batchHistoryTemplates();
     expect(templates[1]!.summary("テスト名")).toContain("テスト名");
     expect(profileHistoryEvent("hsr", "2026-01-01", "crit").summary).toBe(

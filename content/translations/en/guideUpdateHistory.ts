@@ -177,5 +177,9 @@ export const records: Record<string, TranslationRecord> = {
   "guide.batch32.b00094": { "text": "第32バッチ：サンブリンガーとロビン", "sourceHash": null, "origin": "legacy", "review": "pending" },
   "guide.batch32.b00095": { "text": "{v0}の個別ガイド・推奨編成・心象映画を新規登録。", "sourceHash": null, "origin": "legacy", "review": "pending" },
   "guide.batch32.b00096": { "text": "正式版の性能と装備・編成の根拠を照合した。", "sourceHash": null, "origin": "legacy", "review": "pending" },
-  "guide.batch32.b00097": { "text": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。", "sourceHash": null, "origin": "legacy", "review": "pending" }
+  "guide.batch32.b00097": { "text": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.batch33.b00035": {"text": "第33バッチ：銀狼Lv.999", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.batch33.b00036": {"text": "{v0}の個別ガイド・推奨編成・星魂を新規登録。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.batch33.b00037": {"text": "独立キャラクターとして出典を照合した。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.batch33.b00038": {"text": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。", "sourceHash": null, "origin": "legacy", "review": "pending"}
 };

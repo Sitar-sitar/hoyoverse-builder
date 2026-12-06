@@ -5756,6 +5756,27 @@ export const records:GuideMetadataAuthoring[]=[
       "updatedAt",
       "sourceLabel"
     ]
+  },
+  {
+    "identityKey": "hsr:1506",
+    "game": "hsr",
+    "name": {
+      "kind": "textRef",
+      "id": "character.hsr.1506.name"
+    },
+    "profileId": "curated:batch33:hsr:銀狼Lv.999",
+    "dataAsOf": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "sourceLabel": {
+      "kind": "textRef",
+      "id": "guide.legacy.metadataMaster.b00038"
+    },
+    "legacyFieldOrder": [
+      "profileId",
+      "dataAsOf",
+      "updatedAt",
+      "sourceLabel"
+    ]
   }
 ];
 export const defaults:Record<Game,GuideMetadataFields>={

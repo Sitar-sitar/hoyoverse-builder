@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "sourceRevision": "dbd66e80141d4c4922bf95eaa413420ae692d679",
-  "characterCount": 274,
+  "characterCount": 275,
   "unresolved": [],
   "sections": {
-    "catalog": "e1d95aeb804bab12cf15ba3484d82094fd43aa3fa6f5b8facf05a1e7d728e65f",
-    "ledger": "49c68ca00f74c90c02cb78d1b31a76ed315c54a68dfc2e3a7ec68605888bd613",
-    "history": "0afeda719d16069e178b12ca7b495ba1b3fba2db094087f84887fcb934d14356"
+    "catalog": "b0946f48c1417d535c37ea6b6612c1cae5bcc8cc3d352cdeebef6554e2488ded",
+    "ledger": "00f10de73129530cf98c72b31f3e6921fe288479af9e20b9fe32981ec1602b4d",
+    "history": "b152577c467a243ef4d0db106fc626301dc972b5148410d3e8dcb3268c8b3d69"
   },
   "characters": {
     "hsr:1305": {
@@ -160,7 +160,7 @@
       "constellations": "4b42684033c82a442df9e77159909f9d61b708e99ede42eb3e5df2e9b7ffbf41"
     },
     "hsr:1503": {
-      "reference": "146088ee02a34f4c64801492ce85dec53b6cce2a3ce0c55bb70013ee0e7ecb0e",
+      "reference": "e013c2efac5f606bd749879319213985853298760f6ed663a6876afa21c4832a",
       "guide": "b91a4897899ea5508b572823780e22ff41e9046c34ae7f0473ddbe27b0ef2d86",
       "constellations": "174dc3ad01af9ee8af8ebdeed9d56d50a38b0dcd60860137da8f4bcf30748500"
     },
@@ -380,7 +380,7 @@
       "constellations": "ec1b9eb589d6903a44a979aa01851ebc19b037a600d2279b19dde896edcf5898"
     },
     "hsr:1505": {
-      "reference": "15c6952d11e7b48549d7e2f7d9a2fb41f3f9e4c992397bf22913b842dcd17734",
+      "reference": "9c29fc70361f99aecc963bf7ede4de2c4208b58f67e665f6a1ef9fa4f6c27f7f",
       "guide": "9467bee1da9087e6c529aab0045b59b725d7f0b29c2f5475b6118e679c6fa92b",
       "constellations": "f0bb44c7668ac21ec11b5da2361933b9e5714b769c07f2baca6a3341c43e1c60"
     },
@@ -435,14 +435,19 @@
       "constellations": "2baffc6c45b4f41c6a03e805df74abee5b3a833bf17e17b93733428c9afbbc5f"
     },
     "hsr:1502": {
-      "reference": "4f2ec4b7e3440db741516311c7e6c4ef7c84c2dea7e9eeeb098ae97bd52bbb58",
+      "reference": "0c94f959d9bddcaf67c42678370031b42fe412ab229299a15c7aef8bc88ed147",
       "guide": "56eb91a33b058c540ddaeaa909930d518a0e6f69a6d669fc2ba56a7bd378571b",
       "constellations": "89d94f30768c7428382ad539a6eeb3d3ca891cdc985f5c4aa09f9e4ff9acce86"
     },
     "hsr:1511": {
-      "reference": "145d55fe28b7945cda4b23e425ca8ffefdcfb4f28e8534aaf18b0ee3a9a3f50e",
+      "reference": "30ff250e2aeb535ad3b327c0a4a8fca3d797a112698b24a3e98994ced64031f4",
       "guide": "19bc502167af29208e3479843de4a81dd66664baf92bb6ba5d4326f1d5a5201c",
       "constellations": "76721d909827f04802bfa3ec3879ef76795b415e65768a2df46d12730c58951a"
+    },
+    "hsr:1506": {
+      "reference": "3c54a5a26c1a6630ee7f0b538da526360ae688098805593efc27a514de9c00b7",
+      "guide": "76c191052fbf92aca0bd8ec02357b4b24f95850d028e8fd42626fbbeb1279c66",
+      "constellations": "843dc46ae8ace3af833374d9befc167e80f5a2e188cb58d0155dd5f185d4fc5c"
     },
     "genshin:10000062": {
       "reference": "1766b9fa92fe139e9996689378a8a71fd2f112efcbf5c70b17211d3c0c3ab005",

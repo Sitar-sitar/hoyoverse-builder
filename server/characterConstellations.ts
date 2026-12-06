@@ -1,4 +1,5 @@
 import { records as batch31Records } from "../content/constellationBatch31";
+import { records as batch33Records } from "../content/constellationBatch33";
 import { records as batch32Records } from "../content/constellationBatch32";
 import { records as batch29Records } from "../content/constellationBatch29";
 import { records as batch30Records } from "../content/constellationBatch30";
@@ -78,6 +79,7 @@ const BATCH29_CONSTELLATIONS = projectConstellations(batch29Records);
 const BATCH30_CONSTELLATIONS = projectConstellations(batch30Records);
 const BATCH31_CONSTELLATIONS = projectConstellations(batch31Records);
 const BATCH32_CONSTELLATIONS = projectConstellations(batch32Records);
+const BATCH33_CONSTELLATIONS = projectConstellations(batch33Records);
 const CURATED: Record<string, CuratedEntry> = {
   ...BATCH23_GENSHIN_CONSTELLATIONS,
   ...projectConstellations(curatedRecords),
@@ -86,6 +88,7 @@ const CURATED: Record<string, CuratedEntry> = {
   ...BATCH30_CONSTELLATIONS,
   ...BATCH31_CONSTELLATIONS,
   ...BATCH32_CONSTELLATIONS,
+  ...BATCH33_CONSTELLATIONS,
 };
 
 const LABELS: Record<CharacterIdentity["game"], LocalizedText> = {
@@ -99,7 +102,7 @@ export function constellationProfileFor(
   rank: number | null
 ): ConstellationProfile {
   const blockedAddition =
-    Boolean(BATCH23_GENSHIN_CONSTELLATIONS[identity.key] || BATCH29_CONSTELLATIONS[identity.key] || BATCH30_CONSTELLATIONS[identity.key] || BATCH31_CONSTELLATIONS[identity.key] || BATCH32_CONSTELLATIONS[identity.key]) &&
+    Boolean(BATCH23_GENSHIN_CONSTELLATIONS[identity.key] || BATCH29_CONSTELLATIONS[identity.key] || BATCH30_CONSTELLATIONS[identity.key] || BATCH31_CONSTELLATIONS[identity.key] || BATCH32_CONSTELLATIONS[identity.key] || BATCH33_CONSTELLATIONS[identity.key]) &&
     (!identity.resolved || Boolean(identity.variantOf));
   const entry = blockedAddition
     ? undefined
@@ -152,6 +155,8 @@ const CATALOG_SOURCE_ID_TIEBREAK: Record<string, string> = {
   "genshin:旅人": "10000005",
   "genshin:コロンビーナ": "10000125",
   "genshin:イネファ": "10000116",
+  // 取得元の表記は「銀狼LV.999」。カタログ名は既存の表示名「銀狼Lv.999」を使う（第33バッチ）。
+  "hsr:銀狼Lv.999": "1506",
 };
 
 // 第22バッチ（2026-09-29）: コロンビーナ（原神 Ver.7.1、水・法器、正規ID 10000125）。名称・本文は AnimeGameData 由来の genshin-db（日本語・英語・中国語）で、Game8・GameWith の2026-09-29更新ガイドと全6段の日本語本文が一致。

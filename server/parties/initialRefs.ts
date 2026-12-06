@@ -304,6 +304,7 @@ export const INITIAL_PARTY_REFS: Readonly<Record<string, readonly string[]>> = {
   "genshin:ミティヤ": ["team-genshin-ミティヤ-b30-1", "team-genshin-ミティヤ-b30-2", "team-genshin-ミティヤ-b30-3"],
   "genshin:バレリー": ["team-genshin-バレリー-b30-1", "team-genshin-バレリー-b30-2", "team-genshin-ミティヤ-b30-1"],
   "hsr:星神★アッハ": ["team-hsr-星神★アッハ-b31-1"],
+  "hsr:銀狼Lv.999": ["team-hsr-星神★アッハ-b31-1", "team-hsr-銀狼Lv.999-b33-1", "team-hsr-パール-b24-1"],
   "zzz:セヴェリアン": ["team-zzz-セヴェリアン-b31-1", "team-zzz-セヴェリアン-b31-2", "team-zzz-セヴェリアン-b31-3"],
   "zzz:サンブリンガー": ["team-zzz-サンブリンガー-b32-1", "team-zzz-サンブリンガー-b32-2", "team-zzz-サンブリンガー-b32-3"],
   "zzz:ロビン": ["team-zzz-ロビン-b32-1", "team-zzz-ロビン-b32-2", "team-zzz-ロビン-b32-3"],

@@ -28,9 +28,9 @@ const CURATED_IDENTITIES: Partial<Record<CharacterGameId, Record<string, Curated
     "1014": { displayName: "セイバー", variantOf: null },
     "1310": { displayName: "ホタル", variantOf: null },
     "1407": { displayName: "キャストリス", variantOf: null },
-    // Enka HSR の 1506 は「銀狼」の基礎実装（1006）とは別IDとして公開される。
-    // 属性・運命を銀狼から継承せず、取得元が解決できるまで未解決メタデータとして扱う。
-    "1506": { displayName: "銀狼Lv.999", variantOf: "銀狼" },
+    // Enka HSR の 1506 は「銀狼」の基礎実装（1006）とは別IDの独立キャラクター（愉悦・虚数、第33バッチで独立登録）。
+    // 属性・運命・ガイド・凸・編成は銀狼から継承せず、1506 専用のデータだけを使う。
+    "1506": { displayName: "銀狼Lv.999", variantOf: null },
     "1508": { displayName: "遠坂凛", variantOf: null },
     "1509": { displayName: "ギルガメッシュ", variantOf: null },
     // 取得元の {NICKNAME} はユーザー名マクロであり、キャラクター名としては表示しない。

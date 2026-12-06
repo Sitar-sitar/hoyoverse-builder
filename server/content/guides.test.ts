@@ -17,13 +17,13 @@ import { decodeGuideDefinitions } from "../../scripts/content/adoptGuideDefiniti
 
 describe("guide authoring migration", () => {
   it("registers every migrated definition and preserves projection fields", () => {
-    expect(guideRecords).toHaveLength(301);
+    expect(guideRecords).toHaveLength(302);
     expect(
       guideSections().filter(section => section.visibility === "active")
-    ).toHaveLength(301);
+    ).toHaveLength(302);
     expect(
       guideSections().filter(section => section.visibility === "planned")
-    ).toHaveLength(1204);
+    ).toHaveLength(1208);
     for (const record of guideRecords) {
       const projected = record.factory
         ? projectGuideProfile(record)

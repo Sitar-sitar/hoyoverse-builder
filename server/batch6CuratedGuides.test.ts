@@ -77,7 +77,10 @@ describe("第6バッチの凸と推奨PT", () => {
       expect(profile.activeTargetChanges).toEqual([]);
       expect(profile.updatedAt).toBe("2026-08-26");
     });
-    expect(constellationProfileFor(identity("hsr", "1506", "銀狼Lv.999"), 6).dataStatus).toBe("preparing");
+    // 銀狼Lv.999（hsr:1506）は第33バッチで独立キャラクターとして登録済み。基礎銀狼の凸とは別データ。
+    const independent = constellationProfileFor(identity("hsr", "1506", "銀狼Lv.999"), 6);
+    expect(independent.dataStatus).toBe("curated");
+    expect(independent.updatedAt).toBe("2026-12-06");
   });
 
   it("全10名へ本人を含む最大3案の更新日付きPTとメタデータを返す", () => {
