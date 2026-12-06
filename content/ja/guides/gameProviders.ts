@@ -3356,7 +3356,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00353",
-    "ja": "Silken Moon's Serenade ×4 / 旧貴族のしつけ ×4 / Instructor ×4",
+    "ja": "月を紡ぐ夜の歌 ×4 / 旧貴族のしつけ ×4 / 教官 ×4",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3892,7 +3892,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00405",
-    "ja": "月紡ぎの曙歌 ×4 / シルケン・ムーンのセレナーデ ×4",
+    "ja": "月を紡ぐ夜の歌 ×4",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11110,7 +11110,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01151",
-    "ja": "パエトーンの歌 ×4 / ケイオス・ジャズ ×2",
+    "ja": "「パエトーン」の歌 ×4 / ケイオス・ジャズ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11240,7 +11240,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01164",
-    "ja": "獄中の手記 ×4 / パエトーンの歌 ×2",
+    "ja": "獄中の手記 ×4 / 「パエトーン」の歌 ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11767,7 +11767,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01217",
-    "ja": "月夜の子守歌 ×4 / ファエトンのメロディ ×2",
+    "ja": "月光騎士の讃歌 ×4 / 「パエトーン」の歌 ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11779,7 +11779,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01218",
-    "ja": "代替：スイング・ジャズ ×4 / ファエトンのメロディ ×2",
+    "ja": "代替：スイングジャズ ×4 / 「パエトーン」の歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -12015,7 +12015,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01242",
-    "ja": "静寂のアストラ ×4 / スイング・ジャズ ×2",
+    "ja": "静寂のアストラ ×4 / スイングジャズ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -12124,7 +12124,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01253",
-    "ja": "キング・オブ・ザ・サミット ×4 / スイング・ジャズ ×2",
+    "ja": "大山を統べる者 ×4 / スイングジャズ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -12136,7 +12136,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01254",
-    "ja": "代替：キング・オブ・ザ・サミット ×4 / ショックスター・ディスコ ×2",
+    "ja": "代替：大山を統べる者 ×4 / ショックスター・ディスコ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -12758,7 +12758,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01317",
-    "ja": "月光騎士の頌歌 ×4 / 攻撃力系2セット",
+    "ja": "月光騎士の讃歌 ×4 / 攻撃力系2セット",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13048,7 +13048,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01346",
-    "ja": "牙重金属 ×4 / フリーダム・ブルース ×4",
+    "ja": "獣牙のヘヴィメタル ×4 / フリーダム・ブルース ×4",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13190,7 +13190,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01361",
-    "ja": "月夜の子守歌 ×4 / フリーダム・ブルース ×4",
+    "ja": "月光騎士の讃歌 ×4 / フリーダム・ブルース ×4",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13481,7 +13481,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01391",
-    "ja": "ケイオス・ジャズ ×4 / インフェルノ・メタル ×2",
+    "ja": "ケイオス・ジャズ ×4 / 炎獄のヘヴィメタル ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13629,7 +13629,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01406",
-    "ja": "月夜の子守歌 ×4 / アストラル・ボイス ×4",
+    "ja": "月光騎士の讃歌 ×4 / 静寂のアストラ ×4",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13914,7 +13914,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01435",
-    "ja": "アストラル・ボイス ×4 / スイング・ジャズ ×4",
+    "ja": "静寂のアストラ ×4 / スイングジャズ ×4",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14179,7 +14179,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01462",
-    "ja": "Dawn's Bloom ×4 / Woodpecker Electro ×4",
+    "ja": "暁に咲く花 ×4 / ウッドペッカー・エレクトロ ×4",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14306,7 +14306,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01475",
-    "ja": "Dawn's Bloom ×4 / Woodpecker Electro ×2・Branch & Blade Song ×2",
+    "ja": "暁に咲く花 ×4 / ウッドペッカー・エレクトロ ×2・折枝の刀歌 ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14437,7 +14437,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01489",
-    "ja": "Shadow Harmony ×4 / Woodpecker Electro ×2",
+    "ja": "シャドウハーモニー ×4 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14700,7 +14700,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01515",
-    "ja": "シャイニング・アリア ×4 / パエトーンのメロディ ×2",
+    "ja": "流光のアリア ×4 / 「パエトーン」の歌 ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14834,7 +14834,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01529",
-    "ja": "獣牙のヘヴィメタル ×4 / パエトーンのメロディ ×2",
+    "ja": "獣牙のヘヴィメタル ×4 / 「パエトーン」の歌 ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15638,7 +15638,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01610",
-    "ja": "シャドウハーモニー ×4 / スイング・ジャズ ×2",
+    "ja": "シャドウハーモニー ×4 / スイングジャズ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16058,7 +16058,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01653",
-    "ja": "暁に咲く花 ×4 / スイング・ジャズ ×2",
+    "ja": "暁に咲く花 ×4 / スイングジャズ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17338,7 +17338,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01785",
-    "ja": "獄中の手記 ×4 / パエトーンの歌 ×2 / フリーダム・ブルース ×2",
+    "ja": "獄中の手記 ×4 / 「パエトーン」の歌 ×2 / フリーダム・ブルース ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17595,7 +17595,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01812",
-    "ja": "ショックスター・ディスコ ×4 / スイング・ジャズ ×2（単独撃破は大山を統べる者 ×4も候補）",
+    "ja": "ショックスター・ディスコ ×4 / スイングジャズ ×2（単独撃破は大山を統べる者 ×4も候補）",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17710,7 +17710,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01824",
-    "ja": "月光騎士の讃歌 ×4 / 雲嶽は我に似たり ×2 / スイング・ジャズ ×2",
+    "ja": "月光騎士の讃歌 ×4 / 雲嶽は我に似たり ×2 / スイングジャズ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18187,7 +18187,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01874",
-    "ja": "混沌のヘヴィメタル ×4 / スイング・ジャズ ×2 / 折枝の刀歌 ×2",
+    "ja": "混沌のヘヴィメタル ×4 / スイングジャズ ×2 / 折枝の刀歌 ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18443,7 +18443,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01900",
-    "ja": "月光騎士の讃歌 ×4 / 静寂のアストラ ×2 / スイング・ジャズ ×2",
+    "ja": "月光騎士の讃歌 ×4 / 静寂のアストラ ×2 / スイングジャズ ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18694,7 +18694,7 @@ const block19: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01926",
-    "ja": "パエトーンの歌 ×4 / フリーダム・ブルース ×2 / ショックスター・ディスコ ×4・パエトーンの歌 ×2",
+    "ja": "「パエトーン」の歌 ×4 / フリーダム・ブルース ×2 / ショックスター・ディスコ ×4・「パエトーン」の歌 ×2",
     "context": "gameProviders: relicSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},

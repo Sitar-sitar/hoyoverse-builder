@@ -204,8 +204,8 @@ export const sampleHsrBuild: inferRouterOutputs<AppRouter>["build"]["lookup"] = 
       "statsNote": "公開中のキャラクター・光円錐・遺物・軌跡を合算した戦闘外の最終値です。戦闘中・条件付き効果は含みません。",
       "guide": {
         "headline": "超撃破を軸に、戦闘外の速度と撃破特効を整える。",
-        "relicSet": "鉄騎の執行者 ×4",
-        "planarSet": "劫火と灯鋒 ×2",
+        "relicSet": "蝗害を一掃せし鉄騎 ×4",
+        "planarSet": "劫火と蓮灯の鋳煉宮 ×2",
         "mainStats": [
           {
             "slot": "胴体",
@@ -774,8 +774,8 @@ export const sampleHsrBuild: inferRouterOutputs<AppRouter>["build"]["lookup"] = 
           "name": "ホタル",
           "guide": {
             "headline": "超撃破を軸に、戦闘外の速度と撃破特効を整える。",
-            "relicSet": "鉄騎の執行者 ×4",
-            "planarSet": "劫火と灯鋒 ×2",
+            "relicSet": "蝗害を一掃せし鉄騎 ×4",
+            "planarSet": "劫火と蓮灯の鋳煉宮 ×2",
             "mainStats": [
               {
                 "slot": "胴体",

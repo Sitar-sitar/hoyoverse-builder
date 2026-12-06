@@ -22,7 +22,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_hsr.b00003",
-    "ja": "サルソットの出陣 ×2",
+    "ja": "自転が止まったサルソット ×2",
     "context": "hsr guide.authoring.guideDefinitions_hsr.b00015: planarSet",
     "audience": "public",
     "placeholders": {},
@@ -42,7 +42,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_hsr.b00005",
-    "ja": "荒海を歩む旅人 ×4",
+    "ja": "荒地で盗みを働く廃土客 ×4",
     "context": "hsr guide.authoring.guideDefinitions_hsr.b00016: relicSet",
     "audience": "public",
     "placeholders": {},
@@ -53,7 +53,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_hsr.b00006",
-    "ja": "ルサカの海中世界 ×2",
+    "ja": "海に沈んだルサカ ×2",
     "context": "hsr guide.authoring.guideDefinitions_hsr.b00016: planarSet",
     "audience": "public",
     "placeholders": {},

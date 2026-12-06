@@ -71,7 +71,7 @@ export const records:GuideMetadataAuthoring[]=[
       "kind": "textRef",
       "id": "character.hsr.1402.name"
     },
-    "profileId": "support",
+    "profileId": "crit",
     "dataAsOf": "2026-08-25",
     "updatedAt": "2026-08-25",
     "sourceLabel": {

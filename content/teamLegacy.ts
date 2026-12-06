@@ -14181,7 +14181,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.spSupply",
         },
         identityKey: "hsr:1215",
         identityResolution: "confirmed",
@@ -25913,7 +25913,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.benchElectro",
         },
         identityKey: "genshin:10000105",
         identityResolution: "confirmed",
@@ -26014,7 +26014,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.benchElectro",
         },
         identityKey: "genshin:10000105",
         identityResolution: "confirmed",
@@ -26115,7 +26115,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.benchElectro",
         },
         identityKey: "genshin:10000105",
         identityResolution: "confirmed",
@@ -28339,7 +28339,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.dendroTrigger",
         },
         identityKey: "genshin:10000067",
         identityResolution: "confirmed",
@@ -51242,7 +51242,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.shieldGuard",
         },
         identityKey: "zzz:1121",
         identityResolution: "confirmed",
@@ -51776,7 +51776,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -53380,7 +53380,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -55160,7 +55160,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1101",
         identityResolution: "confirmed",
@@ -55249,7 +55249,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1101",
         identityResolution: "confirmed",
@@ -55338,7 +55338,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1101",
         identityResolution: "confirmed",
@@ -57029,7 +57029,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -57118,7 +57118,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -57296,7 +57296,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -57385,7 +57385,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1571",
         identityResolution: "confirmed",
@@ -58720,7 +58720,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -59076,7 +59076,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.benchBreak",
         },
         identityKey: "zzz:1351",
         identityResolution: "confirmed",
@@ -59254,7 +59254,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1511",
         identityResolution: "confirmed",
@@ -59521,7 +59521,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1101",
         identityResolution: "confirmed",
@@ -59610,7 +59610,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1101",
         identityResolution: "confirmed",
@@ -59699,7 +59699,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.shieldGuard",
         },
         identityKey: "zzz:1121",
         identityResolution: "confirmed",
@@ -60589,7 +60589,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1391",
         identityResolution: "confirmed",
@@ -61657,7 +61657,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1391",
         identityResolution: "confirmed",
@@ -61746,7 +61746,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1391",
         identityResolution: "confirmed",
@@ -61835,7 +61835,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1391",
         identityResolution: "confirmed",
@@ -62547,7 +62547,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -63396,7 +63396,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.defShred",
         },
         identityKey: "zzz:1031",
         identityResolution: "confirmed",
@@ -64286,7 +64286,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1511",
         identityResolution: "confirmed",
@@ -64375,7 +64375,7 @@ export const teams: TeamAuthoring[] = [
         },
         role: {
           kind: "textRef",
-          id: "team.legacy.memberRole.damage",
+          id: "team.legacy.memberRole.character.breakStagger",
         },
         identityKey: "zzz:1511",
         identityResolution: "confirmed",

@@ -44,7 +44,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_providers.b00005",
-    "ja": "ファントムハンター ×4 / 月感電では天穹の影 ×4",
+    "ja": "ファントムハンター ×4 / 月感電では天穹の顕現せし夜 ×4",
     "context": "genshin guide.authoring.guideDefinitions_providers.b00005: relicSet",
     "audience": "public",
     "placeholders": {},

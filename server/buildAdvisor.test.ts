@@ -46,9 +46,9 @@ describe("MiHoMoデータ正規化", () => {
           { field: "def", name: "防御力", value: 1000, display: "1000", percent: false, icon: "icon/../../secret.png" },
         ],
         relics: [
-          { id: "1", name: "頭", set_name: "鉄騎の執行者", level: 15, icon: "icon/relic/118_0.png", main_affix: { name: "HP", value: 705, display: "705", percent: false }, sub_affix: [] },
-          { id: "2", name: "手", set_name: "鉄騎の執行者", level: 15, icon: "data:image/png;base64,AAAA", main_affix: { name: "攻撃力", value: 352, display: "352", percent: false }, sub_affix: [] },
-          { id: "3", name: "胴", set_name: "鉄騎の執行者", level: 15, icon: "http://insecure.example/r.png", main_affix: { name: "撃破特効", value: 0.6, display: "64.8%", percent: true }, sub_affix: [] },
+          { id: "1", name: "頭", set_name: "蝗害を一掃せし鉄騎", level: 15, icon: "icon/relic/118_0.png", main_affix: { name: "HP", value: 705, display: "705", percent: false }, sub_affix: [] },
+          { id: "2", name: "手", set_name: "蝗害を一掃せし鉄騎", level: 15, icon: "data:image/png;base64,AAAA", main_affix: { name: "攻撃力", value: 352, display: "352", percent: false }, sub_affix: [] },
+          { id: "3", name: "胴", set_name: "蝗害を一掃せし鉄騎", level: 15, icon: "http://insecure.example/r.png", main_affix: { name: "撃破特効", value: 0.6, display: "64.8%", percent: true }, sub_affix: [] },
         ],
       }],
     });
@@ -80,7 +80,7 @@ describe("MiHoMoデータ正規化", () => {
           { field: "break_dmg", name: "撃破特効", value: 2.4, display: "240.0%", percent: true },
           { field: "atk", name: "攻撃力", value: 0.5, display: "50.0%", percent: true },
         ],
-        relics: [{ id: "1", name: "鉄騎", set_name: "鉄騎の執行者", level: 15, icon: "https://example.com/relic.png", main_affix: { name: "攻撃力%", value: 0.4, display: "43.2%", percent: true }, sub_affix: [] }],
+        relics: [{ id: "1", name: "鉄騎", set_name: "蝗害を一掃せし鉄騎", level: 15, icon: "https://example.com/relic.png", main_affix: { name: "攻撃力%", value: 0.4, display: "43.2%", percent: true }, sub_affix: [] }],
       }],
     });
 
