@@ -19,6 +19,10 @@ jobs:
         with:
           node-version: 22.23.4
 
+      # 依存を使わない検査なので、pnpm install より前に置いて早く失敗させる。
+      - name: Check skill drift
+        run: node scripts/check-skill-drift.mjs
+
       - name: Enable Corepack
         run: corepack enable
 
@@ -38,7 +42,7 @@ jobs:
         run: pnpm content:check
 
       - name: Test production monitor and release descriptor
-        run: node --test scripts/monitor-production.test.mjs scripts/release-contract.test.mjs scripts/audit-gate.test.mjs
+        run: node --test scripts/monitor-production.test.mjs scripts/release-contract.test.mjs scripts/audit-gate.test.mjs scripts/check-skill-drift.test.mjs
 
       - name: Test Pages release gates
         run: node --test scripts/pages.test.mjs scripts/wait-production-api.test.mjs scripts/verify-party-appearances.test.mjs
