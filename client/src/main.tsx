@@ -1,7 +1,7 @@
 import { trpc } from "@/lib/trpc";
 import { UNAUTHED_ERR_MSG } from '@shared/const';
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { httpBatchLink, TRPCClientError } from "@trpc/client";
+import { httpBatchLink, splitLink, TRPCClientError } from "@trpc/client";
 import { createRoot } from "react-dom/client";
 import superjson from "superjson";
 import App from "./App";
@@ -45,27 +45,43 @@ queryClient.getMutationCache().subscribe(event => {
   }
 });
 
+const GLOSSARY_PATHS = new Set(["build.glossary", "build.glossaryIndex", "build.glossaryEntry"]);
+const GLOSSARY_TIMEOUT_MS = 10_000;
+
+const sharedBatchLinkOptions = {
+  url: trpcUrl,
+  maxItems: 20, // Keep batches within the server resource limit.
+  transformer: superjson,
+  // query も POST で送る。UID は利用者のゲームアカウント識別子であり、GET のクエリ文字列に載せると
+  // CDN・プロキシ・アクセスログ・ブラウザ履歴へ残るため（設計: docs/修正設計書_公開API保護と外部API耐障害性_2026-09-19.md Phase 42）。
+  // サーバー側は createExpressMiddleware の allowMethodOverride: true で受ける。
+  methodOverride: "POST" as const,
+  headers() {
+    // Safari/ITP fallback: the GitHub callback provides a one-time exchange
+    // code in the URL fragment. It is exchanged for a short-lived Bearer
+    // token before React renders, so cross-site cookies are not required.
+    const adminToken = getAdminBearerToken();
+    if (adminToken) return { Authorization: `Bearer ${adminToken}` };
+    return {};
+  },
+};
+
 const trpcClient = trpc.createClient({
   links: [
-    httpBatchLink({
-      url: trpcUrl,
-      maxItems: 20, // Keep batches within the server resource limit.
-      transformer: superjson,
-      // query も POST で送る。UID は利用者のゲームアカウント識別子であり、GET のクエリ文字列に載せると
-      // CDN・プロキシ・アクセスログ・ブラウザ履歴へ残るため（設計: docs/修正設計書_公開API保護と外部API耐障害性_2026-09-19.md Phase 42）。
-      // サーバー側は createExpressMiddleware の allowMethodOverride: true で受ける。
-      methodOverride: "POST",
-      headers() {
-        // Safari/ITP fallback: the GitHub callback provides a one-time exchange
-        // code in the URL fragment. It is exchanged for a short-lived Bearer
-        // token before React renders, so cross-site cookies are not required.
-        const adminToken = getAdminBearerToken();
-        if (adminToken) return { Authorization: `Bearer ${adminToken}` };
-        return {};
-      },
-      fetch(input, init) {
-        return safeTrpcFetch(input, init);
-      },
+    splitLink({
+      condition: (op) => GLOSSARY_PATHS.has(op.path),
+      true: httpBatchLink({
+        ...sharedBatchLinkOptions,
+        fetch(input, init) {
+          return safeTrpcFetch(input, init, fetch, { timeoutMs: GLOSSARY_TIMEOUT_MS });
+        },
+      }),
+      false: httpBatchLink({
+        ...sharedBatchLinkOptions,
+        fetch(input, init) {
+          return safeTrpcFetch(input, init);
+        },
+      }),
     }),
   ],
 });

@@ -9,7 +9,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
 import { matchesSearchQuery, normalizeSearchText } from "@/lib/searchNormalize";
 import { cn } from "@/lib/utils";
-import type { GlossaryEntryDTO } from "@shared/content/glossary";
+import type { GlossaryIndexEntryDTO } from "@shared/content/glossary";
 import { ArrowLeft, Loader2, Search } from "lucide-react";
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
@@ -70,13 +70,14 @@ function writeUrl(game: GameId, term: string, mode: "push" | "replace") {
   url.searchParams.set("game", game);
   if (term) url.searchParams.set("term", term);
   else url.searchParams.delete("term");
-  const next = `${url.pathname}${url.search}${url.hash}`;
+  const pathname = url.pathname === "/" ? "/" : url.pathname.replace(/\/+$/, "");
+  const next = `${pathname}${url.search}${url.hash}`;
   if (next === `${window.location.pathname}${window.location.search}${window.location.hash}`) return;
   if (mode === "push") window.history.pushState(null, "", next);
   else window.history.replaceState(null, "", next);
 }
 
-function matches(entry: GlossaryEntryDTO, keyword: string) {
+function matches(entry: GlossaryIndexEntryDTO, keyword: string) {
   return matchesSearchQuery([entry.name, entry.reading, entry.summary, ...entry.aliases], keyword);
 }
 
@@ -99,7 +100,7 @@ export default function Glossary() {
   const focusPending = useRef(false);
 
   const available = AVAILABLE_GAMES.includes(game);
-  const glossaryQuery = trpc.build.glossary.useQuery({ game }, { enabled: available, staleTime: 10 * 60_000 });
+  const glossaryQuery = trpc.build.glossaryIndex.useQuery({ game }, { enabled: available, staleTime: 10 * 60_000, retry: 1 });
   const data = glossaryQuery.data;
   const byId = useMemo(() => new Map((data?.entries ?? []).map((entry) => [entry.id, entry])), [data]);
 
@@ -130,7 +131,17 @@ export default function Glossary() {
   // 前のゲームにしか無いカテゴリが残ると、一覧が空になるため。
   useEffect(() => setCategory("all"), [game]);
 
-  const selected = selectedId ? byId.get(selectedId) : undefined;
+  const resolvedId = useMemo(() => {
+    if (!data || !selectedId) return "";
+    if (byId.has(selectedId)) return selectedId;
+    const current = data.redirects[selectedId];
+    return current && byId.has(current) ? current : "";
+  }, [data, byId, selectedId]);
+  const entryQuery = trpc.build.glossaryEntry.useQuery(
+    { game, id: resolvedId },
+    { enabled: Boolean(available && resolvedId), staleTime: 10 * 60_000, retry: 1 },
+  );
+  const selected = resolvedId ? entryQuery.data : undefined;
   useEffect(() => {
     if (!selected || !focusPending.current) return;
     focusPending.current = false;
@@ -160,7 +171,7 @@ export default function Glossary() {
   const categoryLabel = useMemo(() => new Map((data?.categories ?? []).map((item) => [item.id, item.label])), [data]);
   const hrefFor = useCallback((id: string) => glossaryHref(game, id), [game]);
   const summaryFor = useCallback((id: string) => byId.get(id)?.summary, [byId]);
-  const missingTerm = Boolean(data && selectedId && !selected && !data.redirects[selectedId]);
+  const missingTerm = Boolean(data && selectedId && !resolvedId);
 
   const termLink = (item: { id: string; name: string }) => (
     <li key={item.id}>
@@ -174,7 +185,22 @@ export default function Glossary() {
   // 図鑑に無い関係者。API が古い（切り戻し中）と項目が無いので空にする。
   const others = selected?.otherCharacters ?? [];
 
-  const detail = selected ? (
+  const detail = resolvedId && entryQuery.isLoading ? (
+    <div className="border border-stone-300 p-6 text-sm text-stone-600" data-testid="glossary-detail-loading">
+      <button type="button" onClick={backToList} className="detail-mono mb-4 inline-flex min-h-9 items-center gap-1 text-[11px] text-stone-600 underline-offset-4 hover:underline lg:hidden">
+        <ArrowLeft className="h-3.5 w-3.5" />{copy.backToList}
+      </button>
+      <p className="flex items-center gap-2"><Loader2 className="h-4 w-4 animate-spin" />{copy.loading}</p>
+    </div>
+  ) : resolvedId && (entryQuery.isError || !selected) ? (
+    <div className="border border-stone-300 p-6 text-center text-sm text-stone-600" data-testid="glossary-detail-error">
+      <button type="button" onClick={backToList} className="detail-mono mb-4 inline-flex min-h-9 items-center gap-1 text-[11px] text-stone-600 underline-offset-4 hover:underline lg:hidden">
+        <ArrowLeft className="h-3.5 w-3.5" />{copy.backToList}
+      </button>
+      <p>{copy.failed}</p>
+      <button type="button" onClick={() => entryQuery.refetch()} className="mt-3 min-h-9 border border-stone-500 px-3 text-xs font-semibold">{copy.retry}</button>
+    </div>
+  ) : selected ? (
     <article className="paper-card border border-stone-300 p-5 sm:p-7" data-testid="glossary-detail">
       <button type="button" onClick={backToList} className="detail-mono mb-4 inline-flex min-h-9 items-center gap-1 text-[11px] text-stone-600 underline-offset-4 hover:underline lg:hidden">
         <ArrowLeft className="h-3.5 w-3.5" />{copy.backToList}
@@ -257,7 +283,7 @@ export default function Glossary() {
           </div>
         ) : (
           <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
-            <section aria-label={copy.listLabel} className={cn(selected ? "hidden lg:block" : "block")}>
+            <section aria-label={copy.listLabel} className={cn(resolvedId ? "hidden lg:block" : "block")}>
               <div className="relative">
                 <Search className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-stone-400" />
                 <Input value={keyword} onChange={(event) => setKeyword(event.target.value)} aria-label={copy.searchLabel} placeholder={copy.searchPlaceholder} className="h-10 rounded-none border-stone-300 bg-transparent pl-9 text-sm shadow-none" />
@@ -285,7 +311,7 @@ export default function Glossary() {
                 </ul>
               ) : <p className="mt-4 text-sm text-stone-600">{copy.noMatch}</p>}
             </section>
-            <section className={cn(selected || missingTerm ? "block" : "hidden lg:block")}>{detail}</section>
+            <section className={cn(resolvedId || missingTerm ? "block" : "hidden lg:block")}>{detail}</section>
           </div>
         )}
       </main>

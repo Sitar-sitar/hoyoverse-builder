@@ -12,7 +12,7 @@ import type { SourceText, TextId, TranslationRecord } from "../../shared/content
 import {
   GLOSSARY_GAMES, GLOSSARY_ID_MAX_LENGTH, GLOSSARY_ID_PATTERN, GLOSSARY_READING_PATTERN, GLOSSARY_SUMMARY_MAX_LENGTH,
   glossaryProtectedTokens, parseGlossaryBody, resolveGlossaryParagraphs,
-  type GlossaryDTO, type GlossaryEntry, type GlossaryRawNode,
+  type GlossaryDTO, type GlossaryEntry, type GlossaryEntryDTO, type GlossaryIndexDTO, type GlossaryRawNode,
 } from "../../shared/content/glossary";
 
 export type GlossaryGame = typeof GLOSSARY_GAMES[number];
@@ -254,6 +254,32 @@ export function buildGlossaryDTO(game: GlossaryGame, entries: readonly GlossaryE
     }),
     redirects: Object.fromEntries(sorted.flatMap(entry => (entry.formerIds ?? []).map(old => [old, entry.id] as const)).sort(([a], [b]) => a < b ? -1 : 1)),
   };
+}
+
+/** 一覧・検索用の軽量 DTO（本文・関連・出典などを省く）。 */
+export function buildGlossaryIndexDTO(dto: GlossaryDTO): GlossaryIndexDTO {
+  return {
+    schemaVersion: dto.schemaVersion,
+    contentRevision: dto.contentRevision,
+    language: dto.language,
+    game: dto.game,
+    categories: dto.categories,
+    entries: dto.entries.map(({ id, category, name, reading, aliases, summary }) => ({
+      id,
+      category,
+      name,
+      reading,
+      aliases,
+      summary,
+    })),
+    redirects: dto.redirects,
+  };
+}
+
+/** 単一用語の詳細 DTO（formerIds のリダイレクトも解決する）。 */
+export function buildGlossaryEntryDTO(dto: GlossaryDTO, id: string): GlossaryEntryDTO | undefined {
+  const resolvedId = dto.redirects[id] ?? id;
+  return dto.entries.find((entry) => entry.id === resolvedId);
 }
 
 /** 用語が 1 件以上あるゲーム（manifest の glossaryGames）。 */

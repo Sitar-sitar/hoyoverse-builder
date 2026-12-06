@@ -79,6 +79,15 @@ export type GlossaryDTO = {
   redirects: Record<string, string>;
 };
 
+export type GlossaryIndexEntryDTO = Pick<
+  GlossaryEntryDTO,
+  "id" | "category" | "name" | "reading" | "aliases" | "summary"
+>;
+
+export type GlossaryIndexDTO = Omit<GlossaryDTO, "entries"> & {
+  entries: GlossaryIndexEntryDTO[];
+};
+
 export const GLOSSARY_GAMES = ["hsr", "genshin", "zzz"] as const satisfies readonly Game[];
 export const GLOSSARY_ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 export const GLOSSARY_ID_MAX_LENGTH = 40;

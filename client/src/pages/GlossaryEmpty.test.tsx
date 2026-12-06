@@ -9,7 +9,14 @@ import SiteHeader from "@/components/SiteHeader";
 // 3 ゲームとも用語 0 件の出荷状態（用語集設計 §4.7.3）。
 const query = vi.fn(() => ({ isLoading: false, isError: false, data: undefined, refetch: () => undefined }));
 vi.mock("@/content/manifest", () => ({ CONTENT_MANIFEST: { schemaVersion: 1, contentRevision: "rev", translationMode: "preparation", readyLanguages: ["ja"], glossaryGames: [] } }));
-vi.mock("@/lib/trpc", () => ({ trpc: { build: { glossary: { useQuery: (...args: unknown[]) => query(...(args as [])) } } } }));
+vi.mock("@/lib/trpc", () => ({
+  trpc: {
+    build: {
+      glossaryIndex: { useQuery: (...args: unknown[]) => query(...(args as [])) },
+      glossaryEntry: { useQuery: (...args: unknown[]) => query(...(args as [])) },
+    },
+  },
+}));
 
 import Glossary from "./Glossary";
 

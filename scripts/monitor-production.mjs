@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { performance } from 'node:perf_hooks';
 import { pathToFileURL } from 'node:url';
 import {
-  assertAllowedUrl, catalogPath, digest, referencePath, ReleaseContractError, trpcData, validateDescriptor,
+  assertAllowedUrl, catalogPath, digest, glossaryIndexPath, referencePath, ReleaseContractError, trpcData, validateDescriptor,
 } from './release-contract.mjs';
 
 /**
@@ -21,7 +21,13 @@ export const BODY_LIMIT_BYTES = 1024 * 1024;
 export const POST_DEPLOY_WINDOW_MS = 120_000;
 export const POST_DEPLOY_INTERVAL_MS = 10_000;
 
-const ALLOWED = [DESCRIPTOR_URL, `${API}/api/health`, `${API}/api/trpc/build.referenceCatalog`, `${API}/api/trpc/build.reference`];
+const ALLOWED = [
+  DESCRIPTOR_URL,
+  `${API}/api/health`,
+  `${API}/api/trpc/build.referenceCatalog`,
+  `${API}/api/trpc/build.reference`,
+  `${API}/api/trpc/build.glossaryIndex`,
+];
 
 class MonitorFailure extends Error {
   constructor(reason) {
@@ -118,6 +124,21 @@ export async function runCheck({ fetcher = fetch, expectedRevision = null, signa
     }
   }
 
+  async function glossaryIndex(name, game) {
+    const { response, text } = await get(name, `${API}${glossaryIndexPath(game)}`, { origin: true });
+    if (response.status !== 200 || response.headers.get('access-control-allow-origin') !== ORIGIN) throw new MonitorFailure('request_failed');
+    let data;
+    try {
+      data = trpcData(JSON.parse(text));
+    } catch {
+      throw new MonitorFailure('request_failed');
+    }
+    if (data.game !== game || !Array.isArray(data.entries) || data.entries.length === 0) {
+      throw new MonitorFailure('request_failed');
+    }
+    return data;
+  }
+
   const result = (reason, extra = {}) => ({
     schemaVersion: 2, timestampUtc, success: reason === null, reason: reason ?? 'ok',
     expectedRevision: null, observedRevision: null, contentRevision: null,
@@ -132,6 +153,7 @@ export async function runCheck({ fetcher = fetch, expectedRevision = null, signa
     if (apiFirst === first.revision) {
       digests = { catalog: await rpc('catalog', catalogPath()), probes: [] };
       for (const probe of first.probes) digests.probes.push(await rpc(`reference_${probe.game}`, referencePath(probe.game, probe.name)));
+      await glossaryIndex('glossary_index_hsr', 'hsr');
     }
     const last = await descriptor('descriptor_end');
     const apiLast = await health('health_end');

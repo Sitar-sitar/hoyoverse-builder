@@ -18,9 +18,9 @@ import { clientIpFromRequest, rateLimitKeyForUid } from "./_core/rateLimit";
 import { adminProcedure, createProcedureRateLimiter, enforceRateLimit, publicProcedure, router } from "./_core/trpc";
 import { logFailure } from "./_core/safeLog";
 import { contentManifest } from "./content/repository";
-import { GLOSSARY_INPUTS, buildGlossaryDTO, glossaryCharacterIndex, type GlossaryGame } from "./content/glossary";
+import { GLOSSARY_INPUTS, buildGlossaryDTO, buildGlossaryEntryDTO, buildGlossaryIndexDTO, glossaryCharacterIndex, type GlossaryGame } from "./content/glossary";
 import { getSearchIndex } from "./searchIndex";
-import type { GlossaryDTO } from "@shared/content/glossary";
+import type { GlossaryDTO, GlossaryIndexDTO } from "@shared/content/glossary";
 
 // procedure 別のレート制限（設計: docs/修正設計書_公開API保護と外部API耐障害性_2026-09-19.md Phase 43(C)）。
 // キャッシュヒットは区別しない。middleware は lookupGameBuild の前に走るため事前に判別できず、
@@ -84,6 +84,16 @@ function publicGlossary(game: GlossaryGame): GlossaryDTO {
   return dto;
 }
 
+const glossaryIndexCache = new Map<GlossaryGame, GlossaryIndexDTO>();
+function publicGlossaryIndex(game: GlossaryGame): GlossaryIndexDTO {
+  let indexDto = glossaryIndexCache.get(game);
+  if (!indexDto) {
+    indexDto = buildGlossaryIndexDTO(publicGlossary(game));
+    glossaryIndexCache.set(game, indexDto);
+  }
+  return indexDto;
+}
+
 const startOfJst =(date: string) => new Date(`${date}T00:00:00.000+09:00`);
 const endOfJst = (date: string) => new Date(`${date}T23:59:59.999+09:00`);
 
@@ -118,6 +128,18 @@ export const appRouter = router({
     glossary: publicProcedure
       .input(z.object({ game: z.enum(["hsr", "genshin", "zzz"]) }))
       .query(({ input }) => publicGlossary(input.game)),
+    glossaryIndex: publicProcedure
+      .input(z.object({ game: z.enum(["hsr", "genshin", "zzz"]) }))
+      .query(({ input }) => publicGlossaryIndex(input.game)),
+    glossaryEntry: publicProcedure
+      .input(z.object({ game: z.enum(["hsr", "genshin", "zzz"]), id: z.string().trim().min(1).max(80) }))
+      .query(({ input }) => {
+        const entry = buildGlossaryEntryDTO(publicGlossary(input.game), input.id);
+        if (!entry) {
+          throw new TRPCError({ code: "NOT_FOUND", message: errorMessage("public.catalogNotFound") });
+        }
+        return entry;
+      }),
     // 横断クイック検索インデックス（設計: docs/実装設計書_UIUX改善Phase1-3_2026-12-03.md §3.3）。
     searchIndex: publicProcedure.query(() => getSearchIndex()),
     lookup: publicProcedure

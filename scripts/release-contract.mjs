@@ -75,6 +75,10 @@ export function referencePath(game, name) {
   return `/api/trpc/build.reference?input=${encodeURIComponent(JSON.stringify({ json: { game, name } }))}`;
 }
 
+export function glossaryIndexPath(game) {
+  return `/api/trpc/build.glossaryIndex?input=${encodeURIComponent(JSON.stringify({ json: { game } }))}`;
+}
+
 /** 取得先はクエリを除いた origin+path が許可一覧に一致するときだけ許す。公開JSON由来の任意URLは使わない。 */
 export function assertAllowedUrl(url, allowed) {
   const parsed = new URL(url);

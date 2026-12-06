@@ -29,22 +29,63 @@ const genshinDto: GlossaryDTO = {
   entries: [{ ...dto.entries[0]!, id: "delta", category: "place", name: "テスト用語丁", reading: "てすとてい", aliases: [], related: [], characters: [], otherCharacters: [] }],
 };
 
+let indexOverride: ((game: string) => unknown) | undefined;
+let entryOverride: ((game: string, id: string) => unknown) | undefined;
+let lastIndexRetry: unknown;
+let lastEntryRetry: unknown;
 vi.mock("@/content/manifest", () => ({ CONTENT_MANIFEST: { schemaVersion: 1, contentRevision: "rev", translationMode: "preparation", readyLanguages: ["ja"], glossaryGames: ["hsr", "genshin"] } }));
 vi.mock("@/lib/trpc", () => ({
-  trpc: { build: { glossary: { useQuery: ({ game }: { game: string }) => ({ isLoading: false, isError: false, data: game === "hsr" ? dto : game === "genshin" ? genshinDto : undefined, refetch: () => undefined }) } } },
+  trpc: {
+    build: {
+      glossaryIndex: {
+        useQuery: ({ game }: { game: string }, options?: { enabled?: boolean; retry?: unknown }) => {
+          lastIndexRetry = options?.retry;
+          if (indexOverride) return indexOverride(game);
+          const source = game === "hsr" ? dto : game === "genshin" ? genshinDto : undefined;
+          const data = options?.enabled === false || !source
+            ? undefined
+            : {
+                schemaVersion: source.schemaVersion,
+                contentRevision: source.contentRevision,
+                language: source.language,
+                game: source.game,
+                categories: source.categories,
+                entries: source.entries.map(({ id, category, name, reading, aliases, summary }) => ({ id, category, name, reading, aliases, summary })),
+                redirects: source.redirects,
+              };
+          return { isLoading: false, isError: false, data, refetch: () => undefined };
+        },
+      },
+      glossaryEntry: {
+        useQuery: ({ game, id }: { game: string; id: string }, options?: { enabled?: boolean; retry?: unknown }) => {
+          lastEntryRetry = options?.retry;
+          if (entryOverride) return entryOverride(game, id);
+          const source = game === "hsr" ? dto : game === "genshin" ? genshinDto : undefined;
+          const entry = options?.enabled === false || !source ? undefined : source.entries.find((item) => item.id === id);
+          return { isLoading: false, isError: false, data: entry, refetch: () => undefined };
+        },
+      },
+    },
+  },
 }));
 
 import Glossary from "./Glossary";
 
-function renderAt(search: string) {
-  window.history.replaceState(null, "", `/glossary${search}`);
+function renderAt(search: string, pathname = "/glossary") {
+  window.history.replaceState(null, "", `${pathname}${search}`);
   return render(<LanguageProvider><Router><Glossary /></Router></LanguageProvider>);
 }
 const detail = () => screen.getByTestId("glossary-detail");
 
 describe("用語集の画面", () => {
   beforeEach(() => window.localStorage.setItem("starrail-build-advisor.language", "ja"));
-  afterEach(() => cleanup());
+  afterEach(() => {
+    indexOverride = undefined;
+    entryOverride = undefined;
+    lastIndexRetry = undefined;
+    lastEntryRetry = undefined;
+    cleanup();
+  });
 
   it("ヘッダーに用語集が現在地として出て、一覧は五十音順のまま件数とカテゴリを示す", () => {
     renderAt("?game=hsr");
@@ -149,5 +190,33 @@ describe("用語集の画面", () => {
     });
     expect(window.location.search).toBe("?game=hsr");
     expect(within(screen.getByTestId("glossary-list")).getAllByRole("link")).toHaveLength(2);
+  });
+
+  it("一覧・詳細ともに retry: 1 を指定し、一覧取得失敗時は再試行ボタンを出す", () => {
+    const refetch = vi.fn();
+    indexOverride = () => ({ isLoading: false, isError: true, data: undefined, refetch });
+    renderAt("?game=hsr");
+    expect(lastIndexRetry).toBe(1);
+    expect(lastEntryRetry).toBe(1);
+    expect(screen.getByText("用語集を読み込めませんでした。時間をおいて再度お試しください。")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "再読み込み" }));
+    expect(refetch).toHaveBeenCalledTimes(1);
+  });
+
+  it("詳細取得失敗時は詳細欄にエラーと再試行ボタンを出す", () => {
+    const refetch = vi.fn();
+    entryOverride = () => ({ isLoading: false, isError: true, data: undefined, refetch });
+    renderAt("?game=hsr&term=alpha");
+    const errorBox = screen.getByTestId("glossary-detail-error");
+    expect(within(errorBox).getByText("用語集を読み込めませんでした。時間をおいて再度お試しください。")).toBeTruthy();
+    fireEvent.click(within(errorBox).getByRole("button", { name: "再読み込み" }));
+    expect(refetch).toHaveBeenCalledTimes(1);
+  });
+
+  it("/glossary/（末尾スラッシュ付き）から遷移すると URL パスを /glossary へ揃える", () => {
+    renderAt("?game=hsr", "/glossary/");
+    fireEvent.click(within(screen.getByTestId("glossary-list")).getByRole("link", { name: /テスト用語甲/ }));
+    expect(window.location.pathname).toBe("/glossary");
+    expect(window.location.search).toBe("?game=hsr&term=alpha");
   });
 });

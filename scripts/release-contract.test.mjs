@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
-  assertAllowedUrl, canonicalJson, digest, referencePath, trpcData, validateDescriptor,
+  assertAllowedUrl, canonicalJson, digest, glossaryIndexPath, referencePath, trpcData, validateDescriptor,
 } from './release-contract.mjs';
 
 const descriptor = () => ({
@@ -53,6 +53,7 @@ test('allows only fixed origins and paths, ignoring the query string', () => {
   assert.throws(() => assertAllowedUrl('https://evil.example/x/release.json', allowed));
   assert.throws(() => assertAllowedUrl('https://api.example/api/healthz', allowed));
   assert.match(referencePath('hsr', 'Dr.レイシオ'), /^\/api\/trpc\/build\.reference\?input=/);
+  assert.match(glossaryIndexPath('hsr'), /^\/api\/trpc\/build\.glossaryIndex\?input=/);
 });
 
 test('contract and monitor import only Node built-ins', async () => {

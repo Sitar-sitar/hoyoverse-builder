@@ -405,6 +405,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "CURRENT BASELINE",
     "zh-CN": "当前基准日"
   },
+  "ui.contexts_LanguageContext.dictionary1.baselineNote": {
+    "ja": "キャラ一覧の取得日",
+    "en": "Character roster snapshot date",
+    "zh-CN": "角色列表获取日期"
+  },
   "ui.contexts_LanguageContext.dictionary1.cached": {
     "ja": "キャッシュ",
     "en": "Cached",
@@ -764,6 +769,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "ja": "最終更新日",
     "en": "LAST CURATED",
     "zh-CN": "最后更新日"
+  },
+  "ui.contexts_LanguageContext.dictionary1.latestUpdatedAt": {
+    "ja": "最終更新日",
+    "en": "LATEST UPDATE",
+    "zh-CN": "最后更新日期"
   },
   "ui.contexts_LanguageContext.dictionary1.lightCone": {
     "ja": "光円錐",
@@ -1419,6 +1429,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "ja": "照会リクエストを処理できませんでした。UIDと公開設定をご確認ください。",
     "en": "照会リクエストを処理できませんでした。UIDと公開設定をご確認ください。",
     "zh-CN": "照会リクエストを処理できませんでした。UIDと公開設定をご確認ください。"
+  },
+  "ui.lib_safeTrpcFetch_literals1.literal4": {
+    "ja": "用語集の読み込みがタイムアウトしました。通信環境を確認して再試行してください。",
+    "en": "用語集の読み込みがタイムアウトしました。通信環境を確認して再試行してください。",
+    "zh-CN": "用語集の読み込みがタイムアウトしました。通信環境を確認して再試行してください。"
   },
   "ui.migration.notice": {
     "ja": "移行確認用ページです。通常利用・お問い合わせは現在のサイトをご利用ください。",

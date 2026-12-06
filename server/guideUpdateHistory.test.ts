@@ -7,6 +7,9 @@ describe("ガイド更新履歴", () => {
     const history = guideUpdateHistory();
     const expectedCount = CHARACTER_GUIDE_CATALOG.hsr.length + CHARACTER_GUIDE_CATALOG.genshin.length + CHARACTER_GUIDE_CATALOG.zzz.length;
     expect(history.currentBaseline).toBe("2026-08-18");
+    const maxUpdatedAt = history.characters.reduce((max, item) => (item.updatedAt > max ? item.updatedAt : max), "");
+    expect(history.latestUpdatedAt).toBe(maxUpdatedAt);
+    expect(history.latestUpdatedAt >= history.currentBaseline).toBe(true);
     expect(history.siteEvents.length).toBeGreaterThan(0);
     expect(history.characters).toHaveLength(expectedCount);
     expect(history.characters.find((item) => item.name === "0号・アンビー")).toMatchObject({ profileId: "crit", dataAsOf: "2026-08-26" });

@@ -12,6 +12,7 @@ const NEXT = 'b'.repeat(40);
 const catalog = { dataAsOf: '2026-10-19', games: { hsr: [{ name: 'Dr.レイシオ' }], genshin: [{ name: 'アルハイゼン' }], zzz: [{ name: 'アキラ' }] } };
 const reference = name => ({ game: 'x', name, presentation: { language: 'ja' } });
 const names = { hsr: 'Dr.レイシオ', genshin: 'アルハイゼン', zzz: 'アキラ' };
+const glossaryIndex = (game = 'hsr') => ({ schemaVersion: 1, contentRevision: 'c'.repeat(64), language: 'ja', game, categories: [], entries: [{ id: 'aeon', category: 'world', name: '星神', reading: 'せいしん', aliases: [], summary: '要約' }], redirects: {} });
 const descriptor = (revision = SHA, overrides = {}) => ({
   schemaVersion: 1, revision, contentRevision: 'c'.repeat(64), mode: 'forward', catalogDigest: digest(catalog),
   probes: Object.entries(names).map(([game, name]) => ({ game, name, referenceDigest: digest(reference(name)) })), ...overrides,
@@ -37,18 +38,22 @@ function site(overrides = {}) {
       const input = JSON.parse(parsed.searchParams.get('input')).json;
       return (overrides.reference ?? (n => json({ result: { data: { json: reference(n) } } })))(input.name, options);
     }
+    if (path === `${API}/api/trpc/build.glossaryIndex`) {
+      const input = JSON.parse(parsed.searchParams.get('input')).json;
+      return (overrides.glossaryIndex ?? (g => json({ result: { data: { json: glossaryIndex(g) } } })))(input.game, options);
+    }
     throw new Error(`unexpected ${url}`);
   };
   return { fetcher, calls };
 }
 
-test('passes a full 8-request check with bounded, credential-free reads', async () => {
+test('passes a full 9-request check with bounded, credential-free reads', async () => {
   const { fetcher, calls } = site();
   const result = await runCheck({ fetcher });
   assert.equal(result.reason, 'ok');
   assert.equal(result.success, true);
   assert.equal(result.schemaVersion, 2);
-  assert.equal(calls.length, 8);
+  assert.equal(calls.length, 9);
   for (const { options } of calls) {
     assert.equal(options.credentials, 'omit');
     assert.equal(options.redirect, 'error');
@@ -56,7 +61,7 @@ test('passes a full 8-request check with bounded, credential-free reads', async 
     assert.ok(options.signal);
   }
   assert.ok(calls.filter(call => call.url.startsWith(API)).every(call => call.options.headers.Origin === ORIGIN));
-  assert.deepEqual(result.checks.map(check => check.name), ['descriptor_start', 'health_start', 'catalog', 'reference_hsr', 'reference_genshin', 'reference_zzz', 'descriptor_end', 'health_end']);
+  assert.deepEqual(result.checks.map(check => check.name), ['descriptor_start', 'health_start', 'catalog', 'reference_hsr', 'reference_genshin', 'reference_zzz', 'glossary_index_hsr', 'descriptor_end', 'health_end']);
 });
 
 test('cache-busting identifiers never repeat across reads, checks and post-deploy retries', async () => {
@@ -91,6 +96,9 @@ for (const [name, overrides, reason] of [
   ['catalog CORS', { catalog: () => json({ result: { data: { json: catalog } } }, { cors: null }) }, 'request_failed'],
   ['empty detail', { reference: () => json({ result: { data: { json: {} } } }) }, 'request_failed'],
   ['altered detail', { reference: n => json({ result: { data: { json: { ...reference(n), extra: 1 } } } }) }, 'payload_mismatch'],
+  ['glossaryIndex 404', { glossaryIndex: () => json('not found', { status: 404 }) }, 'request_failed'],
+  ['glossaryIndex empty entries', { glossaryIndex: g => json({ result: { data: { json: { ...glossaryIndex(g), entries: [] } } } }) }, 'request_failed'],
+  ['glossaryIndex oversized body', { glossaryIndex: () => json('x'.repeat(BODY_LIMIT_BYTES + 1)) }, 'request_failed'],
   ['oversized body', { catalog: () => json('x'.repeat(BODY_LIMIT_BYTES + 1)) }, 'request_failed'],
   ['network failure', { health: () => { throw new Error('secret-value'); } }, 'request_failed'],
 ]) test(`classifies ${name} as ${reason}`, async () => {
