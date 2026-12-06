@@ -1,30 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { canonicalSources } from "../../content/catalog";
 import { ALL_EQUIPMENT_NAMES, EQUIPMENT_NAME_MASTER, EQUIPMENT_NAME_SOURCES } from "../../content/equipmentNames";
-
-// 「セット名 ×2」「セット名 ×4」形式（区切りは " / " "＋" 等）の装備セット表記だけを対象にする。
-const SEPARATOR = /(?<=×[24])\s*[・＋+/／]\s*|\s+\/\s+|\s*＋\s*/;
-const SET_TOKEN = /^(.+?)\s*×\s*[24]\s*(?:[（(].*)?$/;
-// セット名ではない説明文の断片（攻撃力18% の 2 セット表記など）。
-const NON_SET = /^(?:攻撃力\+?\d+%|繋ぎは.*)$|^(?:キャラクター適性に応じた属性セット|攻撃系オーナメント)$/;
-// 本文の説明に含まれる断片（先頭に「〜では」「〜場合は」が付く自然文）。
-const PROSE_PREFIX = /^(?:月感電では|他の装備者がいる場合は)/;
-
-function setNames(text: string): string[] {
-  if (!text.includes("×") || text.includes("。")) return [];
-  const names: string[] = [];
-  for (const segment of text.split(SEPARATOR)) {
-    const match = SET_TOKEN.exec(segment.trim());
-    if (!match) continue;
-    const name = match[1].trim().replace(PROSE_PREFIX, "");
-    if (NON_SET.test(name)) continue;
-    // 「遺物：セット名」のような見出し付き表記は見出しを除いた名前でも照合する。「ステージゼロ：パンクロード」は正式名称そのもの。
-    names.push(name);
-    const label = name.indexOf("：");
-    if (label >= 0 && !ALL_EQUIPMENT_NAMES.has(name)) names[names.length - 1] = name.slice(label + 1);
-  }
-  return names;
-}
+import { setNames } from "../contentQualityRules";
 
 describe("公式装備名マスタ", () => {
   it("出典と基準日を持ち、ゲームごとに重複のない名前が登録されている", () => {
