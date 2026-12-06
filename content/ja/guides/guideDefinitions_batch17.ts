@@ -717,7 +717,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_batch17.b00079",
-    "ja": "旅人専用：UID照会のsource IDでは元素別の命ノ星座を分離する。図鑑ガイドは全元素の入口として表示し、現在の共鳴元素に合わせて装備を選ぶ。",
+    "ja": "旅人専用：UID照会では元素別の命ノ星座を分離する。図鑑ガイドは全元素の入口として表示し、現在の共鳴元素に合わせて装備を選ぶ。",
     "context": "genshin guide.authoring.guideDefinitions_batch17.b00026: targetContext",
     "audience": "public",
     "placeholders": {},

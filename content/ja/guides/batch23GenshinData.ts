@@ -24,7 +24,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.batch23GenshinData.b00003",
-    "ja": "武器：蝶の羽化 / 代替：白銀の湖を舞う翼・導炎の源。サブ優先：会心率・会心ダメージ ＞ 攻撃力% ＞ 元素熟知 ＞ 元素チャージ効率。",
+    "ja": "2セット候補：紅血の証 ×2",
     "context": "batch23GenshinData: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -87,7 +87,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.batch23GenshinData.b00010",
-    "ja": "無凸の星拡散型。攻撃力2000は固有天賦の反応強化上限に対応する戦闘時の基準。紅血4セット・武器・氷共鳴・編成・凸の条件付き効果は公開プロフィールへ加算しない。戦闘外の3水準を裏付ける根拠がないため固定比較値は登録しない。必要なチャージは編成とローテーション次第。",
+    "ja": "無凸の星拡散型。攻撃力2000は固有天賦の反応強化上限に対応する戦闘時の基準。紅血4セット・武器・氷共鳴・編成・凸の条件付き効果は公開プロフィールへ加算しない。戦闘外の3水準を裏付ける根拠がないため固定比較値は登録しない。必要なチャージは編成とローテーション次第。 武器・音動機の目安：武器：蝶の羽化 / 代替：白銀の湖を舞う翼・導炎の源。サブ優先：会心率・会心ダメージ ＞ 攻撃力% ＞ 元素熟知 ＞ 元素チャージ効率。",
     "context": "batch23GenshinData: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -121,7 +121,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.batch23GenshinData.b00013",
-    "ja": "武器：旋流の讃美歌 / 代替：龍殺しの英傑譚・金珀・試作。サブ優先：HP% ＞ HP実数値。龍殺しは次に出すアタッカーへ渡す。",
+    "ja": "2セット候補：千岩牢固 ×2 / 花海甘露の光 ×2",
     "context": "batch23GenshinData: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -184,7 +184,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.batch23GenshinData.b00020",
-    "ja": "無凸のスキル支援型。HP65000は固有天賦の強化上限に対応する戦闘時の基準。水共鳴・武器の条件付きHP・4凸のHP上昇を公開プロフィールへ加算しない。戦闘外の3水準を裏付ける根拠がないため固定比較値は登録しない。爆発は支援の必須条件ではなく、チャージ・会心を一律の目標にしない。",
+    "ja": "無凸のスキル支援型。HP65000は固有天賦の強化上限に対応する戦闘時の基準。水共鳴・武器の条件付きHP・4凸のHP上昇を公開プロフィールへ加算しない。戦闘外の3水準を裏付ける根拠がないため固定比較値は登録しない。爆発は支援の必須条件ではなく、チャージ・会心を一律の目標にしない。 武器・音動機の目安：武器：旋流の讃美歌 / 代替：龍殺しの英傑譚・金珀・試作。サブ優先：HP% ＞ HP実数値。龍殺しは次に出すアタッカーへ渡す。",
     "context": "batch23GenshinData: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},

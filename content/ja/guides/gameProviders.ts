@@ -205,7 +205,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00023",
-    "ja": "控え型：元素熟知・草元素ダメージ／会心、オンフィールド型：草元素ダメージ・会心",
+    "ja": "2セット候補：深林の記憶 ×2 / 金メッキの夢 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -286,7 +286,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00032",
-    "ja": "ナヒーダ専用：元素爆発の元素熟知共有、深林4セットの草元素耐性低下、武器・味方・C1〜C6による反応／戦闘中効果は公開プロフィールへ加算しない。オンフィールド火力型では草元素ダメージ杯・会心冠へ切り替える。",
+    "ja": "ナヒーダ専用：元素爆発の元素熟知共有、深林4セットの草元素耐性低下、武器・味方・C1〜C6による反応／戦闘中効果は公開プロフィールへ加算しない。オンフィールド火力型では草元素ダメージ杯・会心冠へ切り替える。 運用メモ：控え型：元素熟知・草元素ダメージ／会心、オンフィールド型：草元素ダメージ・会心",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -333,7 +333,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00036",
-    "ja": "元素熟知・元素チャージ効率を優先",
+    "ja": "2セット候補：翠緑の影 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -414,7 +414,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00045",
-    "ja": "楓原万葉専用：C2の元素熟知+200は元素爆発フィールド中の戦闘内効果であり、現在値には加算しない。",
+    "ja": "楓原万葉専用：C2の元素熟知+200は元素爆発フィールド中の戦闘内効果であり、現在値には加算しない。 運用メモ：元素熟知・元素チャージ効率を優先",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -541,7 +541,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00058",
-    "ja": "元素爆発DPS：元素チャージまたは攻撃力%・雷元素ダメージ・会心／超開花：元素熟知",
+    "ja": "2セット候補：絶縁の旗印 ×2 / 楽園の絶花 ×2 / 金メッキの夢 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -640,7 +640,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00069",
-    "ja": "雷電将軍専用：この公開プロフィール比較表は元素爆発DPSの公開値を対象とする。超開花では会心・攻撃力・元素チャージを混在させず元素熟知1,000前後へ切り替える。武器・固有天賦・味方・C1〜C6の戦闘中効果は現在値へ加算しない。",
+    "ja": "雷電将軍専用：この公開プロフィール比較表は元素爆発DPSの公開値を対象とする。超開花では会心・攻撃力・元素チャージを混在させず元素熟知1,000前後へ切り替える。武器・固有天賦・味方・C1〜C6の戦闘中効果は現在値へ加算しない。 運用メモ：元素爆発DPS：元素チャージまたは攻撃力%・雷元素ダメージ・会心／超開花：元素熟知",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -1053,7 +1053,7 @@ const block1: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00113",
-    "ja": "支援：HP%・HP・元素チャージ／岩サブDPS：攻撃力%・岩元素ダメージ・会心",
+    "ja": "2セット候補：千岩牢固 ×2 / 旧貴族のしつけ ×2 / 悠久の磐岩 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -1134,7 +1134,7 @@ const block1: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00122",
-    "ja": "鍾離専用：この比較表は支援型の公開値を対象にする。護盾の全元素耐性低下、千岩4セット、岩共鳴、C1〜C6の条件付き効果は公開プロフィールへ加算しない。岩サブDPSを選ぶ場合はHP目標を攻撃力・岩元素ダメージ・会心へ置き換える。",
+    "ja": "鍾離専用：この比較表は支援型の公開値を対象にする。護盾の全元素耐性低下、千岩4セット、岩共鳴、C1〜C6の条件付き効果は公開プロフィールへ加算しない。岩サブDPSを選ぶ場合はHP目標を攻撃力・岩元素ダメージ・会心へ置き換える。 運用メモ：支援：HP%・HP・元素チャージ／岩サブDPS：攻撃力%・岩元素ダメージ・会心",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -1913,7 +1913,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00206",
-    "ja": "草元素ダメージ・会心を基準に、元素熟知は時計とサブステータスで確保",
+    "ja": "2セット候補：金メッキの夢 ×2 / 深林の記憶 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2012,7 +2012,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00217",
-    "ja": "アルハイゼン専用：ナヒーダ・教官・金メッキ4セットの反応後バフ、深林4セットの耐性低下、C2/C4/C6の元素熟知・草ダメージ・会心効果は公開プロフィールへ加算しない。草共鳴なしでは元素チャージ160%前後を検討する。",
+    "ja": "アルハイゼン専用：ナヒーダ・教官・金メッキ4セットの反応後バフ、深林4セットの耐性低下、C2/C4/C6の元素熟知・草ダメージ・会心効果は公開プロフィールへ加算しない。草共鳴なしでは元素チャージ160%前後を検討する。 運用メモ：草元素ダメージ・会心を基準に、元素熟知は時計とサブステータスで確保",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2062,7 +2062,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00221",
-    "ja": "HP%・炎元素ダメージ・会心を軸に、蒸発では元素熟知を確保",
+    "ja": "2セット候補：燃え盛る炎の魔女 ×2 / ファントムハンター ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2170,7 +2170,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00233",
-    "ja": "胡桃専用：HP50%以下の炎ダメージ、元素スキルのHP参照攻撃力、護摩・水共鳴・ファントムハンター・味方・C6の条件付き効果は公開プロフィールへ加算しない。",
+    "ja": "胡桃専用：HP50%以下の炎ダメージ、元素スキルのHP参照攻撃力、護摩・水共鳴・ファントムハンター・味方・C6の条件付き効果は公開プロフィールへ加算しない。 運用メモ：HP%・炎元素ダメージ・会心を軸に、蒸発では元素熟知を確保",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2215,13 +2215,13 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00237",
-    "ja": "超開花：元素熟知3部位、支援：HP%と元素チャージ効率",
+    "ja": "2セット候補：楽園の絶花 ×2 / 金メッキの夢 ×2 / 千岩牢固 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "3"
+      "2"
     ]
   },
   {
@@ -2307,7 +2307,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00247",
-    "ja": "久岐忍専用：この比較表は超開花の公開値を対象にする。ヒーラー／激化支援では元素熟知を約200、HPを30,000、元素チャージを150%へ切り替える。C6のHP25%未満時の元素熟知+150、雷草の輪、武器・セット・編成バフは公開プロフィールへ加算しない。",
+    "ja": "久岐忍専用：この比較表は超開花の公開値を対象にする。ヒーラー／激化支援では元素熟知を約200、HPを30,000、元素チャージを150%へ切り替える。C6のHP25%未満時の元素熟知+150、雷草の輪、武器・セット・編成バフは公開プロフィールへ加算しない。 運用メモ：超開花：元素熟知3部位、支援：HP%と元素チャージ効率",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2358,7 +2358,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00251",
-    "ja": "元素チャージ効率または攻撃力%・水元素ダメージ・会心",
+    "ja": "2セット候補：絶縁の旗印 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2504,7 +2504,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00266",
-    "ja": "元素チャージ効率または攻撃力%・炎元素ダメージ・会心",
+    "ja": "2セット候補：絶縁の旗印 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2650,7 +2650,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00281",
-    "ja": "攻撃力%・雷元素ダメージ・会心",
+    "ja": "2セット候補：黄金の劇団 ×2 / 雷のような怒り ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2749,7 +2749,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00292",
-    "ja": "フィッシュル専用：2雷編成では元素チャージ110〜130%、単独雷では130〜150%を目安にする。オズの雷付着、激化・感電、黄金の劇団・Hexerei、武器・編成の戦闘中効果は公開プロフィールへ加算しない。",
+    "ja": "フィッシュル専用：2雷編成では元素チャージ110〜130%、単独雷では130〜150%を目安にする。オズの雷付着、激化・感電、黄金の劇団・魔導、武器・編成の戦闘中効果は公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2796,7 +2796,7 @@ const block2: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00296",
-    "ja": "元素チャージ効率またはHP%・HP%・HP%",
+    "ja": "2セット候補：深林の記憶 ×2 / 旧貴族のしつけ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -2922,7 +2922,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00308",
-    "ja": "攻撃力%または元素熟知・雷元素ダメージまたは攻撃力%・会心",
+    "ja": "2セット候補：黄金の劇団 ×2 / 金メッキの夢 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3077,7 +3077,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00324",
-    "ja": "攻撃力%・炎元素ダメージ・会心",
+    "ja": "2セット候補：追憶のしめ縄 ×2 / 燃え盛る炎の魔女 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3225,7 +3225,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00339",
-    "ja": "攻撃力%・氷元素ダメージ・会心",
+    "ja": "2セット候補：旧貴族のしつけ ×2 / 絶縁の旗印 ×2 / 氷風を彷徨う勇士 ×2 / 大地を流浪する楽団 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3324,7 +3324,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00350",
-    "ja": "アーロイ専用：コイル・Rushing Ice、固有天賦の自身/味方攻撃力、氷ダメージの時間経過上昇、武器・聖遺物・元素反応・編成の条件付き効果は公開プロフィールへ加算しない。命ノ星座は公式に未実装のため、未収集/準備中表示を維持する。",
+    "ja": "アーロイ専用：コイル・氷元素付与状態、固有天賦の自身/味方攻撃力、氷ダメージの時間経過上昇、武器・聖遺物・元素反応・編成の条件付き効果は公開プロフィールへ加算しない。命ノ星座は公式に未実装のため、未収集/準備中表示を維持する。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3367,7 +3367,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00354",
-    "ja": "元素熟知または元素チャージ効率・元素熟知・会心または元素熟知",
+    "ja": "2セット候補：月を紡ぐ夜の歌 ×2 / 旧貴族のしつけ ×2 / 教官 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3448,7 +3448,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00363",
-    "ja": "アイノ専用：単水では元素チャージ150〜180%、水2名では110〜130%を目安にする。C1/C6の戦闘中元素熟知・反応ダメージ、武器・聖遺物・Moonsign・編成の外部バフは公開プロフィールへ加算しない。",
+    "ja": "アイノ専用：単水では元素チャージ150〜180%、水2名では110〜130%を目安にする。C1/C6の戦闘中元素熟知・反応ダメージ、武器・聖遺物・月兆・編成の外部バフは公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3500,7 +3500,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00367",
-    "ja": "防御力%・岩元素ダメージまたは防御力%・会心",
+    "ja": "2セット候補：華館夢醒形骸記 ×2 / 黄金の劇団 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3642,7 +3642,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00381",
-    "ja": "攻撃力%または元素熟知・炎元素ダメージ・会心",
+    "ja": "2セット候補：大地を流浪する楽団 ×2 / 追憶のしめ縄 ×2 / 絶縁の旗印 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3764,7 +3764,7 @@ const block3: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00393",
-    "ja": "攻撃力%または元素チャージ効率・攻撃力%・攻撃力%（西風なら会心率）",
+    "ja": "2セット候補：灰燼の都に立つ英雄の絵巻 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3848,7 +3848,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00402",
-    "ja": "イアンサ専用：単独雷/C0では元素チャージ180〜200%、雷2名では140〜160%が目安となる。西風長槍時だけ会心率30〜50%を補助評価する。バーストの攻撃力バフ、夜魂値、元素反応、C2/C6、武器・セットの戦闘中効果は公開プロフィールへ加算しない。",
+    "ja": "イアンサ専用：単独雷/C0では元素チャージ180〜200%、雷2名では140〜160%が目安となる。西風長槍時だけ会心率30〜50%を補助評価する。バーストの攻撃力バフ、夜魂値、元素反応、C2/C6、武器・セットの戦闘中効果は公開プロフィールへ加算しない。 運用メモ：攻撃力%または元素チャージ効率・攻撃力%・攻撃力%（西風なら会心率）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -3903,7 +3903,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00406",
-    "ja": "攻撃力%または元素熟知・雷元素ダメージまたは元素熟知・会心",
+    "ja": "2セット候補：月を紡ぐ夜の歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4011,7 +4011,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00418",
-    "ja": "イネファ専用：雷2名では元素チャージ110〜140%、単独雷では130〜170%を目安にする。月感電、シールド、元素熟知・反応ダメージ、耐性低下、武器・聖遺物・C1〜C6の戦闘中効果は公開プロフィールへ加算しない。ガイドは基礎実装 genshin:10000116 のみに適用し、同名の別sourceIdへは適用しない。",
+    "ja": "イネファ専用：雷2名では元素チャージ110〜140%、単独雷では130〜170%を目安にする。月感電、シールド、元素熟知・反応ダメージ、耐性低下、武器・聖遺物・C1〜C6の戦闘中効果は公開プロフィールへ加算しない。ガイドは基礎実装のイネファのみに適用し、同名の別実装へは適用しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4023,8 +4023,7 @@ const block4: SourceText[] = [
       "130",
       "170",
       "1",
-      "6",
-      "10000116"
+      "6"
     ]
   },
   {
@@ -4065,7 +4064,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00422",
-    "ja": "元素熟知または元素チャージ効率・元素熟知・元素熟知（アタッカー型は風ダメージ・会心）",
+    "ja": "2セット候補：翠緑の影 ×2 / 天穹の顕現せし夜 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4155,7 +4154,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00432",
-    "ja": "イファ専用：この比較表は感電・拡散支援型の公開値を対象にする。アタッカー型の会心・攻撃力とは混在させず、夜魂値、反応ダメージ、元素熟知+80/+100、武器・聖遺物・C1〜C6の条件付き効果は公開プロフィールへ加算しない。イネファとは別実装 genshin:10000113 として扱う。",
+    "ja": "イファ専用：この比較表は感電・拡散支援型の公開値を対象にする。アタッカー型の会心・攻撃力とは混在させず、夜魂値、反応ダメージ、元素熟知+80/+100、武器・聖遺物・C1〜C6の条件付き効果は公開プロフィールへ加算しない。イネファとは別実装として扱う。 運用メモ：元素熟知または元素チャージ効率・元素熟知・元素熟知（アタッカー型は風ダメージ・会心）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4164,8 +4163,7 @@ const block4: SourceText[] = [
       "80",
       "100",
       "1",
-      "6",
-      "10000113"
+      "6"
     ]
   },
   {
@@ -4208,7 +4206,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00436",
-    "ja": "攻撃力%・雷元素ダメージ・会心率または会心ダメージ",
+    "ja": "2セット候補：長き夜の誓い ×2 / 黒曜の秘典 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4345,7 +4343,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00450",
-    "ja": "元素熟知または元素チャージ効率・元素熟知・元素熟知（魔導秘儀アタッカー型は風ダメージ・会心）",
+    "ja": "2セット候補：翠緑の影 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4426,7 +4424,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00459",
-    "ja": "ウェンティ専用：この比較表は従来の拡散支援型の公開値を対象にする。魔導秘儀アタッカー型の会心・攻撃力とは混在させず、元素変化、翠緑4セットの耐性低下、終焉を嘆く詩、味方・C1〜C6の戦闘中効果は公開プロフィールへ加算しない。",
+    "ja": "ウェンティ専用：この比較表は従来の拡散支援型の公開値を対象にする。魔導秘儀アタッカー型の会心・攻撃力とは混在させず、元素変化、翠緑4セットの耐性低下、終焉を嘆く詩、味方・C1〜C6の戦闘中効果は公開プロフィールへ加算しない。 運用メモ：元素熟知または元素チャージ効率・元素熟知・元素熟知（魔導秘儀アタッカー型は風ダメージ・会心）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4478,7 +4476,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00463",
-    "ja": "攻撃力%・物理ダメージ・会心",
+    "ja": "2セット候補：蒼白の炎 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4622,7 +4620,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00478",
-    "ja": "攻撃力%・氷元素ダメージまたは攻撃力%・会心",
+    "ja": "2セット候補：黄金の劇団 ×2 / 千岩牢固 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4747,7 +4745,7 @@ const block4: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00491",
-    "ja": "攻撃力%・草元素ダメージ・会心",
+    "ja": "2セット候補：遂げられなかった想い ×2 / 深林の記憶 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4866,7 +4864,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00503",
-    "ja": "攻撃力%・雷元素ダメージ・会心",
+    "ja": "2セット候補：灰燼の都に立つ英雄の絵巻 ×2 / 雷のような怒り ×2 / 金メッキの夢 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -4998,7 +4996,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00517",
-    "ja": "元素熟知・元素熟知・元素熟知（ドライバーは草元素ダメージ／会心も候補）",
+    "ja": "2セット候補：楽園の絶花 ×2 / 深林の記憶 ×2 / 金メッキの夢 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5090,7 +5088,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00527",
-    "ja": "カーヴェ専用：草元素を2人採用する場合の元素チャージ目安は160%以上へ下がる。草原核、耐性・治療、聖遺物・武器・命ノ星座の攻撃速度・ダメージ等は公開プロフィールへ加算しない。",
+    "ja": "カーヴェ専用：草元素を2人採用する場合の元素チャージ目安は160%以上へ下がる。草原核、耐性・治療、聖遺物・武器・命ノ星座の攻撃速度・ダメージ等は公開プロフィールへ加算しない。 運用メモ：元素熟知・元素熟知・元素熟知（ドライバーは草元素ダメージ／会心も候補）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5135,7 +5133,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00531",
-    "ja": "攻撃力%または元素チャージ効率・氷元素ダメージ・会心",
+    "ja": "2セット候補：絶縁の旗印 ×2 / 氷風を彷徨う勇士 ×2 / 旧貴族のしつけ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5253,7 +5251,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00543",
-    "ja": "防御力%または元素チャージ効率・岩元素ダメージまたは防御力%・会心",
+    "ja": "2セット候補：灰燼の都に立つ英雄の絵巻 ×2 / 華館夢醒形骸記 ×2 / 黄金の劇団 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5387,7 +5385,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00557",
-    "ja": "攻撃力%・草元素ダメージ・会心",
+    "ja": "2セット候補：黒曜の秘典 ×2 / 遂げられなかった想い ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5523,7 +5521,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00571",
-    "ja": "元素チャージ効率またはHP%・HP%または水元素ダメージ・HP%または会心",
+    "ja": "2セット候補：旧貴族のしつけ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5635,7 +5633,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00583",
-    "ja": "攻撃力%・炎元素ダメージ・会心",
+    "ja": "2セット候補：燃え盛る炎の魔女 ×2 / 大地を流浪する楽団 ×2 / 烈火を渡る賢者 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5738,7 +5736,7 @@ const block5: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00594",
-    "ja": "攻撃力%・雷元素ダメージ・会心",
+    "ja": "2セット候補：諧律奇想の断章 ×2 / 雷のような怒り ×2 / 剣闘士のフィナーレ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5844,7 +5842,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00605",
-    "ja": "元素チャージ効率または元素熟知・草元素ダメージまたは元素熟知・会心または元素熟知",
+    "ja": "2セット候補：深林の記憶 ×2 / 旧貴族のしつけ ×2 / 教官 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -5947,7 +5945,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00616",
-    "ja": "元素チャージ効率または防御力%・防御力%・会心率（西風猟弓時）",
+    "ja": "2セット候補：月を紡ぐ夜の歌 ×2 / 旧貴族のしつけ ×2 / 華館夢醒形骸記 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6010,7 +6008,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00623",
-    "ja": "ゴロー専用：元素チャージ効率、防御力、会心率、会心ダメージ、元素熟知を比較候補とする。岩元素人数による防御・耐性・岩ダメージ、結晶化、元素爆発、武器・聖遺物・命ノ星座の条件付き効果は公開プロフィールへ加算しない。根拠に数値閾値がない項目は推測で登録しない。",
+    "ja": "ゴロー専用：元素チャージ効率、防御力、会心率、会心ダメージ、元素熟知を比較候補とする。岩元素人数による防御・耐性・岩ダメージ、結晶化、元素爆発、武器・聖遺物・命ノ星座の条件付き効果は公開プロフィールへ加算しない。根拠に数値閾値がない項目は推測で登録しない。 運用メモ：元素チャージ効率または防御力%・防御力%・会心率（西風猟弓時）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6053,7 +6051,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00627",
-    "ja": "HP%・HP%または水元素ダメージ・HP%または会心",
+    "ja": "2セット候補：暁の星と月の歌 ×2 / 月を紡ぐ夜の歌 ×2 / 天穹の顕現せし夜 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6177,7 +6175,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00640",
-    "ja": "HP%・HP%・HP%（元素爆発型は水元素ダメージ・会心も候補）",
+    "ja": "2セット候補：在りし日の歌 ×2 / 海染硨磲 ×2 / 絶縁の旗印 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6249,7 +6247,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00648",
-    "ja": "シグウィン専用：元素チャージ効率、会心率、会心ダメージ、水元素ダメージは運用別の比較候補とする。ヒーリングバブル、源水の雫、命の契約、待機中スキル、武器・聖遺物・命ノ星座・共鳴の効果は公開プロフィールへ加算しない。",
+    "ja": "シグウィン専用：元素チャージ効率、会心率、会心ダメージ、水元素ダメージは運用別の比較候補とする。ヒーリングバブル、源水の雫、命の契約、待機中スキル、武器・聖遺物・命ノ星座・共鳴の効果は公開プロフィールへ加算しない。 運用メモ：HP%・HP%・HP%（元素爆発型は水元素ダメージ・会心も候補）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6289,7 +6287,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00652",
-    "ja": "元素チャージ効率または元素熟知・元素熟知・元素熟知",
+    "ja": "2セット候補：灰燼の都に立つ英雄の絵巻 ×2 / 千岩牢固 ×2 / 教官 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6411,7 +6409,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00665",
-    "ja": "元素チャージ効率または攻撃力%・攻撃力%・与える治癒効果または攻撃力%",
+    "ja": "2セット候補：旧貴族のしつけ ×2 / 絶縁の旗印 ×2 / 愛される少女 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6526,7 +6524,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00677",
-    "ja": "HP%または元素チャージ効率・HP%・HP%または与える治癒効果",
+    "ja": "2セット候補：在りし日の歌 ×2 / 旧貴族のしつけ ×2 / 千岩牢固 ×2 / 花海甘露の光 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6649,7 +6647,7 @@ const block6: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00690",
-    "ja": "元素チャージ効率または攻撃力%／元素熟知・攻撃力%／元素熟知／風元素ダメージ・与える治癒効果／元素熟知／会心",
+    "ja": "2セット候補：翠緑の影 ×2 / 海染硨磲 ×2 / 旧貴族のしつけ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6764,7 +6762,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00702",
-    "ja": "攻撃力%・氷元素ダメージまたは攻撃力%・会心率または会心ダメージ",
+    "ja": "2セット候補：深廊の終曲 ×2 / ファントムハンター ×2 / 氷風を彷徨う勇士 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6894,7 +6892,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00716",
-    "ja": "元素熟知または元素チャージ効率・元素熟知・元素熟知（西風秘典時は会心率も候補）",
+    "ja": "2セット候補：翠緑の影 ×2 / 教官 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -6975,7 +6973,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00725",
-    "ja": "スクロース専用：西風秘典時のみ会心率を補助評価する。拡散時の元素熟知配布、翠緑耐性低下、武器・命ノ星座・元素変化による戦闘中または条件付きバフは公開プロフィールへ加算しない。",
+    "ja": "スクロース専用：西風秘典時のみ会心率を補助評価する。拡散時の元素熟知配布、翠緑耐性低下、武器・命ノ星座・元素変化による戦闘中または条件付きバフは公開プロフィールへ加算しない。 運用メモ：元素熟知または元素チャージ効率・元素熟知・元素熟知（西風秘典時は会心率も候補）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7015,7 +7013,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00729",
-    "ja": "元素熟知・雷元素ダメージまたは元素熟知・会心",
+    "ja": "2セット候補：大地を流浪する楽団 ×2 / 雷のような怒り ×2 / 金メッキの夢 ×2 / 天穹の顕現せし夜 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7122,7 +7120,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00740",
-    "ja": "攻撃力%または元素熟知・雷元素ダメージ・会心",
+    "ja": "2セット候補：金メッキの夢 ×2 / 雷のような怒り ×2 / 剣闘士のフィナーレ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7249,7 +7247,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00753",
-    "ja": "HP%または元素チャージ効率・HP%・HP%または会心率（西風剣時）",
+    "ja": "2セット候補：旧貴族のしつけ ×2 / 千岩牢固 ×2 / 花海甘露の光 ×2 / 絶縁の旗印 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7330,7 +7328,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00762",
-    "ja": "原神ダリア専用：HSRの同名実装とは別に扱う。西風の恵み、シールド、攻撃速度、武器・聖遺物・命ノ星座の条件付き効果は公開プロフィールへ加算しない。",
+    "ja": "原神ダリア専用：崩壊スターレイルの同名実装とは別に扱う。西風の恵み、シールド、攻撃速度、武器・聖遺物・命ノ星座の条件付き効果は公開プロフィールへ加算しない。 運用メモ：HP%または元素チャージ効率・HP%・HP%または会心率（西風剣時）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7371,7 +7369,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00766",
-    "ja": "攻撃力%・水元素ダメージ・会心",
+    "ja": "2セット候補：水仙の夢 ×2 / 沈淪の心 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7474,7 +7472,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00777",
-    "ja": "攻撃力%または元素熟知・攻撃力%または元素熟知・会心",
+    "ja": "2セット候補：黒曜の秘典 ×2 / ファントムハンター ×2 / 天穹の顕現せし夜 ×2 / 大地を流浪する楽団 ×2 / 追憶のしめ縄 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7578,7 +7576,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00788",
-    "ja": "HP%または元素チャージ効率・HP%・HP%",
+    "ja": "2セット候補：旧貴族のしつけ ×2 / 千岩牢固 ×2 / 絶縁の旗印 ×2 / 愛される少女 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7681,7 +7679,7 @@ const block7: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00799",
-    "ja": "攻撃力%またはHP%・炎元素ダメージ・会心",
+    "ja": "2セット候補：千岩牢固 ×2 / 絶縁の旗印 ×2 / 深林の記憶 ×2 / 花海甘露の光 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7787,7 +7785,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00810",
-    "ja": "元素熟知または攻撃力%・草元素ダメージ・会心",
+    "ja": "2セット候補：大地を流浪する楽団 ×2 / 金メッキの夢 ×2 / 深林の記憶 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7890,7 +7888,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00821",
-    "ja": "HP・治療効果主体（開花編成では元素熟知も評価）",
+    "ja": "2セット候補：愛される少女 ×2 / 海染硨磲 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7953,7 +7951,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00828",
-    "ja": "バーバラ専用：出典はHP・元素チャージ効率を高優先、防御力を中、会心・攻撃力・元素熟知を低優先とするのみで数値閾値を示さないため、推測の目標値を登録しない。海染硨磲の追撃、命ノ星座2の水元素ダメージ上昇、命ノ星座6の復活は戦闘中・条件付き効果のため公開プロフィールへ加算しない。",
+    "ja": "バーバラ専用：出典はHP・元素チャージ効率を高優先、防御力を中、会心・攻撃力・元素熟知を低優先とするのみで数値閾値を示さないため、推測の目標値を登録しない。海染硨磲の追撃、命ノ星座2の水元素ダメージ上昇、命ノ星座6の復活は戦闘中・条件付き効果のため公開プロフィールへ加算しない。 運用メモ：HP・治療効果主体（開花編成では元素熟知も評価）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -7998,7 +7996,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00832",
-    "ja": "元素チャージ効率・風元素ダメージ・会心",
+    "ja": "2セット候補：旧貴族のしつけ ×2 / 翠緑の影 ×2 / 千岩牢固 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8221,7 +8219,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00855",
-    "ja": "HP・治癒効果主体（会心率の冠は物理編成向け）",
+    "ja": "2セット候補：旧貴族のしつけ ×2 / 亡命者 ×2 / 海染硨磲 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8284,7 +8282,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00862",
-    "ja": "ミカ専用：出典はHP・元素チャージ効率・会心率を高優先とするのみで数値閾値を示さないため目標値を登録しない。霊風状態の攻撃速度上昇、偵察効果の会心率上昇、命ノ星座6の物理会心ダメージ+60%は味方への戦闘中バフのため公開プロフィールへ加算しない。",
+    "ja": "ミカ専用：出典はHP・元素チャージ効率・会心率を高優先とするのみで数値閾値を示さないため目標値を登録しない。霊風状態の攻撃速度上昇、偵察効果の会心率上昇、命ノ星座6の物理会心ダメージ+60%は味方への戦闘中バフのため公開プロフィールへ加算しない。 運用メモ：HP・治癒効果主体（会心率の冠は物理編成向け）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8329,7 +8327,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00866",
-    "ja": "元素チャージ効率・水元素ダメージ・会心",
+    "ja": "2セット候補：旧貴族のしつけ ×2 / 絶縁の旗印 ×2 / 水仙の夢 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8447,7 +8445,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00878",
-    "ja": "HP・治療効果主体（開花編成では深林の記憶で草耐性を下げる）",
+    "ja": "2セット候補：深林の記憶 ×2 / 千岩牢固 ×2 / 海染硨磲 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8510,7 +8508,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00885",
-    "ja": "ヨォーヨ専用：出典はHP＞元素チャージ効率＞元素熟知の優先度のみを示し数値閾値がないため目標値を登録しない。深林の記憶の草耐性低下や千岩牢固の攻撃力上昇は味方への戦闘中バフのため公開プロフィールへ加算しない。",
+    "ja": "ヨォーヨ専用：出典はHP＞元素チャージ効率＞元素熟知の優先度のみを示し数値閾値がないため目標値を登録しない。深林の記憶の草耐性低下や千岩牢固の攻撃力上昇は味方への戦闘中バフのため公開プロフィールへ加算しない。 運用メモ：HP・治療効果主体（開花編成では深林の記憶で草耐性を下げる）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8553,7 +8551,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00889",
-    "ja": "元素熟知主体・元素チャージ効率で回転を確保",
+    "ja": "2セット候補：月を紡ぐ夜の歌 ×2 / 深林の記憶 ×2 / 金メッキの夢 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8634,7 +8632,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00898",
-    "ja": "ラウマ専用：出典が示す数値は元素熟知800と元素チャージ効率170%前後の各1点のみのため、水準差を作らず同一閾値で比較する。月兆満照時の月開花ダメージ上昇や命ノ星座2/6の効果は戦闘中・条件付きのため公開プロフィールへ加算しない。",
+    "ja": "ラウマ専用：出典が示す数値は元素熟知800と元素チャージ効率170%前後の各1点のみのため、水準差を作らず同一閾値で比較する。月兆満照時の月開花ダメージ上昇や命ノ星座2/6の効果は戦闘中・条件付きのため公開プロフィールへ加算しない。 運用メモ：元素熟知主体・元素チャージ効率で回転を確保",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8791,7 +8789,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00913",
-    "ja": "攻撃力・炎元素ダメージ・会心",
+    "ja": "2セット候補：ファントムハンター ×2 / 烈火を渡る賢者 ×2 / 大地を流浪する楽団 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -8901,7 +8899,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00924",
-    "ja": "元素チャージ効率・風元素ダメージ・会心",
+    "ja": "2セット候補：翠緑の影 ×2 / 旧貴族のしつけ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9018,7 +9016,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00936",
-    "ja": "HP主体・シールド強化",
+    "ja": "2セット候補：千岩牢固 ×2 / 旧貴族のしつけ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9081,7 +9079,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00943",
-    "ja": "レイラ専用：出典はHP・会心系を高優先とするのみで数値閾値を示さないため目標値を登録しない。千岩牢固の攻撃力・シールド強化、命ノ星座1/4/6の効果は戦闘中・条件付きのため公開プロフィールへ加算しない。",
+    "ja": "レイラ専用：出典はHP・会心系を高優先とするのみで数値閾値を示さないため目標値を登録しない。千岩牢固の攻撃力・シールド強化、命ノ星座1/4/6の効果は戦闘中・条件付きのため公開プロフィールへ加算しない。 運用メモ：HP主体・シールド強化",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9125,7 +9123,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00947",
-    "ja": "会心・攻撃力・炎元素ダメージ（元素熟知は反応編成向け）",
+    "ja": "2セット候補：黒曜の秘典 ×2 / 灰燼の都に立つ英雄の絵巻 ×2 / 深林の記憶 ×2 / 千岩牢固 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9188,7 +9186,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00954",
-    "ja": "マーヴィカ専用：出典は会心ダメージ／会心率＞攻撃力＞元素熟知の優先度を示すのみで数値閾値がないため目標値を登録しない。黒曜の秘典による会心率最大+40%、戦意による攻撃力上昇、命ノ星座1/2/4/6の効果は戦闘中効果のため公開プロフィールへ加算しない。お試し用の別IDへは適用しない。",
+    "ja": "マーヴィカ専用：出典は会心ダメージ／会心率＞攻撃力＞元素熟知の優先度を示すのみで数値閾値がないため目標値を登録しない。黒曜の秘典による会心率最大+40%、戦意による攻撃力上昇、命ノ星座1/2/4/6の効果は戦闘中効果のため公開プロフィールへ加算しない。お試し用の別IDへは適用しない。 運用メモ：会心・攻撃力・炎元素ダメージ（元素熟知は反応編成向け）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9235,7 +9233,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00958",
-    "ja": "HP・水元素ダメージ・会心",
+    "ja": "2セット候補：黒曜の秘典 ×2 / 沈淪の心 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9343,7 +9341,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00969",
-    "ja": "攻撃力・元素熟知・会心（月感電ダメージ主体）",
+    "ja": "2セット候補：天穹の顕現せし夜 ×2 / 金メッキの夢 ×2 / 雷のような怒り ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9415,7 +9413,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00977",
-    "ja": "フリンズ専用：固有天賦が攻撃力を元素熟知へ変換する上限が攻撃力2000のため、出典の明示値をそのまま同一閾値で比較する。会心系は優先度のみで数値がないため登録しない。命ノ星座2/4/6の攻撃力・雷耐性低下・月感電ダメージ上昇は戦闘中効果のため公開プロフィールへ加算しない。",
+    "ja": "フリンズ専用：固有天賦が攻撃力を元素熟知へ変換する上限が攻撃力2000のため、出典の明示値をそのまま同一閾値で比較する。会心系は優先度のみで数値がないため登録しない。命ノ星座2/4/6の攻撃力・雷耐性低下・月感電ダメージ上昇は戦闘中効果のため公開プロフィールへ加算しない。 運用メモ：攻撃力・元素熟知・会心（月感電ダメージ主体）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9460,7 +9458,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00981",
-    "ja": "元素チャージ効率・攻撃力・会心（編成に応じてセットを選択）",
+    "ja": "2セット候補：翠緑の影 ×2 / 月を紡ぐ夜の歌 ×2 / 深林の記憶 ×2 / 旧貴族のしつけ ×2 / 千岩牢固 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9523,7 +9521,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00988",
-    "ja": "ヤフォダ専用：出典は元素チャージ効率＞会心系＞攻撃力＞元素熟知の優先度を示すのみで数値閾値がないため目標値を登録しない。翠緑の影の耐性低下、命ノ星座6の月兆キャラへの会心バフは味方への戦闘中バフのため公開プロフィールへ加算しない。",
+    "ja": "ヤフォダ専用：出典は元素チャージ効率＞会心系＞攻撃力＞元素熟知の優先度を示すのみで数値閾値がないため目標値を登録しない。翠緑の影の耐性低下、命ノ星座6の月兆キャラへの会心バフは味方への戦闘中バフのため公開プロフィールへ加算しない。 運用メモ：元素チャージ効率・攻撃力・会心（編成に応じてセットを選択）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -9565,7 +9563,7 @@ const block9: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b00992",
-    "ja": "攻撃力・氷元素ダメージ・会心",
+    "ja": "2セット候補：ファントムハンター ×2 / 氷風を彷徨う勇士 ×2 / 遂げられなかった想い ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -10862,7 +10860,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01126",
-    "ja": "防御力を主軸に、会心率は戦闘中の自己上昇分を除いて確保",
+    "ja": "2セット候補：棘まとう薔薇 ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -10943,7 +10941,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01135",
-    "ja": "クラレッタ専用：数値はいずれもステータス画面（戦闘外）の値です。会心率129%は Game8 の「戦闘中に自身で71%上げるため、キャラのステータスは129%にする」、128.9%は GameWith の Lv.60 開幕ステータス。戦闘中の上乗せ（最大199.9%）は加算しません。防御力は GameWith の開幕値2,451を厳選、棘まとう薔薇4セット効果が会心率を+16%/+8%する開幕防御力1,800/1,000を目標・妥協に採りました。会心ダメージは GameWith が98%を挙げる一方、Game8 は「会心時は会心ダメージではなく暴傷ダメージが適用されるため盛る意味がない」としており、出典が割れているため比較対象に入れていません。心象映画・編成・音動機の効果も公開プロフィールへ加算しません。",
+    "ja": "クラレッタ専用：数値はいずれもステータス画面（戦闘外）の値です。会心率129%は Game8 の「戦闘中に自身で71%上げるため、キャラのステータスは129%にする」、128.9%は GameWith の Lv.60 開幕ステータス。戦闘中の上乗せ（最大199.9%）は加算しません。防御力は GameWith の開幕値2,451を厳選、棘まとう薔薇4セット効果が会心率を+16%/+8%する開幕防御力1,800/1,000を目標・妥協に採りました。会心ダメージは GameWith が98%を挙げる一方、Game8 は「会心時は会心ダメージではなく暴傷ダメージが適用されるため盛る意味がない」としており、出典が割れているため比較対象に入れていません。心象映画・編成・音動機の効果も公開プロフィールへ加算しません。 運用メモ：防御力を主軸に、会心率は戦闘中の自己上昇分を除いて確保",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11122,7 +11120,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01152",
-    "ja": "異常マスタリー・エーテル属性ダメージまたは攻撃力%・異常掌握",
+    "ja": "2セット候補：「パエトーン」の歌 ×2 / ケイオス・ジャズ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11367,7 +11365,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01177",
-    "ja": "会心率または会心ダメージ・貫通率／氷属性ダメージ／攻撃力%",
+    "ja": "2セット候補：極地のヘヴィメタル ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11507,7 +11505,7 @@ const block11: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01191",
-    "ja": "異常マスタリー・物理属性ダメージまたは攻撃力%・異常掌握",
+    "ja": "2セット候補：獣牙のヘヴィメタル ×2 / ケイオス・ジャズ ×2 / フリーダム・ブルース ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -11639,13 +11637,13 @@ const block12: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01204",
-    "ja": "会心率80%を起点に調整",
+    "ja": "2セット候補：折枝の刀歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "80"
+      "2"
     ]
   },
   {
@@ -11731,7 +11729,7 @@ const block12: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01214",
-    "ja": "星見雅専用：会心率80%はコアスキルの霜異常蓄積上限の公開値目安。M2の会心率+15%は戦闘中効果として現在値へ加算せず、凸補正として目標側にのみ反映する。",
+    "ja": "星見雅専用：会心率80%はコアスキルの霜異常蓄積上限の公開値目安。M2の会心率+15%は戦闘中効果として現在値へ加算せず、凸補正として目標側にのみ反映する。 運用メモ：会心率80%を起点に調整",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -12912,7 +12910,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01332",
-    "ja": "攻撃力%・攻撃力%・異常掌握またはエネルギー自動回復",
+    "ja": "2セット候補：プロト・パンク ×2 / フリーダム・ブルース ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13059,7 +13057,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01347",
-    "ja": "異常マスタリー・物理属性ダメージ／貫通率・異常掌握",
+    "ja": "2セット候補：獣牙のヘヴィメタル ×2 / フリーダム・ブルース ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13201,7 +13199,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01362",
-    "ja": "攻撃力%・攻撃力%・エネルギー自動回復または攻撃力%",
+    "ja": "2セット候補：月光騎士の讃歌 ×2 / フリーダム・ブルース ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13349,7 +13347,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01377",
-    "ja": "異常マスタリー・電気属性ダメージまたは貫通率・異常掌握",
+    "ja": "2セット候補：フリーダム・ブルース ×2 / ケイオス・ジャズ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13448,7 +13446,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01388",
-    "ja": "グレース専用：Zap、追加能力の次の感電ダメージ、PulseのAbloom、音動機・リナ等の編成による異常掌握・貫通率は戦闘中・条件付きのため公開プロフィールへ加算しない。",
+    "ja": "グレース専用：電撃、追加能力の次の感電ダメージ、パルスの狂咲、音動機・リナ等の編成による異常掌握・貫通率は戦闘中・条件付きのため公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13468,7 +13466,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01390",
-    "ja": "控えからの燃焼・Afterburnを支えるため、公開値の異常掌握375・異常マスタリー160・攻撃力2,700を優先する。",
+    "ja": "控えからの燃焼・エンバーを支えるため、公開値の異常掌握375・異常マスタリー160・攻撃力2,700を優先する。",
     "context": "gameProviders: headline; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13493,7 +13491,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01392",
-    "ja": "異常掌握・炎属性ダメージまたは貫通率・異常マスタリー",
+    "ja": "2セット候補：ケイオス・ジャズ ×2 / 炎獄のヘヴィメタル ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13595,7 +13593,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01403",
-    "ja": "バーニス専用：初期エネルギー自動回復による潜在能力、ニトロ燃料カクテル、Afterburn、追加能力の炎異常蓄積、M2の貫通率は戦闘中・条件付きのため公開プロフィールへ加算しない。",
+    "ja": "バーニス専用：初期エネルギー自動回復による潜在能力、ニトロ燃料カクテル、エンバー、追加能力の炎異常蓄積、M2の貫通率は戦闘中・条件付きのため公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13617,7 +13615,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01405",
-    "ja": "Cheer On!の支援上限を実用的に満たすため、公開値の攻撃力2,000・エネルギー自動回復1.56を優先する。",
+    "ja": "応援支援の上限を実用的に満たすため、公開値の攻撃力2,000・エネルギー自動回復1.56を優先する。",
     "context": "gameProviders: headline; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13640,7 +13638,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01407",
-    "ja": "攻撃力%・攻撃力%・エネルギー自動回復または攻撃力%",
+    "ja": "2セット候補：月光騎士の讃歌 ×2 / 静寂のアストラ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13739,7 +13737,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01418",
-    "ja": "ルーシー専用：Cheer On!の戦闘中攻撃力（最大600）、Quick Assist、Guard Boarの継承、M4の会心ダメージ、音動機・ディスク・編成バフは公開プロフィールへ加算しない。",
+    "ja": "ルーシー専用：応援の戦闘中攻撃力（最大600）、クイック支援、親衛隊のイノシシへの継承、M4の会心ダメージ、音動機・ディスク・編成バフは公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13785,7 +13783,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01422",
-    "ja": "会心率・物理属性ダメージまたは貫通率・衝撃力",
+    "ja": "2セット候補：プロト・パンク ×2 / ショックスター・ディスコ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -13925,7 +13923,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01436",
-    "ja": "異常掌握・貫通率・異常掌握またはエネルギー自動回復",
+    "ja": "2セット候補：静寂のアストラ ×2 / スイングジャズ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14062,7 +14060,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01450",
-    "ja": "会心率または会心ダメージ・電気属性ダメージまたは貫通率・衝撃力",
+    "ja": "2セット候補：ショックスター・ディスコ ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14190,7 +14188,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01463",
-    "ja": "会心率または会心ダメージ・炎属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：暁に咲く花 ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14318,7 +14316,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01476",
-    "ja": "会心率または会心ダメージ・電気属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：暁に咲く花 ×2 / ウッドペッカー・エレクトロ ×2 / 折枝の刀歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14408,7 +14406,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01486",
-    "ja": "「シード」専用：ヴァンガードの攻撃力・会心ダメージ・与ダメージ支援、Onslaught/Direct Strike/Besiege、心象映画の防御無視・会心、音動機・ディスク効果は戦闘中または条件付きのため公開プロフィールへ加算しない。",
+    "ja": "「シード」専用：ヴァンガードの攻撃力・会心ダメージ・与ダメージ支援、強襲・対攻・包囲、心象映画の防御無視・会心、音動機・ディスク効果は戦闘中または条件付きのため公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14426,7 +14424,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01488",
-    "ja": "Aftershockのブレイク支援を最大化するため、公開値の会心率90%以上を最優先にする。",
+    "ja": "追加攻撃のブレイク支援を最大化するため、公開値の会心率90%以上を最優先にする。",
     "context": "gameProviders: headline; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14449,7 +14447,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01490",
-    "ja": "会心率・電気属性ダメージ・衝撃力",
+    "ja": "2セット候補：シャドウハーモニー ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14521,7 +14519,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01498",
-    "ja": "「トリガー」専用：Aftershockのブレイク倍率、追加能力の会心率比例ブレイク、M1/M2/M4/M6、音動機の敵防御低下・衝撃力、隊員の会心支援は戦闘中または条件付きのため公開プロフィールへ加算しない。",
+    "ja": "「トリガー」専用：追加攻撃のブレイク倍率、追加能力の会心率比例ブレイク、M1/M2/M4/M6、音動機の敵防御低下・衝撃力、隊員の会心支援は戦闘中または条件付きのため公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14546,7 +14544,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01500",
-    "ja": "Aftershock主体の電気火力を支えるため、公開値の攻撃力2,800・会心率58%・会心ダメージ160%を優先する。",
+    "ja": "追加攻撃主体の電気火力を支えるため、公開値の攻撃力2,800・会心率58%・会心ダメージ160%を優先する。",
     "context": "gameProviders: headline; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14574,7 +14572,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01502",
-    "ja": "会心率または会心ダメージ・電気属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：シャドウハーモニー ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14664,14 +14662,13 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01512",
-    "ja": "0号・アンビー専用：追加能力・コアパッシブ発動後の会心率、白雷/銀星、Aftershock、敵耐性低下、支援バフ、心象映画は公開プロフィールへ加算しない。基礎アンビーとは別の実装 zzz:1381 として扱う。",
+    "ja": "0号・アンビー専用：追加能力・コアパッシブ発動後の会心率、白雷/銀星、追加攻撃、敵耐性低下、支援バフ、心象映画は公開プロフィールへ加算しない。基礎アンビーとは別の実装として扱う。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "0",
-      "1381"
+      "0"
     ]
   },
   {
@@ -14687,7 +14684,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01514",
-    "ja": "エーテル異常とAbloomを支えるため、公開値の攻撃力2,600・異常マスタリー184・異常掌握330を優先する。",
+    "ja": "エーテル異常と狂咲を支えるため、公開値の攻撃力2,600・異常マスタリー184・異常掌握330を優先する。",
     "context": "gameProviders: headline; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14712,7 +14709,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01516",
-    "ja": "異常熟知・エーテル属性ダメージ・異常マスタリー",
+    "ja": "2セット候補：流光のアリア ×2 / 「パエトーン」の歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14802,7 +14799,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01526",
-    "ja": "アリア専用：コアパッシブ、気絶、エーテルベール、Abloom、味方支援、敵防御無視、心象映画による異常・攻撃力・与ダメージは戦闘中または条件付きのため公開プロフィールへ加算しない。",
+    "ja": "アリア専用：コアパッシブ、気絶、エーテルベール、狂咲、味方支援、敵防御無視、心象映画による異常・攻撃力・与ダメージは戦闘中または条件付きのため公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14846,7 +14843,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01530",
-    "ja": "異常掌握・貫通率または物理属性ダメージ・異常マスタリー",
+    "ja": "2セット候補：獣牙のヘヴィメタル ×2 / 「パエトーン」の歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -14974,7 +14971,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01543",
-    "ja": "会心率または会心ダメージ・電気属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：霹靂のヘヴィメタル ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15110,7 +15107,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01557",
-    "ja": "会心率または会心ダメージ・電気属性ダメージまたは攻撃力%・衝撃力",
+    "ja": "2セット候補：ショックスター・ディスコ ×2 / 霹靂のヘヴィメタル ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15200,15 +15197,13 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01567",
-    "ja": "アンビー専用：基礎実装 zzz:1011 のみへ適用する。0号・アンビー（zzz:1381）とは効果・装備・目標を共有しない。連携・終結・追加能力・音動機・ディスク・M1〜M6の電気追加ダメージ、ブレイク、エネルギー回復は戦闘中または条件付きであり公開プロフィールへ加算しない。",
+    "ja": "アンビー専用：基礎アンビー専用のガイドで、0号・アンビーとは効果・装備・目標を共有しない。連携・終結・追加能力・音動機・ディスク・M1〜M6の電気追加ダメージ、ブレイク、エネルギー回復は戦闘中または条件付きであり公開プロフィールへ加算しない。",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "1011",
       "0",
-      "1381",
       "1",
       "6"
     ]
@@ -15251,7 +15246,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01571",
-    "ja": "会心率または会心ダメージ・炎属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：ホルモン・パンク ×2 / 折枝の刀歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15392,7 +15387,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01585",
-    "ja": "会心率または会心ダメージ・HP%または氷属性ダメージ・HP%",
+    "ja": "2セット候補：雲嶽は我に似たり ×2 / ウッドペッカー・エレクトロ ×2 / 折枝の刀歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15528,7 +15523,7 @@ const block15: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01599",
-    "ja": "異常マスタリー・風属性ダメージまたは攻撃力%・エネルギー自動回復",
+    "ja": "2セット候補：風鳴りのサロン ×2 / 月光騎士の讃歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15650,7 +15645,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01611",
-    "ja": "会心率または会心ダメージ・炎属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：シャドウハーモニー ×2 / スイングジャズ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15790,7 +15785,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01625",
-    "ja": "会心率・物理ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：ウッドペッカー・エレクトロ ×2 / パファー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -15926,7 +15921,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01639",
-    "ja": "会心率または会心ダメージ・炎属性ダメージまたは攻撃力%・衝撃力",
+    "ja": "2セット候補：ショックスター・ディスコ ×2 / 炎獄のヘヴィメタル ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16070,7 +16065,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01654",
-    "ja": "会心率または会心ダメージ・電気属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：暁に咲く花 ×2 / スイングジャズ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16203,7 +16198,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01668",
-    "ja": "会心ダメージ・攻撃力%または貫通率または氷属性ダメージ・攻撃力%",
+    "ja": "2セット候補：極地のヘヴィメタル ×2 / パファー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16340,7 +16335,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01682",
-    "ja": "会心率または会心ダメージ・物理ダメージまたはHP%・HP%",
+    "ja": "2セット候補：雲嶽は我に似たり ×2 / 獣牙のヘヴィメタル ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16475,7 +16470,7 @@ const block16: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01696",
-    "ja": "会心率・攻撃力%または物理ダメージ・エネルギー自動回復または衝撃力",
+    "ja": "2セット候補：大山を統べる者 ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16611,7 +16606,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01710",
-    "ja": "異常マスタリーまたは攻撃力%・エーテル属性ダメージまたは貫通率・エネルギー自動回復",
+    "ja": "2セット候補：静寂のアストラ ×2 / 月光騎士の讃歌 ×2 / フリーダム・ブルース ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16729,7 +16724,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01722",
-    "ja": "会心率・炎属性ダメージまたは攻撃力%・衝撃力またはエネルギー自動回復",
+    "ja": "2セット候補：大山を統べる者 ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16848,7 +16843,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01734",
-    "ja": "会心率または会心ダメージ・氷属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：ウッドペッカー・エレクトロ ×2 / 折枝の刀歌 ×2 / 静寂のアストラ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -16983,7 +16978,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01748",
-    "ja": "会心率または会心ダメージ・エーテル属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：夜明けの紀行 ×2 / ウッドペッカー・エレクトロ ×2 / 折枝の刀歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17103,7 +17098,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01760",
-    "ja": "会心率または会心ダメージ・物理属性ダメージまたは攻撃力%・攻撃力%",
+    "ja": "2セット候補：獣牙のヘヴィメタル ×2 / ウッドペッカー・エレクトロ ×2 / 折枝の刀歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17237,7 +17232,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01774",
-    "ja": "会心率または会心ダメージ・物理属性ダメージまたは攻撃力%・衝撃力",
+    "ja": "2セット候補：大山を統べる者 ×2 / プロト・パンク ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17350,7 +17345,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01786",
-    "ja": "異常マスタリー・氷属性ダメージまたは攻撃力%・異常掌握",
+    "ja": "2セット候補：獄中の手記 ×2 / 「パエトーン」の歌 ×2 / フリーダム・ブルース ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17471,7 +17466,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01799",
-    "ja": "防御力%または会心ダメージ・防御力%・防御力%（支援ではエネルギー自動回復も候補）",
+    "ja": "2セット候補：プロト・パンク ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17564,7 +17559,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01809",
-    "ja": "ベン専用：防御力→攻撃力換算、シールド、会心率付与、ディスク・音動機・心象映画の戦闘中または条件付き効果は公開プロフィールへ加算しない。会心目標はモチーフ音動機の運用時だけの補助到達帯とする。",
+    "ja": "ベン専用：防御力→攻撃力換算、シールド、会心率付与、ディスク・音動機・心象映画の戦闘中または条件付き効果は公開プロフィールへ加算しない。会心目標はモチーフ音動機の運用時だけの補助到達帯とする。 運用メモ：防御力%または会心ダメージ・防御力%・防御力%（支援ではエネルギー自動回復も候補）",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17607,7 +17602,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01813",
-    "ja": "会心率または会心ダメージ・氷属性ダメージまたは攻撃力%・衝撃力",
+    "ja": "2セット候補：ショックスター・ディスコ ×2 / スイングジャズ ×2 / 大山を統べる者 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17722,7 +17717,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01825",
-    "ja": "HP%・HP%・HP%",
+    "ja": "2セット候補：月光騎士の讃歌 ×2 / 雲嶽は我に似たり ×2 / スイングジャズ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17837,7 +17832,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01837",
-    "ja": "会心率または会心ダメージ・HP%またはエーテル属性ダメージ・HP%",
+    "ja": "2セット候補：雲嶽は我に似たり ×2 / 折枝の刀歌 ×2 / ウッドペッカー・エレクトロ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -17971,7 +17966,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01851",
-    "ja": "会心率または攻撃力%・攻撃力%・エネルギー自動回復／衝撃力／攻撃力%",
+    "ja": "2セット候補：大山を統べる者 ×2 / ホルモン・パンク ×2 / 静寂のアストラ ×2 / ショックスター・ディスコ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18095,7 +18090,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01864",
-    "ja": "会心率または会心ダメージ・炎属性ダメージまたはHP%・HP%",
+    "ja": "2セット候補：ウッドペッカー・エレクトロ ×2 / 折枝の刀歌 ×2 / 雲嶽は我に似たり ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18199,7 +18194,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01875",
-    "ja": "会心率または会心ダメージ・エーテル属性ダメージまたは攻撃力%・攻撃力%またはエネルギー自動回復",
+    "ja": "2セット候補：混沌のヘヴィメタル ×2 / スイングジャズ ×2 / 折枝の刀歌 ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18336,7 +18331,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01889",
-    "ja": "HP%・HP%・エネルギー自動回復（モチーフ時）またはHP%",
+    "ja": "2セット候補：雪うさぎワンダーランド ×2 / 雲嶽は我に似たり ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18408,7 +18403,7 @@ const block18: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01897",
-    "ja": "照専用：HP24,000超はGame8のバフ最大化目安、27,000以上は追加能力の最大条件として扱う。エーテルベール、コア、音動機・ディスク・心象映画の条件付き効果は公開プロフィールへ加算しない。",
+    "ja": "照専用：HP24,000超はGame8のバフ最大化目安、27,000以上は追加能力の最大条件として扱う。エーテルベール、コア、音動機・ディスク・心象映画の条件付き効果は公開プロフィールへ加算しない。 運用メモ：HP%・HP%・エネルギー自動回復（モチーフ時）またはHP%",
     "context": "gameProviders: targetContext; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18458,7 +18453,7 @@ const block18: SourceText[] = [
 const block19: SourceText[] = [
   {
     "id": "guide.legacy.gameProviders.b01901",
-    "ja": "攻撃力%・攻撃力%・エネルギー自動回復",
+    "ja": "2セット候補：月光騎士の讃歌 ×2 / 静寂のアストラ ×2 / スイングジャズ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18571,7 +18566,7 @@ const block19: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01913",
-    "ja": "会心率または会心ダメージ・電気属性ダメージまたは攻撃力%または貫通率・攻撃力%",
+    "ja": "2セット候補：シャドウハーモニー ×2 / 折枝の刀歌 ×2 / ホルモン・パンク ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},
@@ -18706,7 +18701,7 @@ const block19: SourceText[] = [
   },
   {
     "id": "guide.legacy.gameProviders.b01927",
-    "ja": "異常マスタリー・エーテル属性ダメージまたは攻撃力%または貫通率・異常掌握",
+    "ja": "2セット候補：「パエトーン」の歌 ×2 / フリーダム・ブルース ×2 / ショックスター・ディスコ ×2",
     "context": "gameProviders: planarSet; preserved legacy display field",
     "audience": "public",
     "placeholders": {},

@@ -62,11 +62,18 @@ export const hasMechanicalId = (text: string) => MECHANICAL_ID.test(text);
 
 // ---- 3. planarSet 項目ずれ ---------------------------------------------------------
 
-const STAT_NOTE = /攻撃力|会心|HP|防御力|元素熟知|撃破特効|[0-9]%|専用[:：]|光円錐/;
+const STAT_NOTE = /攻撃力|会心|HP|防御力|元素熟知|撃破特効|異常掌握|異常マスタリー|異常熟知|エネルギー自動回復|衝撃力|貫通率|属性ダメージ|[0-9]%|専用[:：]|光円錐/;
 
 /** HSR はオーナメント名のみ（`名前 ×2` の並び）。GI/ZZZ は能力値や専用装備の注記を含めない。違反の理由を返す。 */
 export function planarSetProblem(game: CatalogGameId, text: string): string | null {
-  if (game !== "hsr") return STAT_NOTE.test(text) ? "メイン能力値・注記が混入" : null;
+  if (game !== "hsr") {
+    // GI/ZZZ は「方針」欄。メインステータスの列挙・武器の注記は混入させない（メインステータスは mainStats、武器・運用メモは targetContext）。
+    if (STAT_NOTE.test(text)) return "メイン能力値・注記が混入";
+    // 「2セット候補：」形式を使う場合は、候補がすべて公式装備名であること。
+    const body = /^2セット候補：(.+)$/.exec(text)?.[1];
+    const bad = body?.split(" / ").filter((token) => !/^.+ ×2$/.test(token) || unknownEquipmentNames(token).length > 0) ?? [];
+    return bad.length > 0 ? `セット名が不正: ${bad[0]}` : null;
+  }
   const ornaments = new Set<string>(EQUIPMENT_NAME_MASTER.hsr.ornament);
   const tokens = text.split(SET_SEPARATOR).map((token) => token.trim()).filter(Boolean);
   const bad = tokens.filter((token) => {

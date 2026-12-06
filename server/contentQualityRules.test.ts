@@ -31,10 +31,14 @@ describe("データ品質ルールの単体テスト（不正な入力を検出�
     expect(planarSetProblem("hsr", "攻撃力%")).not.toBeNull();
   });
 
-  it("GI/ZZZ の planarSet はメイン能力値の列挙・専用装備の注記を検出する", () => {
-    expect(planarSetProblem("zzz", "ウッドペッカー・エレクトロ ×2")).toBeNull();
+  it("GI/ZZZ の planarSet はメイン能力値の列挙・武器注記の混入を検出し、「2セット候補：」形式は公式セット名だけを許す", () => {
+    expect(planarSetProblem("zzz", "2セット候補：ウッドペッカー・エレクトロ ×2 / 折枝の刀歌 ×2")).toBeNull();
+    expect(planarSetProblem("zzz", "代替：ケイオス・ジャズ ×4 / 「パエトーン」の歌 ×2")).toBeNull(); // 方針欄の代替セット
+    expect(planarSetProblem("genshin", "武器・編成・元素反応に合わせてサブステータスを調整")).toBeNull();
     expect(planarSetProblem("zzz", "攻撃力%・会心率")).not.toBeNull();
-    expect(planarSetProblem("genshin", "攻撃力+18% の2セット")).not.toBeNull();
+    expect(planarSetProblem("zzz", "異常掌握・貫通率または物理属性ダメージ・異常マスタリー")).not.toBeNull();
+    expect(planarSetProblem("genshin", "白銀の湖を舞う翼。代替は導炎の源。会心系＞攻撃力")).not.toBeNull();
+    expect(planarSetProblem("zzz", "2セット候補：Dawn's Bloom ×2")).not.toBeNull();
   });
 
   it("非アタッカーの `主力` 系ロールを矛盾として判定する", () => {

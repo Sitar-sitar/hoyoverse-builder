@@ -55,14 +55,13 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_providers.b00006",
-    "ja": "ヌヴィレット専用：ファントムハンター4セットの会心率、C1の反応条件緩和・中断耐性は戦闘中・編成条件として別表示する。",
+    "ja": "2セット候補：ファントムハンター ×2 / 天穹の顕現せし夜 ×2",
     "context": "genshin guide.authoring.guideDefinitions_providers.b00005: planarSet",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "4",
-      "1"
+      "2"
     ]
   },
   {
@@ -119,15 +118,13 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_providers.b00012",
-    "ja": "夜蘭専用：元素チャージ効率は水共鳴・C1・武器・粒子条件で180〜220%へ変動する。C1以降の条件付き効果を固定の公開値目標へ減算しない。",
+    "ja": "2セット候補：絶縁の旗印 ×2",
     "context": "genshin guide.authoring.guideDefinitions_providers.b00007: planarSet",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "1",
-      "180",
-      "220"
+      "2"
     ]
   },
   {
@@ -181,14 +178,13 @@ const block0: SourceText[] = [
   },
   {
     "id": "guide.legacy.guideDefinitions_providers.b00018",
-    "ja": "アルレッキーノ専用：攻撃力3,000は固有天賦の耐性上限を意識する補助目安。C1以降の中断耐性・自己強化は公開値へ加算しない。",
+    "ja": "2セット候補：諧律奇想の断章 ×2",
     "context": "genshin guide.authoring.guideDefinitions_providers.b00012: planarSet",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "3,000",
-      "1"
+      "2"
     ]
   },
   {
