@@ -1079,12 +1079,15 @@ const block1: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-shadow-reflection.body",
-    "ja": "零号ホロウ「迷いの地」に登場する「異影」のレゾブレムのスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「迷いの地」に登場する「異影」の[[resonium]]のスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-shadow-reflection: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.ikareruotoko.name",
@@ -1537,12 +1540,15 @@ const block1: SourceText[] = [
   },
   {
     "id": "term.zzz.invasion-next-gen.body",
-    "ja": "ビデオ屋で扱うアクションのビデオ作品。ホロウの外でも活動できるエーテリアスが、ある都市に現れる話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "ビデオ屋で扱うアクションのビデオ作品。[[hollow]]の外でも活動できる[[ethereal]]が、ある都市に現れる話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term invasion-next-gen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[ethereal]]",
+      "[[hollow]]"
+    ]
   },
   {
     "id": "term.zzz.victoria-housekeeping.name",
@@ -2714,12 +2720,15 @@ const block2: SourceText[] = [
   },
   {
     "id": "term.zzz.beheboth.body",
-    "ja": "100年後の新エリー都を舞台にした災害もののビデオ作品。人類がエーテリアスを完全に制御する技術を手にした未来を描く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "100年後の[[new-eridu]]を舞台にした災害もののビデオ作品。人類が[[ethereal]]を完全に制御する技術を手にした未来を描く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term beheboth: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[ethereal]]",
+      "[[new-eridu]]"
+    ]
   },
   {
     "id": "term.zzz.ether.name",
@@ -3300,12 +3309,14 @@ const block3: SourceText[] = [
   },
   {
     "id": "term.zzz.the-ridu-tour.body",
-    "ja": "新エリー都の暮らしを紹介する案内ビデオ。市民や移住してきたばかりの人へ向けて、各区域と生活の仕方を紹介する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[new-eridu]]の暮らしを紹介する案内ビデオ。市民や移住してきたばかりの人へ向けて、各区域と生活の仕方を紹介する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term the-ridu-tour: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[new-eridu]]"
+    ]
   },
   {
     "id": "term.zzz.eridu-chronicles.name",
@@ -3926,12 +3937,14 @@ const block4: SourceText[] = [
   },
   {
     "id": "term.zzz.omond-research-station.body",
-    "ja": "パパゴホロウの中心部にある調査拠点。かつてはヘーリオス研究所の管轄で、現在はH.A.N.D.が統括する。特殊なエネルギー波でホロウを内側から抑えることを目指している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "パパゴホロウの中心部にある調査拠点。かつてはヘーリオス研究所の管轄で、現在はH.A.N.D.が統括する。特殊なエネルギー波で[[hollow]]を内側から抑えることを目指している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term omond-research-station: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow]]"
+    ]
   },
   {
     "id": "term.zzz.oshi-shi.name",
@@ -4755,12 +4768,15 @@ const block4: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-critical.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「会心」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「会心」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-critical: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.cinder-cobalt.name",
@@ -4902,12 +4918,15 @@ const block5: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-dodge.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「回避」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「回避」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-dodge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.evasive-assist.name",
@@ -6288,12 +6307,15 @@ const block6: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-tenacity.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「頑強」のレゾブレムのスタイル。レゾブレムの分類の一つで、Ver.1.2で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「頑強」の[[resonium]]のスタイル。レゾブレムの分類の一つで、Ver.1.2で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-tenacity: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.gankonashougaibutsu.name",
@@ -6795,12 +6817,15 @@ const block7: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-artifice.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「奇術」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「奇術」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-artifice: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.kisoeeteruchippu.name",
@@ -7223,12 +7248,15 @@ const block7: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-dexterity.body",
-    "ja": "零号ホロウ「迷いの地」に登場する「機敏」のレゾブレムのスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「迷いの地」に登場する「機敏」の[[resonium]]のスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-dexterity: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.kimaenoiibonpushounin.name",
@@ -7415,12 +7443,15 @@ const block7: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-adversity.body",
-    "ja": "零号ホロウ「迷いの地」に登場する「逆境」のレゾブレムのスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「迷いの地」に登場する「逆境」の[[resonium]]のスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-adversity: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.cannon-rotor.name",
@@ -8248,12 +8279,15 @@ const block8: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-onslaught.body",
-    "ja": "零号ホロウに登場する「強襲」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]に登場する「強襲」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-onslaught: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.abloom.name",
@@ -8446,12 +8480,15 @@ const block8: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-synergy.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「協力」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「協力」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-synergy: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.partner-archive.name",
@@ -9546,12 +9583,14 @@ const block9: SourceText[] = [
   },
   {
     "id": "term.zzz.brant-street-construction-site.body",
-    "ja": "ヤヌス区の境界にある工事現場の跡地。付近のホロウには、頑丈な造りの未完成のビル群が残っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "ヤヌス区の境界にある工事現場の跡地。付近の[[hollow]]には、頑丈な造りの未完成のビル群が残っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term brant-street-construction-site: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow]]"
+    ]
   },
   {
     "id": "term.zzz.quiet-isle.name",
@@ -10307,12 +10346,15 @@ const block10: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-duel.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「決闘」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「決闘」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-duel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.bashful-demon.name",
@@ -10365,12 +10407,15 @@ const block10: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-research.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「研究」のレゾブレムのスタイル。一部の高難度エリアに入ると、行動開始時に1枚獲得できる。探索の途中では手に入らない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「研究」の[[resonium]]のスタイル。一部の高難度エリアに入ると、行動開始時に1枚獲得できる。探索の途中では手に入らない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-research: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.genkyoufudatsukikinaguriya.name",
@@ -11085,12 +11130,14 @@ const block11: SourceText[] = [
   },
   {
     "id": "term.zzz.higher-dimensional-data-miasmic-elytron.body",
-    "ja": "エージェントのコアスキル強化に使う素材「高次元データ」の一つ。「アヴァルス」との戦闘記録が元になっている。エキスパート挑戦で入手でき、Ver.2.0で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[agent]]のコアスキル強化に使う素材「高次元データ」の一つ。「アヴァルス」との戦闘記録が元になっている。エキスパート挑戦で入手でき、Ver.2.0で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term higher-dimensional-data-miasmic-elytron: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[agent]]"
+    ]
   },
   {
     "id": "term.zzz.higher-dimensional-data-bloodstained.name",
@@ -11112,12 +11159,14 @@ const block11: SourceText[] = [
   },
   {
     "id": "term.zzz.higher-dimensional-data-bloodstained.body",
-    "ja": "エージェントのコアスキル強化に使う素材「高次元データ」の一つ。「サクリファイス・コヴェナント・ガーディアン」との戦闘記録が元になっている。エキスパート挑戦で入手でき、Ver.2.6で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[agent]]のコアスキル強化に使う素材「高次元データ」の一つ。「サクリファイス・コヴェナント・ガーディアン」との戦闘記録が元になっている。エキスパート挑戦で入手でき、Ver.2.6で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term higher-dimensional-data-bloodstained: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[agent]]"
+    ]
   },
   {
     "id": "term.zzz.higher-dimensional-data-mortal-cleave.name",
@@ -11139,12 +11188,14 @@ const block11: SourceText[] = [
   },
   {
     "id": "term.zzz.higher-dimensional-data-mortal-cleave.body",
-    "ja": "エージェントのコアスキル強化に使う素材「高次元データ」の一つ。「自律戦術ユニット・『伐採機』」との戦闘記録が元になっている。エキスパート挑戦で入手でき、Ver.1.6で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[agent]]のコアスキル強化に使う素材「高次元データ」の一つ。「自律戦術ユニット・『伐採機』」との戦闘記録が元になっている。エキスパート挑戦で入手でき、Ver.1.6で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term higher-dimensional-data-mortal-cleave: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[agent]]"
+    ]
   },
   {
     "id": "term.zzz.gousha-raitaa.name",
@@ -14262,12 +14313,15 @@ const block14: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-ultimate.body",
-    "ja": "零号ホロウ「迷いの地」に登場する「終結」のレゾブレムのスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「迷いの地」に登場する「終結」の[[resonium]]のスタイル。レゾブレムの分類の一つで、Ver.1.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-ultimate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.ultimate.name",
@@ -14497,12 +14551,14 @@ const block15: SourceText[] = [
   },
   {
     "id": "term.zzz.the-heartbeat.body",
-    "ja": "ビデオ屋で扱う、家族を題材にしたビデオ作品。心臓に病のある子がホロウに落ち、母親が忠告を振り切って救出に向かう話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "ビデオ屋で扱う、家族を題材にしたビデオ作品。心臓に病のある子が[[hollow]]に落ち、母親が忠告を振り切って救出に向かう話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term the-heartbeat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow]]"
+    ]
   },
   {
     "id": "term.zzz.practiced-perfection.name",
@@ -17086,12 +17142,14 @@ const block17: SourceText[] = [
   },
   {
     "id": "term.zzz.starloop.body",
-    "ja": "新エリー都の中心部にある多目的ホール。コンサートや大会の会場で、タワーから離れて飛行船として巡航することもできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[new-eridu]]の中心部にある多目的ホール。コンサートや大会の会場で、タワーから離れて飛行船として巡航することもできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term starloop: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[new-eridu]]"
+    ]
   },
   {
     "id": "term.zzz.street-superstar.name",
@@ -17780,12 +17838,14 @@ const block18: SourceText[] = [
   },
   {
     "id": "term.zzz.z-merits.body",
-    "ja": "「前哨兵站」で貴重なアイテムと交換できる通貨。零号ホロウで手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "「前哨兵站」で貴重なアイテムと交換できる通貨。[[hollow-zero]]で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term z-merits: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]"
+    ]
   },
   {
     "id": "term.zzz.zerogoubankueigyouten.name",
@@ -18847,12 +18907,14 @@ const block19: SourceText[] = [
   },
   {
     "id": "term.zzz.sunset-plaza.body",
-    "ja": "新エリー都の大きな事件を扱う討論番組のビデオ。俳優や専門家、起業家、市民を招いて語り合う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[new-eridu]]の大きな事件を扱う討論番組のビデオ。俳優や専門家、起業家、市民を招いて語り合う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term sunset-plaza: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[new-eridu]]"
+    ]
   },
   {
     "id": "term.zzz.spectral-gaze.name",
@@ -19284,12 +19346,14 @@ const block20: SourceText[] = [
   },
   {
     "id": "term.zzz.small-body-big-crisis.body",
-    "ja": "ビデオ屋で扱うコメディのビデオ作品。目を覚ました主人公が、古いボンプの体に入って廃駅に横たわっていると気付く話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "ビデオ屋で扱うコメディのビデオ作品。目を覚ました主人公が、古い[[bangboo]]の体に入って廃駅に横たわっていると気付く話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term small-body-big-crisis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[bangboo]]"
+    ]
   },
   {
     "id": "term.zzz.chigarinosoujiya.name",
@@ -19399,12 +19463,15 @@ const block20: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-ignite.body",
-    "ja": "零号ホロウに登場する「着火」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]に登場する「着火」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-ignite: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.chuusenken.name",
@@ -23479,12 +23546,14 @@ const block24: SourceText[] = [
   },
   {
     "id": "term.zzz.7710-and-its-cat.body",
-    "ja": "実話を基にした、ボンプが主役の映画のビデオ。調査員に捨てられたボンプ「IGC-7710」が、主人の命令を誤解したことから始まる物語である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "実話を基にした、[[bangboo]]が主役の映画のビデオ。調査員に捨てられたボンプ「IGC-7710」が、主人の命令を誤解したことから始まる物語である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term 7710-and-its-cat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[bangboo]]"
+    ]
   },
   {
     "id": "term.zzz.namigatanotsumetogi.name",
@@ -24571,12 +24640,14 @@ const block25: SourceText[] = [
   },
   {
     "id": "term.zzz.shatterbug.body",
-    "ja": "自爆攻撃を仕掛けるエーテリアス。自爆して攻撃してくる。弱点は氷属性とエーテル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "自爆攻撃を仕掛ける[[ethereal]]。自爆して攻撃してくる。弱点は氷属性とエーテル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term shatterbug: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[ethereal]]"
+    ]
   },
   {
     "id": "term.zzz.paperboo.name",
@@ -25649,12 +25720,15 @@ const block26: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-general.body",
-    "ja": "零号ホロウ「枯渇の都」に登場する「汎用」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「枯渇の都」に登場する「汎用」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-general: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.hanyoukitto.name",
@@ -28062,12 +28136,14 @@ const block29: SourceText[] = [
   },
   {
     "id": "term.zzz.bild-n-boolok.body",
-    "ja": "物理属性のA級ボンプ。チームに支援のメンバーがいると追加能力が発動する。積み木を題材にしたボンプで、Ver.2.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "物理属性のA級ボンプ。チームに支援のメンバーがいると追加能力が発動する。積み木を題材にした[[bangboo]]で、Ver.2.4で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term bild-n-boolok: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[bangboo]]"
+    ]
   },
   {
     "id": "term.zzz.proto-punk.name",
@@ -29019,12 +29095,14 @@ const block30: SourceText[] = [
   },
   {
     "id": "term.zzz.hornet.body",
-    "ja": "ニネヴェに付き従い、戦闘を妨害してくるエーテリアス。常にニネヴェのまわりにいて、戦闘ではニネヴェに協力する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "ニネヴェに付き従い、戦闘を妨害してくる[[ethereal]]。常にニネヴェのまわりにいて、戦闘ではニネヴェに協力する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term hornet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[ethereal]]"
+    ]
   },
   {
     "id": "term.zzz.bokushingu-guroobu.name",
@@ -29451,12 +29529,14 @@ const block30: SourceText[] = [
   },
   {
     "id": "term.zzz.back-2-life.body",
-    "ja": "ホロウでの不思議な体験を語るトーク番組のビデオ。有名な調査員や評論家を招いて話を聞く番組である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow]]での不思議な体験を語るトーク番組のビデオ。有名な調査員や評論家を招いて話を聞く番組である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term back-2-life: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow]]"
+    ]
   },
   {
     "id": "term.zzz.hollow-investigation-association.name",
@@ -29765,12 +29845,14 @@ const block31: SourceText[] = [
   },
   {
     "id": "term.zzz.bootaler.body",
-    "ja": "ボンプのパーツなどと交換できるメダル。マルセルグループが発行し、変調で手に入る。発信源ストアで使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[bangboo]]のパーツなどと交換できるメダル。マルセルグループが発行し、変調で手に入る。発信源ストアで使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term bootaler: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[bangboo]]"
+    ]
   },
   {
     "id": "term.zzz.bonpushounin.name",
@@ -29927,12 +30009,15 @@ const block31: SourceText[] = [
   },
   {
     "id": "term.zzz.bangboo-knows.body",
-    "ja": "子供向けにホロウの防災知識を教える番組のビデオ。人気のボンプのキャラクターが、娯楽番組の形で防災を伝える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "子供向けに[[hollow]]の防災知識を教える番組のビデオ。人気の[[bangboo]]のキャラクターが、娯楽番組の形で防災を伝える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term bangboo-knows: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[bangboo]]",
+      "[[hollow]]"
+    ]
   },
   {
     "id": "term.zzz.bonpuyouarugorizumumojuuru.name",
@@ -32260,12 +32345,15 @@ const block33: SourceText[] = [
   },
   {
     "id": "term.zzz.resonium-style-mobile.body",
-    "ja": "零号ホロウ「迷いの地」に登場するレゾブレムのスタイル。レゾブレムの分類の一つで、Ver.2.0で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[hollow-zero]]「迷いの地」に登場する[[resonium]]のスタイル。レゾブレムの分類の一つで、Ver.2.0で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term resonium-style-mobile: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow-zero]]",
+      "[[resonium]]"
+    ]
   },
   {
     "id": "term.zzz.mockingbird.name",
@@ -34105,12 +34193,14 @@ const block35: SourceText[] = [
   },
   {
     "id": "term.zzz.raiders-of-the-hollow.body",
-    "ja": "ビデオ屋で扱う冒険もののビデオ作品。落ちぶれた元エース調査員が、失われた旧文明の遺産を追ってホロウを探検する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "ビデオ屋で扱う冒険もののビデオ作品。落ちぶれた元エース調査員が、失われた旧文明の遺産を追って[[hollow]]を探検する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term raiders-of-the-hollow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": []
+    "protectedTokens": [
+      "[[hollow]]"
+    ]
   },
   {
     "id": "term.zzz.reezaasukoopu.name",
