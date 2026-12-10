@@ -1,5 +1,9 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261210.title": {"text":"用語集に300件を追加","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261210.summary": {"text":"崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を100件ずつ追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261210.change": {"text":"消耗品・素材・敵・ビデオなど300件を追加し、収録数はスターレイル1427件、原神1965件、ゼンレスゾーンゼロ1211件になりました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261210.rationale": {"text":"ゲーム内で目にする名称を調べられる範囲を広げるため。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261204.title": {"text":"用語集の組織・勢力に関係者を追加","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261204.summary": {"text":"組織・勢力の用語に、所属するキャラクターと関係者を追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261204.change": {"text":"組織・勢力の用語53件（スターレイル22件、ゼンレスゾーンゼロ31件）の関連キャラクターを拡充しました。","sourceHash":null,"origin":"legacy","review":"pending"},
