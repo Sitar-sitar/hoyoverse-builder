@@ -382,6 +382,35 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.shivada-jade.name",
+    "ja": "哀切なアイスクリスタル",
+    "context": "glossary genshin term shivada-jade: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shivada-jade.summary",
+    "ja": "氷元素のキャラクターの突破に使う宝石の系統。",
+    "context": "glossary genshin term shivada-jade: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shivada-jade.body",
+    "ja": "キャラクターの突破素材のうち、[[cryo|氷元素]]のキャラクターが使う宝石の系統。「欠片」「塊」などの段階があり、必要な個数は育成素材の一覧で確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shivada-jade: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[cryo|"
+    ]
+  },
+  {
     "id": "term.genshin.aizomeguppii.name",
     "ja": "藍染グッピー",
     "context": "glossary genshin term aizomeguppii: Japanese official term name",
@@ -889,7 +918,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.akuoumaru.summary",
     "ja": "攻撃力が上がる★4の両手剣。",
@@ -916,10 +948,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.action-card.summary",
     "ja": "七聖召喚で使用するカードの種類。",
@@ -939,6 +968,33 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[genius-invokation-tcg]]"
     ]
+  },
+  {
+    "id": "term.genshin.nightmare-husk.name",
+    "ja": "悪夢の枯骸",
+    "context": "glossary genshin term nightmare-husk: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nightmare-husk.summary",
+    "ja": "昏き魘夢の主がドロップする、突破素材（ボス枠）。",
+    "context": "glossary genshin term nightmare-husk: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nightmare-husk.body",
+    "ja": "キャラクターの突破素材のうち、ボス枠として使われる素材。昏き魘夢の主を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nightmare-husk: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.agezakana-amazu-ankake.name",
@@ -1279,6 +1335,33 @@ const block1: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.abyssal-vishap.name",
+    "ja": "アビサルヴィシャップ",
+    "context": "glossary genshin term abyssal-vishap: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyssal-vishap.summary",
+    "ja": "複数体で現れ、連携攻撃を行うヴィシャップ。",
+    "context": "glossary genshin term abyssal-vishap: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyssal-vishap.body",
+    "ja": "複数体で出現する敵で、片方が倒れたときに繰り出すコンビ攻撃など、連携した動きを見せる。呑雷や噛氷といった個体の組み合わせが紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term abyssal-vishap: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.abisaruvishatsunomure.name",
     "ja": "アビサルヴィシャップの群れ",
     "context": "glossary genshin term abisaruvishatsunomure: Japanese official term name",
@@ -1358,6 +1441,39 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-herald.name",
+    "ja": "アビスの使徒",
+    "context": "glossary genshin term abyss-herald: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-herald.summary",
+    "ja": "アビスの力を操る敵。種類ごとに元素を帯びる。",
+    "context": "glossary genshin term abyss-herald: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyss-herald.body",
+    "ja": "アビスの力を使う敵。たとえば「[[abisu-no-shito-gekiryuu|アビスの使徒・激流]]」は、HPが25%以下になると[[hydro|水元素]]バリアを展開し、バリア中は攻撃が強力になる反面ダメージが通らなくなる。水[[element|元素]]以外の元素攻撃でバリアのゲージを削れ、[[cryo|氷元素]]攻撃なら[[frozen|凍結]]状態にできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term abyss-herald: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abisu-no-shito-gekiryuu|",
+      "[[cryo|",
+      "[[element|",
+      "[[frozen|",
+      "[[hydro|"
+    ]
   },
   {
     "id": "term.genshin.abisu-no-shito-gekiryuu.name",
@@ -1735,7 +1851,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.amezaiku-aino.body",
     "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1843,10 +1962,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.amezaiku-getsurei.body",
     "ja": "見た目を楽しめる飴細工で、使用時の効果はほとんどない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2666,7 +2782,10 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[fontaine|"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.mont-esus-east.name",
     "ja": "イースト・エスス山麓",
@@ -2782,10 +2901,7 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt]]"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.genshin.ishisurouto.name",
     "ja": "石素人",
@@ -3287,6 +3403,35 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.false-resin.name",
+    "ja": "偽りの樹脂",
+    "context": "glossary genshin term false-resin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.false-resin.summary",
+    "ja": "週ボスがドロップする、天賦素材（週ボス枠）の一つ。",
+    "context": "glossary genshin term false-resin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.false-resin.body",
+    "ja": "ニコの[[talent|天賦]]素材として、週ボス枠に使われる素材。左道の真諦者がドロップする。キャラクターごとに必要な週ボス素材は異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term false-resin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[talent|"
+    ]
+  },
+  {
     "id": "term.genshin.inazuma.name",
     "ja": "稲妻",
     "context": "glossary genshin term inazuma: Japanese official term name",
@@ -3578,7 +3723,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.eye-of-ibni-belum.summary",
     "ja": "月の高地にある小地域である。",
@@ -3721,10 +3869,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.dream-solvent.summary",
     "ja": "合成台の変転に使う素材。",
@@ -3796,6 +3941,36 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.faded-red-silk.name",
+    "ja": "色褪せた赤い絹",
+    "context": "glossary genshin term faded-red-silk: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.faded-red-silk.summary",
+    "ja": "エルマイト旅団がドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term faded-red-silk: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.faded-red-silk.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「色褪せた赤い絹」「縁飾の赤い絹」「金織の赤い絹」の3段階があり、[[eremites|エルマイト旅団]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term faded-red-silk: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eremites|",
+      "[[talent|"
+    ]
   },
   {
     "id": "term.genshin.faded-theater.name",
@@ -3909,6 +4084,37 @@ const block4: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[chenyu-vale-upper-vale|"
+    ]
+  },
+  {
+    "id": "term.genshin.geo.name",
+    "ja": "岩元素",
+    "context": "glossary genshin term geo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.geo.summary",
+    "ja": "七元素の一つ。結晶で欠片を生む。",
+    "context": "glossary genshin term geo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.geo.body",
+    "ja": "[[element|七つの元素]]の一つ。炎・水・雷・氷に対して[[crystallize]]を起こし、拾うと[[shield|シールド]]を得られる欠片を生み出す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term geo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[crystallize]]",
+      "[[element|",
+      "[[shield|"
     ]
   },
   {
@@ -4455,7 +4661,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.ungien-circle.body",
     "ja": "ウージエン生態圏は[[tsuki-no-kouchi|月の高地]]にある小地域である。",
@@ -4650,10 +4859,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.lost-mooncourt.body",
     "ja": "武器突破素材の奇妙な装置の欠片・長夜の灯火の余燼・極北の末裔の零落の系統が曜日替わりで入手できる煉武秘境である。地脈異常では開花・超開花・烈開花のダメージが150%、月開花のダメージが50%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -5001,6 +5207,36 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.divination-scroll.name",
+    "ja": "占いの絵巻",
+    "context": "glossary genshin term divination-scroll: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.divination-scroll.summary",
+    "ja": "ヒルチャールシャーマンがドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term divination-scroll: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.divination-scroll.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「占いの絵巻」「封魔の絵巻」「禁呪の絵巻」の3段階があり、[[hilichurl|ヒルチャール]]シャーマンを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term divination-scroll: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hilichurl|",
+      "[[talent|"
+    ]
   },
   {
     "id": "term.genshin.loch-urania.name",
@@ -5364,7 +5600,10 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[fontaine|"
     ]
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.genshin.erinyuusunouta.name",
     "ja": "エリニュスの歌",
@@ -5447,6 +5686,37 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremites.name",
+    "ja": "エルマイト旅団",
+    "context": "glossary genshin term eremites: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremites.summary",
+    "ja": "スメールの砂漠地帯に現れる敵勢力。",
+    "context": "glossary genshin term eremites: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eremites.body",
+    "ja": "[[sumeru|スメール]]の砂漠で戦う敵の集団。倒すと「[[faded-red-silk|色褪せた赤い絹]]」の系統の素材（[[faded-red-silk]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term eremites: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[faded-red-silk]]",
+      "[[faded-red-silk|",
+      "[[sumeru|"
+    ]
   },
   {
     "id": "term.genshin.eremite-akkusu.name",
@@ -5582,10 +5852,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.eremite-sunfrost.name",
     "ja": "エルマイト旅団・サンフロスト",
@@ -5861,6 +6128,35 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.agnidus-agate.name",
+    "ja": "炎願のアゲート",
+    "context": "glossary genshin term agnidus-agate: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.agnidus-agate.summary",
+    "ja": "炎元素のキャラクターの突破に使う宝石の系統。",
+    "context": "glossary genshin term agnidus-agate: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.agnidus-agate.body",
+    "ja": "キャラクターの突破素材のうち、[[pyro|炎元素]]のキャラクターが使う宝石の系統。「欠片」「塊」などの段階があり、必要な個数は育成素材の一覧で確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term agnidus-agate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[pyro|"
+    ]
   },
   {
     "id": "term.genshin.engan-no-uta.name",
@@ -6231,7 +6527,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.golden-fried-chicken.summary",
     "ja": "累計ログインイベントでレシピを得た、星4の通常料理である。",
@@ -6511,10 +6810,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.large-overgrown-breacher-primus.summary",
     "ja": "フォンテーヌのエリナス一帯に現れる、草元素の大型ブリーチャープリムス。",
@@ -7162,7 +7458,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.gratitude-vase.body",
     "ja": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7443,10 +7742,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.ocean-hued-clam.body",
     "ja": "2セット効果で与える治癒効果+15%。4セット効果では、回復量を記録する「海染の泡」が生成され、3秒後に破裂して記録量の90%分のダメージを周囲の敵に与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -8082,7 +8378,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.genshin.scholar.name",
     "ja": "学者",
@@ -8356,10 +8655,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.kasure.name",
     "ja": "カスレ",
@@ -8414,6 +8710,36 @@ const block9: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[mondstadt|"
+    ]
+  },
+  {
+    "id": "term.genshin.anemo.name",
+    "ja": "風元素",
+    "context": "glossary genshin term anemo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.anemo.summary",
+    "ja": "七元素の一つ。拡散で他の元素を広げる。",
+    "context": "glossary genshin term anemo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.anemo.body",
+    "ja": "[[element|七つの元素]]の一つ。炎・水・雷・氷に対して[[swirl]]を起こし、その[[element|元素]]を周囲へ広げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term anemo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[swirl]]"
     ]
   },
   {
@@ -8718,6 +9044,35 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.sword.name",
+    "ja": "片手剣",
+    "context": "glossary genshin term sword: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sword.summary",
+    "ja": "武器の種類の一つ。",
+    "context": "glossary genshin term sword: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sword.body",
+    "ja": "キャラクターが装備できる武器の種類の一つ。レアリティごとに、[[atk|攻撃力]]と追加効果が設定された武器が一覧にまとめられている。キャラクターは自分の武器種の武器しか装備できない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sword: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[atk|"
+    ]
+  },
+  {
     "id": "term.genshin.pool-and-mountain-cavern.name",
     "ja": "華池岩岫",
     "context": "glossary genshin term pool-and-mountain-cavern: Japanese official term name",
@@ -8950,7 +9305,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.crab-tsar.summary",
     "ja": "「宮殿の主」と呼ばれる、ナド・クライの地方伝説の岩ヤドカニ。",
@@ -9283,10 +9641,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.kamisato-estate.summary",
     "ja": "社奉行・神里家の屋敷である。",
@@ -9304,6 +9659,39 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electro.name",
+    "ja": "雷元素",
+    "context": "glossary genshin term electro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electro.summary",
+    "ja": "七元素の一つ。感電や過負荷、超激化などの反応に関わる。",
+    "context": "glossary genshin term electro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electro.body",
+    "ja": "[[element|七つの元素]]の一つ。草と組み合わせると[[quicken]]を起こし、[[aggravate]]へつながる。水との[[electro-charged|感電]]、炎との[[overloaded|過負荷]]などにも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term electro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[aggravate]]",
+      "[[electro-charged|",
+      "[[element|",
+      "[[overloaded|",
+      "[[quicken]]"
+    ]
   },
   {
     "id": "term.genshin.electro-slime.name",
@@ -9854,7 +10242,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.genshin.karikarichikinbaagaa.body",
     "ja": "星3の料理。レシピの入手方法として「累計ログイン「異国のグルメ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10211,10 +10602,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.ornamental-fish.body",
     "ja": "[[fishing]]で獲得できる魚の一種。霊沼雲池で飼育できる。",
@@ -10224,6 +10612,36 @@ const block11: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[fishing]]"
+    ]
+  },
+  {
+    "id": "term.genshin.geoculus.name",
+    "ja": "岩神の瞳",
+    "context": "glossary genshin term geoculus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.geoculus.summary",
+    "ja": "璃月で集められる収集物。場所が一覧にまとめられている。",
+    "context": "glossary genshin term geoculus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.geoculus.body",
+    "ja": "[[liyue|璃月]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term geoculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[liyue|"
     ]
   },
   {
@@ -10757,7 +11175,10 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[battle-pass]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.kikouzai.name",
     "ja": "輝光材",
@@ -11142,10 +11563,7 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.kinoko.name",
     "ja": "キノコ",
@@ -11226,6 +11644,35 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kinoko-spore.name",
+    "ja": "キノコンの胞子",
+    "context": "glossary genshin term kinoko-spore: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kinoko-spore.summary",
+    "ja": "キノコンがドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term kinoko-spore: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kinoko-spore.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「キノコンの胞子」「キノコンの蛍胞子」「キノコンの晶胞子」の3段階があり、キノコンを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kinoko-spore: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[talent|"
+    ]
   },
   {
     "id": "term.genshin.kibanda-tegami.name",
@@ -11650,7 +12097,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.genshin.royal-longsword.summary",
     "ja": "攻撃力が上がる★4の片手剣。",
@@ -12059,10 +12509,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.berserker.summary",
     "ja": "会心率が上がる聖遺物セット。",
@@ -12325,6 +12772,35 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.akademiya.name",
+    "ja": "教令院",
+    "context": "glossary genshin term akademiya: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akademiya.summary",
+    "ja": "スメールの学術機関。六つの学派に分かれている。",
+    "context": "glossary genshin term akademiya: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.akademiya.body",
+    "ja": "[[sumeru|スメール]]の学術機関で、学問の分野ごとに六つの学派に分かれている。ティナリが所属する生論派は、植物学を専門とする学派で、教令院の六大学派の中で最も規模が大きいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term akademiya: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
+    ]
+  },
+  {
     "id": "term.genshin.the-chasm-main-mining-area.name",
     "ja": "巨淵主鉱区",
     "context": "glossary genshin term the-chasm-main-mining-area: Japanese official term name",
@@ -12538,7 +13014,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.kirakira-juerii.body",
     "ja": "星4の料理。レシピの入手方法として「「こだまの子」 Lv2」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12978,10 +13457,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.teachings-of-diligence.body",
     "ja": "璃月の天賦素材「勤労」系列の下位素材。熟知秘境「深炎の底」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13386,6 +13862,38 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.dendro.name",
+    "ja": "草元素",
+    "context": "glossary genshin term dendro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dendro.summary",
+    "ja": "七元素の一つ。開花や激化などの反応に関わる。",
+    "context": "glossary genshin term dendro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dendro.body",
+    "ja": "[[element|七つの元素]]の一つ。水と[[bloom]]、雷と[[quicken]]を起こす。炎との[[burning|燃焼]]にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dendro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bloom]]",
+      "[[burning|",
+      "[[element|",
+      "[[quicken]]"
+    ]
+  },
+  {
     "id": "term.genshin.dendro-slime.name",
     "ja": "草スライム",
     "context": "glossary genshin term dendro-slime: Japanese official term name",
@@ -13442,7 +13950,10 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.genshin.dendro-specter.name",
     "ja": "草フライム",
@@ -13907,10 +14418,7 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[teyvat|"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.glupov-rye-bread.name",
     "ja": "グルポフ黒パン",
@@ -14353,7 +14861,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.keigyoku-katou.summary",
     "ja": "璃月港の「不卜廬」でレシピを買える、星3の通常料理である。",
@@ -14830,10 +15341,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.end-of-the-line.summary",
     "ja": "元素チャージ効率が上がる★4の弓。",
@@ -15298,7 +15806,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.elemental-dice.body",
     "ja": "[[genius-invokation-tcg]]でカードの使用やスキル発動などのコストに関わる。",
@@ -15793,10 +16304,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.coatepec-mountain.body",
     "ja": "コアテペック山は[[natlan|ナタ]]中部の山岳地域。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16249,7 +16757,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.genshin.guide-to-resistance.name",
     "ja": "「抗争」の導き",
@@ -16692,6 +17203,38 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.cryo.name",
+    "ja": "氷元素",
+    "context": "glossary genshin term cryo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryo.summary",
+    "ja": "七元素の一つ。凍結や溶解などの反応に関わる。",
+    "context": "glossary genshin term cryo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryo.body",
+    "ja": "[[element|七つの元素]]の一つ。炎と[[melt]]、水と[[frozen|凍結]]を起こす。雷との[[superconduct|超電導]]にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cryo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[frozen|",
+      "[[melt]]",
+      "[[superconduct|"
+    ]
+  },
+  {
     "id": "term.genshin.cryo-slime.name",
     "ja": "氷スライム",
     "context": "glossary genshin term cryo-slime: Japanese official term name",
@@ -16719,10 +17262,7 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[element|"
     ]
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.genshin.frostbreath.name",
     "ja": "氷の吐息",
@@ -17140,7 +17680,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.the-black-sword.summary",
     "ja": "会心率が上がる★4の片手剣。",
@@ -17648,10 +18191,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.children-of-echoes.summary",
     "ja": "テケメカンの谷にある小地域である。",
@@ -17699,6 +18239,40 @@ const block19: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[erinnyes-forest|"
+    ]
+  },
+  {
+    "id": "term.genshin.circlet-of-logos.name",
+    "ja": "理の冠",
+    "context": "glossary genshin term circlet-of-logos: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.circlet-of-logos.summary",
+    "ja": "聖遺物の部位の一つ。会心系などが候補になる。",
+    "context": "glossary genshin term circlet-of-logos: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.circlet-of-logos.body",
+    "ja": "[[artifact]]の部位の一つ。メインステータスにはHP（%）、[[atk|攻撃力]]（%）、[[defense|防御力]]（%）、[[elemental-mastery]]のほか、[[crit-rate]]や[[crit-damage|会心ダメージ]]、与える治療効果などが候補として挙がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term circlet-of-logos: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[artifact]]",
+      "[[atk|",
+      "[[crit-damage|",
+      "[[crit-rate]]",
+      "[[defense|",
+      "[[elemental-mastery]]"
     ]
   },
   {
@@ -18003,6 +18577,36 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.innate-talent.name",
+    "ja": "固有天賦",
+    "context": "glossary genshin term innate-talent: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.innate-talent.summary",
+    "ja": "キャラクターごとに設定された固有の効果。",
+    "context": "glossary genshin term innate-talent: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.innate-talent.body",
+    "ja": "キャラクターごとに設定された[[talent]]の一種。一部のキャラクターでは、[[swirl|拡散]]反応時にバフを付与するなど、編成の方針に関わる効果を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term innate-talent: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[swirl|",
+      "[[talent]]"
+    ]
+  },
+  {
     "id": "term.genshin.mt-hulao.name",
     "ja": "琥牢山",
     "context": "glossary genshin term mt-hulao: Japanese official term name",
@@ -18019,7 +18623,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.genshin.mt-hulao.body",
     "ja": "琥牢山は[[minlin|珉林]]にある小地域である。",
@@ -18345,6 +18952,36 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.replica-crystal.name",
+    "ja": "再現群晶",
+    "context": "glossary genshin term replica-crystal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.replica-crystal.summary",
+    "ja": "星々の幻境の中で使う無償の通貨。",
+    "context": "glossary genshin term replica-crystal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.replica-crystal.body",
+    "ja": "星々の幻境内の[[wish|祈願]]（[[stella-wish|星願]]）で使う無償通貨。入手方法と使い道は攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term replica-crystal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[stella-wish|",
+      "[[wish|"
+    ]
+  },
+  {
     "id": "term.genshin.saikouchi-kensaku.name",
     "ja": "採鉱地検索",
     "context": "glossary genshin term saikouchi-kensaku: Japanese official term name",
@@ -18370,6 +19007,35 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vajrada-amethyst.name",
+    "ja": "最勝のアメシスト",
+    "context": "glossary genshin term vajrada-amethyst: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vajrada-amethyst.summary",
+    "ja": "雷元素のキャラクターの突破に使う宝石の系統。",
+    "context": "glossary genshin term vajrada-amethyst: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vajrada-amethyst.body",
+    "ja": "キャラクターの突破素材のうち、[[electro|雷元素]]のキャラクターが使う宝石の系統。「欠片」「塊」などの段階があり、必要な個数は育成素材の一覧で確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term vajrada-amethyst: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[electro|"
+    ]
   },
   {
     "id": "term.genshin.saishou-no-itadaki.name",
@@ -18587,10 +19253,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.genshin.sacrificial-sword.body",
     "ja": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。",
@@ -18911,7 +19574,10 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[starfell-valley|"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.genshin.sashimi-no-moriawase.name",
     "ja": "刺身の盛り合わせ",
@@ -19531,10 +20197,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.genshin.trishiraite.name",
     "ja": "サングイト",
@@ -19847,7 +20510,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.cider-lake.summary",
     "ja": "モンド城を囲む大きな湖である。",
@@ -20455,10 +21121,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.genshin.deathmatch.summary",
     "ja": "会心率が上がる★4の長柄武器。",
@@ -20535,6 +21198,36 @@ const block22: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[fontaine|"
+    ]
+  },
+  {
+    "id": "term.genshin.plume-of-death.name",
+    "ja": "死の羽",
+    "context": "glossary genshin term plume-of-death: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.plume-of-death.summary",
+    "ja": "聖遺物の部位の一つ。メインステータスは攻撃力（数値）。",
+    "context": "glossary genshin term plume-of-death: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.plume-of-death.body",
+    "ja": "[[artifact]]の部位の一つ。メインステータスは「[[atk|攻撃力]]（数値）」で固定されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term plume-of-death: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[artifact]]",
+      "[[atk|"
     ]
   },
   {
@@ -20747,7 +21440,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.genshin.covenant-of-frost-and-snow.body",
     "ja": "Lv.90の基礎攻撃力は510。同レベルで防御力を51.7%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21394,10 +22090,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.genshin.jamu.body",
     "ja": "果物と砂糖を煮詰めたもので、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21681,7 +22374,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.genshin.juuniku-shichuu.name",
     "ja": "獣肉シチュー",
@@ -21762,6 +22458,35 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vayuda-turquoise.name",
+    "ja": "自由のターコイズ",
+    "context": "glossary genshin term vayuda-turquoise: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vayuda-turquoise.summary",
+    "ja": "風元素のキャラクターの突破に使う宝石の系統。",
+    "context": "glossary genshin term vayuda-turquoise: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.vayuda-turquoise.body",
+    "ja": "キャラクターの突破素材のうち、[[anemo|風元素]]のキャラクターが使う宝石の系統。「欠片」「塊」などの段階があり、必要な個数は育成素材の一覧で確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term vayuda-turquoise: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[anemo|"
+    ]
   },
   {
     "id": "term.genshin.philosophies-of-freedom.name",
@@ -21924,6 +22649,35 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chronicled-wish.name",
+    "ja": "集録祈願",
+    "context": "glossary genshin term chronicled-wish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chronicled-wish.summary",
+    "ja": "追憶祈願とも呼ばれる、軌定を行う祈願。",
+    "context": "glossary genshin term chronicled-wish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chronicled-wish.body",
+    "ja": "「追憶[[wish|祈願]]」とも呼ばれる祈願。恒常の祈願とは異なり、限定の祈願に使う「紡がれた運命」で引く。星5を軌定する対象を設定でき、設定した種類（キャラクターか武器か）に限って星5のすり抜けが起きる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chronicled-wish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[wish|"
+    ]
   },
   {
     "id": "term.genshin.hexadecatonic-mandragora.name",
@@ -22309,10 +23063,7 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.genshin.crystal-marrow.name",
     "ja": "晶化骨髄",
@@ -22541,7 +23292,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.genshin.everflame-seed.summary",
     "ja": "爆炎樹が落とすキャラクター育成素材。",
@@ -22648,6 +23402,33 @@ const block24: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.food-processing.name",
+    "ja": "食材加工",
+    "context": "glossary genshin term food-processing: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.food-processing.summary",
+    "ja": "料理ができる焚き火で行う食材の加工。",
+    "context": "glossary genshin term food-processing: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.food-processing.body",
+    "ja": "料理ができる焚き火で行える加工。加工した食材は、時間の経過で完成する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term food-processing: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shokoatourunotane.name",
     "ja": "ショコアトゥルの種",
     "context": "glossary genshin term shokoatourunotane: Japanese official term name",
@@ -22673,6 +23454,35 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.beginners-wish.name",
+    "ja": "初心者応援祈願",
+    "context": "glossary genshin term beginners-wish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.beginners-wish.summary",
+    "ja": "始めたばかりのプレイヤー向けの祈願。",
+    "context": "glossary genshin term beginners-wish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.beginners-wish.body",
+    "ja": "新規のプレイヤー向けの[[wish|祈願]]として解説されている。引くかどうかの判断材料は、攻略記事にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term beginners-wish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[wish|"
+    ]
   },
   {
     "id": "term.genshin.shirakabazai.name",
@@ -22814,6 +23624,35 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyssal-gaze.name",
+    "ja": "深遠と絡み合う眼差し",
+    "context": "glossary genshin term abyssal-gaze: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyssal-gaze.summary",
+    "ja": "深遠なるミミックパピラがドロップする、突破素材（ボス枠）。",
+    "context": "glossary genshin term abyssal-gaze: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.abyssal-gaze.body",
+    "ja": "キャラクターの突破素材のうち、ボス枠として使われる素材。[[shinenmimikku|深遠なるミミックパピラ]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term abyssal-gaze: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shinenmimikku|"
+    ]
   },
   {
     "id": "term.genshin.shinenmimikku.name",
@@ -23236,10 +24075,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.genshin.forged-by-the-golden-melody.summary",
     "ja": "会心率が上がる★4の両手剣。",
@@ -23317,6 +24153,37 @@ const block25: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.recruits-insignia.name",
+    "ja": "新兵の記章",
+    "context": "glossary genshin term recruits-insignia: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.recruits-insignia.summary",
+    "ja": "デットエージェントやファデュイ・先遣隊、蛍術師がドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term recruits-insignia: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.recruits-insignia.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「新兵の記章」「士官の記章」「尉官の記章」の3段階があり、[[fatui-agent|デットエージェント]]や[[fatui|ファデュイ]]・先遣隊、蛍術師を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term recruits-insignia: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fatui-agent|",
+      "[[fatui|",
+      "[[talent|"
+    ]
+  },
+  {
     "id": "term.genshin.beginners-protector.name",
     "ja": "新米の長槍",
     "context": "glossary genshin term beginners-protector: Japanese official term name",
@@ -23360,7 +24227,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.genshin.shinrai-dairei-no-keshin.body",
     "ja": "ナタの六部族に対応する六元素の化身の一つで、意思疎通のできない防衛機能のような存在である。自身の元素への耐性が高くHPも非常に高く、「試練の刻」の領域内ではパーティのエネルギーが没収される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24157,10 +25027,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.genshin.cuihua-window-door.body",
     "ja": "原神 Wiki*の屋内調度品ページでドアに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24277,7 +25144,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.genshin.nymphs-dream.name",
     "ja": "水仙の夢",
@@ -24581,6 +25451,35 @@ const block26: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[lempo-isle|"
+    ]
+  },
+  {
+    "id": "term.genshin.starlight.name",
+    "ja": "スターライト",
+    "context": "glossary genshin term starlight: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starlight.summary",
+    "ja": "交換に使う、祈願などで得られる通貨アイテム。",
+    "context": "glossary genshin term starlight: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.starlight.body",
+    "ja": "交換先や使い道が攻略ページにまとめられている通貨アイテム。[[wish|祈願]]などで得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term starlight: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[wish|"
     ]
   },
   {
@@ -25080,10 +25979,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.genshin.supearibu-no-roosuto.name",
     "ja": "スペアリブのロースト",
@@ -25175,7 +26071,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.genshin.sumireuri.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -25278,6 +26177,68 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.slime.name",
+    "ja": "スライム",
+    "context": "glossary genshin term slime: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.slime.summary",
+    "ja": "元素を帯びた個体が多い、基本的な敵。",
+    "context": "glossary genshin term slime: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.slime.body",
+    "ja": "各地に出現するスライム状の敵。[[element|元素]]の性質を持つ個体が多く、変異した[[electro-slime|雷スライム]]は近くの雷スライムへ放電してダメージを与える。倒すと「[[slime-condensate|スライムの液体]]」の系統の素材（[[slime-condensate]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term slime: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[electro-slime|",
+      "[[element|",
+      "[[slime-condensate]]",
+      "[[slime-condensate|"
+    ]
+  },
+  {
+    "id": "term.genshin.slime-condensate.name",
+    "ja": "スライムの液体",
+    "context": "glossary genshin term slime-condensate: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.slime-condensate.summary",
+    "ja": "スライムがドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term slime-condensate: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.slime-condensate.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「[[slime|スライム]]の液体」「スライムの分泌物」「スライムのピュレ」の3段階があり、スライムを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term slime-condensate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[slime|",
+      "[[talent|"
+    ]
   },
   {
     "id": "term.genshin.suretomorosuku.name",
@@ -25651,6 +26612,35 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.stella-wish.name",
+    "ja": "星願",
+    "context": "glossary genshin term stella-wish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.stella-wish.summary",
+    "ja": "星々の幻境の中で使う祈願。",
+    "context": "glossary genshin term stella-wish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.stella-wish.body",
+    "ja": "星々の幻境で、おしゃれアイテムなどを入手する[[wish|祈願]]。通常星願で入手できるのは星4までのアイテムで、星5のアイテムはイベント星願でのみ入手できる。星5アイテムの天井は70連と紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term stella-wish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[wish|"
+    ]
+  },
+  {
     "id": "term.genshin.seigan-no-tsuirakuchi.name",
     "ja": "星岩の墜落地",
     "context": "glossary genshin term seigan-no-tsuirakuchi: Japanese official term name",
@@ -25934,6 +26924,35 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.consistent-gear.name",
+    "ja": "整合の歯車",
+    "context": "glossary genshin term consistent-gear: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consistent-gear.summary",
+    "ja": "クロックワーク・マシナリーがドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term consistent-gear: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.consistent-gear.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「整合の歯車」「機構の平歯車」「奇械のコア歯車」の3段階があり、クロックワーク・マシナリーを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term consistent-gear: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[talent|"
+    ]
+  },
+  {
     "id": "term.genshin.sacrificers-staff.name",
     "ja": "聖祭者の輝杖",
     "context": "glossary genshin term sacrificers-staff: Japanese official term name",
@@ -26008,7 +27027,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.genshin.fragile-resin.body",
     "ja": "一部の報酬受取画面では、濃縮樹脂がない場合に使用できる。",
@@ -26026,10 +27048,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.genshin.song-of-stillness.summary",
     "ja": "攻撃力が上がる★4の弓。",
@@ -26273,6 +27292,35 @@ const block28: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.flower-of-life.name",
+    "ja": "生の花",
+    "context": "glossary genshin term flower-of-life: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flower-of-life.summary",
+    "ja": "聖遺物の部位の一つ。メインステータスはHP（数値）。",
+    "context": "glossary genshin term flower-of-life: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flower-of-life.body",
+    "ja": "[[artifact]]の部位の一つ。メインステータスは「HP（数値）」で固定されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flower-of-life: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[artifact]]"
+    ]
+  },
+  {
     "id": "term.genshin.seihakunoesa.name",
     "ja": "清白の餌",
     "context": "glossary genshin term seihakunoesa: Japanese official term name",
@@ -26329,6 +27377,35 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.knights-of-favonius.name",
+    "ja": "西風騎士団",
+    "context": "glossary genshin term knights-of-favonius: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-of-favonius.summary",
+    "ja": "モンドを守る騎士団。",
+    "context": "glossary genshin term knights-of-favonius: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.knights-of-favonius.body",
+    "ja": "[[mondstadt|モンド]]に属する騎士団で、騎士たちが街の守りや遠征などを担う。西風騎士団の大団長はファルカとして紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term knights-of-favonius: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[mondstadt|"
+    ]
+  },
+  {
     "id": "term.genshin.exaiphanes-blade.name",
     "ja": "星鋒の剣",
     "context": "glossary genshin term exaiphanes-blade: Japanese official term name",
@@ -26355,6 +27432,35 @@ const block28: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[crit-rate]]"
+    ]
+  },
+  {
+    "id": "term.genshin.precision-kuuvahki-mold.name",
+    "ja": "精密クーヴァキダック金型",
+    "context": "glossary genshin term precision-kuuvahki-mold: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.precision-kuuvahki-mold.summary",
+    "ja": "ボコボコダックがドロップする、突破素材（ボス枠）。",
+    "context": "glossary genshin term precision-kuuvahki-mold: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.precision-kuuvahki-mold.body",
+    "ja": "キャラクターの突破素材のうち、ボス枠として使われる素材。[[bokobokodakku|ボコボコダック]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term precision-kuuvahki-mold: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bokobokodakku|"
     ]
   },
   {
@@ -26443,6 +27549,33 @@ const block28: SourceText[] = [
     "protectedTokens": [
       "[[seirai-island|"
     ]
+  },
+  {
+    "id": "term.genshin.refinement.name",
+    "ja": "精錬",
+    "context": "glossary genshin term refinement: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.refinement.summary",
+    "ja": "武器の効果を強化する育成要素。",
+    "context": "glossary genshin term refinement: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.refinement.body",
+    "ja": "同じ武器を重ねるなどして、武器の効果を強化する要素。精錬の方法は、武器ごとの攻略ページで解説されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term refinement: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.seiro-dyuetto.name",
@@ -26840,7 +27973,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.genshin.zetsuun-no-okoge.name",
     "ja": "絶雲のお焦げ",
@@ -26970,10 +28106,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.genshin.the-stringless.body",
     "ja": "Ver.7.0 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
@@ -27781,7 +28914,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.genshin.adepti-seekers-stove.summary",
     "ja": "携帯式の調理用の鍋を設置する道具。",
@@ -27909,10 +29045,7 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[fontaine|"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.genshin.senyamonogatari.name",
     "ja": "千夜物語",
@@ -28722,7 +29855,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.genshin.sohail-no-kouko-note.body",
     "ja": "世界任務「ソヘイルの願い」に登場するノートである。教令院の学者ソヘイルが若い頃に砂漠で調査した際に残したもので、古く見えるが皺は寄っていないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28850,10 +29986,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.genshin.breeze-guarded-bed.summary",
     "ja": "塵歌壺で配置できる屋内調度品（ベッド）。",
@@ -28871,6 +30004,39 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.goblet-of-eonothem.name",
+    "ja": "空の杯",
+    "context": "glossary genshin term goblet-of-eonothem: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.goblet-of-eonothem.summary",
+    "ja": "聖遺物の部位の一つ。元素ダメージバフなどが候補になる。",
+    "context": "glossary genshin term goblet-of-eonothem: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.goblet-of-eonothem.body",
+    "ja": "[[artifact]]の部位の一つ。メインステータスにはHP（%）、[[atk|攻撃力]]（%）、[[defense|防御力]]（%）、[[elemental-mastery]]に加え、物理ダメージバフや各種の[[element|元素]]ダメージバフが候補として挙がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term goblet-of-eonothem: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[artifact]]",
+      "[[atk|",
+      "[[defense|",
+      "[[elemental-mastery]]",
+      "[[element|"
+    ]
   },
   {
     "id": "term.genshin.alley-hunter.name",
@@ -29069,6 +30235,35 @@ const block31: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[land-of-lower-setekh|"
+    ]
+  },
+  {
+    "id": "term.genshin.heros-wit.name",
+    "ja": "大英雄の経験",
+    "context": "glossary genshin term heros-wit: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.heros-wit.summary",
+    "ja": "キャラクターに経験値を与える最大のアイテム。",
+    "context": "glossary genshin term heros-wit: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.heros-wit.body",
+    "ja": "1個あたりの経験値量は20000で、[[adventurers-experience]]の4個分にあたる。入手場所や使い道は、攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term heros-wit: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[adventurers-experience]]"
     ]
   },
   {
@@ -29433,6 +30628,36 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.treasure-hoarder-insignia.name",
+    "ja": "宝探しの鴉マーク",
+    "context": "glossary genshin term treasure-hoarder-insignia: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.treasure-hoarder-insignia.summary",
+    "ja": "宝盗団がドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term treasure-hoarder-insignia: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.treasure-hoarder-insignia.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「宝探しの鴉マーク」「シルバーの鴉マーク」「ゴールドの鴉マーク」の3段階があり、[[treasure-hoarders|宝盗団]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term treasure-hoarder-insignia: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[talent|",
+      "[[treasure-hoarders|"
+    ]
+  },
+  {
     "id": "term.genshin.takezai.name",
     "ja": "竹材",
     "context": "glossary genshin term takezai: Japanese official term name",
@@ -29566,7 +30791,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.genshin.tanit-camps.name",
     "ja": "タニット露営地",
@@ -29777,10 +31005,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.genshin.mt-damavand.body",
     "ja": "ダマーヴァンド山は[[desert-of-hadramaveth|千尋の砂漠]]にある小地域である。",
@@ -30348,6 +31573,35 @@ const block32: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.trial-road.name",
+    "ja": "鍛錬の道",
+    "context": "glossary genshin term trial-road: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.trial-road.summary",
+    "ja": "週ごとの目標を達成して報酬を得るイベント。",
+    "context": "glossary genshin term trial-road: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.trial-road.body",
+    "ja": "ウィークリー目標を達成してイベント画面から報酬を受け取る形式のイベント。週ごとに報酬が異なり、シーズンのイベント期間は12週で、最大8週分の報酬を受け取れる。8週目の報酬が[[constellation|命ノ星座]]の素材として紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term trial-road: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[constellation|"
+    ]
+  },
+  {
     "id": "term.genshin.small-candlestick-small-sun.name",
     "ja": "小さな燭台-「小さな太陽」",
     "context": "glossary genshin term small-candlestick-small-sun: Japanese official term name",
@@ -30463,7 +31717,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.genshin.chiizu-to-kinoko-no-kushiyaki.summary",
     "ja": "ナタの部族見聞でレシピを得る、星2の会心率強化料理である。",
@@ -30705,10 +31962,7 @@ const block32: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.genshin.chikurinngetsuya.name",
     "ja": "竹林月夜",
@@ -31394,7 +32648,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.genshin.a-teaspoon-of-transcendence.body",
     "ja": "Lv.90時の基礎攻撃力は674。同レベルで会心ダメージを44.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -31638,10 +32895,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.genshin.furnishing-blueprint.summary",
     "ja": "調度品の製作に用いる設計図。",
@@ -31689,6 +32943,35 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.varunada-lazurite.name",
+    "ja": "澄明なラピスラズリ",
+    "context": "glossary genshin term varunada-lazurite: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.varunada-lazurite.summary",
+    "ja": "水元素のキャラクターの突破に使う宝石の系統。",
+    "context": "glossary genshin term varunada-lazurite: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.varunada-lazurite.body",
+    "ja": "キャラクターの突破素材のうち、[[hydro|水元素]]のキャラクターが使う宝石の系統。「欠片」「塊」などの段階があり、必要な個数は育成素材の一覧で確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term varunada-lazurite: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hydro|"
+    ]
   },
   {
     "id": "term.genshin.chouran-no-tamagoyaki.name",
@@ -32305,7 +33588,10 @@ const block34: SourceText[] = [
       "[[charged-attack]]",
       "[[elemental-skill]]"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.genshin.tsukigomori.name",
     "ja": "月籠",
@@ -32575,10 +33861,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.genshin.strong-will-chair.body",
     "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33241,7 +34524,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.genshin.mailed-flower.summary",
     "ja": "元素熟知が上がる★4の両手剣。",
@@ -33288,6 +34574,38 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-agent.name",
+    "ja": "デットエージェント",
+    "context": "glossary genshin term fatui-agent: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-agent.summary",
+    "ja": "ファデュイの隠密兵として登場する敵。",
+    "context": "glossary genshin term fatui-agent: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-agent.body",
+    "ja": "[[fatui]]に属する敵。倒すと「[[recruits-insignia|新兵の記章]]」の系統の素材（[[recruits-insignia]]）をドロップする。[[fatui|ファデュイ]]・先遣隊などと同じ素材系統を落とす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-agent: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fatui]]",
+      "[[fatui|",
+      "[[recruits-insignia]]",
+      "[[recruits-insignia|"
+    ]
   },
   {
     "id": "term.genshin.temir-mountains.name",
@@ -33515,10 +34833,7 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.genshin.denkisuishou.name",
     "ja": "電気水晶",
@@ -34111,6 +35426,35 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.talent-book.name",
+    "ja": "天賦本",
+    "context": "glossary genshin term talent-book: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.talent-book.summary",
+    "ja": "天賦レベル上げに使う、教え・導き・哲学の系統の素材。",
+    "context": "glossary genshin term talent-book: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.talent-book.body",
+    "ja": "[[talent|天賦]]レベルを上げるための素材。「教え」「導き」「哲学」の3段階があり、曜日ごとに入手できる種類が変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term talent-book: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[talent|"
+    ]
+  },
+  {
     "id": "term.genshin.tenryou-bugyou-jousou-bunsho.name",
     "ja": "天領奉行上奏文書",
     "context": "glossary genshin term tenryou-bugyou-jousou-bunsho: Japanese official term name",
@@ -34127,7 +35471,10 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.genshin.tenryou-bugyou-jousou-bunsho.body",
     "ja": "魔神任務「断罪公文」で九条孝行のもとから入手する上奏文書である。将軍と九条孝行本人以外は中身を知らないとされ、上には九条家当主の印章が押されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -34458,10 +35805,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.genshin.tunigi-hollow.summary",
     "ja": "荒石の蒼漠にある小地域である。",
@@ -34897,6 +36241,39 @@ const block37: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.sands-of-eon.name",
+    "ja": "時の砂",
+    "context": "glossary genshin term sands-of-eon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sands-of-eon.summary",
+    "ja": "聖遺物の部位の一つ。メインステータスを選べる。",
+    "context": "glossary genshin term sands-of-eon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sands-of-eon.body",
+    "ja": "[[artifact]]の部位の一つ。メインステータスにはHP（%）、[[atk|攻撃力]]（%）、[[defense|防御力]]（%）、[[elemental-mastery]]、[[energy-recharge]]が候補として挙がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sands-of-eon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[artifact]]",
+      "[[atk|",
+      "[[defense|",
+      "[[elemental-mastery]]",
+      "[[energy-recharge]]"
+    ]
+  },
+  {
     "id": "term.genshin.tokinotabibito.name",
     "ja": "時の旅人",
     "context": "glossary genshin term tokinotabibito: Japanese official term name",
@@ -35032,7 +36409,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.genshin.grounded-geoshroom.name",
     "ja": "トコトコ岩マッシュロン",
@@ -35384,10 +36764,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.genshin.dodorian-kaisen-suupu.body",
     "ja": "モンドの「鹿狩り」でレシピを購入できる防御系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -35672,6 +37049,35 @@ const block38: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.trick-flower-nectar.name",
+    "ja": "トリックフラワーの蜜",
+    "context": "glossary genshin term trick-flower-nectar: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.trick-flower-nectar.summary",
+    "ja": "トリックフラワーがドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term trick-flower-nectar: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.trick-flower-nectar.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「トリックフラワーの蜜」「微光花の蜜」「原素花の蜜」の3段階があり、トリックフラワーを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term trick-flower-nectar: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[talent|"
+    ]
+  },
+  {
     "id": "term.genshin.pyro-whopperflower.name",
     "ja": "トリックフラワー・炎",
     "context": "glossary genshin term pyro-whopperflower: Japanese official term name",
@@ -35926,7 +37332,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.genshin.donseinokujira.summary",
     "ja": "強敵として戦うボスで、星を呑むと伝わる巨大な鯨と戦う、フォンテーヌの征討領域の強敵である。",
@@ -35999,6 +37408,35 @@ const block38: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[ochkanatlan|"
+    ]
+  },
+  {
+    "id": "term.genshin.polearm.name",
+    "ja": "長柄武器",
+    "context": "glossary genshin term polearm: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.polearm.summary",
+    "ja": "武器の種類の一つ。",
+    "context": "glossary genshin term polearm: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.polearm.body",
+    "ja": "キャラクターが装備できる武器の種類の一つ。レアリティごとに、[[atk|攻撃力]]と追加効果が設定された武器が一覧にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term polearm: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[atk|"
     ]
   },
   {
@@ -36305,10 +37743,7 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.genshin.nami-oi-no-touge.name",
     "ja": "波追いの峠",
@@ -36824,7 +38259,10 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.genshin.nunozai.body",
     "ja": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -37175,6 +38613,37 @@ const block39: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.nobushi.name",
+    "ja": "野伏衆",
+    "context": "glossary genshin term nobushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nobushi.summary",
+    "ja": "稲妻に現れる、刀を携えた敵の集団。",
+    "context": "glossary genshin term nobushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nobushi.body",
+    "ja": "[[inazuma|稲妻]]で敵として登場する集団。倒すと「[[old-handguard|古びた鍔]]」の系統の素材（[[old-handguard]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nobushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inazuma|",
+      "[[old-handguard]]",
+      "[[old-handguard|"
+    ]
+  },
+  {
     "id": "term.genshin.paato-dou-furyui.name",
     "ja": "パート・ドゥ・フリュイ",
     "context": "glossary genshin term paato-dou-furyui: Japanese official term name",
@@ -37236,10 +38705,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.genshin.haabesuto-buun.summary",
     "ja": "食材を使って作る料理。",
@@ -37731,7 +39197,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block42: SourceText[] = [
   {
     "id": "term.genshin.bakurava.name",
     "ja": "バクラヴァ",
@@ -38005,6 +39474,97 @@ const block40: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.broken-mask.name",
+    "ja": "破損した仮面",
+    "context": "glossary genshin term broken-mask: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.broken-mask.summary",
+    "ja": "ヒルチャール・射手やヒルチャールシャーマン、ヒルチャール暴徒、ヒルチャール王者がドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term broken-mask: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.broken-mask.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「破損した仮面」「汚れた仮面」「不吉な仮面」の3段階があり、[[hilichurl-shooter|ヒルチャール・射手]]や[[hilichurl|ヒルチャール]]シャーマン、[[mitachurl|ヒルチャール暴徒]]、ヒルチャール王者を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term broken-mask: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hilichurl-shooter|",
+      "[[hilichurl|",
+      "[[mitachurl|",
+      "[[talent|"
+    ]
+  },
+  {
+    "id": "term.genshin.broken-badge.name",
+    "ja": "破損した徽章",
+    "context": "glossary genshin term broken-badge: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.broken-badge.summary",
+    "ja": "ファデュイ特務隊がドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term broken-badge: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.broken-badge.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「破損した徽章」「精巧な徽章」「霜刻の徽章」の3段階があり、[[fatui|ファデュイ]]特務隊を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term broken-badge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fatui|",
+      "[[talent|"
+    ]
+  },
+  {
+    "id": "term.genshin.damaged-drive-shaft.name",
+    "ja": "破損した駆動軸",
+    "context": "glossary genshin term damaged-drive-shaft: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.damaged-drive-shaft.summary",
+    "ja": "陸巡艇がドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term damaged-drive-shaft: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.damaged-drive-shaft.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「破損した駆動軸」「強固な駆動軸」「精巧な駆動軸」の3段階があり、陸巡艇を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term damaged-drive-shaft: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[talent|"
+    ]
+  },
+  {
     "id": "term.genshin.bataa.name",
     "ja": "バター",
     "context": "glossary genshin term bataa: Japanese official term name",
@@ -38156,10 +39716,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.genshin.hachimitsu.body",
     "ja": "甘い琥珀色の液体で、飲み物やソース、肉の漬け込みに使う食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38565,7 +40122,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.genshin.haniitourunba.summary",
     "ja": "食材を使って作る料理。",
@@ -39085,10 +40645,7 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.genshin.primordial-jade-cutter.name",
     "ja": "磐岩結緑",
@@ -39500,7 +41057,10 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.genshin.sakura-bloom.body",
     "ja": "[[inazuma]]で採れる育成素材。鳴神島で舞う花びらに雷[[element]]を当てて採集する。神里綾華や神里綾人の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -40016,10 +41576,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.genshin.starsealed-edict.summary",
     "ja": "★5の法器。",
@@ -40317,6 +41874,36 @@ const block43: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.cryoculus.name",
+    "ja": "氷神の瞳",
+    "context": "glossary genshin term cryoculus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryoculus.summary",
+    "ja": "スネージナヤで集められる収集物。場所が一覧にまとめられている。",
+    "context": "glossary genshin term cryoculus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryoculus.body",
+    "ja": "[[snezhnaya|スネージナヤ]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cryoculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[snezhnaya|"
+    ]
+  },
+  {
     "id": "term.genshin.hyoufuukumikyoku.name",
     "ja": "氷風組曲",
     "context": "glossary genshin term hyoufuukumikyoku: Japanese official term name",
@@ -40398,7 +41985,10 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.genshin.fort-hiraumi.name",
     "ja": "平海砦",
@@ -40933,10 +42523,7 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block44: SourceText[] = [
+  },
   {
     "id": "term.genshin.frostarm-lawachurl.body",
     "ja": "山のような巨躯を持つヒルチャールたちの王。使用する元素への耐性が高く、戦闘開始直後に元素エンチャント状態となって攻め立ててくる。氷シールドを展開し、近距離で苛烈な連続攻撃を行う。ドラゴンスパインなどに出現する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -41309,7 +42896,10 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.genshin.hiroi-yaneura-inaka-kaoku.summary",
     "ja": "塵歌壺に配置できるモンド風の屋外調度品で、物を収納できる屋根裏部屋を持つ田舎の家屋。",
@@ -41381,6 +42971,67 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui.name",
+    "ja": "ファデュイ",
+    "context": "glossary genshin term fatui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui.summary",
+    "ja": "スネージナヤに由来する組織で、各地で活動する。",
+    "context": "glossary genshin term fatui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui.body",
+    "ja": "[[snezhnaya|スネージナヤ]]に由来する組織。幹部にあたる[[fatui-harbingers]]を擁し、戦闘では従者や特務隊など、さまざまな下位の兵が敵として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fatui-harbingers]]",
+      "[[snezhnaya|"
+    ]
+  },
+  {
+    "id": "term.genshin.fatui-harbingers.name",
+    "ja": "ファデュイ執行官",
+    "context": "glossary genshin term fatui-harbingers: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-harbingers.summary",
+    "ja": "ファデュイの幹部にあたる存在で、序列を持つ。",
+    "context": "glossary genshin term fatui-harbingers: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fatui-harbingers.body",
+    "ja": "[[fatui]]の幹部。公式の人物紹介などでは序列で呼ばれ、「ファトゥス」とも表記される。[[nod-krai|ナド・クライ]]の紹介では、執行官が[[snezhnaya|スネージナヤ]]へ呼び戻されたことが語られている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fatui-harbingers: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fatui]]",
+      "[[nod-krai|",
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.fatui-cryogunner.name",
@@ -41846,10 +43497,7 @@ const block44: SourceText[] = [
     "protectedTokens": [
       "[[crit-rate]]"
     ]
-  }
-];
-
-const block45: SourceText[] = [
+  },
   {
     "id": "term.genshin.peak-of-vindagnyr.name",
     "ja": "フィンドニールの頂上",
@@ -42018,6 +43666,36 @@ const block45: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.anemoculus.name",
+    "ja": "風神の瞳",
+    "context": "glossary genshin term anemoculus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.anemoculus.summary",
+    "ja": "モンドで集められる収集物。場所が一覧にまとめられている。",
+    "context": "glossary genshin term anemoculus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.anemoculus.body",
+    "ja": "[[mondstadt|モンド]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term anemoculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[mondstadt|"
+    ]
+  },
+  {
     "id": "term.genshin.kaze-hitomi-kyouseiseki.name",
     "ja": "風神の瞳の共鳴石",
     "context": "glossary genshin term kaze-hitomi-kyouseiseki: Japanese official term name",
@@ -42144,7 +43822,10 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.genshin.aquila-favonia.body",
     "ja": "Lv.90時の基礎攻撃力は674。同レベルで物理ダメージを41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -42770,10 +44451,7 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block46: SourceText[] = [
+  },
   {
     "id": "term.genshin.pushupanouta.summary",
     "ja": "図鑑に収められる書籍で、プシュパにまつわる歌を集めた作品を扱う。",
@@ -43063,7 +44741,10 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.genshin.furiosa.name",
     "ja": "フュリオサ",
@@ -43333,6 +45014,36 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-handguard.name",
+    "ja": "古びた鍔",
+    "context": "glossary genshin term old-handguard: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-handguard.summary",
+    "ja": "野伏衆がドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term old-handguard: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.old-handguard.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「古びた鍔」「影打の鍔」「名刀の鍔」の3段階があり、[[nobushi|野伏衆]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term old-handguard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nobushi|",
+      "[[talent|"
+    ]
   },
   {
     "id": "term.genshin.bureizu-miitoshichuu.name",
@@ -43679,10 +45390,7 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block47: SourceText[] = [
+  },
   {
     "id": "term.genshin.funsho-dairei-no-keshin.body",
     "ja": "大霊の化身は[[natlan|ナタ]]のトーテムを通じて顕現するワヨブの化身で、理性や意思疎通はなく防御機能を持つ。「試練の刻」ではパーティのエネルギーを没収し白いシールドを展開する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -43953,7 +45661,10 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block49: SourceText[] = [
   {
     "id": "term.genshin.petrichor.summary",
     "ja": "ノストイ地区にある小地域である。",
@@ -44307,6 +46018,35 @@ const block47: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.catalyst.name",
+    "ja": "法器",
+    "context": "glossary genshin term catalyst: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.catalyst.summary",
+    "ja": "武器の種類の一つ。",
+    "context": "glossary genshin term catalyst: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.catalyst.body",
+    "ja": "キャラクターが装備できる武器の種類の一つ。レアリティごとに、[[atk|攻撃力]]と追加効果が設定された武器が一覧にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term catalyst: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[atk|"
+    ]
+  },
+  {
     "id": "term.genshin.forsaken-rift.name",
     "ja": "忘却の峡谷",
     "context": "glossary genshin term forsaken-rift: Japanese official term name",
@@ -44419,6 +46159,36 @@ const block47: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.adventurers-experience.name",
+    "ja": "冒険家の経験",
+    "context": "glossary genshin term adventurers-experience: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adventurers-experience.summary",
+    "ja": "キャラクターに経験値を与える中型のアイテム。",
+    "context": "glossary genshin term adventurers-experience: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adventurers-experience.body",
+    "ja": "1個あたりの経験値量は5000で、[[wanderers-advice]]の5個分、[[heros-wit]]の4分の1にあたる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adventurers-experience: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[heros-wit]]",
+      "[[wanderers-advice]]"
+    ]
+  },
+  {
     "id": "term.genshin.adventurer.name",
     "ja": "冒険者",
     "context": "glossary genshin term adventurer: Japanese official term name",
@@ -44471,6 +46241,35 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adventurers-guild.name",
+    "ja": "冒険者協会",
+    "context": "glossary genshin term adventurers-guild: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adventurers-guild.summary",
+    "ja": "冒険者向けの依頼などの窓口となる組織。",
+    "context": "glossary genshin term adventurers-guild: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adventurers-guild.body",
+    "ja": "各地に拠点を持つ組織で、冒険者向けの[[commission|依頼任務]]や探索派遣などの窓口として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adventurers-guild: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[commission|"
+    ]
   },
   {
     "id": "term.genshin.boukensharoarudononissshi.name",
@@ -44613,10 +46412,7 @@ const block47: SourceText[] = [
     "protectedTokens": [
       "[[atocpan|"
     ]
-  }
-];
-
-const block48: SourceText[] = [
+  },
   {
     "id": "term.genshin.houjou-no-furuutsu-juusu.name",
     "ja": "豊穣のフルーツジュース",
@@ -44670,6 +46466,37 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.treasure-hoarders.name",
+    "ja": "宝盗団",
+    "context": "glossary genshin term treasure-hoarders: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.treasure-hoarders.summary",
+    "ja": "各地で宝を狙って襲ってくる盗賊団。",
+    "context": "glossary genshin term treasure-hoarders: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.treasure-hoarders.body",
+    "ja": "[[teyvat|テイワット]]の各地で敵として登場する盗賊の集団。種類によって攻撃が異なり、倒すと「[[treasure-hoarder-insignia|宝探しの鴉マーク]]」の系統の素材（[[treasure-hoarder-insignia]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term treasure-hoarders: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[teyvat|",
+      "[[treasure-hoarder-insignia]]",
+      "[[treasure-hoarder-insignia|"
+    ]
   },
   {
     "id": "term.genshin.hotodan-umi-no-danji.name",
@@ -44769,7 +46596,10 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block50: SourceText[] = [
   {
     "id": "term.genshin.treasure-hoarders-cryo-potioneer.body",
     "ja": "財宝を狙う盗賊集団「宝盗団」の一員。氷元素の薬瓶を投げつけ、着弾した場所に氷元素ダメージを与える。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -45524,10 +47354,7 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block49: SourceText[] = [
+  },
   {
     "id": "term.genshin.pocket-grimoire.summary",
     "ja": "副ステータスを持たない★2の法器。",
@@ -45682,7 +47509,10 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block51: SourceText[] = [
   {
     "id": "term.genshin.prototype-starglitter.name",
     "ja": "星鎌・試作",
@@ -46010,6 +47840,39 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pyro.name",
+    "ja": "炎元素",
+    "context": "glossary genshin term pyro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pyro.summary",
+    "ja": "七元素の一つ。燃焼や蒸発などの反応に関わる。",
+    "context": "glossary genshin term pyro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pyro.body",
+    "ja": "[[element|七つの元素]]の一つ。水と組み合わせると[[vaporize]]、氷と組み合わせると[[melt]]が起こる。雷との[[overloaded|過負荷]]、草との[[burning|燃焼]]などにも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pyro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[burning|",
+      "[[element|",
+      "[[melt]]",
+      "[[overloaded|",
+      "[[vaporize]]"
+    ]
   },
   {
     "id": "term.genshin.pyro-slime.name",
@@ -46439,10 +48302,7 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block50: SourceText[] = [
+  },
   {
     "id": "term.genshin.howaitosoosu-potofu.body",
     "ja": "モンドの「鹿狩り」でレシピを購入できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -46568,7 +48428,10 @@ const block50: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block52: SourceText[] = [
   {
     "id": "term.genshin.powasonchanteii-pai.summary",
     "ja": "食材を使って作る料理。",
@@ -47055,6 +48918,33 @@ const block50: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.witch-trials.name",
+    "ja": "魔女の課題",
+    "context": "glossary genshin term witch-trials: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.witch-trials.summary",
+    "ja": "魔導キャラクターに関わる課題。",
+    "context": "glossary genshin term witch-trials: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.witch-trials.body",
+    "ja": "魔導キャラクターや魔導秘儀に関わる課題。前提任務「魔女の課題・解答」をクリアすると、星4の魔導キャラクター（レザー・フィッシュル・スクロース）から1人を迎えられる。その後、Lv70以上の対象キャラクターの課題をクリアすると追加の天賦が開放される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term witch-trials: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.god.name",
     "ja": "魔神",
     "context": "glossary genshin term god: Japanese official term name",
@@ -47083,6 +48973,33 @@ const block50: SourceText[] = [
       "[[liyue]]",
       "[[teyvat]]"
     ]
+  },
+  {
+    "id": "term.genshin.archon-quest.name",
+    "ja": "魔神任務",
+    "context": "glossary genshin term archon-quest: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.archon-quest.summary",
+    "ja": "メインストーリーを進める任務。",
+    "context": "glossary genshin term archon-quest: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.archon-quest.body",
+    "ja": "国や章ごとに区切られたメインストーリーの任務。章・幕ごとに攻略チャートが整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term archon-quest: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.musk-reef.name",
@@ -47355,10 +49272,7 @@ const block50: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block51: SourceText[] = [
+  },
   {
     "id": "term.genshin.pine-round-table-with-seats.name",
     "ja": "松の座席付き円卓",
@@ -47430,7 +49344,10 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block53: SourceText[] = [
   {
     "id": "term.genshin.pine-dining-chair.body",
     "ja": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -47881,6 +49798,36 @@ const block51: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.immature-fang.name",
+    "ja": "未熟な牙",
+    "context": "glossary genshin term immature-fang: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.immature-fang.summary",
+    "ja": "ナタの竜たちがドロップする、育成素材（モンスター枠）の系統。",
+    "context": "glossary genshin term immature-fang: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.immature-fang.body",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「未熟な牙」「熟練の牙」「覇道の牙」の3段階があり、[[natlan|ナタ]]の竜たちを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term immature-fang: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|",
+      "[[talent|"
+    ]
+  },
+  {
     "id": "term.genshin.juvenile-jade.name",
     "ja": "未熟の玉石",
     "context": "glossary genshin term juvenile-jade: Japanese official term name",
@@ -47906,6 +49853,39 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hydro.name",
+    "ja": "水元素",
+    "context": "glossary genshin term hydro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hydro.summary",
+    "ja": "七元素の一つ。蒸発や感電、開花などの反応に関わる。",
+    "context": "glossary genshin term hydro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hydro.body",
+    "ja": "[[element|七つの元素]]の一つ。炎と[[vaporize]]、草と[[bloom]]を起こす。雷との[[electro-charged|感電]]、氷との[[frozen|凍結]]にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hydro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bloom]]",
+      "[[electro-charged|",
+      "[[element|",
+      "[[frozen|",
+      "[[vaporize]]"
+    ]
   },
   {
     "id": "term.genshin.hydro-slime.name",
@@ -48270,10 +50250,7 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block52: SourceText[] = [
+  },
   {
     "id": "term.genshin.mirukiikinokokurisuputawaa.summary",
     "ja": "食材を使って作る料理。",
@@ -48291,7 +50268,10 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block54: SourceText[] = [
   {
     "id": "term.genshin.millhaven.name",
     "ja": "ミルハーヴェン",
@@ -49197,10 +51177,7 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block53: SourceText[] = [
+  },
   {
     "id": "term.genshin.murasakisuishounokatamari.body",
     "ja": "野外で採集でき、鍛造や合成に使う鉱石。鳴神島が採集の推奨地。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -49218,7 +51195,10 @@ const block53: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block55: SourceText[] = [
   {
     "id": "term.genshin.murasakichouchouuo.summary",
     "ja": "釣りで得られる魚で、京紫の模様を持ち群れで行動するチョウチョウウオ類の魚である。",
@@ -49830,6 +51810,33 @@ const block53: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.signature-weapon.name",
+    "ja": "モチーフ武器",
+    "context": "glossary genshin term signature-weapon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.signature-weapon.summary",
+    "ja": "特定のキャラクターに向けて作られた武器。",
+    "context": "glossary genshin term signature-weapon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.signature-weapon.body",
+    "ja": "特定のキャラクターに合わせて設計された武器。キャラクターの攻略記事では、モチーフ武器が装備候補として挙げられることが多い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term signature-weapon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.replica.name",
     "ja": "模本",
     "context": "glossary genshin term replica: Japanese official term name",
@@ -50129,7 +52136,10 @@ const block53: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block56: SourceText[] = [
   {
     "id": "term.genshin.mondo-fuu-hasshudopoteto.body",
     "ja": "秘境「北風の狼の神殿」でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -50138,10 +52148,7 @@ const block53: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block54: SourceText[] = [
+  },
   {
     "id": "term.genshin.mondo-fuu-yakizakana.name",
     "ja": "モンド風焼き魚",
@@ -51063,7 +53070,10 @@ const block54: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block57: SourceText[] = [
   {
     "id": "term.genshin.yuugure-berii-tii.name",
     "ja": "夕暮れベリーティー",
@@ -51072,10 +53082,7 @@ const block54: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block55: SourceText[] = [
+  },
   {
     "id": "term.genshin.yuugure-berii-tii.summary",
     "ja": "メールで配布された、星3の通常料理である。",
@@ -51925,6 +53932,36 @@ const block55: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.electroculus.name",
+    "ja": "雷神の瞳",
+    "context": "glossary genshin term electroculus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electroculus.summary",
+    "ja": "稲妻で集められる収集物。場所が一覧にまとめられている。",
+    "context": "glossary genshin term electroculus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electroculus.body",
+    "ja": "[[inazuma|稲妻]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term electroculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[inazuma|"
+    ]
+  },
+  {
     "id": "term.genshin.storm-beads.name",
     "ja": "雷霆の念珠",
     "context": "glossary genshin term storm-beads: Japanese official term name",
@@ -51959,7 +53996,10 @@ const block55: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block58: SourceText[] = [
   {
     "id": "term.genshin.raimugi.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -51995,10 +54035,7 @@ const block55: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block56: SourceText[] = [
+  },
   {
     "id": "term.genshin.raimeisen.body",
     "ja": "雷元素が集まる水域を好む、稲妻で見られるチョウチョウウオ類の珍しい魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -52404,6 +54441,35 @@ const block56: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.qixing.name",
+    "ja": "璃月七星",
+    "context": "glossary genshin term qixing: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qixing.summary",
+    "ja": "璃月の行政を担う、七つの称号を持つ統治組織。",
+    "context": "glossary genshin term qixing: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qixing.body",
+    "ja": "[[liyue|璃月]]の行政を司る組織で、北斗七星に由来する名を持つ。七つの称号は天権・玉衡・天枢・開陽・天璇などで、天権に凝光、玉衡に刻晴が就いていると紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term qixing: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[liyue|"
+    ]
+  },
+  {
     "id": "term.genshin.riyuufuudoshi.name",
     "ja": "璃月風土誌",
     "context": "glossary genshin term riyuufuudoshi: Japanese official term name",
@@ -52773,6 +54839,35 @@ const block56: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.dragon-statue-core.name",
+    "ja": "龍像の無智なるコア",
+    "context": "glossary genshin term dragon-statue-core: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dragon-statue-core.summary",
+    "ja": "輝ける溶岩の龍像がドロップする、突破素材（ボス枠）。",
+    "context": "glossary genshin term dragon-statue-core: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dragon-statue-core.body",
+    "ja": "キャラクターの突破素材のうち、ボス枠として使われる素材。[[kagayakeruyougan|輝ける溶岩の龍像]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dragon-statue-core: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kagayakeruyougan|"
+    ]
+  },
+  {
     "id": "term.genshin.wyrmrest-valley.name",
     "ja": "龍眠の谷",
     "context": "glossary genshin term wyrmrest-valley: Japanese official term name",
@@ -52845,7 +54940,10 @@ const block56: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block59: SourceText[] = [
   {
     "id": "term.genshin.wings-of-soaring-flame.body",
     "ja": "キャラクターの滑翔時の見た目を変える風の翼のデザインの一つである。性能差はなく外観のみが変わり、ナタの複数の部族で評判レベルを上げることで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -52910,6 +55008,35 @@ const block56: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.claymore.name",
+    "ja": "両手剣",
+    "context": "glossary genshin term claymore: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.claymore.summary",
+    "ja": "武器の種類の一つ。",
+    "context": "glossary genshin term claymore: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.claymore.body",
+    "ja": "キャラクターが装備できる武器の種類の一つ。レアリティごとに、[[atk|攻撃力]]と追加効果が設定された武器が一覧にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term claymore: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[atk|"
+    ]
+  },
+  {
     "id": "term.genshin.old-sanatorium-site.name",
     "ja": "療養所跡地",
     "context": "glossary genshin term old-sanatorium-site: Japanese official term name",
@@ -52937,10 +55064,7 @@ const block56: SourceText[] = [
     "protectedTokens": [
       "[[windrest-peak|"
     ]
-  }
-];
-
-const block57: SourceText[] = [
+  },
   {
     "id": "term.genshin.rirai.name",
     "ja": "リライ",
@@ -53538,6 +55662,36 @@ const block57: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.wanderers-advice.name",
+    "ja": "流浪者の経験",
+    "context": "glossary genshin term wanderers-advice: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wanderers-advice.summary",
+    "ja": "キャラクターに経験値を与える最も小さいアイテム。",
+    "context": "glossary genshin term wanderers-advice: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wanderers-advice.body",
+    "ja": "キャラクターの経験値を得るためのアイテムで、1個あたりの経験値量は1000。[[adventurers-experience]]の5分の1、[[heros-wit]]の20分の1にあたる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wanderers-advice: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[adventurers-experience]]",
+      "[[heros-wit]]"
+    ]
+  },
+  {
     "id": "term.genshin.lingju-pass.name",
     "ja": "霊矩関",
     "context": "glossary genshin term lingju-pass: Japanese official term name",
@@ -53731,7 +55885,10 @@ const block57: SourceText[] = [
     "protectedTokens": [
       "[[chenyu-vale-upper-vale|"
     ]
-  },
+  }
+];
+
+const block60: SourceText[] = [
   {
     "id": "term.genshin.reimousannoyawa.name",
     "ja": "霊濛山の夜話",
@@ -53881,10 +56038,7 @@ const block57: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block58: SourceText[] = [
+  },
   {
     "id": "term.genshin.retsuenkanozuishin.summary",
     "ja": "探索や製作に関係するアイテムで、燃える花の蕊で、烈焔花に水や氷元素を当てると採取できる素材である。",
@@ -54673,7 +56827,10 @@ const block58: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block61: SourceText[] = [
   {
     "id": "term.genshin.watatsumi-island.summary",
     "ja": "珊瑚宮を中心とする島である。",
@@ -54779,4 +56936,4 @@ const block58: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52, ...block53, ...block54, ...block55, ...block56, ...block57, ...block58];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52, ...block53, ...block54, ...block55, ...block56, ...block57, ...block58, ...block59, ...block60, ...block61];

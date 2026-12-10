@@ -675,6 +675,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.annihilation-gang.name",
+    "ja": "アナイアレイトギャング",
+    "context": "glossary hsr term annihilation-gang: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.annihilation-gang.summary",
+    "ja": "壊滅の星神ナヌークを信仰する「冥火大公」アフリートとその一味の総称。",
+    "context": "glossary hsr term annihilation-gang: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.annihilation-gang.body",
+    "ja": "攻略ページでは、「冥火大公」アフリート、「チューナー」アカーシュ、「スクライブ」デブラ、「シャックル」カトリーナ、「ダリア」コンスタンスがメンバーとして紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term annihilation-gang: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.abiritipointo.name",
     "ja": "アビリティポイント",
     "context": "glossary hsr term abiritipointo: Japanese official term name",
@@ -943,7 +970,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.hsr.alfalfa-family.summary",
     "ja": "ピノコニーを治めるファミリーの家系の一つである。",
@@ -972,10 +1002,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.hsr.ethereal-omen.summary",
     "ja": "敵のドロップで手に入る★2の育成素材。",
@@ -1894,7 +1921,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.hsr.relics.body",
     "ja": "キャラクターに装備するアイテム。[[relic-main-stat|メインステータス]]や[[relic-sub-stat|サブステータス]]を持ち、装備の組み合わせによる効果もある。\n\n[[planar-ornaments|次元界オーナメント]]も遺物の一種。[[character-training-guide|育成ガイド]]で進度を、[[relic-smart-equip|スマート装備]]画面で装備プランやステータスを確認できる。",
@@ -1927,10 +1957,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.hsr.relic-enhancement.body",
     "ja": "素材を使って[[relics|遺物]]のレベルを上げる。[[relic-main-stat|メインステータス]]が上昇し、一定の強化段階では[[relic-sub-stat|サブステータス]]の追加や上昇も発生する。",
@@ -2855,7 +2882,10 @@ const block2: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.hsr.umai-sutikku.name",
     "ja": "うまいスティック",
@@ -2882,10 +2912,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.hsr.lushaka-the-sunken-seas.name",
     "ja": "海に沈んだルサカ",
@@ -3827,7 +3854,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.hsr.glory-aspersed-torso.summary",
     "ja": "敵のドロップで手に入る★4の育成素材。",
@@ -3856,10 +3886,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.hsr.immortal-lumintwig.summary",
     "ja": "敵のドロップで手に入る★4の育成素材。",
@@ -4221,6 +4248,95 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.ekken-saikoro.name",
+    "ja": "謁見サイコロ",
+    "context": "glossary hsr term ekken-saikoro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ekken-saikoro.summary",
+    "ja": "宇宙の蝗害で使う、運命ごとに効果が決まったサイコロ。",
+    "context": "glossary hsr term ekken-saikoro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ekken-saikoro.body",
+    "ja": "[[simulated-universe|模擬宇宙]]「[[swarm-disaster|宇宙の蝗害]]」で使うサイコロ。[[path|運命]]ごとに効果が設定されており、運命の解放条件は、チュートリアルのクリアで解放されるもの、模擬宇宙の中で条件を満たすものなどに分かれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ekken-saikoro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[path|",
+      "[[simulated-universe|",
+      "[[swarm-disaster|"
+    ]
+  },
+  {
+    "id": "term.hsr.ekken-no-kiseki.name",
+    "ja": "謁見の軌跡",
+    "context": "glossary hsr term ekken-no-kiseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ekken-no-kiseki.summary",
+    "ja": "宇宙の蝗害で、運命ごとの効果を解放していく要素。",
+    "context": "glossary hsr term ekken-no-kiseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ekken-no-kiseki.body",
+    "ja": "[[simulated-universe|模擬宇宙]]「[[swarm-disaster|宇宙の蝗害]]」で、[[path|運命]]ごとの効果や報酬を解放していく要素。通常のミッションと隠しミッションがあり、解放条件と報酬は攻略ページに一覧がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ekken-no-kiseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[path|",
+      "[[simulated-universe|",
+      "[[swarm-disaster|"
+    ]
+  },
+  {
+    "id": "term.hsr.edion-coin.name",
+    "ja": "エディオンコイン",
+    "context": "glossary hsr term edion-coin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.edion-coin.summary",
+    "ja": "エディオンコインショップで購入する通貨。",
+    "context": "glossary hsr term edion-coin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.edion-coin.body",
+    "ja": "エディオンコインショップで購入するアイテム。入手方法と使い道は攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term edion-coin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.ena.name",
     "ja": "エナ",
     "context": "glossary hsr term ena: Japanese official term name",
@@ -4502,6 +4618,36 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.chrysos-heirs.name",
+    "ja": "黄金裔",
+    "context": "glossary hsr term chrysos-heirs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chrysos-heirs.summary",
+    "ja": "タイタンの神権を担う者たちの呼び名。",
+    "context": "glossary hsr term chrysos-heirs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chrysos-heirs.body",
+    "ja": "[[amphoreus|オンパロス]]で、[[titan|タイタン]]の神権を担う者たちを指す呼び名。攻略ページでは、黄金裔ごとに担う神権（例: 紛争のタイタン、詭術のタイタン、死のタイタン）が一覧にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chrysos-heirs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[amphoreus|",
+      "[[titan|"
+    ]
+  },
+  {
     "id": "term.hsr.ougon-ei-no-tsubo.name",
     "ja": "黄金裔の壺",
     "context": "glossary hsr term ougon-ei-no-tsubo: Japanese official term name",
@@ -4663,7 +4809,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.hsr.ougon-no-chi-no-kioku-no-seirei-ofisu.body",
     "ja": "黄金の血の記憶の精霊の一種で、強敵。弱点は物理・炎・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4800,10 +4949,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.hsr.ougon-no-haniikeeki.body",
     "ja": "次の戦闘に入る時、味方全体のHPをそれぞれ最大HPの24%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4812,6 +4958,36 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oneiric-shard.name",
+    "ja": "往日の夢華",
+    "context": "glossary hsr term oneiric-shard: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oneiric-shard.summary",
+    "ja": "課金で購入する、星玉に変換して使える通貨。",
+    "context": "glossary hsr term oneiric-shard: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oneiric-shard.body",
+    "ja": "課金で購入する通貨。[[stellar-jade|星玉]]に変換して使うことが多く、[[ressha-hokyu-hyosho|列車補給標章]]など他の課金アイテムと価格や単価を比べた解説が攻略ページにある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oneiric-shard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ressha-hokyu-hyosho|",
+      "[[stellar-jade|"
+    ]
   },
   {
     "id": "term.hsr.outozai.name",
@@ -5207,6 +5383,33 @@ const block5: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.origami-bird.name",
+    "ja": "折り紙の小鳥",
+    "context": "glossary hsr term origami-bird: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.origami-bird.summary",
+    "ja": "マップ上に配置された収集物。",
+    "context": "glossary hsr term origami-bird: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.origami-bird.body",
+    "ja": "マップごとに配置された収集物。場所の一覧と、集めたときの報酬が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term origami-bird: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.broken-keel.name",
     "ja": "折れた竜骨",
     "context": "glossary hsr term broken-keel: Japanese official term name",
@@ -5557,7 +5760,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.hsr.crit-dmg.name",
     "ja": "会心ダメージ",
@@ -5737,6 +5943,33 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kaitaku-kouro.name",
+    "ja": "開拓行路",
+    "context": "glossary hsr term kaitaku-kouro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaitaku-kouro.summary",
+    "ja": "これまでのストーリーを振り返れる機能。",
+    "context": "glossary hsr term kaitaku-kouro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kaitaku-kouro.body",
+    "ja": "これまでのストーリーを振り返る機能。時系列順にサブタイトルとバナーが並び、選ぶとあらすじを確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kaitaku-kouro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.kaitakusha-banana-pai.name",
     "ja": "開拓者バナナパイ",
     "context": "glossary hsr term kaitakusha-banana-pai: Japanese official term name",
@@ -5762,10 +5995,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.hsr.trailblaze-power.name",
     "ja": "開拓力",
@@ -6304,6 +6534,36 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kakuritsu-museum.name",
+    "ja": "確率ミュージアム",
+    "context": "glossary hsr term kakuritsu-museum: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kakuritsu-museum.summary",
+    "ja": "暉長石号に展示して専用のバフを得られる展示品。",
+    "context": "glossary hsr term kakuritsu-museum: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kakuritsu-museum.body",
+    "ja": "[[radiant-feldspar|暉長石号]]に設置できる展示品。台座は船内に計8か所あり、台座に展示したコレクションに応じて、それぞれ別の[[buff|バフ]]を得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kakuritsu-museum: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[buff|",
+      "[[radiant-feldspar|"
+    ]
+  },
+  {
     "id": "term.hsr.something-irreplaceable.name",
     "ja": "かけがえのないもの",
     "context": "glossary hsr term something-irreplaceable: Japanese official term name",
@@ -6461,7 +6721,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.hsr.kazi.summary",
     "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
@@ -6537,6 +6800,71 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[fragmentum]]",
       "[[light-cone]]"
+    ]
+  },
+  {
+    "id": "term.hsr.custom-saikoro.name",
+    "ja": "カスタムサイコロ",
+    "context": "glossary hsr term custom-saikoro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.custom-saikoro.summary",
+    "ja": "「黄金と機械」で、移動のたびにバフを与える要素。",
+    "context": "glossary hsr term custom-saikoro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.custom-saikoro.body",
+    "ja": "[[simulated-universe|模擬宇宙]]「[[gold-and-gears|黄金と機械]]」のステージ攻略で、別のエリアへ向かうときに、全6種からランダムに[[buff|バフ]]効果を与える要素。[[swarm-disaster|宇宙の蝗害]]の[[ekken-saikoro]]に似た性質を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term custom-saikoro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[buff|",
+      "[[ekken-saikoro]]",
+      "[[gold-and-gears|",
+      "[[simulated-universe|",
+      "[[swarm-disaster|"
+    ]
+  },
+  {
+    "id": "term.hsr.wind-element.name",
+    "ja": "風属性",
+    "context": "glossary hsr term wind-element: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wind-element.summary",
+    "ja": "七つの属性の一つ。弱点撃破で風化が発生する。",
+    "context": "glossary hsr term wind-element: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wind-element.body",
+    "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[wind-shear]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term wind-element: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[enemy-weakness|",
+      "[[toughness]]",
+      "[[wind-shear]]"
     ]
   },
   {
@@ -6725,10 +7053,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.hsr.kasouryuushi.summary",
     "ja": "消耗品などの合成に使う素材。",
@@ -6838,6 +7163,38 @@ const block7: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.lightning-element.name",
+    "ja": "雷属性",
+    "context": "glossary hsr term lightning-element: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.lightning-element.summary",
+    "ja": "七つの属性の一つ。弱点撃破で感電が発生する。",
+    "context": "glossary hsr term lightning-element: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.lightning-element.body",
+    "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[shock]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term lightning-element: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[enemy-weakness|",
+      "[[shock]]",
+      "[[toughness]]"
     ]
   },
   {
@@ -7323,7 +7680,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.hsr.oath-of-steel.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「[[supply-zone]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7665,10 +8025,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.hsr.memory-zone-meme-shell-of-fury.body",
     "ja": "記憶域ミームの一種で、強敵。弱点は雷・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -8261,7 +8618,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.hsr.bestial-remnant.name",
     "ja": "奇獣の残留物",
@@ -8595,10 +8955,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.hsr.sparse-aether.name",
     "ja": "希薄なエーテル",
@@ -8825,6 +9182,35 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zone.name",
+    "ja": "境界",
+    "context": "glossary hsr term zone: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zone.summary",
+    "ja": "フィールド上に同時に一つしか展開できない専用のバフ。",
+    "context": "glossary hsr term zone: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zone.body",
+    "ja": "一部のキャラクターが持つ専用の[[buff|バフ]]効果。展開するとフィールドの見た目が変わり、同時に展開できるのは一つだけで、境界がすでにあるときは他の境界スキルを発動できない。上書きはできないため、境界を持つキャラクターは一つのパーティに1人にするのが基本とされている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term zone: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[buff|"
+    ]
   },
   {
     "id": "term.hsr.buff.name",
@@ -9174,7 +9560,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.hsr.todays-good-luck.summary",
     "ja": "「愉悦」の★4光円錐。",
@@ -9544,10 +9933,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.hsr.kyokutantaikenmukankaku.summary",
     "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
@@ -9735,6 +10121,38 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[apocalyptic-shadow]]",
       "[[memory-of-chaos]]"
+    ]
+  },
+  {
+    "id": "term.hsr.imaginary-element.name",
+    "ja": "虚数属性",
+    "context": "glossary hsr term imaginary-element: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.imaginary-element.summary",
+    "ja": "七つの属性の一つ。弱点撃破で禁錮が発生する。",
+    "context": "glossary hsr term imaginary-element: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.imaginary-element.body",
+    "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[imprisonment]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term imaginary-element: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[enemy-weakness|",
+      "[[imprisonment]]",
+      "[[toughness]]"
     ]
   },
   {
@@ -10105,7 +10523,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.hsr.cosmic-sandpit.body",
     "ja": "知恵の運命のキャラクターが軌跡を強化する上位の素材。ある航海士が宇宙を見渡して描いた銀河の立体模型である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10498,10 +10919,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.hsr.gushyanokamen.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、すべての祝福がランダムな祝福に入れ替わり、確率でより高いレア度の祝福になるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10706,6 +11124,36 @@ const block11: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.kumo-no-shima-eki.name",
+    "ja": "雲の島駅",
+    "context": "glossary hsr term kumo-no-shima-eki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kumo-no-shima-eki.summary",
+    "ja": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "context": "glossary hsr term kumo-no-shima-eki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kumo-no-shima-eki.body",
+    "ja": "[[planarcadia|二相楽園]]で探索できるエリアの一つ。攻略ページには、雲の島駅の宝箱（[[treasure|戦利品]]）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kumo-no-shima-eki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[planarcadia|",
+      "[[treasure|"
+    ]
+  },
+  {
     "id": "term.hsr.clock-studios-theme-park.name",
     "ja": "クラークフィルムランド",
     "context": "glossary hsr term clock-studios-theme-park: Japanese official term name",
@@ -10760,6 +11208,36 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grafie-gakuin.name",
+    "ja": "グラフィエ学院",
+    "context": "glossary hsr term grafie-gakuin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grafie-gakuin.summary",
+    "ja": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "context": "glossary hsr term grafie-gakuin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grafie-gakuin.body",
+    "ja": "[[planarcadia|二相楽園]]で探索できるエリアの一つ。攻略ページには、グラフィエ学院の宝箱（[[treasure|戦利品]]）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term grafie-gakuin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[planarcadia|",
+      "[[treasure|"
+    ]
   },
   {
     "id": "term.hsr.kurabuchiketto.name",
@@ -10955,6 +11433,40 @@ const block11: SourceText[] = [
     "dependencies": [],
     "protectedTokens": []
   },
+  {
+    "id": "term.hsr.clockboy-no-zou.name",
+    "ja": "クロックボーイの像",
+    "context": "glossary hsr term clockboy-no-zou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.clockboy-no-zou.summary",
+    "ja": "クロックマネーをアイテムに交換できる像。",
+    "context": "glossary hsr term clockboy-no-zou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.clockboy-no-zou.body",
+    "ja": "[[kurokkumanee|クロックマネー]]を納品することで、[[stellar-jade|星玉]]や経験値アイテムと交換できる像。クロックマネーは[[penacony|ピノコニー]]の宝箱などで手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term clockboy-no-zou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kurokkumanee|",
+      "[[penacony|",
+      "[[stellar-jade|"
+    ]
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.hsr.kurokkumanee.name",
     "ja": "クロックマネー",
@@ -11436,10 +11948,7 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.hsr.gengonofukkatsu.name",
     "ja": "言語の復活",
@@ -11906,7 +12415,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.hsr.outlying-snow-plains.summary",
     "ja": "ベロブルグの城門の外に広がる雪原。",
@@ -12393,10 +12905,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.hsr.koutikukaiten.summary",
     "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★1）。",
@@ -12848,7 +13357,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.hsr.sigonia-the-unclaimed-desolation.body",
     "ja": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[crit-rate]]が4%上がる。条件を満たしたときに追加で得られる効果もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12887,6 +13399,38 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ice-element.name",
+    "ja": "氷属性",
+    "context": "glossary hsr term ice-element: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ice-element.summary",
+    "ja": "七つの属性の一つ。弱点撃破で凍結が発生する。",
+    "context": "glossary hsr term ice-element: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ice-element.body",
+    "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[frozen]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ice-element: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[enemy-weakness|",
+      "[[frozen]]",
+      "[[toughness]]"
+    ]
   },
   {
     "id": "term.hsr.koorinoshin.name",
@@ -13330,10 +13874,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.hsr.kodomoyamiochizuminokansatsunikki.body",
     "ja": "本棚に収録される書物の一つ。補助資料では機械集落1Fで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13777,7 +14318,10 @@ const block14: SourceText[] = [
       "[[forgotten-hall|",
       "[[pure-fiction]]"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.hsr.kontonnotokkoureiyaku.name",
     "ja": "混沌の特效霊薬",
@@ -13889,6 +14433,38 @@ const block14: SourceText[] = [
       "[[crit-dmg]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.skaracabaz.name",
+    "ja": "砕星王虫・スキャラカバズ",
+    "context": "glossary hsr term skaracabaz: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.skaracabaz.summary",
+    "ja": "取り巻きの虫を従えるボス。量子属性への耐性を持つ。",
+    "context": "glossary hsr term skaracabaz: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.skaracabaz.body",
+    "ja": "[[gnaw-sting|蝕蟄虫]]や[[jitchuu|次蟄虫]]を従えて戦うボス。幕間「只人と神の栄冠」や[[echo-of-war|歴戦余韻]]「星を蝕む往日の面影」で戦う。量子耐性と量子[[entanglement|もつれ]]への抵抗を持ち、範囲攻撃が得意なアタッカーを用意するとよいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term skaracabaz: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[echo-of-war|",
+      "[[entanglement|",
+      "[[gnaw-sting|",
+      "[[jitchuu|"
     ]
   },
   {
@@ -14275,10 +14851,7 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.hsr.destined-expiration.name",
     "ja": "定められた死因",
@@ -14688,7 +15261,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.hsr.jiemutokagenokushiyakinoreshipi.summary",
     "ja": "本棚で読める書物。",
@@ -15238,10 +15814,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.hsr.self-modeling-resin.summary",
     "ja": "遺物合成でメイン・サブステータスの指定に使うアイテム。",
@@ -15637,7 +16210,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.hsr.xipe.body",
     "ja": "「調和」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16176,10 +16752,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.hsr.nail-of-the-beast-coffin.body",
     "ja": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「[[shackling-prison]]」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16223,6 +16796,35 @@ const block17: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.ten-stonehearts.name",
+    "ja": "十の石心",
+    "context": "glossary hsr term ten-stonehearts: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ten-stonehearts.summary",
+    "ja": "スターピースカンパニーの戦略投資部に属するエリート集団。",
+    "context": "glossary hsr term ten-stonehearts: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ten-stonehearts.body",
+    "ja": "[[interastral-peace-corporation|スターピースカンパニー]]の戦略投資部のリーダー、ダイヤモンドが創設した集団。メンバーはダイヤモンドが直々に抜擢し、それぞれに「基石」という身分証を授けている。メンバーにはダイヤモンド、アベンチュリン、トパーズ、ジェイド、オパール、パール、スギライト、アゲート、オブシディアン、サファイア、アンバーが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ten-stonehearts: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[interastral-peace-corporation|"
     ]
   },
   {
@@ -16562,7 +17164,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.hsr.master-control-zone.name",
     "ja": "主制御部分",
@@ -16970,6 +17575,68 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.summon.name",
+    "ja": "召喚物",
+    "context": "glossary hsr term summon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.summon.summary",
+    "ja": "スキルで呼び出され、自分のターンで自動攻撃する存在。",
+    "context": "glossary hsr term summon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.summon.body",
+    "ja": "召喚系スキルで呼び出される存在。他のキャラクターと同じようにタイムラインに並び、自身のターンが来ると自動で攻撃する。召喚物ごとに独自の[[speed|速度]]があり、味方の[[speed|速度]][[buff|バフ]]や[[action-order|行動順]]を早める効果の対象にはならない。ただし、一部のキャラクターは召喚物の行動順を早められる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term summon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[action-order|",
+      "[[buff|",
+      "[[speed|"
+    ]
+  },
+  {
+    "id": "term.hsr.shousetsu-shuushuu.name",
+    "ja": "章節収集",
+    "context": "glossary hsr term shousetsu-shuushuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shousetsu-shuushuu.summary",
+    "ja": "宇宙の蝗害の解放進行度を表す要素。",
+    "context": "glossary hsr term shousetsu-shuushuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shousetsu-shuushuu.body",
+    "ja": "[[simulated-universe|模擬宇宙]]「[[swarm-disaster|宇宙の蝗害]]」の解放進行度にあたる要素。章節ごとに、必要な[[ekken-no-kiseki|謁見の軌跡]]のポイントとクリアすべき次元界が設定されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shousetsu-shuushuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ekken-no-kiseki|",
+      "[[simulated-universe|",
+      "[[swarm-disaster|"
+    ]
+  },
+  {
     "id": "term.hsr.worldbreaker-blade.name",
     "ja": "浄世の刃切",
     "context": "glossary hsr term worldbreaker-blade: Japanese official term name",
@@ -17150,10 +17817,7 @@ const block17: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.hsr.shouro-tennin.name",
     "ja": "承露天人",
@@ -17475,7 +18139,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.hsr.silvermane-cannoneer.summary",
     "ja": "物理・氷・虚数が弱点の通常エネミー。",
@@ -17584,6 +18251,36 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinkei-network.name",
+    "ja": "神経ネットワーク",
+    "context": "glossary hsr term shinkei-network: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinkei-network.summary",
+    "ja": "「黄金と機械」の内部限定で得られる強化要素。",
+    "context": "glossary hsr term shinkei-network: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shinkei-network.body",
+    "ja": "[[simulated-universe|模擬宇宙]]「[[gold-and-gears|黄金と機械]]」の内部限定で得られる、キャラクターの強化要素。ステージのクリアで得られるポイント「神経インパルス」を使って解放する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shinkei-network: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[gold-and-gears|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.shinkousaiken.name",
@@ -18097,10 +18794,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.hsr.shinrai-no-akashi.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -18395,7 +19089,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.hsr.suuiito-doriimushiroppu.body",
     "ja": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19044,10 +19741,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.hsr.stellaron-hunters.body",
     "ja": "カフカや銀狼などが所属する、謎の多い組織。公式紹介では銀狼がその一員として紹介されている。\n\n[[stellaron|星核]]に関わる組織で、その詳しい目的は物語を進めながら確かめられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19338,7 +20032,10 @@ const block20: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.hsr.seikansendankouzou.name",
     "ja": "星間：剪断構造",
@@ -20012,10 +20709,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.hsr.sprout-of-life.name",
     "ja": "生命の芽",
@@ -20323,7 +21017,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.hsr.semete-imako-no-ichiji-wo-tomoni.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -20630,6 +21327,36 @@ const block21: SourceText[] = [
     "protectedTokens": [
       "[[astral-express|",
       "[[xianzhou-alliance|"
+    ]
+  },
+  {
+    "id": "term.hsr.sensei-city.name",
+    "ja": "千星シティ-セントラルエリア",
+    "context": "glossary hsr term sensei-city: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sensei-city.summary",
+    "ja": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "context": "glossary hsr term sensei-city: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sensei-city.body",
+    "ja": "[[planarcadia|二相楽園]]で探索できるエリアの一つ。攻略ページには、千星シティ-セントラルエリアの宝箱（[[treasure|戦利品]]）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sensei-city: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[planarcadia|",
+      "[[treasure|"
     ]
   },
   {
@@ -20986,10 +21713,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.hsr.pillars-of-creation.summary",
     "ja": "ベロブルグの建造に関わる場所。",
@@ -21265,7 +21989,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.hsr.long-may-rainbows-adorn-the-sky.body",
     "ja": "[[light-cone]]の一つで、[[path|記憶]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1164、[[attack]]476、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21927,10 +22654,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.hsr.taiseiwotessudankuunoteikyuu.body",
     "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、キャラが敵を弱点撃破した後、自身の行動順が大幅に早まり、次の攻撃の与ダメージが上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22197,7 +22921,10 @@ const block23: SourceText[] = [
       "[[path|",
       "[[speed]]"
     ]
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.hsr.taottokaado.name",
     "ja": "タオットカード",
@@ -22889,10 +23616,7 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.hsr.tiikyuuwotoruzyosi.name",
     "ja": "遅彝弓を執る序師",
@@ -23159,7 +23883,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.hsr.bloodbathed-battlefront.summary",
     "ja": "紛争のタイタンに関わるクレムノスの区域。",
@@ -23267,6 +23994,35 @@ const block24: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[skill|"
+    ]
+  },
+  {
+    "id": "term.hsr.chakusou-circuit.name",
+    "ja": "着想サーキット",
+    "context": "glossary hsr term chakusou-circuit: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chakusou-circuit.summary",
+    "ja": "階差宇宙の内部限定で得られる強化要素。",
+    "context": "glossary hsr term chakusou-circuit: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.chakusou-circuit.body",
+    "ja": "[[divergent-universe|階差宇宙]]の内部だけで得られる、キャラクターの強化要素。[[divergent-universe|階差宇宙]]のクリアでもらえるポイントで解放する。周回を楽にするほか、高難易度の要素である「閾値プロトコル」を攻略する際にも役立つと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term chakusou-circuit: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[divergent-universe|"
     ]
   },
   {
@@ -23859,10 +24615,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.hsr.exalting-sanctum.summary",
     "ja": "仙舟「羅浮」の居住区。",
@@ -24111,7 +24864,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.hsr.alien-tree-seed.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「[[fyxestroll-garden]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24836,10 +25592,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.hsr.debuff.body",
     "ja": "能力の低下など、対象に不利に働く効果。付与には[[effect-hit-rate|効果命中]]や[[effect-res|効果抵抗]]が関係するものがあるが、能力によって条件は異なる。",
@@ -25082,7 +25835,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.hsr.greetings-from-geniuses.name",
     "ja": "天才たちの『挨拶』",
@@ -25795,10 +26551,7 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[trailblaze-mission|"
     ]
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.hsr.insight-mode.name",
     "ja": "洞察モード",
@@ -26037,7 +26790,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.hsr.hidden-shadow.summary",
     "ja": "「虚無」の★3光円錐。",
@@ -26758,10 +27514,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.hsr.naitomea-gekidan-ekusesu-uerudan.summary",
     "ja": "炎・雷・風が弱点の強敵。",
@@ -26986,7 +27739,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.hsr.to-evernights-stars.body",
     "ja": "[[light-cone]]の一つで、[[path|記憶]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1164、[[attack]]529、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27451,6 +28207,36 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.nijigen-city.name",
+    "ja": "二次元シティ",
+    "context": "glossary hsr term nijigen-city: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nijigen-city.summary",
+    "ja": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "context": "glossary hsr term nijigen-city: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nijigen-city.body",
+    "ja": "[[planarcadia|二相楽園]]で探索できるエリアの一つ。攻略ページには、二次元シティの宝箱（[[treasure|戦利品]]）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term nijigen-city: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[planarcadia|",
+      "[[treasure|"
+    ]
+  },
+  {
     "id": "term.hsr.planarcadia.name",
     "ja": "二相楽園",
     "context": "glossary hsr term planarcadia: Japanese official term name",
@@ -27737,10 +28523,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.hsr.wishing-stardust.body",
     "ja": "星間幻獣を回収すると得られる交換用アイテム。一定数集めると、外見ショップでカプセルトイ引換券と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27943,7 +28726,10 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[trailblaze-power|"
     ]
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.hsr.condensed-aether.name",
     "ja": "濃縮エーテル",
@@ -27970,6 +28756,36 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nomon-tower.name",
+    "ja": "ノーモンタワー",
+    "context": "glossary hsr term nomon-tower: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nomon-tower.summary",
+    "ja": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "context": "glossary hsr term nomon-tower: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nomon-tower.body",
+    "ja": "[[planarcadia|二相楽園]]で探索できるエリアの一つ。攻略ページには、ノーモンタワーの宝箱（[[treasure|戦利品]]）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term nomon-tower: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[planarcadia|",
+      "[[treasure|"
+    ]
   },
   {
     "id": "term.hsr.paatsu.name",
@@ -28186,6 +29002,35 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bounce.name",
+    "ja": "バウンド",
+    "context": "glossary hsr term bounce: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bounce.summary",
+    "ja": "ランダムな敵に複数回ヒットする多段攻撃。",
+    "context": "glossary hsr term bounce: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bounce.body",
+    "ja": "ランダムな敵に複数回ヒットするスキルの攻撃方式。敵が1体だけのボス戦では、すべてが確定でボスに命中するため、弱点を突けば[[toughness]]を効率よく削れる。一方、弱点の異なる複数の敵がいる戦闘では的がばらけやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bounce: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[toughness]]"
+    ]
   },
   {
     "id": "term.hsr.bloodhound-family.name",
@@ -28687,10 +29532,7 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.hsr.daybreak-squadron-azurewing.name",
     "ja": "払暁戦隊・ブルー",
@@ -28836,7 +29678,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.hsr.banacademic-offices-assistanana.summary",
     "ja": "氷・雷・虚数が弱点の通常エネミー。",
@@ -29049,6 +29894,65 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.buff-removal.name",
+    "ja": "バフ解除",
+    "context": "glossary hsr term buff-removal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.buff-removal.summary",
+    "ja": "敵が持つバフを取り除く効果。",
+    "context": "glossary hsr term buff-removal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.buff-removal.body",
+    "ja": "敵が得ている[[buff|バフ]]を解除する効果。解除できるバフの数や対象はスキルごとに異なり、攻略ページには、バフ解除スキルを持つキャラクターの一覧がまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term buff-removal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[buff|"
+    ]
+  },
+  {
+    "id": "term.hsr.pub-world-end.name",
+    "ja": "パブ「ワールドエンド」",
+    "context": "glossary hsr term pub-world-end: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pub-world-end.summary",
+    "ja": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "context": "glossary hsr term pub-world-end: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pub-world-end.body",
+    "ja": "[[planarcadia|二相楽園]]で探索できるエリアの一つ。攻略ページには、パブ「ワールドエンド」の宝箱（[[treasure|戦利品]]）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pub-world-end: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[planarcadia|",
+      "[[treasure|"
+    ]
   },
   {
     "id": "term.hsr.pamupamu-age-dori.name",
@@ -29605,10 +30509,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.hsr.hankyoukouonsyahakawawosyutosezu.summary",
     "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★3）。",
@@ -29698,7 +30599,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.hsr.hankyoukouonshyohoumuga.body",
     "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30004,6 +30908,40 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyou-kousaku.name",
+    "ja": "反響交錯",
+    "context": "glossary hsr term hankyou-kousaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyou-kousaku.summary",
+    "ja": "他の運命の効果を引き継ぐ反響構音。",
+    "context": "glossary hsr term hankyou-kousaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hankyou-kousaku.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で、メインに選んだ[[path|運命]]とは別の運命の効果を引き継ぐ反響構音。たとえば[[the-hunt|巡狩]]の運命は[[speed|速度]]と[[attack|攻撃力]]に作用するが、[[abundance|豊穣]]の運命と合わせると回復効果が追加される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hankyou-kousaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abundance|",
+      "[[attack|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[speed|",
+      "[[the-hunt|"
+    ]
   },
   {
     "id": "term.hsr.hankyoukousakuashimotonotoppuu.name",
@@ -30508,10 +31446,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.hsr.hankyoukousakusubetemayonaka.body",
     "ja": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、「愉悦」と「虚無」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30574,7 +31509,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.hsr.hankyoukousakutenijyoushyou.name",
     "ja": "反響交錯：転位上昇",
@@ -30930,6 +31868,33 @@ const block32: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
+  },
+  {
+    "id": "term.hsr.bansoku-kikuushu-kijaku.name",
+    "ja": "万色帰空主、帰寂",
+    "context": "glossary hsr term bansoku-kikuushu-kijaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bansoku-kikuushu-kijaku.summary",
+    "ja": "「汽笛は轟く、帰寂のさなかに」で戦うボス。",
+    "context": "glossary hsr term bansoku-kikuushu-kijaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bansoku-kikuushu-kijaku.body",
+    "ja": "「汽笛は轟く、帰寂のさなかに」で戦うボス。弱点と耐性、おすすめのパーティが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bansoku-kikuushu-kijaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.hsr.omnicolor-fools-own.name",
@@ -31443,10 +32408,7 @@ const block32: SourceText[] = [
       "[[light-cone|",
       "[[lucent-afterglow|"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.hsr.hikarikosuseisyounoteisya.name",
     "ja": "光越す制勝の帝車",
@@ -31482,7 +32444,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.hsr.technique.summary",
     "ja": "戦闘に入る前に使うキャラクター固有の能力。",
@@ -31527,6 +32492,35 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pixel-coin.name",
+    "ja": "ピクセルコイン",
+    "context": "glossary hsr term pixel-coin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pixel-coin.summary",
+    "ja": "二次元シティのショップなどで使う通貨。",
+    "context": "glossary hsr term pixel-coin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pixel-coin.body",
+    "ja": "[[nijigen-city|二次元シティ]]のショップで使うアイテム。使い道、集め方、効率的な集め方が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pixel-coin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nijigen-city|"
+    ]
   },
   {
     "id": "term.hsr.higekikouza.name",
@@ -32180,6 +33174,37 @@ const block33: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.hiwa.name",
+    "ja": "秘話",
+    "context": "glossary hsr term hiwa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hiwa.summary",
+    "ja": "「黄金と機械」で集める、物語に関わる記録。",
+    "context": "glossary hsr term hiwa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hiwa.body",
+    "ja": "[[simulated-universe|模擬宇宙]]「[[gold-and-gears|黄金と機械]]」で集める要素。「発端・[[interastral-peace-corporation|スターピースカンパニー]]」や「発端・機械帝国」といった派生があり、報酬と効率の良い周回方法が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hiwa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[gold-and-gears|",
+      "[[interastral-peace-corporation|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.fly-into-a-pink-tomorrow.name",
     "ja": "ピンク色の明日へ",
     "context": "glossary hsr term fly-into-a-pink-tomorrow: Japanese official term name",
@@ -32366,7 +33391,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.hsr.tear-of-phagousa.body",
     "ja": "虚無の運命のキャラクターが軌跡を強化する下位の素材。ガラスのように固まった水滴で、内側を泳ぐ魚の姿が見えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -32384,10 +33412,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.hsr.ancestral-hymn.summary",
     "ja": "軌跡や光円錐に使う★3の育成素材。",
@@ -32971,6 +33996,38 @@ const block34: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.physical-element.name",
+    "ja": "物理属性",
+    "context": "glossary hsr term physical-element: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.physical-element.summary",
+    "ja": "七つの属性の一つ。弱点撃破で裂創が発生する。",
+    "context": "glossary hsr term physical-element: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.physical-element.body",
+    "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[bleed]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term physical-element: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bleed]]",
+      "[[element|",
+      "[[enemy-weakness|",
+      "[[toughness]]"
+    ]
+  },
+  {
     "id": "term.hsr.fuhaishitaibokunokajitsu.name",
     "ja": "腐敗した異木の果実",
     "context": "glossary hsr term fuhaishitaibokunokajitsu: Japanese official term name",
@@ -33311,7 +34368,10 @@ const block34: SourceText[] = [
       "[[path|",
       "[[warp]]"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.hsr.bronya.name",
     "ja": "ブローニャ",
@@ -33356,10 +34416,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.hsr.funsounokizashi.body",
     "ja": "育成素材の一つ。補助資料では、虚数属性キャラクターの昇格素材として早見表に挙げられている。入手方法として凝結虚影が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -34246,7 +35303,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.hsr.abundance.summary",
     "ja": "キャラクターや光円錐を分類する運命の一つ。",
@@ -34295,10 +35355,7 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.hsr.abundant-ebon-deer.name",
     "ja": "豊穣の玄鹿",
@@ -35010,6 +36067,38 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.fire-element.name",
+    "ja": "炎属性",
+    "context": "glossary hsr term fire-element: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fire-element.summary",
+    "ja": "七つの属性の一つ。弱点撃破で燃焼が発生する。",
+    "context": "glossary hsr term fire-element: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fire-element.body",
+    "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[burn]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term fire-element: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[burn]]",
+      "[[element|",
+      "[[enemy-weakness|",
+      "[[toughness]]"
+    ]
+  },
+  {
     "id": "term.hsr.flamespawn.name",
     "ja": "炎の造物",
     "context": "glossary hsr term flamespawn: Japanese official term name",
@@ -35167,7 +36256,10 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.hsr.boulder-town.body",
     "ja": "[[belobog|ベロブルグ]]の地下にある鉱業の町。診療所やファイトクラブがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -35207,6 +36299,33 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.ponpoko-tsushin.name",
+    "ja": "ぽんぽこ通信",
+    "context": "glossary hsr term ponpoko-tsushin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ponpoko-tsushin.summary",
+    "ja": "ゴシップサイトを運営する要素。",
+    "context": "glossary hsr term ponpoko-tsushin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ponpoko-tsushin.body",
+    "ja": "ぽんぽこポータルでの新規投稿や、トレンドまとめでのトレンド調査を行うと、内容に応じて登録者が増える。登録者を3人獲得するごとにレベル（販売計画）が1上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ponpoko-tsushin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.hsr.honrounoduuranouchyou.name",
     "ja": "奔狼の都藍王朝",
     "context": "glossary hsr term honrounoduuranouchyou: Japanese official term name",
@@ -35234,6 +36353,35 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.maigo-pooman.name",
+    "ja": "迷子のプーマン",
+    "context": "glossary hsr term maigo-pooman: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.maigo-pooman.summary",
+    "ja": "戦闘中に乱入するボーナスモンスター。",
+    "context": "glossary hsr term maigo-pooman: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.maigo-pooman.body",
+    "ja": "フィールドのモンスターと戦うときに、ランダムで乱入するボーナスモンスター。[[warp-trotter|次元プーマン]]と同様に、一定のターン以内に倒せないと逃げられてしまう。討伐報酬が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term maigo-pooman: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[warp-trotter|"
+    ]
+  },
+  {
     "id": "term.hsr.maireeji.name",
     "ja": "マイレージ",
     "context": "glossary hsr term maireeji: Japanese official term name",
@@ -35241,10 +36389,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.hsr.maireeji.summary",
     "ja": "開拓レベルを上げるリソース。",
@@ -36070,7 +37215,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.hsr.lifeless-blade.name",
     "ja": "無生の刃切",
@@ -36203,10 +37351,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.hsr.mubaku.body",
     "ja": "貴重品の一つ。補助資料では、仙舟「朱明」に生息し、人々の夢を食べる不思議な生き物とされる。入手方法として貴重品の一覧に掲載が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -37026,7 +38171,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.hsr.shadowburn.summary",
     "ja": "「記憶」の★3光円錐。",
@@ -37159,10 +38307,7 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.hsr.internal-alchemist.name",
     "ja": "薬王秘伝・内丹士",
@@ -37992,7 +39137,10 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.hsr.whereabouts-should-dreams-rest.body",
     "ja": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。[[break-effect]]を上げ、[[weakness-break]]ダメージを与えた敵に撃破ダメージを受けやすくする効果と[[speed]]低下を付与する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38128,10 +39276,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.hsr.dreams-montage.summary",
     "ja": "「豊穣」の★4光円錐。",
@@ -38969,7 +40114,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block42: SourceText[] = [
   {
     "id": "term.hsr.band-of-sizzling-thunder.name",
     "ja": "雷鳴轟くバンド",
@@ -39100,10 +40248,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.hsr.assistant-graffiti-demander.body",
     "ja": "幻造種の一種で、通常エネミー。弱点は氷・風。雷属性への高い耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39698,6 +40843,38 @@ const block41: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.quantum-element.name",
+    "ja": "量子属性",
+    "context": "glossary hsr term quantum-element: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.quantum-element.summary",
+    "ja": "七つの属性の一つ。弱点撃破でもつれが発生する。",
+    "context": "glossary hsr term quantum-element: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.quantum-element.body",
+    "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[entanglement]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term quantum-element: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[element|",
+      "[[enemy-weakness|",
+      "[[entanglement]]",
+      "[[toughness]]"
+    ]
+  },
+  {
     "id": "term.hsr.ryoushinosazanami.name",
     "ja": "量子のさざ波",
     "context": "glossary hsr term ryoushinosazanami: Japanese official term name",
@@ -39860,6 +41037,39 @@ const block41: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.rinkai-houteishiki.name",
+    "ja": "臨界方程式",
+    "context": "glossary hsr term rinkai-houteishiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rinkai-houteishiki.summary",
+    "ja": "階差宇宙で、同じ運命の祝福を16種集めると解放される効果。",
+    "context": "glossary hsr term rinkai-houteishiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rinkai-houteishiki.body",
+    "ja": "[[divergent-universe|階差宇宙]]で、1回の攻略中に同じ[[path|運命]]の[[blessing|祝福]]を16種集めると解放できる効果。運命ごとに臨界[[equation|方程式]]があり、同時に解放できるのは1回の攻略につき一つだけ。使うには、あらかじめ[[chakusou-circuit]]で機能を解放しておく必要がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term rinkai-houteishiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[chakusou-circuit]]",
+      "[[divergent-universe|",
+      "[[equation|",
+      "[[path|"
+    ]
+  },
+  {
     "id": "term.hsr.meshing-cogs.name",
     "ja": "輪契",
     "context": "glossary hsr term meshing-cogs: Japanese official term name",
@@ -39867,7 +41077,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.hsr.meshing-cogs.summary",
     "ja": "「調和」の★3光円錐。",
@@ -40051,10 +41264,7 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.hsr.passkey.name",
     "ja": "霊鍵",
@@ -40339,6 +41549,36 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ressha-hokyu-hyosho.name",
+    "ja": "列車補給標章",
+    "context": "glossary hsr term ressha-hokyu-hyosho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ressha-hokyu-hyosho.summary",
+    "ja": "ログインのたびに星玉を受け取れる、課金のアイテム。",
+    "context": "glossary hsr term ressha-hokyu-hyosho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ressha-hokyu-hyosho.body",
+    "ja": "購入すると、30日間ログインするたびに[[stellar-jade|星玉]]90個を受け取れ、累計では2700個になる。購入時には[[oneiric-shard|往日の夢華]]も受け取れる。毎日ログインして遊ぶ予定があるプレイヤー向けと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ressha-hokyu-hyosho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[oneiric-shard|",
+      "[[stellar-jade|"
+    ]
   },
   {
     "id": "term.hsr.bleed.name",
@@ -40801,7 +42041,10 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.hsr.we-are-wildfire.body",
     "ja": "[[light-cone]]の一つで、[[path|存護]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]740、[[attack]]476、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -40852,4 +42095,4 @@ const block42: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44];

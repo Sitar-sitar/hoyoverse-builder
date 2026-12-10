@@ -613,6 +613,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.stable-node.name": {
+    "text": "安定ノード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.stable-node.summary": {
+    "text": "式輿防衛戦の挑戦の一つ。第一から第十の防衛線がある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.stable-node.body": {
+    "text": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。第一防衛線から第十防衛線までのステージがあり、ステージごとの攻略が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.eous.name": {
     "text": "イアス",
     "sourceHash": null,
@@ -1873,6 +1891,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ether-sync.name": {
+    "text": "エーテルシンクロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ether-sync.summary": {
+    "text": "一筆書きのパズルになっているギミック。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ether-sync.body": {
+    "text": "ラマニアン[[hollow|ホロウ]]などで出会うギミックで、一筆書きのパズルになっている。マップ内の場所と答えが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.eeteru-denkaieki.name": {
     "text": "エーテル電解液",
     "sourceHash": null,
@@ -3097,6 +3133,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.dodge-counter.name": {
+    "text": "回避反撃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dodge-counter.summary": {
+    "text": "極限回避に成功したあとに出せる反撃。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dodge-counter.body": {
+    "text": "[[extreme-dodge|極限回避]]に成功したあとに出せる反撃。回避反撃の最中は無敵で、[[assist-counter|支援反撃]]の入力にも使われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.external-strategy-department.name": {
     "text": "外務計策局",
     "sourceHash": null,
@@ -3291,6 +3345,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kasukanihikariwohanatsukouseki.body": {
     "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。くるくる大将軍で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-shop.name": {
+    "text": "カスタムショップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-shop.summary": {
+    "text": "ボンプのレベルアップや上限解放を行う施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-shop.body": {
+    "text": "素材を消費して、[[bangboo|ボンプ]]のレベルアップや上限解放ができる施設。解放の時期は攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5329,6 +5401,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.extreme-dodge.name": {
+    "text": "極限回避",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.extreme-dodge.summary": {
+    "text": "敵の攻撃に合わせて回避を押すと成功する回避。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.extreme-dodge.body": {
+    "text": "敵の攻撃に合わせて回避を押すと成功する。成功すると[[dodge-counter|回避反撃]]につなげられる。極限回避の瞬間はスロー演出と無敵が発生し、スロー中に通常攻撃・特殊スキルで回避反撃に派生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.perfect-assist.name": {
     "text": "極限支援",
     "sourceHash": null,
@@ -5613,6 +5703,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.quick-assist.body": {
     "text": "攻撃を受けて吹き飛ばされたときや、スキルによって発動できる支援行動。控えの[[agent]]に切り替えて攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quick-swap.name": {
+    "text": "クイックスワップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quick-swap.summary": {
+    "text": "攻撃演出中にキャラクターを切り替える技術。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quick-swap.body": {
+    "text": "操作をしなくても攻撃の演出が続いているときに、キャラクターを切り替える技術。攻略ページでは「共闘」とも呼ばれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6211,6 +6319,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gekisen-shiren-matsuro.name": {
+    "text": "激戦試練末路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekisen-shiren-matsuro.summary": {
+    "text": "50階をクリアすると隠しステージが解放される戦闘コンテンツ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekisen-shiren-matsuro.body": {
+    "text": "疑似的激戦試練の先にある挑戦で、50階をクリアすると隠しステージが解放される。51階以降は、攻撃を受けずにクリアすると[[maou-medal]]を入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.stun-specialty.name": {
     "text": "撃破",
     "sourceHash": null,
@@ -6243,6 +6369,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.gekihakitto.body": {
     "text": "撃破タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.upheaval-node.name": {
+    "text": "激変ノード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.upheaval-node.summary": {
+    "text": "式輿防衛戦の挑戦の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.upheaval-node.body": {
+    "text": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。ノードごとにルールと挑戦目標が設定され、推奨[[attribute|属性]]やエネミーに合わせた編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6999,6 +7143,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.gousha-raitaa.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの炎属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.public-phone.name": {
+    "text": "公衆電話",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.public-phone.summary": {
+    "text": "街に2か所ある、電話をかけられる場所。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.public-phone.body": {
+    "text": "街に2か所あり、電話をかけられる。ただし、用意された選択肢の中からしか選べず、報酬もないと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7903,6 +8065,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.workbench.name": {
+    "text": "作業台",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.workbench.summary": {
+    "text": "プロキシノートなどを見られる施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.workbench.body": {
+    "text": "作業台では、ゲーム内の用語解説を確認できる[[proxy|プロキシ]]ノートなどを見られる。特に戦闘ルールは、感覚で遊んでいると分かりにくい点が多く、一度読んでおくとよいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.yesterday-calls.name": {
     "text": "昨夜からの着信",
     "sourceHash": null,
@@ -8533,6 +8713,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.assist-counter.name": {
+    "text": "支援反撃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.assist-counter.summary": {
+    "text": "回避反撃とパリィ支援を同時に出す手法。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.assist-counter.body": {
+    "text": "敵の黄色い閃光が見えたタイミングで、[[dodge-counter|回避反撃]]と[[defensive-assist|パリィ支援]]をほぼ同時に出す手法。コマンドは、回避、回避反撃、交代、[[assist-follow-up|支援突撃]]の順で紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.magnetic-storm-alpha.name": {
     "text": "「磁気嵐」-壱式",
     "sourceHash": null,
@@ -9015,6 +9213,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.juusouhouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性はエーテル。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.storage-case.name": {
+    "text": "収納ケース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.storage-case.summary": {
+    "text": "ビデオ屋で提供できるビデオテープのこと。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.storage-case.body": {
+    "text": "アイテム「◯◯収納ケース」は、ビデオ屋経営で提供できるビデオテープを指す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10423,6 +10639,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.trust-event.name": {
+    "text": "信頼度イベント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.trust-event.summary": {
+    "text": "エージェントとの信頼度に応じて起こるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.trust-event.body": {
+    "text": "[[agent|エージェント]]との信頼度に関わるイベント。選択肢があり、信頼度イベントと選択肢の一覧、信頼度の上げ方、上げるメリットが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.swing-jazz.name": {
     "text": "スイング・ジャズ",
     "sourceHash": null,
@@ -11413,6 +11647,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.soul-hound-3.name": {
+    "text": "ソウルハウンドⅢ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soul-hound-3.summary": {
+    "text": "ゲームセンターで遊べる、掘り進めるゲーム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soul-hound-3.body": {
+    "text": "ゲームセンターで遊べるゲーム。掘る方向に操作して掘り進め、深く潜ることを目指す。操作方法とコツが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.soul-hounds-iii.name": {
     "text": "ソウルハウンドIII",
     "sourceHash": null,
@@ -11913,6 +12165,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.daburukuraishisu.body": {
     "text": "精鋭エネミーを2体同時に相手にする特殊な戦闘で、通常の脅威より厳しい戦いになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.double-chain.name": {
+    "text": "ダブル連携",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.double-chain.summary": {
+    "text": "特定のキャラクターの連携攻撃を2回出す手法。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.double-chain.body": {
+    "text": "特定のキャラクターの連携攻撃を2回出す手法。連携攻撃を3回つなげられるボスにのみ有効と紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14797,6 +15067,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nyankichi-medal.name": {
+    "text": "にゃんきち長官メダル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nyankichi-medal.summary": {
+    "text": "各エリアで集める収集物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nyankichi-medal.body": {
+    "text": "各エリアで集める収集物。エリアごとに、メダルの場所と入手条件が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.nyoronyorohikikaeken.name": {
     "text": "ニョロニョロ引換券",
     "sourceHash": null,
@@ -15639,6 +15927,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.butler.body": {
     "text": "編成に加えられる[[bangboo]]。作ったお茶菓子でメンバーのエネルギーを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.battle-rally.name": {
+    "text": "バトルラリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.battle-rally.summary": {
+    "text": "自走カーゴを回収しながら進める挑戦。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.battle-rally.body": {
+    "text": "自走カーゴをすべて回収すると、不足しがちな[[polychrome|ポリクローム]]と[[denny|ディニー]]を入手できる。Sランクを取るコツが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16561,6 +16867,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.vr-test-machine.name": {
+    "text": "VRテスト機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.vr-test-machine.summary": {
+    "text": "VR訓練を行うための設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.vr-test-machine.body": {
+    "text": "1章「猫の落とし物」の進行中に解放される設備。自由訓練や特化訓練が行える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.buiaipiikinkyuubotan.name": {
     "text": "VIP緊急ボタン",
     "sourceHash": null,
@@ -16615,6 +16939,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.part-break.name": {
+    "text": "部位破壊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.part-break.summary": {
+    "text": "特定の敵に一定のダメージを蓄積すると発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.part-break.body": {
+    "text": "特定の敵に一定のダメージを蓄積させることで発生する。効果とメリットは攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.booastrum.name": {
     "text": "ブーアストラム",
     "sourceHash": null,
@@ -16665,6 +17007,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.fuusatsu-skill.body": {
     "text": "一部の敵が使用するスキルで、[[eigyo|鋭御]]特性の[[counter-assist|カウンター支援]]によって押し返し、無効化できるものがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fairy-proxy-mode.name": {
+    "text": "Fairy代行モード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fairy-proxy-mode.summary": {
+    "text": "依頼で取り損ねた報酬を自動で回収する機能。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fairy-proxy-mode.body": {
+    "text": "依頼で取り損ねた報酬を自動で回収できる機能。使い方と解放条件、使えないときの原因が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18843,6 +19203,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.maizoukinpointo.body": {
     "text": "想像もつかないほどのディニーが埋もれているとされる地点で、欲しいなら運を試してみてはとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maou-medal.name": {
+    "text": "魔王メダル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maou-medal.summary": {
+    "text": "激戦試練末路の51階以降で、攻撃を受けずにクリアすると入手できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maou-medal.body": {
+    "text": "[[gekisen-shiren-matsuro]]の51階以降で、攻撃を受けずにクリアすると入手できるメダル。[[ex-special-attack|強化特殊スキル]]などによる無敵時間の扱いも攻略ページで解説されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

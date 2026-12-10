@@ -1,5 +1,9 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id":"guide.glossary.20261210b.title","ja":"用語集を3作品で拡充","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261210b.summary","ja":"勢力・素材・戦闘用語などを追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261210b.change","ja":"計134件（スターレイル41件、原神72件、ゼンレスゾーンゼロ21件）を追加し、収録数はスターレイル1468件、原神2037件、ゼンレスゾーンゼロ1232件になりました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["1232","134","1468","2037","21","41","72"]},
+  {"id":"guide.glossary.20261210b.rationale","ja":"ゲーム中の用語や素材を調べやすくするため。","context":"用語集の追加更新 rationale","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261210.title","ja":"用語集に300件を追加","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261210.summary","ja":"崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を100件ずつ追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["100"]},
   {"id":"guide.glossary.20261210.change","ja":"消耗品・素材・敵・ビデオなど300件を追加し、収録数はスターレイル1427件、原神1965件、ゼンレスゾーンゼロ1211件になりました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["300","1427","1965","1211"]},
