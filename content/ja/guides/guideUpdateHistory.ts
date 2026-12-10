@@ -1,5 +1,9 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id":"guide.glossary.20261210.title","ja":"用語集を3作品で拡充","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261210.summary","ja":"原神・スターレイル・ゼンレスゾーンゼロの用語集に、勢力・素材・戦闘用語などを追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261210.change","ja":"3作品に計148件（スターレイル41件、原神78件、ゼンレスゾーンゼロ29件）を追加し、収録数はスターレイル1368件、原神1943件、ゼンレスゾーンゼロ1140件になりました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["1140","1368","148","1943","29","41","78"]},
+  {"id":"guide.glossary.20261210.rationale","ja":"ゲーム中の用語や素材を調べやすくするため。","context":"用語集の追加更新 rationale","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261204.title","ja":"用語集の組織・勢力に関係者を追加","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261204.summary","ja":"組織・勢力の用語に、所属するキャラクターと関係者を追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261204.change","ja":"組織・勢力の用語53件（スターレイル22件、ゼンレスゾーンゼロ31件）の関連キャラクターを拡充しました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["22","31","53"]},

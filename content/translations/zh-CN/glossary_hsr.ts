@@ -379,6 +379,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.annihilation-gang.name": {
+    "text": "アナイアレイトギャング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.annihilation-gang.summary": {
+    "text": "ダリアらが名を連ねる集団。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.annihilation-gang.body": {
+    "text": "攻略ページでは、「冥火大公」アフリート、「チューナー」アカーシュ、「スクライブ」デブラ、「シャックル」カトリーナ、「ダリア」コンスタンスがメンバーとして紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.abiritipointo.name": {
     "text": "アビリティポイント",
     "sourceHash": null,
@@ -2503,6 +2521,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ekken-saikoro.name": {
+    "text": "謁見サイコロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekken-saikoro.summary": {
+    "text": "宇宙の蝗害で使う、運命ごとに効果が決まったサイコロ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekken-saikoro.body": {
+    "text": "模擬宇宙「[[swarm-disaster|宇宙の蝗害]]」で使うサイコロ。運命ごとに効果が設定されており、運命の解放条件は、チュートリアルのクリアで解放されるもの、模擬宇宙の中で条件を満たすものなどに分かれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekken-no-kiseki.name": {
+    "text": "謁見の軌跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekken-no-kiseki.summary": {
+    "text": "宇宙の蝗害で、運命ごとの効果を解放していく要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ekken-no-kiseki.body": {
+    "text": "模擬宇宙「[[swarm-disaster|宇宙の蝗害]]」で、運命ごとの効果や報酬を解放していく要素。通常のミッションと隠しミッションがあり、解放条件と報酬は攻略ページに一覧がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.edion-coin.name": {
+    "text": "エディオンコイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.edion-coin.summary": {
+    "text": "エディオンコインショップで購入する通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.edion-coin.body": {
+    "text": "エディオンコインショップで購入するアイテム。入手方法と使い道は攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ena.name": {
     "text": "エナ",
     "sourceHash": null,
@@ -2683,6 +2755,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.chrysos-heirs.name": {
+    "text": "黄金裔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chrysos-heirs.summary": {
+    "text": "タイタンの神権を担う者たちの呼び名。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chrysos-heirs.body": {
+    "text": "オンパロスで、タイタンの神権を担う者たちを指す呼び名。攻略ページでは、黄金裔ごとに担う神権（例: 紛争のタイタン、詭術のタイタン、死のタイタン）が一覧にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ougon-ei-no-tsubo.name": {
     "text": "黄金裔の壺",
     "sourceHash": null,
@@ -2859,6 +2949,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ougon-no-haniikeeki.body": {
     "text": "次の戦闘に入る時、味方全体のHPをそれぞれ最大HPの24%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oneiric-shard.name": {
+    "text": "往日の夢華",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oneiric-shard.summary": {
+    "text": "課金で購入する、星玉に変換して使える通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oneiric-shard.body": {
+    "text": "課金で購入する通貨。星玉に変換して使うことが多く、列車補給標章など他の課金アイテムと価格や単価を比べた解説が攻略ページにある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3075,6 +3183,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.origami-no-keeki.body": {
     "text": "次の戦闘で味方全体の速度を8%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.origami-bird.name": {
+    "text": "折り紙の小鳥",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.origami-bird.summary": {
+    "text": "マップ上に配置された収集物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.origami-bird.body": {
+    "text": "マップごとに配置された収集物。場所の一覧と、集めたときの報酬が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3363,6 +3489,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.trailblaze-continuance.body": {
     "text": "[[trailblaze-mission|開拓クエスト]]に関連する物語を描くクエストの区分。公式のお知らせでは[[penacony|ピノコニー]]や[[xianzhou-luofu|仙舟「羅浮」]]を舞台とした幕間が紹介されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaitaku-kouro.name": {
+    "text": "開拓行路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaitaku-kouro.summary": {
+    "text": "これまでのストーリーを振り返れる機能。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kaitaku-kouro.body": {
+    "text": "これまでのストーリーを振り返る機能。時系列順にサブタイトルとバナーが並び、選ぶとあらすじを確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3727,6 +3871,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kakuritsu-museum.name": {
+    "text": "確率ミュージアム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kakuritsu-museum.summary": {
+    "text": "暉長石号に展示して専用のバフを得られる展示品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kakuritsu-museum.body": {
+    "text": "暉長石号に設置できる展示品。台座は船内に計8か所あり、台座に展示したコレクションに応じて、それぞれ別のバフを得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.something-irreplaceable.name": {
     "text": "かけがえのないもの",
     "sourceHash": null,
@@ -3867,6 +4029,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.glimmering-core.body": {
     "text": "育成に使う★3素材。均衡Lv.2に達した後、一部の[[fragmentum]]造物のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.custom-saikoro.name": {
+    "text": "カスタムサイコロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.custom-saikoro.summary": {
+    "text": "「黄金と機械」で、移動のたびにバフを与える要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.custom-saikoro.body": {
+    "text": "模擬宇宙「[[gold-and-gears|黄金と機械]]」のステージ攻略で、別のエリアへ向かうときに、全6種からランダムにバフ効果を与える要素。宇宙の蝗害の[[ekken-saikoro]]に似た性質を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wind-element.name": {
+    "text": "風属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wind-element.summary": {
+    "text": "七つの属性の一つ。弱点撃破で風化が発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wind-element.body": {
+    "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[wind-shear]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4047,6 +4245,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.never-forget-her-flame.body": {
     "text": "[[light-cone]]の一つで、[[path|虚無]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1164、[[attack]]529、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lightning-element.name": {
+    "text": "雷属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lightning-element.summary": {
+    "text": "七つの属性の一つ。弱点撃破で感電が発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lightning-element.body": {
+    "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[shock]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5185,6 +5401,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.zone.name": {
+    "text": "境界",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zone.summary": {
+    "text": "フィールド上に同時に一つしか展開できない専用のバフ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zone.body": {
+    "text": "一部のキャラクターが持つ専用のバフ効果。展開するとフィールドの見た目が変わり、同時に展開できるのは一つだけで、境界がすでにあるときは他の境界スキルを発動できない。上書きはできないため、境界を持つキャラクターは一つのパーティに1人にするのが基本とされている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.buff.name": {
     "text": "強化状態",
     "sourceHash": null,
@@ -5743,6 +5977,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.imaginary-element.name": {
+    "text": "虚数属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.imaginary-element.summary": {
+    "text": "七つの属性の一つ。弱点撃破で禁錮が発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.imaginary-element.body": {
+    "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[imprisonment]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kyosuunokareha.name": {
     "text": "虚数の枯れ葉",
     "sourceHash": null,
@@ -6283,6 +6535,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.kumo-no-shima-eki.name": {
+    "text": "雲の島駅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kumo-no-shima-eki.summary": {
+    "text": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kumo-no-shima-eki.body": {
+    "text": "二相楽園で探索できるエリアの一つ。攻略ページには、雲の島駅の宝箱（戦利品）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.clock-studios-theme-park.name": {
     "text": "クラークフィルムランド",
     "sourceHash": null,
@@ -6315,6 +6585,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kurashikku-suraada.body": {
     "text": "次の戦闘で味方全体の攻撃力を10%と120上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grafie-gakuin.name": {
+    "text": "グラフィエ学院",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grafie-gakuin.summary": {
+    "text": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grafie-gakuin.body": {
+    "text": "二相楽園で探索できるエリアの一つ。攻略ページには、グラフィエ学院の宝箱（戦利品）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6441,6 +6729,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kurokku-piza-ichi-hooru.body": {
     "text": "次の戦闘で味方全体の速度を16%上げ、与ダメージを8%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockboy-no-zou.name": {
+    "text": "クロックボーイの像",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockboy-no-zou.summary": {
+    "text": "クロックマネーをアイテムに交換できる像。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockboy-no-zou.body": {
+    "text": "クロックマネーを納品することで、星玉や経験値アイテムと交換できる像。クロックマネーはピノコニーの宝箱などで手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7543,6 +7849,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ice-element.name": {
+    "text": "氷属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ice-element.summary": {
+    "text": "七つの属性の一つ。弱点撃破で凍結が発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ice-element.body": {
+    "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[frozen]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.koorinoshin.name": {
     "text": "氷の芯",
     "sourceHash": null,
@@ -8115,6 +8439,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.final-victor.body": {
     "text": "[[path|巡狩]]のキャラクターが効果を発動できる[[light-cone]]。[[attack]]が上がる。装備者が会心を出すと、そのターン中に[[crit-dmg]]を伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.skaracabaz.name": {
+    "text": "砕星王虫・スキャラカバズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.skaracabaz.summary": {
+    "text": "取り巻きの虫を従えるボス。量子属性への耐性を持つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.skaracabaz.body": {
+    "text": "蝕蟄虫や次蟄虫を従えて戦うボス。幕間「只人と神の栄冠」や歴戦余韻「星を蝕む往日の面影」で戦う。量子耐性と量子もつれへの抵抗を持ち、範囲攻撃が得意なアタッカーを用意するとよいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9415,6 +9757,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ten-stonehearts.name": {
+    "text": "十の石心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-stonehearts.summary": {
+    "text": "スターピースカンパニーの戦略投資部に属するエリート集団。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-stonehearts.body": {
+    "text": "[[interastral-peace-corporation|スターピースカンパニー]]の戦略投資部のリーダー、ダイヤモンドが創設した集団。メンバーはダイヤモンドが直々に抜擢し、それぞれに「基石」という身分証を授けている。メンバーにはダイヤモンド、アベンチュリン、トパーズ、ジェイド、オパール、パール、スギライト、アゲート、オブシディアン、サファイア、アンバーが挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.aventurine-of-stratagems.name": {
     "text": "「十の石心」博戯の砂金石",
     "sourceHash": null,
@@ -9883,6 +10243,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.summon.name": {
+    "text": "召喚物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.summon.summary": {
+    "text": "スキルで呼び出され、自分のターンで自動攻撃する存在。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.summon.body": {
+    "text": "召喚系スキルで呼び出される存在。他のキャラクターと同じようにタイムラインに並び、自身のターンが来ると自動で攻撃する。召喚物ごとに独自の[[speed|速度]]があり、味方の速度バフや行動順を早める効果の対象にはならない。ただし、一部のキャラクターは召喚物の行動順を早められる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shousetsu-shuushuu.name": {
+    "text": "章節収集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shousetsu-shuushuu.summary": {
+    "text": "宇宙の蝗害の解放進行度を表す要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shousetsu-shuushuu.body": {
+    "text": "模擬宇宙「[[swarm-disaster|宇宙の蝗害]]」の解放進行度にあたる要素。章節ごとに、必要な謁見の軌跡のポイントとクリアすべき次元界が設定されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.worldbreaker-blade.name": {
     "text": "浄世の刃切",
     "sourceHash": null,
@@ -10257,6 +10653,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.calamity-heralding-death.body": {
     "text": "ボスエネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinkei-network.name": {
+    "text": "神経ネットワーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinkei-network.summary": {
+    "text": "「黄金と機械」の内部限定で得られる強化要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shinkei-network.body": {
+    "text": "模擬宇宙「[[gold-and-gears|黄金と機械]]」の内部限定で得られる、キャラクターの強化要素。ステージのクリアで得られるポイント「神経インパルス」を使って解放する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12043,6 +12457,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sensei-city.name": {
+    "text": "千星シティ-セントラルエリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sensei-city.summary": {
+    "text": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sensei-city.body": {
+    "text": "二相楽園で探索できるエリアの一つ。攻略ページには、千星シティ-セントラルエリアの宝箱（戦利品）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.zenchibukuro.name": {
     "text": "全知袋",
     "sourceHash": null,
@@ -13641,6 +14073,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.charge.body": {
     "text": "一部の能力には、条件を満たすと特殊なチャージを獲得するものがある。獲得方法、上限、消費先は能力によって異なるため、各能力の説明を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chakusou-circuit.name": {
+    "text": "着想サーキット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chakusou-circuit.summary": {
+    "text": "階差宇宙の内部限定で得られる強化要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chakusou-circuit.body": {
+    "text": "[[divergent-universe|階差宇宙]]の内部だけで得られる、キャラクターの強化要素。階差宇宙のクリアでもらえるポイントで解放する。周回を楽にするほか、高難易度の要素である「閾値プロトコル」を攻略する際にも役立つと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16075,6 +16525,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nijigen-city.name": {
+    "text": "二次元シティ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nijigen-city.summary": {
+    "text": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nijigen-city.body": {
+    "text": "二相楽園で探索できるエリアの一つ。攻略ページには、二次元シティの宝箱（戦利品）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.planarcadia.name": {
     "text": "二相楽園",
     "sourceHash": null,
@@ -16363,6 +16831,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nomon-tower.name": {
+    "text": "ノーモンタワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nomon-tower.summary": {
+    "text": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nomon-tower.body": {
+    "text": "二相楽園で探索できるエリアの一つ。攻略ページには、ノーモンタワーの宝箱（戦利品）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.paatsu.name": {
     "text": "パーツ",
     "sourceHash": null,
@@ -16503,6 +16989,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.painappuru.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、累計5個のエリアに入った後に壊れ、その時すべての味方が残りHPの99%を失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bounce.name": {
+    "text": "バウンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bounce.summary": {
+    "text": "ランダムな敵に複数回ヒットする多段攻撃。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bounce.body": {
+    "text": "ランダムな敵に複数回ヒットするスキルの攻撃方式。敵が1体だけのボス戦では、すべてが確定でボスに命中するため、弱点を突けば[[toughness]]を効率よく削れる。一方、弱点の異なる複数の敵がいる戦闘では的がばらけやすい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16989,6 +17493,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hanabi-korekusyon-ningyou.body": {
     "text": "次の戦闘で味方全体の会心ダメージを36%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.buff-removal.name": {
+    "text": "バフ解除",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.buff-removal.summary": {
+    "text": "敵が持つバフを取り除く効果。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.buff-removal.body": {
+    "text": "敵が得ているバフを解除する効果。解除できるバフの数や対象はスキルごとに異なり、攻略ページには、バフ解除スキルを持つキャラクターの一覧がまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pub-world-end.name": {
+    "text": "パブ「ワールドエンド」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pub-world-end.summary": {
+    "text": "二相楽園のエリア。宝箱の場所がまとめられている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pub-world-end.body": {
+    "text": "二相楽園で探索できるエリアの一つ。攻略ページには、パブ「ワールドエンド」の宝箱（戦利品）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17605,6 +18145,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hankyou-kousaku.name": {
+    "text": "反響交錯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyou-kousaku.summary": {
+    "text": "他の運命の効果を引き継ぐ反響構音。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hankyou-kousaku.body": {
+    "text": "模擬宇宙で、メインに選んだ運命とは別の運命の効果を引き継ぐ反響構音。たとえば巡狩の運命は速度と攻撃力に作用するが、豊穣の運命と合わせると回復効果が追加される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukousakuashimotonotoppuu.name": {
     "text": "反響交錯：足元の突風",
     "sourceHash": null,
@@ -18217,6 +18775,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.bansoku-kikuushu-kijaku.name": {
+    "text": "万色帰空主、帰寂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bansoku-kikuushu-kijaku.summary": {
+    "text": "「汽笛は轟く、帰寂のさなかに」で戦うボス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bansoku-kikuushu-kijaku.body": {
+    "text": "「汽笛は轟く、帰寂のさなかに」で戦うボス。弱点と耐性、おすすめのパーティが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hanshyokunofuurou.name": {
     "text": "繁殖の封蝋",
     "sourceHash": null,
@@ -18555,6 +19131,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hikyuusosi.body": {
     "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料では、所持する「巡狩」の祝福1つにつき、キャラの速度が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pixel-coin.name": {
+    "text": "ピクセルコイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pixel-coin.summary": {
+    "text": "二次元シティのショップなどで使う通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pixel-coin.body": {
+    "text": "二次元シティのショップで使うアイテム。使い道、集め方、効率的な集め方が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18973,6 +19567,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hiwa.name": {
+    "text": "秘話",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hiwa.summary": {
+    "text": "「黄金と機械」で集める、物語に関わる記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hiwa.body": {
+    "text": "模擬宇宙「[[gold-and-gears|黄金と機械]]」で集める要素。「発端・スターピースカンパニー」や「発端・機械帝国」といった派生があり、報酬と効率の良い周回方法が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fly-into-a-pink-tomorrow.name": {
     "text": "ピンク色の明日へ",
     "sourceHash": null,
@@ -19365,6 +19977,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.cornucopia.body": {
     "text": "[[path|豊穣]]のキャラクターが効果を発動できる[[light-cone]]。装備者が[[skill]]や[[ultimate]]を使ったとき、[[outgoing-healing-boost]]を増やす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.physical-element.name": {
+    "text": "物理属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.physical-element.summary": {
+    "text": "七つの属性の一つ。弱点撃破で裂創が発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.physical-element.body": {
+    "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[bleed]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20539,6 +21169,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fire-element.name": {
+    "text": "炎属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fire-element.summary": {
+    "text": "七つの属性の一つ。弱点撃破で燃焼が発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fire-element.body": {
+    "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[burn]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.flamespawn.name": {
     "text": "炎の造物",
     "sourceHash": null,
@@ -20665,6 +21313,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ponpoko-tsushin.name": {
+    "text": "ぽんぽこ通信",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ponpoko-tsushin.summary": {
+    "text": "ゴシップサイトを運営する要素。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ponpoko-tsushin.body": {
+    "text": "ぽんぽこポータルでの新規投稿や、トレンドまとめでのトレンド調査を行うと、内容に応じて登録者が増える。登録者を3人獲得するごとにレベル（販売計画）が1上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.honrounoduuranouchyou.name": {
     "text": "奔狼の都藍王朝",
     "sourceHash": null,
@@ -20679,6 +21345,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.honrounoduuranouchyou.body": {
     "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると味方の追加攻撃で「勲功」がたまり、層に応じて追加攻撃の与ダメージが上がり、5層で会心ダメージも上がる。入手場所は階差宇宙・永遠の喜劇とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.maigo-pooman.name": {
+    "text": "迷子のプーマン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.maigo-pooman.summary": {
+    "text": "戦闘中に乱入するボーナスモンスター。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.maigo-pooman.body": {
+    "text": "フィールドのモンスターと戦うときに、ランダムで乱入するボーナスモンスター。次元プーマンと同様に、一定のターン以内に倒せないと逃げられてしまう。討伐報酬が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23203,6 +23887,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.quantum-element.name": {
+    "text": "量子属性",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.quantum-element.summary": {
+    "text": "七つの属性の一つ。弱点撃破でもつれが発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.quantum-element.body": {
+    "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[entanglement]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ryoushinosazanami.name": {
     "text": "量子のさざ波",
     "sourceHash": null,
@@ -23289,6 +23991,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.rin-enhyousen.body": {
     "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rinkai-houteishiki.name": {
+    "text": "臨界方程式",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rinkai-houteishiki.summary": {
+    "text": "階差宇宙で、同じ運命の祝福を16種集めると解放される効果。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rinkai-houteishiki.body": {
+    "text": "[[divergent-universe|階差宇宙]]で、1回の攻略中に同じ運命の祝福を16種集めると解放できる効果。運命ごとに臨界方程式があり、同時に解放できるのは1回の攻略につき一つだけ。使うには、あらかじめ[[chakusou-circuit]]で機能を解放しておく必要がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23595,6 +24315,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.resshasupesharukeimaiyuen.body": {
     "text": "秘技PTを4回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ressha-hokyu-hyosho.name": {
+    "text": "列車補給標章",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ressha-hokyu-hyosho.summary": {
+    "text": "ログインのたびに星玉を受け取れる、課金のアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ressha-hokyu-hyosho.body": {
+    "text": "購入すると、30日間ログインするたびに星玉90個を受け取れ、累計では2700個になる。購入時には往日の夢華も受け取れる。毎日ログインして遊ぶ予定があるプレイヤー向けと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

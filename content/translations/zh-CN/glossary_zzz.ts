@@ -235,6 +235,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hamster-cage.name": {
+    "text": "アクセサリ「ハムスターケージ」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hamster-cage.summary": {
+    "text": "エージェントの高等スキルを上げるのに必要な貴重アイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hamster-cage.body": {
+    "text": "エージェントの高等スキルを上げるのに必要な貴重アイテム。エリーファンドで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.devilboo.name": {
     "text": "アクマデボンプ",
     "sourceHash": null,
@@ -591,6 +609,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.anzenneria.body": {
     "text": "外部の危険と悪意を遮断したエリアで、時間をかけて回復するとストレス値をダウンできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.stable-node.name": {
+    "text": "安定ノード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.stable-node.summary": {
+    "text": "式輿防衛戦の挑戦の一つ。第一から第十の防衛線がある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.stable-node.body": {
+    "text": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。第一防衛線から第十防衛線までのステージがあり、ステージごとの攻略が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1639,6 +1675,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ether-sync.name": {
+    "text": "エーテルシンクロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ether-sync.summary": {
+    "text": "一筆書きのパズルになっているギミック。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ether-sync.body": {
+    "text": "ラマニアンホロウなどで出会うギミックで、一筆書きのパズルになっている。マップ内の場所と答えが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.eeteru-denkaieki.name": {
     "text": "エーテル電解液",
     "sourceHash": null,
@@ -2593,6 +2647,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kaiki-ryodan.name": {
+    "text": "怪奇旅団",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaiki-ryodan.summary": {
+    "text": "ゲームセンターで遊べるゲームの一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaiki-ryodan.body": {
+    "text": "ゲームセンターで遊べるゲーム。リンとアキラを解放する方法や、高得点のコツ、マルチプレイの遊び方が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gaikokkakuaamaa.name": {
     "text": "外骨格アーマー",
     "sourceHash": null,
@@ -2697,6 +2769,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.evasive-assist.body": {
     "text": "敵の攻撃に合わせて控えの味方へ交代し、攻撃を回避する支援行動。発動後は条件に応じて[[assist-follow-up]]につなげられる。[[defensive-assist]]とは異なる支援行動。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dodge-counter.name": {
+    "text": "回避反撃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dodge-counter.summary": {
+    "text": "極限回避に成功したあとに出せる反撃。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dodge-counter.body": {
+    "text": "極限回避に成功したあとに出せる反撃。回避反撃の最中は無敵で、[[assist-counter|支援反撃]]の入力にも使われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2895,6 +2985,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kasukanihikariwohanatsukouseki.body": {
     "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。くるくる大将軍で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-shop.name": {
+    "text": "カスタムショップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-shop.summary": {
+    "text": "ボンプのレベルアップや上限解放を行う施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.custom-shop.body": {
+    "text": "素材を消費して、ボンプのレベルアップや上限解放ができる施設。解放の時期は攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4789,6 +4897,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.extreme-dodge.name": {
+    "text": "極限回避",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.extreme-dodge.summary": {
+    "text": "敵の攻撃に合わせて回避を押すと成功する回避。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.extreme-dodge.body": {
+    "text": "敵の攻撃に合わせて回避を押すと成功する。成功すると回避反撃につなげられる。極限回避の発動で「極限視界」に入る効果を持つ装備もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.perfect-assist.name": {
     "text": "極限支援",
     "sourceHash": null,
@@ -5055,6 +5181,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.quick-assist.body": {
     "text": "攻撃を受けて吹き飛ばされたときや、スキルによって発動できる支援行動。控えの[[agent]]に切り替えて攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quick-swap.name": {
+    "text": "クイックスワップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quick-swap.summary": {
+    "text": "攻撃演出中にキャラクターを切り替える技術。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.quick-swap.body": {
+    "text": "操作をしなくても攻撃の演出が続いているときに、キャラクターを切り替える技術。攻略ページでは「共闘」とも呼ばれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5617,6 +5761,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gekisen-shiren-matsuro.name": {
+    "text": "激戦試練末路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekisen-shiren-matsuro.summary": {
+    "text": "50階をクリアすると隠しステージが解放される戦闘コンテンツ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekisen-shiren-matsuro.body": {
+    "text": "疑似的激戦試練の先にある挑戦で、50階をクリアすると隠しステージが解放される。51階以降は、攻撃を受けずにクリアすると[[maou-medal]]を入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.stun-specialty.name": {
     "text": "撃破",
     "sourceHash": null,
@@ -5649,6 +5811,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.gekihakitto.body": {
     "text": "撃破タイプの[[w-engine]]のレベル上限を20まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.upheaval-node.name": {
+    "text": "激変ノード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.upheaval-node.summary": {
+    "text": "式輿防衛戦の挑戦の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.upheaval-node.body": {
+    "text": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。ノードごとにルールと挑戦目標が設定され、推奨属性やエネミーに合わせた編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6243,6 +6423,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.gousha-raitaa.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの炎属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.public-phone.name": {
+    "text": "公衆電話",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.public-phone.summary": {
+    "text": "街に2か所ある、電話をかけられる場所。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.public-phone.body": {
+    "text": "街に2か所あり、電話をかけられる。ただし、用意された選択肢の中からしか選べず、報酬もないと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7111,6 +7309,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.workbench.name": {
+    "text": "作業台",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.workbench.summary": {
+    "text": "プロキシノートなどを見られる施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.workbench.body": {
+    "text": "作業台では、ゲーム内の用語解説を確認できるプロキシノートなどを見られる。特に戦闘ルールは、感覚で遊んでいると分かりにくい点が多く、一度読んでおくとよいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.yesterday-calls.name": {
     "text": "昨夜からの着信",
     "sourceHash": null,
@@ -7453,6 +7669,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.echo-signal.name": {
+    "text": "残響シグナル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.echo-signal.summary": {
+    "text": "交換で使うシグナル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.echo-signal.body": {
+    "text": "交換で使うアイテム。入手方法、交換のおすすめ、ラインナップの更新時期が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.reverb-mark-ii.name": {
     "text": "「残響」-Ⅱ型",
     "sourceHash": null,
@@ -7701,6 +7935,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.assist-follow-up.body": {
     "text": "[[defensive-assist]]や[[evasive-assist]]の後に、所定の操作で発動する攻撃。操作や効果は[[agent]]のスキル説明を確認する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.assist-counter.name": {
+    "text": "支援反撃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.assist-counter.summary": {
+    "text": "回避反撃とパリィ支援を同時に出す手法。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.assist-counter.body": {
+    "text": "敵の黄色い閃光が見えたタイミングで、回避反撃とパリィ支援をほぼ同時に出す手法。コマンドは、回避、回避反撃、交代、支援突撃の順で紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8151,6 +8403,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.juusouhouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性はエーテル。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.storage-case.name": {
+    "text": "収納ケース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.storage-case.summary": {
+    "text": "ビデオ屋で提供できるビデオテープのこと。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.storage-case.body": {
+    "text": "アイテム「◯◯収納ケース」は、ビデオ屋経営で提供できるビデオテープを指す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9487,6 +9757,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.trust-event.name": {
+    "text": "信頼度イベント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.trust-event.summary": {
+    "text": "エージェントとの信頼度に応じて起こるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.trust-event.body": {
+    "text": "エージェントとの信頼度に関わるイベント。選択肢があり、信頼度イベントと選択肢の一覧、信頼度の上げ方、上げるメリットが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.swing-jazz.name": {
     "text": "スイング・ジャズ",
     "sourceHash": null,
@@ -10369,6 +10657,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.soul-hound-3.name": {
+    "text": "ソウルハウンドⅢ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soul-hound-3.summary": {
+    "text": "ゲームセンターで遊べる、掘り進めるゲーム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soul-hound-3.body": {
+    "text": "ゲームセンターで遊べるゲーム。掘る方向に操作して掘り進め、深く潜ることを目指す。操作方法とコツが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.soul-rock.name": {
     "text": "ソウル・ロック",
     "sourceHash": null,
@@ -10833,6 +11139,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.daburukuraishisu.body": {
     "text": "精鋭エネミーを2体同時に相手にする特殊な戦闘で、通常の脅威より厳しい戦いになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.double-chain.name": {
+    "text": "ダブル連携",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.double-chain.summary": {
+    "text": "特定のキャラクターの連携攻撃を2回出す手法。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.double-chain.body": {
+    "text": "特定のキャラクターの連携攻撃を2回出す手法。連携攻撃を3回つなげられるボスにのみ有効と紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11805,6 +12129,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.teyuupoondesutoroiyaa.body": {
     "text": "「機械」に分類される[[enemies|敵対ターゲット]]。弱点は電気・風。耐性は炎。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.typhon-destroyer.name": {
+    "text": "テューポーン・デストロイヤー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.typhon-destroyer.summary": {
+    "text": "危局強襲戦で戦うボスの一体。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.typhon-destroyer.body": {
+    "text": "危局強襲戦で戦うボス。編成とバフ、操作スコアの取り方が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13573,6 +13915,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nyankichi-medal.name": {
+    "text": "にゃんきち長官メダル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nyankichi-medal.summary": {
+    "text": "各エリアで集める収集物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nyankichi-medal.body": {
+    "text": "各エリアで集める収集物。エリアごとに、メダルの場所と入手条件が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.nyoronyorohikikaeken.name": {
     "text": "ニョロニョロ引換券",
     "sourceHash": null,
@@ -14379,6 +14739,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.butler.body": {
     "text": "編成に加えられる[[bangboo]]。作ったお茶菓子でメンバーのエネルギーを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.battle-rally.name": {
+    "text": "バトルラリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.battle-rally.summary": {
+    "text": "自走カーゴを回収しながら進める挑戦。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.battle-rally.body": {
+    "text": "自走カーゴをすべて回収すると、不足しがちなポリクロームとディニーを入手できる。Sランクを取るコツが攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15211,6 +15589,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.vr-test-machine.name": {
+    "text": "VRテスト機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.vr-test-machine.summary": {
+    "text": "VR訓練を行うための設備。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.vr-test-machine.body": {
+    "text": "1章「猫の落とし物」の進行中に解放される設備。自由訓練や特化訓練が行える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.buiaipiikinkyuubotan.name": {
     "text": "VIP緊急ボタン",
     "sourceHash": null,
@@ -15265,6 +15661,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.part-break.name": {
+    "text": "部位破壊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.part-break.summary": {
+    "text": "特定の敵に一定のダメージを蓄積すると発生する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.part-break.body": {
+    "text": "特定の敵に一定のダメージを蓄積させることで発生する。効果とメリットは攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.booastrum.name": {
     "text": "ブーアストラム",
     "sourceHash": null,
@@ -15315,6 +15729,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.fuusatsu-skill.body": {
     "text": "一部の敵が使用するスキルで、[[eigyo|鋭御]]特性の[[counter-assist|カウンター支援]]によって押し返し、無効化できるものがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fairy-proxy-mode.name": {
+    "text": "Fairy代行モード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fairy-proxy-mode.summary": {
+    "text": "依頼で取り損ねた報酬を自動で回収する機能。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fairy-proxy-mode.body": {
+    "text": "依頼で取り損ねた報酬を自動で回収できる機能。使い方と解放条件、使えないときの原因が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17209,6 +17641,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.pompey.name": {
+    "text": "ポンペイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pompey.summary": {
+    "text": "危局強襲戦で戦うボスの一体。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pompey.body": {
+    "text": "危局強襲戦で戦うボス。弱点や耐性、ダメージスコアの目安、おすすめの編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bonbon-cannon.name": {
     "text": "ボンボンキャノン",
     "sourceHash": null,
@@ -17263,6 +17713,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.maou-medal.name": {
+    "text": "魔王メダル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maou-medal.summary": {
+    "text": "激戦試練末路の51階以降で、攻撃を受けずにクリアすると入手できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maou-medal.body": {
+    "text": "[[gekisen-shiren-matsuro]]の51階以降で、攻撃を受けずにクリアすると入手できるメダル。強化特殊スキルなどによる無敵時間の扱いも攻略ページで解説されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.makimodoshi.name": {
     "text": "「巻き戻し」",
     "sourceHash": null,
@@ -17277,6 +17745,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.makimodoshi.body": {
     "text": "時間は不可逆だが、ここでは必要に応じてビデオテープを巻き戻すことができるという出来事で、Fairyに再生速度を上げてもらうこともできるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mach-25.name": {
+    "text": "マッハ25",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mach-25.summary": {
+    "text": "左右に移動しながら障害物を避けるゲーム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mach-25.body": {
+    "text": "ゲームセンターで遊べるゲーム。左右に移動しながら障害物を避ける。高得点のコツやキャラクターの開放条件が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17547,6 +18033,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.miazumanohomonomukurosasori.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・物理。耐性は炎。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miasma-fiend.name": {
+    "text": "ミアズマ・フィーンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miasma-fiend.summary": {
+    "text": "ミアズマに関わる敵。危局強襲戦などで戦う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.miasma-fiend.body": {
+    "text": "ミアズマに関わる敵。攻略ページには、ギミックの攻略とパーティ編成が整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19059,6 +19563,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.yokuseiburesuretto.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルの発動時、チーム全体が活性を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aftermath-signal.name": {
+    "text": "余波シグナル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aftermath-signal.summary": {
+    "text": "交換で使うシグナル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aftermath-signal.body": {
+    "text": "交換で使うアイテム。おすすめの交換先、入手方法、ラインナップの更新時期が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

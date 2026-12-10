@@ -1,5 +1,9 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261210.title": {"text":"用語集を3作品で拡充","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261210.summary": {"text":"原神・スターレイル・ゼンレスゾーンゼロの用語集に、勢力・素材・戦闘用語などを追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261210.change": {"text":"3作品に計148件（スターレイル41件、原神78件、ゼンレスゾーンゼロ29件）を追加し、収録数はスターレイル1368件、原神1943件、ゼンレスゾーンゼロ1140件になりました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261210.rationale": {"text":"ゲーム中の用語や素材を調べやすくするため。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261204.title": {"text":"用語集の組織・勢力に関係者を追加","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261204.summary": {"text":"組織・勢力の用語に、所属するキャラクターと関係者を追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261204.change": {"text":"組織・勢力の用語53件（スターレイル22件、ゼンレスゾーンゼロ31件）の関連キャラクターを拡充しました。","sourceHash":null,"origin":"legacy","review":"pending"},

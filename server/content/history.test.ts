@@ -18,26 +18,26 @@ import { adoptHistoryRecords } from "../../scripts/content/adoptHistoryRecords";
 
 describe("fixed history authoring", () => {
   it("keeps every event and later paragraph attached to its stable references", () => {
-    expect(historyRecords).toHaveLength(47);
+    expect(historyRecords).toHaveLength(48);
     const projected = staticHistoryEvents();
-    expect(projected.siteEvents).toHaveLength(38);
+    expect(projected.siteEvents).toHaveLength(39);
     expect(projected.siteEvents.slice(0, 4).map(event => event.date)).toEqual([
+      "2026-12-10T00:00:00+09:00",
       "2026-12-04T00:00:00+09:00",
       "2026-12-03T18:00:00+09:00",
       "2026-12-03T12:00:00+09:00",
-      "2026-12-03T06:00:00+09:00",
     ]);
-    expect(projected.siteEvents[0]).toMatchObject({ title: "用語集の組織・勢力に関係者を追加", games: ["hsr", "zzz"], changes: ["組織・勢力の用語53件（スターレイル22件、ゼンレスゾーンゼロ31件）の関連キャラクターを拡充しました。", "図鑑にいない人物の名前も、関連キャラクター欄に表示するようにしました。"] });
-    expect(projected.siteEvents[1]).toMatchObject({ title: "原神の用語集を更新", games: ["genshin"], changes: ["原神に100件を追加し、収録数はスターレイル1327件、原神1865件、ゼンレスゾーンゼロ1111件になりました。"] });
-    expect(projected.siteEvents.slice(17, 21).map(event => event.date)).toEqual([
+    expect(projected.siteEvents[1]).toMatchObject({ title: "用語集の組織・勢力に関係者を追加", games: ["hsr", "zzz"], changes: ["組織・勢力の用語53件（スターレイル22件、ゼンレスゾーンゼロ31件）の関連キャラクターを拡充しました。", "図鑑にいない人物の名前も、関連キャラクター欄に表示するようにしました。"] });
+    expect(projected.siteEvents[2]).toMatchObject({ title: "原神の用語集を更新", games: ["genshin"], changes: ["原神に100件を追加し、収録数はスターレイル1327件、原神1865件、ゼンレスゾーンゼロ1111件になりました。"] });
+    expect(projected.siteEvents.slice(18, 22).map(event => event.date)).toEqual([
       "2026-11-18T08:32:00+09:00",
       "2026-11-17T23:48:00+09:00",
       "2026-11-15T13:56:00+09:00",
       "2026-11-15T10:57:00+09:00",
     ]);
-    expect(projected.siteEvents[19]).toMatchObject({ title: "用語集を公開", games: ["hsr"] });
-    expect(projected.siteEvents[15]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"] });
-    expect(projected.siteEvents[16]).toMatchObject({ title: "用語集の収録内容を拡充", games: ["hsr", "genshin", "zzz"], changes: ["原神の用語を20件追加し、3ゲームの用語集を利用できます。"] });
+    expect(projected.siteEvents[20]).toMatchObject({ title: "用語集を公開", games: ["hsr"] });
+    expect(projected.siteEvents[16]).toMatchObject({ title: "3ゲームの用語集を更新", games: ["hsr", "genshin", "zzz"] });
+    expect(projected.siteEvents[17]).toMatchObject({ title: "用語集の収録内容を拡充", games: ["hsr", "genshin", "zzz"], changes: ["原神の用語を20件追加し、3ゲームの用語集を利用できます。"] });
     expect(
       Object.values(projected.characterEvents)
         .flatMap(game => Object.values(game!))
