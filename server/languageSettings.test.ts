@@ -45,7 +45,7 @@ describe("公開言語設定", () => {
     });
     await caller("admin").publish({ enabledLanguages: ["ja"] });
     expect(await caller().settings()).toEqual({ enabledLanguages: ["ja"] });
-  });
+  }, 20_000); // 全コンテンツの準備状況を数えるため、収録数の増加で既定の5秒を超える
   it("保存失敗を成功として返さない", async () => {
     mocks.upsertDisplaySettings.mockRejectedValue(new Error("offline"));
     await expect(caller("admin").publish({ enabledLanguages: ["ja"] })).rejects.toMatchObject({ code: "INTERNAL_SERVER_ERROR" });

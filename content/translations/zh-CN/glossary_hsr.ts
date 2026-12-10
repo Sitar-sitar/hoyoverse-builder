@@ -19,6 +19,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.aeon-balloon.name": {
+    "text": "星神バルーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aeon-balloon.summary": {
+    "text": "秘技ポイントを3回復する消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aeon-balloon.body": {
+    "text": "秘技ポイントを3回復する消耗品。海浜公園で売られる、星神をかたどった風船である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.this-love-forever.name": {
     "text": "愛はいま永遠に",
     "sourceHash": null,
@@ -123,6 +141,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.subspace-asc-center.body": {
     "text": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[speed]]が6%上がる。条件を満たしたときに追加で得られる効果もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.access-card.name": {
+    "text": "アクセスカード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.access-card.summary": {
+    "text": "ヘルタの収蔵区画にある遺物宝箱を開けるカード。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.access-card.body": {
+    "text": "ヘルタの収蔵区画にある遺物宝箱を開けるカード。イベント「奇物宝庫トレジャー」で手に入り、安全レベルの高い収蔵品を開放できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -915,6 +951,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.those-many-springs.body": {
     "text": "[[light-cone]]の一つで、[[path|虚無]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]582、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-lightdust.name": {
+    "text": "遺失光塵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-lightdust.summary": {
+    "text": "遺物経験値を100得られる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-lightdust.body": {
+    "text": "遺物経験値を100得られる強化素材。裂界から広がる微かな光の塵で、文明の情報を記録しているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-gold-fragment.name": {
+    "text": "遺失砕金",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-gold-fragment.summary": {
+    "text": "遺物経験値を500得られる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-gold-fragment.body": {
+    "text": "遺物経験値を500得られる強化素材。裂界の塵を集めたいびつな塊で、条件が揃うと遺物の形をとるという。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-crystal.name": {
+    "text": "遺失晶塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-crystal.summary": {
+    "text": "遺物経験値を1,000得られる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-crystal.body": {
+    "text": "遺物経験値を1,000得られる強化素材。裂界の塵を還元して緻密にした結晶である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-essence.name": {
+    "text": "遺失精華",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-essence.summary": {
+    "text": "遺物経験値を2,000得られる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lost-essence.body": {
+    "text": "遺物経験値を2,000得られる強化素材。裂界の塵の結晶の中でも大きな塊である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1761,6 +1869,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.uranaihatodokei.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、選択できる祝福の数が1減るとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grudge-notebook.name": {
+    "text": "恨みノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grudge-notebook.summary": {
+    "text": "次の戦闘でピンチになった味方を一度回復する消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grudge-notebook.body": {
+    "text": "次の戦闘でピンチになった味方を一度回復する消耗品。HPが初めて50%を下回った味方が、最大HPの50%分を回復する。直前に腹を立てた相手を記録するノートという設定がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2737,6 +2863,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.chrysos-spoon.name": {
+    "text": "黄金のスプーン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chrysos-spoon.summary": {
+    "text": "光円錐「永遠の迷境ごはん」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.chrysos-spoon.body": {
+    "text": "光円錐「永遠の迷境ごはん」の重畳に使うアイテム。妖精が料理に使うという伝説の調理器具である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.epoch-etched-in-golden-blood.name": {
     "text": "黄金の血で刻む時代",
     "sourceHash": null,
@@ -2877,6 +3021,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.outozai.body": {
     "text": "指定した味方単体のHPを最大HPの99%分消費し、満足度を大幅に下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.monarchs-maneuver.name": {
+    "text": "王の采配",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.monarchs-maneuver.summary": {
+    "text": "次の戦闘で味方全体の速度と攻撃力を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.monarchs-maneuver.body": {
+    "text": "次の戦闘で味方全体の速度と攻撃力を上げる消耗品。速度が16%、攻撃力が10%上がる。白と黒の2組に分かれて対戦する、宝石製のおもちゃである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oceanic-tri-flavored-ice-cream.name": {
+    "text": "「大海原」トリプルアイスクリーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oceanic-tri-flavored-ice-cream.summary": {
+    "text": "次の戦闘で防御力・最大HP・回復量を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oceanic-tri-flavored-ice-cream.body": {
+    "text": "次の戦闘で防御力・最大HP・回復量を上げる消耗品。3つの能力値がそれぞれ8%上がる。「大海原」アイスクリーム店の人気商品とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3133,6 +3313,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.music-disc.name": {
+    "text": "音楽レコード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.music-disc.summary": {
+    "text": "光円錐「忍事録・音律狩猟」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.music-disc.body": {
+    "text": "光円錐「忍事録・音律狩猟」の重畳に使うアイテム。ライブで使われたレコードである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.amphoreus.name": {
     "text": "オンパロス",
     "sourceHash": null,
@@ -3309,6 +3507,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.crit-rate.body": {
     "text": "会心が発生する確率に関係する。発生時のダメージを決める[[crit-dmg|会心ダメージ]]とは別の値。\n\n攻撃やダメージの種類によって会心の扱いが異なるため、スキルの説明も確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-ashblazing-grand-duke.name": {
+    "text": "灰燼を燃やし尽くす大公",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-ashblazing-grand-duke.summary": {
+    "text": "追加攻撃で戦うキャラクター向けの遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-ashblazing-grand-duke.body": {
+    "text": "追加攻撃で戦うキャラクター向けの遺物セット。2セット効果は追加攻撃の与ダメージ+20%。4セット効果は追加攻撃がヒットするたびに装備者の攻撃力が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4303,6 +4519,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.interference-key.name": {
+    "text": "干渉暗号キー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interference-key.summary": {
+    "text": "★5遺物のサブステータス振り直しで、対象を1つ外せるアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interference-key.body": {
+    "text": "★5遺物のサブステータス振り直しで、対象を1つ外せるアイテム。変数サイコロで振り直すとき、選んだサブステータスを抽選から除外できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kansou-kata-hijoutou.name": {
     "text": "乾燥型非常灯",
     "sourceHash": null,
@@ -4389,6 +4623,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kanpaniihatodokei.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、祝福の強化とリセットに必要な宇宙の欠片の数が25%増えるとされる。入手方法は不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dried-bread.name": {
+    "text": "「乾」パン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dried-bread.summary": {
+    "text": "味方1人のHPを回復するパンの消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dried-bread.body": {
+    "text": "味方1人のHPを回復するパンの消耗品。回復量は最大HPの24%に300を加えた値。エリュシオンの主要な農産物である小麦にまつわる品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4807,6 +5059,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ravenous-baby-tooth.name": {
+    "text": "飢餓の乳歯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ravenous-baby-tooth.summary": {
+    "text": "歴戦余韻で手に入る、軌跡強化用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ravenous-baby-tooth.body": {
+    "text": "歴戦余韻で手に入る、軌跡強化用の高級素材。善悪も感情もなく食欲に突き動かされる赤子になぞらえた説明が添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kikannokiseki.name": {
     "text": "帰還の軌跡",
     "sourceHash": null,
@@ -4897,6 +5167,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.asat-pramads-gift.name": {
+    "text": "帰寂の贈り物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asat-pramads-gift.summary": {
+    "text": "内容を指定できる★5遺物を1つ受け取れるアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.asat-pramads-gift.body": {
+    "text": "内容を指定できる★5遺物を1つ受け取れるアイテム。セット・部位・ステータスを選んで、最大レベルの遺物を獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bestial-remnant.name": {
+    "text": "奇獣の残留物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bestial-remnant.summary": {
+    "text": "次の戦闘で味方全体の効果抵抗を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bestial-remnant.body": {
+    "text": "次の戦闘で味方全体の効果抵抗を上げる消耗品。効果抵抗が30%上がる。人間の体と魂の成り立ちを引き合いに出した、風変わりな説明が添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.traces.name": {
     "text": "軌跡",
     "sourceHash": null,
@@ -4911,6 +5217,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.traces.body": {
     "text": "素材を使ってキャラクターの能力を強化したり、追加能力やステータスを解放したりする育成要素。\n\n育成ガイドでは軌跡の育成進度を確認できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tears-of-rail.name": {
+    "text": "軌跡の涙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tears-of-rail.summary": {
+    "text": "高レアリティの軌跡素材の代わりに使える素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tears-of-rail.body": {
+    "text": "高レアリティの軌跡素材の代わりに使える素材。これまで訪れた土地の記憶を封じ込めた品とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5041,6 +5365,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.commemorative-cartridge.name": {
+    "text": "記念カセット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.commemorative-cartridge.summary": {
+    "text": "光円錐「みんなで一緒に未来へ」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.commemorative-cartridge.body": {
+    "text": "光円錐「みんなで一緒に未来へ」の重畳に使うアイテム。バットラクーンの印が入ったゲームカセットで、人気配信者の証とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ginen-no-anun.name": {
     "text": "疑念の暗雲",
     "sourceHash": null,
@@ -5055,6 +5397,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ginen-no-anun.body": {
     "text": "次の戦闘で味方全体の被ダメージを15%減らす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sparse-aether.name": {
+    "text": "希薄なエーテル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sparse-aether.summary": {
+    "text": "光円錐経験値を500得られる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sparse-aether.body": {
+    "text": "光円錐経験値を500得られる強化素材。光円錐の基本材料となる仮想の媒体である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5469,6 +5829,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.today-is-another-peaceful-day.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。戦闘に入ると装備者の最大[[energy]]に応じて与ダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thunder-strum.name": {
+    "text": "狂雷のストローク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thunder-strum.summary": {
+    "text": "雷属性キャラクターの昇格に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thunder-strum.body": {
+    "text": "雷属性キャラクターの昇格に使う素材。熱狂的なロック奏者が愛用する楽器で、凝結虚影で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5959,6 +6337,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.cosmic-sandpit.name": {
+    "text": "銀河のサンドボックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cosmic-sandpit.summary": {
+    "text": "知恵の運命のキャラクターが軌跡を強化する上位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cosmic-sandpit.body": {
+    "text": "知恵の運命のキャラクターが軌跡を強化する上位の素材。ある航海士が宇宙を見渡して描いた銀河の立体模型である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.gingabiggurottarii.name": {
     "text": "銀河ビッグロッタリー",
     "sourceHash": null,
@@ -6063,6 +6459,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kinzoku.body": {
     "text": "1級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-edacious-heretic.name": {
+    "text": "禁断の果実を貪る異端者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-edacious-heretic.summary": {
+    "text": "通常攻撃を主力にするキャラクター向けの遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-edacious-heretic.body": {
+    "text": "通常攻撃を主力にするキャラクター向けの遺物セット。2セット効果は会心ダメージ+16%。4セット効果は通常攻撃の与ダメージを高め、通常攻撃時に攻撃力も上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.golden-companion-spirit.name": {
+    "text": "金の伴星",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.golden-companion-spirit.summary": {
+    "text": "ショップ「集霊創星」で★5キャラクターと交換できる通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.golden-companion-spirit.body": {
+    "text": "ショップ「集霊創星」で★5キャラクターと交換できる通貨。星魂が上限の★5キャラクターを重ねて獲得すると、条件に応じて手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.silver-companion-spirit.name": {
+    "text": "銀の伴星",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.silver-companion-spirit.summary": {
+    "text": "ショップ「集霊創星」で金の伴星と交換できる通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.silver-companion-spirit.body": {
+    "text": "ショップ「集霊創星」で金の伴星と交換できる通貨。星魂が上限の★5キャラクターをさらに獲得したときに手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6499,6 +6949,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.jing-yuans-affinitive-eidolon.name": {
+    "text": "「景元」の奇縁星魂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jing-yuans-affinitive-eidolon.summary": {
+    "text": "景元の「奇縁星魂」を覚醒させるための専用素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jing-yuans-affinitive-eidolon.body": {
+    "text": "景元の「奇縁星魂」を覚醒させるための専用素材。不思議な縁から生まれた星魂と説明されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.key-of-knowledge.name": {
     "text": "啓発のカギ",
     "sourceHash": null,
@@ -6549,6 +7017,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.goethe-hotel.body": {
     "text": "[[administrative-district]]にある宿泊施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.physical-game-cartridge.name": {
+    "text": "ゲームカートリッジ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.physical-game-cartridge.summary": {
+    "text": "光円錐「宇宙一の大商い！」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.physical-game-cartridge.body": {
+    "text": "光円錐「宇宙一の大商い！」の重畳に使うアイテム。本体に差し込めばすぐ遊べるゲームソフトの媒体である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flaming-chili-sauce.name": {
+    "text": "激辛ソース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flaming-chili-sauce.summary": {
+    "text": "次の戦闘で味方全体の速度と攻撃力を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flaming-chili-sauce.body": {
+    "text": "次の戦闘で味方全体の速度と攻撃力を上げる消耗品。速度が8%、攻撃力が15%上がる。料理に通じた医士が、寒さの中で胃腸を温めるために作った辛いソースとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6877,6 +7381,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.steel-coil.name": {
+    "text": "コイル鋼材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.steel-coil.summary": {
+    "text": "HPを消費して愉悦度を大きく上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.steel-coil.body": {
+    "text": "HPを消費して愉悦度を大きく上げる消耗品。味方全体が最大HPの40%を消費し、次の戦闘の愉悦度が40%上がる。重さ30トンの鋼材という変わった品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.time-woven-into-gold.name": {
     "text": "光陰を織り黄金と成す",
     "sourceHash": null,
@@ -6909,6 +7431,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kouunnokatachi.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入った時、宇宙の欠片の所持数が300未満なら300になるとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.abundance-of-luck.name": {
+    "text": "幸運満杯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.abundance-of-luck.summary": {
+    "text": "味方全体のEP回復と火力強化を兼ねる飲み物の消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.abundance-of-luck.body": {
+    "text": "味方全体のEP回復と火力強化を兼ねる飲み物の消耗品。EPを30%回復し、次の戦闘の与ダメージを15%上げる。異邦からの来訪者がオクヘイマに伝えた飲み物の一つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.light-cone-memory-shard.name": {
+    "text": "光円錐の破片",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.light-cone-memory-shard.summary": {
+    "text": "ショップ「集霊創星」で★5光円錐と交換できる通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.light-cone-memory-shard.body": {
+    "text": "ショップ「集霊創星」で★5光円錐と交換できる通貨。ナナシの勲功の報酬として手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7543,6 +8101,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.exorcismal-fulu.name": {
+    "text": "降霊符",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exorcismal-fulu.summary": {
+    "text": "光円錐「よぉ、ここにいるぜ」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exorcismal-fulu.body": {
+    "text": "光円錐「よぉ、ここにいるぜ」の重畳に使うアイテム。十王司が歳陽を鎮めるときに使う符である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.koorinoshin.name": {
     "text": "氷の芯",
     "sourceHash": null,
@@ -7575,6 +8151,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.gooruden-ne-banana.body": {
     "text": "次の戦闘で味方全体の攻撃力、会心率、会心ダメージ、速度をそれぞれ5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.celestial-ambrosia.name": {
+    "text": "極上のネクタール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.celestial-ambrosia.summary": {
+    "text": "オンパロスの「創世の渦心」で使う特別な飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.celestial-ambrosia.body": {
+    "text": "オンパロスの「創世の渦心」で使う特別な飲み物。探索や開拓クエストで手に入り、盆の潮に投げ入れて使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7665,6 +8259,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kokoro-bana-hahodohodoni.body": {
     "text": "選んだ味方1名のEPを30%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lone-stardust.name": {
+    "text": "孤星明塵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lone-stardust.summary": {
+    "text": "ショップ「星屑の贈り物」で報酬と交換する通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lone-stardust.body": {
+    "text": "ショップ「星屑の贈り物」で報酬と交換する通貨。「異相の仲裁」などで手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7863,6 +8475,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kohakukachou.body": {
     "text": "味方全体のHPをそれぞれ最大HPの5%分消費し、次の戦闘で最大HPを24%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.amber-lord-jumps-over-the-wall.name": {
+    "text": "琥珀の王跳牆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.amber-lord-jumps-over-the-wall.summary": {
+    "text": "次の戦闘で攻撃力と会心ダメージを上げる料理の消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.amber-lord-jumps-over-the-wall.body": {
+    "text": "次の戦闘で攻撃力と会心ダメージを上げる料理の消耗品。味方全体の攻撃力と会心ダメージがそれぞれ24%上がる。明輝が考案した創作仙舟料理の中でも代表格とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8137,6 +8767,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.celebration-champagne.name": {
+    "text": "祭典の礼砲シャンパン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.celebration-champagne.summary": {
+    "text": "光円錐「地平線のゴールへ」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.celebration-champagne.body": {
+    "text": "光円錐「地平線のゴールへ」の重畳に使うアイテム。表彰台で栓を抜き、勝利を祝うためのシャンパンである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sainantekikyousin.name": {
     "text": "災難的共振",
     "sourceHash": null,
@@ -8169,6 +8817,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.heliobus.body": {
     "text": "公式資料では、他者に寄生し感情を糧にする存在として紹介される。[[ten-lords-commission]]とも関係がある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boneflute-of-fish-calling.name": {
+    "text": "魚を呼ぶ骨笛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boneflute-of-fish-calling.summary": {
+    "text": "次の戦闘で攻撃力と持続ダメージを上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boneflute-of-fish-calling.body": {
+    "text": "次の戦闘で攻撃力と持続ダメージを上げる消耗品。味方全体の攻撃力が15%、持続ダメージが30%上がる。古代スティコシアの漁民が魚を誘うのに吹いたと伝わる笛である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8241,6 +8907,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sakura.body": {
     "text": "戦闘不能の味方1名を復帰させ、最大HPの10%を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-red-beans.name": {
+    "text": "ザグレウスの厳選小豆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-red-beans.summary": {
+    "text": "次の戦闘で味方全体の防御力を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-red-beans.body": {
+    "text": "次の戦闘で味方全体の防御力を上げる消耗品。防御力が30%上がる。ザグレウスが樹庭の花壇で収穫した食材と紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-bread-crisps.name": {
+    "text": "ザグレウスの厳選乾パン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-bread-crisps.summary": {
+    "text": "味方1人のHPを回復する消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-bread-crisps.body": {
+    "text": "味方1人のHPを回復する消耗品。回復量は最大HPの20%に240を加えた値。ザグレウスが地方で手に入れた土産物と紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-viscorpus.name": {
+    "text": "ザグレウスの厳選視肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-viscorpus.summary": {
+    "text": "次の戦闘で味方全体の氷属性ダメージを上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-viscorpus.body": {
+    "text": "次の戦闘で味方全体の氷属性ダメージを上げる消耗品。氷属性ダメージが20%上がる。ザグレウス（バトルズ）がどこからか仕入れた異世界の食材とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-honey-curd.name": {
+    "text": "ザグレウスの厳選チーズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-honey-curd.summary": {
+    "text": "味方1人のEPを25%回復する消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zagreus-premium-honey-curd.body": {
+    "text": "味方1人のEPを25%回復する消耗品。ザグレウスがオクヘイマの料理人の厨房から持ち出した高級料理だと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8331,6 +9069,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.supply-zone.body": {
     "text": "宇宙ステーション「ヘルタ」の区域。電力設備や鉄道のプラットフォームがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cold-joke.name": {
+    "text": "寒いジョーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cold-joke.summary": {
+    "text": "次の戦闘で味方全体の氷属性ダメージを上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cold-joke.body": {
+    "text": "次の戦闘で味方全体の氷属性ダメージを上げる消耗品。氷属性ダメージが16%上がる。二相楽園には、寒い冗談で飲み物を冷やす習慣があると紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8529,6 +9285,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.jiensoshikinochirashi.body": {
     "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.domesticated-comedic-angel.name": {
+    "text": "自家用笑いの天使",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.domesticated-comedic-angel.summary": {
+    "text": "秘技ポイントを3回復する消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.domesticated-comedic-angel.body": {
+    "text": "秘技ポイントを3回復する消耗品。かつて危険な害獣とされた「笑いの天使」にちなむ品。視界に入っている間は動かないと語られる存在である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8785,6 +9559,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.four-phases-crossing-the-river-to-check.name": {
+    "text": "四相、過河照君",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.four-phases-crossing-the-river-to-check.summary": {
+    "text": "壊滅の運命のキャラクターが軌跡を強化する下位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.four-phases-crossing-the-river-to-check.body": {
+    "text": "壊滅の運命のキャラクターが軌跡を強化する下位の素材。簡単な判定に使う4面のサイコロという品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.damage-over-time.name": {
     "text": "持続ダメージ",
     "sourceHash": null,
@@ -8835,6 +9627,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.flame-stealer.body": {
     "text": "ボスエネミーの一種とされる敵である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.speeding-jet-surfboard.name": {
+    "text": "疾走ジェットボード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.speeding-jet-surfboard.summary": {
+    "text": "次の戦闘で味方全体の速度を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.speeding-jet-surfboard.body": {
+    "text": "次の戦闘で味方全体の速度を上げる消耗品。速度が12%上がる。高速で移動するための乗り物の一つとして紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10711,6 +11521,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.the-swimsuit.name": {
+    "text": "スイムウェア号",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-swimsuit.summary": {
+    "text": "次の戦闘で味方全体の愉悦度を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-swimsuit.body": {
+    "text": "次の戦闘で味方全体の愉悦度を上げる消耗品。愉悦度が24%上がる。内装を自由に整えられる個人用の潜水艦という品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.suiraikinoko.name": {
     "text": "水雷キノコ",
     "sourceHash": null,
@@ -10797,6 +11625,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.swarm-true-sting.body": {
     "text": "スウォーム（蟄虫の群れ）に属するボス。弱点は氷・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.super-livestream-matrix.name": {
+    "text": "スーパー配信マトリクス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.super-livestream-matrix.summary": {
+    "text": "味方1人のEPを30%回復する消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.super-livestream-matrix.body": {
+    "text": "味方1人のEPを30%回復する消耗品。十数件の配信を同時に見られる、ライブ視聴向けのスマホという設定の品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10959,6 +11805,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.supana-nanko-konna-pasusarada.body": {
     "text": "味方全体のHPをそれぞれ最大HPの30%回復し、次の戦闘で防御力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.extra-sodium-sausage.name": {
+    "text": "スバラシーじゅーじゅーソーセージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.extra-sodium-sausage.summary": {
+    "text": "味方1人のHPを回復する料理の消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.extra-sodium-sausage.body": {
+    "text": "味方1人のHPを回復する料理の消耗品。回復量は最大HPの20%に240を加えた値。千星シティの名物で、主にオムニックや歯の丈夫な客に出されるという。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11485,6 +12349,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.galaxy-framework.name": {
+    "text": "星系模型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.galaxy-framework.summary": {
+    "text": "知恵の運命のキャラクターが軌跡を強化する中位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.galaxy-framework.body": {
+    "text": "知恵の運命のキャラクターが軌跡を強化する中位の素材。星間航行を専門とする課程の研究で使われる、星系の模型である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.eidolon.name": {
     "text": "星魂",
     "sourceHash": null,
@@ -11589,6 +12471,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.aeon.body": {
     "text": "[[path]]と関わる強大な存在。たとえば[[genius-society]]は「知恵」の星神ヌースに見いだされた天才たちの集まりとして紹介されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.refined-aether.name": {
+    "text": "精製エーテル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.refined-aether.summary": {
+    "text": "光円錐経験値を6,000得られる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.refined-aether.body": {
+    "text": "光円錐経験値を6,000得られる強化素材。特殊な技術で精錬したエーテルのうち、得られる経験値が最も多い段階の品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11715,6 +12615,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sprout-of-life.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「外縁通路」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sea-monsters-touch.name": {
+    "text": "セイレーンの触手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sea-monsters-touch.summary": {
+    "text": "HPを消費して攻撃力を大きく上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sea-monsters-touch.body": {
+    "text": "HPを消費して攻撃力を大きく上げる消耗品。味方全体が最大HPの5%を消費し、次の戦闘の攻撃力が40%上がる。二相楽園で人気のスナック菓子である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11877,6 +12795,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.semete-imako-no-ichiji-wo-tomoni.body": {
     "text": "味方全体のEPをそれぞれ最大EPの30%回復し、次の戦闘で攻撃力を16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resin-of-valor.name": {
+    "text": "戦魂の血珀",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resin-of-valor.summary": {
+    "text": "巡狩の運命のキャラクターが軌跡を強化する中位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resin-of-valor.body": {
+    "text": "巡狩の運命のキャラクターが軌跡を強化する中位の素材。クレムノスの職人が武器を鍛える過程で固まった、赤い琥珀状の塊である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12997,6 +13933,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.always-smiling.name": {
+    "text": "絶えない笑顔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.always-smiling.summary": {
+    "text": "ディープマーケットでの買い物に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.always-smiling.body": {
+    "text": "ディープマーケットでの買い物に使うアイテム。パンクロードの街にあふれる落書きの笑顔をデータにしたものという設定である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.eternal-calculus.name": {
     "text": "絶え間ない演算",
     "sourceHash": null,
@@ -13231,6 +14185,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.travel-encounters.name": {
+    "text": "旅の見聞",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.travel-encounters.summary": {
+    "text": "キャラクター経験値を1,000得られる素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.travel-encounters.body": {
+    "text": "キャラクター経験値を1,000得られる素材。旅の出来事を気ままに書きつづった、字のかすれた日記である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.tamashiinonamida.name": {
     "text": "魂の涙",
     "sourceHash": null,
@@ -13299,6 +14271,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dangen-no-houkou.body": {
     "text": "次の戦闘で最も攻撃力が高い味方の与ダメージを35%上げ、敵に攻撃される確率を大幅に上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dan-heng-imbibitor-lunaes-affinitive.name": {
+    "text": "「丹恒・飲月」の奇縁星魂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dan-heng-imbibitor-lunaes-affinitive.summary": {
+    "text": "丹恒・飲月の「奇縁星魂」を覚醒させるための専用素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dan-heng-imbibitor-lunaes-affinitive.body": {
+    "text": "丹恒・飲月の「奇縁星魂」を覚醒させるための専用素材。不思議な縁から生まれた星魂と説明されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13879,6 +14869,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.superimposer-custom-made.name": {
+    "text": "重畳機（特製）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.superimposer-custom-made.summary": {
+    "text": "模擬宇宙の特殊な光円錐を重畳できる装置。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.superimposer-custom-made.body": {
+    "text": "模擬宇宙の特殊な光円錐を重畳できる装置。ヘルタが作った特製の装置である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.the-seriousness-of-breakfast.name": {
     "text": "朝食の儀式感",
     "sourceHash": null,
@@ -14217,6 +15225,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.extra-turn.body": {
     "text": "キャラクターの能力などによって追加で得られるターン。発生条件やその間に使える能力は、それぞれの説明を確認しよう。通常の行動順を早める[[action-advance-and-delay|行動順の前倒し]]とは区別して読む。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lil-twisty-bubble-gum.name": {
+    "text": "ツイストガム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lil-twisty-bubble-gum.summary": {
+    "text": "光円錐「初めてのクエストの前に」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lil-twisty-bubble-gum.body": {
+    "text": "光円錐「初めてのクエストの前に」の重畳に使うアイテム。ある星核ハンターが好む安価なガムという設定である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14617,6 +15643,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fuel-vouchers.name": {
+    "text": "点火チケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuel-vouchers.summary": {
+    "text": "開拓力と一緒に使い、素材の回収を短縮できるアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fuel-vouchers.body": {
+    "text": "開拓力と一緒に使い、素材の回収を短縮できるアイテム。疑似花萼や凝結虚影の素材をすぐに獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.tenkantebabaagaa.name": {
     "text": "天環手羽バーガー",
     "sourceHash": null,
@@ -14797,6 +15841,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.celestial-globe.name": {
+    "text": "天体模型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.celestial-globe.summary": {
+    "text": "知恵の運命のキャラクターが軌跡を強化する下位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.celestial-globe.body": {
+    "text": "知恵の運命のキャラクターが軌跡を強化する下位の素材。天体好きが学び始めるのに向いた、簡素な作りの模型である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.savior-of-creation.name": {
     "text": "天地再創の救世主",
     "sourceHash": null,
@@ -14901,6 +15963,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.furiae-archer.body": {
     "text": "タイタンの眷属に属する通常エネミー。弱点は氷・雷・量子。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lance-of-retribution.name": {
+    "text": "天罰の血槍",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lance-of-retribution.summary": {
+    "text": "巡狩の運命のキャラクターが軌跡を強化する上位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lance-of-retribution.body": {
+    "text": "巡狩の運命のキャラクターが軌跡を強化する上位の素材。クレムノスの職人が命と誇りをかけて鍛えたという赤い長槍である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15139,6 +16219,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.mung-bean-soda-sukiyaki.name": {
+    "text": "豆汁すき焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mung-bean-soda-sukiyaki.summary": {
+    "text": "味方のHPを消費して攻撃力を大きく上げる料理の消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mung-bean-soda-sukiyaki.body": {
+    "text": "味方のHPを消費して攻撃力を大きく上げる料理の消耗品。味方全体が最大HPの5%を消費し、次の戦闘の攻撃力が40%上がる。明輝が考案した創作仙舟料理の一つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.whimsy-wax.name": {
+    "text": "童心のクレヨン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.whimsy-wax.summary": {
+    "text": "幻造生物が落とす、下位の強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.whimsy-wax.body": {
+    "text": "幻造生物が落とす、下位の強化素材。幻造生物の願力の欠片で、階差宇宙の敵からも手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.touzokukoukokutaria.name": {
     "text": "盗賊公国タリア",
     "sourceHash": null,
@@ -15261,6 +16377,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.tokusei-gyuumotsu-raayu.body": {
     "text": "秘技PTを4回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockwork-inspiration-notebook.name": {
+    "text": "時計屋のひらめき手帳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockwork-inspiration-notebook.summary": {
+    "text": "光円錐「明日のための旅」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockwork-inspiration-notebook.body": {
+    "text": "光円錐「明日のための旅」の重畳に使うアイテム。「時計屋」が作品の着想を書き留めた手帳である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15859,6 +16993,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.gratuity-points.name": {
+    "text": "投げ銭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gratuity-points.summary": {
+    "text": "配信登録計画で報酬と交換できる、羅浮雑俎の通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gratuity-points.body": {
+    "text": "配信登録計画で報酬と交換できる、羅浮雑俎の通貨。羅浮雑俎の調査依頼や、伏魔記録の挑戦をクリアすると手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.nazesubetehakienuka.name": {
     "text": "なぜすべては消えぬか",
     "sourceHash": null,
@@ -16237,6 +17389,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.wishing-stardust.name": {
+    "text": "願いの星屑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wishing-stardust.summary": {
+    "text": "星間幻獣を回収すると得られる交換用アイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wishing-stardust.body": {
+    "text": "星間幻獣を回収すると得られる交換用アイテム。一定数集めると、外見ショップでカプセルトイ引換券と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.negaiboshi.name": {
     "text": "願い星",
     "sourceHash": null,
@@ -16359,6 +17529,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.fuel.body": {
     "text": "[[trailblaze-power|開拓力]]を回復するために使用できるアイテム。獲得できる場面や使用条件はゲーム内で確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.condensed-aether.name": {
+    "text": "濃縮エーテル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.condensed-aether.summary": {
+    "text": "光円錐経験値を2,000得られる強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.condensed-aether.body": {
+    "text": "光円錐経験値を2,000得られる強化素材。特殊な技術で精錬したエーテルで、取り扱いに注意が要るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16759,6 +17947,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.vibrant-zest-core.name": {
+    "text": "弾むオレンジハート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vibrant-zest-core.summary": {
+    "text": "次の戦闘で味方全体の愉悦度を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vibrant-zest-core.body": {
+    "text": "次の戦闘で味方全体の愉悦度を上げる消耗品。愉悦度が24%上がる。跳ね回って歌い出すオレンジ色の缶という品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.daybreak-squadron-dawnlance.name": {
     "text": "払暁戦隊・イエロー",
     "sourceHash": null,
@@ -16827,6 +18033,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daybreak-squadron-blazeweaver.body": {
     "text": "幻造種の一種で、強敵。弱点は物理・量子・虚数。炎属性への高い耐性を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.badge-battle-robe.name": {
+    "text": "バッジの大鎧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.badge-battle-robe.summary": {
+    "text": "次の戦闘で味方全体の防御力を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.badge-battle-robe.body": {
+    "text": "次の戦闘で味方全体の防御力を上げる消耗品。防御力が25%上がる。『青天航路もふもふ号』のバッジをびっしり付けた鎧である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16993,6 +18217,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.deep-fried-honey-curd.name": {
+    "text": "ハニーチーズフライ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.deep-fried-honey-curd.summary": {
+    "text": "味方1人のEPを30%回復する料理の消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.deep-fried-honey-curd.body": {
+    "text": "味方1人のEPを30%回復する料理の消耗品。焼いた蜜の衣で柔らかいチーズを包んだ料理で、貴族にも市民にも好まれる高価な品とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.pamupamu-age-dori.name": {
     "text": "パムパム揚げ鳥",
     "sourceHash": null,
@@ -17115,6 +18357,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.barisutanotechounoyaburetapeeji.body": {
     "text": "本棚に収録される書物の一つ。補助資料では外縁通路で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daythunder-anamnesis.name": {
+    "text": "遥かなる陽雷の想い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daythunder-anamnesis.summary": {
+    "text": "歴戦余韻で手に入る、軌跡強化用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.daythunder-anamnesis.body": {
+    "text": "歴戦余韻で手に入る、軌跡強化用の高級素材。「晨昏の目」の歴戦余韻で入手する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18217,6 +19477,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.omnicolor-fools-own.name": {
+    "text": "万色、愚者のメイト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.omnicolor-fools-own.summary": {
+    "text": "壊滅の運命のキャラクターが軌跡を強化する上位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.omnicolor-fools-own.body": {
+    "text": "壊滅の運命のキャラクターが軌跡を強化する上位の素材。定まらない未来を一つに絞るという、多色の不思議なサイコロである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hanshyokunofuurou.name": {
     "text": "繁殖の封蝋",
     "sourceHash": null,
@@ -18375,6 +19653,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.antimatter-legion.body": {
     "text": "「壊滅」の星神ナヌークに仕える軍団。文明と生命の破壊を目的として宇宙各地を襲い、物語の序盤では宇宙ステーション「ヘルタ」への襲撃が描かれた。指揮官格として、ナヌークから力を分け与えられた「絶滅大君」と呼ばれる[[emanator|使令]]がいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anti-meme-toy-box.name": {
+    "text": "反ミームおもちゃ箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anti-meme-toy-box.summary": {
+    "text": "次の戦闘にランダムな効果を与える消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anti-meme-toy-box.body": {
+    "text": "次の戦闘にランダムな効果を与える消耗品。味方全体の攻撃力が35%上がるか10%下がる。反ミーム技術で作られ、中身を誰も認識できないいたずら用のおもちゃである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19009,6 +20305,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.bottled-quantum-ghost.name": {
+    "text": "瓶詰の量子幽霊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bottled-quantum-ghost.summary": {
+    "text": "次の戦闘で敵全体の速度を下げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bottled-quantum-ghost.body": {
+    "text": "次の戦闘で敵全体の速度を下げる消耗品。敵の速度が15%下がる。量子状態で存在する、人懐こいデスクトップペットである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fight-club.name": {
     "text": "ファイトクラブ",
     "sourceHash": null,
@@ -19023,6 +20337,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.fight-club.body": {
     "text": "[[boulder-town]]にある施設。試合を観戦できる場として人々が集まる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heart-of-phagousa.name": {
+    "text": "ファジェイナの心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heart-of-phagousa.summary": {
+    "text": "虚無の運命のキャラクターが軌跡を強化する上位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heart-of-phagousa.body": {
+    "text": "虚無の運命のキャラクターが軌跡を強化する上位の素材。いくつもの波が織りなした結晶で、心臓のように脈打つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wine-of-phagousa.name": {
+    "text": "ファジェイナの酒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wine-of-phagousa.summary": {
+    "text": "虚無の運命のキャラクターが軌跡を強化する中位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wine-of-phagousa.body": {
+    "text": "虚無の運命のキャラクターが軌跡を強化する中位の素材。杯からあふれ出す波の姿をした、深い藍色の品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tear-of-phagousa.name": {
+    "text": "ファジェイナの涙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tear-of-phagousa.summary": {
+    "text": "虚無の運命のキャラクターが軌跡を強化する下位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tear-of-phagousa.body": {
+    "text": "虚無の運命のキャラクターが軌跡を強化する下位の素材。ガラスのように固まった水滴で、内側を泳ぐ魚の姿が見えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19257,6 +20625,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.unknowable-domain.body": {
     "text": "[[simulated-universe|模擬宇宙]]の拡張コンテンツのひとつ。セプターを集め、対応するコンポーネントを装着して能力を強化しながら挑戦する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flawed-recollection.name": {
+    "text": "不完全な追憶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flawed-recollection.summary": {
+    "text": "光円錐「ピンク色の明日へ」の重畳に使うアイテム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.flawed-recollection.body": {
+    "text": "光円錐「ピンク色の明日へ」の重畳に使うアイテム。水晶のように壊れやすい、不完全な記憶の花である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19621,6 +21007,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.grit-of-strife.name": {
+    "text": "紛争の血塵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grit-of-strife.summary": {
+    "text": "巡狩の運命のキャラクターが軌跡を強化する下位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grit-of-strife.body": {
+    "text": "巡狩の運命のキャラクターが軌跡を強化する下位の素材。クレムノスの職人が武器に塗る、血のような色の結晶の粉である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.strife-ruins-kremnos.name": {
     "text": "「紛争の爪痕」クレムノス",
     "sourceHash": null,
@@ -19779,6 +21183,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.base-zone.body": {
     "text": "宇宙ステーション「ヘルタ」の区域。来訪者を迎える受付や医療設備が置かれている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jade-feather.name": {
+    "text": "璧羽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jade-feather.summary": {
+    "text": "ショップ「瓢箪から駒」で報酬と交換する通貨。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jade-feather.body": {
+    "text": "ショップ「瓢箪から駒」で報酬と交換する通貨。「忘却の庭」や「虚構叙事」で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20071,6 +21493,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.adventure-log.name": {
+    "text": "冒険記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.adventure-log.summary": {
+    "text": "キャラクター経験値を5,000得られる素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.adventure-log.body": {
+    "text": "キャラクター経験値を5,000得られる素材。きれいに装丁され、役立つ情報がまとまった冒険日誌である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.adventure-mission.name": {
     "text": "冒険クエスト",
     "sourceHash": null,
@@ -20359,6 +21799,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.diggertron-1-1-replica-model.name": {
+    "text": "「ホールマスター」1/1スケール（実物大モデル）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.diggertron-1-1-replica-model.summary": {
+    "text": "次の戦闘で味方全体の炎属性ダメージを上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.diggertron-1-1-replica-model.body": {
+    "text": "次の戦闘で味方全体の炎属性ダメージを上げる消耗品。炎属性ダメージが16%上がる。千星シティでのフック人気を背景にした実物大の模型である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hoshiimo-puruppuru.name": {
     "text": "星芋ぷるっぷる",
     "sourceHash": null,
@@ -20377,6 +21835,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.dreamlit-actor.name": {
+    "text": "星灯す夢芝居の伶人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dreamlit-actor.summary": {
+    "text": "味方を支援して愉悦度を高めるキャラクター向けの遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dreamlit-actor.body": {
+    "text": "味方を支援して愉悦度を高めるキャラクター向けの遺物セット。2セット効果は速度+6%。4セット効果では、自身以外の味方へ戦闘スキルや必殺技を使うと対象の愉悦度が3ターン上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.genius-of-brilliant-stars.name": {
     "text": "星の如く輝く天才",
     "sourceHash": null,
@@ -20391,6 +21867,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.genius-of-brilliant-stars.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は量子属性ダメージに関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.self-enshrouded-recluse.name": {
+    "text": "星の光を隠した隠者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.self-enshrouded-recluse.summary": {
+    "text": "バリアを付与するキャラクター向けの遺物セット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.self-enshrouded-recluse.body": {
+    "text": "バリアを付与するキャラクター向けの遺物セット。2セット効果は付与するバリアの耐久値+10%。4セット効果は耐久値がさらに上がり、そのバリアを持つ味方の会心ダメージも上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20445,6 +21939,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hoshiwomushibamuinishienoaku.body": {
     "text": "育成素材の一つ。補助資料では、蟲の王が繁殖させた子孫に由来するとされる、軌跡の高級素材である。入手方法として歴戦余韻「封鎖部分」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.northern-helm.name": {
+    "text": "北国の兜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.northern-helm.summary": {
+    "text": "次の戦闘で味方全体のバリアを強化する消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.northern-helm.body": {
+    "text": "次の戦闘で味方全体のバリアを強化する消耗品。使うと、味方が獲得するバリアの耐久値が18%上がる。かつてエイジリアの兵士が使った兜という設定がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20935,6 +22447,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.travelers-guide.name": {
+    "text": "漫遊指南",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.travelers-guide.summary": {
+    "text": "キャラクター経験値を20,000得られる素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.travelers-guide.body": {
+    "text": "キャラクター経験値を20,000得られる素材。世界を旅するための手引き集で、電子音声で内容を読み上げる機能を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.exquisite-colored-draft.name": {
     "text": "見事なカラー原画",
     "sourceHash": null,
@@ -21241,6 +22771,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.invincible-steak.name": {
+    "text": "無敵ステーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.invincible-steak.summary": {
+    "text": "次の戦闘で味方全体の会心ダメージを上げる料理の消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.invincible-steak.body": {
+    "text": "次の戦闘で味方全体の会心ダメージを上げる料理の消耗品。会心ダメージが24%上がる。跳ね回り、ときには客と格闘までするステーキと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.mubaku.name": {
     "text": "夢獏",
     "sourceHash": null,
@@ -21457,6 +23005,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.vanquished-flows-reticence.name": {
+    "text": "滅流の沈黙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vanquished-flows-reticence.summary": {
+    "text": "歴戦余韻で手に入る、軌跡強化用の高級素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vanquished-flows-reticence.body": {
+    "text": "歴戦余韻で手に入る、軌跡強化用の高級素材。宇宙が一瞬だけ沈黙したという出来事にまつわる説明が添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.meteor-eagle.name": {
     "text": "メテオイーグル",
     "sourceHash": null,
@@ -21669,6 +23235,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.the-storys-next-page.body": {
     "text": "[[light-cone]]の一つで、[[path|記憶]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1058、[[attack]]370、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-collectors-edition.name": {
+    "text": "『もふもふ号』全集・豪華版",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-collectors-edition.summary": {
+    "text": "愉悦の運命のキャラクターが軌跡を強化する上位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-collectors-edition.body": {
+    "text": "愉悦の運命のキャラクターが軌跡を強化する上位の素材。単行本にまとめられた『青天航路もふもふ号』で、帯には多くの推薦者の名が並ぶとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-multi-functional-fan.name": {
+    "text": "『もふもふ号』多機能スティックライト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-multi-functional-fan.summary": {
+    "text": "次の戦闘で味方全体の会心ダメージを上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-multi-functional-fan.body": {
+    "text": "次の戦闘で味方全体の会心ダメージを上げる消耗品。会心ダメージが25%上がり、アッハタイムが初めて行動する時にさらに25%上がる。『青天航路もふもふ号』の公式応援ライトである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-hand-drawn-storyboards.name": {
+    "text": "『もふもふ号』のネーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-hand-drawn-storyboards.summary": {
+    "text": "愉悦の運命のキャラクターが軌跡を強化する下位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-hand-drawn-storyboards.body": {
+    "text": "愉悦の運命のキャラクターが軌跡を強化する下位の素材。下絵の段階の『青天航路もふもふ号』という体裁で、合成すると上位の素材になる系列の1段階目である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-serialization-memorial-issue.name": {
+    "text": "『もふもふ号』連載記念号",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-serialization-memorial-issue.summary": {
+    "text": "愉悦の運命のキャラクターが軌跡を強化する中位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-fluffy-serialization-memorial-issue.body": {
+    "text": "愉悦の運命のキャラクターが軌跡を強化する中位の素材。『青天航路もふもふ号』を連載している雑誌の記念号という体裁の品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22105,6 +23743,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.charred-bud-of-twilight.name": {
+    "text": "夕焼けの蕾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.charred-bud-of-twilight.summary": {
+    "text": "風属性キャラクターの昇格に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.charred-bud-of-twilight.body": {
+    "text": "風属性キャラクターの昇格に使う素材。エクリプスグリフォンの頭部にある侵蝕コアで、「晨昏の目」の凝結虚影で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.elation.name": {
     "text": "愉悦",
     "sourceHash": null,
@@ -22267,6 +23923,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.dreamweave-steel.name": {
+    "text": "夢作りの鋼材",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dreamweave-steel.summary": {
+    "text": "幻造生物が落とす、中位の強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dreamweave-steel.body": {
+    "text": "幻造生物が落とす、中位の強化素材。均衡レベル2以降の幻造生物から手に入り、万能合成マシンでも作れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.yumenosekainikansurubunseki.name": {
     "text": "夢の世界に関する分析",
     "sourceHash": null,
@@ -22353,6 +24027,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dream-fridge.body": {
     "text": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「ホテル・『レバリー』-夢境」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lucid-awl.name": {
+    "text": "夢見の絵筆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lucid-awl.summary": {
+    "text": "幻造生物が落とす、上位の強化素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lucid-awl.body": {
+    "text": "幻造生物が落とす、上位の強化素材。均衡レベル4以降の幻造生物から手に入り、万能合成マシンでも作れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22645,6 +24337,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.acherons-affinitive-eidolon.name": {
+    "text": "「黄泉」の奇縁星魂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.acherons-affinitive-eidolon.summary": {
+    "text": "黄泉の「奇縁星魂」を覚醒させるための専用素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.acherons-affinitive-eidolon.body": {
+    "text": "黄泉の「奇縁星魂」を覚醒させるための専用素材。不思議な縁から生まれた星魂と説明されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.yorunotobarinikagayakugekka.name": {
     "text": "夜の帳に輝く月華",
     "sourceHash": null,
@@ -22771,6 +24481,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.lighthouse-movable-action-model.name": {
+    "text": "「ライトハウス」可動フィギュア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lighthouse-movable-action-model.summary": {
+    "text": "次の戦闘で味方全体の防御力を上げる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lighthouse-movable-action-model.body": {
+    "text": "次の戦闘で味方全体の防御力を上げる消耗品。防御力が25%上がる。「ライトハウス」は千星シティで特に知られた地元発の作品とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.raifutoransumitta.name": {
     "text": "ライフトランスミッタ",
     "sourceHash": null,
@@ -22821,6 +24549,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.raimei-noyouna-shokuyoku.body": {
     "text": "選んだ味方1名のHPを、最大HPの24%と300を合わせた量だけ回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arcadian-token.name": {
+    "text": "楽園の記念コイン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arcadian-token.summary": {
+    "text": "二相楽園と千星シティで使われる記念コイン。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arcadian-token.body": {
+    "text": "二相楽園と千星シティで使われる記念コイン。「投げ願」とも呼ばれ、ぽんぽこ通信で報酬と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22965,6 +24711,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.landaus-choice.body": {
     "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。装備者が敵に狙われやすくなり、受けるダメージは減少する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sixen-king-rook-fork.name": {
+    "text": "六合、王手飛車取り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sixen-king-rook-fork.summary": {
+    "text": "壊滅の運命のキャラクターが軌跡を強化する中位の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sixen-king-rook-fork.body": {
+    "text": "壊滅の運命のキャラクターが軌跡を強化する中位の素材。込み入った運命の判定に使う6面のサイコロという品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23235,6 +24999,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ryoushibiggurottarii.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊した後、低確率でコンポーネントを獲得するが、低確率で壊れて味方全体がHP・EP・SPを失うとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.conscience.name": {
+    "text": "良心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.conscience.summary": {
+    "text": "戦闘不能の味方1人を復帰させる消耗品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.conscience.body": {
+    "text": "戦闘不能の味方1人を復帰させる消耗品。指定した味方を、最大HPの5%を回復した状態で復帰させる。最も高価で最も安価なもの、という皮肉めいた品名である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23847,6 +25629,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.the-birth-of-the-self.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。[[follow-up-attack]]を強化し、残り[[hp]]が半分以下の敵に対して効果が大きくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sneering-harlequin.name": {
+    "text": "嗤うピエロの面",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sneering-harlequin.summary": {
+    "text": "量子属性キャラクターの昇格に使う素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sneering-harlequin.body": {
+    "text": "量子属性キャラクターの昇格に使う素材。大笑いした瞬間を固めた道化の仮面で、凝結虚影で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

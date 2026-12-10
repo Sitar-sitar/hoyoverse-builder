@@ -2611,6 +2611,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.smoldering-pearl.name": {
+    "text": "陰燃の珠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.smoldering-pearl.summary": {
+    "text": "無相の炎が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.smoldering-pearl.body": {
+    "text": "無相の炎が落とすキャラクター育成素材。無相の炎が固まった結晶で、熱を放ち続ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thunderclap-fruitcore.name": {
+    "text": "隠雷の実",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thunderclap-fruitcore.summary": {
+    "text": "迅電樹が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thunderclap-fruitcore.body": {
+    "text": "迅電樹が落とすキャラクター育成素材。鋭い葉に包まれた迅電樹のコアで、周囲に雷元素を放つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.vanarana.name": {
     "text": "ヴァナラーナ",
     "sourceHash": null,
@@ -2791,6 +2827,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.winter-icelea.name": {
+    "text": "ヴィンテル草",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.winter-icelea.summary": {
+    "text": "ナド・クライで採集できる地域特産の草花。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.winter-icelea.body": {
+    "text": "ナド・クライで採集できる地域特産の草花。冬の風や霜に耐える強い生命力を持つ。エンブラの柱周辺などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.uindomiru-mooningu.name": {
     "text": "ウィンドミル・モーニング",
     "sourceHash": null,
@@ -2845,6 +2899,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-transience.name": {
+    "text": "「浮世」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-transience.summary": {
+    "text": "稲妻の天賦素材「浮世」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-transience.body": {
+    "text": "稲妻の天賦素材「浮世」系列の下位素材。熟知秘境「菫染の国」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.memory-of-dust.name": {
     "text": "浮世の錠",
     "sourceHash": null,
@@ -2859,6 +2931,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.memory-of-dust.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで攻撃力を49.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-transience.name": {
+    "text": "「浮世」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-transience.summary": {
+    "text": "稲妻の天賦素材「浮世」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-transience.body": {
+    "text": "稲妻の天賦素材「浮世」系列の上位素材。熟知秘境「菫染の国」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-transience.name": {
+    "text": "「浮世」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-transience.summary": {
+    "text": "稲妻の天賦素材「浮世」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-transience.body": {
+    "text": "稲妻の天賦素材「浮世」系列の中位素材。熟知秘境「菫染の国」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3183,6 +3291,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.everfrozen-earth.body": {
     "text": "[[snezhnaya|スネージナヤ]]の地域の一つである。最大の都市であるスネージナヤ・グラードやコロレフスキー劇場、セントラルステーション、スネージナヤパレスなどが所在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perpetual-caliber.name": {
+    "text": "永続コア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perpetual-caliber.summary": {
+    "text": "兆載永劫ドレイクが落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perpetual-caliber.body": {
+    "text": "兆載永劫ドレイクが落とすキャラクター育成素材。謎の遺跡機械の駆動装置で、本体が壊れた後も回り続ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3853,6 +3979,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-gold.name": {
+    "text": "「黄金」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-gold.summary": {
+    "text": "璃月の天賦素材「黄金」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-gold.body": {
+    "text": "璃月の天賦素材「黄金」系列の下位素材。熟知秘境「焚尽の輪」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.golden-troupe.name": {
     "text": "黄金の劇団",
     "sourceHash": null,
@@ -3885,6 +4029,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.golden-fried-chicken.body": {
     "text": "黄金のジャンボチキンは星4の通常料理で、レシピは累計ログイン「異国のグルメ」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-gold.name": {
+    "text": "「黄金」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-gold.summary": {
+    "text": "璃月の天賦素材「黄金」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-gold.body": {
+    "text": "璃月の天賦素材「黄金」系列の上位素材。熟知秘境「焚尽の輪」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-gold.name": {
+    "text": "「黄金」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-gold.summary": {
+    "text": "璃月の天賦素材「黄金」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-gold.body": {
+    "text": "璃月の天賦素材「黄金」系列の中位素材。熟知秘境「焚尽の輪」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4555,6 +4735,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ashen-heart.name": {
+    "text": "灰燼の心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashen-heart.summary": {
+    "text": "週ボス「淑女」の報酬で得られる、炎の力を宿す素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ashen-heart.body": {
+    "text": "週ボス「淑女」の報酬で得られる、炎の力を宿す素材。本来の力を解放した「淑女」との戦いで手に入る欠片の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.scroll-of-hero.name": {
     "text": "灰燼の都に立つ英雄の絵巻",
     "sourceHash": null,
@@ -4677,6 +4875,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kaitoureddomiraanodensetsu.body": {
     "text": "怪盗レッド・ミラーの伝説は、ゲーム内の図鑑で読める書籍コレクションの一つ。怪盗レッド・ミラーの活躍を描く伝説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puppet-strings.name": {
+    "text": "傀儡の糸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puppet-strings.summary": {
+    "text": "週ボス「正機の神」の報酬で得られる、導管の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puppet-strings.body": {
+    "text": "週ボス「正機の神」の報酬で得られる、導管の素材。機械人形の背中を通る管で、中を流れる色が明暗に変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6625,6 +6841,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.artificed-spare-clockwork-component.name": {
+    "text": "奇械部品・コッペリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.artificed-spare-clockwork-component.summary": {
+    "text": "「氷風組曲」が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.artificed-spare-clockwork-component.body": {
+    "text": "「氷風組曲」が落とすキャラクター育成素材。奇械ダンサーの一体コッペリアの部品で、エネルギーを供給できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.artificed-spare-clockwork-component-2.name": {
+    "text": "奇械部品・コペリウス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.artificed-spare-clockwork-component-2.summary": {
+    "text": "「氷風組曲」が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.artificed-spare-clockwork-component-2.body": {
+    "text": "「氷風組曲」が落とすキャラクター育成素材。奇械ダンサーの一体コペリウスの部品で、エネルギーを供給できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.wish.name": {
     "text": "祈願",
     "sourceHash": null,
@@ -7525,6 +7777,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.crystalline-bloom.name": {
+    "text": "凝結の華",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crystalline-bloom.summary": {
+    "text": "無相の氷が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crystalline-bloom.body": {
+    "text": "無相の氷が落とすキャラクター育成素材。無相の氷が花開く瞬間に固まった、純粋な氷の結晶である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.berserker.name": {
     "text": "狂戦士",
     "sourceHash": null,
@@ -8119,6 +8389,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-diligence.name": {
+    "text": "「勤労」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-diligence.summary": {
+    "text": "璃月の天賦素材「勤労」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-diligence.body": {
+    "text": "璃月の天賦素材「勤労」系列の下位素材。熟知秘境「深炎の底」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-diligence.name": {
+    "text": "「勤労」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-diligence.summary": {
+    "text": "璃月の天賦素材「勤労」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-diligence.body": {
+    "text": "璃月の天賦素材「勤労」系列の上位素材。熟知秘境「深炎の底」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-diligence.name": {
+    "text": "「勤労」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-diligence.summary": {
+    "text": "璃月の天賦素材「勤労」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-diligence.body": {
+    "text": "璃月の天賦素材「勤労」系列の中位素材。熟知秘境「深炎の底」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.quahuacan-cliff.name": {
     "text": "クァワカン断崖",
     "sourceHash": null,
@@ -8169,6 +8493,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kuuvahki-experimental-design-bureau.body": {
     "text": "クーヴァキ実験設計局は[[paha-isle|パハ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dakas-bell.name": {
+    "text": "空行の虚鈴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dakas-bell.summary": {
+    "text": "週ボス「正機の神」の報酬で得られる、鈴の形の部品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dakas-bell.body": {
+    "text": "週ボス「正機の神」の報酬で得られる、鈴の形の部品。機体の腕の球関節をつなぐ小さな部品で、大きなエネルギーを担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8983,6 +9325,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.portable-bearing.name": {
+    "text": "携行型ベアリング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portable-bearing.summary": {
+    "text": "ナド・クライで採集できる地域特産の機械部品。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.portable-bearing.body": {
+    "text": "ナド・クライで採集できる地域特産の機械部品。駐屯するファデュイが大量に作った小型の軸受けユニットである。カチャカチャ・クルムカケ工房周辺などで手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.glowing-hornshroom.name": {
     "text": "蛍光ツノキノコ",
     "sourceHash": null,
@@ -9163,6 +9523,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bloodjade-branch.name": {
+    "text": "血玉の枝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bloodjade-branch.summary": {
+    "text": "週ボス「若陀龍王」の報酬で得られる、枝の形の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bloodjade-branch.body": {
+    "text": "週ボス「若陀龍王」の報酬で得られる、枝の形の素材。龍王の力でできた、独特の輝きを持つ骨の枝である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.lunar-crystallize.name": {
     "text": "月結晶",
     "sourceHash": null,
@@ -9231,6 +9609,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.end-of-the-line.body": {
     "text": "Lv.90の基礎攻撃力は510。同レベルで[[energy-recharge]]を45.9%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonfall-silver.name": {
+    "text": "月落銀",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonfall-silver.summary": {
+    "text": "ナド・クライで採集できる地域特産の銀白色の結晶。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonfall-silver.body": {
+    "text": "ナド・クライで採集できる地域特産の銀白色の結晶。月光のように澄み、元素との親和性が非常に高い。ヒーシ島などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9307,6 +9703,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fontemer-unihorn.name": {
+    "text": "原海駿の角",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontemer-unihorn.summary": {
+    "text": "千年真珠の海駿が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fontemer-unihorn.body": {
+    "text": "千年真珠の海駿が落とすキャラクター育成素材。海駿の放電器官で、戦いの中で折れたものである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.basalt-pillar.name": {
+    "text": "玄岩の塔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.basalt-pillar.summary": {
+    "text": "無相の岩が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.basalt-pillar.body": {
+    "text": "無相の岩が落とすキャラクター育成素材。無相の岩の外殻でできた石柱で、岩元素が濃縮されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.quicken.name": {
     "text": "原激化",
     "sourceHash": null,
@@ -9321,6 +9753,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.quicken.body": {
     "text": "草と雷の[[elemental-reaction]]で激化状態となる。そこに雷が作用すると[[aggravate]]、草が作用すると[[spread]]が起こる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primordial-greenbloom.name": {
+    "text": "原初のオアシスの初咲き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primordial-greenbloom.summary": {
+    "text": "週ボス「アペプのオアシス守護者」の報酬で得られる花の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.primordial-greenbloom.body": {
+    "text": "週ボス「アペプのオアシス守護者」の報酬で得られる花の素材。アペプの体内のオアシスに咲く、原初の姿を保った花である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9937,6 +10387,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.perpetual-heart.name": {
+    "text": "恒常からくりの芯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perpetual-heart.summary": {
+    "text": "恒常からくり陣形が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.perpetual-heart.body": {
+    "text": "恒常からくり陣形が落とすキャラクター育成素材。恒常からくり陣形が自律して動くためのコアで、表面に模様が刻まれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.koushinryou.name": {
     "text": "香辛料",
     "sourceHash": null,
@@ -9991,6 +10459,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-resistance.name": {
+    "text": "「抗争」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-resistance.summary": {
+    "text": "モンドの天賦素材「抗争」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-resistance.body": {
+    "text": "モンドの天賦素材「抗争」系列の下位素材。熟知秘境「氷の廃淵」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-resistance.name": {
+    "text": "「抗争」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-resistance.summary": {
+    "text": "モンドの天賦素材「抗争」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-resistance.body": {
+    "text": "モンドの天賦素材「抗争」系列の上位素材。熟知秘境「氷の廃淵」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-resistance.name": {
+    "text": "「抗争」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-resistance.summary": {
+    "text": "モンドの天賦素材「抗争」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-resistance.body": {
+    "text": "モンドの天賦素材「抗争」系列の中位素材。熟知秘境「氷の廃淵」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.solar-pearl.name": {
     "text": "匣中日月",
     "sourceHash": null,
@@ -10041,6 +10563,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lions-roar.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルで攻撃力を41.3%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tile-of-decarabians-tower.name": {
+    "text": "高塔の王の瓦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tile-of-decarabians-tower.summary": {
+    "text": "モンドの武器突破素材「高塔の王」系列の第1段階。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tile-of-decarabians-tower.body": {
+    "text": "モンドの武器突破素材「高塔の王」系列の第1段階。烈風の魔神デカラビアンの王都にまつわる素材で、記念品ショップなどの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scattered-piece-of-decarabians-dream.name": {
+    "text": "高塔の王の砕けた夢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scattered-piece-of-decarabians-dream.summary": {
+    "text": "モンドの武器突破素材「高塔の王」系列の最上位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.scattered-piece-of-decarabians-dream.body": {
+    "text": "モンドの武器突破素材「高塔の王」系列の最上位。煉武秘境「水光の城」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.debris-of-decarabians-city.name": {
+    "text": "高塔の王の残壁",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.debris-of-decarabians-city.summary": {
+    "text": "モンドの武器突破素材「高塔の王」系列の第2段階。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.debris-of-decarabians-city.body": {
+    "text": "モンドの武器突破素材「高塔の王」系列の第2段階。煉武秘境「水光の城」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fragment-of-decarabians-epic.name": {
+    "text": "高塔の王の断片",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fragment-of-decarabians-epic.summary": {
+    "text": "モンドの武器突破素材「高塔の王」系列の第3段階。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fragment-of-decarabians-epic.body": {
+    "text": "モンドの武器突破素材「高塔の王」系列の第3段階。煉武秘境「水光の城」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10347,6 +10941,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.black-tassel.body": {
     "text": "Lv.90の基礎攻撃力は354。同レベルでHPを46.9%伸ばせる。装備者がスライムに与えるダメージを強化する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hellfire-butterfly.name": {
+    "text": "獄炎の蝶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hellfire-butterfly.summary": {
+    "text": "週ボス「淑女」の報酬で得られる、蝶の姿をした素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hellfire-butterfly.body": {
+    "text": "週ボス「淑女」の報酬で得られる、蝶の姿をした素材。本来の力を解放した「淑女」との戦いで手に入る欠片の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoarfrost-core.name": {
+    "text": "極寒のコア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoarfrost-core.summary": {
+    "text": "急凍樹が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoarfrost-core.body": {
+    "text": "急凍樹が落とすキャラクター育成素材。急凍樹を倒した後に現れるコアで、大地深くのエネルギーを蓄えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10797,6 +11427,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.weeping-willow-of-the-lake.body": {
     "text": "湖中のウィーピングウィローは[[erinnyes-forest|エリニュス山林地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-amber.name": {
+    "text": "琥珀香",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-amber.summary": {
+    "text": "ナド・クライで採集できる地域特産の樹脂の宝石。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pine-amber.body": {
+    "text": "ナド・クライで採集できる地域特産の樹脂の宝石。かつて一帯を覆った巨木の樹脂が結晶になったものとされる。厄影の沼地などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11827,6 +12475,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.golden-fern.name": {
+    "text": "ザラトイアリャーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-fern.summary": {
+    "text": "スネージナヤで採集できる地域特産のシダ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.golden-fern.body": {
+    "text": "スネージナヤで採集できる地域特産のシダ。葉の縁が金色にほのかに光り、煮込むと独特の風味になるという。焔翼の谷などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.court-of-flowing-sand.name": {
     "text": "砂流ノ庭",
     "sourceHash": null,
@@ -12601,6 +13267,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-ballad.name": {
+    "text": "「詩文」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-ballad.summary": {
+    "text": "モンドの天賦素材「詩文」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-ballad.body": {
+    "text": "モンドの天賦素材「詩文」系列の下位素材。熟知秘境「眠りの国」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-ballad.name": {
+    "text": "「詩文」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-ballad.summary": {
+    "text": "モンドの天賦素材「詩文」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-ballad.body": {
+    "text": "モンドの天賦素材「詩文」系列の上位素材。熟知秘境「眠りの国」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-ballad.name": {
+    "text": "「詩文」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-ballad.summary": {
+    "text": "モンドの天賦素材「詩文」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-ballad.body": {
+    "text": "モンドの天賦素材「詩文」系列の中位素材。熟知秘境「眠りの国」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shihou-heiwa.name": {
     "text": "四方平和",
     "sourceHash": null,
@@ -13141,6 +13861,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.riftborn-regalia.name": {
+    "text": "獣域王器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riftborn-regalia.summary": {
+    "text": "黄金王獣が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.riftborn-regalia.body": {
+    "text": "黄金王獣が落とすキャラクター育成素材。王獣を倒すと手に入る折れた角である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.rockfond-rifthound.name": {
     "text": "獣域ハウンド・岩",
     "sourceHash": null,
@@ -13281,6 +14019,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.juuniku-no-biriyani.body": {
     "text": "獣肉のビリヤニは星4の通常料理で、レシピはスメールの都市評判Lv.7報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-freedom.name": {
+    "text": "「自由」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-freedom.summary": {
+    "text": "モンドの天賦素材「自由」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-freedom.body": {
+    "text": "モンドの天賦素材「自由」系列の下位素材。熟知秘境「氷霜の祭壇」やギフトショップの交換で手に入り、合成すると上位の素材になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-freedom.name": {
+    "text": "「自由」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-freedom.summary": {
+    "text": "モンドの天賦素材「自由」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-freedom.body": {
+    "text": "モンドの天賦素材「自由」系列の上位素材。熟知秘境「氷霜の祭壇」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-freedom.name": {
+    "text": "「自由」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-freedom.summary": {
+    "text": "モンドの天賦素材「自由」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-freedom.body": {
+    "text": "モンドの天賦素材「自由」系列の中位素材。熟知秘境「氷霜の祭壇」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13573,6 +14365,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.majestic-hooked-beak.name": {
+    "text": "茸王の鉤状のくちばし",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.majestic-hooked-beak.summary": {
+    "text": "マッシュラプトルが落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.majestic-hooked-beak.body": {
+    "text": "マッシュラプトルが落とすキャラクター育成素材。キノコンであるマッシュラプトルから取れる、硬い角質のくちばしである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shoukaku.name": {
     "text": "晶核",
     "sourceHash": null,
@@ -13695,6 +14505,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.eye-of-perception.body": {
     "text": "Ver.7.2 第2期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象として告知された。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cleansing-heart.name": {
+    "text": "浄水の心",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cleansing-heart.summary": {
+    "text": "純水精霊が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cleansing-heart.body": {
+    "text": "純水精霊が落とすキャラクター育成素材。純水精霊が残した、澄みきった一すくいの水の雫である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kristallfold.name": {
+    "text": "晶石カサキノコ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kristallfold.summary": {
+    "text": "スネージナヤで採集できる地域特産のキノコ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.kristallfold.body": {
+    "text": "スネージナヤで採集できる地域特産のキノコ。クルースニク晶鉱の鉱脈のそばで育ち、ひだのある結晶の傘のようなカサを持つ。塵歌壺で栽培もできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everflame-seed.name": {
+    "text": "常燃の火種",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everflame-seed.summary": {
+    "text": "爆炎樹が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everflame-seed.body": {
+    "text": "爆炎樹が落とすキャラクター育成素材。爆炎樹の力の源となる種で、強い炎元素の熱を放ち続ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17551,6 +18415,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pseudo-stamens.name": {
+    "text": "蒼礫蕊羽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pseudo-stamens.summary": {
+    "text": "風蝕ウェネトが落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pseudo-stamens.body": {
+    "text": "風蝕ウェネトが落とすキャラクター育成素材。ウェネトの尾に隠れた蒼い鞘翅で、花のしべのように繊細である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.verdant-dew.name": {
     "text": "草露",
     "sourceHash": null,
@@ -17853,6 +18735,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dar-al-shifa.body": {
     "text": "ダールアルシファは[[land-of-lower-setekh|下風蝕地]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everamber.name": {
+    "text": "太古の樹海の一瞬",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everamber.summary": {
+    "text": "週ボス「アペプのオアシス守護者」の報酬で得られる琥珀の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.everamber.body": {
+    "text": "週ボス「アペプのオアシス守護者」の報酬で得られる琥珀の素材。今は絶えた小さな虫を閉じ込めた琥珀である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18775,6 +19675,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.crown-of-insight.name": {
+    "text": "知恵の冠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crown-of-insight.summary": {
+    "text": "天賦を高いレベルへ上げるときに必要な希少素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.crown-of-insight.body": {
+    "text": "天賦を高いレベルへ上げるときに必要な希少素材。昔は知恵を受け継ぐ儀式に使われた器具とされる。期間限定イベントの報酬で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.flame-forged-insight.name": {
     "text": "知恵の溶炎",
     "sourceHash": null,
@@ -19203,6 +20121,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.midsummer-courtyard.body": {
     "text": "雷属性の聖遺物「雷のような怒り」「雷を鎮める尊者」が入手できる祈聖秘境で、推奨元素は炎である。地脈異常では蒸発や過負荷などの反応で周囲の敵に追加ダメージを与える一方、超電導や感電では自身がダメージを受ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-admonition.name": {
+    "text": "「忠言」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-admonition.summary": {
+    "text": "スメールの天賦素材「忠言」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-admonition.body": {
+    "text": "スメールの天賦素材「忠言」系列の下位素材。熟知秘境「円鏡」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-admonition.name": {
+    "text": "「忠言」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-admonition.summary": {
+    "text": "スメールの天賦素材「忠言」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-admonition.body": {
+    "text": "スメールの天賦素材「忠言」系列の中位素材。熟知秘境「円鏡」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19963,6 +20917,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teardrop-of-the-moon.name": {
+    "text": "月の涙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teardrop-of-the-moon.summary": {
+    "text": "ナド・クライで採集できる地域特産の蒼い結晶。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teardrop-of-the-moon.body": {
+    "text": "ナド・クライで採集できる地域特産の蒼い結晶。純度の高いクーヴァキを含み、どの元素力ともなじむとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.name": {
     "text": "月を紡ぐ夜の歌",
     "sourceHash": null,
@@ -20139,6 +21111,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tsurumi-island.body": {
     "text": "鶴観は[[inazuma|稲妻]]南西の島。万年霧に覆われ、滅びた古代文明の伝承が残る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.emperors-resolution.name": {
+    "text": "帝王の決断",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.emperors-resolution.summary": {
+    "text": "鉄甲熔炎帝王が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.emperors-resolution.body": {
+    "text": "鉄甲熔炎帝王が落とすキャラクター育成素材。鉄甲熔炎帝王が武器にしている、巨大な爪である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20809,6 +21799,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-light.name": {
+    "text": "「天光」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-light.summary": {
+    "text": "稲妻の天賦素材「天光」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-light.body": {
+    "text": "稲妻の天賦素材「天光」系列の下位素材。熟知秘境「真葛の廃都」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-light.name": {
+    "text": "「天光」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-light.summary": {
+    "text": "稲妻の天賦素材「天光」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-light.body": {
+    "text": "稲妻の天賦素材「天光」系列の上位素材。熟知秘境「真葛の廃都」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-light.name": {
+    "text": "「天光」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-light.summary": {
+    "text": "稲妻の天賦素材「天光」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-light.body": {
+    "text": "稲妻の天賦素材「天光」系列の中位素材。熟知秘境「真葛の廃都」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.etherlight-spindlelute.name": {
     "text": "天光のリュート",
     "sourceHash": null,
@@ -20881,6 +21925,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.worldspan-fern.name": {
+    "text": "天地に生える蕨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.worldspan-fern.summary": {
+    "text": "週ボス「アペプのオアシス守護者」の報酬で得られる蕨の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.worldspan-fern.body": {
+    "text": "週ボス「アペプのオアシス守護者」の報酬で得られる蕨の素材。アペプの体内のオアシスで摘んだ一本の蕨である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.original-resin.name": {
     "text": "天然樹脂",
     "sourceHash": null,
@@ -20931,6 +21993,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tenryou-bugyou-jousou-bunsho.body": {
     "text": "魔神任務「断罪公文」で九条孝行のもとから入手する上奏文書である。将軍と九条孝行本人以外は中身を知らないとされ、上には九条家当主の印章が押されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tourbillon-device.name": {
+    "text": "「トゥールビヨン装置」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tourbillon-device.summary": {
+    "text": "実験用フィールド生成装置が落とす育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tourbillon-device.body": {
+    "text": "実験用フィールド生成装置が落とす育成素材。高速回転で重力を打ち消す、精密な中核部品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21003,6 +22083,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.frozen.body": {
     "text": "水元素と氷元素が接触すると発生する[[elemental-reaction|元素反応]]で、対象を凍りつかせて行動不能にする。凍結状態の対象に岩元素攻撃や破砕効果のある攻撃を当てると氷砕きが起こり、物理ダメージを与えて凍結が解除される。ボスには凍結元素が付着せず、行動不能にはできない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.light-guiding-tetrahedron.name": {
+    "text": "導光四面体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.light-guiding-tetrahedron.summary": {
+    "text": "半永久統制マトリックスが落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.light-guiding-tetrahedron.body": {
+    "text": "半永久統制マトリックスが落とすキャラクター育成素材。古い機械の中核に使われていた部品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21165,6 +22263,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.toufu.body": {
     "text": "大豆の加工品で、なめらかな食感が特徴の食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-claw.name": {
+    "text": "東風の爪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-claw.summary": {
+    "text": "週ボス「風魔龍」の報酬で得られる、龍の爪の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-claw.body": {
+    "text": "週ボス「風魔龍」の報酬で得られる、龍の爪の素材。モンドの東風の主の爪で、かつて魔龍ドゥリンと戦ったため毒を含んでいたとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-sigh.name": {
+    "text": "東風の吐息",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-sigh.summary": {
+    "text": "週ボス「風魔龍」の報酬で得られる、風の力の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-sigh.body": {
+    "text": "週ボス「風魔龍」の報酬で得られる、風の力の素材。東風の主が起こした暴風から取り出した力である。合成台の変転でも入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-plume.name": {
+    "text": "東風の羽根",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-plume.summary": {
+    "text": "週ボス「風魔龍」の報酬で得られる、龍の羽根の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dvalins-plume.body": {
+    "text": "週ボス「風魔龍」の報酬で得られる、龍の羽根の素材。モンドの東風の主から取った羽根で、そよ風を呼ぶ力が残るとされる。合成台の変転でも入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21349,6 +22501,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gilded-scale.name": {
+    "text": "鍍金の鱗",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-scale.summary": {
+    "text": "週ボス「若陀龍王」の報酬で得られる、鱗の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-scale.body": {
+    "text": "週ボス「若陀龍王」の報酬で得られる、鱗の素材。黒い岩から自然に生じた硬い鱗で、龍王の力が宿っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tokusei-kinoko-piza.name": {
     "text": "特製キノコピザ",
     "sourceHash": null,
@@ -21435,6 +22605,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.grounded-hydroshroom.body": {
     "text": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。地上を歩き回り、水の泡を吐いて攻撃する大型のキノコン。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.evergloom-ring.name": {
+    "text": "常闇の輪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.evergloom-ring.summary": {
+    "text": "深罪の浸礼者が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.evergloom-ring.body": {
+    "text": "深罪の浸礼者が落とすキャラクター育成素材。四本の腕を持つ敵を倒すと手に入る、輪の形の法器である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21709,6 +22897,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dragonheirs-false-fin.name": {
+    "text": "ドラゴエアのニセヒレ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragonheirs-false-fin.summary": {
+    "text": "アビサルヴィシャップの群れが落とす育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragonheirs-false-fin.body": {
+    "text": "アビサルヴィシャップの群れが落とす育成素材。サメのひれに似ているが役には立たない、ヴィシャップの体の組織である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dragonspine.name": {
     "text": "ドラゴンスパイン",
     "sourceHash": null,
@@ -21957,6 +23163,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.donseinokujira.body": {
     "text": "呑星の鯨は、星を呑むと伝わる巨大な鯨と戦う、フォンテーヌの征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tusk-of-monoceros-caeli.name": {
+    "text": "呑天の鯨・只角",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tusk-of-monoceros-caeli.summary": {
+    "text": "週ボス「公子」の報酬で得られる、水鯨の角の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tusk-of-monoceros-caeli.body": {
+    "text": "週ボス「公子」の報酬で得られる、水鯨の角の素材。邪眼の力を解放した「公子」に勝つと手に入る角である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22821,6 +24045,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.bayda-harbor.body": {
     "text": "バイダ港は[[sumeru|ローカパーラ密林]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dew-of-repudiation.name": {
+    "text": "排他の露",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dew-of-repudiation.summary": {
+    "text": "無相の水が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dew-of-repudiation.body": {
+    "text": "無相の水が落とすキャラクター育成素材。無相の水が凝縮した後に残る水玉で、他を強く拒む性質を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23905,6 +25147,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-prosperity.name": {
+    "text": "「繁栄」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-prosperity.summary": {
+    "text": "璃月の天賦素材「繁栄」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-prosperity.body": {
+    "text": "璃月の天賦素材「繁栄」系列の下位素材。熟知秘境「熾炎祭場」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-prosperity.name": {
+    "text": "「繁栄」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-prosperity.summary": {
+    "text": "璃月の天賦素材「繁栄」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-prosperity.body": {
+    "text": "璃月の天賦素材「繁栄」系列の上位素材。熟知秘境「熾炎祭場」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-prosperity.name": {
+    "text": "「繁栄」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-prosperity.summary": {
+    "text": "璃月の天賦素材「繁栄」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-prosperity.body": {
+    "text": "璃月の天賦素材「繁栄」系列の中位素材。熟知秘境「熾炎祭場」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.primordial-jade-cutter.name": {
     "text": "磐岩結緑",
     "sourceHash": null,
@@ -24243,6 +25539,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.everlasting-lantern.body": {
     "text": "原神 Wiki*の屋内調度品ページで照明具に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-mass.name": {
+    "text": "光なき一塊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-mass.summary": {
+    "text": "週ボス「呑星の鯨」の報酬で得られる、破片の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-mass.body": {
+    "text": "週ボス「呑星の鯨」の報酬で得られる、破片の素材。呑星の鯨との激しい戦いで生まれた欠片である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-silk-string.name": {
+    "text": "光なき糸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-silk-string.summary": {
+    "text": "週ボス「呑星の鯨」の報酬で得られる、糸の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-silk-string.body": {
+    "text": "週ボス「呑星の鯨」の報酬で得られる、糸の素材。戦いのさなかに、いつの間にか武器へ絡みついた細い糸である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-eye-of-the-maelstrom.name": {
+    "text": "光なき渦の眼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-eye-of-the-maelstrom.summary": {
+    "text": "週ボス「呑星の鯨」の報酬で得られる、重い物質の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightless-eye-of-the-maelstrom.body": {
+    "text": "週ボス「呑星の鯨」の報酬で得られる、重い物質の素材。見た目から想像するよりずっと重い、奇妙な物質である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25669,6 +27019,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.teachings-of-elegance.name": {
+    "text": "「風雅」の教え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-elegance.summary": {
+    "text": "稲妻の天賦素材「風雅」系列の下位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teachings-of-elegance.body": {
+    "text": "稲妻の天賦素材「風雅」系列の下位素材。熟知秘境「初雷の幽谷」やギフトショップの交換で手に入る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-elegance.name": {
+    "text": "「風雅」の哲学",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-elegance.summary": {
+    "text": "稲妻の天賦素材「風雅」系列の上位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.philosophies-of-elegance.body": {
+    "text": "稲妻の天賦素材「風雅」系列の上位素材。熟知秘境「初雷の幽谷」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-elegance.name": {
+    "text": "「風雅」の導き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-elegance.summary": {
+    "text": "稲妻の天賦素材「風雅」系列の中位素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guide-to-elegance.body": {
+    "text": "稲妻の天賦素材「風雅」系列の中位素材。熟知秘境「初雷の幽谷」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.windwheel-aster.name": {
     "text": "風車アスター",
     "sourceHash": null,
@@ -25809,6 +27213,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.stormterrors-lair.body": {
     "text": "風龍廃墟は明冠山地にある旧モンドの都の廃墟。かつて高塔の暴君が君臨した地で、後に風魔龍の棲み処となった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fairy-wormwood.name": {
+    "text": "フェイヨモギ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fairy-wormwood.summary": {
+    "text": "スネージナヤのテプロオアシスに生える地域特産のヨモギ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fairy-wormwood.body": {
+    "text": "スネージナヤのテプロオアシスに生える地域特産のヨモギ。育つ間に地中の鉱物を吸い上げ、葉の表面が結晶に覆われている。塵歌壺で栽培もできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.etherwing-moth.name": {
+    "text": "フェザーモス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.etherwing-moth.summary": {
+    "text": "モンド地域の特産に分類される、金色に光る生き物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.etherwing-moth.body": {
+    "text": "モンド地域の特産に分類される、金色に光る生き物。蛾のように宙を舞う不思議な生命体で、風止みの山の空の神殿などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26605,6 +28045,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shadow-of-the-warrior.name": {
+    "text": "武煉の魂・孤影",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadow-of-the-warrior.summary": {
+    "text": "週ボス「公子」の報酬で得られる、戦意が形になった素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shadow-of-the-warrior.body": {
+    "text": "週ボス「公子」の報酬で得られる、戦意が形になった素材。数多の戦いで培った気迫が、全力の戦闘の中で物質になったものとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furouki.name": {
     "text": "浮浪記",
     "sourceHash": null,
@@ -26641,6 +28099,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.frostfairy-flower.name": {
+    "text": "フロストフラワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostfairy-flower.summary": {
+    "text": "スネージナヤで採集できる地域特産の花。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostfairy-flower.body": {
+    "text": "スネージナヤで採集できる地域特産の花。厳しい吹雪の中でも咲き、かすかに光を放つ。スネージナヤ・グラード周辺などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.furosuto-buryuu.name": {
     "text": "フロストブリュー",
     "sourceHash": null,
@@ -26659,6 +28135,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.frostlamp-flower.name": {
+    "text": "フロストランプ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostlamp-flower.summary": {
+    "text": "ナド・クライの水辺に生える地域特産の花。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.frostlamp-flower.body": {
+    "text": "ナド・クライの水辺に生える地域特産の花。燭台に似た姿をしていて、涼しげな香りには気持ちを落ち着かせる働きがあるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.prospectors-drill.name": {
     "text": "プロスペクタードリル",
     "sourceHash": null,
@@ -26673,6 +28167,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.prospectors-drill.body": {
     "text": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。通常祈願「奔走世間」の対象外。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flockingweed.name": {
+    "text": "フロック草",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flockingweed.summary": {
+    "text": "スネージナヤで採集できる地域特産の植物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flockingweed.body": {
+    "text": "スネージナヤで採集できる地域特産の植物。動物の綿毛のような毛に覆われている。霜つく峰などで採集でき、塵歌壺で栽培もできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27559,6 +29071,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hurricane-seed.name": {
+    "text": "暴風の種",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hurricane-seed.summary": {
+    "text": "無相の風が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hurricane-seed.body": {
+    "text": "無相の風が落とすキャラクター育成素材。倒された無相の風が残す形で、純粋な風の力を宿している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.the-exile.name": {
     "text": "亡命者",
     "sourceHash": null,
@@ -27717,6 +29247,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hokuchi-ringo-niku-nikomi.body": {
     "text": "モンドの都市評判Lv.1報酬でレシピを入手できる回復系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tail-of-boreas.name": {
+    "text": "北風のしっぽ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tail-of-boreas.summary": {
+    "text": "週ボス「北風の狼」の報酬で得られる、尾の鱗の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tail-of-boreas.body": {
+    "text": "週ボス「北風の狼」の報酬で得られる、尾の鱗の素材。北風の王狼の体から取れた、ごくわずかな尾鱗である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spirit-locket-of-boreas.name": {
+    "text": "北風の魂箱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spirit-locket-of-boreas.summary": {
+    "text": "週ボス「北風の狼」の報酬で得られる、魂の力の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spirit-locket-of-boreas.body": {
+    "text": "週ボス「北風の狼」の報酬で得られる、魂の力の素材。北風の王狼の魂から取り出した、ごくわずかな力である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ring-of-boreas.name": {
+    "text": "北風のリング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ring-of-boreas.summary": {
+    "text": "週ボス「北風の狼」の報酬で得られる、氷の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ring-of-boreas.body": {
+    "text": "週ボス「北風の狼」の報酬で得られる、氷の素材。北風の王狼の体から取れた、少量の氷である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28603,6 +30187,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.shard-of-a-foul-legacy.name": {
+    "text": "魔王の刃・残片",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shard-of-a-foul-legacy.summary": {
+    "text": "週ボス「公子」の報酬で得られる、武器の欠片の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shard-of-a-foul-legacy.body": {
+    "text": "週ボス「公子」の報酬で得られる、武器の欠片の素材。邪眼の力を解放した「公子」との戦いの後に残る刃の破片である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.makhaira-aquamarine.name": {
     "text": "マカイラの水色",
     "sourceHash": null,
@@ -28671,6 +30273,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.maguukenki.body": {
     "text": "魔偶剣鬼は、からくりの剣客の姿をした、稲妻の蛇骨鉱坑付近に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marionette-core.name": {
+    "text": "魔偶の芯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marionette-core.summary": {
+    "text": "魔偶剣鬼が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.marionette-core.body": {
+    "text": "魔偶剣鬼が落とすキャラクター育成素材。からくりである魔偶剣鬼に、生き物のように剣を振るわせる芯である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29197,6 +30817,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.the-meaning-of-aeons.name": {
+    "text": "万劫の真意",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-meaning-of-aeons.summary": {
+    "text": "週ボス「永遠の守護者」の報酬で得られる、髪飾りの素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-meaning-of-aeons.body": {
+    "text": "週ボス「永遠の守護者」の報酬で得られる、髪飾りの素材。戦いが終わった後に浄土から取り出す、小さな髪飾りである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.manzoku-sarada.name": {
     "text": "満足サラダ",
     "sourceHash": null,
@@ -29301,6 +30939,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.immature-painting.body": {
     "text": "原神 Wiki*の屋内調度品ページで装飾品に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juvenile-jade.name": {
+    "text": "未熟の玉石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juvenile-jade.summary": {
+    "text": "エンシェントヴィシャップ・岩が落とす結晶の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.juvenile-jade.body": {
+    "text": "エンシェントヴィシャップ・岩が落とす結晶の素材。ヴィシャップの体内から取れる結晶で、龍へ成長する可能性を秘めるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29953,6 +31609,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mirror-of-mushin.name": {
+    "text": "無心の淵鏡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirror-of-mushin.summary": {
+    "text": "週ボス「正機の神」の報酬で得られる、鏡の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mirror-of-mushin.body": {
+    "text": "週ボス「正機の神」の報酬で得られる、鏡の素材。正機の主の胸元で外界を遮る鏡で、三つ巴の模様が入っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.musoujin-gorge.name": {
     "text": "無想刃狭間",
     "sourceHash": null,
@@ -30309,6 +31983,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.namecard.body": {
     "text": "都市評判の報酬などで獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quelled-creeper.name": {
+    "text": "滅諍の蔓",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quelled-creeper.summary": {
+    "text": "無相の草が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quelled-creeper.body": {
+    "text": "無相の草が落とすキャラクター育成素材。無相の草が最後に固まった姿で、丈夫な蔓が元素の結晶を囲んでいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -31699,6 +33391,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.molten-moment.name": {
+    "text": "溶滅の刻",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.molten-moment.summary": {
+    "text": "週ボス「淑女」の報酬で得られる、異形の欠片の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.molten-moment.body": {
+    "text": "週ボス「淑女」の報酬で得られる、異形の欠片の素材。本来の力を解放した「淑女」との戦いで手に入る、強い力を秘めた欠片である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.wings-of-leisurely-moments.name": {
     "text": "余暇の翼",
     "sourceHash": null,
@@ -31821,6 +33531,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.echoes-of-an-offering.body": {
     "text": "2セット効果で攻撃力+18%。4セット効果では、通常攻撃が命中すると36%の確率で「幽谷祭祀」が発動し、通常攻撃ダメージが攻撃力の70%分アップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightning-prism.name": {
+    "text": "雷光のプリズム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightning-prism.summary": {
+    "text": "無相の雷が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lightning-prism.body": {
+    "text": "無相の雷が落とすキャラクター育成素材。無相の雷が損傷を直すために元素を集めた物質で、雷の力を宿している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.storm-beads.name": {
+    "text": "雷霆の念珠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.storm-beads.summary": {
+    "text": "雷音権現が落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.storm-beads.body": {
+    "text": "雷音権現が落とすキャラクター育成素材。雷音権現が残す、電気を秘めた数珠である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -32239,6 +33985,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dragon-lords-crown.name": {
+    "text": "龍王の冠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragon-lords-crown.summary": {
+    "text": "週ボス「若陀龍王」の報酬で得られる、結晶の角の素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragon-lords-crown.body": {
+    "text": "週ボス「若陀龍王」の報酬で得られる、結晶の角の素材。長い歳月で玉石が固まってできた角で、龍王の冠にあたるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.crescent-pike.name": {
     "text": "流月の針",
     "sourceHash": null,
@@ -32343,6 +34107,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wyrmrest-valley.body": {
     "text": "龍眠の谷は[[dragonspine|ドラゴンスパイン]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dracolite.name": {
+    "text": "琉鱗石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dracolite.summary": {
+    "text": "ナタで採集できる地域特産の赤い晶石。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dracolite.body": {
+    "text": "ナタで採集できる地域特産の赤い晶石。燃素の多い場所に沈殿した物質が固まったもので、鱗のような形と大きなエネルギーを持つ。アトクパンの大地などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -32559,6 +34341,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ruuretto-kakuteru.body": {
     "text": "ルーレットカクテルは冒険系の通常料理で、美味しい品質ではチーム全員の登りとダッシュのスタミナ消費が25%減り、効果は900秒続く。材料はホワイトベリーx3、ソマルの実x3、宿影花x2、ミントx1で、レシピは「フラッグシップ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.runic-fang.name": {
+    "text": "符文の歯車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.runic-fang.summary": {
+    "text": "遺跡サーペントが落とすキャラクター育成素材。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.runic-fang.body": {
+    "text": "遺跡サーペントが落とすキャラクター育成素材。蛇の形をした古代の機械の部品で、解読できない符文が刻まれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
