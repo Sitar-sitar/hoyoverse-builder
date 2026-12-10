@@ -384,36 +384,6 @@ const block0: SourceText[] = [
     ]
   },
   {
-    "id": "term.zzz.hamster-cage.name",
-    "ja": "アクセサリ「ハムスターケージ」",
-    "context": "glossary zzz term hamster-cage: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.hamster-cage.summary",
-    "ja": "エージェントの高等スキルを上げるのに必要な貴重アイテム。",
-    "context": "glossary zzz term hamster-cage: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.hamster-cage.body",
-    "ja": "[[agent|エージェント]]の高等スキルを上げるのに必要な貴重アイテム。[[new-eridu-city-fund|エリーファンド]]で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary zzz term hamster-cage: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": [
-      "[[agent|",
-      "[[new-eridu-city-fund|"
-    ]
-  },
-  {
     "id": "term.zzz.devilboo.name",
     "ja": "アクマデボンプ",
     "context": "glossary zzz term devilboo: Japanese official term name",
@@ -980,10 +950,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.zzz.anzenneria.summary",
     "ja": "TVアレイモードでストレス値を下げられるエリア。",
@@ -1010,7 +977,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.zzz.stable-node.summary",
     "ja": "式輿防衛戦の挑戦の一つ。第一から第十の防衛線がある。",
@@ -1948,10 +1918,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.zzz.yunkui-tales.body",
     "ja": "[[drive-disc]]のセットの一つ。2セット効果はHPを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1980,7 +1947,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.zzz.unmeiwokaeruichibetsu.body",
     "ja": "画面に白浪病院へ降りかかった災難を報道する映像が流れる出来事で、その一瞥が今夜のステージに輝くはずだった新星の運命を変えたとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2899,10 +2869,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.zzz.expert-challenge.name",
     "ja": "エキスパート挑戦",
@@ -2931,7 +2898,10 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[core-skill]]"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.zzz.energy-district.name",
     "ja": "エネルギー区",
@@ -3858,10 +3828,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.zzz.w-engine.summary",
     "ja": "エージェントに装備する育成要素。",
@@ -3891,7 +3858,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.zzz.w-engine-warehouse.summary",
     "ja": "所持する音動機に関わる倉庫画面。",
@@ -4825,10 +4795,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.zzz.custom-shop.body",
     "ja": "素材を消費して、[[bangboo|ボンプ]]のレベルアップや上限解放ができる施設。解放の時期は攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4857,7 +4824,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.zzz.custom-signal-search.body",
     "ja": "Ver.3.1で導入された[[signal-search|変調]]の機能。限定・常設S級エージェントから計6名を事前に指定でき、変調でピックアップ以外のS級シグナルを獲得した際に、指定した名簿から均等な確率で排出される。対応する[[w-engine|音動機]]およびA級シグナルも同様にカスタムできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -5785,10 +5755,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.zzz.wishfire.name",
     "ja": "願火",
@@ -5817,7 +5784,10 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[maim|"
     ]
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.zzz.kankyakusekinobenchi.name",
     "ja": "観客席のベンチ",
@@ -6734,10 +6704,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.zzz.kimyounaingashuuseiki.summary",
     "ja": "TVアレイモードで登場する要素。",
@@ -6764,7 +6731,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.zzz.kimyounakiri.summary",
     "ja": "TVアレイモードで登場する要素。",
@@ -7689,10 +7659,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.zzz.kyoushin-gajetto.body",
     "ja": "高級調律時に[[drive-disc]]のサブステータスを指定できる調律補助素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7721,7 +7688,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.zzz.kyoushin-no-katamari.body",
     "ja": "[[agent]]の高等コアスキルを強化するための素材。「サクリファイス」ブリンガーから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7864,7 +7834,7 @@ const block8: SourceText[] = [
   },
   {
     "id": "term.zzz.extreme-dodge.body",
-    "ja": "敵の攻撃に合わせて回避を押すと成功する。成功すると[[dodge-counter|回避反撃]]につなげられる。極限回避の発動で「極限視界」に入る効果を持つ装備もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "敵の攻撃に合わせて回避を押すと成功する。成功すると[[dodge-counter|回避反撃]]につなげられる。極限回避の瞬間はスロー演出と無敵が発生し、スロー中に通常攻撃・特殊スキルで回避反撃に派生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term extreme-dodge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -8652,10 +8622,7 @@ const block8: SourceText[] = [
       "[[crit-rate]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.zzz.requiem-araneae.name",
     "ja": "蜘蛛の遺せる楽章",
@@ -8684,7 +8651,10 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[w-engine|"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.zzz.krampus-compliance-authority.name",
     "ja": "クランプスの黒枝",
@@ -9351,14 +9321,13 @@ const block9: SourceText[] = [
   },
   {
     "id": "term.zzz.upheaval-node.body",
-    "ja": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。ノードごとにルールと挑戦[[mokuhyou|目標]]が設定され、推奨[[attribute|属性]]やエネミーに合わせた編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。ノードごとにルールと挑戦目標が設定され、推奨[[attribute|属性]]やエネミーに合わせた編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term upheaval-node: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
       "[[attribute|",
-      "[[mokuhyou|",
       "[[shiyu-defense|"
     ]
   },
@@ -9634,10 +9603,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.zzz.lunar-pleniluna.summary",
     "ja": "攻撃力が上がる強攻向けのB級音動機。",
@@ -9667,7 +9633,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.zzz.bashful-demon.summary",
     "ja": "支援向けのA級音動機。",
@@ -10605,10 +10574,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.zzz.the-restrained.body",
     "ja": "「[[stun-specialty]]」向けの[[w-engine]]。攻撃を当てることで通常攻撃のダメージと[[stun]]蓄積を段階的に強化する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10639,7 +10605,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.zzz.kouyanomappu.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は敵の攻撃を受けるか極限支援を発動するとエネルギーを5Pt回復する。チーム全体で7秒に1回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11569,10 +11538,7 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.zzz.konpenseitaa.name",
     "ja": "コンペンセイター",
@@ -11602,7 +11568,10 @@ const block12: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.zzz.saiketsuki.name",
     "ja": "「採血器」",
@@ -12539,10 +12508,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.zzz.sanpuringukaatokuro.summary",
     "ja": "ホロウ見聞に登場する戦力で深紅の晶糸と交換できる小型自律ユニット。",
@@ -12569,7 +12535,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.zzz.sanpuringukaatoshiro.summary",
     "ja": "ホロウ見聞に登場する爆弾で深紅の晶糸と交換できる小型自律ユニット。",
@@ -13509,10 +13478,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.zzz.juusouhouhei.body",
     "ja": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。耐性はエーテル。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13541,7 +13507,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.zzz.storage-case.body",
     "ja": "アイテム「◯◯収納ケース」は、ビデオ屋経営で提供できるビデオテープを指す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14480,10 +14449,7 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.zzz.shoutoushiteiruraito.name",
     "ja": "消灯しているライト",
@@ -14510,7 +14476,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.zzz.shouhin.name",
     "ja": "証品",
@@ -15439,10 +15408,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.zzz.corruption.summary",
     "ja": "エーテル属性の状態異常による継続ダメージ。",
@@ -15471,7 +15437,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.zzz.shinshokukapuserutoi.summary",
     "ja": "TVアレイモードで奇術系レゾブレムを獲得できるリソース。",
@@ -16406,10 +16375,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.zzz.excaliboo.body",
     "ja": "編成に加えられる[[bangboo]]。剣を使った物理攻撃を行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16438,7 +16404,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.zzz.seisan-no-shisha.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を倒すとチーム全体が会心を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17366,10 +17335,7 @@ const block17: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.zzz.daato-kessha.name",
     "ja": "ダアト結社",
@@ -17396,7 +17362,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.zzz.daikunokanazuchi.name",
     "ja": "大工の金槌",
@@ -18329,10 +18298,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.zzz.chousain.summary",
     "ja": "ホロウ見聞に登場する協会の執行者。",
@@ -18359,7 +18325,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.zzz.training-course.summary",
     "ja": "調査員向けの挑戦コンテンツ。",
@@ -19270,10 +19239,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.zzz.decibels.body",
     "ja": "戦闘中の行動などで蓄積し、必要量に達すると[[ultimate]]を発動できる。値はエージェントごとに管理される。",
@@ -19302,7 +19268,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.zzz.deddoendobucchaa.body",
     "ja": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19490,35 +19459,6 @@ const block20: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
-    ]
-  },
-  {
-    "id": "term.zzz.typhon-destroyer.name",
-    "ja": "テューポーン・デストロイヤー",
-    "context": "glossary zzz term typhon-destroyer: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.typhon-destroyer.summary",
-    "ja": "危局強襲戦で戦うボスの一体。",
-    "context": "glossary zzz term typhon-destroyer: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.typhon-destroyer.body",
-    "ja": "[[deadly-assault|危局強襲戦]]で戦うボス。編成とバフ、操作スコアの取り方が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary zzz term typhon-destroyer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": [
-      "[[deadly-assault|"
     ]
   },
   {
@@ -20257,10 +20197,7 @@ const block20: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.zzz.touryouhan.name",
     "ja": "盗猟犯",
@@ -20319,7 +20256,10 @@ const block21: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.zzz.specialty.name",
     "ja": "特性",
@@ -21202,10 +21142,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.zzz.tokkagatakyokoukitto.summary",
     "ja": "エージェントや装備の育成に使う素材。",
@@ -21263,7 +21200,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.zzz.tokkagatashienkitto.summary",
     "ja": "エージェントや装備の育成に使う素材。",
@@ -22177,10 +22117,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.zzz.nazonokyakujinmurasaki.body",
     "ja": "完全に破壊することで物資を獲得できる存在で、警戒心が強く接触したとたんに逃げ出す。小型設備のようだが軍もホワイトスター学会も開発を否定しているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22234,7 +22171,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.zzz.namigatanotsumetogi.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの攻撃力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -23143,10 +23083,7 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.zzz.bakudan.name",
     "ja": "爆弾",
@@ -23200,7 +23137,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.zzz.bakudanterohan.name",
     "ja": "爆弾テロ犯",
@@ -24111,10 +24051,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.zzz.ballet-twins-road.summary",
     "ja": "バレエツインズへ続く道路一帯である。",
@@ -24170,7 +24107,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.zzz.pankunaberuto.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -25074,10 +25014,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.zzz.vr-test-machine.body",
     "ja": "1章「猫の落とし物」の進行中に解放される設備。自由訓練や特化訓練が行える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25131,7 +25068,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.zzz.buiaipiichokinbako.body",
     "ja": "ホロウのTVアレイモードに登場する要素。ギアコインを預け入れたり引き出したりできる設備。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -26036,10 +25976,7 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.zzz.purimaikonokurasutovesupo.name",
     "ja": "プリマ・イコノクラスト・ヴェスポ",
@@ -26098,7 +26035,10 @@ const block27: SourceText[] = [
       "[[attack]]",
       "[[w-engine]]"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.zzz.furintsu-koubou.name",
     "ja": "フリンツ工房",
@@ -27005,10 +26945,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.zzz.hennagomihiroi.summary",
     "ja": "零号ホロウに登場する物を探すゴミ拾い。",
@@ -27062,7 +26999,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.zzz.houeiojisankaranootoshidama.summary",
     "ja": "開封された宝栄おじさんからのお年玉。",
@@ -27967,10 +27907,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.zzz.horoguramudekoi.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は支援突撃が命中するとチーム全体の貫通率を15秒間10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28029,7 +27966,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.zzz.howaitosutaagakkaikenkyuujo.body",
     "ja": "ホワイトスター学会の小型観測基地で、研究員たちの安全と貴重な研究成果は数名の特殊工作員と執行官によって守られている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28344,35 +28284,6 @@ const block29: SourceText[] = [
     ]
   },
   {
-    "id": "term.zzz.pompey.name",
-    "ja": "ポンペイ",
-    "context": "glossary zzz term pompey: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.pompey.summary",
-    "ja": "危局強襲戦で戦うボスの一体。",
-    "context": "glossary zzz term pompey: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.pompey.body",
-    "ja": "[[deadly-assault|危局強襲戦]]で戦うボス。弱点や耐性、ダメージスコアの目安、おすすめの編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary zzz term pompey: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": [
-      "[[deadly-assault|"
-    ]
-  },
-  {
     "id": "term.zzz.bonbon-cannon.name",
     "ja": "ボンボンキャノン",
     "context": "glossary zzz term bonbon-cannon: Japanese official term name",
@@ -28534,14 +28445,12 @@ const block29: SourceText[] = [
   },
   {
     "id": "term.zzz.mach-25.body",
-    "ja": "ゲームセンターで遊べるゲーム。左右に移動しながら[[shougaibutsu|障害物]]を避ける。高得点のコツやキャラクターの開放条件が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "ゲームセンターで遊べるゲーム。左右に移動しながら障害物を避ける。高得点のコツやキャラクターの開放条件が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term mach-25: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
-    "protectedTokens": [
-      "[[shougaibutsu|"
-    ]
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.matsuri-you-no-gongu.name",
@@ -28926,10 +28835,7 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.zzz.miazuma-hosha-akavoru.name",
     "ja": "ミアズマの歩者・アカヴォル",
@@ -28991,35 +28897,6 @@ const block30: SourceText[] = [
     ]
   },
   {
-    "id": "term.zzz.miasma-fiend.name",
-    "ja": "ミアズマ・フィーンド",
-    "context": "glossary zzz term miasma-fiend: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.miasma-fiend.summary",
-    "ja": "ミアズマに関わる敵。危局強襲戦などで戦う。",
-    "context": "glossary zzz term miasma-fiend: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.zzz.miasma-fiend.body",
-    "ja": "[[miasma|ミアズマ]]に関わる敵。攻略ページには、ギミックの攻略とパーティ編成が整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary zzz term miasma-fiend: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": [
-      "[[miasma|"
-    ]
-  },
-  {
     "id": "term.zzz.miazumafiindonahananaredo.name",
     "ja": "ミアズマ・フィーンド・名は名なれど",
     "context": "glossary zzz term miazumafiindonahananaredo: Japanese official term name",
@@ -29047,7 +28924,10 @@ const block30: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.zzz.miazumaremunantokyanonia.name",
     "ja": "ミアズマ・レムナント・キャノニア",
@@ -29901,10 +29781,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.zzz.mugainahourousha.summary",
     "ja": "ホロウ見聞に登場するホロウをさまよう中立的なユニット。",
@@ -30021,7 +29898,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.zzz.sleepwalkerboo.summary",
     "ja": "Ver.3.4で追加された、ボンプ兵士を召喚する新ボンプ。",
@@ -30872,10 +30752,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.zzz.yuatsushikidanpaa.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は支援突撃の与ダメージを70%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30989,7 +30866,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.zzz.yukainakyouryoku.body",
     "ja": "エージェントと1回会話し、かつ信頼度を上げる零号ホロウの出来事。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -31854,10 +31734,7 @@ const block32: SourceText[] = [
       "[[drive-disc]]",
       "[[main-stat]]"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.zzz.random-play.name",
     "ja": "ランダムプレイ",
@@ -31969,7 +31846,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.zzz.reverb-arena.name",
     "ja": "リバーブ・アリーナ",
@@ -32811,10 +32691,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.zzz.robiinodoa.summary",
     "ja": "TVアレイモードでバレエツインズ内部にある施錠されたドア。",
@@ -32930,7 +32807,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.zzz.waretadisuku.summary",
     "ja": "枯渇の都で登場するレゾブレム。",

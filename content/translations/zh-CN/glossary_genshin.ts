@@ -24535,24 +24535,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.battleship.name": {
-    "text": "バトルシップ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.battleship.summary": {
-    "text": "重量級陸巡艦として登場するボス。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.battleship.body": {
-    "text": "重量級陸巡艦「バトルシップ」として登場するボス。攻略ページでは、炎元素を主体に攻めて過熱状態にする方法が紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.batorutogeuo.name": {
     "text": "バトルトゲウオ",
     "sourceHash": null,

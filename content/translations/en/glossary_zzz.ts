@@ -235,24 +235,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.zzz.hamster-cage.name": {
-    "text": "アクセサリ「ハムスターケージ」",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.hamster-cage.summary": {
-    "text": "エージェントの高等スキルを上げるのに必要な貴重アイテム。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.hamster-cage.body": {
-    "text": "エージェントの高等スキルを上げるのに必要な貴重アイテム。エリーファンドで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.zzz.devilboo.name": {
     "text": "アクマデボンプ",
     "sourceHash": null,
@@ -12133,24 +12115,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.zzz.typhon-destroyer.name": {
-    "text": "テューポーン・デストロイヤー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.typhon-destroyer.summary": {
-    "text": "危局強襲戦で戦うボスの一体。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.typhon-destroyer.body": {
-    "text": "危局強襲戦で戦うボス。編成とバフ、操作スコアの取り方が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.zzz.dullahan.name": {
     "text": "デュラハン",
     "sourceHash": null,
@@ -17641,24 +17605,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.zzz.pompey.name": {
-    "text": "ポンペイ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.pompey.summary": {
-    "text": "危局強襲戦で戦うボスの一体。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.pompey.body": {
-    "text": "危局強襲戦で戦うボス。弱点や耐性、ダメージスコアの目安、おすすめの編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.zzz.bonbon-cannon.name": {
     "text": "ボンボンキャノン",
     "sourceHash": null,
@@ -18033,24 +17979,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.miazumanohomonomukurosasori.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・物理。耐性は炎。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.miasma-fiend.name": {
-    "text": "ミアズマ・フィーンド",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.miasma-fiend.summary": {
-    "text": "ミアズマに関わる敵。危局強襲戦などで戦う。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.zzz.miasma-fiend.body": {
-    "text": "ミアズマに関わる敵。攻略ページには、ギミックの攻略とパーティ編成が整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

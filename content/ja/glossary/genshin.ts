@@ -383,7 +383,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "term.genshin.shivada-jade.name",
-    "ja": "哀切のアイスクリスタル",
+    "ja": "哀切なアイスクリスタル",
     "context": "glossary genshin term shivada-jade: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -10368,15 +10368,14 @@ const block11: SourceText[] = [
   },
   {
     "id": "term.genshin.geoculus.body",
-    "ja": "[[liyue|璃月]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。収集は[[tansakudo]]にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[liyue|璃月]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term geoculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
       "[[element|",
-      "[[liyue|",
-      "[[tansakudo]]"
+      "[[liyue|"
     ]
   },
   {
@@ -11346,13 +11345,12 @@ const block12: SourceText[] = [
   },
   {
     "id": "term.genshin.kinoko-spore.body",
-    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「[[kinoko|キノコ]]ンの胞子」「キノコンの蛍胞子」「キノコンの晶胞子」の3段階があり、キノコンを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「キノコンの胞子」「キノコンの蛍胞子」「キノコンの晶胞子」の3段階があり、キノコンを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kinoko-spore: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "[[kinoko|",
       "[[talent|"
     ]
   },
@@ -38225,36 +38223,6 @@ const block40: SourceText[] = [
     "protectedTokens": []
   },
   {
-    "id": "term.genshin.battleship.name",
-    "ja": "バトルシップ",
-    "context": "glossary genshin term battleship: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.genshin.battleship.summary",
-    "ja": "重量級陸巡艦として登場するボス。",
-    "context": "glossary genshin term battleship: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.genshin.battleship.body",
-    "ja": "[[landcruiser-battleship|重量級陸巡艦「バトルシップ」]]として登場するボス。攻略ページでは、[[pyro|炎元素]]を主体に攻めて過熱状態にする方法が紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary genshin term battleship: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": [
-      "[[landcruiser-battleship|",
-      "[[pyro|"
-    ]
-  },
-  {
     "id": "term.genshin.batorutogeuo.name",
     "ja": "バトルトゲウオ",
     "context": "glossary genshin term batorutogeuo: Japanese official term name",
@@ -38327,10 +38295,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.genshin.talking-stick.body",
     "ja": "Lv.90の基礎攻撃力は565。同レベルで[[crit-rate]]を18.4%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38359,7 +38324,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.genshin.hana-to-kajitsu-no-trio.body",
     "ja": "花と果実のトリオは星3の通常料理で、レシピはフォンテーヌの都市評判Lv.4報酬で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39267,10 +39235,7 @@ const block41: SourceText[] = [
       "[[element]]",
       "[[inazuma]]"
     ]
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.genshin.hiou-tempura.name",
     "ja": "緋櫻天ぷら",
@@ -39297,7 +39262,10 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block42: SourceText[] = [
   {
     "id": "term.genshin.hiou-mochi.name",
     "ja": "緋櫻餅",
@@ -40010,15 +39978,14 @@ const block42: SourceText[] = [
   },
   {
     "id": "term.genshin.cryoculus.body",
-    "ja": "[[snezhnaya|スネージナヤ]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。収集は[[tansakudo]]にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[snezhnaya|スネージナヤ]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term cryoculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
       "[[element|",
-      "[[snezhnaya|",
-      "[[tansakudo]]"
+      "[[snezhnaya|"
     ]
   },
   {
@@ -40197,10 +40164,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.genshin.pirikara-mushi-manjuu.summary",
     "ja": "イベント「韶光撫月」でレシピを得た、星4の通常料理である。",
@@ -40227,7 +40191,10 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.genshin.hilichurl.summary",
     "ja": "テイワット全域に生息する、素手のヒルチャール。",
@@ -41104,10 +41071,7 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block44: SourceText[] = [
+  },
   {
     "id": "term.genshin.fatui.body",
     "ja": "[[snezhnaya|スネージナヤ]]に由来する組織。幹部にあたる[[fatui-harbingers]]を擁し、戦闘では従者や特務隊など、さまざまな下位の兵が敵として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -41137,7 +41101,10 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.genshin.fatui-harbingers.body",
     "ja": "[[fatui]]の幹部。公式の人物紹介などでは序列で呼ばれ、「ファトゥス」とも表記される。[[nod-krai|ナド・クライ]]の紹介では、執行官が[[snezhnaya|スネージナヤ]]へ呼び戻されたことが語られている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -41722,15 +41689,14 @@ const block44: SourceText[] = [
   },
   {
     "id": "term.genshin.anemoculus.body",
-    "ja": "[[mondstadt|モンド]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。収集は[[tansakudo]]にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[mondstadt|モンド]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term anemoculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
       "[[element|",
-      "[[mondstadt|",
-      "[[tansakudo]]"
+      "[[mondstadt|"
     ]
   },
   {
@@ -42033,10 +41999,7 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block45: SourceText[] = [
+  },
   {
     "id": "term.genshin.fontaine.name",
     "ja": "フォンテーヌ",
@@ -42065,7 +42028,10 @@ const block45: SourceText[] = [
     "protectedTokens": [
       "[[teyvat]]"
     ]
-  },
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.genshin.fontaine-research-institute-region.name",
     "ja": "フォンテーヌ運動エネルギー工学科学研究院地区",
@@ -42950,10 +42916,7 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block46: SourceText[] = [
+  },
   {
     "id": "term.genshin.furui-shokan.summary",
     "ja": "世界任務で入手する、スケプティック団に伝わる古い文献。",
@@ -42980,7 +42943,10 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.genshin.furuutsunekutaa.summary",
     "ja": "食材を使って作る料理。",
@@ -43880,10 +43846,7 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block47: SourceText[] = [
+  },
   {
     "id": "term.genshin.record-of-tomb-of-carouses.body",
     "ja": "世界任務「記憶の中の砂丘」で見つかる任務アイテムの石版である。飽飲の霊廟はFandomの他言語表で Houin no Reibyou と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -43910,7 +43873,10 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.genshin.catalyst.body",
     "ja": "キャラクターが装備できる武器の種類の一つ。レアリティごとに、[[atk|攻撃力]]と追加効果が設定された武器が一覧にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -44138,13 +44104,12 @@ const block47: SourceText[] = [
   },
   {
     "id": "term.genshin.adventurers-guild.body",
-    "ja": "各地に拠点を持つ組織で、[[adventurer|冒険者]]向けの[[commission|依頼任務]]や探索派遣などの窓口として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "各地に拠点を持つ組織で、冒険者向けの[[commission|依頼任務]]や探索派遣などの窓口として登場する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term adventurers-guild: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
-      "[[adventurer|",
       "[[commission|"
     ]
   },
@@ -44810,10 +44775,7 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block48: SourceText[] = [
+  },
   {
     "id": "term.genshin.harbor-fish-burger.name",
     "ja": "ポートフィッシュバーガー",
@@ -44840,7 +44802,10 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.genshin.pooto-fuu-torippu.name",
     "ja": "ポート風トリップ",
@@ -45731,10 +45696,7 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block49: SourceText[] = [
+  },
   {
     "id": "term.genshin.philanemo-mushroom.summary",
     "ja": "モンドの特産品。",
@@ -45763,7 +45725,10 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block49: SourceText[] = [
   {
     "id": "term.genshin.pomu-burakku-puteingu.summary",
     "ja": "食材を使って作る料理。",
@@ -46646,13 +46611,10 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block50: SourceText[] = [
+  },
   {
     "id": "term.genshin.witch-trials.body",
-    "ja": "魔導キャラクターや魔導秘儀に関わる課題。課題の達成で、対象の星4キャラクターから1人を迎えられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "魔導キャラクターや魔導秘儀に関わる課題。前提任務「魔女の課題・解答」をクリアすると、星4の魔導キャラクター（レザー・フィッシュル・スクロース）から1人を迎えられる。その後、Lv70以上の対象キャラクターの課題をクリアすると追加の天賦が開放される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term witch-trials: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -46676,7 +46638,10 @@ const block50: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block50: SourceText[] = [
   {
     "id": "term.genshin.god.body",
     "ja": "[[teyvat]]の歴史に登場する存在。公式の[[liyue]]紹介では岩の魔神に言及している。",
@@ -47573,10 +47538,7 @@ const block50: SourceText[] = [
     "protectedTokens": [
       "[[element|"
     ]
-  }
-];
-
-const block51: SourceText[] = [
+  },
   {
     "id": "term.genshin.misuteriidorinku.name",
     "ja": "ミステリードリンク",
@@ -47603,7 +47565,10 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block51: SourceText[] = [
   {
     "id": "term.genshin.hydro-specter.name",
     "ja": "水フライム",
@@ -48489,10 +48454,7 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block52: SourceText[] = [
+  },
   {
     "id": "term.genshin.mushounohonoo.summary",
     "ja": "強敵として戦うボスで、炎元素の高純度元素生命体で、稲妻の神無塚に現れるフィールドボスである。",
@@ -48519,7 +48481,10 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block52: SourceText[] = [
   {
     "id": "term.genshin.mushounomizu.summary",
     "ja": "強敵として戦うボスで、水元素の高純度元素生命体で、稲妻の珊瑚宮付近に現れるフィールドボスである。",
@@ -49430,10 +49395,7 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block53: SourceText[] = [
+  },
   {
     "id": "term.genshin.signature-weapon.body",
     "ja": "特定のキャラクターに合わせて設計された武器。キャラクターの攻略記事では、モチーフ武器が装備候補として挙げられることが多い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -49460,7 +49422,10 @@ const block53: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block53: SourceText[] = [
   {
     "id": "term.genshin.replica.body",
     "ja": "[[serenitea-pot]]の対象エリアの配置を記録する。番号を使い、条件を満たした別の洞天で配置を再現できる。",
@@ -50373,10 +50338,7 @@ const block53: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block54: SourceText[] = [
+  },
   {
     "id": "term.genshin.yamasachi-no-men.name",
     "ja": "山幸の麺",
@@ -50403,7 +50365,10 @@ const block54: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block54: SourceText[] = [
   {
     "id": "term.genshin.yama-to-umi-to-sora.name",
     "ja": "山と海と空",
@@ -51294,10 +51259,7 @@ const block54: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block55: SourceText[] = [
+  },
   {
     "id": "term.genshin.wings-of-leisurely-moments.summary",
     "ja": "のんびりした食事を記念して作られた風の翼の外観で、コラボ配布デザイン。",
@@ -51324,7 +51286,10 @@ const block55: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block55: SourceText[] = [
   {
     "id": "term.genshin.light-bathed-platform.summary",
     "ja": "ヒーシ島にある小地域である。",
@@ -51504,15 +51469,14 @@ const block55: SourceText[] = [
   },
   {
     "id": "term.genshin.electroculus.body",
-    "ja": "[[inazuma|稲妻]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。収集は[[tansakudo]]にも関わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[inazuma|稲妻]]に配置された収集物。「神の瞳」には[[element|元素]]ごとの種類があり、場所は攻略ページに一覧とマップでまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term electroculus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": [
       "[[element|",
-      "[[inazuma|",
-      "[[tansakudo]]"
+      "[[inazuma|"
     ]
   },
   {
@@ -52236,10 +52200,7 @@ const block55: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block56: SourceText[] = [
+  },
   {
     "id": "term.genshin.crescent-pike.body",
     "ja": "Lv.90時の基礎攻撃力は565。同レベルで物理ダメージを34.5%伸ばせる。[[energy|元素粒子]]やオーブを獲得した後、[[normal-attack]]と[[charged-attack]]で追加ダメージが発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -52270,7 +52231,10 @@ const block56: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block56: SourceText[] = [
   {
     "id": "term.genshin.bloodtainted-greatsword.body",
     "ja": "Lv.90の基礎攻撃力は354。同レベルで[[elemental-mastery]]を187伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -53189,10 +53153,7 @@ const block56: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block57: SourceText[] = [
+  },
   {
     "id": "term.genshin.sequence-of-solitude.name",
     "ja": "冷寂の音",
@@ -53219,7 +53180,10 @@ const block57: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block57: SourceText[] = [
   {
     "id": "term.genshin.pool-of-sapphire-grace.name",
     "ja": "霊沼雲池",
@@ -54130,10 +54094,7 @@ const block57: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block58: SourceText[] = [
+  },
   {
     "id": "term.genshin.romaritime-flower.summary",
     "ja": "フォンテーヌの特産品。",
@@ -54163,7 +54124,10 @@ const block58: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block58: SourceText[] = [
   {
     "id": "term.genshin.waamunogijie.summary",
     "ja": "探索や製作に関係するアイテム。",

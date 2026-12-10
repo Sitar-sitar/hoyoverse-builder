@@ -631,7 +631,7 @@ const block0: SourceText[] = [
   },
   {
     "id": "term.hsr.annihilation-gang.summary",
-    "ja": "ダリアらが名を連ねる集団。",
+    "ja": "壊滅の星神ナヌークを信仰する「冥火大公」アフリートとその一味の総称。",
     "context": "glossary hsr term annihilation-gang: one-sentence summary shown in the list and link hints",
     "audience": "public",
     "placeholders": {},
