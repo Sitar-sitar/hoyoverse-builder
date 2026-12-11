@@ -12791,7 +12791,7 @@ const block13: SourceText[] = [
   },
   {
     "id": "term.genshin.akademiya.body",
-    "ja": "[[sumeru|スメール]]の学術機関で、学問の分野ごとに六つの学派に分かれている。ティナリが所属する生論派は、植物学を専門とする学派で、教令院の六大学派の中で最も規模が大きいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "[[sumeru|スメール]]の学術機関で、学問の分野ごとに六つの学派に分かれている。アビディアの森の巡林官ティナリが卒業した生論派は、植物学を専門とする学派で、教令院の六大学派の中で最も規模が大きいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term akademiya: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -38559,6 +38559,37 @@ const block41: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.nobushi.name",
+    "ja": "野伏衆",
+    "context": "glossary genshin term nobushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nobushi.summary",
+    "ja": "稲妻に現れる、刀を携えた敵の集団。",
+    "context": "glossary genshin term nobushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nobushi.body",
+    "ja": "[[inazuma|稲妻]]で敵として登場する集団。倒すと「[[old-handguard|古びた鍔]]」の系統の素材（[[old-handguard]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nobushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inazuma|",
+      "[[old-handguard]]",
+      "[[old-handguard|"
+    ]
+  },
+  {
     "id": "term.genshin.nobushi-jintouban.name",
     "ja": "野伏・陣刀番",
     "context": "glossary genshin term nobushi-jintouban: Japanese official term name",
@@ -38611,37 +38642,6 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
-  {
-    "id": "term.genshin.nobushi.name",
-    "ja": "野伏衆",
-    "context": "glossary genshin term nobushi: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.genshin.nobushi.summary",
-    "ja": "稲妻に現れる、刀を携えた敵の集団。",
-    "context": "glossary genshin term nobushi: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.genshin.nobushi.body",
-    "ja": "[[inazuma|稲妻]]で敵として登場する集団。倒すと「[[old-handguard|古びた鍔]]」の系統の素材（[[old-handguard]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary genshin term nobushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": [
-      "[[inazuma|",
-      "[[old-handguard]]",
-      "[[old-handguard|"
-    ]
   },
   {
     "id": "term.genshin.paato-dou-furyui.name",
