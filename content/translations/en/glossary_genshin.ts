@@ -217,6 +217,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.valeriys-ice-cream.name": {
+    "text": "アイスクリーム・バレリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valeriys-ice-cream.summary": {
+    "text": "特殊任務隊のバレリー少佐をイメージしたアイスクリーム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.valeriys-ice-cream.body": {
+    "text": "特殊任務隊のバレリー少佐をイメージしたアイスクリーム。見た目も味も良いが、食べてもほとんど効果はない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mityas-ice-cream.name": {
+    "text": "アイスクリーム・ミティヤ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mityas-ice-cream.summary": {
+    "text": "エネルギー協会のミティヤをイメージしたアイスクリーム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mityas-ice-cream.body": {
+    "text": "エネルギー協会のミティヤをイメージしたアイスクリーム。見た目も味も良いが、食べてもほとんど効果はない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.aisusuguri.name": {
     "text": "アイススグリ",
     "sourceHash": null,
@@ -667,6 +703,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yearning.name": {
+    "text": "憧れ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yearning.summary": {
+    "text": "コレイのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yearning.body": {
+    "text": "コレイのオリジナル料理。材料は獣肉、牛乳、トマト、小麦粉。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.asase-shrine.name": {
     "text": "浅瀬神社",
     "sourceHash": null,
@@ -681,6 +735,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.asase-shrine.body": {
     "text": "浅瀬神社は[[seirai-island|セイライ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.no-tomorrow.name": {
+    "text": "アシタナシ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.no-tomorrow.summary": {
+    "text": "七七のオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.no-tomorrow.body": {
+    "text": "七七のオリジナル料理。材料は獣肉、魚肉、豆腐、米。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1077,6 +1149,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.avidya-forest.body": {
     "text": "アビディアの森は[[sumeru|スメール]]東部の雨林地域。スメールシティやガンダルヴァ村を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-leisurely-sip.name": {
+    "text": "アフタヌーンティー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-leisurely-sip.summary": {
+    "text": "リネットのオリジナル料理で、与える治療効果を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-leisurely-sip.body": {
+    "text": "リネットのオリジナル料理。材料は鳥の卵、小麦粉、バター、砂糖。食べると、チーム全員の与える治療効果+25%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1531,6 +1621,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.stormcrest-pie.name": {
+    "text": "荒波パイ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormcrest-pie.summary": {
+    "text": "エウルアのオリジナル料理で、シールド強化を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.stormcrest-pie.body": {
+    "text": "エウルアのオリジナル料理。材料は獣肉、鳥の卵、小麦粉、バター。食べると、チーム全員のシールド強化+40%、防御力+282、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.song-of-days-past.name": {
     "text": "在りし日の歌",
     "sourceHash": null,
@@ -1797,6 +1905,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.annapausis.body": {
     "text": "安眠の地は[[fontaine|フォンテーヌ]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.extravagant-slumber.name": {
+    "text": "安眠へのデザイア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.extravagant-slumber.summary": {
+    "text": "レイラのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.extravagant-slumber.body": {
+    "text": "レイラのオリジナル料理。材料は牛乳、スメールローズ、砂糖。食べると、選んだキャラクターのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2157,6 +2283,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.yseult.body": {
     "text": "[[fontaine|フォンテーヌ]]の地方伝説で、イースト・エスス山麓にある滝の上の南東側に現れるファデュイ・氷霜の従者である。各攻撃をコンボのように連続で繰り出し、命の契約を付与する攻撃を使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.utmost-care.name": {
+    "text": "至れり尽くせり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.utmost-care.summary": {
+    "text": "キャンディスのオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.utmost-care.body": {
+    "text": "キャンディスのオリジナル料理。材料はトマト、米、ツルツル豆、小麦粉。食べると、スタミナを80回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2773,6 +2917,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dinner-of-judgment.name": {
+    "text": "ヴァーディクトディナー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dinner-of-judgment.summary": {
+    "text": "ロサリアのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dinner-of-judgment.body": {
+    "text": "ロサリアのオリジナル料理。材料はスイートフラワー、鳥肉。食べると、選んだキャラクターのHP上限の30%を回復し、さらにHPを1750回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.vanarana.name": {
     "text": "ヴァナラーナ",
     "sourceHash": null,
@@ -3021,6 +3183,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.west-slopes-of-mont-automnequi.body": {
     "text": "ウェスト・オトンヌキは[[belleau-region|ブロー地区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.all-weather-beauty.name": {
+    "text": "雨奇晴好",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.all-weather-beauty.summary": {
+    "text": "楓原万葉のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.all-weather-beauty.body": {
+    "text": "楓原万葉のオリジナル料理。材料は塩、魚肉。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3295,6 +3475,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.super-dee-duper-delicious-meat-roll.name": {
+    "text": "ウマウマシャワルマサンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.super-dee-duper-delicious-meat-roll.summary": {
+    "text": "セトスのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.super-dee-duper-delicious-meat-roll.body": {
+    "text": "セトスのオリジナル料理。材料は獣肉、小麦粉、香辛料。食べると、チーム全員の攻撃力+114、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seabirds-sojourn.name": {
+    "text": "「海鳥の一休み」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seabirds-sojourn.summary": {
+    "text": "フレミネのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.seabirds-sojourn.body": {
+    "text": "フレミネのオリジナル料理。材料はミント、トマト、魚肉、マルコット草。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.sea-ganoderma.name": {
     "text": "ウミレイシ",
     "sourceHash": null,
@@ -3421,6 +3637,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.faith-eternal.name": {
+    "text": "永遠なる信仰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faith-eternal.summary": {
+    "text": "九条裟羅のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.faith-eternal.body": {
+    "text": "九条裟羅のオリジナル料理。材料は鳥の卵、砂糖。食べると、選んだキャラクターを復活させ、HP上限の10%を回復し、さらにHPを150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.everfrozen-earth.name": {
     "text": "永結の凍土",
     "sourceHash": null,
@@ -3457,6 +3691,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.well-balanced-meal.name": {
+    "text": "栄養たっぷりバランス食",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.well-balanced-meal.summary": {
+    "text": "シグウィンのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.well-balanced-meal.body": {
+    "text": "シグウィンのオリジナル料理。材料は鳥の卵、牛乳、バブルオレンジ、砂糖。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.flute-of-ezpitzal.name": {
     "text": "エズピツァルの笛",
     "sourceHash": null,
@@ -3471,6 +3723,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.flute-of-ezpitzal.body": {
     "text": "Lv.90の基礎攻撃力は454。同レベルで防御力を69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.energy-replenishing-meal.name": {
+    "text": "「エネルギー補給食」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.energy-replenishing-meal.summary": {
+    "text": "ミティヤのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.energy-replenishing-meal.body": {
+    "text": "ミティヤのオリジナル料理。材料はコショウ、ソーセージ。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4123,6 +4393,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.emergency-barricade.name": {
+    "text": "「応急バリケード」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.emergency-barricade.summary": {
+    "text": "バレリーのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.emergency-barricade.body": {
+    "text": "バレリーのオリジナル料理。材料は塩、砂糖、ライ麦粉。食べると、選んだキャラクターのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ougonoujuu.name": {
     "text": "黄金王獣",
     "sourceHash": null,
@@ -4227,6 +4515,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.philosophies-of-gold.body": {
     "text": "璃月の天賦素材「黄金」系列の上位素材。熟知秘境「焚尽の輪」で手に入るほか、中位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-hall.name": {
+    "text": "黄金のホワイエ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-hall.summary": {
+    "text": "金色の皮でキノコソースや肉類を包んだ、豪華なパイ料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-hall.body": {
+    "text": "金色の皮でキノコソースや肉類を包んだ、豪華なパイ料理。食べると、チーム全員の攻撃力+372、会心ダメージ+24%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4645,6 +4951,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tea-party-polyphony.name": {
+    "text": "「お茶会のハーモニー」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-polyphony.summary": {
+    "text": "サンドローネのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-polyphony.body": {
+    "text": "サンドローネのオリジナル料理。材料は鳥の卵、バブルオレンジ、マルコット草、ジャム。食べると、チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-prelude-herbal-tea.name": {
+    "text": "お茶会のプレリュード・ハーバルティー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-prelude-herbal-tea.summary": {
+    "text": "花の香りがする、オレンジ色のハーバルティー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-prelude-herbal-tea.body": {
+    "text": "花の香りがする、オレンジ色のハーバルティー。食べると、選んだキャラクターのHP上限の34%を回復し、さらにHPを1900回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-prelude-artful-latte.name": {
+    "text": "お茶会のプレリュード・ラテアート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-prelude-artful-latte.summary": {
+    "text": "焙煎した豆を挽いて淹れ、ラテアートを施したコーヒー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-party-prelude-artful-latte.body": {
+    "text": "焙煎した豆を挽いて淹れ、ラテアートを施したコーヒー。食べると、選んだキャラクターのHP上限の34%を回復し、さらにHPを1900回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.otogizai.name": {
     "text": "御伽材",
     "sourceHash": null,
@@ -4767,6 +5127,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.omuraisu.body": {
     "text": "星3の料理。レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omurice-waltz.name": {
+    "text": "オムライス·ワルツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omurice-waltz.summary": {
+    "text": "久岐忍のオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.omurice-waltz.body": {
+    "text": "久岐忍のオリジナル料理。材料は鳥の卵、トマト、米、砂糖。食べると、チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5289,6 +5667,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.symphonist-of-scents.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで会心ダメージを66.2%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-fragrant-feast-of-flavors.name": {
+    "text": "香り交じり合う風味",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-fragrant-feast-of-flavors.summary": {
+    "text": "エミリエのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-fragrant-feast-of-flavors.body": {
+    "text": "エミリエのオリジナル料理。材料は鳥肉、玉ねぎ、発酵フルーツジュース、クリーム。食べると、チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5887,6 +6283,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.clink-clank-confectionery-cup.name": {
+    "text": "ガチャガチャスイートカップ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clink-clank-confectionery-cup.summary": {
+    "text": "アイノのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.clink-clank-confectionery-cup.body": {
+    "text": "アイノのオリジナル料理。材料は鳥の卵、ソマルの実、小麦粉、サワークリーム。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.katsusando.name": {
     "text": "カツサンド",
     "sourceHash": null,
@@ -6391,6 +6805,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.bulle-sauce-duck-breast.name": {
+    "text": "鴨胸肉のオレンジソースソテー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bulle-sauce-duck-breast.summary": {
+    "text": "柑橘の香りで鴨肉に甘みを添えた肉料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.bulle-sauce-duck-breast.body": {
+    "text": "柑橘の香りで鴨肉に甘みを添えた肉料理。材料は鳥肉、バブルオレンジ。食べると、スタミナを40〜60回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.karouron.name": {
     "text": "遐葉論",
     "sourceHash": null,
@@ -6625,6 +7057,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tagged-and-bagged.name": {
+    "text": "「狩りの収穫」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tagged-and-bagged.summary": {
+    "text": "クロリンデのオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tagged-and-bagged.body": {
+    "text": "クロリンデのオリジナル料理。材料は鳥肉、バブルオレンジ。食べると、スタミナを80回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fort-charybdis-ruins.name": {
     "text": "カリュブディス砦跡",
     "sourceHash": null,
@@ -6711,6 +7161,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.withering-purpurbloom.body": {
     "text": "[[natlan]]で採れる育成素材。花翼の集の集落周辺などで採集できる。チャスカの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unusual-hilichurl.name": {
+    "text": "変わったヒルチャール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unusual-hilichurl.summary": {
+    "text": "ヒルチャールの言葉を口にする、ひと味違うヒルチャール。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.unusual-hilichurl.body": {
+    "text": "[[hilichurl|ヒルチャール]]の一種。資料の説明文は、ヒルチャールの言葉による短い一言だけで構成されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7327,6 +7795,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.a-stunning-stratagem.name": {
+    "text": "「奇策」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-stunning-stratagem.summary": {
+    "text": "珊瑚宮心海のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-stunning-stratagem.body": {
+    "text": "珊瑚宮心海のオリジナル料理。材料は鳥の卵、米。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.knights-study-desk.name": {
     "text": "騎士団の書斎机",
     "sourceHash": null,
@@ -7359,6 +7845,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.knights-meeting-desk.body": {
     "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.die-heilige-sinfonie.name": {
+    "text": "祈聖シンフォニー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.die-heilige-sinfonie.summary": {
+    "text": "フィッシュルのオリジナル料理で、物理ダメージを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.die-heilige-sinfonie.body": {
+    "text": "フィッシュルのオリジナル料理。精巧に盛り付けられた料理で、作り手の独特の世界観がにじむ。材料はミント、ハム、ベーコン、ソーセージ。食べると、チーム全員の物理ダメージ+55%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7449,6 +7953,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.neatly-placed-books.body": {
     "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.impeccably-organized.name": {
+    "text": "きっちりチップス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.impeccably-organized.summary": {
+    "text": "カチーナのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.impeccably-organized.body": {
+    "text": "カチーナのオリジナル料理。材料は鳥肉、グレインの実、チーズ。食べると、選んだキャラクターのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-kiden.name": {
+    "text": "霜夜の継霊者・輝電",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-kiden.summary": {
+    "text": "霜夜の継霊者の雷元素個体。雷の玉や落雷で攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-kiden.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7669,6 +8209,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.caviar-blini.name": {
+    "text": "キャビアのブリニ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.caviar-blini.summary": {
+    "text": "小さなクリスプ・ブレッドにキャビアを載せた料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.caviar-blini.body": {
+    "text": "小さなクリスプ・ブレッドにキャビアを載せた料理。材料は鳥の卵、魚肉、小麦粉、サワークリーム。食べると、チーム全員の攻撃力+160〜228、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kyabetsu.name": {
     "text": "キャベツ",
     "sourceHash": null,
@@ -7885,6 +8443,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.survival-grilled-fish.name": {
+    "text": "九死一生の焼き魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.survival-grilled-fish.summary": {
+    "text": "刻晴のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.survival-grilled-fish.body": {
+    "text": "刻晴のオリジナル料理。材料はコショウ、魚肉。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.royal-grilled-fish.name": {
+    "text": "宮廷焼き魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.royal-grilled-fish.summary": {
+    "text": "魚を丸ごと一匹使い、サクサクの皮とクリームソースで仕上げた料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.royal-grilled-fish.body": {
+    "text": "魚を丸ごと一匹使い、サクサクの皮とクリームソースで仕上げた料理。材料はジャガイモ、魚肉、雪玉花、アイススグリ。食べると、チーム全員の防御力+215〜308、与える治療効果+6%〜10%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kyuutouju.name": {
     "text": "急凍樹",
     "sourceHash": null,
@@ -7935,6 +8529,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gyu-hatsu-kushiyaki.body": {
     "text": "牛ハツの串焼きは冒険系の通常料理で、美味しい品質ではスタミナを60回復する。材料は獣肉x2、ジャガイモx2、グレインの実x1で、レシピはナタの「聖火闘技場」のシパクから購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cubic-tricks.name": {
+    "text": "キューブトリック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cubic-tricks.summary": {
+    "text": "リネのオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cubic-tricks.body": {
+    "text": "リネのオリジナル料理。材料はバブルオレンジ、砂糖、ジャム。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8061,6 +8673,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.crystalline-bloom.body": {
     "text": "無相の氷が落とすキャラクター育成素材。無相の氷が花開く瞬間に固まった、純粋な氷の結晶である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.way-of-the-strong.name": {
+    "text": "強者の道のり",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.way-of-the-strong.summary": {
+    "text": "荒瀧一斗のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.way-of-the-strong.body": {
+    "text": "荒瀧一斗のオリジナル料理。材料はキャベツ、獣肉、小麦粉。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8335,6 +8965,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.jadevein-tea-eggs.name": {
+    "text": "玉紋茶葉蛋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jadevein-tea-eggs.summary": {
+    "text": "茶の香りを卵に染み込ませた、伝統的な璃月料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jadevein-tea-eggs.body": {
+    "text": "茶の香りを卵に染み込ませた、伝統的な璃月料理。材料は鳥の卵、沈玉仙茶。食べると、選んだキャラクターを復活させる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fish-flavored-toast.name": {
+    "text": "魚香トースト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fish-flavored-toast.summary": {
+    "text": "クレーのオリジナル料理で、防御力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fish-flavored-toast.body": {
+    "text": "クレーのオリジナル料理。漁師たちへのお詫びとしてジンの指導で作られたトーストで、腹持ちが良い。材料は玉ねぎ、牛乳、トマト、小麦粉。食べると、チーム全員の防御力+151、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.serpents-cave.name": {
     "text": "巨蛇岩穴",
     "sourceHash": null,
@@ -8479,6 +9145,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.a-prize-catch.name": {
+    "text": "極みの一釣り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-prize-catch.summary": {
+    "text": "タルタリヤのオリジナル料理で、防御力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-prize-catch.body": {
+    "text": "タルタリヤのオリジナル料理。材料はミント、ドドリアン、カニ。食べると、チーム全員の防御力+282、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.kingyokaku.name": {
     "text": "擒霞客",
     "sourceHash": null,
@@ -8565,6 +9249,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.silvermoon-hall.body": {
     "text": "銀月の庭は[[hiisi-isle|ヒーシ島]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-chest.name": {
+    "text": "「金細工の宝箱」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-chest.summary": {
+    "text": "ニコのオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-chest.body": {
+    "text": "ニコのオリジナル料理。材料はキノコ、獣肉、塩、豆腐。食べると、スタミナを130回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8673,6 +9375,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gilded-dreams.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は元素熟知を強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-sunshard-frostnight-scion.name": {
+    "text": "金礞・霜夜の継霊者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-sunshard-frostnight-scion.summary": {
+    "text": "岩元素に長くさらされて今の姿になった、霜夜の継霊者の一形態。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gilded-sunshard-frostnight-scion.body": {
+    "text": "元素生命「霜夜の継霊者」のうち、高濃度の岩元素にさらされて進化した形態。体は岩元素に覆われ、琥珀のように光る丈夫な角を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8929,6 +9649,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.qucusaurus-warrior-heartstar-hammer.name": {
+    "text": "クク竜戦士・鍛冶の槌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qucusaurus-warrior-heartstar-hammer.summary": {
+    "text": "ハンマーと炎で戦う、花翼の集の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qucusaurus-warrior-heartstar-hammer.body": {
+    "text": "崖の上から来た[[flower-feather-clan|花翼の集]]の戦士で、竜冠を授かった勇士。ハンマーを操り、衝突と爆発をもたらす炎で戦う。彼らにとって戦いは一瞬で勝敗が決まるものとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qucusaurus-warrior-blazing-sky.name": {
+    "text": "クク竜戦士・蒼天の焔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qucusaurus-warrior-blazing-sky.summary": {
+    "text": "連続で爆発する弾で戦う、花翼の集の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qucusaurus-warrior-blazing-sky.body": {
+    "text": "崖の上から来た[[flower-feather-clan|花翼の集]]の戦士で、竜冠を授かった勇士。クク竜に認められた誇りを受け継ぐ。資料では、部族の武器の多くは、翼竜が炎石を投げて遊ぶ姿から思いついた連続で爆発する弾薬が元になったと伝えられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.spread.name": {
     "text": "草激化",
     "sourceHash": null,
@@ -9181,6 +9937,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cloud-shrouded-jade.name": {
+    "text": "雲隠し玉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cloud-shrouded-jade.summary": {
+    "text": "雲菫のオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cloud-shrouded-jade.body": {
+    "text": "雲菫のオリジナル料理。材料はハスの花托、鳥の卵、砂糖。食べると、チーム全員がダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.cloud-boat-chair.name": {
     "text": "「雲の船」",
     "sourceHash": null,
@@ -9195,6 +9969,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cloud-boat-chair.body": {
     "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyssal-bounty.name": {
+    "text": "「暗き淵の獲物」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyssal-bounty.summary": {
+    "text": "スカークのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.abyssal-bounty.body": {
+    "text": "スカークのオリジナル料理。材料はミント、魚肉。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9267,6 +10059,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.whirling-cryo-fungus.body": {
     "text": "スメールに生息するキノコ状の魔物キノコンの一種。元素の影響で活性化・枯化することがある。回転しながら体当たりしてくる。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spinning-special.name": {
+    "text": "くるくるスペシャル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spinning-special.summary": {
+    "text": "プルーネのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spinning-special.body": {
+    "text": "プルーネのオリジナル料理。材料はミント、宿影花、ホワイトベリー、ソマルの実。食べると、チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9667,6 +10477,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.qingce-household-dish.name": {
+    "text": "軽策家庭料理",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qingce-household-dish.summary": {
+    "text": "ヨォーヨのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qingce-household-dish.body": {
+    "text": "ヨォーヨのオリジナル料理。材料はキノコ、キャベツ、ハスの花托、絶雲の唐辛子。食べると、チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.qingce-village.name": {
     "text": "軽策荘",
     "sourceHash": null,
@@ -9775,6 +10603,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.chicken-tofu-pudding.name": {
+    "text": "鶏豆花",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chicken-tofu-pudding.summary": {
+    "text": "豆花のような形で、口の中でとろけるように崩れる料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chicken-tofu-pudding.body": {
+    "text": "豆花のような形で、口の中でとろけるように崩れる料理。材料はキンギョソウ、鳥の卵、鳥肉、ハム。食べると、チーム全員の攻撃力+224〜320、会心率+6%〜10%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.wing-of-keres.name": {
     "text": "ケーレスの翼",
     "sourceHash": null,
@@ -9789,6 +10635,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wing-of-keres.body": {
     "text": "ケーレスの翼は[[nami-oi-no-touge|波追いの峠]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-gekiryu.name": {
+    "text": "霜夜の継霊者・激流",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-gekiryu.summary": {
+    "text": "霜夜の継霊者の水元素個体。体の大半が澄んだ水でできており、気性は比較的穏やか。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-gekiryu.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.winged-warrior-skysoarer.name": {
+    "text": "結羽の勇士・空を舞う者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.winged-warrior-skysoarer.summary": {
+    "text": "身軽さが持ち味の、ナタの部族の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.winged-warrior-skysoarer.body": {
+    "text": "崖の上から来た、険しい山々を見回る[[natlan|ナタ]]の部族の守護者。武器より自分の手を信じて戦い、軽やかな身のこなしが特徴とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9919,6 +10801,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.duel-soul.name": {
+    "text": "決闘の魂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.duel-soul.summary": {
+    "text": "セノのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.duel-soul.body": {
+    "text": "セノのオリジナル料理。材料は鳥肉、魚肉、米、パティサラ。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.moonfall-silver.name": {
     "text": "月落銀",
     "sourceHash": null,
@@ -10045,6 +10945,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.energizing-bento.name": {
+    "text": "元気お弁当",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.energizing-bento.summary": {
+    "text": "綺良々のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.energizing-bento.body": {
+    "text": "綺良々のオリジナル料理。材料は獣肉、魚肉、米、海草。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.quicken.name": {
     "text": "原激化",
     "sourceHash": null,
@@ -10059,6 +10977,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.quicken.body": {
     "text": "草と雷の[[elemental-reaction]]で激化状態となる。そこに雷が作用すると[[aggravate]]、草が作用すると[[spread]]が起こる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiankun-mora-meat.name": {
+    "text": "乾坤モラミート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiankun-mora-meat.summary": {
+    "text": "凝光のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.qiankun-mora-meat.body": {
+    "text": "凝光のオリジナル料理。材料は獣肉、小麦粉。食べると、選んだキャラクターを復活させ、HP上限の10%を回復し、さらにHPを150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10531,6 +11467,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pass-the-luck.name": {
+    "text": "幸運のおすそわけ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pass-the-luck.summary": {
+    "text": "ムアラニのオリジナル料理で、シールド強化を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pass-the-luck.body": {
+    "text": "ムアラニのオリジナル料理。材料は玉ねぎ、エビのむき身、ツルツル豆、小麦粉。食べると、チーム全員のシールド強化+35%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.goukazai.name": {
     "text": "業果材",
     "sourceHash": null,
@@ -10635,6 +11589,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kouken-tokkagata-mashinarii.body": {
     "text": "[[fontaine|フォンテーヌ]]で活動するクロックワーク・マシナリーの上位種で、近距離型の人間型戦闘マシナリーである。プネウマの個体は炎元素を纏わせた棒状の武器を、ウーシアの個体は雷元素を伴う盾を用いて攻撃する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.all-delicacy-parcels.name": {
+    "text": "江湖百味",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.all-delicacy-parcels.summary": {
+    "text": "行秋のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.all-delicacy-parcels.body": {
+    "text": "行秋のオリジナル料理。材料はニンジン、米、エビのむき身。食べると、選んだキャラクターのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11017,6 +11989,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.snow-on-the-hearth.name": {
+    "text": "「紅炉一点雪」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snow-on-the-hearth.summary": {
+    "text": "神里綾華のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snow-on-the-hearth.body": {
+    "text": "神里綾華のオリジナル料理。材料は米、緋櫻毬、砂糖。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.guyun-stone-forest.name": {
     "text": "孤雲閣",
     "sourceHash": null,
@@ -11197,6 +12187,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gold-standard-healthy-meal.name": {
+    "text": "ゴールドヘルシーメニュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gold-standard-healthy-meal.summary": {
+    "text": "イアンサのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gold-standard-healthy-meal.body": {
+    "text": "イアンサのオリジナル料理。材料はミント、玉ねぎ、トマト、グレインの実。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.prototype-archaic.name": {
     "text": "古華・試作",
     "sourceHash": null,
@@ -11229,6 +12237,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.first-apprentice-of-guhua.body": {
     "text": "依頼任務で中身を覗くと得られる、常九の小説である任務アイテムである。Fandomの他言語表では日本語読みが Koka-ha no Ani-Deshi と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guhua-fish-and-lamb-soup.name": {
+    "text": "古華風·魚と羊肉の煮込み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guhua-fish-and-lamb-soup.summary": {
+    "text": "手記に記されていた古い料理で、乳白色のスープが特徴。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.guhua-fish-and-lamb-soup.body": {
+    "text": "手記に記されていた古い料理で、乳白色のスープが特徴。材料は獣肉、魚肉。食べると、チーム全員の防御力+88〜126、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nutritious-meal-v593.name": {
+    "text": "五九三式栄養食",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nutritious-meal-v593.summary": {
+    "text": "スクロースのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nutritious-meal-v593.body": {
+    "text": "スクロースのオリジナル料理。材料はキャベツ、かにみそ、クリーム、ハム。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11575,6 +12619,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.emotional-support.name": {
+    "text": "「心の支え」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.emotional-support.summary": {
+    "text": "イファのオリジナル料理で、防御力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.emotional-support.body": {
+    "text": "イファのオリジナル料理。材料はミント、牛乳、ショコアトゥルの種、砂糖。食べると、チーム全員の防御力+282、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.cocijo.name": {
     "text": "コシーホ",
     "sourceHash": null,
@@ -11791,6 +12853,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tea-smoked-squab.name": {
+    "text": "仔鳩の茶葉燻製",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-smoked-squab.summary": {
+    "text": "皮がパリッとした仔鳩の燻製。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tea-smoked-squab.body": {
+    "text": "皮がパリッとした仔鳩の燻製。材料は鳥肉、沈玉仙茶。食べると、選んだキャラクターのHP上限の20%〜24%を回復し、さらにHPを900〜1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lakeside-snow-swan.name": {
+    "text": "「湖畔の雪鳥」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lakeside-snow-swan.summary": {
+    "text": "オデットのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lakeside-snow-swan.body": {
+    "text": "オデットのオリジナル料理。材料は鳥の卵、魚肉、雪玉花、チーズ。食べると、チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.old-fashioned-country-house.name": {
     "text": "古風な田舎の家屋",
     "sourceHash": null,
@@ -11805,6 +12903,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.old-fashioned-country-house.body": {
     "text": "モンドの田舎の家屋を模した屋外調度品で、大きなサイズの暖炉を備えている。洞天宝鑑の報酬で設計図が得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.traditionally-made-charcoal-baked.name": {
+    "text": "古風な製法のデーツナン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.traditionally-made-charcoal-baked.summary": {
+    "text": "ファルザンのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.traditionally-made-charcoal-baked.body": {
+    "text": "ファルザンのオリジナル料理。材料はデーツ、小麦粉、ジャム。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11877,6 +12993,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gohou-zukemono.body": {
     "text": "五宝漬物は星3の通常料理で、レシピは稲妻の「志村屋」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koholasaurus-warrior-reefsplitter.name": {
+    "text": "コホラ竜戦士·裂礁のガトリング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koholasaurus-warrior-reefsplitter.summary": {
+    "text": "波の力を借りて戦う、流泉の衆の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koholasaurus-warrior-reefsplitter.body": {
+    "text": "流泉の源から来た[[people-of-the-springs|流泉の衆]]の戦士で、竜冠を授かった勇士。波の力を借りて水面を移動する技術は三段階の修練で身につけるとされ、竜冠の戦士になるための最低条件だという。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koholasaurus-warrior-waveshuttler.name": {
+    "text": "コホラ竜戦士·裂波のスロワー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koholasaurus-warrior-waveshuttler.summary": {
+    "text": "波の力で水面を行き来する、流泉の衆の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.koholasaurus-warrior-waveshuttler.body": {
+    "text": "流泉の源から来た[[people-of-the-springs|流泉の衆]]の戦士で、竜冠を授かった勇士。波の力を一時的に借りて水面を行き来する。部族の人々はこれを、移動方法に核心がある波を操る技術と考えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12003,6 +13155,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mt-hulao.body": {
     "text": "琥牢山は[[minlin|珉林]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thunderclap-slash.name": {
+    "text": "「ゴロピシャ電光斬！」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thunderclap-slash.summary": {
+    "text": "イネファのオリジナル料理で、シールド強化を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thunderclap-slash.body": {
+    "text": "イネファのオリジナル料理。材料は鳥の卵、ホワイトベリー、小麦粉、サワークリーム。食べると、チーム全員のシールド強化+35%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12237,6 +13407,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.saikouchi-kensaku.body": {
     "text": "モンドや璃月の鍛冶屋に尋ねると、採鉱地の情報がマップに表示される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.der-weisheit-letzter-schluss-life.name": {
+    "text": "最高の知恵·生活",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.der-weisheit-letzter-schluss-life.summary": {
+    "text": "モナのオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.der-weisheit-letzter-schluss-life.body": {
+    "text": "モナのオリジナル料理。空腹を効率よく満たせることを売りにした、占星術師らしい一皿。材料はリンゴ、キャベツ、鳥の卵、ジャガイモ。食べると、チーム全員の会心率+16%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13375,6 +14563,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.encompassing-gladness.name": {
+    "text": "四喜円満",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.encompassing-gladness.summary": {
+    "text": "閑雲のオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.encompassing-gladness.body": {
+    "text": "閑雲のオリジナル料理。材料は獣肉、鳥の卵、塩、タケノコ。食べると、チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.porcelain-precept-vase.name": {
     "text": "「磁器の掟」",
     "sourceHash": null,
@@ -13389,6 +14595,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.porcelain-precept-vase.body": {
     "text": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.goldflame-tajine.name": {
+    "text": "熾金の鍋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.goldflame-tajine.summary": {
+    "text": "ディシアのオリジナル料理で、HP上限を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.goldflame-tajine.body": {
+    "text": "ディシアのオリジナル料理。材料は獣肉、玉ねぎ、パティサラ、香辛料。食べると、チーム全員のHP上限+30%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13591,6 +14815,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.veiled-cloudchaser-frostnight-scion.name": {
+    "text": "疾風・霜夜の継霊者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.veiled-cloudchaser-frostnight-scion.summary": {
+    "text": "風元素に長くさらされて今の姿になった、霜夜の継霊者の一形態。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.veiled-cloudchaser-frostnight-scion.body": {
+    "text": "元素生命「霜夜の継霊者」のうち、高濃度の風元素にさらされて進化した形態。地上にほとんど足跡を残さず、風に乗る者とも呼ばれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.deathmatch.name": {
     "text": "死闘の槍",
     "sourceHash": null,
@@ -13659,6 +14901,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.plume-of-death.body": {
     "text": "[[artifact]]の部位の一つ。メインステータスは「[[atk|攻撃力]]（数値）」で固定されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moment-of-respite.name": {
+    "text": "しばしの休息",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moment-of-respite.summary": {
+    "text": "チャスカのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moment-of-respite.body": {
+    "text": "チャスカのオリジナル料理。材料は獣肉、鳥肉、魚肉、グレインの実。食べると、チーム全員が滑翔とダッシュに消費するスタミナ-25%、継続時間1800秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13807,78 +15067,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.shimoyo-no-keireisha-kiden.name": {
-    "text": "霜夜の継霊者・輝電",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-kiden.summary": {
-    "text": "霜夜の継霊者の雷元素個体。雷の玉や落雷で攻撃する。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-kiden.body": {
-    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-gekiryu.name": {
-    "text": "霜夜の継霊者・激流",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-gekiryu.summary": {
-    "text": "霜夜の継霊者の水元素個体。体の大半が澄んだ水でできており、気性は比較的穏やか。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-gekiryu.body": {
-    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-shakunetsu.name": {
-    "text": "霜夜の継霊者・灼熱",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-shakunetsu.summary": {
-    "text": "霜夜の継霊者の炎元素個体。翼を持ち、火球や急降下で攻撃する。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-shakunetsu.body": {
-    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-hyosho.name": {
-    "text": "霜夜の継霊者・氷晶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-hyosho.summary": {
-    "text": "霜夜の継霊者の氷元素個体。原初の姿に最も近いとされ、凍結が効かない。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shimoyo-no-keireisha-hyosho.body": {
-    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。氷晶は氷の玉や氷柱で攻撃し、「薄闇」状態は同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.sharpshooters-oath.name": {
     "text": "シャープシューターの誓い",
     "sourceHash": null,
@@ -14001,6 +15189,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.jakudaryuuou.body": {
     "text": "若陀龍王は、璃月の地底に封じられていた古い龍王と戦う征討領域の強敵。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-shakunetsu.name": {
+    "text": "霜夜の継霊者・灼熱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-shakunetsu.summary": {
+    "text": "霜夜の継霊者の炎元素個体。翼を持ち、火球や急降下で攻撃する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-shakunetsu.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。「薄闇」状態では耐性が上がり、同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14653,6 +15859,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.after-class-practice.name": {
+    "text": "「宿題」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.after-class-practice.summary": {
+    "text": "ヤフォダのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.after-class-practice.body": {
+    "text": "ヤフォダのオリジナル料理。材料はホワイトベリー、ソマルの実、小麦粉、砂糖。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.slumbering-court.name": {
     "text": "熟眠ノ庭",
     "sourceHash": null,
@@ -14793,6 +16017,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.flowing-purity.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flavor-of-spring.name": {
+    "text": "春鮮揚げ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flavor-of-spring.summary": {
+    "text": "兹白のオリジナル料理で、防御力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flavor-of-spring.body": {
+    "text": "兹白のオリジナル料理。材料はキノコ、鳥肉、タケノコ、小麦粉。食べると、チーム全員の防御力+282、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14941,6 +16183,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.victorious-legend.name": {
+    "text": "常勝伝説",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.victorious-legend.summary": {
+    "text": "ゴローのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.victorious-legend.body": {
+    "text": "ゴローのオリジナル料理。材料は獣肉、鳥の卵、タケノコ、小麦粉。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.eye-of-perception.name": {
     "text": "昭心",
     "sourceHash": null,
@@ -15049,6 +16309,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.conch-madeleine.name": {
+    "text": "晶螺マドレーヌ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.conch-madeleine.summary": {
+    "text": "可愛い形をしたフォンテーヌのデザート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.conch-madeleine.body": {
+    "text": "可愛い形をしたフォンテーヌのデザート。材料は鳥の卵、小麦粉、バター、砂糖。食べると、チーム全員の与える治療効果+15%〜20%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.clash-of-kings.name": {
     "text": "諸王の対局",
     "sourceHash": null,
@@ -15081,6 +16359,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.food-processing.body": {
     "text": "料理ができる焚き火で行える加工。加工した食材は、時間の経過で完成する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.xocoatl.name": {
+    "text": "ショコアトゥル水",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.xocoatl.summary": {
+    "text": "ショコアトゥルの種とミルクで作るナタの飲み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.xocoatl.body": {
+    "text": "ショコアトゥルの種とミルクで作るナタの飲み物。材料はミント、牛乳、ショコアトゥルの種、砂糖。食べると、チーム全員の防御力+165〜235、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15157,6 +16453,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hoarfrost-soup.name": {
+    "text": "白霜氷花スープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoarfrost-soup.summary": {
+    "text": "ヴェスナのオリジナル料理で、防御力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hoarfrost-soup.body": {
+    "text": "ヴェスナのオリジナル料理。材料は鳥の卵、雪玉花、ハム、サワークリーム。食べると、チーム全員の防御力+282、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mt-shirikoro.name": {
     "text": "シリコロ山",
     "sourceHash": null,
@@ -15207,6 +16521,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shirubaashidaazai.body": {
     "text": "調度品の製作に使う木材。ナド・クライで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowball-blooms-atop-snowfields.name": {
+    "text": "白の雪玉花",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowball-blooms-atop-snowfields.summary": {
+    "text": "雪玉花を添えた定番のレイヤードサラダ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowball-blooms-atop-snowfields.body": {
+    "text": "雪玉花を添えた定番のレイヤードサラダ。材料は鳥の卵、魚肉、雪玉花、チーズ。食べると、チーム全員の攻撃力+160〜228、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15499,6 +16831,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.a-buoyant-breeze.name": {
+    "text": "真·風神ヒュッツポット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-buoyant-breeze.summary": {
+    "text": "ウェンティのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.a-buoyant-breeze.body": {
+    "text": "ウェンティのオリジナル料理。セシリアの花で飾った風神ヒュッツポット。見た目は通常のものとほとんど変わらない。材料はニンジン、玉ねぎ、ジャガイモ。食べると、チーム全員が滑翔とダッシュに消費するスタミナ-25%、継続時間1800秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.forged-by-the-golden-melody.name": {
     "text": "シンフォニーの鋳影",
     "sourceHash": null,
@@ -15585,6 +16935,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.beginners-protector.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は185。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimi-chazuke.name": {
+    "text": "真味茶漬け",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimi-chazuke.summary": {
+    "text": "放浪者のオリジナル料理で、与える治療効果を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimi-chazuke.body": {
+    "text": "放浪者のオリジナル料理。材料は塩、米、ウナギ肉、海草。食べると、チーム全員の与える治療効果+25%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16525,6 +17893,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wave-kissed-sands.name": {
+    "text": "砂をさらう白波",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wave-kissed-sands.summary": {
+    "text": "白い波のようなクリームを浮かべた、口当たりの滑らかなスープ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wave-kissed-sands.body": {
+    "text": "白い波のようなクリームを浮かべた、口当たりの滑らかなスープ。食べると、チーム全員がダッシュに消費するスタミナと水中で消費するスタミナ-25%、継続時間900秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.deianeira-of-snezhevna.name": {
     "text": "スネージヴナのディアンナラ",
     "sourceHash": null,
@@ -16665,6 +18051,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.supaishii-sakusaku-chikin.body": {
     "text": "スパイシーサクサクチキンはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の35%を回復し、その後30秒間、5秒毎にHPを930回復する。材料は鳥肉x4、小麦粉x3、香辛料x2、ミントx2で、レシピは「原神 ✖ Duolingo」コラボで配布された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spicy-stew.name": {
+    "text": "スパイシーポトフ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spicy-stew.summary": {
+    "text": "バーバラのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.spicy-stew.body": {
+    "text": "バーバラのオリジナル料理。星形のニンジンが入った可愛らしいポトフだが、強烈に辛い。材料はキンギョソウ、獣肉、クリーム。食べると、チーム全員がダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16935,6 +18339,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sunajatashojin.body": {
     "text": "スンジャタの初陣は、ゲーム内の図鑑で読める書籍コレクションの一つ。スンジャタの初陣を描く物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-bullseye-roast.name": {
+    "text": "「寸分違わず」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-bullseye-roast.summary": {
+    "text": "アリョーシャのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-bullseye-roast.body": {
+    "text": "アリョーシャのオリジナル料理。材料は獣肉、鳥肉、ビーツ、アイススグリ。食べると、チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17389,6 +18811,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.quiet-elegance.name": {
+    "text": "「静寂閑雅」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quiet-elegance.summary": {
+    "text": "神里綾人のオリジナル料理で、シールド強化を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.quiet-elegance.body": {
+    "text": "神里綾人のオリジナル料理。材料はエビのむき身、緋櫻毬、スミレウリ、小麦粉。食べると、チーム全員のシールド強化+35%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.fragile-resin.name": {
     "text": "脆弱樹脂",
     "sourceHash": null,
@@ -17515,6 +18955,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.prosperous-peace.name": {
+    "text": "盛世太平",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prosperous-peace.summary": {
+    "text": "甘雨のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.prosperous-peace.body": {
+    "text": "甘雨のオリジナル料理。材料はニンジン、ハスの花托、ラズベリー、米。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.seisennokokoro.name": {
     "text": "清泉の心",
     "sourceHash": null,
@@ -17565,6 +19023,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.apprentices-notes.body": {
     "text": "最大レベル（Lv.70）の基礎攻撃力は185。副ステータスや武器スキルは持たない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heat-quelling-soup.name": {
+    "text": "清熱降火湯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heat-quelling-soup.summary": {
+    "text": "白朮のオリジナル料理で、与える治療効果を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heat-quelling-soup.body": {
+    "text": "白朮のオリジナル料理。材料は夕暮れの実、清心、琉璃袋、砂糖。食べると、チーム全員の与える治療効果+25%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18145,6 +19621,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.definitely-not-bar-food.name": {
+    "text": "絶対オツマミじゃない",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.definitely-not-bar-food.summary": {
+    "text": "ディオナのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.definitely-not-bar-food.body": {
+    "text": "ディオナのオリジナル料理。材料はコショウ、魚肉。食べると、選んだキャラクターを復活させ、HP上限の10%を回復し、さらにHPを150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.transient-resin.name": {
     "text": "刹那樹脂",
     "sourceHash": null,
@@ -18451,6 +19945,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.precursors-secret-source-matrix-of.name": {
+    "text": "先駆秘源コマンダー陣形",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.precursors-secret-source-matrix-of.summary": {
+    "text": "月の廃墟に残された、侵入者を無差別に攻撃する太古の機械。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.precursors-secret-source-matrix-of.body": {
+    "text": "月の廃墟に残された太古の機械。長い時を経て本来の目的を見失い、守る地に入ったものを無差別に攻撃するようになったとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.desert-of-hadramaveth.name": {
     "text": "千尋の砂漠",
     "sourceHash": null,
@@ -18753,6 +20265,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.a-thousand-blazing-suns.body": {
     "text": "Lv.90時の基礎攻撃力は741。同レベルで[[crit-rate]]を11%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hearty-indulgence.name": {
+    "text": "「爽快」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hearty-indulgence.summary": {
+    "text": "ファルカのオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hearty-indulgence.body": {
+    "text": "ファルカのオリジナル料理。材料はキャベツ、玉ねぎ、鳥肉の燻製。食べると、スタミナを80回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19171,6 +20701,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.surveyors-breakfast-sandwich.name": {
+    "text": "測量士エッグバーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.surveyors-breakfast-sandwich.summary": {
+    "text": "ミカのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.surveyors-breakfast-sandwich.body": {
+    "text": "ミカのオリジナル料理。材料は鳥の卵、小麦粉、ハム。食べると、チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.soba.name": {
     "text": "そば",
     "sourceHash": null,
@@ -19315,6 +20863,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.solyanka.name": {
+    "text": "ソリャンカ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.solyanka.summary": {
+    "text": "酸味と辛味のある濃厚なスープ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.solyanka.body": {
+    "text": "酸味と辛味のある濃厚なスープ。材料はキノコ、キャベツ、魚肉、サワークリーム。食べると、スタミナを70〜100回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.alley-hunter.name": {
     "text": "ダークアレイの狩人",
     "sourceHash": null,
@@ -19455,6 +21021,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.heros-wit.body": {
     "text": "1個あたりの経験値量は20000で、[[adventurers-experience]]の4個分にあたる。入手場所や使い道は、攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boredom-busting-bubblegum.name": {
+    "text": "退屈しのぎのバブルガム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boredom-busting-bubblegum.summary": {
+    "text": "ローエンのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.boredom-busting-bubblegum.body": {
+    "text": "ローエンのオリジナル料理。材料はミント、ヴァルベリー、砂糖。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19707,6 +21291,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.treasure-hoarder-insignia.body": {
     "text": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「宝探しの鴉マーク」「シルバーの鴉マーク」「ゴールドの鴉マーク」の3段階があり、[[treasure-hoarders|宝盗団]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tainted-water-splitting-phantasm.name": {
+    "text": "濁水粉砕の幻霊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tainted-water-splitting-phantasm.summary": {
+    "text": "フォンテーヌの水中に現れる、濁水と呼ばれる元素生命。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tainted-water-splitting-phantasm.body": {
+    "text": "フォンテーヌの水中に現れる元素生命。かつての[[fontaine|フォンテーヌ]]にいた純水精霊のような優美さがないことから「濁水」と呼ばれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tainted-water-spouting-phantasm.name": {
+    "text": "濁水噴出の幻霊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tainted-water-spouting-phantasm.summary": {
+    "text": "フォンテーヌの水中に現れる、濁水と呼ばれる元素生命。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tainted-water-spouting-phantasm.body": {
+    "text": "フォンテーヌの水中に現れる元素生命の一種。資料では、純水精霊がかつて人と共に各地の泉を巡り水脈を結んでいたが、その多くが今は失われたと語られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20233,6 +21853,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.the-endeavor.name": {
+    "text": "丹精込めた一作",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-endeavor.summary": {
+    "text": "カーヴェのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-endeavor.body": {
+    "text": "カーヴェのオリジナル料理。材料はミント、牛乳、ツルツル豆、小麦粉。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.subdetection-unit.name": {
     "text": "探測ユニット・子機",
     "sourceHash": null,
@@ -20535,6 +22173,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.underground-waterway.body": {
     "text": "地下湿原は[[the-chasm-underground-mines|層岩巨淵・地下鉱区]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chicken-kitezhgrad.name": {
+    "text": "チキンキッチェヴ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chicken-kitezhgrad.summary": {
+    "text": "パン粉の衣の中からバターが溢れ出す鶏肉料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chicken-kitezhgrad.body": {
+    "text": "パン粉の衣の中からバターが溢れ出す鶏肉料理。材料は鳥肉、雪玉花、小麦粉、バター。食べると、チーム全員の物理ダメージ+20%〜40%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20931,6 +22587,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chuugen-no-motsuyaki.body": {
     "text": "世界任務「懐かしい味」でレシピを入手できるスタミナ回復料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forged-sand-interrogator.name": {
+    "text": "鋳砂の勇士·インタロゲイター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forged-sand-interrogator.summary": {
+    "text": "棍棒で岩をも砕く、ナタの部族の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forged-sand-interrogator.body": {
+    "text": "峡谷から来た、琉晶の山や川を見回る[[natlan|ナタ]]の部族の守護者。強烈な打撃を放つ棍棒を持ち、戦わない時は岩を砕いて宝石などを探している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21727,6 +23401,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.hymn-of-gathered-flame.name": {
+    "text": "「集いし炎の賛歌」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hymn-of-gathered-flame.summary": {
+    "text": "マーヴィカのオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hymn-of-gathered-flame.body": {
+    "text": "マーヴィカのオリジナル料理。材料は玉ねぎ、ジャガイモ、魚肉、グレインの実。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.wingspan-peak.name": {
     "text": "翼の峰",
     "sourceHash": null,
@@ -21759,6 +23451,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tsubutsubu-mirukupai.body": {
     "text": "星3の料理。レシピの入手方法として「メールにて配布(2025/07/12)」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sin-the-kind-that-doesnt-need-to-be.name": {
+    "text": "罪·対処不必要型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sin-the-kind-that-doesnt-need-to-be.summary": {
+    "text": "シュヴルーズのオリジナル料理で、与える治療効果を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sin-the-kind-that-doesnt-need-to-be.body": {
+    "text": "シュヴルーズのオリジナル料理。材料は鳥肉、玉ねぎ、ジャガイモ、魚肉。食べると、チーム全員の与える治療効果+25%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puppy-paw-hash-brown.name": {
+    "text": "ツメ型ハッシュドポテト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puppy-paw-hash-brown.summary": {
+    "text": "レザーのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.puppy-paw-hash-brown.body": {
+    "text": "レザーのオリジナル料理。狼の爪の形に整えたハッシュドポテトで、料理に向き合うレザーの努力が感じられる素朴な味。材料はナッツ、ジャガイモ、ジャム。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21871,6 +23599,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.tangled-vines-frostnight-scion.name": {
+    "text": "蔓草・霜夜の継霊者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tangled-vines-frostnight-scion.summary": {
+    "text": "草元素に長くさらされて今の姿になった、霜夜の継霊者の一形態。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tangled-vines-frostnight-scion.body": {
+    "text": "元素生命「霜夜の継霊者」のうち、高濃度の草元素にさらされて進化した形態。森の草木と共鳴する性質を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tsurumi-island.name": {
     "text": "鶴観",
     "sourceHash": null,
@@ -21921,6 +23667,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.teikunyuujinki.body": {
     "text": "帝君遊塵記は、ゲーム内の図鑑で読める書籍コレクションの一つ。岩王帝君が凡人の姿で人の世を旅する璃月のファンタジー小説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.outriders-champion-steak.name": {
+    "text": "偵察騎士ステーキ！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.outriders-champion-steak.summary": {
+    "text": "アンバーのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.outriders-champion-steak.body": {
+    "text": "アンバーのオリジナル料理。片面が赤く、もう片面は焦げた香りがする、見た目に癖のあるステーキ。材料は獣肉。食べると、選んだキャラクターを復活させ、HP上限の10%を回復し、さらにHPを150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21993,6 +23757,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.teiwattokankougaido.body": {
     "text": "テイワット観光ガイドは、ゲーム内の図鑑で読める書籍コレクションの一つ。冒険者協会が発行し、旅行家アリスの各地の旅行記を載せる観光案内として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teyvat-charred-egg.name": {
+    "text": "テイワット風焦げ卵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teyvat-charred-egg.summary": {
+    "text": "ベネットのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.teyvat-charred-egg.body": {
+    "text": "ベネットのオリジナル料理。縁が焦げた目玉焼きで、パリパリした食感が持ち味とされる。材料は鳥の卵。食べると、選んだキャラクターを復活させ、HP上限の10%を回復し、さらにHPを150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22353,6 +24135,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tepeacac-rise.body": {
     "text": "テペアカク坂は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepetlisaurus-warrior-rockbreaker-blade.name": {
+    "text": "テペトル竜戦士·砕岩のブレード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepetlisaurus-warrior-rockbreaker-blade.summary": {
+    "text": "竜冠を授かった、刃で戦うこだまの子の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepetlisaurus-warrior-rockbreaker-blade.body": {
+    "text": "峡谷から来た[[children-of-echoes|こだまの子]]の戦士で、竜冠を授かった勇士。岩の崩れる力を借りて攻撃する。資料には、かつて竜冠の戦士たちが「黒き波」の進路を変えるために大地を掘り進めたという伝説が記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepetlisaurus-warrior-shard-striker.name": {
+    "text": "テペトル竜戦士·砕晶のハンマー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepetlisaurus-warrior-shard-striker.summary": {
+    "text": "竜冠を授かった、こだまの子の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.tepetlisaurus-warrior-shard-striker.body": {
+    "text": "峡谷から来た[[children-of-echoes|こだまの子]]の戦士で、その武勇により竜冠を授かった。岩の崩れる力を借りて攻撃する。鉱石に詳しい部族の中でも、岩石の力を深く理解する達人とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23131,6 +24949,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.gateau-debord-magnifique.name": {
+    "text": "ドゥボールケーキ・デラックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gateau-debord-magnifique.summary": {
+    "text": "エスコフィエのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.gateau-debord-magnifique.body": {
+    "text": "エスコフィエのオリジナル料理。材料は鳥の卵、ロマリタイムフラワー、小麦粉、クリーム。食べると、チーム全員の攻撃力+384、会心率+14%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.tulaytullahs-remembrance.name": {
     "text": "トゥライトゥーラの記憶",
     "sourceHash": null,
@@ -23361,6 +25197,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tokusei-kinoko-piza.body": {
     "text": "選択したキャラクターのHPを回復し、一定時間継続して回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.drink-455.name": {
+    "text": "特製ドリンク「455」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.drink-455.summary": {
+    "text": "近ごろ流行している爽やかな特製ドリンク。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.drink-455.body": {
+    "text": "近ごろ流行している爽やかな特製ドリンク。材料はミント、塩、緋櫻毬。食べると、選んだキャラクターを復活させる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.exclusive-scoop-gourmet-column.name": {
+    "text": "独占秘話·グルメコラム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.exclusive-scoop-gourmet-column.summary": {
+    "text": "シャルロットのオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.exclusive-scoop-gourmet-column.body": {
+    "text": "シャルロットのオリジナル料理。材料は塩、ジャガイモ、魚肉、小麦粉。食べると、スタミナを130回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23707,6 +25579,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.imported-poultry.name": {
+    "text": "渡来鳥肉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.imported-poultry.summary": {
+    "text": "下味を付けた鳥肉にタレをかけ、さっぱりさせた肉料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.imported-poultry.body": {
+    "text": "下味を付けた鳥肉にタレをかけ、さっぱりさせた肉料理。材料は鳥の卵、鳥肉、スミレウリ、小麦粉。食べると、チーム全員の会心率+10%〜20%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.torauto-amandiinu.name": {
     "text": "トラウト・アマンディーヌ",
     "sourceHash": null,
@@ -23977,6 +25867,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.pick-what-you-like.name": {
+    "text": "「どれでもどーぞ！」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pick-what-you-like.summary": {
+    "text": "ナヴィアのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pick-what-you-like.body": {
+    "text": "ナヴィアのオリジナル料理。材料は鳥の卵、杏仁、バブルオレンジ、砂糖。食べると、チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.slow-cooked-bamboo-shoot-soup.name": {
+    "text": "とろ火で煮込んだ腌篤鮮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.slow-cooked-bamboo-shoot-soup.summary": {
+    "text": "鍾離のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.slow-cooked-bamboo-shoot-soup.body": {
+    "text": "鍾離のオリジナル料理。材料は獣肉、タケノコ、ハム。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.dunyu-ruins.name": {
     "text": "遁玉の丘",
     "sourceHash": null,
@@ -24063,6 +25989,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.polearm.body": {
     "text": "キャラクターが装備できる武器の種類の一つ。レアリティごとに、[[atk|攻撃力]]と追加効果が設定された武器が一覧にまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.long-night-alight.name": {
+    "text": "長き夜に燃ゆる炎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.long-night-alight.summary": {
+    "text": "フリンズのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.long-night-alight.body": {
+    "text": "フリンズのオリジナル料理。材料は塩、魚肉。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24189,6 +26133,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nattsu.body": {
     "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.summer-festival-fish.name": {
+    "text": "夏祭りの游魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.summer-festival-fish.summary": {
+    "text": "宵宮のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.summer-festival-fish.body": {
+    "text": "宵宮のオリジナル料理。材料はキンギョソウ、牛乳、米、緋櫻毬。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24427,6 +26389,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.thick-cut-duelists-burger.name": {
+    "text": "肉厚ファイトバーガー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thick-cut-duelists-burger.summary": {
+    "text": "分厚いパティを使ったボリュームのあるバーガー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.thick-cut-duelists-burger.body": {
+    "text": "分厚いパティを使ったボリュームのあるバーガー。材料は獣肉、鳥の卵、小麦粉、チーズ。食べると、チーム全員の攻撃力+224〜320、会心率+6%〜10%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.stuffed-tofu-with-minced-meat.name": {
     "text": "肉詰め豆腐",
     "sourceHash": null,
@@ -24459,6 +26439,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.zharkoye.body": {
     "text": "肉の壺焼きは星3の通常料理で、レシピはザーリャ駅のドゥスタヤから購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iridescence-under-the-trees-shade.name": {
+    "text": "「虹色の木漏れ日」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iridescence-under-the-trees-shade.summary": {
+    "text": "リンネアのオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iridescence-under-the-trees-shade.body": {
+    "text": "リンネアのオリジナル料理。材料はホワイトベリー、ソマルの実、サワークリーム、ライ麦粉。食べると、スタミナを130回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24589,6 +26587,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.warmth.name": {
+    "text": "「温もり」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.warmth.summary": {
+    "text": "トーマのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.warmth.body": {
+    "text": "トーマのオリジナル料理。材料は豆腐、海草。食べると、選んだキャラクターのHP上限の14%を回復し、その後30秒間、5秒毎にHPを350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nunozai.name": {
     "text": "布材",
     "sourceHash": null,
@@ -24621,6 +26637,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sunny-morning-sleep-in.body": {
     "text": "Lv.90時の基礎攻撃力は542。同レベルで[[elemental-mastery]]を265伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.invigorating-pizza.name": {
+    "text": "眠気覚ましピザ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.invigorating-pizza.summary": {
+    "text": "ジンのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.invigorating-pizza.body": {
+    "text": "ジンのオリジナル料理。工芸品のように整えられたピザで、長時間働くための元気の源として描かれる。材料はキノコ、キャベツ、小麦粉、チーズ。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24945,6 +26979,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dew-of-repudiation.body": {
     "text": "無相の水が落とすキャラクター育成素材。無相の水が凝縮した後に残る水玉で、他を強く拒む性質を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.drunken-plums-in-snow.name": {
+    "text": "梅落雪間酔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.drunken-plums-in-snow.summary": {
+    "text": "粉雪のようにふんわりした、カニの旨みを生かした上品な璃月料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.drunken-plums-in-snow.body": {
+    "text": "粉雪のようにふんわりした、カニの旨みを生かした上品な璃月料理。材料は鳥の卵、カニ、かにみそ、ハム。食べると、チーム全員の防御力+215〜308、与える治療効果+6%〜10%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25561,6 +27613,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.autumn-frost.name": {
+    "text": "初霜のモン・オトンヌキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.autumn-frost.summary": {
+    "text": "マロンクリームを山の形に重ね、粉砂糖を霜に見立てたデザート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.autumn-frost.body": {
+    "text": "マロンクリームを山の形に重ね、粉砂糖を霜に見立てたデザート。食べると、選んだキャラクターのHP上限の42%を回復し、さらにHPを2850回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.spring-of-the-first-dewdrop.name": {
     "text": "初露の源",
     "sourceHash": null,
@@ -25575,6 +27645,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.spring-of-the-first-dewdrop.body": {
     "text": "[[fontaine]]で採れる育成素材。モルテ地区の水中で集められる。ナヴィアの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eight-treasure-duck.name": {
+    "text": "八宝福禄鴨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eight-treasure-duck.summary": {
+    "text": "福禄鴨を丸ごと使い、濃い餡をかけて仕上げる手間のかかる料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.eight-treasure-duck.body": {
+    "text": "福禄鴨を丸ごと使い、濃い餡をかけて仕上げる手間のかかる料理。材料は松茸、鳥肉、魚肉、ハム。食べると、チーム全員のシールド強化+25%〜35%、防御力+165〜235、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25777,6 +27865,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.jade-cut-flowers.name": {
+    "text": "花に翦玉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jade-cut-flowers.summary": {
+    "text": "藍硯のオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.jade-cut-flowers.body": {
+    "text": "藍硯のオリジナル料理。材料は清心、小麦粉、砂糖。食べると、スタミナを80回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hananpachanokiroku.name": {
     "text": "ハナン・パチャの記録",
     "sourceHash": null,
@@ -25791,6 +27897,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hananpachanokiroku.body": {
     "text": "ハナン・パチャの記録は、ゲーム内の図鑑で読める書籍コレクションの一つ。ハナン・パチャに関する記録として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.honey-glazed-ceviche.name": {
+    "text": "ハニーセビチェ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.honey-glazed-ceviche.summary": {
+    "text": "オロルンのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.honey-glazed-ceviche.body": {
+    "text": "オロルンのオリジナル料理。材料は玉ねぎ、トマト、魚肉。食べると、チーム全員の攻撃力+114、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25903,24 +28027,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.baburu-minto-gamu.name": {
-    "text": "バブルミントガム",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.baburu-minto-gamu.summary": {
-    "text": "伝説任務でレシピを得る、星3の通常料理である。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.baburu-minto-gamu.body": {
-    "text": "バブルミントガムは星3の通常料理で、レシピは伝説任務「騎士兎の章・第一幕」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.hamavaraansenki.name": {
     "text": "ハマヴァラーン戦記",
     "sourceHash": null,
@@ -25975,6 +28081,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.woodland-dream.name": {
+    "text": "「林の夢」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.woodland-dream.summary": {
+    "text": "アルベドのオリジナル料理で、シールド強化を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.woodland-dream.body": {
+    "text": "アルベドのオリジナル料理。材料はイグサ、塩、魚肉、バター。食べると、チーム全員のシールド強化+35%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.balachko.name": {
     "text": "バラチコ",
     "sourceHash": null,
@@ -26007,6 +28131,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.haran-geppaku-futsu.body": {
     "text": "Lv.90時の基礎攻撃力は608。同レベルで[[crit-rate]]を33.1%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.halvamazd.name": {
+    "text": "ハルヴァマズダ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.halvamazd.summary": {
+    "text": "ナヒーダのオリジナル料理で、防御力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.halvamazd.body": {
+    "text": "ナヒーダのオリジナル料理。材料は杏仁、スメールローズ、デーツ、バター。食べると、チーム全員の防御力+282、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonlit-mirage.name": {
+    "text": "遥かなる白月",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonlit-mirage.summary": {
+    "text": "コロンビーナのオリジナル料理で、HP上限を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.moonlit-mirage.body": {
+    "text": "コロンビーナのオリジナル料理。材料は宿影花、ホワイトベリー、ソマルの実、ヴィンテル草。食べると、チーム全員のHP上限+30%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26259,6 +28419,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.pumpkin-carnival-night.body": {
     "text": "原神 Wiki*の屋内調度品ページで天井照明に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wanmin-restaurants-boiled-fish.name": {
+    "text": "万民堂水煮魚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wanmin-restaurants-boiled-fish.summary": {
+    "text": "香菱のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wanmin-restaurants-boiled-fish.body": {
+    "text": "香菱のオリジナル料理。材料は絶雲の唐辛子、琉璃袋、塩、魚肉。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26659,6 +28837,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.secret-source-automaton-hunter-seeker.name": {
+    "text": "秘源機兵·ハンターシーカー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secret-source-automaton-hunter-seeker.summary": {
+    "text": "古代遺跡でサンプルを集める採取用の機械。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secret-source-automaton-hunter-seeker.body": {
+    "text": "古代遺跡での採取作業のために作られたとされる機械。サンプルの捕獲や収集が主な目的で、戦闘機能は基礎的なものにとどまる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.hikou-shinan.name": {
     "text": "飛行指南",
     "sourceHash": null,
@@ -26821,6 +29017,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.secret-sauce-bbq-ribs.name": {
+    "text": "秘伝のローストリブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secret-sauce-bbq-ribs.summary": {
+    "text": "リオセスリのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secret-sauce-bbq-ribs.body": {
+    "text": "リオセスリのオリジナル料理。材料は獣肉、コショウ、マルコット草。食べると、選んだキャラクターのHP上限の30%を回復し、さらにHPを1750回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.prayers-for-illumination.name": {
     "text": "火祭りの人",
     "sourceHash": null,
@@ -26925,6 +29139,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.huha-hill.body": {
     "text": "ひゅうひゅう丘は[[easy-breeze-holiday-resort|のびのびリゾート]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.icebound-reflection.name": {
+    "text": "氷結鏡映体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.icebound-reflection.summary": {
+    "text": "スネージナヤの特殊な氷雪から生まれた奇妙な魔物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.icebound-reflection.body": {
+    "text": "[[snezhnaya|スネージナヤ]]に残る大きな力が、風雪の中で育んできたとされる魔物。体の成長とともに生まれるはずの意志が現れない、奇妙な存在として語られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-hyosho.name": {
+    "text": "霜夜の継霊者・氷晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-hyosho.summary": {
+    "text": "霜夜の継霊者の氷元素個体。原初の姿に最も近いとされ、凍結が効かない。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.shimoyo-no-keireisha-hyosho.body": {
+    "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。氷晶は氷の玉や氷柱で攻撃し、「薄闇」状態は同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27055,6 +29305,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.swirling-steps.name": {
+    "text": "ひらめく踊り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.swirling-steps.summary": {
+    "text": "ニィロウのオリジナル料理で、スタミナの消費を抑える。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.swirling-steps.body": {
+    "text": "ニィロウのオリジナル料理。材料は牛乳、パティサラ、スメールローズ、砂糖。食べると、チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pirikara-mushi-manjuu.name": {
     "text": "ピリ辛蒸し饅頭",
     "sourceHash": null,
@@ -27105,6 +29373,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.pyro-hilichurl-shooter.body": {
     "text": "テイワット全域に生息する仮面を被った魔物ヒルチャールの一種。炎元素を溜めて矢に込めて放つ。基本の射手より攻撃間隔が長め。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rock-shield-hilichurl-guard.name": {
+    "text": "ヒルチャール·岩盾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rock-shield-hilichurl-guard.summary": {
+    "text": "岩でできた堅い盾を持つヒルチャール。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rock-shield-hilichurl-guard.body": {
+    "text": "岩元素の多い環境で暮らす[[hilichurl|ヒルチャール]]。岩を何層も重ねた頑丈な盾を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27415,6 +29701,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ice-shield-hilichurl-guard.name": {
+    "text": "ヒルチャール·氷盾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ice-shield-hilichurl-guard.summary": {
+    "text": "氷でできた盾を持つヒルチャール。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ice-shield-hilichurl-guard.body": {
+    "text": "氷元素の多い環境に適応した[[hilichurl|ヒルチャール]]。氷で作った堅い盾で身を守る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cryo-hilichurl-grenadier.name": {
+    "text": "ヒルチャール·氷弾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cryo-hilichurl-grenadier.summary": {
+    "text": "氷スライムを利用するヒルチャール。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cryo-hilichurl-grenadier.body": {
+    "text": "氷[[slime|スライム]]を使うと食べ物を保存しやすいことに気づいた[[hilichurl|ヒルチャール]]。厳しい暮らしから、スライムを道具に使う工夫が生まれたとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mitachurl.name": {
     "text": "ヒルチャール暴徒",
     "sourceHash": null,
@@ -27523,6 +29845,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.wooden-shield-hilichurl-guard.name": {
+    "text": "ヒルチャール·木盾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wooden-shield-hilichurl-guard.summary": {
+    "text": "木の盾を持つヒルチャールの戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.wooden-shield-hilichurl-guard.body": {
+    "text": "木の盾を構えた[[hilichurl|ヒルチャール]]の戦士。盾は防具であると同時に、部族の大切な宝でもある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.electro-hilichurl-shooter.name": {
     "text": "ヒルチャール・雷矢",
     "sourceHash": null,
@@ -27537,6 +29877,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.electro-hilichurl-shooter.body": {
     "text": "テイワット全域に生息する仮面を被った魔物ヒルチャールの一種。雷元素を溜めて矢に込めて放つ。基本の射手より攻撃間隔が長め。注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.electro-hilichurl-grenadier.name": {
+    "text": "ヒルチャール·雷弾",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.electro-hilichurl-grenadier.summary": {
+    "text": "雷スライムを使うヒルチャール。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.electro-hilichurl-grenadier.body": {
+    "text": "雷[[slime|スライム]]を扱う[[hilichurl|ヒルチャール]]。雷スライムは炎や風のスライムほど使い道が多くないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27613,6 +29971,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.secrets-exchanged.name": {
+    "text": "「秘話の駆け引き」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secrets-exchanged.summary": {
+    "text": "ネフェルのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secrets-exchanged.body": {
+    "text": "ネフェルのオリジナル料理。材料はジャガイモ、ツルツル豆、香辛料。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.thick-library-long-table.name": {
     "text": "分厚い図書館の長テーブル",
     "sourceHash": null,
@@ -27627,6 +30003,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.thick-library-long-table.body": {
     "text": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fashion-show.name": {
+    "text": "「ファッションショー」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fashion-show.summary": {
+    "text": "千織のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fashion-show.body": {
+    "text": "千織のオリジナル料理。材料は夕暮れの実、牛乳、小麦粉、砂糖。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27807,6 +30201,168 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fatui-detto-eejento-honoo.body": {
     "text": "ファデュイに属するデットエージェントで、フードを被っている。回転する炎の刃を出現させて透明化するなどし、炎元素耐性が高い。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-medic.name": {
+    "text": "ファデュイ特務隊・衛生兵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-medic.summary": {
+    "text": "応急措置などの医療支援を担う、ファデュイ特務隊の兵士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-medic.body": {
+    "text": "[[fatui|ファデュイ]]特務隊に所属する兵士。杖のような機械を装備し、応急措置などで仲間を支援する。短期の訓練しか受けていない者が多いとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-thunderblitz-gvardiya.name": {
+    "text": "ファデュイ特務隊・近衛兵・サンダーブリッツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-thunderblitz-gvardiya.summary": {
+    "text": "二丁の銃で戦う、ファデュイ特務隊の精鋭士官。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-thunderblitz-gvardiya.body": {
+    "text": "[[fatui|ファデュイ]]特務隊の精鋭士官。二丁の銃を使った戦い方を得意とする。特務隊の士官の多くは、身分を問わず同じ軍事アカデミーの出身とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-support-trooper.name": {
+    "text": "ファデュイ特務隊・重撃兵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-support-trooper.summary": {
+    "text": "重い盾で最前線の仲間を守る、ファデュイ特務隊の兵士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-support-trooper.body": {
+    "text": "[[fatui|ファデュイ]]特務隊に所属する兵士。重い盾を装備し、交戦の最前線で仲間を守る役割を担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-grenadier.name": {
+    "text": "ファデュイ特務隊・銃士",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-grenadier.summary": {
+    "text": "グレネードランチャーで近距離から砲撃する、ファデュイ特務隊の兵士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-grenadier.body": {
+    "text": "[[fatui|ファデュイ]]特務隊に所属する兵士。グレネードランチャーを装備し、近い距離から激しい砲撃を行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-hailstorm-cannoneer.name": {
+    "text": "ファデュイ特務隊・重砲兵・ヘイルストーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-hailstorm-cannoneer.summary": {
+    "text": "重砲と大盾を使う、ファデュイ特務隊の精鋭士官。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-hailstorm-cannoneer.body": {
+    "text": "[[fatui|ファデュイ]]特務隊の精鋭士官。重砲で敵陣を崩し、分厚い大盾で仲間を守る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-vanguard.name": {
+    "text": "ファデュイ特務隊・前衛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-vanguard.summary": {
+    "text": "近接戦闘を得意とする、ファデュイ特務隊の兵士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-vanguard.body": {
+    "text": "[[fatui|ファデュイ]]特務隊に所属する兵士。さまざまな機材を装備し、行軍の障害を取り除く前衛部隊として近接戦闘を担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-line-trooper.name": {
+    "text": "ファデュイ特務隊・戦列兵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-line-trooper.summary": {
+    "text": "陣形を組んで戦線を守る、ファデュイ特務隊の兵士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-line-trooper.body": {
+    "text": "[[fatui|ファデュイ]]特務隊に所属する武装兵。個々の力は突出していなくても、陣形を組んで戦線を支える中堅戦力とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-bombardier.name": {
+    "text": "ファデュイ特務隊・擲弾兵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-bombardier.summary": {
+    "text": "浮遊バッグと爆弾で突破を担う、ファデュイ特務隊の兵士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-bombardier.body": {
+    "text": "[[fatui|ファデュイ]]特務隊に所属する兵士。浮遊バッグと爆弾を装備し、危険な突破任務に投入される。出世の早い兵種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-fireblade-shock-trooper.name": {
+    "text": "ファデュイ特務隊・突撃兵・ファイアーブレイド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-fireblade-shock-trooper.summary": {
+    "text": "巨大な剣で戦う、ファデュイ特務隊の精鋭士官。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.oprichniki-fireblade-shock-trooper.body": {
+    "text": "[[fatui|ファデュイ]]特務隊の精鋭士官。巨大な剣による近接戦闘を得意とし、最前線に立つ突撃隊を生き抜いてきた者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28513,6 +31069,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fukuuchi-udon.name": {
+    "text": "福は内うどん",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fukuuchi-udon.summary": {
+    "text": "八重神子のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fukuuchi-udon.body": {
+    "text": "八重神子のオリジナル料理。材料は魚肉、海草、小麦粉。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.pukupukuaisukuriimu.name": {
     "text": "プクプクアイスクリーム",
     "sourceHash": null,
@@ -28671,6 +31245,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.butaniku-no-abura-itame.body": {
     "text": "明蘊町の宝箱などからレシピを入手できる攻撃系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flash-fried-filet.name": {
+    "text": "豚肉の唐辛子炒め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flash-fried-filet.summary": {
+    "text": "北斗のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flash-fried-filet.body": {
+    "text": "北斗のオリジナル料理。材料は絶雲の唐辛子、獣肉。食べると、選んだキャラクターを復活させ、HP上限の10%を回復し、さらにHPを150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28981,6 +31573,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.fruit-flavored-milk-candies.name": {
+    "text": "フルーツミルクキャンディ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fruit-flavored-milk-candies.summary": {
+    "text": "シロネンのオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fruit-flavored-milk-candies.body": {
+    "text": "シロネンのオリジナル料理。材料は牛乳、ショコアトゥルの種、砂糖。食べると、スタミナを130回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fruity-skewers.name": {
+    "text": "フルーティーな串焼き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fruity-skewers.summary": {
+    "text": "ガイアのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.fruity-skewers.body": {
+    "text": "ガイアのオリジナル料理。濃い甘みがあり、なぜか果物の香りもする串焼き。材料はキノコ、鳥肉。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.old-handguard.name": {
     "text": "古びた鍔",
     "sourceHash": null,
@@ -28995,6 +31623,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.old-handguard.body": {
     "text": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「古びた鍔」「影打の鍔」「名刀の鍔」の3段階があり、[[nobushi|野伏衆]]を倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pour-la-justice.name": {
+    "text": "「プル·ラ·ジャスティス」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pour-la-justice.summary": {
+    "text": "フリーナのオリジナル料理で、HP上限を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.pour-la-justice.body": {
+    "text": "フリーナのオリジナル料理。材料は鳥の卵、杏仁、コーヒー豆、小麦粉。食べると、チーム全員のHP上限+30%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29211,6 +31857,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.flockingweed.body": {
     "text": "スネージナヤで採集できる地域特産の植物。動物の綿毛のような毛に覆われている。霜つく峰などで採集でき、塵歌壺で栽培もできる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lighter-than-air-pancake.name": {
+    "text": "ふわふわパンケーキ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lighter-than-air-pancake.summary": {
+    "text": "ノエルのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lighter-than-air-pancake.body": {
+    "text": "ノエルのオリジナル料理。材料はラズベリー、鳥の卵、小麦粉。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29863,6 +32527,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.lucky-snow-delight.name": {
+    "text": "豊穣瑞雪餅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lucky-snow-delight.summary": {
+    "text": "米で作る、雪のように白い璃月のお菓子。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.lucky-snow-delight.body": {
+    "text": "米で作る、雪のように白い璃月のお菓子。材料はハスの花托、清心、米、砂糖。食べると、選んだキャラクターのHP上限の30%〜35%を回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.collective-of-plenty.name": {
     "text": "豊穣の邦",
     "sourceHash": null,
@@ -30201,6 +32883,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.the-exile.body": {
     "text": "2セット効果で元素チャージ効率+20%。4セット効果では、元素爆発を発動すると、自分以外のチーム全員の元素エネルギーを2秒ごとに2回復する。継続時間6秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.my-way.name": {
+    "text": "「法律ここにあり」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.my-way.summary": {
+    "text": "煙緋のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.my-way.body": {
+    "text": "煙緋のオリジナル料理。材料はかにみそ、豆腐。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -31303,6 +34003,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mt-mushroom-for-one.name": {
+    "text": "マウント・マッシュルーム（一人前）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mt-mushroom-for-one.summary": {
+    "text": "ヴァレサのオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mt-mushroom-for-one.body": {
+    "text": "ヴァレサのオリジナル料理。材料はグレインの実、赤トロピカルキノコ、チーズ。食べると、チーム全員の会心率+16%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.shard-of-a-foul-legacy.name": {
     "text": "魔王の刃・残片",
     "sourceHash": null,
@@ -31497,6 +34215,150 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.majikku-supesharu.body": {
     "text": "マジックスペシャルは「その他」に分類される特殊な食べ物で、選択したキャラのHPを20秒間、1秒毎に1回復する効果が確認されている。2024年のケンタッキーコラボイベントで獲得できたもので、通常のレシピ料理ではない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.arithmetic-enhancer-mek.name": {
+    "text": "マシナリー·演算力増幅器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.arithmetic-enhancer-mek.summary": {
+    "text": "信号を中継・増幅するクロックワーク・マシナリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.arithmetic-enhancer-mek.body": {
+    "text": "信号の中継と増幅のために作られたクロックワーク・マシナリー。動力コア内のエネルギーの釣り合いで動いており、過剰なエネルギーを受けると均衡が崩れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nimble-harvester-mek.name": {
+    "text": "マシナリー·機敏採集型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nimble-harvester-mek.summary": {
+    "text": "土砂の発掘と運搬を担うクロックワーク・マシナリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nimble-harvester-mek.body": {
+    "text": "土砂を掘り出して運ぶために作られたクロックワーク・マシナリー。[[fontaine|フォンテーヌ]]の水脈と地質がこうした機械の動力に有利だと説明されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.area-alert-mek.name": {
+    "text": "マシナリー·区域警戒型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.area-alert-mek.summary": {
+    "text": "エネルギーを発射する警戒・防御用の装置。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.area-alert-mek.body": {
+    "text": "エネルギーを発射できる警戒・防御用の装置。フォンテーヌ科学院の設立前に生まれた試験装置で、多くの技術者は厳密なクロックワーク・マシナリーとは見なしていない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deepwater-assault-mek.name": {
+    "text": "マシナリー·深海攻撃型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deepwater-assault-mek.summary": {
+    "text": "大型の敵との水中戦を想定したクロックワーク・マシナリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deepwater-assault-mek.body": {
+    "text": "水中での攻撃のために作られたクロックワーク・マシナリー。水中巡遊型より大きく、大型で凶暴な相手を想定しているぶん、小さな相手には力を出しにくい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.underwater-survey-mek.name": {
+    "text": "マシナリー·水中観測型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.underwater-survey-mek.summary": {
+    "text": "水中探査のためのクロックワーク・マシナリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.underwater-survey-mek.body": {
+    "text": "水中を探査するために作られたクロックワーク・マシナリー。生き物の体の仕組みを参考に設計されたことがうかがえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.underwater-patrol-mek.name": {
+    "text": "マシナリー·水中巡遊型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.underwater-patrol-mek.summary": {
+    "text": "水中施設を荒らす水生動物を駆除する、クロックワーク・マシナリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.underwater-patrol-mek.body": {
+    "text": "水中施設に害を与える水生動物を探して駆除するために作られたクロックワーク・マシナリー。[[fontaine|フォンテーヌ]]で水中への関心が高まった背景が説明されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.geological-survey-mek.name": {
+    "text": "マシナリー·地質探知型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.geological-survey-mek.summary": {
+    "text": "地下資源や鉱物を探す、クロックワーク・マシナリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.geological-survey-mek.body": {
+    "text": "地下資源や特定の鉱物を探すために作られたクロックワーク・マシナリー。探す金属の種類を設定できるため、宝盗団や冒険者にも好まれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.recon-log-mek.name": {
+    "text": "マシナリー·偵察記録型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.recon-log-mek.summary": {
+    "text": "初期に作られた新式のクロックワーク・マシナリー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.recon-log-mek.body": {
+    "text": "初期に設計・製造された新式クロックワーク・マシナリーの一つ。思考を模倣する機械にまつわる言い伝えが、多くの技術者の意欲をかき立ててきたとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -31879,6 +34741,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.mysterious-bolognese.name": {
+    "text": "魔法のミートソース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mysterious-bolognese.summary": {
+    "text": "リサのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.mysterious-bolognese.body": {
+    "text": "リサのオリジナル料理。見た目は今ひとつだが、食べ始めると止まらなくなるというミートソースのパスタ。材料は獣肉、トマト、小麦粉。食べると、選んだキャラクターのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mayoerureikaku.name": {
     "text": "迷える霊覚の修験者",
     "sourceHash": null,
@@ -32001,6 +34881,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.manzoku-sarada.body": {
     "text": "初期習得のレシピで作れる会心率上昇の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.satiety-gel.name": {
+    "text": "満腹感ゼリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.satiety-gel.summary": {
+    "text": "アーロイのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.satiety-gel.body": {
+    "text": "アーロイのオリジナル料理。材料はミント、砂糖。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -32275,6 +35173,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.verdant-gift.name": {
+    "text": "翠のブーケ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.verdant-gift.summary": {
+    "text": "アスパラガスのサラダにソースをかけ、花束のように盛り付けた料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.verdant-gift.body": {
+    "text": "アスパラガスのサラダにソースをかけ、花束のように盛り付けた料理。食べると、チーム全員の攻撃力+320、会心率+10%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.minagiru-hoshitake.name": {
     "text": "みなぎる星茸",
     "sourceHash": null,
@@ -32419,6 +35335,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dew-dipped-shrimp.name": {
+    "text": "美露エビ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dew-dipped-shrimp.summary": {
+    "text": "夜蘭のオリジナル料理で、シールド強化を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dew-dipped-shrimp.body": {
+    "text": "夜蘭のオリジナル料理。材料はキンギョソウ、エビのむき身、小麦粉。食べると、チーム全員のシールド強化+35%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.minto.name": {
     "text": "ミント",
     "sourceHash": null,
@@ -32487,6 +35421,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.minto-no-juuniku-maki.body": {
     "text": "ミントの獣肉巻きは星3の通常料理で、レシピは璃月港の「万民堂」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburu-minto-gamu.name": {
+    "text": "バブルミントガム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburu-minto-gamu.summary": {
+    "text": "伝説任務でレシピを得る、星3の通常料理である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.baburu-minto-gamu.body": {
+    "text": "バブルミントガムは星3の通常料理で、レシピは伝説任務「騎士兎の章・第一幕」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -32631,6 +35583,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.steeple-of-ignorance.body": {
     "text": "[[sumeru|スメール]]の[[lokapala-jungle|ローカパーラ密林]]西部にある熟知秘境で、天賦育成素材の「忠言」「創意」「篤行」の教えの系統が曜日替わりで入手できる。地脈異常では元素ダメージが発生すると与ダメージが40%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consomme-purete.name": {
+    "text": "「無欠のピュルテ」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consomme-purete.summary": {
+    "text": "ヌヴィレットのオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.consomme-purete.body": {
+    "text": "ヌヴィレットのオリジナル料理。材料はニンジン、鳥の卵、鳥肉、マルコット草。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -33211,6 +36181,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dizziness-be-gone-no-jutsu-version-20.name": {
+    "text": "眩暈回避術·改",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dizziness-be-gone-no-jutsu-version-20.summary": {
+    "text": "早柚のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dizziness-be-gone-no-jutsu-version-20.body": {
+    "text": "早柚のオリジナル料理。材料は魚肉、米、海草。食べると、選んだキャラクターのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.meramerahaato.name": {
     "text": "メラメラハートフェザースズキ",
     "sourceHash": null,
@@ -33409,6 +36397,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.deep-fried-doublecrisp.name": {
+    "text": "モツのコリコリ炒め",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deep-fried-doublecrisp.summary": {
+    "text": "柔らかさと歯ごたえを両立させた、璃月の名物料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.deep-fried-doublecrisp.body": {
+    "text": "柔らかさと歯ごたえを両立させた、璃月の名物料理。材料は獣肉、鳥肉。食べると、チーム全員の会心率+6%〜12%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.replica.name": {
     "text": "模本",
     "sourceHash": null,
@@ -33445,6 +36451,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.show-me-the-mora.name": {
+    "text": "モラ、早くいらっしゃい！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.show-me-the-mora.summary": {
+    "text": "ドリーのオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.show-me-the-mora.body": {
+    "text": "ドリーのオリジナル料理。材料は鳥肉、トマト、バター、香辛料。食べると、チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.moramiito.name": {
     "text": "モラミート",
     "sourceHash": null,
@@ -33477,6 +36501,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.morinokaze.body": {
     "text": "森の風は、ゲーム内の図鑑で読める書籍コレクションの一つ。モンドの無名の吟遊詩人たちの詩を集めた詩集として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.whisper-in-the-woods.name": {
+    "text": "森のささやき",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.whisper-in-the-woods.summary": {
+    "text": "ラウマのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.whisper-in-the-woods.body": {
+    "text": "ラウマのオリジナル料理。材料はキノコ、宿影花、ホワイトベリー、ソマルの実。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -33585,6 +36627,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mondotawaa.body": {
     "text": "モンドタワーは、ゲーム内の図鑑で読める書籍コレクションの一つ。貴族の圧政の時代を舞台に、少女と孤児の出会いを描く歴史小説として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.once-upon-a-time-in-mondstadt.name": {
+    "text": "「モンドの過去」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.once-upon-a-time-in-mondstadt.summary": {
+    "text": "ディルックのオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.once-upon-a-time-in-mondstadt.body": {
+    "text": "ディルックのオリジナル料理。盛り付けが美しく、柔らかなステーキを使った一皿。材料はイグサ、獣肉、ジャガイモ、チーズ。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -34003,6 +37063,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.cold-noodles-with-mountain-delicacies.name": {
+    "text": "山幸の冷やし麺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cold-noodles-with-mountain-delicacies.summary": {
+    "text": "重雲のオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cold-noodles-with-mountain-delicacies.body": {
+    "text": "重雲のオリジナル料理。材料はキノコ、獣肉、小麦粉。食べると、スタミナを80回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.yamasachi-no-men.name": {
     "text": "山幸の麺",
     "sourceHash": null,
@@ -34111,6 +37189,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.yummy-yum-cha.name": {
+    "text": "飲茶しようぜ！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yummy-yum-cha.summary": {
+    "text": "嘉明のオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yummy-yum-cha.body": {
+    "text": "嘉明のオリジナル料理。材料は獣肉、砂糖。食べると、選んだキャラクターのHP上限の14%を回復し、その後30秒間、5秒毎にHPを350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.soft-lounge-sofa.name": {
     "text": "柔らかいラウンジソファ",
     "sourceHash": null,
@@ -34125,6 +37221,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.soft-lounge-sofa.body": {
     "text": "原神 Wiki*の屋内調度品ページで椅子に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-only-truth.name": {
+    "text": "唯一の真相",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-only-truth.summary": {
+    "text": "鹿野院平蔵のオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.the-only-truth.body": {
+    "text": "鹿野院平蔵のオリジナル料理。材料はキャベツ、獣肉、小麦粉。食べると、チーム全員の攻撃力+114、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secret-art.name": {
+    "text": "「唯一無二の秘法」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secret-art.summary": {
+    "text": "シトラリのオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.secret-art.body": {
+    "text": "シトラリのオリジナル料理。材料は玉ねぎ、エビのむき身、グレインの実、チーズ。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -34309,6 +37441,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.ghostly-march.name": {
+    "text": "幽々大行軍",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ghostly-march.summary": {
+    "text": "胡桃のオリジナル料理で、戦闘不能のキャラクターを復活させる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ghostly-march.body": {
+    "text": "胡桃のオリジナル料理。材料はキンギョソウ、松茸。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.mitternachts-waltz.name": {
     "text": "幽夜のワルツ",
     "sourceHash": null,
@@ -34323,6 +37473,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mitternachts-waltz.body": {
     "text": "Lv.90時の基礎攻撃力は510。同レベルで物理ダメージを51.7%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowy-nocturne.name": {
+    "text": "雪色ノクターン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowy-nocturne.summary": {
+    "text": "ピンクとオレンジの層が揺れる炭酸入りの特製ドリンク。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.snowy-nocturne.body": {
+    "text": "ピンクとオレンジの層が揺れる炭酸入りの特製ドリンク。材料はライ麦、ランタンベリー。食べると、チーム全員の会心率+6%〜12%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -34431,6 +37599,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rust.body": {
     "text": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumkasaurus-warrior-whirling-leaves.name": {
+    "text": "ユムカ竜戦士·飛葉の丸鋸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumkasaurus-warrior-whirling-leaves.summary": {
+    "text": "カギ縄に丸ノコを付けて戦う、懸木の民の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumkasaurus-warrior-whirling-leaves.body": {
+    "text": "懸木の里から来た[[scions-of-the-canopy|懸木の民]]の戦士で、竜冠を授かった勇士。日常の道具であるカギ縄で攻撃範囲を広げ、ノコギリを組み合わせた扱いの難しい武器で戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumkasaurus-warrior-flowing-skyfire.name": {
+    "text": "ユムカ竜戦士·鳴空の大砲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumkasaurus-warrior-flowing-skyfire.summary": {
+    "text": "カギ縄でハンドキャノンを撃つ、懸木の民の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.yumkasaurus-warrior-flowing-skyfire.body": {
+    "text": "懸木の里から来た[[scions-of-the-canopy|懸木の民]]の戦士で、竜冠を授かった勇士。機構を組み込んだカギ縄でハンドキャノンを撃つ。この部族の竜冠の戦士は、技術と思考の洗練を重んじるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sweet-dream.name": {
+    "text": "「夢」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sweet-dream.summary": {
+    "text": "魈のオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.sweet-dream.body": {
+    "text": "魈のオリジナル料理。材料は牛乳、杏仁、砂糖。食べると、チーム全員の攻撃力+114、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dreams-of-healing.name": {
+    "text": "「夢一夜の癒し」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dreams-of-healing.summary": {
+    "text": "夢見月瑞希のオリジナル料理で、スタミナを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dreams-of-healing.body": {
+    "text": "夢見月瑞希のオリジナル料理。材料はスミレウリ、小麦粉、砂糖。食べると、スタミナを130回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -34665,6 +37905,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.yoxtsuparainoitsuwa.body": {
     "text": "酔っぱらいの逸話は、ゲーム内の図鑑で読める書籍コレクションの一つ。モンドに伝わる、酔っぱらいと飢えた狼の物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nightwatch-soup.name": {
+    "text": "夜廻りのスープ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nightwatch-soup.summary": {
+    "text": "イルーガのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nightwatch-soup.body": {
+    "text": "イルーガのオリジナル料理。材料はニンジン、キャベツ、ジャガイモ、サワークリーム。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chatter-of-joyful-nights.name": {
+    "text": "「夜の歓談」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chatter-of-joyful-nights.summary": {
+    "text": "ダリアのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.chatter-of-joyful-nights.body": {
+    "text": "ダリアのオリジナル料理。材料はミント、ラズベリー、ジャガイモ、エビのむき身。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -35155,6 +38431,150 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.close-combat-storm-landcruiser.name": {
+    "text": "陸巡艇・近接攻撃型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.close-combat-storm-landcruiser.summary": {
+    "text": "近接用の旋回ブレードを持つ、クローラー式の陸巡艇。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.close-combat-storm-landcruiser.body": {
+    "text": "陸地を巡航する武装艦艇という発想で作られたファデュイの自律装置「陸巡艇」の一種。クローラーで悪路を進み、拠点攻撃に使われる。近接戦用の旋回ブレードを持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.close-combat-scout-landcruiser.name": {
+    "text": "陸巡艇・近接斥候型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.close-combat-scout-landcruiser.summary": {
+    "text": "二足歩行で険しい地形を越える、斥候用の陸巡艇。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.close-combat-scout-landcruiser.body": {
+    "text": "ファデュイの自律装置「陸巡艇」の一種。二足歩行で険しい地形を素早く越え、斥候として使われる。近接戦用の旋回ブレードを持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-fire-support-ground-effect.name": {
+    "text": "陸巡艇・最新火力ホバー型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-fire-support-ground-effect.summary": {
+    "text": "高出力エンジンで複数の火器を素早く運ぶ、精鋭のホバー型陸巡艇。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-fire-support-ground-effect.body": {
+    "text": "精鋭の陸巡艇の一種。高出力の噴流エンジンを積んだホバー型で、複数の火器を戦線のどこへでも素早く運べる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-all-purpose-storm.name": {
+    "text": "陸巡艇・最新万能攻撃型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-all-purpose-storm.summary": {
+    "text": "多銃身マシンガンと近接ブレードを持つ、精鋭の陸巡艇。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-all-purpose-storm.body": {
+    "text": "性能と生産コストの釣り合いを取った精鋭の陸巡艇。多銃身マシンガンと近接ブレードで距離を問わず戦い、両腕のグレネードランチャーで遮蔽物も壊す。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-all-purpose-scout.name": {
+    "text": "陸巡艇・最新万能斥候型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-all-purpose-scout.summary": {
+    "text": "遠近両用の武装を持つ、斥候型陸巡艇のリーダー格。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.cutting-edge-all-purpose-scout.body": {
+    "text": "精鋭の陸巡艇の一種。遠近両用の武装を持ち、斥候型陸巡艇を率いる役割や、万能攻撃型の近距離支援を担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-storm-landcruiser.name": {
+    "text": "陸巡艇・偵察攻撃型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-storm-landcruiser.summary": {
+    "text": "自動機関銃を備えた、クローラー式の陸巡艇。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-storm-landcruiser.body": {
+    "text": "ファデュイの自律装置「陸巡艇」の一種。クローラーで悪路を進む拠点攻撃向けの型で、自動機関銃を備えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-scout-landcruiser.name": {
+    "text": "陸巡艇・偵察斥候型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-scout-landcruiser.summary": {
+    "text": "二足歩行で前衛の哨戒を担う、偵察用の陸巡艇。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-scout-landcruiser.body": {
+    "text": "ファデュイの自律装置「陸巡艇」の一種。二足歩行の斥候型で、主力部隊の前衛として哨戒を担う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-ground-effect-landcruiser.name": {
+    "text": "陸巡艇・偵察ホバー型",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-ground-effect-landcruiser.summary": {
+    "text": "ジェット噴射で浮いて移動する陸巡艇。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.force-recon-ground-effect-landcruiser.body": {
+    "text": "ファデュイの自律装置「陸巡艇」の一種。ジェット噴射で一定の高さに浮いて「飛行」し、地雷などの罠を避けながら素早く攻撃できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.debate-club.name": {
     "text": "理屈責め",
     "sourceHash": null,
@@ -35187,6 +38607,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lisha.body": {
     "text": "璃沙郊は[[liyue|璃月]]南西部の郊外地域。霊矩関や青墟浦、遁玉の丘など遺跡の多い一帯を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ideal-circumstance.name": {
+    "text": "「理想的状況」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ideal-circumstance.summary": {
+    "text": "アルハイゼンのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.ideal-circumstance.body": {
+    "text": "アルハイゼンのオリジナル料理。材料はキンギョソウ、獣肉、玉ねぎ、香辛料。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -35245,6 +38683,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.saurian-hunters-reward.name": {
+    "text": "竜狩り人の褒賞",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saurian-hunters-reward.summary": {
+    "text": "キィニチのオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.saurian-hunters-reward.body": {
+    "text": "キィニチのオリジナル料理。材料は獣肉、玉ねぎ、トマト、ツルツル豆。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.crescent-pike.name": {
     "text": "流月の針",
     "sourceHash": null,
@@ -35299,6 +38755,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.dragon-beard-noodles.name": {
+    "text": "龍髭麺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragon-beard-noodles.summary": {
+    "text": "龍の髭のように細い麺を、山の幸の出汁に浮かべた麺料理。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.dragon-beard-noodles.body": {
+    "text": "龍の髭のように細い麺を、山の幸の出汁に浮かべた麺料理。材料はキノコ、鳥肉、小麦粉、ハム。食べると、チーム全員の攻撃力+160〜228、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.ryusho-no-shimyaku.name": {
     "text": "硫晶の支脈",
     "sourceHash": null,
@@ -35313,6 +38787,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ryusho-no-shimyaku.body": {
     "text": "硫晶の支脈は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flowing-blade-skirmisher.name": {
+    "text": "流刃の勇士·遊撃手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flowing-blade-skirmisher.summary": {
+    "text": "武器を持たず格闘で戦う、ナタの部族の戦士。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.flowing-blade-skirmisher.body": {
+    "text": "流泉の源から来た、水辺を見回る[[natlan|ナタ]]の部族の守護者。武器を持たず、波のような力を宿した拳と蹴りで戦う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -35529,6 +39021,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ringo.body": {
     "text": "選択したキャラクターのHPを300回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iridescent-aria.name": {
+    "text": "鱗光のアリア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iridescent-aria.summary": {
+    "text": "ヴォジャニーツァのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.iridescent-aria.body": {
+    "text": "ヴォジャニーツァのオリジナル料理。材料はグレイシアの実、アイススグリ、砂糖、ハチミツ。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.apple-stew-trial-version.name": {
+    "text": "リンゴと肉の煮込み（試作品）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.apple-stew-trial-version.summary": {
+    "text": "ドゥリンのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.apple-stew-trial-version.body": {
+    "text": "ドゥリンのオリジナル料理。材料はリンゴ、獣肉、コショウ、バター。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -36235,6 +39763,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.forest-watchers-choice.name": {
+    "text": "レンジャー長のイチオシ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forest-watchers-choice.summary": {
+    "text": "ティナリのオリジナル料理で、防御力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.forest-watchers-choice.body": {
+    "text": "ティナリのオリジナル料理。材料はキノコ、星茸、ルッカデヴァータダケ。食べると、チーム全員の防御力+151、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.renshinju.name": {
     "text": "連心珠",
     "sourceHash": null,
@@ -36249,6 +39795,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.renshinju.body": {
     "text": "連心珠は、ゲーム内の図鑑で読める書籍コレクションの一つ。海女の梓心と数珠をめぐる婚姻の物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heartstring-noodles.name": {
+    "text": "連心麺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heartstring-noodles.summary": {
+    "text": "申鶴のオリジナル料理で、攻撃力を上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.heartstring-noodles.body": {
+    "text": "申鶴のオリジナル料理。材料はキノコ、鳥肉、小麦粉、ハム。食べると、チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -36433,6 +39997,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.rockin-riffin-chicken.name": {
+    "text": "ロック·チキン！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rockin-riffin-chicken.summary": {
+    "text": "辛炎のオリジナル料理で、会心率などを上げる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.rockin-riffin-chicken.body": {
+    "text": "辛炎のオリジナル料理。材料は絶雲の唐辛子、鳥肉、コショウ。食べると、チーム全員の会心率+16%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.roba-ni-natta-hito.name": {
     "text": "ロバになった人",
     "sourceHash": null,
@@ -36465,6 +40047,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rohikeitto.body": {
     "text": "ロヒケイットはHP回復と持続回復を兼ねる通常料理で、美味しい品質ではHP上限の22%を回復し、その後30秒間、5秒毎にHPを470回復する。材料は魚肉x2、ジャガイモx1、ニンジンx1、クリームx1で、レシピは「スペランザ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hearthfires-trail.name": {
+    "text": "炉火の昔語り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hearthfires-trail.summary": {
+    "text": "アルレッキーノのオリジナル料理で、HPを回復する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.hearthfires-trail.body": {
+    "text": "アルレッキーノのオリジナル料理。材料は獣肉、鳥の卵、玉ねぎ、マルコット草。食べると、選んだキャラクターのHP上限の40%を回復し、さらにHPを2350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
