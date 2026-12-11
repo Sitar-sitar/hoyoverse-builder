@@ -24787,6 +24787,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.genshin.nobushi.name": {
+    "text": "野伏衆",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nobushi.summary": {
+    "text": "稲妻に現れる、刀を携えた敵の集団。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.genshin.nobushi.body": {
+    "text": "[[inazuma|稲妻]]で敵として登場する集団。倒すと「[[old-handguard|古びた鍔]]」の系統の素材（[[old-handguard]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.genshin.nobushi-jintouban.name": {
     "text": "野伏・陣刀番",
     "sourceHash": null,
@@ -24819,24 +24837,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.nobushi-hitsukeban.body": {
     "text": "稲妻を根城にする浪人集団「野伏衆」の一員。火の粉や爆薬を使った攻撃を行う。注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nobushi.name": {
-    "text": "野伏衆",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nobushi.summary": {
-    "text": "稲妻に現れる、刀を携えた敵の集団。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nobushi.body": {
-    "text": "[[inazuma|稲妻]]で敵として登場する集団。倒すと「[[old-handguard|古びた鍔]]」の系統の素材（[[old-handguard]]）をドロップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
