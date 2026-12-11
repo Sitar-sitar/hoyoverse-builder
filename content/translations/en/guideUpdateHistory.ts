@@ -1,5 +1,9 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261211.title": {"text":"原神用語集の記載を4件修正","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261211.summary": {"text":"読みの誤りと関係者の欠落、所属表現を修正しました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261211.change": {"text":"野伏衆の読みを「のぶししゅう」に修正し、ファデュイ／ファデュイ執行官の関係者に道化、西風騎士団の関係者にジン・アンバー・リサ・ガイアを追加しました。教令院のティナリに関する表現も生論派の卒業生でアビディアの森の巡林官である旨に改めました。収録数は原神2037件のままです。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261211.rationale": {"text":"用語集の正確さを保つため。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261210b.title": {"text":"用語集を3作品で拡充","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261210b.summary": {"text":"勢力・素材・戦闘用語などを追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261210b.change": {"text":"計134件（スターレイル41件、原神72件、ゼンレスゾーンゼロ21件）を追加し、収録数はスターレイル1468件、原神2037件、ゼンレスゾーンゼロ1232件になりました。","sourceHash":null,"origin":"legacy","review":"pending"},
