@@ -210,6 +210,35 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.aibyoukaimenbaa.name",
+    "ja": "愛猫会メンバー",
+    "context": "glossary zzz term aibyoukaimenbaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aibyoukaimenbaa.summary",
+    "ja": "プルクラの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term aibyoukaimenbaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.aibyoukaimenbaa.body",
+    "ja": "称号の一つ。プルクラの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term aibyoukaimenbaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.avarusu.name",
     "ja": "アヴァルス",
     "context": "glossary zzz term avarusu: Japanese official term name",
@@ -291,6 +320,33 @@ const block0: SourceText[] = [
     "id": "term.zzz.aoyoriideshigenon.body",
     "ja": "青溟秘境で入手した特殊な音動機キットで、音動機蒼き波の霊器のエーテル共鳴性能を向上させられる。イベント空明尋剣録の期間限定報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term aoyoriideshigenon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.akaimafuraanotonarini.name",
+    "ja": "「赤いマフラー」のとなりに",
+    "context": "glossary zzz term akaimafuraanotonarini: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.akaimafuraanotonarini.summary",
+    "ja": "無敗のチャンピオンのエンドレス・ヌーンで高得点を取ると得られる称号。",
+    "context": "glossary zzz term akaimafuraanotonarini: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.akaimafuraanotonarini.body",
+    "ja": "称号の一つ。イベント「無敗のチャンピオン」の「エンドレス・ヌーン」で10000ポイントを獲得すると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term akaimafuraanotonarini: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -500,6 +556,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.ashimotochuui.name",
+    "ja": "足元注意",
+    "context": "glossary zzz term ashimotochuui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ashimotochuui.summary",
+    "ja": "毎日解放される依頼をこなすイベント。",
+    "context": "glossary zzz term ashimotochuui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ashimotochuui.body",
+    "ja": "毎日段階的に解放される依頼を達成して、ポリクロームなどの報酬を受け取る期間限定イベント。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ashimotochuui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.attack-on-cyberz.name",
     "ja": "アタック・オン・サイバーズ",
     "context": "glossary zzz term attack-on-cyberz: Japanese official term name",
@@ -525,6 +608,62 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.atsuatsugurumekikou.name",
+    "ja": "熱々グルメ紀行",
+    "context": "glossary zzz term atsuatsugurumekikou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.atsuatsugurumekikou.summary",
+    "ja": "鍋の具材の効果を組み合わせて高得点を目指すイベント。",
+    "context": "glossary zzz term atsuatsugurumekikou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.atsuatsugurumekikou.body",
+    "ja": "鍋に入れた具材の効果を組み合わせて高いスコアを目指す期間限定イベント。戦闘はないが、イベントシーンやランキングの要素がある。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬は炎々沸々鍋一丁、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term atsuatsugurumekikou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anatanofandehanai.name",
+    "ja": "あなたのファンではない",
+    "context": "glossary zzz term anatanofandehanai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anatanofandehanai.summary",
+    "ja": "ビビアンの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term anatanofandehanai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anatanofandehanai.body",
+    "ja": "称号の一つ。ビビアンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term anatanofandehanai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
   },
   {
     "id": "term.zzz.ahriman.name",
@@ -676,6 +815,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.ayakashiodokashiobakeyashiki.name",
+    "ja": "あやかしおどかしオバケ屋敷",
+    "context": "glossary zzz term ayakashiodokashiobakeyashiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ayakashiodokashiobakeyashiki.summary",
+    "ja": "カードを組み合わせて大ダメージを狙うデッキ構築型のイベント。",
+    "context": "glossary zzz term ayakashiodokashiobakeyashiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ayakashiodokashiobakeyashiki.body",
+    "ja": "1ターンの間にカードを組み合わせてできるだけ大きなダメージを出す、デッキ構築型ローグライク風の期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はキャンドル・トリック、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ayakashiodokashiobakeyashiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.ayashiibonpushounin.name",
     "ja": "怪しいボンプ商人",
     "context": "glossary zzz term ayashiibonpushounin: Japanese official term name",
@@ -732,6 +898,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.arashiwoumutoranohoukou.name",
+    "ja": "嵐を生む虎の咆哮",
+    "context": "glossary zzz term arashiwoumutoranohoukou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.arashiwoumutoranohoukou.summary",
+    "ja": "フーフーの物語を読みながら戦うイベント。",
+    "context": "glossary zzz term arashiwoumutoranohoukou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.arashiwoumutoranohoukou.body",
+    "ja": "フーフーの特別劇場にあたる期間限定イベント。フーフーのストーリーを読みながら簡単な戦闘を行う。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term arashiwoumutoranohoukou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.hailstorm-shrine.name",
     "ja": "あられ落つ星殿",
     "context": "glossary zzz term hailstorm-shrine: Japanese official term name",
@@ -770,7 +963,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.zzz.ariel.summary",
     "ja": "戦闘に同行するS級ボンプ。",
@@ -789,6 +985,35 @@ const block0: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[bangboo]]"
+    ]
+  },
+  {
+    "id": "term.zzz.arikitarinayuujin.name",
+    "ja": "ありきたりな友人",
+    "context": "glossary zzz term arikitarinayuujin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.arikitarinayuujin.summary",
+    "ja": "セスの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term arikitarinayuujin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.arikitarinayuujin.body",
+    "ja": "称号の一つ。セスの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term arikitarinayuujin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
     ]
   },
   {
@@ -977,10 +1202,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.zzz.anzenneria.summary",
     "ja": "TVアレイモードでストレス値を下げられるエリア。",
@@ -998,6 +1220,35 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andaapurofeshii.name",
+    "ja": "アンダープロフェシー",
+    "context": "glossary zzz term andaapurofeshii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andaapurofeshii.summary",
+    "ja": "特定の手順で発生する隠しクエスト。",
+    "context": "glossary zzz term andaapurofeshii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andaapurofeshii.body",
+    "ja": "特定の手順を踏むと発生する隠しクエスト。朝に[[sixth-street|六分街]]のラーメン屋裏の公衆電話付近にいる男子学生2人と話し、深夜に公衆電話の前にいる「緊張気味の通行人」に話しかけると、翌日の依頼をきっかけに進む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term andaapurofeshii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sixth-street|"
+    ]
   },
   {
     "id": "term.zzz.stable-node.name",
@@ -1027,6 +1278,62 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[shiyu-defense|"
     ]
+  },
+  {
+    "id": "term.zzz.anpantokimi.name",
+    "ja": "あんぱんと君",
+    "context": "glossary zzz term anpantokimi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anpantokimi.summary",
+    "ja": "月城柳の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term anpantokimi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anpantokimi.body",
+    "ja": "称号の一つ。月城柳の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term anpantokimi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.anyakusurukyouryokusha.name",
+    "ja": "暗躍する協力者",
+    "context": "glossary zzz term anyakusurukyouryokusha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anyakusurukyouryokusha.summary",
+    "ja": "連合・戦線・対峙の3種類のステージに挑む戦闘イベント。",
+    "context": "glossary zzz term anyakusurukyouryokusha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anyakusurukyouryokusha.body",
+    "ja": "連合、戦線、対峙の3種類のステージをクリアする戦闘型の期間限定イベント。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term anyakusurukyouryokusha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.eous.name",
@@ -1204,6 +1511,33 @@ const block1: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.ikeniehadare.name",
+    "ja": "「生贄」は誰",
+    "context": "glossary zzz term ikeniehadare: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ikeniehadare.summary",
+    "ja": "サクリファイス・ブリンガーの技をすべて回避すると得られる称号。",
+    "context": "glossary zzz term ikeniehadare: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ikeniehadare.body",
+    "ja": "称号の一つ。「サクリファイス・ブリンガー」が「牲祭の刃」で攻撃してくる時、その技をすべて回避すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ikeniehadare: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.isan.name",
@@ -1410,6 +1744,204 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.ichininmaenopurokishi.name",
+    "ja": "一人前のプロキシ",
+    "context": "glossary zzz term ichininmaenopurokishi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichininmaenopurokishi.summary",
+    "ja": "インターノットにサブアカウントでアクセスすると得られる称号。",
+    "context": "glossary zzz term ichininmaenopurokishi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichininmaenopurokishi.body",
+    "ja": "称号の一つ。サブアカウントを作って[[inter-knot|インターノット]]にアクセスすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ichininmaenopurokishi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
+    "id": "term.zzz.ichiyonichiekoaatoten.name",
+    "ja": "「141」エコアート展",
+    "context": "glossary zzz term ichiyonichiekoaatoten: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichiekoaatoten.summary",
+    "ja": "廃棄バッテリーをショウルに渡すイベント。",
+    "context": "glossary zzz term ichiyonichiekoaatoten: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichiekoaatoten.body",
+    "ja": "[[battery-charge|バッテリー]]を使うと手に入る「廃棄バッテリー」をショウルに渡して報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ichiyonichiekoaatoten: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[battery-charge|"
+    ]
+  },
+  {
+    "id": "term.zzz.ichiyonichiekopurojekuto.name",
+    "ja": "「141」エコ・プロジェクト",
+    "context": "glossary zzz term ichiyonichiekopurojekuto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichiekopurojekuto.summary",
+    "ja": "廃棄バッテリーをショウルに渡すイベント。",
+    "context": "glossary zzz term ichiyonichiekopurojekuto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichiekopurojekuto.body",
+    "ja": "[[battery-charge|バッテリー]]を使うともらえる「廃棄バッテリー」をショウルに渡して報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ichiyonichiekopurojekuto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[battery-charge|"
+    ]
+  },
+  {
+    "id": "term.zzz.ichiyonichigenteihanbaifea.name",
+    "ja": "141限定販売フェア",
+    "context": "glossary zzz term ichiyonichigenteihanbaifea: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichigenteihanbaifea.summary",
+    "ja": "低級アイテムと交換で素材がもらえたイベント。",
+    "context": "glossary zzz term ichiyonichigenteihanbaifea: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichigenteihanbaifea.body",
+    "ja": "低級のアイテムと交換して、ポリクロームなどの素材を受け取れた期間限定イベント。インターノットレベル15以上、かつエージェント依頼「紅への誘い」を達成することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ichiyonichigenteihanbaifea: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichibatteriiaato.name",
+    "ja": "「141」バッテリーアート",
+    "context": "glossary zzz term ichiyonichibatteriiaato: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichibatteriiaato.summary",
+    "ja": "「141」にまつわる期間限定イベント。",
+    "context": "glossary zzz term ichiyonichibatteriiaato: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichibatteriiaato.body",
+    "ja": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ichiyonichibatteriiaato: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichiyuujoukontakuto.name",
+    "ja": "「141」友情コンタクト",
+    "context": "glossary zzz term ichiyonichiyuujoukontakuto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichiyuujoukontakuto.summary",
+    "ja": "ショウルにアイテムを渡して報酬を受け取るイベント。",
+    "context": "glossary zzz term ichiyonichiyuujoukontakuto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichiyonichiyuujoukontakuto.body",
+    "ja": "ショウルにアイテムを提出して報酬を受け取る期間限定イベント。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ichiyonichiyuujoukontakuto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.isshuunendokusenhousou.name",
+    "ja": "1周年独占放送",
+    "context": "glossary zzz term isshuunendokusenhousou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.isshuunendokusenhousou.summary",
+    "ja": "ログインで1周年の記念報酬を受け取れたイベント。",
+    "context": "glossary zzz term isshuunendokusenhousou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block2: SourceText[] = [
+  {
+    "id": "term.zzz.isshuunendokusenhousou.body",
+    "ja": "ログインするだけで、選んで受け取れる恒常Sランクのキャラクターと音動機、ポリクローム、記念の称号とアイコンがもらえた1周年記念イベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term isshuunendokusenhousou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.first-piece-of-soil.name",
     "ja": "一杯の土から",
     "context": "glossary zzz term first-piece-of-soil: Japanese official term name",
@@ -1464,6 +1996,35 @@ const block1: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.imadakienuyumenonakade.name",
+    "ja": "未だ消えぬ夢の中で",
+    "context": "glossary zzz term imadakienuyumenonakade: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.imadakienuyumenonakade.summary",
+    "ja": "エーテリアスを仲間にしてバトルを行うイベント。",
+    "context": "glossary zzz term imadakienuyumenonakade: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.imadakienuyumenonakade.body",
+    "ja": "[[ethereal|エーテリアス]]を仲間にし、最大4体を操作して敵と交互にスキルを使い合うバトルを行うイベント。タイミングよく「クイックアクション」を行うと、回避や強化ができる。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬は狛野真斗、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term imadakienuyumenonakade: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ethereal|"
     ]
   },
   {
@@ -1939,10 +2500,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.zzz.fallen-mecha-stronghold.body",
     "ja": "伝説のパイロット4人が潜むとされる拠点。「試作機」にメカを壊されたパイロットたちが、廃棄された基地で反撃の機会をうかがっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2152,6 +2710,35 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.uwasanoshinyuu.name",
+    "ja": "噂の親友",
+    "context": "glossary zzz term uwasanoshinyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uwasanoshinyuu.summary",
+    "ja": "アストラの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term uwasanoshinyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.uwasanoshinyuu.body",
+    "ja": "称号の一つ。アストラの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term uwasanoshinyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.yunkui-summit.name",
     "ja": "雲嶽山",
     "context": "glossary zzz term yunkui-summit: Japanese official term name",
@@ -2178,6 +2765,35 @@ const block2: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[agent|"
+    ]
+  },
+  {
+    "id": "term.zzz.ungakusannoichibandeshi.name",
+    "ja": "雲嶽山の一番弟子",
+    "context": "glossary zzz term ungakusannoichibandeshi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ungakusannoichibandeshi.summary",
+    "ja": "儀玄の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term ungakusannoichibandeshi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ungakusannoichibandeshi.body",
+    "ja": "称号の一つ。儀玄の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ungakusannoichibandeshi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
     ]
   },
   {
@@ -2262,7 +2878,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.zzz.eakusshonsuniikaa.name",
     "ja": "エアクッションスニーカー",
@@ -2352,6 +2971,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.eigasaitokubetsushinsain.name",
+    "ja": "映画祭特別審査員",
+    "context": "glossary zzz term eigasaitokubetsushinsain: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eigasaitokubetsushinsain.summary",
+    "ja": "グラビティが結ぶ出会いで会員ランク15に達すると得られる称号。",
+    "context": "glossary zzz term eigasaitokubetsushinsain: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eigasaitokubetsushinsain.body",
+    "ja": "称号の一つ。イベント「グラビティが結ぶ出会い」でグラビティ会員ランクが15に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eigasaitokubetsushinsain: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.eigyo.name",
     "ja": "鋭御",
     "context": "glossary zzz term eigyo: Japanese official term name",
@@ -2380,6 +3026,33 @@ const block2: SourceText[] = [
       "[[agent]]",
       "[[specialty|"
     ]
+  },
+  {
+    "id": "term.zzz.eigyousaikai.name",
+    "ja": "営業再開",
+    "context": "glossary zzz term eigyousaikai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eigyousaikai.summary",
+    "ja": "長くログインしていなかったプロキシ向けの復帰イベント。",
+    "context": "glossary zzz term eigyousaikai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eigyousaikai.body",
+    "ja": "14日以上続けてログインしていなかった人向けの常設の復帰イベント。前回の参加から40日以上たっていることなども条件になる。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eigyousaikai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.eigyokitto.name",
@@ -2552,6 +3225,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.eihinisakigakeshimono.name",
+    "ja": "衛非に先駆けし者",
+    "context": "glossary zzz term eihinisakigakeshimono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eihinisakigakeshimono.summary",
+    "ja": "周年記念の配信登録イベントで期間限定で得られた称号。",
+    "context": "glossary zzz term eihinisakigakeshimono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eihinisakigakeshimono.body",
+    "ja": "称号の一つ。周年記念の配信登録イベント「次の目的地は、衛非地区！」で期間限定で獲得できた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eihinisakigakeshimono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.agent.name",
     "ja": "エージェント",
     "context": "glossary zzz term agent: Japanese official term name",
@@ -2668,6 +3368,33 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[enigma-of-the-labyrinth|"
     ]
+  },
+  {
+    "id": "term.zzz.eesuchousachiimu.name",
+    "ja": "エース調査チーム",
+    "context": "glossary zzz term eesuchousachiimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eesuchousachiimu.summary",
+    "ja": "戦線掃討の探究勲章の合計レベルで得られる称号。",
+    "context": "glossary zzz term eesuchousachiimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eesuchousachiimu.body",
+    "ja": "称号の一つ。「戦線掃討」で「探究勲章」の合計レベルが72に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eesuchousachiimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.ace-no-otomo.name",
@@ -2790,6 +3517,33 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.eeterukyokyoumanyuu.name",
+    "ja": "エーテル虚境漫遊",
+    "context": "glossary zzz term eeterukyokyoumanyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukyokyoumanyuu.summary",
+    "ja": "横スクロールのミニゲームを遊ぶイベント。",
+    "context": "glossary zzz term eeterukyokyoumanyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eeterukyokyoumanyuu.body",
+    "ja": "横スクロールのミニゲームをクリアして報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eeterukyokyoumanyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.eeterukesshouonwa.name",
     "ja": "エーテル結晶-温和",
     "context": "glossary zzz term eeterukesshouonwa: Japanese official term name",
@@ -2896,10 +3650,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.zzz.eeterukesshouchouonwa.name",
     "ja": "エーテル結晶-超温和",
@@ -3072,7 +3823,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.zzz.eeteru-denkaieki.summary",
     "ja": "エージェントや装備の育成に使う素材。",
@@ -3290,6 +4044,35 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.esukooto.name",
+    "ja": "エスコート",
+    "context": "glossary zzz term esukooto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.esukooto.summary",
+    "ja": "花言葉に秘めた想いで全エージェントの好みを選ぶと得られる称号。",
+    "context": "glossary zzz term esukooto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.esukooto.body",
+    "ja": "称号の一つ。イベント「花言葉に秘めた想い」で、すべての[[agent|エージェント]]の好みの花材、装飾、または植木鉢を選ぶと獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term esukooto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|"
+    ]
+  },
+  {
     "id": "term.zzz.energy-district.name",
     "ja": "エネルギー区",
     "context": "glossary zzz term energy-district: Japanese official term name",
@@ -3431,6 +4214,35 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.eriitoboueirain.name",
+    "ja": "エリー都防衛ライン",
+    "context": "glossary zzz term eriitoboueirain: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eriitoboueirain.summary",
+    "ja": "式輿防衛戦を進めると蒼角がもらえる常設イベント。",
+    "context": "glossary zzz term eriitoboueirain: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eriitoboueirain.body",
+    "ja": "[[shiyu-defense|式輿防衛戦]]の安定ノード3をクリアすると蒼角を受け取れる常設イベント。主な報酬は蒼角。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eriitoboueirain: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shiyu-defense|"
+    ]
+  },
+  {
     "id": "term.zzz.new-eridu-city-fund.name",
     "ja": "エリーファンド",
     "context": "glossary zzz term new-eridu-city-fund: Japanese official term name",
@@ -3456,6 +4268,35 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.erupisusaikyoutsurishiketteisen.name",
+    "ja": "エルピス最強釣り師決定戦",
+    "context": "glossary zzz term erupisusaikyoutsurishiketteisen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.erupisusaikyoutsurishiketteisen.summary",
+    "ja": "ポート・エルピスで釣りを楽しむイベント。",
+    "context": "glossary zzz term erupisusaikyoutsurishiketteisen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.erupisusaikyoutsurishiketteisen.body",
+    "ja": "[[port-elpis|ポート・エルピス]]で釣りのミニゲームを遊ぶイベント。ストーリーの中で戦闘の依頼もこなす。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term erupisusaikyoutsurishiketteisen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[port-elpis|"
+    ]
   },
   {
     "id": "term.zzz.erekisuetto.name",
@@ -3632,6 +4473,33 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
+  },
+  {
+    "id": "term.zzz.enjerutomyuuzunomousou.name",
+    "ja": "エンジェルとミューズの妄想",
+    "context": "glossary zzz term enjerutomyuuzunomousou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enjerutomyuuzunomousou.summary",
+    "ja": "新曲のアイデアのために各地で写真を撮るイベント。",
+    "context": "glossary zzz term enjerutomyuuzunomousou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enjerutomyuuzunomousou.body",
+    "ja": "妄想エンジェルの新曲のアイデア探しのため、各地を巡って投稿用の写真を撮る期間限定イベント。戦闘はない。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term enjerutomyuuzunomousou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.enshoku.name",
@@ -3838,6 +4706,35 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.ookinatenichiisanate.name",
+    "ja": "大きな手に小さな手",
+    "context": "glossary zzz term ookinatenichiisanate: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ookinatenichiisanate.summary",
+    "ja": "ベンの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term ookinatenichiisanate: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ookinatenichiisanate.body",
+    "ja": "称号の一つ。ベンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ookinatenichiisanate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.ookushonnoshoutaijou.name",
     "ja": "オークションの招待状",
     "context": "glossary zzz term ookushonnoshoutaijou: Japanese official term name",
@@ -3845,10 +4742,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.zzz.ookushonnoshoutaijou.summary",
     "ja": "オークション会場に入るための招待状。",
@@ -3884,7 +4778,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.zzz.special-custom-ordered-cake.body",
     "ja": "知能構造体のパティシエが作ったという小さなケーキのアイテム。名前の書かれていないカードが添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4005,6 +4902,35 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.osaborinakama.name",
+    "ja": "おサボり仲間",
+    "context": "glossary zzz term osaborinakama: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.osaborinakama.summary",
+    "ja": "エレンの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term osaborinakama: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.osaborinakama.body",
+    "ja": "称号の一つ。エレンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term osaborinakama: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.oshi-shi.name",
     "ja": "オシシ",
     "context": "glossary zzz term oshi-shi: Japanese official term name",
@@ -4032,6 +4958,35 @@ const block4: SourceText[] = [
     "protectedTokens": [
       "[[bangboo]]",
       "[[yunkui-summit]]"
+    ]
+  },
+  {
+    "id": "term.zzz.ojousamanoshoyuubutsu.name",
+    "ja": "お嬢様の所有物",
+    "context": "glossary zzz term ojousamanoshoyuubutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ojousamanoshoyuubutsu.summary",
+    "ja": "ルーシーの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term ojousamanoshoyuubutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ojousamanoshoyuubutsu.body",
+    "ja": "称号の一つ。ルーシーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ojousamanoshoyuubutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
     ]
   },
   {
@@ -4064,6 +5019,35 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.otagaitasshade.name",
+    "ja": "お互い達者で",
+    "context": "glossary zzz term otagaitasshade: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.otagaitasshade.summary",
+    "ja": "浅羽悠真の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term otagaitasshade: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.otagaitasshade.body",
+    "ja": "称号の一つ。浅羽悠真の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term otagaitasshade: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.oteseikugibatto.name",
     "ja": "お手製釘バット",
     "context": "glossary zzz term oteseikugibatto: Japanese official term name",
@@ -4091,6 +5075,35 @@ const block4: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.onayamikaiketsukitanroku.name",
+    "ja": "お悩み解決奇譚録",
+    "context": "glossary zzz term onayamikaiketsukitanroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.onayamikaiketsukitanroku.summary",
+    "ja": "雲嶽山として住人の悩みに答えるイベント。",
+    "context": "glossary zzz term onayamikaiketsukitanroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.onayamikaiketsukitanroku.body",
+    "ja": "[[yunkui-summit|雲嶽山]]として住人の悩みを聞き、適切な返答をする期間限定イベント。5日間にわたって毎日ステージが更新された。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term onayamikaiketsukitanroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[yunkui-summit|"
     ]
   },
   {
@@ -4205,6 +5218,35 @@ const block4: SourceText[] = [
       "[[support]]",
       "[[w-engine-channel]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.oyasumiwoiiaukankei.name",
+    "ja": "おやすみを言い合う関係",
+    "context": "glossary zzz term oyasumiwoiiaukankei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.oyasumiwoiiaukankei.summary",
+    "ja": "ジェーンの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term oyasumiwoiiaukankei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.oyasumiwoiiaukankei.body",
+    "ja": "称号の一つ。ジェーンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term oyasumiwoiiaukankei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
     ]
   },
   {
@@ -4690,6 +5732,36 @@ const block4: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
+  }
+];
+
+const block6: SourceText[] = [
+  {
+    "id": "term.zzz.kaatenkoorunojikan.name",
+    "ja": "カーテンコールの時間",
+    "context": "glossary zzz term kaatenkoorunojikan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaatenkoorunojikan.summary",
+    "ja": "マリオネット・ツインズ戦で敵を復活させずに勝つと得られる称号。",
+    "context": "glossary zzz term kaatenkoorunojikan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaatenkoorunojikan.body",
+    "ja": "称号の一つ。1回の「マリオネット・ツインズ」への挑戦で、敵を復活させずに戦うと獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kaatenkoorunojikan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.gaadonaaninshoubajji.name",
@@ -4793,10 +5865,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.zzz.gaikokkakuaamaa.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はシールドスタイルの基本レゾブレム1枚につき防御力を3%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4926,6 +5995,33 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[crit-dmg]]"
     ]
+  },
+  {
+    "id": "term.zzz.kaitainosupesharisutoseibutsu.name",
+    "ja": "解体のスペシャリスト（生物）",
+    "context": "glossary zzz term kaitainosupesharisutoseibutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaitainosupesharisutoseibutsu.summary",
+    "ja": "複合侵蝕体の足を部位破壊すると得られる称号。",
+    "context": "glossary zzz term kaitainosupesharisutoseibutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaitainosupesharisutoseibutsu.body",
+    "ja": "称号の一つ。「複合侵蝕体」との戦闘中、1つの段階で足を累計3回部位破壊すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kaitainosupesharisutoseibutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.spook-shack.name",
@@ -5222,6 +6318,35 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gakinoshokujinakama.name",
+    "ja": "「餓鬼」の食事仲間",
+    "context": "glossary zzz term gakinoshokujinakama: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gakinoshokujinakama.summary",
+    "ja": "蒼角の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term gakinoshokujinakama: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gakinoshokujinakama.body",
+    "ja": "称号の一つ。蒼角の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gakinoshokujinakama: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.kakusei-taurin.name",
     "ja": "覚醒タウリン",
     "context": "glossary zzz term kakusei-taurin: Japanese official term name",
@@ -5427,6 +6552,33 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kazeoinohane.name",
+    "ja": "風追いの羽",
+    "context": "glossary zzz term kazeoinohane: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kazeoinohane.summary",
+    "ja": "悠真を操作してステージに挑む戦闘イベント。",
+    "context": "glossary zzz term kazeoinohane: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kazeoinohane.body",
+    "ja": "悠真を操作して、段階的に追加されるステージをクリアする戦闘中心の期間限定イベント。報酬のメダルはアイテムと交換できた。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬は特化感電チップ、ベテラン調査員の記録、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kazeoinohane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kasettokonro.name",
     "ja": "カセットコンロ",
     "context": "glossary zzz term kasettokonro: Japanese official term name",
@@ -5487,6 +6639,35 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kasousenmetsusakusen.name",
+    "ja": "仮想殲滅作戦",
+    "context": "glossary zzz term kasousenmetsusakusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kasousenmetsusakusen.summary",
+    "ja": "過去に戦った強敵に再挑戦し、タイムを競うイベント。",
+    "context": "glossary zzz term kasousenmetsusakusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kasousenmetsusakusen.body",
+    "ja": "過去に戦った高危険度のターゲットにもう一度挑み、クリアタイムを競うイベント。指定されたお試し[[agent|エージェント]]で戦う。インターノットレベル55以上、かつメインストーリーシーズン3第一章「ある夢に遊ぶ者の告白」で「ブーアストラム」を解放することが参加条件。主な報酬はポリクローム、「アイコン」仮想殲滅・終焉。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kasousenmetsusakusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|"
+    ]
+  },
+  {
     "id": "term.zzz.kasoubaanaa.name",
     "ja": "火槍バーナー",
     "context": "glossary zzz term kasoubaanaa: Japanese official term name",
@@ -5524,7 +6705,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.zzz.kasokajozai.summary",
     "ja": "ドライバディスクの経験値を100Pt上げる強化素材。",
@@ -5569,6 +6753,35 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.katayaburinabijinesusainou.name",
+    "ja": "型破りなビジネス才能",
+    "context": "glossary zzz term katayaburinabijinesusainou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.katayaburinabijinesusainou.summary",
+    "ja": "適当観の累計売上が一定に達すると得られる称号。",
+    "context": "glossary zzz term katayaburinabijinesusainou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.katayaburinabijinesusainou.body",
+    "ja": "称号の一つ。適当観の累計売上が[[wolkenwappen|雲紋徽]]400000枚に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term katayaburinabijinesusainou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[wolkenwappen|"
+    ]
   },
   {
     "id": "term.zzz.baddieboo.name",
@@ -5762,10 +6975,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.zzz.kasseikakesshou.name",
     "ja": "活性化結晶",
@@ -5970,6 +7180,62 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kanashiikotae.name",
+    "ja": "悲しい答え",
+    "context": "glossary zzz term kanashiikotae: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kanashiikotae.summary",
+    "ja": "断層の謎で乱流の回廊の谷底を探索すると得られる称号。",
+    "context": "glossary zzz term kanashiikotae: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kanashiikotae.body",
+    "ja": "称号の一つ。イベント「断層の謎」で、「乱流の回廊」の谷底エリアの探索を完了すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kanashiikotae: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kanojonijakettowo.name",
+    "ja": "彼女にジャケットを",
+    "context": "glossary zzz term kanojonijakettowo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kanojonijakettowo.summary",
+    "ja": "イヴリンの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term kanojonijakettowo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kanojonijakettowo.body",
+    "ja": "称号の一つ。イヴリンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kanojonijakettowo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.kapuserutoi.name",
     "ja": "カプセルトイ",
     "context": "glossary zzz term kapuserutoi: Japanese official term name",
@@ -6025,6 +7291,33 @@ const block6: SourceText[] = [
       "[[attribute-anomaly]]",
       "[[bangboo]]"
     ]
+  },
+  {
+    "id": "term.zzz.kaminomayoimichi.name",
+    "ja": "神の迷い路",
+    "context": "glossary zzz term kaminomayoimichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaminomayoimichi.summary",
+    "ja": "他のプレイヤーと協力して戦うマルチプレイのイベント。",
+    "context": "glossary zzz term kaminomayoimichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaminomayoimichi.body",
+    "ja": "他のプレイヤーと協力して敵を倒すマルチプレイの戦闘イベント。使えるキャラクターは限られるが、お試しキャラクターでも参加できた。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kaminomayoimichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.godfinger.name",
@@ -6140,6 +7433,60 @@ const block6: SourceText[] = [
       "[[w-engine-channel]]",
       "[[w-engine]]"
     ]
+  },
+  {
+    "id": "term.zzz.karaburishireibu.name",
+    "ja": "「カラブリ」司令部",
+    "context": "glossary zzz term karaburishireibu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karaburishireibu.summary",
+    "ja": "エルピス最強釣り師決定戦の釣り図鑑で星を集めると得られる称号。",
+    "context": "glossary zzz term karaburishireibu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karaburishireibu.body",
+    "ja": "称号の一つ。イベント「エルピス最強釣り師決定戦」の釣り図鑑で星を77個集めると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term karaburishireibu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karittosakusakudaisakusen.name",
+    "ja": "カリッとサクサク大作戦",
+    "context": "glossary zzz term karittosakusakudaisakusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karittosakusakudaisakusen.summary",
+    "ja": "タイミングよく操作して料理を仕上げるイベント。",
+    "context": "glossary zzz term karittosakusakudaisakusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karittosakusakudaisakusen.body",
+    "ja": "タイミングよく操作して料理を完成させていく期間限定イベント。キッチンカーでひらめきを集めながら料理を作り、依頼を達成していく。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term karittosakusakudaisakusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.hunters-overture.name",
@@ -6305,7 +7652,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.zzz.kawaiireikanpaddo.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は氷属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -6574,6 +7924,33 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.ganbariyanokyarottsu.name",
+    "ja": "頑張り屋のキャロッツ",
+    "context": "glossary zzz term ganbariyanokyarottsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ganbariyanokyarottsu.summary",
+    "ja": "ボンプでGO！でゴールド・キャロッツランクに達すると得られる称号。",
+    "context": "glossary zzz term ganbariyanokyarottsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ganbariyanokyarottsu.body",
+    "ja": "称号の一つ。イベント「ボンプでGO！」で「ゴールド・キャロッツ」ランクに到達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ganbariyanokyarottsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.giakoinnohako.name",
     "ja": "ギアコインの箱",
     "context": "glossary zzz term giakoinnohako: Japanese official term name",
@@ -6657,6 +8034,33 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.kieyukuakuma.name",
+    "ja": "消えゆく悪魔",
+    "context": "glossary zzz term kieyukuakuma: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kieyukuakuma.summary",
+    "ja": "ゲームセンターの「怪奇旅団」関連アチーブメントで得られる称号。",
+    "context": "glossary zzz term kieyukuakuma: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kieyukuakuma.body",
+    "ja": "称号の一つ。ゲームセンター「GOD FINGER」で「怪奇旅団」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kieyukuakuma: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kikai-naru-dokujin.name",
     "ja": "奇怪なる毒刃",
     "context": "glossary zzz term kikai-naru-dokujin: Japanese official term name",
@@ -6720,10 +8124,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.zzz.deadly-assault.summary",
     "ja": "強敵に挑戦し、スコアを目指す戦闘コンテンツ。",
@@ -7204,7 +8605,10 @@ const block7: SourceText[] = [
       "[[stun-specialty]]",
       "[[w-engine]]"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.zzz.kidou.name",
     "ja": "軌道",
@@ -7675,10 +9079,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.zzz.candle-core.body",
     "ja": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のシーズン「奇妙な試練」で獲得できるアイテム。フレンドやチャンネルメンバーの店舗間で価格を比較し、よりお得に売却することができる。",
@@ -7856,6 +9257,33 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[hollow|"
     ]
+  },
+  {
+    "id": "term.zzz.kyuuyuutachitoaratanairai.name",
+    "ja": "旧友たちと、新たな依頼！",
+    "context": "glossary zzz term kyuuyuutachitoaratanairai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuuyuutachitoaratanairai.summary",
+    "ja": "ストーリー形式のステージを進めるイベント。",
+    "context": "glossary zzz term kyuuyuutachitoaratanairai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuuyuutachitoaratanairai.body",
+    "ja": "ストーリー形式のステージを進めていく期間限定イベント。サブクエストのような作りで、戦闘はお試し編成で行う。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyuuyuutachitoaratanairai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.kyouakukyoujin.name",
@@ -8121,7 +9549,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.zzz.kyoukagatagekihakitto.summary",
     "ja": "撃破の音動機用改造素材。",
@@ -8548,6 +9979,118 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.kyoutousakusenhiramekuyaiba.name",
+    "ja": "共闘作戦閃く刃",
+    "context": "glossary zzz term kyoutousakusenhiramekuyaiba: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoutousakusenhiramekuyaiba.summary",
+    "ja": "2人編成を2組用意し、交互に戦う戦闘イベント。",
+    "context": "glossary zzz term kyoutousakusenhiramekuyaiba: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoutousakusenhiramekuyaiba.body",
+    "ja": "2人の編成を2組用意して交互に戦う期間限定の戦闘イベント。お試しキャラクターだけでも報酬をすべて受け取れた。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoutousakusenhiramekuyaiba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoudoudezainaa.name",
+    "ja": "共同デザイナー",
+    "context": "glossary zzz term kyoudoudezainaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoudoudezainaa.summary",
+    "ja": "ビンゴ形式のミッションをこなすイベント。",
+    "context": "glossary zzz term kyoudoudezainaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoudoudezainaa.body",
+    "ja": "戦闘などをして、[[eridu-weekly|エリー週記]]のようなビンゴ形式のミッションをクリアする期間限定イベント。インターノットレベル23以上、かつメインストーリー第二章・幕間まで進めることが参加条件。主な報酬は上級氷結チップ、ディニー、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoudoudezainaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eridu-weekly|"
+    ]
+  },
+  {
+    "id": "term.zzz.kyounoosusume.name",
+    "ja": "今日のおすすめ",
+    "context": "glossary zzz term kyounoosusume: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyounoosusume.summary",
+    "ja": "リバーブ・アリーナでビデオ屋を宣伝するイベント。",
+    "context": "glossary zzz term kyounoosusume: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyounoosusume.body",
+    "ja": "[[reverb-arena|リバーブ・アリーナ]]でビデオ屋の宣伝をする期間限定イベント。戦闘はない。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyounoosusume: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[reverb-arena|"
+    ]
+  },
+  {
+    "id": "term.zzz.kyoumeisurumoosoo.name",
+    "ja": "共鳴するモーソー",
+    "context": "glossary zzz term kyoumeisurumoosoo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoumeisurumoosoo.summary",
+    "ja": "ストーリーとリズムゲームなどを遊ぶイベント。",
+    "context": "glossary zzz term kyoumeisurumoosoo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoumeisurumoosoo.body",
+    "ja": "段階的に解放されるストーリーを進める期間限定イベント。2種類のリズムゲームと「マルセルの大冒険」があり、それぞれでポイントを稼いで報酬と交換する。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、パンのコスチューム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoumeisurumoosoo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kyouranbouto.name",
     "ja": "狂乱暴徒",
     "context": "glossary zzz term kyouranbouto: Japanese official term name",
@@ -8633,10 +10176,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.zzz.extreme-dodge.name",
     "ja": "極限回避",
@@ -8665,6 +10205,33 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[dodge-counter|"
     ]
+  },
+  {
+    "id": "term.zzz.kyokugensaiketsushiren.name",
+    "ja": "極限裁決試練",
+    "context": "glossary zzz term kyokugensaiketsushiren: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyokugensaiketsushiren.summary",
+    "ja": "連合・戦線・特戦の3種類のステージに挑む戦闘イベント。",
+    "context": "glossary zzz term kyokugensaiketsushiren: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyokugensaiketsushiren.body",
+    "ja": "連合、戦線、特戦の3種類のステージをクリアする戦闘型の期間限定イベント。お試しキャラクターで挑戦でき、特戦ではプロメイアを使えた。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyokugensaiketsushiren: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.perfect-assist.name",
@@ -8780,6 +10347,35 @@ const block9: SourceText[] = [
       "[[impact]]",
       "[[stun-specialty]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kyohakunarukouhainochihe.name",
+    "ja": "虚白なる荒廃の地へ",
+    "context": "glossary zzz term kyohakunarukouhainochihe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyohakunarukouhainochihe.summary",
+    "ja": "真っ白なホロウ「メリノエ」を探索するイベント。",
+    "context": "glossary zzz term kyohakunarukouhainochihe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyohakunarukouhainochihe.body",
+    "ja": "真っ白な[[hollow|ホロウ]]「メリノエ」を探索し、星見雅や月城柳たちと戦闘も行うイベント。インターノットレベル23以上、かつメインストーリー第二章・幕間まで進めることが参加条件。主な報酬は強音デザイア、アクセサリ「ハムスターケージ」、ポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyohakunarukouhainochihe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|"
     ]
   },
   {
@@ -8912,7 +10508,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.zzz.kinkyuuridatsupointo.body",
     "ja": "ホロウ調査協会の小型通信ステーションで、コントロールパネルの真っ赤なSOSボタンはホロウを脱出したい者にとって最後の希望になるかもしれないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9325,6 +10924,33 @@ const block9: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kuumeijinkenroku.name",
+    "ja": "空明尋剣録",
+    "context": "glossary zzz term kuumeijinkenroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kuumeijinkenroku.summary",
+    "ja": "葉瞬光とともにラマニアンホロウの秘境で試練に挑むイベント。",
+    "context": "glossary zzz term kuumeijinkenroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kuumeijinkenroku.body",
+    "ja": "葉瞬光と一緒に、ラマニアンホロウの中の秘境で試練に挑むイベント。「剣意同調」による特別な力を使って戦える。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬は蒼き波の霊器、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kuumeijinkenroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kuuraabokkusu.name",
     "ja": "クーラーボックス",
     "context": "glossary zzz term kuuraabokkusu: Japanese official term name",
@@ -9503,6 +11129,60 @@ const block9: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gurabitigatsuzurujikan.name",
+    "ja": "グラビティが綴る時間",
+    "context": "glossary zzz term gurabitigatsuzurujikan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurabitigatsuzurujikan.summary",
+    "ja": "グラビティ・シアターで名作映画を鑑賞するイベント。",
+    "context": "glossary zzz term gurabitigatsuzurujikan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurabitigatsuzurujikan.body",
+    "ja": "「グラビティ・シアター」の特別イベント期間中に、友達と名作映画を鑑賞できたイベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gurabitigatsuzurujikan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurabitigamusubudeai.name",
+    "ja": "グラビティが結ぶ出会い",
+    "context": "glossary zzz term gurabitigamusubudeai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurabitigamusubudeai.summary",
+    "ja": "グラビティシアターで映画を鑑賞するイベント。",
+    "context": "glossary zzz term gurabitigamusubudeai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurabitigamusubudeai.body",
+    "ja": "グラビティシアターで映画を鑑賞する期間限定イベント。会話の選択肢を選んだり、正しいボタンを素早く押すミニゲームをクリアしたりして報酬を受け取れた。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬は光と影のカット、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gurabitigamusubudeai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.krampus-compliance-authority.name",
     "ja": "クランプスの黒枝",
     "context": "glossary zzz term krampus-compliance-authority: Japanese official term name",
@@ -9592,6 +11272,33 @@ const block9: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gurumedaisakusen.name",
+    "ja": "グルメ大作戦",
+    "context": "glossary zzz term gurumedaisakusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurumedaisakusen.summary",
+    "ja": "遊び方の情報が少ない期間限定イベント。",
+    "context": "glossary zzz term gurumedaisakusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gurumedaisakusen.body",
+    "ja": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gurumedaisakusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.gureeteru.name",
     "ja": "グレーテル",
     "context": "glossary zzz term gureeteru: Japanese official term name",
@@ -9599,10 +11306,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.zzz.gureeteru.summary",
     "ja": "電気が弱点のボス。",
@@ -9767,7 +11471,10 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[hollow]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.zzz.quiet-isle.name",
     "ja": "クワイエット・アイル",
@@ -9944,6 +11651,33 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.geijutsuhabonpuda.name",
+    "ja": "芸術はボンプだ！",
+    "context": "glossary zzz term geijutsuhabonpuda: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.geijutsuhabonpuda.summary",
+    "ja": "遊び方の情報が少ない期間限定イベント。",
+    "context": "glossary zzz term geijutsuhabonpuda: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.geijutsuhabonpuda.body",
+    "ja": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term geijutsuhabonpuda: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.keisouryouhei.name",
     "ja": "軽装猟兵",
     "context": "glossary zzz term keisouryouhei: Japanese official term name",
@@ -10001,6 +11735,33 @@ const block10: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.keinootetsudai.name",
+    "ja": "ケイのお手伝い",
+    "context": "glossary zzz term keinootetsudai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.keinootetsudai.summary",
+    "ja": "さまざまな目標をこなして報酬を受け取るイベント。",
+    "context": "glossary zzz term keinootetsudai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.keinootetsudai.body",
+    "ja": "さまざまな目標を達成して報酬を受け取る期間限定イベント。日課をこなしていればほとんど達成できた。インターノットレベル15以上で参加できた。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term keinootetsudai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.keibou-kata-sutangan.name",
@@ -10090,6 +11851,33 @@ const block10: SourceText[] = [
       "[[support]]",
       "[[w-engine]]"
     ]
+  },
+  {
+    "id": "term.zzz.kegarewokiyomeruseiyaku.name",
+    "ja": "穢れを浄める誓約",
+    "context": "glossary zzz term kegarewokiyomeruseiyaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kegarewokiyomeruseiyaku.summary",
+    "ja": "ミアズマの司祭を領域展開前に倒すと得られる称号。",
+    "context": "glossary zzz term kegarewokiyomeruseiyaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kegarewokiyomeruseiyaku.body",
+    "ja": "称号の一つ。「ミアズマの司祭」が「ミアズマ領域」を展開する前に倒すと獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kegarewokiyomeruseiyaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.gekikarachiri.name",
@@ -10234,6 +12022,35 @@ const block10: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[attribute|",
+      "[[shiyu-defense|"
+    ]
+  },
+  {
+    "id": "term.zzz.gekihenwoshizumeshimono.name",
+    "ja": "激変を鎮めし者",
+    "context": "glossary zzz term gekihenwoshizumeshimono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gekihenwoshizumeshimono.summary",
+    "ja": "式輿防衛戦の激変ノードで全防衛線A評価を取ると得られる称号。",
+    "context": "glossary zzz term gekihenwoshizumeshimono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gekihenwoshizumeshimono.body",
+    "ja": "称号の一つ。[[shiyu-defense|式輿防衛戦]]で、激変ノードのすべての防衛線でA評価を取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gekihenwoshizumeshimono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
       "[[shiyu-defense|"
     ]
   },
@@ -10441,6 +12258,33 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kessengoddofingaanoitadaki.name",
+    "ja": "決戦！「GOD FINGER」の頂",
+    "context": "glossary zzz term kessengoddofingaanoitadaki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kessengoddofingaanoitadaki.summary",
+    "ja": "ゲームセンターの任務で引換券を集めるイベント。",
+    "context": "glossary zzz term kessengoddofingaanoitadaki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kessengoddofingaanoitadaki.body",
+    "ja": "毎日ゲームセンターで任務をこなし、もらえる引換券を報酬と交換する期間限定イベント。メインストーリー序章・幕間でゲームセンター「GOD FINGER」を開放することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kessengoddofingaanoitadaki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.lunar-decrescent.name",
     "ja": "「月相」-晦",
     "context": "glossary zzz term lunar-decrescent: Japanese official term name",
@@ -10575,10 +12419,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.zzz.resonium-style-duel.body",
     "ja": "[[hollow-zero]]「枯渇の都」に登場する「決闘」の[[resonium]]のスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10590,6 +12431,65 @@ const block11: SourceText[] = [
       "[[hollow-zero]]",
       "[[resonium]]"
     ]
+  },
+  {
+    "id": "term.zzz.getemonoryouriajimishi.name",
+    "ja": "ゲテモノ料理味見師",
+    "context": "glossary zzz term getemonoryouriajimishi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block13: SourceText[] = [
+  {
+    "id": "term.zzz.getemonoryouriajimishi.summary",
+    "ja": "リナの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term getemonoryouriajimishi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.getemonoryouriajimishi.body",
+    "ja": "称号の一つ。リナの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term getemonoryouriajimishi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.keruberosunokainushi.name",
+    "ja": "ケルベロスの飼い主",
+    "context": "glossary zzz term keruberosunokainushi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.keruberosunokainushi.summary",
+    "ja": "ゲームセンターの「ソウルハウンド」関連アチーブメントで得られる称号。",
+    "context": "glossary zzz term keruberosunokainushi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.keruberosunokainushi.body",
+    "ja": "称号の一つ。ゲームセンター「GOD FINGER」で「ソウルハウンド」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term keruberosunokainushi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.bashful-demon.name",
@@ -10913,6 +12813,62 @@ const block11: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.kougaisaikyounojoukyaku.name",
+    "ja": "郊外最強の乗客",
+    "context": "glossary zzz term kougaisaikyounojoukyaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kougaisaikyounojoukyaku.summary",
+    "ja": "パイパーの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term kougaisaikyounojoukyaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kougaisaikyounojoukyaku.body",
+    "ja": "称号の一つ。パイパーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kougaisaikyounojoukyaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.kougainokoutsuuseiriin.name",
+    "ja": "郊外の交通整理員",
+    "context": "glossary zzz term kougainokoutsuuseiriin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kougainokoutsuuseiriin.summary",
+    "ja": "ポンペイ戦の特定の行動で得られる称号。",
+    "context": "glossary zzz term kougainokoutsuuseiriin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kougainokoutsuuseiriin.body",
+    "ja": "称号の一つ。「ポンペイ」との戦いの第2段階で、フック使用中にパリィ支援を発動してポンペイを転ばせると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kougainokoutsuuseiriin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.karma-core.name",
@@ -11446,7 +13402,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.zzz.gousha-raitaa.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの炎属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11542,10 +13501,7 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.zzz.godatsusha.name",
     "ja": "強奪者",
@@ -11840,6 +13796,64 @@ const block12: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.koohiipooshongakuchouritsu.name",
+    "ja": "コーヒー『ポーション』学-調律",
+    "context": "glossary zzz term koohiipooshongakuchouritsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koohiipooshongakuchouritsu.summary",
+    "ja": "ドライバディスクと助剤のドロップが増えるイベント。",
+    "context": "glossary zzz term koohiipooshongakuchouritsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koohiipooshongakuchouritsu.body",
+    "ja": "期間中、[[drive-disc|ドライバディスク]]と助剤のドロップが2倍になったイベント。メインストーリー第二章・幕間で「定期掃討」を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koohiipooshongakuchouritsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[drive-disc|"
+    ]
+  },
+  {
+    "id": "term.zzz.koohiipooshongakumogijissen.name",
+    "ja": "コーヒー『ポーション』学-模擬実戦",
+    "context": "glossary zzz term koohiipooshongakumogijissen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koohiipooshongakumogijissen.summary",
+    "ja": "限定コーヒーで模擬実戦のドロップが増えるイベント。",
+    "context": "glossary zzz term koohiipooshongakumogijissen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koohiipooshongakumogijissen.body",
+    "ja": "期間中の限定コーヒーを飲むと、[[combat-simulation|模擬実戦]]のドロップが2倍になったイベント。メインストーリー第一章「猫の落とし物」で「模擬実戦」を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koohiipooshongakumogijissen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[combat-simulation|"
+    ]
+  },
+  {
     "id": "term.zzz.coffee-mate.name",
     "ja": "コーヒー・ラバーズ",
     "context": "glossary zzz term coffee-mate: Japanese official term name",
@@ -11861,6 +13875,33 @@ const block12: SourceText[] = [
     "id": "term.zzz.coffee-mate.body",
     "ja": "ビデオ屋で扱うコメディのビデオ作品。美しい客とコーヒーマシンが、一杯のコーヒーをきっかけに恋に落ちる話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term coffee-mate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.goorudenpurokishishoujushoushiki.name",
+    "ja": "「ゴールデンプロキシ賞」授賞式",
+    "context": "glossary zzz term goorudenpurokishishoujushoushiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.goorudenpurokishishoujushoushiki.summary",
+    "ja": "「ゴールデンプロキシ賞」の名を冠した期間限定イベント。",
+    "context": "glossary zzz term goorudenpurokishishoujushoushiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.goorudenpurokishishoujushoushiki.body",
+    "ja": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム、ゴールデンプロキシ賞。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term goorudenpurokishishoujushoushiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -12086,6 +14127,35 @@ const block12: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.kokarinoshugosha.name",
+    "ja": "「虚狩り」の守護者",
+    "context": "glossary zzz term kokarinoshugosha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kokarinoshugosha.summary",
+    "ja": "星見雅の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term kokarinoshugosha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kokarinoshugosha.body",
+    "ja": "称号の一つ。星見雅の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kokarinoshugosha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.gokigennataanteeburu.name",
     "ja": "ご機嫌なターンテーブル",
     "context": "glossary zzz term gokigennataanteeburu: Japanese official term name",
@@ -12292,7 +14362,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.zzz.goshinyoubureikugan.name",
     "ja": "護身用ブレイクガン",
@@ -12321,6 +14394,35 @@ const block12: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kodomotachinokouryuuwomimamoritai.name",
+    "ja": "子供たちの交流を見守り隊",
+    "context": "glossary zzz term kodomotachinokouryuuwomimamoritai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kodomotachinokouryuuwomimamoritai.summary",
+    "ja": "毎日解放される依頼をこなすイベント。",
+    "context": "glossary zzz term kodomotachinokouryuuwomimamoritai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kodomotachinokouryuuwomimamoritai.body",
+    "ja": "毎日段階的に解放される依頼を達成して、オマネキボンプや[[boop|ボンプチケット]]などを受け取る期間限定イベント。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はオマネキボンプ、ボンプチケット。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kodomotachinokouryuuwomimamoritai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[boop|"
     ]
   },
   {
@@ -12496,6 +14598,35 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kororunseichounikki.name",
+    "ja": "コロるん成長日記",
+    "context": "glossary zzz term kororunseichounikki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kororunseichounikki.summary",
+    "ja": "バッテリーの消費で得た「ごはん」でコロるんを育てるイベント。",
+    "context": "glossary zzz term kororunseichounikki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kororunseichounikki.body",
+    "ja": "日課で[[battery-charge|バッテリー]]を使うと手に入る「ごはん」を与えて、コロるんを育てる期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kororunseichounikki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[battery-charge|"
+    ]
+  },
+  {
     "id": "term.zzz.kowarekakenoshougaibutsu.name",
     "ja": "壊れかけの障害物",
     "context": "glossary zzz term kowarekakenoshougaibutsu: Japanese official term name",
@@ -12503,10 +14634,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.zzz.kowarekakenoshougaibutsu.summary",
     "ja": "TVアレイモードで登場する要素。",
@@ -12960,6 +15088,62 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.sakusenkirokufurikaeri.name",
+    "ja": "作戦記録振り返り",
+    "context": "glossary zzz term sakusenkirokufurikaeri: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sakusenkirokufurikaeri.summary",
+    "ja": "パズルを解いて素材を集めるイベント。",
+    "context": "glossary zzz term sakusenkirokufurikaeri: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sakusenkirokufurikaeri.body",
+    "ja": "パズルを解いてポリクロームや[[boop|ボンプチケット]]などを集める期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sakusenkirokufurikaeri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[boop|"
+    ]
+  },
+  {
+    "id": "term.zzz.sakunootokuisama.name",
+    "ja": "朔のお得意様",
+    "context": "glossary zzz term sakunootokuisama: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sakunootokuisama.summary",
+    "ja": "運勢占いの卦象をすべて集めると得られる称号。",
+    "context": "glossary zzz term sakunootokuisama: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sakunootokuisama.body",
+    "ja": "称号の一つ。「運勢占い」で「卦象集録」の卦象をすべて集めると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sakunootokuisama: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.yesterday-calls.name",
     "ja": "昨夜からの着信",
     "context": "glossary zzz term yesterday-calls: Japanese official term name",
@@ -13139,7 +15323,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.zzz.sasayakuningyousousei.summary",
     "ja": "ホロウ見聞に登場する双子の囁く人形。",
@@ -13467,10 +15654,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.zzz.the-vault.body",
     "ja": "「[[support]]」向けの[[w-engine]]。Ver.3.2の[[w-engine-channel]]で受信確率アップの対象になった。",
@@ -13483,6 +15667,60 @@ const block14: SourceText[] = [
       "[[w-engine-channel]]",
       "[[w-engine]]"
     ]
+  },
+  {
+    "id": "term.zzz.sameshoujoerennonayami.name",
+    "ja": "サメ少女エレンの悩み",
+    "context": "glossary zzz term sameshoujoerennonayami: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sameshoujoerennonayami.summary",
+    "ja": "エレンを操作してステージに挑む戦闘イベント。",
+    "context": "glossary zzz term sameshoujoerennonayami: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sameshoujoerennonayami.body",
+    "ja": "エレンを操作して、段階的に追加されるステージをクリアする戦闘中心の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬は特化氷結チップ、ベテラン調査員の記録、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sameshoujoerennonayami: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saragoorudenwiiku.name",
+    "ja": "沙羅ゴールデンウィーク",
+    "context": "glossary zzz term saragoorudenwiiku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saragoorudenwiiku.summary",
+    "ja": "毎日開放されるエリアを探索するイベント。",
+    "context": "glossary zzz term saragoorudenwiiku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saragoorudenwiiku.body",
+    "ja": "毎日段階的に開放されるエリアを探索して報酬を受け取る期間限定イベント。メインストーリー第三章「危うし、高楼の夜」を完了することが参加条件。主な報酬は金メッキの花信、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term saragoorudenwiiku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.reverb-mark-i.name",
@@ -13631,6 +15869,33 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.zankokunaniwashi.name",
+    "ja": "残酷な庭師",
+    "context": "glossary zzz term zankokunaniwashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zankokunaniwashi.summary",
+    "ja": "エーテル活性11で凋落花園・苗床をクリアすると得られる称号。",
+    "context": "glossary zzz term zankokunaniwashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zankokunaniwashi.body",
+    "ja": "称号の一つ。エーテル活性11で「凋落花園・苗床」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zankokunaniwashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.gash.name",
     "ja": "残痕",
     "context": "glossary zzz term gash: Japanese official term name",
@@ -13716,6 +15981,35 @@ const block14: SourceText[] = [
       "[[attack]]",
       "[[w-engine-channel]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.sandoitchigayattekuru.name",
+    "ja": "サンドイッチがやってくる",
+    "context": "glossary zzz term sandoitchigayattekuru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sandoitchigayattekuru.summary",
+    "ja": "ルミナスクエアのキッチンカーで働くイベント。",
+    "context": "glossary zzz term sandoitchigayattekuru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sandoitchigayattekuru.body",
+    "ja": "[[lumina-square|ルミナスクエア]]のキッチンカーで働く期間限定イベント。戦闘はない。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sandoitchigayattekuru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lumina-square|"
     ]
   },
   {
@@ -13993,7 +16287,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.zzz.assist-counter.body",
     "ja": "敵の黄色い閃光が見えたタイミングで、[[dodge-counter|回避反撃]]と[[defensive-assist|パリィ支援]]をほぼ同時に出す手法。コマンドは、回避、回避反撃、交代、[[assist-follow-up|支援突撃]]の順で紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14005,6 +16302,36 @@ const block14: SourceText[] = [
       "[[assist-follow-up|",
       "[[defensive-assist|",
       "[[dodge-counter|"
+    ]
+  },
+  {
+    "id": "term.zzz.jikankanrijutsunomasutaa.name",
+    "ja": "時間管理術のマスター",
+    "context": "glossary zzz term jikankanrijutsunomasutaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jikankanrijutsunomasutaa.summary",
+    "ja": "親友とのお出かけで30名の行き先希望イベントを達成すると得られる称号。",
+    "context": "glossary zzz term jikankanrijutsunomasutaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jikankanrijutsunomasutaa.body",
+    "ja": "称号の一つ。[[hangout|親友とのお出かけ]]で、30名の[[agent|エージェント]]の行き先希望イベントをすべて達成すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jikankanrijutsunomasutaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|",
+      "[[hangout|"
     ]
   },
   {
@@ -14153,6 +16480,35 @@ const block14: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.shigotoowarinodaiichikouho.name",
+    "ja": "仕事終わりの第一候補",
+    "context": "glossary zzz term shigotoowarinodaiichikouho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shigotoowarinodaiichikouho.summary",
+    "ja": "朱鳶の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term shigotoowarinodaiichikouho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shigotoowarinodaiichikouho.body",
+    "ja": "称号の一つ。朱鳶の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shigotoowarinodaiichikouho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.shishoukaranootoshidama.name",
     "ja": "師匠からのお年玉",
     "context": "glossary zzz term shishoukaranootoshidama: Japanese official term name",
@@ -14263,6 +16619,33 @@ const block14: SourceText[] = [
       "[[stun-specialty]]",
       "[[w-engine]]"
     ]
+  },
+  {
+    "id": "term.zzz.jissentekisenjutsuenshuu.name",
+    "ja": "実戦的戦術演習",
+    "context": "glossary zzz term jissentekisenjutsuenshuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jissentekisenjutsuenshuu.summary",
+    "ja": "新しいVRのステージに挑む戦闘イベント。",
+    "context": "glossary zzz term jissentekisenjutsuenshuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jissentekisenjutsuenshuu.body",
+    "ja": "新しいVRチャレンジのステージに挑む戦闘型の期間限定イベント。イベント限定のバフを使って戦える。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jissentekisenjutsuenshuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.shissoushitakaihatsushanomissho.name",
@@ -14436,10 +16819,36 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
+  {
+    "id": "term.zzz.shachounokataude.name",
+    "ja": "社長の片腕",
+    "context": "glossary zzz term shachounokataude: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shachounokataude.summary",
+    "ja": "クレタの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term shachounokataude: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shachounokataude.body",
+    "ja": "称号の一つ。クレタの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shachounokataude: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
   {
     "id": "term.zzz.shadow-crystal-data.name",
     "ja": "シャドウ結晶のデータ",
@@ -14496,6 +16905,35 @@ const block15: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[drive-disc]]"
+    ]
+  },
+  {
+    "id": "term.zzz.jatonokimochi.name",
+    "ja": "邪兎の気持ち",
+    "context": "glossary zzz term jatonokimochi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jatonokimochi.summary",
+    "ja": "7日間のログインで恒常ガチャ10回分がもらえたイベント。",
+    "context": "glossary zzz term jatonokimochi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jatonokimochi.body",
+    "ja": "7日間ログインすると、恒常ガチャ10回分にあたる[[master-tape|未加工マスターテープ]]を受け取れたイベント。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jatonokimochi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[master-tape|"
     ]
   },
   {
@@ -14818,7 +17256,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.zzz.shuuha-henkan-ondouki-dengen.name",
     "ja": "周波数変換型音動機電源",
@@ -15404,10 +17845,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.zzz.wunschbrief.summary",
     "ja": "適当観の祈祷に使う品。",
@@ -15787,7 +18225,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.zzz.shoutenzanka.summary",
     "ja": "氷・風が弱点のボス。",
@@ -15920,6 +18361,33 @@ const block16: SourceText[] = [
     "protectedTokens": [
       "[[proxy-network]]"
     ]
+  },
+  {
+    "id": "term.zzz.joojoonomujuuryokunatanken.name",
+    "ja": "ジョージョーの無重力な探検",
+    "context": "glossary zzz term joojoonomujuuryokunatanken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joojoonomujuuryokunatanken.summary",
+    "ja": "ラマニアンホロウで怪しいものを調べるイベント。",
+    "context": "glossary zzz term joojoonomujuuryokunatanken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.joojoonomujuuryokunatanken.body",
+    "ja": "ラマニアンホロウを探索し、各マップに現れる「怪しいもの」を調べる期間限定イベント。メインストーリー シーズン2 第一章の任務「舞台裏」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term joojoonomujuuryokunatanken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.shokyuuijouninshoubajji.name",
@@ -16367,10 +18835,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.zzz.jiritsurobogiakoin.body",
     "ja": "ホロウで物資の運搬と収集を担う自律ロボの一種で、ギアコインを使って資源と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16518,6 +18983,35 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.shineriitonohiwotomosu.name",
+    "ja": "新エリー都の火を灯す",
+    "context": "glossary zzz term shineriitonohiwotomosu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shineriitonohiwotomosu.summary",
+    "ja": "ヒューゴの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term shineriitonohiwotomosu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shineriitonohiwotomosu.body",
+    "ja": "称号の一つ。ヒューゴの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shineriitonohiwotomosu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.new-eridu-defense-force.name",
     "ja": "新エリー都防衛軍",
     "context": "glossary zzz term new-eridu-defense-force: Japanese official term name",
@@ -16545,6 +19039,62 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[hollow|",
       "[[new-eridu]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shineriitomarumarukaimenoohayou.name",
+    "ja": "新エリー都、◯◯回目のおはよう",
+    "context": "glossary zzz term shineriitomarumarukaimenoohayou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shineriitomarumarukaimenoohayou.summary",
+    "ja": "1周年記念イベントで得られた、累計ログイン日数で変わる称号。",
+    "context": "glossary zzz term shineriitomarumarukaimenoohayou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shineriitomarumarukaimenoohayou.body",
+    "ja": "称号の一つ。1周年記念イベント「1周年独占放送」で獲得できた。累計ログイン日数が30日以上の場合、日数に応じて称号の内容が変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shineriitomarumarukaimenoohayou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinougonmajingou.name",
+    "ja": "シン黄金魔神号",
+    "context": "glossary zzz term shinougonmajingou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinougonmajingou.summary",
+    "ja": "イアスと黄金魔神号を操作してステージに挑むイベント。",
+    "context": "glossary zzz term shinougonmajingou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinougonmajingou.body",
+    "ja": "[[eous|イアス]]と黄金魔神号を操作して「探索」や「実戦」のステージをクリアする期間限定イベント。4日間にわたって毎日更新された。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinougonmajingou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eous|"
     ]
   },
   {
@@ -16622,7 +19172,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.zzz.shinku-no-shoushi.body",
     "ja": "[[agent]]の高等コアスキルを強化するための素材。ワンダリングハンターから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16923,6 +19476,62 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.shintokankoupasupooto.name",
+    "ja": "新都観光パスポート",
+    "context": "glossary zzz term shintokankoupasupooto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shintokankoupasupooto.summary",
+    "ja": "7日間のログインで限定ガチャ10回分がもらえたイベント。",
+    "context": "glossary zzz term shintokankoupasupooto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shintokankoupasupooto.body",
+    "ja": "7日間ログインすると、限定ガチャ10回分にあたる[[encrypted-master-tape|暗号化マスターテープ]]を受け取れたイベント。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shintokankoupasupooto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[encrypted-master-tape|"
+    ]
+  },
+  {
+    "id": "term.zzz.shinmaionzaroodo.name",
+    "ja": "新米オンザロード",
+    "context": "glossary zzz term shinmaionzaroodo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinmaionzaroodo.summary",
+    "ja": "指定のストーリー依頼をこなして報酬を受け取る常設イベント。",
+    "context": "glossary zzz term shinmaionzaroodo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinmaionzaroodo.body",
+    "ja": "指定されたストーリー依頼をクリアして報酬を受け取る常設イベント。第2章までで終わり、ベンや音動機などを受け取れる。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。主な報酬はベン、スターライトエンジン、歳月の薄片、デマラ式電池Ⅱ型、フクロノボンプ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinmaionzaroodo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.new-proxy-guide.name",
     "ja": "新米プロキシガイド",
     "context": "glossary zzz term new-proxy-guide: Japanese official term name",
@@ -16979,6 +19588,35 @@ const block17: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.jinmyakumochi.name",
+    "ja": "人脈持ち",
+    "context": "glossary zzz term jinmyakumochi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jinmyakumochi.summary",
+    "ja": "ライカンの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term jinmyakumochi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jinmyakumochi.body",
+    "ja": "称号の一つ。ライカンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jinmyakumochi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
     ]
   },
   {
@@ -17326,10 +19964,7 @@ const block17: SourceText[] = [
       "[[support]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.zzz.stars-of-lyra.name",
     "ja": "スターズ・オブ・リラ",
@@ -17443,6 +20078,35 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.sutaaraitonaitoosumitsuki.name",
+    "ja": "スターライトナイトお墨付き",
+    "context": "glossary zzz term sutaaraitonaitoosumitsuki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sutaaraitonaitoosumitsuki.summary",
+    "ja": "ビリーの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term sutaaraitonaitoosumitsuki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sutaaraitonaitoosumitsuki.body",
+    "ja": "称号の一つ。ビリーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sutaaraitonaitoosumitsuki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.starlight-knight-special-edition.name",
     "ja": "スターライトナイト（特別版）",
     "context": "glossary zzz term starlight-knight-special-edition: Japanese official term name",
@@ -17468,7 +20132,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.zzz.starlight-visor.name",
     "ja": "スターライトバイザー",
@@ -17646,6 +20313,35 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.subarashikisakanayadensetsu.name",
+    "ja": "すばらしき魚屋伝説",
+    "context": "glossary zzz term subarashikisakanayadensetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.subarashikisakanayadensetsu.summary",
+    "ja": "ログインとバッテリー消費で報酬を受け取るイベント。",
+    "context": "glossary zzz term subarashikisakanayadensetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.subarashikisakanayadensetsu.body",
+    "ja": "ログインと[[battery-charge|バッテリー]]の消費で、毎日最大2回ずつ報酬を受け取れた期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term subarashikisakanayadensetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[battery-charge|"
+    ]
+  },
+  {
     "id": "term.zzz.supeashiirudoseiseiki.name",
     "ja": "スペアシールド生成機",
     "context": "glossary zzz term supeashiirudoseiseiki: Japanese official term name",
@@ -17766,6 +20462,60 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.supottoraitoariina.name",
+    "ja": "スポットライトアリーナ",
+    "context": "glossary zzz term supottoraitoariina: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.supottoraitoariina.summary",
+    "ja": "連合・戦線・特戦の3種類のステージに挑む戦闘イベント。",
+    "context": "glossary zzz term supottoraitoariina: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.supottoraitoariina.body",
+    "ja": "連合、戦線、特戦の3種類のステージをクリアする戦闘型の期間限定イベント。お試しキャラクターで挑戦でき、特戦ではシードを使えた。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term supottoraitoariina: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sumiwatarukagayakinonatsu.name",
+    "ja": "澄みわたる輝きの夏！",
+    "context": "glossary zzz term sumiwatarukagayakinonatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sumiwatarukagayakinonatsu.summary",
+    "ja": "パネルを入れ替えるパズルのイベント。",
+    "context": "glossary zzz term sumiwatarukagayakinonatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sumiwatarukagayakinonatsu.body",
+    "ja": "パネルを入れ替えるパズルを解く期間限定イベント。パズルは5日間かけて毎日解放された。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sumiwatarukagayakinonatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.sureddji-hanmaa.name",
     "ja": "スレッジハンマー",
     "context": "glossary zzz term sureddji-hanmaa: Japanese official term name",
@@ -17848,6 +20598,64 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seikanoyumemonogatari.name",
+    "ja": "盛夏の夢物語",
+    "context": "glossary zzz term seikanoyumemonogatari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seikanoyumemonogatari.summary",
+    "ja": "さまざまな遊びでファンタジィ・リゾートを復興する夏のイベント。",
+    "context": "glossary zzz term seikanoyumemonogatari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seikanoyumemonogatari.body",
+    "ja": "サーフィンやシューティング、釣りなどの遊びをクリアして[[fantasy-resort|ファンタジィ・リゾート]]を復興させる夏の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム、主人公水着スキン。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term seikanoyumemonogatari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fantasy-resort|"
+    ]
+  },
+  {
+    "id": "term.zzz.seiginokikori.name",
+    "ja": "正義の樵夫",
+    "context": "glossary zzz term seiginokikori: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seiginokikori.summary",
+    "ja": "特定の手順で発生する隠しクエスト。",
+    "context": "glossary zzz term seiginokikori: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seiginokikori.body",
+    "ja": "特定の手順を踏むと発生する隠しクエスト。[[lumina-square|ルミナスクエア]]の交差点で看板を持ったティナに話しかけ、1日後にもう一度話しかけた翌日、ビデオ屋のソファ前のラジオを調べると発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term seiginokikori: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lumina-square|"
+    ]
   },
   {
     "id": "term.zzz.original-transmorpher.name",
@@ -18113,6 +20921,35 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.sekaiichinokyoudai.name",
+    "ja": "世界一の兄弟",
+    "context": "glossary zzz term sekaiichinokyoudai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sekaiichinokyoudai.summary",
+    "ja": "アンドーの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term sekaiichinokyoudai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sekaiichinokyoudai.body",
+    "ja": "称号の一つ。アンドーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sekaiichinokyoudai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.sekigagumi.name",
     "ja": "赤牙組",
     "context": "glossary zzz term sekigagumi: Japanese official term name",
@@ -18194,6 +21031,35 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.zeroinchousei.name",
+    "ja": "ゼロイン調整",
+    "context": "glossary zzz term zeroinchousei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zeroinchousei.summary",
+    "ja": "トリガーで動く的を撃つシューティングのイベント。",
+    "context": "glossary zzz term zeroinchousei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zeroinchousei.body",
+    "ja": "動く[[ethereal|エーテリアス]]の的をトリガーで撃つシューティングのミニゲームの期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zeroinchousei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ethereal|"
+    ]
+  },
+  {
     "id": "term.zzz.z-merits.name",
     "ja": "零号スコア",
     "context": "glossary zzz term z-merits: Japanese official term name",
@@ -18230,7 +21096,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.zzz.zerogoubankueigyouten.summary",
     "ja": "TVアレイモードで資源とポイントを貯蓄できる施設。",
@@ -18279,6 +21148,33 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.zerogouhorousaiyakunomewotsumu.name",
+    "ja": "零号ホロウ：災厄の芽を摘む",
+    "context": "glossary zzz term zerogouhorousaiyakunomewotsumu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zerogouhorousaiyakunomewotsumu.summary",
+    "ja": "大量のバフを受けた4人で戦うイベント。",
+    "context": "glossary zzz term zerogouhorousaiyakunomewotsumu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zerogouhorousaiyakunomewotsumu.body",
+    "ja": "エレン、柳、雅、ビリーの4人で、武装などの多くのバフがかかった状態で戦う期間限定イベント。お試し編成でクリアできた。「零号ホロウ・迷いの地」で「戦線掃討」に1回参加することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zerogouhorousaiyakunomewotsumu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.panoramic-view-terminal.name",
     "ja": "全域視野端末権限",
     "context": "glossary zzz term panoramic-view-terminal: Japanese official term name",
@@ -18286,10 +21182,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.zzz.panoramic-view-terminal.summary",
     "ja": "ロスカリファの監視カメラを利用する権限。",
@@ -18307,6 +21200,92 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenkinmohantenchou.name",
+    "ja": "全勤模範店長",
+    "context": "glossary zzz term zenkinmohantenchou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenkinmohantenchou.summary",
+    "ja": "累計365日ログインすると得られる称号。",
+    "context": "glossary zzz term zenkinmohantenchou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenkinmohantenchou.body",
+    "ja": "称号の一つ。累計365日ログインすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zenkinmohantenchou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sengekinopuro.name",
+    "ja": "閃撃のプロ",
+    "context": "glossary zzz term sengekinopuro: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sengekinopuro.summary",
+    "ja": "危局強襲戦で星を7つ獲得すると得られる称号。",
+    "context": "glossary zzz term sengekinopuro: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sengekinopuro.body",
+    "ja": "称号の一つ。[[deadly-assault|危局強襲戦]]で星を7つ獲得すると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sengekinopuro: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[deadly-assault|"
+    ]
+  },
+  {
+    "id": "term.zzz.senkenshoukinkuikibouei.name",
+    "ja": "先遣賞金-区域防衛",
+    "context": "glossary zzz term senkenshoukinkuikibouei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.senkenshoukinkuikibouei.summary",
+    "ja": "区域防衛の報酬が2倍になるイベント。",
+    "context": "glossary zzz term senkenshoukinkuikibouei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.senkenshoukinkuikibouei.body",
+    "ja": "期間中、[[routine-cleanup|区域防衛]]で手に入る[[drive-disc|ドライバディスク]]などの報酬が2倍になったイベント。2倍になるのは挑戦2回分まで。インターノットレベル21以上で名声昇格任務「プロキシの道！」をクリアし、「区域防衛」が開放された後に参加できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term senkenshoukinkuikibouei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[drive-disc|",
+      "[[routine-cleanup|"
+    ]
   },
   {
     "id": "term.zzz.early-access.name",
@@ -18766,6 +21745,62 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.soeigyouja.name",
+    "ja": "遡影行者",
+    "context": "glossary zzz term soeigyouja: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.soeigyouja.summary",
+    "ja": "零号ホロウ・遡影作戦の特定ステージをクリアすると得られる称号。",
+    "context": "glossary zzz term soeigyouja: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.soeigyouja.body",
+    "ja": "称号の一つ。「零号ホロウ・遡影作戦」で「佚を以て労を待つ」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term soeigyouja: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.soeisakusen.name",
+    "ja": "遡影作戦",
+    "context": "glossary zzz term soeisakusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.soeisakusen.summary",
+    "ja": "特殊な条件の迷いの地に挑む常設イベント。",
+    "context": "glossary zzz term soeisakusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.soeisakusen.body",
+    "ja": "特殊な条件がついた[[lost-void|迷いの地]]に挑んで報酬を受け取る常設イベント。「零号ホロウ・迷いの地」の「戦線掃討・難易度5」を1回クリアすると参加できる。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term soeisakusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lost-void|"
+    ]
+  },
+  {
     "id": "term.zzz.soodooofu-shotto-gan.name",
     "ja": "ソードオフショットガン",
     "context": "glossary zzz term soodooofu-shotto-gan: Japanese official term name",
@@ -18942,6 +21977,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.soreiketeihyoukabasutaazu.name",
+    "ja": "それ行け！低評価バスターズ",
+    "context": "glossary zzz term soreiketeihyoukabasutaazu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.soreiketeihyoukabasutaazu.summary",
+    "ja": "低評価レビューの掲載可否を審査するイベント。",
+    "context": "glossary zzz term soreiketeihyoukabasutaazu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.soreiketeihyoukabasutaazu.body",
+    "ja": "低評価のレビューを掲載するか削除するかを審査する期間限定イベント。どちらを選んでも報酬は受け取れた。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term soreiketeihyoukabasutaazu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.daato-kessha.name",
     "ja": "ダアト結社",
     "context": "glossary zzz term daato-kessha: Japanese official term name",
@@ -18963,6 +22025,65 @@ const block19: SourceText[] = [
     "id": "term.zzz.daato-kessha.body",
     "ja": "Ver.3.3時点で詳細がほとんど明かされていない陣営。作中に登場しているメンバーはレミエールのみで、彼女自身も結社をあまり信用していない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term daato-kessha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daianedeshigatsuiteru.name",
+    "ja": "大姉弟子がついてる",
+    "context": "glossary zzz term daianedeshigatsuiteru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daianedeshigatsuiteru.summary",
+    "ja": "橘福福の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term daianedeshigatsuiteru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block23: SourceText[] = [
+  {
+    "id": "term.zzz.daianedeshigatsuiteru.body",
+    "ja": "称号の一つ。橘福福の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term daianedeshigatsuiteru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.daiichimakudaiichiba.name",
+    "ja": "第一幕、第一場！",
+    "context": "glossary zzz term daiichimakudaiichiba: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daiichimakudaiichiba.summary",
+    "ja": "お題に沿った写真を撮るイベント。",
+    "context": "glossary zzz term daiichimakudaiichiba: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daiichimakudaiichiba.body",
+    "ja": "お題に沿った写真を撮って報酬を受け取る期間限定イベント。カメラのフィルター機能を使う。インターノットレベル36以上、かつ特別劇場「ネズミ色のブルース」をクリアすることが参加条件。主な報酬はボンプチケット、ディニー、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term daiichimakudaiichiba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -19147,6 +22268,33 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.daiboukennohitofureemu.name",
+    "ja": "大冒険の1フレーム",
+    "context": "glossary zzz term daiboukennohitofureemu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daiboukennohitofureemu.summary",
+    "ja": "パネルをスライドさせるパズルのイベント。",
+    "context": "glossary zzz term daiboukennohitofureemu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daiboukennohitofureemu.body",
+    "ja": "パネルをスライドさせるパズルを解いて報酬を集める期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term daiboukennohitofureemu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.taihoroukoudobutokumutai.name",
     "ja": "対ホロウ行動部特務隊",
     "context": "glossary zzz term taihoroukoudobutokumutai: Japanese official term name",
@@ -19248,10 +22396,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.zzz.sun-stealing-blade.body",
     "ja": "Ver.3.4のコラボエージェント、ロビンのコアスキル強化に必要な素材。もう一方の素材「[[kuchita-yume-no-veil|高次元データ：朽ちた夢のベール]]」と併せて使われる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19322,6 +22467,36 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.tatakaesanjakuhiiroo.name",
+    "ja": "たたかえ！三尺ヒーロー",
+    "context": "glossary zzz term tatakaesanjakuhiiroo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tatakaesanjakuhiiroo.summary",
+    "ja": "ボンプ「タリー」と夢の世界で戦うイベント。",
+    "context": "glossary zzz term tatakaesanjakuhiiroo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tatakaesanjakuhiiroo.body",
+    "ja": "強力な武装を持つ[[bangboo|ボンプ]]「タリー」と一緒に夢の世界で戦う期間限定イベント。[[lost-void|迷いの地]]を簡単にしたような仕組み。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はプルクラ、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tatakaesanjakuhiiroo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[lost-void|"
+    ]
+  },
+  {
     "id": "term.zzz.spectral-gaze.name",
     "ja": "奪魂の瞑目",
     "context": "glossary zzz term spectral-gaze: Japanese official term name",
@@ -19379,6 +22554,35 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tanakarannanna.name",
+    "ja": "棚から『ンナンナ』",
+    "context": "glossary zzz term tanakarannanna: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tanakarannanna.summary",
+    "ja": "ログインでボンプチケットがもらえたイベント。",
+    "context": "glossary zzz term tanakarannanna: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tanakarannanna.body",
+    "ja": "期間中のログインで[[boop|ボンプチケット]]を10枚受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tanakarannanna: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[boop|"
     ]
   },
   {
@@ -19642,6 +22846,33 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.dansounonazo.name",
+    "ja": "断層の謎",
+    "context": "glossary zzz term dansounonazo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dansounonazo.summary",
+    "ja": "テレビアレイだけで断層を潜り続けるイベント。",
+    "context": "glossary zzz term dansounonazo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dansounonazo.body",
+    "ja": "テレビアレイだけで構成されたイベント。最深部を目指して断層を潜り続ける。零号ホロウ「資質試験・外周」クリア後に参加できる。主な報酬はキシドウボンプ、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term dansounonazo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.dantaishashutsu.name",
     "ja": "弾体射出",
     "context": "glossary zzz term dantaishashutsu: Japanese official term name",
@@ -19725,6 +22956,65 @@ const block20: SourceText[] = [
     "dependencies": [],
     "protectedTokens": []
   },
+  {
+    "id": "term.zzz.chiankannoichinichi.name",
+    "ja": "治安官の一日",
+    "context": "glossary zzz term chiankannoichinichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiankannoichinichi.summary",
+    "ja": "治安官の仕事を体験するイベント。",
+    "context": "glossary zzz term chiankannoichinichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiankannoichinichi.body",
+    "ja": "毎日段階的に開放される治安官の仕事を体験する期間限定イベント。インターノットレベル36以上、かつ特別劇場「ネズミ色のブルース」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chiankannoichinichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiankanhosa.name",
+    "ja": "治安官補佐",
+    "context": "glossary zzz term chiankanhosa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiankanhosa.summary",
+    "ja": "青衣の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term chiankanhosa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiankanhosa.body",
+    "ja": "称号の一つ。青衣の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n補助資料では「治安完補佐」と表記されているが、誤記と判断して「治安官補佐」とした。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chiankanhosa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.zzz.lumina-security-branch.name",
     "ja": "治安局ルミナ分署",
@@ -19873,6 +23163,35 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.chibikkokishinodaitotsugeki.name",
+    "ja": "ちびっ子騎士の大突撃",
+    "context": "glossary zzz term chibikkokishinodaitotsugeki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chibikkokishinodaitotsugeki.summary",
+    "ja": "ボンプの写真撮影や動画クイズのイベント。",
+    "context": "glossary zzz term chibikkokishinodaitotsugeki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chibikkokishinodaitotsugeki.body",
+    "ja": "[[bangboo|ボンプ]]の写真を撮ったり、動画の内容に関するクイズに答えたりして報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chibikkokishinodaitotsugeki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
     "id": "term.zzz.resonium-style-ignite.name",
     "ja": "[着火]",
     "context": "glossary zzz term resonium-style-ignite: Japanese official term name",
@@ -19928,6 +23247,64 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.choukikankougaido.name",
+    "ja": "澄輝観光ガイド",
+    "context": "glossary zzz term choukikankougaido: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.choukikankougaido.summary",
+    "ja": "澄輝坪周辺の探索要素を紹介するイベント。",
+    "context": "glossary zzz term choukikankougaido: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.choukikankougaido.body",
+    "ja": "新エリア[[failume-heights|澄輝坪]]の周辺にある探索要素を紹介する期間限定イベント。メインストーリー シーズン2 第一章「雲霞の行き着く処」を解放後に参加できる。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term choukikankougaido: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[failume-heights|"
+    ]
+  },
+  {
+    "id": "term.zzz.choukinookurimono.name",
+    "ja": "澄輝の贈り物",
+    "context": "glossary zzz term choukinookurimono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.choukinookurimono.summary",
+    "ja": "累計7日のログインで暗号化マスターテープがもらえたイベント。",
+    "context": "glossary zzz term choukinookurimono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.choukinookurimono.body",
+    "ja": "累計7日ログインすると[[encrypted-master-tape|暗号化マスターテープ]]を10本受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term choukinookurimono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[encrypted-master-tape|"
+    ]
   },
   {
     "id": "term.zzz.failume-heights.name",
@@ -20202,10 +23579,7 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.zzz.chokinbako.name",
     "ja": "貯金箱",
@@ -20577,7 +23951,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.zzz.tsukaisutepuraguinbii.summary",
     "ja": "TVアレイモードでB級ボンププラグインを得られるリソース。",
@@ -20591,6 +23968,33 @@ const block21: SourceText[] = [
     "id": "term.zzz.tsukaisutepuraguinbii.body",
     "ja": "使うとB級のボンププラグインを獲得できる使い捨てプラグインで、種類によって効果が異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term tsukaisutepuraguinbii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tsudoebuiaarushikenribenjikeikaku.name",
+    "ja": "集えVR試験リベンジ計画",
+    "context": "glossary zzz term tsudoebuiaarushikenribenjikeikaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tsudoebuiaarushikenribenjikeikaku.summary",
+    "ja": "縦スクロールの弾幕シューティングを遊ぶイベント。",
+    "context": "glossary zzz term tsudoebuiaarushikenribenjikeikaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tsudoebuiaarushikenribenjikeikaku.body",
+    "ja": "縦スクロールの弾幕シューティングのミニゲームを遊ぶ期間限定イベント。戦闘がないため、始めたばかりでもクリアしやすい。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はドンカツエコー、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tsudoebuiaarushikenribenjikeikaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -20857,6 +24261,35 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.deetakenshoumogijissen.name",
+    "ja": "データ懸賞-模擬実戦",
+    "context": "glossary zzz term deetakenshoumogijissen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.deetakenshoumogijissen.summary",
+    "ja": "模擬実戦の報酬が2倍になるイベント。",
+    "context": "glossary zzz term deetakenshoumogijissen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.deetakenshoumogijissen.body",
+    "ja": "期間中、[[combat-simulation|模擬実戦]]の報酬が2倍になったイベント。対象は1日あたりエネミーカード5枚まで。メインストーリー第一章「猫の落とし物」で「模擬実戦」を開放することが参加条件。主な報酬は特化着火チップ、高級撃破認証バッジ、ディニー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term deetakenshoumogijissen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[combat-simulation|"
+    ]
+  },
+  {
     "id": "term.zzz.deetasuteeshon.name",
     "ja": "データステーション",
     "context": "glossary zzz term deetasuteeshon: Japanese official term name",
@@ -20995,6 +24428,60 @@ const block21: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.dejitarusenjounosouran.name",
+    "ja": "デジタル戦場の騒乱",
+    "context": "glossary zzz term dejitarusenjounosouran: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dejitarusenjounosouran.summary",
+    "ja": "新しいVRのステージに挑む戦闘イベント。",
+    "context": "glossary zzz term dejitarusenjounosouran: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dejitarusenjounosouran.body",
+    "ja": "新しいVRチャレンジのステージに挑む戦闘型の期間限定イベント。イベント限定のバフを使って戦える。インターノットレベル15以上かつ、エージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term dejitarusenjounosouran: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dejitaruhebitsukai.name",
+    "ja": "デジタル蛇使い",
+    "context": "glossary zzz term dejitaruhebitsukai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dejitaruhebitsukai.summary",
+    "ja": "ゲームセンターの「スネークデュエル」関連アチーブメントで得られる称号。",
+    "context": "glossary zzz term dejitaruhebitsukai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dejitaruhebitsukai.body",
+    "ja": "称号の一つ。ゲームセンター「GOD FINGER」で「スネークデュエル」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term dejitaruhebitsukai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.decibels.name",
@@ -21153,10 +24640,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.zzz.teyuupoonsuraggaa.summary",
     "ja": "電気が弱点のボス。",
@@ -21415,6 +24899,36 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.tensaikisekibonpuchippu.name",
+    "ja": "天才！奇跡！ボンプチップ！",
+    "context": "glossary zzz term tensaikisekibonpuchippu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tensaikisekibonpuchippu.summary",
+    "ja": "オートチェス系のボンプのイベント。",
+    "context": "glossary zzz term tensaikisekibonpuchippu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block26: SourceText[] = [
+  {
+    "id": "term.zzz.tensaikisekibonpuchippu.body",
+    "ja": "オートチェス系のイベントで、Ver.3.0から常設のイベントとして遊べるようになった。メインストーリー シーズン3第一章「天の算枢」にて「ボンピューター」を解放することが参加条件。主な報酬はポリクローム、名刺「明日があるから」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tensaikisekibonpuchippu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.denshi-toochi.name",
     "ja": "電子トーチ",
     "context": "glossary zzz term denshi-toochi: Japanese official term name",
@@ -21442,6 +24956,36 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tenjihahisuishou.name",
+    "ja": "展示は非推奨",
+    "context": "glossary zzz term tenjihahisuishou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tenjihahisuishou.summary",
+    "ja": "3か所の禁止マークを調べると得られる称号。",
+    "context": "glossary zzz term tenjihahisuishou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tenjihahisuishou.body",
+    "ja": "称号の一つ。[[port-elpis|ポート・エルピス]]、[[reverb-arena|リバーブ・アリーナ]]、H.A.N.D.本部にある3つの禁止マークを調べると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tenjihahisuishou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[port-elpis|",
+      "[[reverb-arena|"
     ]
   },
   {
@@ -21524,6 +25068,35 @@ const block22: SourceText[] = [
     "id": "term.zzz.celestial-nexus.body",
     "ja": "[[roscaelifer|ロスカリファ]]に関わる存在。Ver.3.4の物語では、黒幕の出現によってロスカリファが存亡を賭けた決戦を迎える中、この嵐が天の算枢の運命をどう変えていくのかが焦点の一つとなる。",
     "context": "glossary zzz term celestial-nexus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[roscaelifer|"
+    ]
+  },
+  {
+    "id": "term.zzz.tennosansuuzukan.name",
+    "ja": "天の算枢図鑑",
+    "context": "glossary zzz term tennosansuuzukan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tennosansuuzukan.summary",
+    "ja": "ロスカリファで追加された要素を体験するイベント。",
+    "context": "glossary zzz term tennosansuuzukan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tennosansuuzukan.body",
+    "ja": "[[roscaelifer|ロスカリファ]]で追加された新しい要素を体験しながら、探索のついでに報酬を受け取れる期間限定イベント。メインストーリー シーズン3第一章「ある夢に遊ぶ者の告白」を解放することが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tennosansuuzukan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -22140,10 +25713,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.zzz.tokusenjuusousutoraikaa.body",
     "ja": "「機械」に分類される[[enemies|敵対ターゲット]]。弱点は電気・物理。耐性は氷。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22328,7 +25898,10 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.zzz.tokubetsuhokyuukoshou.name",
     "ja": "特別補給-故障",
@@ -22604,6 +26177,33 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
+  },
+  {
+    "id": "term.zzz.dokodemogurume.name",
+    "ja": "どこでもグルメ",
+    "context": "glossary zzz term dokodemogurume: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dokodemogurume.summary",
+    "ja": "キッチンカーで注文取りや配達をするイベント。",
+    "context": "glossary zzz term dokodemogurume: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dokodemogurume.body",
+    "ja": "キッチンカーを手伝って注文を取ったり配達したりする期間限定イベント。以前の「サンドイッチがやってくる」と同じ仕組み。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term dokodemogurume: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.tozasaretadoaangoukakii.name",
@@ -23081,10 +26681,7 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.zzz.tokkachakkachippu.name",
     "ja": "特化着火チップ",
@@ -23228,6 +26825,38 @@ const block24: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tokkyuuryourininnoshokkaku.name",
+    "ja": "特級料理人の食客",
+    "context": "glossary zzz term tokkyuuryourininnoshokkaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block28: SourceText[] = [
+  {
+    "id": "term.zzz.tokkyuuryourininnoshokkaku.summary",
+    "ja": "潘引壺の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term tokkyuuryourininnoshokkaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tokkyuuryourininnoshokkaku.body",
+    "ja": "称号の一つ。潘引壺の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tokkyuuryourininnoshokkaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
     ]
   },
   {
@@ -23846,6 +27475,35 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.nagareyukuhikarinokiroku.name",
+    "ja": "流れゆく光の記録",
+    "context": "glossary zzz term nagareyukuhikarinokiroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nagareyukuhikarinokiroku.summary",
+    "ja": "葉瞬光と新エリー都の各地を巡るイベント。",
+    "context": "glossary zzz term nagareyukuhikarinokiroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nagareyukuhikarinokiroku.body",
+    "ja": "葉瞬光と一緒に[[new-eridu|新エリー都]]の各地を巡る期間限定イベント。フラワーアレンジメントや映画などの遊びがある。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nagareyukuhikarinokiroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[new-eridu|"
+    ]
+  },
+  {
     "id": "term.zzz.naguriya.name",
     "ja": "殴り屋",
     "context": "glossary zzz term naguriya: Japanese official term name",
@@ -23956,6 +27614,33 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.natsuwoounamiorishimotourai.name",
+    "ja": "夏を追う波、折しも到来",
+    "context": "glossary zzz term natsuwoounamiorishimotourai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.natsuwoounamiorishimotourai.summary",
+    "ja": "潮干狩りやお土産販売のミニゲームを遊ぶ夏のイベント。",
+    "context": "glossary zzz term natsuwoounamiorishimotourai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.natsuwoounamiorishimotourai.body",
+    "ja": "潮干狩りやお土産販売などのミニゲームを遊んで報酬を集める期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term natsuwoounamiorishimotourai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.7710-and-its-cat.name",
     "ja": "7710と彼の猫",
     "context": "glossary zzz term 7710-and-its-cat: Japanese official term name",
@@ -24046,6 +27731,33 @@ const block24: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.nanbaawanreesaaaakeedoban.name",
+    "ja": "NO.1レーサー・アーケード版",
+    "context": "glossary zzz term nanbaawanreesaaaakeedoban: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nanbaawanreesaaaakeedoban.summary",
+    "ja": "ゲームセンターの「マッハ25」関連アチーブメントで得られる称号。",
+    "context": "glossary zzz term nanbaawanreesaaaakeedoban: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nanbaawanreesaaaakeedoban.body",
+    "ja": "称号の一つ。ゲームセンターで「マッハ25」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nanbaawanreesaaaakeedoban: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.nijuuyonbankashinfuu.name",
     "ja": "二十四番花信風",
     "context": "glossary zzz term nijuuyonbankashinfuu: Japanese official term name",
@@ -24053,10 +27765,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.zzz.nijuuyonbankashinfuu.summary",
     "ja": "音動機金メッキの花信を改良できる特殊なキット。",
@@ -24092,7 +27801,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.zzz.daily-performance.body",
     "ja": "「ポテンシャルアルバム」ショップの交換に使う通貨。主に「エリー週記」で手に入る。Ver.2.5で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24241,6 +27953,33 @@ const block25: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.ningyougekinokankyaku.name",
+    "ja": "人形劇の観客",
+    "context": "glossary zzz term ningyougekinokankyaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ningyougekinokankyaku.summary",
+    "ja": "エーテル活性12で戦線掃討・難易度6をクリアすると得られる称号。",
+    "context": "glossary zzz term ningyougekinokankyaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ningyougekinokankyaku.body",
+    "ja": "称号の一つ。エーテル活性12で「戦線掃討・難易度6」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ningyougekinokankyaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.nunchaku.name",
     "ja": "ヌンチャク",
     "context": "glossary zzz term nunchaku: Japanese official term name",
@@ -24298,6 +28037,35 @@ const block25: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.negaigakiramekuhi.name",
+    "ja": "願いがきらめく日",
+    "context": "glossary zzz term negaigakiramekuhi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.negaigakiramekuhi.summary",
+    "ja": "イアスのダンスバトルやアクションのミニゲームを遊ぶイベント。",
+    "context": "glossary zzz term negaigakiramekuhi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.negaigakiramekuhi.body",
+    "ja": "[[eous|イアス]]を着替えさせてダンスバトルをしたり、アクション型のミニゲームを遊んだりするイベント。報酬でニコのコスチュームがもらえた。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term negaigakiramekuhi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eous|"
     ]
   },
   {
@@ -24504,6 +28272,62 @@ const block25: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.nottoaroon.name",
+    "ja": "ノット・アローン",
+    "context": "glossary zzz term nottoaroon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nottoaroon.summary",
+    "ja": "ゲームセンターの新作として登場したゲームのイベント。",
+    "context": "glossary zzz term nottoaroon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nottoaroon.body",
+    "ja": "ゲームセンターの新作として登場したゲームのイベント。小さな旅人となり、道中の仲間と敵を倒しながら、ステージごとにランダムなアイテムを集める。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nottoaroon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.baacharumatatabi.name",
+    "ja": "バーチャルマタタビ",
+    "context": "glossary zzz term baacharumatatabi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.baacharumatatabi.summary",
+    "ja": "猫又の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term baacharumatatabi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.baacharumatatabi.body",
+    "ja": "称号の一つ。猫又の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term baacharumatatabi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.bardic-needle.name",
     "ja": "バーディック・ニードル",
     "context": "glossary zzz term bardic-needle: Japanese official term name",
@@ -24529,6 +28353,35 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.baanisunookini.name",
+    "ja": "バーニスのお気に",
+    "context": "glossary zzz term baanisunookini: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.baanisunookini.summary",
+    "ja": "バーニスの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term baanisunookini: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.baanisunookini.body",
+    "ja": "称号の一つ。バーニスの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term baanisunookini: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
   },
   {
     "id": "term.zzz.flamemaker-shaker.name",
@@ -24699,6 +28552,33 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.haitatsunekohatsuraiyo.name",
+    "ja": "配達ネコはつらいよ",
+    "context": "glossary zzz term haitatsunekohatsuraiyo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haitatsunekohatsuraiyo.summary",
+    "ja": "毎日更新されるストーリーを読むイベント。",
+    "context": "glossary zzz term haitatsunekohatsuraiyo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haitatsunekohatsuraiyo.body",
+    "ja": "毎日更新されるストーリーを読む期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term haitatsunekohatsuraiyo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.hifi-genban.name",
     "ja": "Hi-Fi原盤",
     "context": "glossary zzz term hifi-genban: Japanese official term name",
@@ -24851,6 +28731,38 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.paetoontteittanoni.name",
+    "ja": "「パエトーン」って言ったのに",
+    "context": "glossary zzz term paetoontteittanoni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.paetoontteittanoni.summary",
+    "ja": "「11号」の信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term paetoontteittanoni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.paetoontteittanoni.body",
+    "ja": "称号の一つ。「11号」の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term paetoontteittanoni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  }
+];
+
+const block30: SourceText[] = [
+  {
     "id": "term.zzz.phaethons-melody.name",
     "ja": "「パエトーン」の歌",
     "context": "glossary zzz term phaethons-melody: Japanese official term name",
@@ -24877,6 +28789,35 @@ const block25: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[drive-disc]]"
+    ]
+  },
+  {
+    "id": "term.zzz.paetoonnokikan.name",
+    "ja": "「パエトーン」の帰還",
+    "context": "glossary zzz term paetoonnokikan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.paetoonnokikan.summary",
+    "ja": "インターノットレベル60で得られる称号。",
+    "context": "glossary zzz term paetoonnokikan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.paetoonnokikan.body",
+    "ja": "称号の一つ。[[proxy-level|インターノットレベル]]が60に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term paetoonnokikan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy-level|"
     ]
   },
   {
@@ -24908,6 +28849,33 @@ const block25: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.haganenotamashiiougonnokizuna.name",
+    "ja": "「鋼の魂、黄金の絆」",
+    "context": "glossary zzz term haganenotamashiiougonnokizuna: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haganenotamashiiougonnokizuna.summary",
+    "ja": "メカに乗って戦うイベント。",
+    "context": "glossary zzz term haganenotamashiiougonnokizuna: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haganenotamashiiougonnokizuna.body",
+    "ja": "メカに乗って戦う期間限定イベント。モジュールやパーツを解放してメカを強くしていく。メインストーリー第二章「ホロウの中心で…を叫んだ？」で「黒雁街跡地」を開放し、アンドーとグレースの依頼を達成することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term haganenotamashiiougonnokizuna: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.steel-cushion.name",
@@ -25012,10 +28980,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.zzz.bakudanenemii.body",
     "ja": "爆弾をいじくっている敵を指す分類で、急げば自爆される前に爆弾を奪うことができるかもしれないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25138,6 +29103,63 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hajikeropinboorunaito.name",
+    "ja": "弾けろピンボールナイト",
+    "context": "glossary zzz term hajikeropinboorunaito: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hajikeropinboorunaito.summary",
+    "ja": "ピンボールで敵を倒していくイベント。",
+    "context": "glossary zzz term hajikeropinboorunaito: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hajikeropinboorunaito.body",
+    "ja": "ピンボールで敵を倒す期間限定イベント。ボールごとのスキルやステージの仕掛けを使って攻略する。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、イベント限定主人公アクセサリー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hajikeropinboorunaito: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hashakangeinoutage.name",
+    "ja": "「覇者」歓迎の宴",
+    "context": "glossary zzz term hashakangeinoutage: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hashakangeinoutage.summary",
+    "ja": "荒れたダイナーを従業員として立て直すイベント。",
+    "context": "glossary zzz term hashakangeinoutage: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hashakangeinoutage.body",
+    "ja": "荒れ果てたダイナーを立て直すため、従業員として働くイベント。[[sons-of-calydon|カリュドーンの子]]の[[agent|エージェント]]にも会える。メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hashakangeinoutage: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|",
+      "[[sons-of-calydon|"
+    ]
+  },
+  {
     "id": "term.zzz.hashashinshokutaiponpei.name",
     "ja": "「覇者侵蝕体・ポンペイ」",
     "context": "glossary zzz term hashashinshokutaiponpei: Japanese official term name",
@@ -25165,6 +29187,116 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
+  },
+  {
+    "id": "term.zzz.hashanomabudachi.name",
+    "ja": "覇者のマブダチ",
+    "context": "glossary zzz term hashanomabudachi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hashanomabudachi.summary",
+    "ja": "シーザーの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term hashanomabudachi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hashanomabudachi.body",
+    "ja": "称号の一つ。シーザーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hashanomabudachi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.pasharikagayakudaishingeki.name",
+    "ja": "パシャリ！輝く大進撃！",
+    "context": "glossary zzz term pasharikagayakudaishingeki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharikagayakudaishingeki.summary",
+    "ja": "戦闘中にお題に合う写真を撮るイベント。",
+    "context": "glossary zzz term pasharikagayakudaishingeki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharikagayakudaishingeki.body",
+    "ja": "戦闘中にお題に合った写真を撮って報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term pasharikagayakudaishingeki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharibuiaarudaisakusen.name",
+    "ja": "パシャリVR大作戦",
+    "context": "glossary zzz term pasharibuiaarudaisakusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharibuiaarudaisakusen.summary",
+    "ja": "戦闘中に条件を満たす写真を撮るイベント。",
+    "context": "glossary zzz term pasharibuiaarudaisakusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharibuiaarudaisakusen.body",
+    "ja": "戦闘中に条件を満たした写真を撮ってポイントを集める期間限定イベント。ポイントが一定に達すると報酬を受け取れた。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term pasharibuiaarudaisakusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharihoroukisha.name",
+    "ja": "パシャリ！ホロウ記者",
+    "context": "glossary zzz term pasharihoroukisha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharihoroukisha.summary",
+    "ja": "戦闘中にお題に合う写真を撮るイベント。",
+    "context": "glossary zzz term pasharihoroukisha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.pasharihoroukisha.body",
+    "ja": "戦闘中にお題に合った写真を撮って報酬を受け取る期間限定イベント。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term pasharihoroukisha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.hajirau-akumen.name",
@@ -25586,7 +29718,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.zzz.patorooraamidoru.summary",
     "ja": "電気が弱点の通常エネミー。",
@@ -25635,6 +29770,33 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
+  },
+  {
+    "id": "term.zzz.hanakotobanihimetaomoi.name",
+    "ja": "花言葉に秘めた想い",
+    "context": "glossary zzz term hanakotobanihimetaomoi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanakotobanihimetaomoi.summary",
+    "ja": "フラワーショップの代理店長として経営するイベント。",
+    "context": "glossary zzz term hanakotobanihimetaomoi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanakotobanihimetaomoi.body",
+    "ja": "フラワーショップの代理店長として店を切り盛りするイベント。客の要望に合わせて花の種類や鉢を選ぶ。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬はサビザンボンプ、ポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hanakotobanihimetaomoi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.baniirekku.name",
@@ -25930,6 +30092,33 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.harunoeizouninosete.name",
+    "ja": "春の映像に乗せて",
+    "context": "glossary zzz term harunoeizouninosete: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.harunoeizouninosete.summary",
+    "ja": "条件に合う写真を撮るイベント。",
+    "context": "glossary zzz term harunoeizouninosete: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.harunoeizouninosete.body",
+    "ja": "指定された条件を満たす写真を撮る期間限定イベント。戦闘はない。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term harunoeizouninosete: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.ballet-twins.name",
     "ja": "バレエツインズ",
     "context": "glossary zzz term ballet-twins: Japanese official term name",
@@ -25982,10 +30171,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.zzz.bangaadoninshoubajji.name",
     "ja": "バンガード認証バッジ",
@@ -26158,6 +30344,35 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanbaagaayorishitashii.name",
+    "ja": "ハンバーガーより親しい",
+    "context": "glossary zzz term hanbaagaayorishitashii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanbaagaayorishitashii.summary",
+    "ja": "アンビーの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term hanbaagaayorishitashii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanbaagaayorishitashii.body",
+    "ja": "称号の一つ。アンビーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hanbaagaayorishitashii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
   },
   {
     "id": "term.zzz.grill-owisp.name",
@@ -26362,6 +30577,33 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hikarinagarurugekkon.name",
+    "ja": "光流るる月痕",
+    "context": "glossary zzz term hikarinagarurugekkon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hikarinagarurugekkon.summary",
+    "ja": "特殊なバフを選んで月城柳で戦うイベント。",
+    "context": "glossary zzz term hikarinagarurugekkon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hikarinagarurugekkon.body",
+    "ja": "特殊なバフを選んで月城柳で戦い、報酬のメダルをアイテムと交換する期間限定イベント。インターノットレベル20以上で参加できた。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hikarinagarurugekkon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.hijouyoukaichuudentou.name",
     "ja": "非常用懐中電灯",
     "context": "glossary zzz term hijouyoukaichuudentou: Japanese official term name",
@@ -26435,7 +30677,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.zzz.hizouzanryuubutsu.body",
     "ja": "使用すると殺戮を掴む掌や活性ドライブなど高等コアスキル素材の中から1つを選んで獲得できる。希少なエーテル固結物の保存容器とされる。前哨兵站で入手できた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -26567,6 +30812,33 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hibikiausenritsu.name",
+    "ja": "響き合う旋律",
+    "context": "glossary zzz term hibikiausenritsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hibikiausenritsu.summary",
+    "ja": "アストラを操作してステージに挑む戦闘イベント。",
+    "context": "glossary zzz term hibikiausenritsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hibikiausenritsu.body",
+    "ja": "アストラを操作して、段階的に追加されるステージをクリアする戦闘中心の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬は特化エーテルチップ、ベテラン調査員の記録、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hibikiausenritsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.bimisokkouenajiizerii.name",
     "ja": "「美味速攻」エナジーゼリー",
     "context": "glossary zzz term bimisokkouenajiizerii: Japanese official term name",
@@ -26672,6 +30944,33 @@ const block27: SourceText[] = [
     "id": "term.zzz.omnimunze.body",
     "ja": "徳豊質店だけで使えるメダル。飲茶仙で手に入り、報酬と交換する。Ver.2.0で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term omnimunze: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hyakutenmantenmisurabitto.name",
+    "ja": "100点満点ミス・ラビット",
+    "context": "glossary zzz term hyakutenmantenmisurabitto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hyakutenmantenmisurabitto.summary",
+    "ja": "毎日の試練をこなして報酬を受け取るイベント。",
+    "context": "glossary zzz term hyakutenmantenmisurabitto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hyakutenmantenmisurabitto.body",
+    "ja": "毎日「クランプスの黒枝」がもたらす試練を受けて報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hyakutenmantenmisurabitto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -26945,10 +31244,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.zzz.faarubauteichikuenekata.summary",
     "ja": "炎が弱点の精鋭エネミー。",
@@ -27052,6 +31348,33 @@ const block28: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.buiaarukikyokukyoushuusen.name",
+    "ja": "VR危局強襲戦",
+    "context": "glossary zzz term buiaarukikyokukyoushuusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaarukikyokukyoushuusen.summary",
+    "ja": "連合・戦線・特戦の3種類のステージに挑む戦闘イベント。",
+    "context": "glossary zzz term buiaarukikyokukyoushuusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaarukikyokukyoushuusen.body",
+    "ja": "連合、戦線、特戦の3種類のステージをクリアする戦闘型の期間限定イベント。お試しキャラクターで挑戦でき、特戦ではイーシェンとフーフーを使えた。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term buiaarukikyokukyoushuusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.vr-test-machine.name",
     "ja": "VRテスト機",
     "context": "glossary zzz term vr-test-machine: Japanese official term name",
@@ -27073,6 +31396,33 @@ const block28: SourceText[] = [
     "id": "term.zzz.vr-test-machine.body",
     "ja": "1章「猫の落とし物」の進行中に解放される設備。自由訓練や特化訓練が行える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term vr-test-machine: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaarurankingusoudatsusen.name",
+    "ja": "VRランキング争奪戦",
+    "context": "glossary zzz term buiaarurankingusoudatsusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaarurankingusoudatsusen.summary",
+    "ja": "連合・戦線・演武の3種類のステージに挑む戦闘イベント。",
+    "context": "glossary zzz term buiaarurankingusoudatsusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buiaarurankingusoudatsusen.body",
+    "ja": "連合、戦線、演武の3種類のステージをクリアする戦闘型の期間限定イベント。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term buiaarurankingusoudatsusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -27218,6 +31568,33 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.fuuunkyokainessen.name",
+    "ja": "風雲・虚界熱戦",
+    "context": "glossary zzz term fuuunkyokainessen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuuunkyokainessen.summary",
+    "ja": "特殊なバフのもとで戦うイベント。",
+    "context": "glossary zzz term fuuunkyokainessen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuuunkyokainessen.body",
+    "ja": "特殊なバフがかかった状態で戦う期間限定イベント。トリガー、0号アンビー、プルクラをお試し編成で使えた。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term fuuunkyokainessen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.weathering.name",
     "ja": "風化",
     "context": "glossary zzz term weathering: Japanese official term name",
@@ -27247,7 +31624,10 @@ const block28: SourceText[] = [
       "[[disorder|",
       "[[turbulence]]"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.zzz.fuusatsu-skill.name",
     "ja": "封殺スキル",
@@ -27277,6 +31657,62 @@ const block28: SourceText[] = [
       "[[counter-assist|",
       "[[eigyo|"
     ]
+  },
+  {
+    "id": "term.zzz.buutopiawotasuketai.name",
+    "ja": "ブートピアを助け隊",
+    "context": "glossary zzz term buutopiawotasuketai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buutopiawotasuketai.summary",
+    "ja": "イアスを操作して戦闘と探索を行う大規模イベント。",
+    "context": "glossary zzz term buutopiawotasuketai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.buutopiawotasuketai.body",
+    "ja": "[[eous|イアス]]を操作して戦ったりマップを探索したりしながら装備を集める、規模の大きな期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term buutopiawotasuketai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eous|"
+    ]
+  },
+  {
+    "id": "term.zzz.fuundehanai.name",
+    "ja": "フウンではない",
+    "context": "glossary zzz term fuundehanai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuundehanai.summary",
+    "ja": "フウンの幸運スポットで3回連続幸運になると得られる称号。",
+    "context": "glossary zzz term fuundehanai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuundehanai.body",
+    "ja": "称号の一つ。フウンの「『幸運』スポット」を利用して、3回続けて幸運に恵まれると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term fuundehanai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.fairy-proxy-mode.name",
@@ -27735,6 +32171,33 @@ const block28: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.butchaawohofurumono.name",
+    "ja": "ブッチャーを屠る者",
+    "context": "glossary zzz term butchaawohofurumono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.butchaawohofurumono.summary",
+    "ja": "デッドエンドブッチャーをブレイク以外で跪かせると得られる称号。",
+    "context": "glossary zzz term butchaawohofurumono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.butchaawohofurumono.body",
+    "ja": "称号の一つ。ブレイク以外の方法で「デッドエンドブッチャー」を跪かせると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term butchaawohofurumono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.furaidee.name",
     "ja": "フライデー",
     "context": "glossary zzz term furaidee: Japanese official term name",
@@ -27895,10 +32358,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.zzz.blast-spider.body",
     "ja": "「[[ethereal]]」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28118,7 +32578,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.zzz.freedom-blues.summary",
     "ja": "異常マスタリーに関わるドライバディスク。",
@@ -28541,6 +33004,35 @@ const block29: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.purokishikaiseinokaidan.name",
+    "ja": "プロ起死回生の階段",
+    "context": "glossary zzz term purokishikaiseinokaidan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purokishikaiseinokaidan.summary",
+    "ja": "インターノットレベルを上げるとガチャの資源がもらえる常設イベント。",
+    "context": "glossary zzz term purokishikaiseinokaidan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purokishikaiseinokaidan.body",
+    "ja": "[[proxy-level|インターノットレベル]]を指定のレベルまで上げるごとに報酬がもらえる常設イベント。レベル30までで、合計でガチャ50回分にあたる。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。主な報酬は未加工マスターテープ、ボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term purokishikaiseinokaidan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy-level|"
+    ]
+  },
+  {
     "id": "term.zzz.hollow-investigator-handbook.name",
     "ja": "プロキシガイド",
     "context": "glossary zzz term hollow-investigator-handbook: Japanese official term name",
@@ -28653,6 +33145,33 @@ const block29: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.furokunoerii.name",
+    "ja": "付録のエリー",
+    "context": "glossary zzz term furokunoerii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.furokunoerii.summary",
+    "ja": "ニューススタンドのパズルを解くイベント。",
+    "context": "glossary zzz term furokunoerii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.furokunoerii.body",
+    "ja": "ニューススタンドで挑戦できるパズルを解き、ポリクロームや名刺などを受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term furokunoerii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.frost-crescent.name",
     "ja": "フロスト・クレセント",
     "context": "glossary zzz term frost-crescent: Japanese official term name",
@@ -28713,6 +33232,35 @@ const block29: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.purotoisshoniboromouke.name",
+    "ja": "プロと一緒にボロ儲け",
+    "context": "glossary zzz term purotoisshoniboromouke: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purotoisshoniboromouke.summary",
+    "ja": "ニコの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term purotoisshoniboromouke: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purotoisshoniboromouke.body",
+    "ja": "称号の一つ。ニコの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term purotoisshoniboromouke: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.proto-punk.name",
     "ja": "プロト・パンク",
     "context": "glossary zzz term proto-punk: Japanese official term name",
@@ -28742,6 +33290,62 @@ const block29: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.puronoafutaasaabisu.name",
+    "ja": "プロのアフターサービス",
+    "context": "glossary zzz term puronoafutaasaabisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.puronoafutaasaabisu.summary",
+    "ja": "円が重なる瞬間にタップするミニゲームのイベント。",
+    "context": "glossary zzz term puronoafutaasaabisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.puronoafutaasaabisu.body",
+    "ja": "円が重なるところでタイミングよくタップするミニゲームの期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term puronoafutaasaabisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purofairutamashiinogahaku.name",
+    "ja": "プロファイル、魂の画伯",
+    "context": "glossary zzz term purofairutamashiinogahaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purofairutamashiinogahaku.summary",
+    "ja": "カチコミボンプが指定する人物を連れていくイベント。",
+    "context": "glossary zzz term purofairutamashiinogahaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purofairutamashiinogahaku.body",
+    "ja": "[[baddieboo|カチコミボンプ]]が指定する人物に話しかけて連れていく期間限定イベント。会話だけで終わるため短時間で遊べる。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term purofairutamashiinogahaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[baddieboo|"
+    ]
+  },
+  {
     "id": "term.zzz.funshitsushitaondouki.name",
     "ja": "紛失した音動機",
     "context": "glossary zzz term funshitsushitaondouki: Japanese official term name",
@@ -28767,6 +33371,35 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.funsouwoowaraserumono.name",
+    "ja": "紛争を終わらせる者",
+    "context": "glossary zzz term funsouwoowaraserumono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.funsouwoowaraserumono.summary",
+    "ja": "式輿防衛戦の紛争ノード第八防衛線をクリアすると得られる称号。",
+    "context": "glossary zzz term funsouwoowaraserumono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.funsouwoowaraserumono.body",
+    "ja": "称号の一つ。[[shiyu-defense|式輿防衛戦]]で紛争ノードの第八防衛線をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term funsouwoowaraserumono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shiyu-defense|"
+    ]
   },
   {
     "id": "term.zzz.fundoakki.name",
@@ -28859,10 +33492,7 @@ const block29: SourceText[] = [
       "[[stun-specialty]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.zzz.thunder-metal.name",
     "ja": "霹靂のヘヴィメタル",
@@ -28909,7 +33539,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.zzz.best-bid.body",
     "ja": "テレビ通販番組のビデオ。役に立つものも立たないものも、幅広く紹介して売る番組である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28970,6 +33603,33 @@ const block30: SourceText[] = [
     "id": "term.zzz.beteranchousainnobusshibako.body",
     "ja": "エージェントの上級育成素材が入った容器で、頭脳を活かすための説明書が入っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term beteranchousainnobusshibako: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.beterantozanka.name",
+    "ja": "ベテラン登山家",
+    "context": "glossary zzz term beterantozanka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.beterantozanka.summary",
+    "ja": "疑似的激戦試練で第25階に到達すると得られる称号。",
+    "context": "glossary zzz term beterantozanka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.beterantozanka.body",
+    "ja": "称号の一つ。「疑似的激戦試練」で第25階に到達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term beterantozanka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -29555,6 +34215,62 @@ const block30: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.boushokukinshi.name",
+    "ja": "暴食禁止",
+    "context": "glossary zzz term boushokukinshi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boushokukinshi.summary",
+    "ja": "スネーク・デュエルの2対2マルチプレイでポイントを稼ぐイベント。",
+    "context": "glossary zzz term boushokukinshi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boushokukinshi.body",
+    "ja": "ゲームセンターの「スネーク・デュエル」で2対2のマルチプレイを行い、稼いだポイントを報酬と交換する期間限定イベント。インターノットレベル15以上、かつエージェント依頼「紅への誘い」を達成することが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term boushokukinshi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.housoukaishi.name",
+    "ja": "放送開始",
+    "context": "glossary zzz term housoukaishi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.housoukaishi.summary",
+    "ja": "7日間のログインで限定ガチャ10回分がもらえたイベント。",
+    "context": "glossary zzz term housoukaishi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.housoukaishi.body",
+    "ja": "7日間ログインすると、限定ガチャ10回分にあたる[[encrypted-master-tape|暗号化マスターテープ]]を受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term housoukaishi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[encrypted-master-tape|"
+    ]
+  },
+  {
     "id": "term.zzz.houden-guroobu.name",
     "ja": "放電グローブ",
     "context": "glossary zzz term houden-guroobu: Japanese official term name",
@@ -29731,6 +34447,35 @@ const block30: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hoshiboshinokiramekuchi.name",
+    "ja": "星々のきらめく地",
+    "context": "glossary zzz term hoshiboshinokiramekuchi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hoshiboshinokiramekuchi.summary",
+    "ja": "対ホロウ六課の資料や報酬を受け取れたイベント。",
+    "context": "glossary zzz term hoshiboshinokiramekuchi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hoshiboshinokiramekuchi.body",
+    "ja": "対ホロウ六課に関する資料や報酬、[[boop|ボンプチケット]]を受け取れた期間限定のコンテンツ。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hoshiboshinokiramekuchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[boop|"
+    ]
+  },
+  {
     "id": "term.zzz.bosuenemii.name",
     "ja": "ボスエネミー",
     "context": "glossary zzz term bosuenemii: Japanese official term name",
@@ -29756,7 +34501,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.zzz.box-galaxy.name",
     "ja": "ボックスギャラクシー",
@@ -29819,10 +34567,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.zzz.spring-embrace.summary",
     "ja": "攻撃力が上がる防護向けのA級音動機。",
@@ -29932,6 +34677,33 @@ const block31: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
+  },
+  {
+    "id": "term.zzz.hoburingukuroukibunroku.name",
+    "ja": "ホブリングクロウ奇聞録",
+    "context": "glossary zzz term hoburingukuroukibunroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hoburingukuroukibunroku.summary",
+    "ja": "住民の依頼をこなし、真相に合う選択肢を選ぶイベント。",
+    "context": "glossary zzz term hoburingukuroukibunroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hoburingukuroukibunroku.body",
+    "ja": "住民たちの依頼を達成し、その真相について正しい選択肢を選んでいく期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hoburingukuroukibunroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.polychrome.name",
@@ -30503,6 +35275,65 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.bonpuchanboueigunnishigan.name",
+    "ja": "ボンプちゃん、防衛軍に志願！",
+    "context": "glossary zzz term bonpuchanboueigunnishigan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpuchanboueigunnishigan.summary",
+    "ja": "ボンプを配置してエーテリアスを倒すタワーディフェンスのイベント。",
+    "context": "glossary zzz term bonpuchanboueigunnishigan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpuchanboueigunnishigan.body",
+    "ja": "[[bangboo|ボンプ]]をマスに配置して[[ethereal|エーテリアス]]を倒す、タワーディフェンス形式の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はセイケンボンプ、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bonpuchanboueigunnishigan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[ethereal|"
+    ]
+  },
+  {
+    "id": "term.zzz.bonpudegoo.name",
+    "ja": "ボンプでGO！",
+    "context": "glossary zzz term bonpudegoo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpudegoo.summary",
+    "ja": "ボンプ同士でアスレチックの順位を競うイベント。",
+    "context": "glossary zzz term bonpudegoo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpudegoo.body",
+    "ja": "[[bangboo|ボンプ]]同士でアスレチックに挑み、順位を競う期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bonpudegoo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
     "id": "term.zzz.bangboo-drone.name",
     "ja": "ボンプドローン",
     "context": "glossary zzz term bangboo-drone: Japanese official term name",
@@ -30557,6 +35388,66 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.bonpunorougoku.name",
+    "ja": "ボンプの牢獄",
+    "context": "glossary zzz term bonpunorougoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpunorougoku.summary",
+    "ja": "特定の手順で発生する隠しクエスト。",
+    "context": "glossary zzz term bonpunorougoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpunorougoku.body",
+    "ja": "特定の手順を踏むと発生する隠しクエスト。[[inter-knot|インターノット]]レベル42に達したあと、朝に[[lumina-square|ルミナスクエア]]の地下鉄入口前にいるアビゲイルに話しかけ、歩行者エリア付近の調査員フィリアと話す。もう一度アビゲイル、フィリアの順に話しかけると発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bonpunorougoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|",
+      "[[lumina-square|"
+    ]
+  },
+  {
+    "id": "term.zzz.bonpubaasasueeteriasu.name",
+    "ja": "ボンプVSエーテリアス",
+    "context": "glossary zzz term bonpubaasasueeteriasu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpubaasasueeteriasu.summary",
+    "ja": "基地に来るエーテリアスをボンプで防ぐタワーディフェンス。",
+    "context": "glossary zzz term bonpubaasasueeteriasu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpubaasasueeteriasu.body",
+    "ja": "「基地」に入ってくる[[ethereal|エーテリアス]]を、配置した[[bangboo|ボンプ]]で倒して防ぐタワーディフェンス形式のミニゲームのイベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bonpubaasasueeteriasu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[ethereal|"
+    ]
+  },
+  {
     "id": "term.zzz.bangboo-knows.name",
     "ja": "ボンプは知っている！",
     "context": "glossary zzz term bangboo-knows: Japanese official term name",
@@ -30564,7 +35455,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.zzz.bangboo-knows.summary",
     "ja": "子供向けにホロウの防災知識を教える番組のビデオ。",
@@ -30771,10 +35665,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.zzz.maizoukinpointo.body",
     "ja": "想像もつかないほどのディニーが埋もれているとされる地点で、欲しいなら運を試してみてはとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30842,6 +35733,62 @@ const block32: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.majonodeshi.name",
+    "ja": "魔女の弟子",
+    "context": "glossary zzz term majonodeshi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.majonodeshi.summary",
+    "ja": "グレースの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term majonodeshi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.majonodeshi.body",
+    "ja": "称号の一つ。グレースの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term majonodeshi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.masutaapiisu.name",
+    "ja": "マスターピース",
+    "context": "glossary zzz term masutaapiisu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.masutaapiisu.summary",
+    "ja": "一部のコーヒーとラーメンが無料になったイベント。",
+    "context": "glossary zzz term masutaapiisu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.masutaapiisu.body",
+    "ja": "期間中、一部のコーヒーとラーメンが無料になったイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term masutaapiisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.mach-25.name",
     "ja": "マッハ25",
     "context": "glossary zzz term mach-25: Japanese official term name",
@@ -30897,6 +35844,60 @@ const block32: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.matsuronosenki.name",
+    "ja": "末路の鮮旗",
+    "context": "glossary zzz term matsuronosenki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matsuronosenki.summary",
+    "ja": "激戦試練：末路の第100階をクリアすると得られる称号。",
+    "context": "glossary zzz term matsuronosenki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matsuronosenki.body",
+    "ja": "称号の一つ。「激戦試練：末路」の第100階をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term matsuronosenki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matsuronosenpou.name",
+    "ja": "末路の先鋒",
+    "context": "glossary zzz term matsuronosenpou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matsuronosenpou.summary",
+    "ja": "激戦試練：末路の第40階をクリアすると得られる称号。",
+    "context": "glossary zzz term matsuronosenpou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matsuronosenpou.body",
+    "ja": "称号の一つ。「激戦試練：末路」の第40階をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term matsuronosenpou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.steam-oven.name",
@@ -31103,6 +36104,35 @@ const block32: SourceText[] = [
     "protectedTokens": [
       "[[enemies|",
       "[[ethereal]]"
+    ]
+  },
+  {
+    "id": "term.zzz.mantenkaadokorekutaa.name",
+    "ja": "満点カードコレクター",
+    "context": "glossary zzz term mantenkaadokorekutaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mantenkaadokorekutaa.summary",
+    "ja": "模擬実戦のドロップが増えるイベント。",
+    "context": "glossary zzz term mantenkaadokorekutaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mantenkaadokorekutaa.body",
+    "ja": "期間中、[[combat-simulation|模擬実戦]]のドロップが毎日1回2倍になり、クリアで追加の報酬も受け取れたイベント。メインストーリー第一章「猫の落とし物」で「模擬実戦」を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term mantenkaadokorekutaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[combat-simulation|"
     ]
   },
   {
@@ -31387,7 +36417,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.zzz.miazumaremunantodifendaa.body",
     "ja": "「サクリファイス」に分類される[[enemies|敵対ターゲット]]。弱点は炎・電気。資料上の陣営は「侵蝕体」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -31752,10 +36785,7 @@ const block32: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.zzz.sharpened-stinger.name",
     "ja": "磨き抜かれた切っ先",
@@ -32187,6 +37217,33 @@ const block33: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.myuujikkufurenjii.name",
+    "ja": "ミュージックフレンジー",
+    "context": "glossary zzz term myuujikkufurenjii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.myuujikkufurenjii.summary",
+    "ja": "音楽に合わせてボタンを押すリズムゲームのイベント。",
+    "context": "glossary zzz term myuujikkufurenjii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.myuujikkufurenjii.body",
+    "ja": "音楽に合わせてタイミングよくボタンを押すリズムゲームの期間限定イベント。一定のスコアで報酬を受け取れた。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム、名刺「ミュージックフレンジー」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term myuujikkufurenjii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.miritariibuutsu.name",
     "ja": "ミリタリーブーツ",
     "context": "glossary zzz term miritariibuutsu: Japanese official term name",
@@ -32332,6 +37389,92 @@ const block33: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
+  }
+];
+
+const block39: SourceText[] = [
+  {
+    "id": "term.zzz.mujinnokyoumade.name",
+    "ja": "無人の境まで",
+    "context": "glossary zzz term mujinnokyoumade: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mujinnokyoumade.summary",
+    "ja": "エーテル活性9で戦線掃討・難易度5をクリアすると得られる称号。",
+    "context": "glossary zzz term mujinnokyoumade: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mujinnokyoumade.body",
+    "ja": "称号の一つ。エーテル活性9で「戦線掃討・難易度5」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term mujinnokyoumade: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.muhaichanpionnoshinyuu.name",
+    "ja": "無敗チャンピオンの親友",
+    "context": "glossary zzz term muhaichanpionnoshinyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.muhaichanpionnoshinyuu.summary",
+    "ja": "ライトの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term muhaichanpionnoshinyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.muhaichanpionnoshinyuu.body",
+    "ja": "称号の一つ。ライトの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term muhaichanpionnoshinyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.muhainochanpion.name",
+    "ja": "無敗のチャンピオン",
+    "context": "glossary zzz term muhainochanpion: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.muhainochanpion.summary",
+    "ja": "ライトで横スクロールの戦闘を行うイベント。",
+    "context": "glossary zzz term muhainochanpion: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.muhainochanpion.body",
+    "ja": "ライトを操作して横スクロール画面で戦う期間限定イベント。メダルを報酬と交換できた。インターノットレベル20以上で参加できた。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term muhainochanpion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.sleepwalkerboo.name",
@@ -32421,6 +37564,35 @@ const block33: SourceText[] = [
     "protectedTokens": [
       "[[enigma-of-the-labyrinth|",
       "[[polychrome|"
+    ]
+  },
+  {
+    "id": "term.zzz.meidoshashinkameraman.name",
+    "ja": "メイド写真カメラマン",
+    "context": "glossary zzz term meidoshashinkameraman: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.meidoshashinkameraman.summary",
+    "ja": "カリンの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term meidoshashinkameraman: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.meidoshashinkameraman.body",
+    "ja": "称号の一つ。カリンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term meidoshashinkameraman: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
     ]
   },
   {
@@ -32658,6 +37830,35 @@ const block33: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.menitomaruanata.name",
+    "ja": "目に留まるあなた",
+    "context": "glossary zzz term menitomaruanata: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.menitomaruanata.summary",
+    "ja": "トリガーの信頼度がランク4に達すると得られる称号。",
+    "context": "glossary zzz term menitomaruanata: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.menitomaruanata.body",
+    "ja": "称号の一つ。トリガーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term menitomaruanata: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
+  },
+  {
     "id": "term.zzz.meme.name",
     "ja": "メメ",
     "context": "glossary zzz term meme: Japanese official term name",
@@ -32717,6 +37918,33 @@ const block33: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.moukenchuui.name",
+    "ja": "猛犬注意",
+    "context": "glossary zzz term moukenchuui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.moukenchuui.summary",
+    "ja": "ソウルハウンドⅢの4人マルチプレイでポイントを稼ぐイベント。",
+    "context": "glossary zzz term moukenchuui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.moukenchuui.body",
+    "ja": "ゲームセンターの「ソウルハウンドⅢ」で4人のマルチプレイを行い、稼いだポイントを報酬と交換する期間限定イベント。インターノットレベル15以上、かつエージェント依頼「紅への誘い」を達成することが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term moukenchuui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.tusks-of-fury.name",
     "ja": "猛進するキバ",
     "context": "glossary zzz term tusks-of-fury: Japanese official term name",
@@ -32724,10 +37952,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.zzz.tusks-of-fury.summary",
     "ja": "衝撃力が上がる防護向けのS級音動機。",
@@ -32778,6 +38003,33 @@ const block34: SourceText[] = [
     "protectedTokens": [
       "[[agent|"
     ]
+  },
+  {
+    "id": "term.zzz.mousouenjerutokkunchuu.name",
+    "ja": "妄想エンジェル、特訓中！",
+    "context": "glossary zzz term mousouenjerutokkunchuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mousouenjerutokkunchuu.summary",
+    "ja": "コーチとして「エンジェル」たちを特訓するイベント。",
+    "context": "glossary zzz term mousouenjerutokkunchuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mousouenjerutokkunchuu.body",
+    "ja": "コーチとして「エンジェル」たちの毎日のトレーニング内容を決め、能力を上げて毎週のテストに合格させる期間限定イベント。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term mousouenjerutokkunchuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.mousou-disukotikku.name",
@@ -33098,6 +38350,36 @@ const block34: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.mondaiheishinohoshuujugyou.name",
+    "ja": "問題兵士の補習授業",
+    "context": "glossary zzz term mondaiheishinohoshuujugyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block40: SourceText[] = [
+  {
+    "id": "term.zzz.mondaiheishinohoshuujugyou.summary",
+    "ja": "シードとオルペウスで特殊な戦闘を行うイベント。",
+    "context": "glossary zzz term mondaiheishinohoshuujugyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mondaiheishinohoshuujugyou.body",
+    "ja": "シードとオルペウスで特殊な戦闘を行う期間限定イベント。仕掛けを使ってフィールドの敵を倒す。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term mondaiheishinohoshuujugyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.yakyuu-batto.name",
     "ja": "野球バット",
     "context": "glossary zzz term yakyuu-batto: Japanese official term name",
@@ -33126,6 +38408,33 @@ const block34: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.yakusokusaretamasayume.name",
+    "ja": "約束された正夢",
+    "context": "glossary zzz term yakusokusaretamasayume: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yakusokusaretamasayume.summary",
+    "ja": "パネルを合体させて大きな数字を作るパズルのイベント。",
+    "context": "glossary zzz term yakusokusaretamasayume: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yakusokusaretamasayume.body",
+    "ja": "パネルを動かして合体させ、大きな数字を作るパズルの期間限定イベント。電気代を稼いで仲間を助ける設定になっている。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を解放することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yakusokusaretamasayume: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.yasuraginochi.name",
@@ -33350,6 +38659,33 @@ const block34: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.yuureisennodaibouken.name",
+    "ja": "幽霊船の大冒険",
+    "context": "glossary zzz term yuureisennodaibouken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yuureisennodaibouken.summary",
+    "ja": "アリスで横スクロールの戦闘を行うイベント。",
+    "context": "glossary zzz term yuureisennodaibouken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yuureisennodaibouken.body",
+    "ja": "アリスを操作して横スクロールの戦闘を行う期間限定イベント。独自のバフや支援キャラクターの仕組みがある。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yuureisennodaibouken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.booltergeist.name",
     "ja": "ユウレイボンプ",
     "context": "glossary zzz term booltergeist: Japanese official term name",
@@ -33488,6 +38824,35 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yumeoubotorumonogatari.name",
+    "ja": "夢追うボトル物語",
+    "context": "glossary zzz term yumeoubotorumonogatari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yumeoubotorumonogatari.summary",
+    "ja": "願いを込めたボトルを海に投げるイベント。",
+    "context": "glossary zzz term yumeoubotorumonogatari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yumeoubotorumonogatari.body",
+    "ja": "[[fantasy-resort|ファンタジィ・リゾート]]でかもめちゃんを見つけ、願いを込めたボトルを海に投げて海神からの返事を待つ期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yumeoubotorumonogatari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fantasy-resort|"
+    ]
   },
   {
     "id": "term.zzz.yumesugarikomanomanato.name",
@@ -33681,10 +39046,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.zzz.youkeikaitanatosu.body",
     "ja": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33845,6 +39207,33 @@ const block35: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.yokattapuu.name",
+    "ja": "よかったぷ～！",
+    "context": "glossary zzz term yokattapuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yokattapuu.summary",
+    "ja": "にゃんきち長官に信頼される模範市民になると得られる称号。",
+    "context": "glossary zzz term yokattapuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yokattapuu.body",
+    "ja": "称号の一つ。にゃんきち長官から信頼される模範市民になると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yokattapuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.yogabooru.name",
     "ja": "ヨガボール",
     "context": "glossary zzz term yogabooru: Japanese official term name",
@@ -33921,7 +39310,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.zzz.restsignal.body",
     "ja": "発信源ストアで貴重なアイテムと交換できる通貨。変調を行うと手に入る、かすかな信号の余波という設定の品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -34657,10 +40049,7 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.zzz.rinjipaatonaa.name",
     "ja": "臨時パートナー",
@@ -34891,7 +40280,10 @@ const block36: SourceText[] = [
       "[[attribute-anomaly]]",
       "[[bangboo]]"
     ]
-  },
+  }
+];
+
+const block42: SourceText[] = [
   {
     "id": "term.zzz.resonium.name",
     "ja": "レゾブレム",
@@ -35290,6 +40682,35 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.roppungaikaranookurimono.name",
+    "ja": "六分街からの贈り物",
+    "context": "glossary zzz term roppungaikaranookurimono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.roppungaikaranookurimono.summary",
+    "ja": "7日間のログインで限定ガチャ10回分がもらえたイベント。",
+    "context": "glossary zzz term roppungaikaranookurimono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.roppungaikaranookurimono.body",
+    "ja": "7日間ログインすると、限定ガチャ10回分にあたる[[encrypted-master-tape|暗号化マスターテープ]]を受け取れたイベント。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term roppungaikaranookurimono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[encrypted-master-tape|"
+    ]
+  },
+  {
     "id": "term.zzz.ro-de-utaiagerareru-yume.name",
     "ja": "炉で歌い上げられる夢",
     "context": "glossary zzz term ro-de-utaiagerareru-yume: Japanese official term name",
@@ -35491,6 +40912,35 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.waraukadonihafukukitaru.name",
+    "ja": "笑う門には福来る！",
+    "context": "glossary zzz term waraukadonihafukukitaru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.waraukadonihafukukitaru.summary",
+    "ja": "エージェントと新年を過ごすイベント。",
+    "context": "glossary zzz term waraukadonihafukukitaru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.waraukadonihafukukitaru.body",
+    "ja": "[[agent|エージェント]]と一緒に新年を過ごして報酬を受け取る期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term waraukadonihafukukitaru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|"
+    ]
+  },
+  {
     "id": "term.zzz.waretadisuku.name",
     "ja": "割れたディスク",
     "context": "glossary zzz term waretadisuku: Japanese official term name",
@@ -35575,7 +41025,180 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnasentoushidouin.name",
+    "ja": "ンナ戦闘指導員",
+    "context": "glossary zzz term nnasentoushidouin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnasentoushidouin.summary",
+    "ja": "ボンプVSエーテリアスで特別試験06をクリアすると得られる称号。",
+    "context": "glossary zzz term nnasentoushidouin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnasentoushidouin.body",
+    "ja": "称号の一つ。イベント「ボンプVSエーテリアス」で特別試験06をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nnasentoushidouin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanaotakarasagashi.name",
+    "ja": "『ンナナ』お宝探し",
+    "context": "glossary zzz term nnanaotakarasagashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanaotakarasagashi.summary",
+    "ja": "野菜のボンプを探して写真を撮るイベント。",
+    "context": "glossary zzz term nnanaotakarasagashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanaotakarasagashi.body",
+    "ja": "野菜の姿をした[[bangboo|ボンプ]]を見つけて写真を撮る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム、「ボンプ青果王国シリーズ」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nnanaotakarasagashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
+    "id": "term.zzz.nnanakishiden.name",
+    "ja": "ンナナ棋士伝",
+    "context": "glossary zzz term nnanakishiden: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanakishiden.summary",
+    "ja": "ボンプを配置して戦うオートチェス形式のイベント。",
+    "context": "glossary zzz term nnanakishiden: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanakishiden.body",
+    "ja": "[[bangboo|ボンプ]]をマスに配置して敵を倒すオートチェス形式の期間限定イベント。ストーリーモードで遊び方を覚え、試合モードでランク形式の対戦ができる。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nnanakishiden: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
+    "id": "term.zzz.nnanakibunroku.name",
+    "ja": "ンナナ棋聞録",
+    "context": "glossary zzz term nnanakibunroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanakibunroku.summary",
+    "ja": "ボンプを配置して戦うオートチェス形式のイベント。",
+    "context": "glossary zzz term nnanakibunroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanakibunroku.body",
+    "ja": "[[bangboo|ボンプ]]をマスに配置して敵を倒すオートチェス形式の期間限定イベント。ストーリーモードと、ランク形式で対戦する試合モードがある。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム、ライブ壁紙・まんまるボンプの集会。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nnanakibunroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
+    "id": "term.zzz.nnanajokyoupurojekuto.name",
+    "ja": "「ンナナ」助教プロジェクト",
+    "context": "glossary zzz term nnanajokyoupurojekuto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanajokyoupurojekuto.summary",
+    "ja": "ボンプの写真撮影や動画クイズのイベント。",
+    "context": "glossary zzz term nnanajokyoupurojekuto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnanajokyoupurojekuto.body",
+    "ja": "[[bangboo|ボンプ]]の写真を撮ったり、動画の内容に関するクイズに答えたりして報酬を受け取る期間限定イベント。第三章「危うし、高楼の夜」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nnanajokyoupurojekuto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
+    "id": "term.zzz.nnannadaisapuraizu.name",
+    "ja": "「ンナンナ」大サプライズ！",
+    "context": "glossary zzz term nnannadaisapuraizu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnannadaisapuraizu.summary",
+    "ja": "累計7日のログインで報酬がもらえたイベント。",
+    "context": "glossary zzz term nnannadaisapuraizu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nnannadaisapuraizu.body",
+    "ja": "累計7日ログインすると[[encrypted-master-tape|暗号化マスターテープ]]と[[boop|ボンプチケット]]を10ずつ受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nnannadaisapuraizu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[boop|",
+      "[[encrypted-master-tape|"
+    ]
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42];

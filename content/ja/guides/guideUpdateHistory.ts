@@ -1,5 +1,9 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id":"guide.glossary.20261211b.title","ja":"用語集に600件を追加","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261211b.summary","ja":"崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を200件ずつ追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["200"]},
+  {"id":"guide.glossary.20261211b.change","ja":"書物・料理・敵・イベント・称号など600件を追加し、収録数はスターレイル1668件、原神2237件、ゼンレスゾーンゼロ1432件になりました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["600","1668","2237","1432"]},
+  {"id":"guide.glossary.20261211b.rationale","ja":"ゲーム内で目にする名称を調べられる範囲を広げるため。","context":"用語集の追加更新 rationale","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261211.title","ja":"原神用語集の記載を4件修正","context":"用語集の修正更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261211.summary","ja":"読みの誤りと関係者の欠落、所属表現を修正しました。","context":"用語集の修正更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261211.change","ja":"野伏衆の読みを「のぶししゅう」に修正し、ファデュイ／ファデュイ執行官の関係者に道化、西風騎士団の関係者にジン・アンバー・リサ・ガイア・クレー・ノエル・アルベド・スクロース・エウルア・ミカを追加しました。教令院のティナリに関する表現も生論派の卒業生でアビディアの森の巡林官である旨に改めました。収録数は原神2037件のままです。","context":"用語集の修正更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["2037"]},

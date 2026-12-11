@@ -127,6 +127,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.aibyoukaimenbaa.name": {
+    "text": "愛猫会メンバー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aibyoukaimenbaa.summary": {
+    "text": "プルクラの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.aibyoukaimenbaa.body": {
+    "text": "称号の一つ。プルクラの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.avarusu.name": {
     "text": "アヴァルス",
     "sourceHash": null,
@@ -177,6 +195,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.aoyoriideshigenon.body": {
     "text": "青溟秘境で入手した特殊な音動機キットで、音動機蒼き波の霊器のエーテル共鳴性能を向上させられる。イベント空明尋剣録の期間限定報酬。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.akaimafuraanotonarini.name": {
+    "text": "「赤いマフラー」のとなりに",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.akaimafuraanotonarini.summary": {
+    "text": "無敗のチャンピオンのエンドレス・ヌーンで高得点を取ると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.akaimafuraanotonarini.body": {
+    "text": "称号の一つ。イベント「無敗のチャンピオン」の「エンドレス・ヌーン」で10000ポイントを獲得すると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -307,6 +343,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ashimotochuui.name": {
+    "text": "足元注意",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ashimotochuui.summary": {
+    "text": "毎日解放される依頼をこなすイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ashimotochuui.body": {
+    "text": "毎日段階的に解放される依頼を達成して、ポリクロームなどの報酬を受け取る期間限定イベント。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.attack-on-cyberz.name": {
     "text": "アタック・オン・サイバーズ",
     "sourceHash": null,
@@ -321,6 +375,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.attack-on-cyberz.body": {
     "text": "ビデオ屋で扱うホラーのビデオ作品。感染力の強い未知のウイルスがネットに広がり、街のサービスロボットから異変が起こる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.atsuatsugurumekikou.name": {
+    "text": "熱々グルメ紀行",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.atsuatsugurumekikou.summary": {
+    "text": "鍋の具材の効果を組み合わせて高得点を目指すイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.atsuatsugurumekikou.body": {
+    "text": "鍋に入れた具材の効果を組み合わせて高いスコアを目指す期間限定イベント。戦闘はないが、イベントシーンやランキングの要素がある。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬は炎々沸々鍋一丁、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anatanofandehanai.name": {
+    "text": "あなたのファンではない",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anatanofandehanai.summary": {
+    "text": "ビビアンの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anatanofandehanai.body": {
+    "text": "称号の一つ。ビビアンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -415,6 +505,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ayakashiodokashiobakeyashiki.name": {
+    "text": "あやかしおどかしオバケ屋敷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ayakashiodokashiobakeyashiki.summary": {
+    "text": "カードを組み合わせて大ダメージを狙うデッキ構築型のイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ayakashiodokashiobakeyashiki.body": {
+    "text": "1ターンの間にカードを組み合わせてできるだけ大きなダメージを出す、デッキ構築型ローグライク風の期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はキャンドル・トリック、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ayashiibonpushounin.name": {
     "text": "怪しいボンプ商人",
     "sourceHash": null,
@@ -451,6 +559,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.arashiwoumutoranohoukou.name": {
+    "text": "嵐を生む虎の咆哮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.arashiwoumutoranohoukou.summary": {
+    "text": "フーフーの物語を読みながら戦うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.arashiwoumutoranohoukou.body": {
+    "text": "フーフーの特別劇場にあたる期間限定イベント。フーフーのストーリーを読みながら簡単な戦闘を行う。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hailstorm-shrine.name": {
     "text": "あられ落つ星殿",
     "sourceHash": null,
@@ -483,6 +609,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ariel.body": {
     "text": "編成に加えられる[[bangboo]]。周囲の敵を引き寄せてエーテル属性ダメージを与え、引き寄せた敵の数に応じてHP回復やエネルギー回復などのバフをランダムに得る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.arikitarinayuujin.name": {
+    "text": "ありきたりな友人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.arikitarinayuujin.summary": {
+    "text": "セスの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.arikitarinayuujin.body": {
+    "text": "称号の一つ。セスの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -613,6 +757,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.andaapurofeshii.name": {
+    "text": "アンダープロフェシー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andaapurofeshii.summary": {
+    "text": "特定の手順で発生する隠しクエスト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andaapurofeshii.body": {
+    "text": "特定の手順を踏むと発生する隠しクエスト。朝に[[sixth-street|六分街]]のラーメン屋裏の公衆電話付近にいる男子学生2人と話し、深夜に公衆電話の前にいる「緊張気味の通行人」に話しかけると、翌日の依頼をきっかけに進む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.stable-node.name": {
     "text": "安定ノード",
     "sourceHash": null,
@@ -627,6 +789,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.stable-node.body": {
     "text": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。第一防衛線から第十防衛線までのステージがあり、ステージごとの攻略が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anpantokimi.name": {
+    "text": "あんぱんと君",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anpantokimi.summary": {
+    "text": "月城柳の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anpantokimi.body": {
+    "text": "称号の一つ。月城柳の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anyakusurukyouryokusha.name": {
+    "text": "暗躍する協力者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anyakusurukyouryokusha.summary": {
+    "text": "連合・戦線・対峙の3種類のステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anyakusurukyouryokusha.body": {
+    "text": "連合、戦線、対峙の3種類のステージをクリアする戦闘型の期間限定イベント。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -735,6 +933,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ikirukibounohonoo.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は失ったHP10%につき与ダメージを5%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikeniehadare.name": {
+    "text": "「生贄」は誰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikeniehadare.summary": {
+    "text": "サクリファイス・ブリンガーの技をすべて回避すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikeniehadare.body": {
+    "text": "称号の一つ。「サクリファイス・ブリンガー」が「牲祭の刃」で攻撃してくる時、その技をすべて回避すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -865,6 +1081,132 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ichininmaenopurokishi.name": {
+    "text": "一人前のプロキシ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichininmaenopurokishi.summary": {
+    "text": "インターノットにサブアカウントでアクセスすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichininmaenopurokishi.body": {
+    "text": "称号の一つ。サブアカウントを作って[[inter-knot|インターノット]]にアクセスすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiekoaatoten.name": {
+    "text": "「141」エコアート展",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiekoaatoten.summary": {
+    "text": "廃棄バッテリーをショウルに渡すイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiekoaatoten.body": {
+    "text": "[[battery-charge|バッテリー]]を使うと手に入る「廃棄バッテリー」をショウルに渡して報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiekopurojekuto.name": {
+    "text": "「141」エコ・プロジェクト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiekopurojekuto.summary": {
+    "text": "廃棄バッテリーをショウルに渡すイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiekopurojekuto.body": {
+    "text": "[[battery-charge|バッテリー]]を使うともらえる「廃棄バッテリー」をショウルに渡して報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichigenteihanbaifea.name": {
+    "text": "141限定販売フェア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichigenteihanbaifea.summary": {
+    "text": "低級アイテムと交換で素材がもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichigenteihanbaifea.body": {
+    "text": "低級のアイテムと交換して、ポリクロームなどの素材を受け取れた期間限定イベント。インターノットレベル15以上、かつエージェント依頼「紅への誘い」を達成することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichibatteriiaato.name": {
+    "text": "「141」バッテリーアート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichibatteriiaato.summary": {
+    "text": "「141」にまつわる期間限定イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichibatteriiaato.body": {
+    "text": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiyuujoukontakuto.name": {
+    "text": "「141」友情コンタクト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiyuujoukontakuto.summary": {
+    "text": "ショウルにアイテムを渡して報酬を受け取るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichiyonichiyuujoukontakuto.body": {
+    "text": "ショウルにアイテムを提出して報酬を受け取る期間限定イベント。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.isshuunendokusenhousou.name": {
+    "text": "1周年独占放送",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.isshuunendokusenhousou.summary": {
+    "text": "ログインで1周年の記念報酬を受け取れたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.isshuunendokusenhousou.body": {
+    "text": "ログインするだけで、選んで受け取れる恒常Sランクのキャラクターと音動機、ポリクローム、記念の称号とアイコンがもらえた1周年記念イベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.first-piece-of-soil.name": {
     "text": "一杯の土から",
     "sourceHash": null,
@@ -897,6 +1239,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.inuyoufurisubii.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時にボンプの会心率を10秒間12%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.imadakienuyumenonakade.name": {
+    "text": "未だ消えぬ夢の中で",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.imadakienuyumenonakade.summary": {
+    "text": "エーテリアスを仲間にしてバトルを行うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.imadakienuyumenonakade.body": {
+    "text": "[[ethereal|エーテリアス]]を仲間にし、最大4体を操作して敵と交互にスキルを使い合うバトルを行うイベント。タイミングよく「クイックアクション」を行うと、回避や強化ができる。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬は狛野真斗、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1333,6 +1693,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.uwasanoshinyuu.name": {
+    "text": "噂の親友",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uwasanoshinyuu.summary": {
+    "text": "アストラの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.uwasanoshinyuu.body": {
+    "text": "称号の一つ。アストラの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.yunkui-summit.name": {
     "text": "雲嶽山",
     "sourceHash": null,
@@ -1347,6 +1725,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.yunkui-summit.body": {
     "text": "公式キャラクター一覧で、儀玄や橘福福などが所属する陣営として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ungakusannoichibandeshi.name": {
+    "text": "雲嶽山の一番弟子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ungakusannoichibandeshi.summary": {
+    "text": "儀玄の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ungakusannoichibandeshi.body": {
+    "text": "称号の一つ。儀玄の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1459,6 +1855,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eigasaitokubetsushinsain.name": {
+    "text": "映画祭特別審査員",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigasaitokubetsushinsain.summary": {
+    "text": "グラビティが結ぶ出会いで会員ランク15に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigasaitokubetsushinsain.body": {
+    "text": "称号の一つ。イベント「グラビティが結ぶ出会い」でグラビティ会員ランクが15に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.eigyo.name": {
     "text": "鋭御",
     "sourceHash": null,
@@ -1473,6 +1887,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.eigyo.body": {
     "text": "[[specialty|特性]]のひとつ。防御力を基準にダメージを計算するエージェントが属する。詳しい能力や使用するリソースは[[agent]]ごとに確認する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigyousaikai.name": {
+    "text": "営業再開",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigyousaikai.summary": {
+    "text": "長くログインしていなかったプロキシ向けの復帰イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eigyousaikai.body": {
+    "text": "14日以上続けてログインしていなかった人向けの常設の復帰イベント。前回の参加から40日以上たっていることなども条件になる。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1585,6 +2017,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eihinisakigakeshimono.name": {
+    "text": "衛非に先駆けし者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eihinisakigakeshimono.summary": {
+    "text": "周年記念の配信登録イベントで期間限定で得られた称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eihinisakigakeshimono.body": {
+    "text": "称号の一つ。周年記念の配信登録イベント「次の目的地は、衛非地区！」で期間限定で獲得できた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.agent.name": {
     "text": "エージェント",
     "sourceHash": null,
@@ -1657,6 +2107,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eesuchousachiimu.name": {
+    "text": "エース調査チーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eesuchousachiimu.summary": {
+    "text": "戦線掃討の探究勲章の合計レベルで得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eesuchousachiimu.body": {
+    "text": "称号の一つ。「戦線掃討」で「探究勲章」の合計レベルが72に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ace-no-otomo.name": {
     "text": "エースのオトモ",
     "sourceHash": null,
@@ -1725,6 +2193,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ether.body": {
     "text": "[[hollow|ホロウ]]の内部に満ちるエネルギーであり、現代文明の資源でもある一方、生物や無機物を侵蝕し、[[ethereal|エーテリアス]]を生み出す源でもある。新エリー都はエーテルを活用する技術によって存続している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukyokyoumanyuu.name": {
+    "text": "エーテル虚境漫遊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukyokyoumanyuu.summary": {
+    "text": "横スクロールのミニゲームを遊ぶイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eeterukyokyoumanyuu.body": {
+    "text": "横スクロールのミニゲームをクリアして報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2053,6 +2539,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.esukooto.name": {
+    "text": "エスコート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.esukooto.summary": {
+    "text": "花言葉に秘めた想いで全エージェントの好みを選ぶと得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.esukooto.body": {
+    "text": "称号の一つ。イベント「花言葉に秘めた想い」で、すべての[[agent|エージェント]]の好みの花材、装飾、または植木鉢を選ぶと獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.energy-district.name": {
     "text": "エネルギー区",
     "sourceHash": null,
@@ -2143,6 +2647,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eriitoboueirain.name": {
+    "text": "エリー都防衛ライン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eriitoboueirain.summary": {
+    "text": "式輿防衛戦を進めると蒼角がもらえる常設イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eriitoboueirain.body": {
+    "text": "[[shiyu-defense|式輿防衛戦]]の安定ノード3をクリアすると蒼角を受け取れる常設イベント。主な報酬は蒼角。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.new-eridu-city-fund.name": {
     "text": "エリーファンド",
     "sourceHash": null,
@@ -2157,6 +2679,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.new-eridu-city-fund.body": {
     "text": "有効期間中にファンドレベルを上げると、プランに応じた報酬を獲得できる。育成素材などが含まれる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.erupisusaikyoutsurishiketteisen.name": {
+    "text": "エルピス最強釣り師決定戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.erupisusaikyoutsurishiketteisen.summary": {
+    "text": "ポート・エルピスで釣りを楽しむイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.erupisusaikyoutsurishiketteisen.body": {
+    "text": "[[port-elpis|ポート・エルピス]]で釣りのミニゲームを遊ぶイベント。ストーリーの中で戦闘の依頼もこなす。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2265,6 +2805,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.engokuwoyukumono.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は氷・風。耐性は物理。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enjerutomyuuzunomousou.name": {
+    "text": "エンジェルとミューズの妄想",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enjerutomyuuzunomousou.summary": {
+    "text": "新曲のアイデアのために各地で写真を撮るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enjerutomyuuzunomousou.body": {
+    "text": "妄想エンジェルの新曲のアイデア探しのため、各地を巡って投稿用の写真を撮る期間限定イベント。戦闘はない。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2395,6 +2953,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ookinatenichiisanate.name": {
+    "text": "大きな手に小さな手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ookinatenichiisanate.summary": {
+    "text": "ベンの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ookinatenichiisanate.body": {
+    "text": "称号の一つ。ベンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ookushonnoshoutaijou.name": {
     "text": "オークションの招待状",
     "sourceHash": null,
@@ -2503,6 +3079,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.osaborinakama.name": {
+    "text": "おサボり仲間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.osaborinakama.summary": {
+    "text": "エレンの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.osaborinakama.body": {
+    "text": "称号の一つ。エレンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.oshi-shi.name": {
     "text": "オシシ",
     "sourceHash": null,
@@ -2517,6 +3111,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.oshi-shi.body": {
     "text": "編成に加えられる[[bangboo]]。跳ね返る石の球で複数の敵を攻撃できる。[[yunkui-summit]]との編成で与ダメージが上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ojousamanoshoyuubutsu.name": {
+    "text": "お嬢様の所有物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ojousamanoshoyuubutsu.summary": {
+    "text": "ルーシーの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ojousamanoshoyuubutsu.body": {
+    "text": "称号の一つ。ルーシーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2539,6 +3151,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.otagaitasshade.name": {
+    "text": "お互い達者で",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.otagaitasshade.summary": {
+    "text": "浅羽悠真の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.otagaitasshade.body": {
+    "text": "称号の一つ。浅羽悠真の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.oteseikugibatto.name": {
     "text": "お手製釘バット",
     "sourceHash": null,
@@ -2553,6 +3183,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.oteseikugibatto.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキル発動時にチーム全体が衝撃を1重獲得する。スキルが敵に命中するとブレイク弱体倍率が10%上昇し、最大30%まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onayamikaiketsukitanroku.name": {
+    "text": "お悩み解決奇譚録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onayamikaiketsukitanroku.summary": {
+    "text": "雲嶽山として住人の悩みに答えるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onayamikaiketsukitanroku.body": {
+    "text": "[[yunkui-summit|雲嶽山]]として住人の悩みを聞き、適切な返答をする期間限定イベント。5日間にわたって毎日ステージが更新された。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2625,6 +3273,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.omoi-ga-orinasu-uta.body": {
     "text": "「支援」の[[specialty|特性]]に対応する[[w-engine]]。Ver.2.6の[[w-engine-channel]]で期間限定で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oyasumiwoiiaukankei.name": {
+    "text": "おやすみを言い合う関係",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oyasumiwoiiaukankei.summary": {
+    "text": "ジェーンの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oyasumiwoiiaukankei.body": {
+    "text": "称号の一つ。ジェーンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2935,6 +3601,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kaatenkoorunojikan.name": {
+    "text": "カーテンコールの時間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaatenkoorunojikan.summary": {
+    "text": "マリオネット・ツインズ戦で敵を復活させずに勝つと得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaatenkoorunojikan.body": {
+    "text": "称号の一つ。1回の「マリオネット・ツインズ」への挑戦で、敵を復活させずに戦うと獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gaadonaaninshoubajji.name": {
     "text": "ガードナー認証バッジ",
     "sourceHash": null,
@@ -3075,6 +3759,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.crit-rate.body": {
     "text": "会心が発生する確率に関わるステータス。会心発生時のダメージには[[crit-dmg]]も関係する。会心の可否はダメージの種類によって異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaitainosupesharisutoseibutsu.name": {
+    "text": "解体のスペシャリスト（生物）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaitainosupesharisutoseibutsu.summary": {
+    "text": "複合侵蝕体の足を部位破壊すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaitainosupesharisutoseibutsu.body": {
+    "text": "称号の一つ。「複合侵蝕体」との戦闘中、1つの段階で足を累計3回部位破壊すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3259,6 +3961,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gakinoshokujinakama.name": {
+    "text": "「餓鬼」の食事仲間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gakinoshokujinakama.summary": {
+    "text": "蒼角の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gakinoshokujinakama.body": {
+    "text": "称号の一つ。蒼角の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kakusei-taurin.name": {
     "text": "覚醒タウリン",
     "sourceHash": null,
@@ -3385,6 +4105,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kazeoinohane.name": {
+    "text": "風追いの羽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kazeoinohane.summary": {
+    "text": "悠真を操作してステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kazeoinohane.body": {
+    "text": "悠真を操作して、段階的に追加されるステージをクリアする戦闘中心の期間限定イベント。報酬のメダルはアイテムと交換できた。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬は特化感電チップ、ベテラン調査員の記録、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kasettokonro.name": {
     "text": "カセットコンロ",
     "sourceHash": null,
@@ -3417,6 +4155,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.wind-salon.body": {
     "text": "[[routine-cleanup]]の「パイロット&アーマード」に挑戦すると獲得できる[[drive-disc]]の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasousenmetsusakusen.name": {
+    "text": "仮想殲滅作戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasousenmetsusakusen.summary": {
+    "text": "過去に戦った強敵に再挑戦し、タイムを競うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kasousenmetsusakusen.body": {
+    "text": "過去に戦った高危険度のターゲットにもう一度挑み、クリアタイムを競うイベント。指定されたお試し[[agent|エージェント]]で戦う。インターノットレベル55以上、かつメインストーリーシーズン3第一章「ある夢に遊ぶ者の告白」で「ブーアストラム」を解放することが参加条件。主な報酬はポリクローム、「アイコン」仮想殲滅・終焉。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3471,6 +4227,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kataikouseki.body": {
     "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。強力削岩機で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.katayaburinabijinesusainou.name": {
+    "text": "型破りなビジネス才能",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.katayaburinabijinesusainou.summary": {
+    "text": "適当観の累計売上が一定に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.katayaburinabijinesusainou.body": {
+    "text": "称号の一つ。適当観の累計売上が[[wolkenwappen|雲紋徽]]400000枚に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3727,6 +4501,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kanashiikotae.name": {
+    "text": "悲しい答え",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kanashiikotae.summary": {
+    "text": "断層の謎で乱流の回廊の谷底を探索すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kanashiikotae.body": {
+    "text": "称号の一つ。イベント「断層の謎」で、「乱流の回廊」の谷底エリアの探索を完了すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kanojonijakettowo.name": {
+    "text": "彼女にジャケットを",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kanojonijakettowo.summary": {
+    "text": "イヴリンの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kanojonijakettowo.body": {
+    "text": "称号の一つ。イヴリンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kapuserutoi.name": {
     "text": "カプセルトイ",
     "sourceHash": null,
@@ -3759,6 +4569,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sharkboo.body": {
     "text": "編成に加えられる[[bangboo]]。追尾トラップを設置し、敵に氷ダメージを与えて[[attribute-anomaly]]蓄積を増やす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaminomayoimichi.name": {
+    "text": "神の迷い路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaminomayoimichi.summary": {
+    "text": "他のプレイヤーと協力して戦うマルチプレイのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaminomayoimichi.body": {
+    "text": "他のプレイヤーと協力して敵を倒すマルチプレイの戦闘イベント。使えるキャラクターは限られるが、お試しキャラクターでも参加できた。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3831,6 +4659,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kara-no-naka-no-tamashii.body": {
     "text": "「異常」の[[specialty|特性]]に対応する[[w-engine]]。Ver.3.1の[[w-engine-channel]]で期間限定で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karaburishireibu.name": {
+    "text": "「カラブリ」司令部",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karaburishireibu.summary": {
+    "text": "エルピス最強釣り師決定戦の釣り図鑑で星を集めると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karaburishireibu.body": {
+    "text": "称号の一つ。イベント「エルピス最強釣り師決定戦」の釣り図鑑で星を77個集めると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karittosakusakudaisakusen.name": {
+    "text": "カリッとサクサク大作戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karittosakusakudaisakusen.summary": {
+    "text": "タイミングよく操作して料理を仕上げるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karittosakusakudaisakusen.body": {
+    "text": "タイミングよく操作して料理を完成させていく期間限定イベント。キッチンカーでひらめきを集めながら料理を作り、依頼を達成していく。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4105,6 +4969,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ganbariyanokyarottsu.name": {
+    "text": "頑張り屋のキャロッツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ganbariyanokyarottsu.summary": {
+    "text": "ボンプでGO！でゴールド・キャロッツランクに達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ganbariyanokyarottsu.body": {
+    "text": "称号の一つ。イベント「ボンプでGO！」で「ゴールド・キャロッツ」ランクに到達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.giakoinnohako.name": {
     "text": "ギアコインの箱",
     "sourceHash": null,
@@ -4155,6 +5037,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.disappearing-elevator.body": {
     "text": "ビデオ屋で扱うサスペンスのビデオ作品。来訪者が次々と消えるオフィスビルで、残業中の警備員が怪しいエレベーターに出会う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kieyukuakuma.name": {
+    "text": "消えゆく悪魔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kieyukuakuma.summary": {
+    "text": "ゲームセンターの「怪奇旅団」関連アチーブメントで得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kieyukuakuma.body": {
+    "text": "称号の一つ。ゲームセンター「GOD FINGER」で「怪奇旅団」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4915,6 +5815,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyuuyuutachitoaratanairai.name": {
+    "text": "旧友たちと、新たな依頼！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuuyuutachitoaratanairai.summary": {
+    "text": "ストーリー形式のステージを進めるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuuyuutachitoaratanairai.body": {
+    "text": "ストーリー形式のステージを進めていく期間限定イベント。サブクエストのような作りで、戦闘はお試し編成で行う。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kyouakukyoujin.name": {
     "text": "凶悪狂人",
     "sourceHash": null,
@@ -5347,6 +6265,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyoutousakusenhiramekuyaiba.name": {
+    "text": "共闘作戦閃く刃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoutousakusenhiramekuyaiba.summary": {
+    "text": "2人編成を2組用意し、交互に戦う戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoutousakusenhiramekuyaiba.body": {
+    "text": "2人の編成を2組用意して交互に戦う期間限定の戦闘イベント。お試しキャラクターだけでも報酬をすべて受け取れた。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoudoudezainaa.name": {
+    "text": "共同デザイナー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoudoudezainaa.summary": {
+    "text": "ビンゴ形式のミッションをこなすイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoudoudezainaa.body": {
+    "text": "戦闘などをして、[[eridu-weekly|エリー週記]]のようなビンゴ形式のミッションをクリアする期間限定イベント。インターノットレベル23以上、かつメインストーリー第二章・幕間まで進めることが参加条件。主な報酬は上級氷結チップ、ディニー、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyounoosusume.name": {
+    "text": "今日のおすすめ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyounoosusume.summary": {
+    "text": "リバーブ・アリーナでビデオ屋を宣伝するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyounoosusume.body": {
+    "text": "[[reverb-arena|リバーブ・アリーナ]]でビデオ屋の宣伝をする期間限定イベント。戦闘はない。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoumeisurumoosoo.name": {
+    "text": "共鳴するモーソー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoumeisurumoosoo.summary": {
+    "text": "ストーリーとリズムゲームなどを遊ぶイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoumeisurumoosoo.body": {
+    "text": "段階的に解放されるストーリーを進める期間限定イベント。2種類のリズムゲームと「マルセルの大冒険」があり、それぞれでポイントを稼いで報酬と交換する。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、パンのコスチューム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kyouranbouto.name": {
     "text": "狂乱暴徒",
     "sourceHash": null,
@@ -5419,6 +6409,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyokugensaiketsushiren.name": {
+    "text": "極限裁決試練",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyokugensaiketsushiren.summary": {
+    "text": "連合・戦線・特戦の3種類のステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyokugensaiketsushiren.body": {
+    "text": "連合、戦線、特戦の3種類のステージをクリアする戦闘型の期間限定イベント。お試しキャラクターで挑戦でき、特戦ではプロメイアを使えた。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.perfect-assist.name": {
     "text": "極限支援",
     "sourceHash": null,
@@ -5487,6 +6495,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.ice-jade-teapot.body": {
     "text": "「[[stun-specialty]]」向けの[[w-engine]]。通常攻撃の命中で蓄積を得て[[impact]]を強化し、一定の蓄積から味方の与ダメージも伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyohakunarukouhainochihe.name": {
+    "text": "虚白なる荒廃の地へ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyohakunarukouhainochihe.summary": {
+    "text": "真っ白なホロウ「メリノエ」を探索するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyohakunarukouhainochihe.body": {
+    "text": "真っ白な[[hollow|ホロウ]]「メリノエ」を探索し、星見雅や月城柳たちと戦闘も行うイベント。インターノットレベル23以上、かつメインストーリー第二章・幕間まで進めることが参加条件。主な報酬は強音デザイア、アクセサリ「ハムスターケージ」、ポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5833,6 +6859,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kuumeijinkenroku.name": {
+    "text": "空明尋剣録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuumeijinkenroku.summary": {
+    "text": "葉瞬光とともにラマニアンホロウの秘境で試練に挑むイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kuumeijinkenroku.body": {
+    "text": "葉瞬光と一緒に、ラマニアンホロウの中の秘境で試練に挑むイベント。「剣意同調」による特別な力を使って戦える。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬は蒼き波の霊器、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kuuraabokkusu.name": {
     "text": "クーラーボックス",
     "sourceHash": null,
@@ -5941,6 +6985,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gurabitigatsuzurujikan.name": {
+    "text": "グラビティが綴る時間",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurabitigatsuzurujikan.summary": {
+    "text": "グラビティ・シアターで名作映画を鑑賞するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurabitigatsuzurujikan.body": {
+    "text": "「グラビティ・シアター」の特別イベント期間中に、友達と名作映画を鑑賞できたイベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurabitigamusubudeai.name": {
+    "text": "グラビティが結ぶ出会い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurabitigamusubudeai.summary": {
+    "text": "グラビティシアターで映画を鑑賞するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurabitigamusubudeai.body": {
+    "text": "グラビティシアターで映画を鑑賞する期間限定イベント。会話の選択肢を選んだり、正しいボタンを素早く押すミニゲームをクリアしたりして報酬を受け取れた。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬は光と影のカット、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.krampus-compliance-authority.name": {
     "text": "クランプスの黒枝",
     "sourceHash": null,
@@ -5991,6 +7071,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kururru.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は氷・風。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurumedaisakusen.name": {
+    "text": "グルメ大作戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurumedaisakusen.summary": {
+    "text": "グルメを題材にした期間限定イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gurumedaisakusen.body": {
+    "text": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6211,6 +7309,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.geijutsuhabonpuda.name": {
+    "text": "芸術はボンプだ！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.geijutsuhabonpuda.summary": {
+    "text": "ボンプを題材にした期間限定イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.geijutsuhabonpuda.body": {
+    "text": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.keisouryouhei.name": {
     "text": "軽装猟兵",
     "sourceHash": null,
@@ -6243,6 +7359,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.keitaiyouaisumeekaa.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵を凍結させるとチーム全体が氷痕を12重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keinootetsudai.name": {
+    "text": "ケイのお手伝い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keinootetsudai.summary": {
+    "text": "さまざまな目標をこなして報酬を受け取るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keinootetsudai.body": {
+    "text": "さまざまな目標を達成して報酬を受け取る期間限定イベント。日課をこなしていればほとんど達成できた。参加条件は「インターノットレベル15以上で参加可能」。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6297,6 +7431,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.unfettered-game-ball.body": {
     "text": "「[[support]]」向けの[[w-engine]]。装備者が[[attribute]]相性で有利な攻撃を当てると、味方の[[crit-rate]]を支援できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kegarewokiyomeruseiyaku.name": {
+    "text": "穢れを浄める誓約",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kegarewokiyomeruseiyaku.summary": {
+    "text": "ミアズマの司祭を領域展開前に倒すと得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kegarewokiyomeruseiyaku.body": {
+    "text": "称号の一つ。「ミアズマの司祭」が「ミアズマ領域」を展開する前に倒すと獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6387,6 +7539,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.upheaval-node.body": {
     "text": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。ノードごとにルールと挑戦目標が設定され、推奨[[attribute|属性]]やエネミーに合わせた編成が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekihenwoshizumeshimono.name": {
+    "text": "激変を鎮めし者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekihenwoshizumeshimono.summary": {
+    "text": "式輿防衛戦の激変ノードで全防衛線A評価を取ると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gekihenwoshizumeshimono.body": {
+    "text": "称号の一つ。[[shiyu-defense|式輿防衛戦]]で、激変ノードのすべての防衛線でA評価を取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6517,6 +7687,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kessengoddofingaanoitadaki.name": {
+    "text": "決戦！「GOD FINGER」の頂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kessengoddofingaanoitadaki.summary": {
+    "text": "ゲームセンターの任務で引換券を集めるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kessengoddofingaanoitadaki.body": {
+    "text": "毎日ゲームセンターで任務をこなし、もらえる引換券を報酬と交換する期間限定イベント。メインストーリー序章・幕間でゲームセンター「GOD FINGER」を開放することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.lunar-decrescent.name": {
     "text": "「月相」-晦",
     "sourceHash": null,
@@ -6603,6 +7791,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.resonium-style-duel.body": {
     "text": "零号ホロウ「枯渇の都」に登場する「決闘」のレゾブレムのスタイル。レゾブレムの分類の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.getemonoryouriajimishi.name": {
+    "text": "ゲテモノ料理味見師",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.getemonoryouriajimishi.summary": {
+    "text": "リナの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.getemonoryouriajimishi.body": {
+    "text": "称号の一つ。リナの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keruberosunokainushi.name": {
+    "text": "ケルベロスの飼い主",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keruberosunokainushi.summary": {
+    "text": "ゲームセンターの「ソウルハウンド」関連アチーブメントで得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.keruberosunokainushi.body": {
+    "text": "称号の一つ。ゲームセンター「GOD FINGER」で「ソウルハウンド」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6801,6 +8025,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kouatsuzetsuenbuutsu.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は現在HPの割合が自分より高い敵への与ダメージを20%、低い敵への与ダメージを10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougaisaikyounojoukyaku.name": {
+    "text": "郊外最強の乗客",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougaisaikyounojoukyaku.summary": {
+    "text": "パイパーの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougaisaikyounojoukyaku.body": {
+    "text": "称号の一つ。パイパーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougainokoutsuuseiriin.name": {
+    "text": "郊外の交通整理員",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougainokoutsuuseiriin.summary": {
+    "text": "ポンペイ戦の特定の行動で得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougainokoutsuuseiriin.body": {
+    "text": "称号の一つ。「ポンペイ」との戦いの第2段階で、フック使用中にパリィ支援を発動してポンペイを転ばせると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7381,6 +8641,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.koohiipooshongakuchouritsu.name": {
+    "text": "コーヒー『ポーション』学-調律",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koohiipooshongakuchouritsu.summary": {
+    "text": "ドライバディスクと助剤のドロップが増えるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koohiipooshongakuchouritsu.body": {
+    "text": "期間中、[[drive-disc|ドライバディスク]]と助剤のドロップが2倍になったイベント。メインストーリー第二章・幕間で「定期掃討」を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koohiipooshongakumogijissen.name": {
+    "text": "コーヒー『ポーション』学-模擬実戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koohiipooshongakumogijissen.summary": {
+    "text": "限定コーヒーで模擬実戦のドロップが増えるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koohiipooshongakumogijissen.body": {
+    "text": "期間中の限定コーヒーを飲むと、[[combat-simulation|模擬実戦]]のドロップが2倍になったイベント。メインストーリー第一章「猫の落とし物」で「模擬実戦」を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.coffee-mate.name": {
     "text": "コーヒー・ラバーズ",
     "sourceHash": null,
@@ -7395,6 +8691,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.coffee-mate.body": {
     "text": "ビデオ屋で扱うコメディのビデオ作品。美しい客とコーヒーマシンが、一杯のコーヒーをきっかけに恋に落ちる話である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudenpurokishishoujushoushiki.name": {
+    "text": "「ゴールデンプロキシ賞」授賞式",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudenpurokishishoujushoushiki.summary": {
+    "text": "「ゴールデンプロキシ賞」の名を冠した期間限定イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.goorudenpurokishishoujushoushiki.body": {
+    "text": "期間限定イベントの一つ。補助資料には遊び方の説明がなく、参加条件と報酬だけが載っている。主な報酬はポリクローム、ゴールデンプロキシ賞。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7543,6 +8857,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kokarinoshugosha.name": {
+    "text": "「虚狩り」の守護者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kokarinoshugosha.summary": {
+    "text": "星見雅の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kokarinoshugosha.body": {
+    "text": "称号の一つ。星見雅の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gokigennataanteeburu.name": {
     "text": "ご機嫌なターンテーブル",
     "sourceHash": null,
@@ -7687,6 +9019,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kodomotachinokouryuuwomimamoritai.name": {
+    "text": "子供たちの交流を見守り隊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kodomotachinokouryuuwomimamoritai.summary": {
+    "text": "毎日解放される依頼をこなすイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kodomotachinokouryuuwomimamoritai.body": {
+    "text": "毎日段階的に解放される依頼を達成して、オマネキボンプや[[boop|ボンプチケット]]などを受け取る期間限定イベント。参加条件は「インターノットレベル30以上かつ、メインストーリーを第二章間章・幕間まで進める」。主な報酬はオマネキボンプ、ボンプチケット。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gohan.name": {
     "text": "ごはん",
     "sourceHash": null,
@@ -7791,6 +9141,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.komandaaninshoubajji.body": {
     "text": "支援タイプの[[agent]]のレベル上限を60まで上げるための素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kororunseichounikki.name": {
+    "text": "コロるん成長日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kororunseichounikki.summary": {
+    "text": "バッテリーの消費で得た「ごはん」でコロるんを育てるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kororunseichounikki.body": {
+    "text": "日課で[[battery-charge|バッテリー]]を使うと手に入る「ごはん」を与えて、コロるんを育てる期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8079,6 +9447,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.workbench.body": {
     "text": "作業台では、ゲーム内の用語解説を確認できる[[proxy|プロキシ]]ノートなどを見られる。特に戦闘ルールは、感覚で遊んでいると分かりにくい点が多く、一度読んでおくとよいと紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakusenkirokufurikaeri.name": {
+    "text": "作戦記録振り返り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakusenkirokufurikaeri.summary": {
+    "text": "パズルを解いて素材を集めるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakusenkirokufurikaeri.body": {
+    "text": "パズルを解いてポリクロームや[[boop|ボンプチケット]]などを集める期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakunootokuisama.name": {
+    "text": "朔のお得意様",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakunootokuisama.summary": {
+    "text": "運勢占いの卦象をすべて集めると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sakunootokuisama.body": {
+    "text": "称号の一つ。「運勢占い」で「卦象集録」の卦象をすべて集めると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8407,6 +9811,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sameshoujoerennonayami.name": {
+    "text": "サメ少女エレンの悩み",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sameshoujoerennonayami.summary": {
+    "text": "エレンを操作してステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sameshoujoerennonayami.body": {
+    "text": "エレンを操作して、段階的に追加されるステージをクリアする戦闘中心の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬は特化氷結チップ、ベテラン調査員の記録、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saragoorudenwiiku.name": {
+    "text": "沙羅ゴールデンウィーク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saragoorudenwiiku.summary": {
+    "text": "毎日開放されるエリアを探索するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saragoorudenwiiku.body": {
+    "text": "毎日段階的に開放されるエリアを探索して報酬を受け取る期間限定イベント。参加条件は「• イベント「沙羅ゴールデンウィーク」期間中、メインストーリー第三章「危うし、高楼の夜」を完了」。主な報酬は金メッキの花信、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.reverb-mark-i.name": {
     "text": "「残響」-Ⅰ型",
     "sourceHash": null,
@@ -8497,6 +9937,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.zankokunaniwashi.name": {
+    "text": "残酷な庭師",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zankokunaniwashi.summary": {
+    "text": "エーテル活性11で凋落花園・苗床をクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zankokunaniwashi.body": {
+    "text": "称号の一つ。エーテル活性11で「凋落花園・苗床」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gash.name": {
     "text": "残痕",
     "sourceHash": null,
@@ -8547,6 +10005,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.zanshin-herb-case.body": {
     "text": "「強攻」の[[specialty|特性]]に対応する[[w-engine]]。Ver.1.4の[[w-engine-channel]]で期間限定で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sandoitchigayattekuru.name": {
+    "text": "サンドイッチがやってくる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sandoitchigayattekuru.summary": {
+    "text": "ルミナスクエアのキッチンカーで働くイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sandoitchigayattekuru.body": {
+    "text": "[[lumina-square|ルミナスクエア]]のキッチンカーで働く期間限定イベント。戦闘はない。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8731,6 +10207,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.jikankanrijutsunomasutaa.name": {
+    "text": "時間管理術のマスター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jikankanrijutsunomasutaa.summary": {
+    "text": "親友とのお出かけで30名の行き先希望イベントを達成すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jikankanrijutsunomasutaa.body": {
+    "text": "称号の一つ。[[hangout|親友とのお出かけ]]で、30名の[[agent|エージェント]]の行き先希望イベントをすべて達成すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.magnetic-storm-alpha.name": {
     "text": "「磁気嵐」-壱式",
     "sourceHash": null,
@@ -8821,6 +10315,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shigotoowarinodaiichikouho.name": {
+    "text": "仕事終わりの第一候補",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shigotoowarinodaiichikouho.summary": {
+    "text": "朱鳶の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shigotoowarinodaiichikouho.body": {
+    "text": "称号の一つ。朱鳶の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shishoukaranootoshidama.name": {
     "text": "師匠からのお年玉",
     "sourceHash": null,
@@ -8889,6 +10401,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.six-shooter.body": {
     "text": "[[stun-specialty]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で[[impact]]を15%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jissentekisenjutsuenshuu.name": {
+    "text": "実戦的戦術演習",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jissentekisenjutsuenshuu.summary": {
+    "text": "新しいVRのステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jissentekisenjutsuenshuu.body": {
+    "text": "新しいVRチャレンジのステージに挑む戦闘型の期間限定イベント。イベント限定のバフを使って戦える。インターノットレベル30以上、かつメインストーリーを第二章間章・幕間まで進めることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9001,6 +10531,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shachounokataude.name": {
+    "text": "社長の片腕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shachounokataude.summary": {
+    "text": "クレタの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shachounokataude.body": {
+    "text": "称号の一つ。クレタの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shadow-crystal-data.name": {
     "text": "シャドウ結晶のデータ",
     "sourceHash": null,
@@ -9033,6 +10581,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shadow-harmony.body": {
     "text": "Ver.1.6の公式更新情報で追加が案内された[[drive-disc]]。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jatonokimochi.name": {
+    "text": "邪兎の気持ち",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jatonokimochi.summary": {
+    "text": "7日間のログインで恒常ガチャ10回分がもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jatonokimochi.body": {
+    "text": "7日間ログインすると、恒常ガチャ10回分にあたる[[master-tape|未加工マスターテープ]]を受け取れたイベント。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9919,6 +11485,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.joojoonomujuuryokunatanken.name": {
+    "text": "ジョージョーの無重力な探検",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joojoonomujuuryokunatanken.summary": {
+    "text": "ラマニアンホロウで怪しいものを調べるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.joojoonomujuuryokunatanken.body": {
+    "text": "ラマニアンホロウを探索し、各マップに現れる「怪しいもの」を調べる期間限定イベント。メインストーリー シーズン2 第一章の任務「舞台裏」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shokyuuijouninshoubajji.name": {
     "text": "初級異常認証バッジ",
     "sourceHash": null,
@@ -10297,6 +11881,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shineriitonohiwotomosu.name": {
+    "text": "新エリー都の火を灯す",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shineriitonohiwotomosu.summary": {
+    "text": "ヒューゴの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shineriitonohiwotomosu.body": {
+    "text": "称号の一つ。ヒューゴの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.new-eridu-defense-force.name": {
     "text": "新エリー都防衛軍",
     "sourceHash": null,
@@ -10311,6 +11913,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.new-eridu-defense-force.body": {
     "text": "[[new-eridu]]の防衛軍。超大型[[hollow|ホロウ]]内での対エーテリアス戦闘などを担い、傘下にオボルス小隊やシルバー小隊がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shineriitomarumarukaimenoohayou.name": {
+    "text": "新エリー都、◯◯回目のおはよう",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shineriitomarumarukaimenoohayou.summary": {
+    "text": "1周年記念イベントで得られた、累計ログイン日数で変わる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shineriitomarumarukaimenoohayou.body": {
+    "text": "称号の一つ。1周年記念イベント「1周年独占放送」で獲得できた。累計ログイン日数が30日以上の場合、日数に応じて称号の内容が変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinougonmajingou.name": {
+    "text": "シン黄金魔神号",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinougonmajingou.summary": {
+    "text": "イアスと黄金魔神号を操作してステージに挑むイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinougonmajingou.body": {
+    "text": "[[eous|イアス]]と黄金魔神号を操作して「探索」や「実戦」のステージをクリアする期間限定イベント。4日間にわたって毎日更新された。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10549,6 +12187,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shintokankoupasupooto.name": {
+    "text": "新都観光パスポート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shintokankoupasupooto.summary": {
+    "text": "7日間のログインで限定ガチャ10回分がもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shintokankoupasupooto.body": {
+    "text": "7日間ログインすると、限定ガチャ10回分にあたる[[encrypted-master-tape|暗号化マスターテープ]]を受け取れたイベント。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinmaionzaroodo.name": {
+    "text": "新米オンザロード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinmaionzaroodo.summary": {
+    "text": "指定のストーリー依頼をこなして報酬を受け取る常設イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinmaionzaroodo.body": {
+    "text": "指定されたストーリー依頼をクリアして報酬を受け取る常設イベント。第2章までで終わり、ベンや音動機などを受け取れる。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。主な報酬はベン、スターライトエンジン、歳月の薄片、デマラ式電池Ⅱ型、フクロノボンプ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.new-proxy-guide.name": {
     "text": "新米プロキシガイド",
     "sourceHash": null,
@@ -10581,6 +12255,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shinmairyouhei.body": {
     "text": "「生物」に分類される[[enemies|敵対ターゲット]]。弱点は炎・物理。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jinmyakumochi.name": {
+    "text": "人脈持ち",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jinmyakumochi.summary": {
+    "text": "ライカンの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jinmyakumochi.body": {
+    "text": "称号の一つ。ライカンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10873,6 +12565,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sutaaraitonaitoosumitsuki.name": {
+    "text": "スターライトナイトお墨付き",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sutaaraitonaitoosumitsuki.summary": {
+    "text": "ビリーの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sutaaraitonaitoosumitsuki.body": {
+    "text": "称号の一つ。ビリーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.starlight-knight-special-edition.name": {
     "text": "スターライトナイト（特別版）",
     "sourceHash": null,
@@ -10999,6 +12709,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.subarashikisakanayadensetsu.name": {
+    "text": "すばらしき魚屋伝説",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.subarashikisakanayadensetsu.summary": {
+    "text": "ログインとバッテリー消費で報酬を受け取るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.subarashikisakanayadensetsu.body": {
+    "text": "ログインと[[battery-charge|バッテリー]]の消費で、毎日最大2回ずつ報酬を受け取れた期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.supeashiirudoseiseiki.name": {
     "text": "スペアシールド生成機",
     "sourceHash": null,
@@ -11071,6 +12799,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.supottoraitoariina.name": {
+    "text": "スポットライトアリーナ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.supottoraitoariina.summary": {
+    "text": "連合・戦線・特戦の3種類のステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.supottoraitoariina.body": {
+    "text": "連合、戦線、特戦の3種類のステージをクリアする戦闘型の期間限定イベント。お試しキャラクターで挑戦でき、特戦ではシードを使えた。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sumiwatarukagayakinonatsu.name": {
+    "text": "澄みわたる輝きの夏！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sumiwatarukagayakinonatsu.summary": {
+    "text": "パネルを入れ替えるパズルのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sumiwatarukagayakinonatsu.body": {
+    "text": "パネルを入れ替えるパズルを解く期間限定イベント。パズルは5日間かけて毎日解放された。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sureddji-hanmaa.name": {
     "text": "スレッジハンマー",
     "sourceHash": null,
@@ -11121,6 +12885,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.seieichousainnobusshibako.body": {
     "text": "エージェントの最上級育成素材が入った容器で、伝説の調査員が辿った数奇な運命がしまわれているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seikanoyumemonogatari.name": {
+    "text": "盛夏の夢物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seikanoyumemonogatari.summary": {
+    "text": "さまざまな遊びでファンタジィ・リゾートを復興する夏のイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seikanoyumemonogatari.body": {
+    "text": "サーフィンやシューティング、釣りなどの遊びをクリアして[[fantasy-resort|ファンタジィ・リゾート]]を復興させる夏の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム、主人公水着スキン。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seiginokikori.name": {
+    "text": "正義の樵夫",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seiginokikori.summary": {
+    "text": "特定の手順で発生する隠しクエスト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seiginokikori.body": {
+    "text": "特定の手順を踏むと発生する隠しクエスト。[[lumina-square|ルミナスクエア]]の交差点で看板を持ったティナに話しかけ、1日後にもう一度話しかけた翌日、ビデオ屋のソファ前のラジオを調べると発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11287,6 +13087,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sekaiichinokyoudai.name": {
+    "text": "世界一の兄弟",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sekaiichinokyoudai.summary": {
+    "text": "アンドーの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sekaiichinokyoudai.body": {
+    "text": "称号の一つ。アンドーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sekigagumi.name": {
     "text": "赤牙組",
     "sourceHash": null,
@@ -11337,6 +13155,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.select-store.body": {
     "text": "一部のS級エージェント、S級音動機や音動機マスターチップを交換できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zeroinchousei.name": {
+    "text": "ゼロイン調整",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zeroinchousei.summary": {
+    "text": "トリガーで動く的を撃つシューティングのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zeroinchousei.body": {
+    "text": "動く[[ethereal|エーテリアス]]の的をトリガーで撃つシューティングのミニゲームの期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11395,6 +13231,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.zerogouhorousaiyakunomewotsumu.name": {
+    "text": "零号ホロウ：災厄の芽を摘む",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zerogouhorousaiyakunomewotsumu.summary": {
+    "text": "大量のバフを受けた4人で戦うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zerogouhorousaiyakunomewotsumu.body": {
+    "text": "エレン、柳、雅、ビリーの4人で、武装などの多くのバフがかかった状態で戦う期間限定イベント。お試し編成でクリアできた。「零号ホロウ・迷いの地」で「戦線掃討」に1回参加することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.panoramic-view-terminal.name": {
     "text": "全域視野端末権限",
     "sourceHash": null,
@@ -11409,6 +13263,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.panoramic-view-terminal.body": {
     "text": "監視カメラから広い視野を得て、対象をスキャンし情報にアクセスできる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenkinmohantenchou.name": {
+    "text": "全勤模範店長",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenkinmohantenchou.summary": {
+    "text": "累計365日ログインすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenkinmohantenchou.body": {
+    "text": "称号の一つ。累計365日ログインすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sengekinopuro.name": {
+    "text": "閃撃のプロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sengekinopuro.summary": {
+    "text": "危局強襲戦で星を7つ獲得すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sengekinopuro.body": {
+    "text": "称号の一つ。[[deadly-assault|危局強襲戦]]で星を7つ獲得すると得られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.senkenshoukinkuikibouei.name": {
+    "text": "先遣賞金-区域防衛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.senkenshoukinkuikibouei.summary": {
+    "text": "区域防衛の報酬が2倍になるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.senkenshoukinkuikibouei.body": {
+    "text": "期間中、[[routine-cleanup|区域防衛]]で手に入る[[drive-disc|ドライバディスク]]などの報酬が2倍になったイベント。2倍になるのは挑戦2回分まで。インターノットレベル21以上で名声昇格任務「プロキシの道！」をクリアし、「区域防衛」が開放された後に参加できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11701,6 +13609,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.soeigyouja.name": {
+    "text": "遡影行者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soeigyouja.summary": {
+    "text": "零号ホロウ・遡影作戦の特定ステージをクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soeigyouja.body": {
+    "text": "称号の一つ。「零号ホロウ・遡影作戦」で「佚を以て労を待つ」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soeisakusen.name": {
+    "text": "遡影作戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soeisakusen.summary": {
+    "text": "特殊な条件の迷いの地に挑む常設イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soeisakusen.body": {
+    "text": "特殊な条件がついた[[lost-void|迷いの地]]に挑んで報酬を受け取る常設イベント。「零号ホロウ・迷いの地」の「戦線掃討・難易度5」を1回クリアすると参加できる。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.soodooofu-shotto-gan.name": {
     "text": "ソードオフショットガン",
     "sourceHash": null,
@@ -11809,6 +13753,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.soreiketeihyoukabasutaazu.name": {
+    "text": "それ行け！低評価バスターズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soreiketeihyoukabasutaazu.summary": {
+    "text": "低評価レビューの掲載可否を審査するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.soreiketeihyoukabasutaazu.body": {
+    "text": "低評価のレビューを掲載するか削除するかを審査する期間限定イベント。どちらを選んでも報酬は受け取れた。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.daato-kessha.name": {
     "text": "ダアト結社",
     "sourceHash": null,
@@ -11823,6 +13785,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.daato-kessha.body": {
     "text": "Ver.3.3時点で詳細がほとんど明かされていない陣営。作中に登場しているメンバーはレミエールのみで、彼女自身も結社をあまり信用していない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daianedeshigatsuiteru.name": {
+    "text": "大姉弟子がついてる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daianedeshigatsuiteru.summary": {
+    "text": "橘福福の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daianedeshigatsuiteru.body": {
+    "text": "称号の一つ。橘福福の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daiichimakudaiichiba.name": {
+    "text": "第一幕、第一場！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daiichimakudaiichiba.summary": {
+    "text": "お題に沿った写真を撮るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daiichimakudaiichiba.body": {
+    "text": "お題に沿った写真を撮って報酬を受け取る期間限定イベント。カメラのフィルター機能を使う。インターノットレベル36以上、かつ特別劇場「ネズミ色のブルース」をクリアすることが参加条件。主な報酬はボンプチケット、ディニー、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11935,6 +13933,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.daiboukennohitofureemu.name": {
+    "text": "大冒険の1フレーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daiboukennohitofureemu.summary": {
+    "text": "パネルをスライドさせるパズルのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daiboukennohitofureemu.body": {
+    "text": "パネルをスライドさせるパズルを解いて報酬を集める期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.taihoroukoudobutokumutai.name": {
     "text": "対ホロウ行動部特務隊",
     "sourceHash": null,
@@ -12043,6 +14059,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tatakaesanjakuhiiroo.name": {
+    "text": "たたかえ！三尺ヒーロー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tatakaesanjakuhiiroo.summary": {
+    "text": "ボンプ「タリー」と夢の世界で戦うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tatakaesanjakuhiiroo.body": {
+    "text": "強力な武装を持つ[[bangboo|ボンプ]]「タリー」と一緒に夢の世界で戦う期間限定イベント。[[lost-void|迷いの地]]を簡単にしたような仕組み。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はプルクラ、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.spectral-gaze.name": {
     "text": "奪魂の瞑目",
     "sourceHash": null,
@@ -12075,6 +14109,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.dasshutonneru.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの会心ダメージを24%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tanakarannanna.name": {
+    "text": "棚から『ンナンナ』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tanakarannanna.summary": {
+    "text": "ログインでボンプチケットがもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tanakarannanna.body": {
+    "text": "期間中のログインで[[boop|ボンプチケット]]を10枚受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12241,6 +14293,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.dansounonazo.name": {
+    "text": "断層の謎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dansounonazo.summary": {
+    "text": "テレビアレイだけで断層を潜り続けるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dansounonazo.body": {
+    "text": "テレビアレイだけで構成されたイベント。最深部を目指して断層を潜り続ける。零号ホロウ「資質試験・外周」クリア後に参加できる。主な報酬はキシドウボンプ、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.dantaishashutsu.name": {
     "text": "弾体射出",
     "sourceHash": null,
@@ -12291,6 +14361,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.chiankanshoutai.body": {
     "text": "完全武装で慌しく先を急いでいる治安官チームで、迷惑をかけてこない治安官はいい治安官だとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankannoichinichi.name": {
+    "text": "治安官の一日",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankannoichinichi.summary": {
+    "text": "治安官の仕事を体験するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankannoichinichi.body": {
+    "text": "毎日段階的に開放される治安官の仕事を体験する期間限定イベント。インターノットレベル36以上、かつ特別劇場「ネズミ色のブルース」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankanhosa.name": {
+    "text": "治安完補佐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankanhosa.summary": {
+    "text": "青衣の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiankanhosa.body": {
+    "text": "称号の一つ。青衣の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12385,6 +14491,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.chibikkokishinodaitotsugeki.name": {
+    "text": "ちびっ子騎士の大突撃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chibikkokishinodaitotsugeki.summary": {
+    "text": "ボンプの写真撮影や動画クイズのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chibikkokishinodaitotsugeki.body": {
+    "text": "[[bangboo|ボンプ]]の写真を撮ったり、動画の内容に関するクイズに答えたりして報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.resonium-style-ignite.name": {
     "text": "[着火]",
     "sourceHash": null,
@@ -12417,6 +14541,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.chuusenken.body": {
     "text": "ヒューゴがくれた抽選券で、どんなものが当たるのかは分からないとされる。パエトーンの軌跡に関わる品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukikankougaido.name": {
+    "text": "澄輝観光ガイド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukikankougaido.summary": {
+    "text": "澄輝坪周辺の探索要素を紹介するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukikankougaido.body": {
+    "text": "新エリア[[failume-heights|澄輝坪]]の周辺にある探索要素を紹介する期間限定イベント。メインストーリー シーズン2 第一章「雲霞の行き着く処」を解放後に参加できる。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukinookurimono.name": {
+    "text": "澄輝の贈り物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukinookurimono.summary": {
+    "text": "累計7日のログインで暗号化マスターテープがもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukinookurimono.body": {
+    "text": "累計7日ログインすると[[encrypted-master-tape|暗号化マスターテープ]]を10本受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12853,6 +15013,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tsudoebuiaarushikenribenjikeikaku.name": {
+    "text": "集えVR試験リベンジ計画",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsudoebuiaarushikenribenjikeikaku.summary": {
+    "text": "縦スクロールの弾幕シューティングを遊ぶイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tsudoebuiaarushikenribenjikeikaku.body": {
+    "text": "縦スクロールの弾幕シューティングのミニゲームを遊ぶ期間限定イベント。戦闘がないため、始めたばかりでもクリアしやすい。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はドンカツエコー、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tsumi-toraeru-rogoku.name": {
     "text": "罪捕らえる牢獄",
     "sourceHash": null,
@@ -13015,6 +15193,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.deetakenshoumogijissen.name": {
+    "text": "データ懸賞-模擬実戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deetakenshoumogijissen.summary": {
+    "text": "模擬実戦の報酬が2倍になるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.deetakenshoumogijissen.body": {
+    "text": "期間中、[[combat-simulation|模擬実戦]]の報酬が2倍になったイベント。対象は1日あたりエネミーカード5枚まで。メインストーリー第一章「猫の落とし物」で「模擬実践」を開放することが参加条件。主な報酬は特化着火チップ、高級撃破認証バッジ、ディニー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.deetasuteeshon.name": {
     "text": "データステーション",
     "sourceHash": null,
@@ -13101,6 +15297,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.tegoro-na-renga.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は連携スキルの与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dejitarusenjounosouran.name": {
+    "text": "デジタル戦場の騒乱",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dejitarusenjounosouran.summary": {
+    "text": "新しいVRのステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dejitarusenjounosouran.body": {
+    "text": "新しいVRチャレンジのステージに挑む戦闘型の期間限定イベント。イベント限定のバフを使って戦える。インターノットレベル15以上かつ、エージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dejitaruhebitsukai.name": {
+    "text": "デジタル蛇使い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dejitaruhebitsukai.summary": {
+    "text": "ゲームセンターの「スネークデュエル」関連アチーブメントで得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dejitaruhebitsukai.body": {
+    "text": "称号の一つ。ゲームセンター「GOD FINGER」で「スネークデュエル」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13357,6 +15589,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tensaikisekibonpuchippu.name": {
+    "text": "天才！奇跡！ボンプチップ！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tensaikisekibonpuchippu.summary": {
+    "text": "オートチェス系のボンプのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tensaikisekibonpuchippu.body": {
+    "text": "オートチェス系のイベントで、Ver.3.0から常設のイベントとして遊べるようになった。メインストーリー シーズン3第一章「天の算枢」にて「ボンピューター」を解放することが参加条件。主な報酬はポリクローム、名刺「明日があるから」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.denshi-toochi.name": {
     "text": "電子トーチ",
     "sourceHash": null,
@@ -13371,6 +15621,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.denshi-toochi.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は炎属性ダメージの会心ダメージを20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenjihahisuishou.name": {
+    "text": "展示は非推奨",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenjihahisuishou.summary": {
+    "text": "3か所の禁止マークを調べると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenjihahisuishou.body": {
+    "text": "称号の一つ。[[port-elpis|ポート・エルピス]]、[[reverb-arena|リバーブ・アリーナ]]、H.A.N.D.本部にある3つの禁止マークを調べると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13425,6 +15693,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.celestial-nexus.body": {
     "text": "[[roscaelifer|ロスカリファ]]に関わる存在。Ver.3.4の物語では、黒幕の出現によってロスカリファが存亡を賭けた決戦を迎える中、この嵐が天の算枢の運命をどう変えていくのかが焦点の一つとなる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tennosansuuzukan.name": {
+    "text": "天の算枢図鑑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tennosansuuzukan.summary": {
+    "text": "ロスカリファで追加された要素を体験するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tennosansuuzukan.body": {
+    "text": "[[roscaelifer|ロスカリファ]]で追加された新しい要素を体験しながら、探索のついでに報酬を受け取れる期間限定イベント。メインストーリー シーズン3第一章「ある夢に遊ぶ者の告白」を解放することが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14095,6 +16381,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.dokodemogurume.name": {
+    "text": "どこでもグルメ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dokodemogurume.summary": {
+    "text": "キッチンカーで注文取りや配達をするイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dokodemogurume.body": {
+    "text": "キッチンカーを手伝って注文を取ったり配達したりする期間限定イベント。以前の「サンドイッチがやってくる」と同じ仕組み。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tozasaretadoaangoukakii.name": {
     "text": "閉ざされたドア-暗号化キー",
     "sourceHash": null,
@@ -14491,6 +16795,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tokkyuuryourininnoshokkaku.name": {
+    "text": "特級料理人の食客",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkyuuryourininnoshokkaku.summary": {
+    "text": "潘引壺の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tokkyuuryourininnoshokkaku.body": {
+    "text": "称号の一つ。潘引壺の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.totsugekihouhei.name": {
     "text": "突撃砲兵",
     "sourceHash": null,
@@ -14869,6 +17191,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nagareyukuhikarinokiroku.name": {
+    "text": "流れゆく光の記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nagareyukuhikarinokiroku.summary": {
+    "text": "葉瞬光と新エリー都の各地を巡るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nagareyukuhikarinokiroku.body": {
+    "text": "葉瞬光と一緒に[[new-eridu|新エリー都]]の各地を巡る期間限定イベント。フラワーアレンジメントや映画などの遊びがある。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.naguriya.name": {
     "text": "殴り屋",
     "sourceHash": null,
@@ -14941,6 +17281,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.natsuwoounamiorishimotourai.name": {
+    "text": "夏を追う波、折しも到来",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.natsuwoounamiorishimotourai.summary": {
+    "text": "潮干狩りやお土産販売のミニゲームを遊ぶ夏のイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.natsuwoounamiorishimotourai.body": {
+    "text": "潮干狩りやお土産販売などのミニゲームを遊んで報酬を集める期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.7710-and-its-cat.name": {
     "text": "7710と彼の猫",
     "sourceHash": null,
@@ -14991,6 +17349,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.starlight-engine-replica.body": {
     "text": "「強攻」の[[specialty|特性]]に対応する[[w-engine]]。Ver.3.2の[[w-engine-channel]]で受信確率アップの対象になった。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nanbaawanreesaaaakeedoban.name": {
+    "text": "NO.1レーサー・アーケード版",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nanbaawanreesaaaakeedoban.summary": {
+    "text": "ゲームセンターの「マッハ25」関連アチーブメントで得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nanbaawanreesaaaakeedoban.body": {
+    "text": "称号の一つ。ゲームセンターで「マッハ25」関連のアチーブメントをすべて達成し、称号の報酬を受け取ると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15121,6 +17497,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ningyougekinokankyaku.name": {
+    "text": "人形劇の観客",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ningyougekinokankyaku.summary": {
+    "text": "エーテル活性12で戦線掃討・難易度6をクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ningyougekinokankyaku.body": {
+    "text": "称号の一つ。エーテル活性12で「戦線掃討・難易度6」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.nunchaku.name": {
     "text": "ヌンチャク",
     "sourceHash": null,
@@ -15153,6 +17547,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.neonkoora.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はフィールド入場時、ランダムなエージェント1名のエネルギーを100%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.negaigakiramekuhi.name": {
+    "text": "願いがきらめく日",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.negaigakiramekuhi.summary": {
+    "text": "イアスのダンスバトルやアクションのミニゲームを遊ぶイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.negaigakiramekuhi.body": {
+    "text": "[[eous|イアス]]を着替えさせてダンスバトルをしたり、アクション型のミニゲームを遊んだりするイベント。報酬でニコのコスチュームがもらえた。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15283,6 +17695,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nottoaroon.name": {
+    "text": "ノット・アローン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nottoaroon.summary": {
+    "text": "ゲームセンターの新作として登場したゲームのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nottoaroon.body": {
+    "text": "ゲームセンターの新作として登場したゲームのイベント。小さな旅人となり、道中の仲間と敵を倒しながら、ステージごとにランダムなアイテムを集める。参加条件は「インターノットレベル15以上、・エージェント秘話「ホロウ：インポッシブル」をクリア」。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.baacharumatatabi.name": {
+    "text": "バーチャルマタタビ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.baacharumatatabi.summary": {
+    "text": "猫又の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.baacharumatatabi.body": {
+    "text": "称号の一つ。猫又の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bardic-needle.name": {
     "text": "バーディック・ニードル",
     "sourceHash": null,
@@ -15297,6 +17745,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bardic-needle.body": {
     "text": "六分街にある楽器店で、ドライバディスクの調律が行える店である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.baanisunookini.name": {
+    "text": "バーニスのお気に",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.baanisunookini.summary": {
+    "text": "バーニスの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.baanisunookini.body": {
+    "text": "称号の一つ。バーニスの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15409,6 +17875,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.haitatsunekohatsuraiyo.name": {
+    "text": "配達ネコはつらいよ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haitatsunekohatsuraiyo.summary": {
+    "text": "毎日更新されるストーリーを読むイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haitatsunekohatsuraiyo.body": {
+    "text": "毎日更新されるストーリーを読む期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hifi-genban.name": {
     "text": "Hi-Fi原盤",
     "sourceHash": null,
@@ -15499,6 +17983,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.paetoontteittanoni.name": {
+    "text": "「パエトーン」って言ったのに",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.paetoontteittanoni.summary": {
+    "text": "「11号」の信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.paetoontteittanoni.body": {
+    "text": "称号の一つ。「11号」の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.phaethons-melody.name": {
     "text": "「パエトーン」の歌",
     "sourceHash": null,
@@ -15517,6 +18019,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.paetoonnokikan.name": {
+    "text": "「パエトーン」の帰還",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.paetoonnokikan.summary": {
+    "text": "インターノットレベル60で得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.paetoonnokikan.body": {
+    "text": "称号の一つ。[[proxy-level|インターノットレベル]]が60に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hagatame.name": {
     "text": "歯固め",
     "sourceHash": null,
@@ -15531,6 +18051,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hagatame.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプの攻撃が敵に命中するとエージェントのその敵への与ダメージを10秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haganenotamashiiougonnokizuna.name": {
+    "text": "「鋼の魂、黄金の絆」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haganenotamashiiougonnokizuna.summary": {
+    "text": "メカに乗って戦うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haganenotamashiiougonnokizuna.body": {
+    "text": "メカに乗って戦う期間限定イベント。モジュールやパーツを解放してメカを強くしていく。メインストーリー第二章「ホロウの中心で…を叫んだ？」で「黒雁街跡地」を開放し、アンドーとグレースの依頼を達成することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15679,6 +18217,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hajikeropinboorunaito.name": {
+    "text": "弾けろピンボールナイト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hajikeropinboorunaito.summary": {
+    "text": "ピンボールで敵を倒していくイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hajikeropinboorunaito.body": {
+    "text": "ピンボールで敵を倒す期間限定イベント。ボールごとのスキルやステージの仕掛けを使って攻略する。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム、イベント限定主人公アクセサリー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hashakangeinoutage.name": {
+    "text": "「覇者」歓迎の宴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hashakangeinoutage.summary": {
+    "text": "荒れたダイナーを従業員として立て直すイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hashakangeinoutage.body": {
+    "text": "荒れ果てたダイナーを立て直すため、従業員として働くイベント。[[sons-of-calydon|カリュドーンの子]]の[[agent|エージェント]]にも会える。メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hashashinshokutaiponpei.name": {
     "text": "「覇者侵蝕体・ポンペイ」",
     "sourceHash": null,
@@ -15693,6 +18267,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hashashinshokutaiponpei.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は炎。耐性は電気。資料上の陣営は「侵蝕体」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hashanomabudachi.name": {
+    "text": "覇者のマブダチ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hashanomabudachi.summary": {
+    "text": "シーザーの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hashanomabudachi.body": {
+    "text": "称号の一つ。シーザーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharikagayakudaishingeki.name": {
+    "text": "パシャリ！輝く大進撃！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharikagayakudaishingeki.summary": {
+    "text": "戦闘中にお題に合う写真を撮るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharikagayakudaishingeki.body": {
+    "text": "戦闘中にお題に合った写真を撮って報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharibuiaarudaisakusen.name": {
+    "text": "パシャリVR大作戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharibuiaarudaisakusen.summary": {
+    "text": "戦闘中に条件を満たす写真を撮るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharibuiaarudaisakusen.body": {
+    "text": "戦闘中に条件を満たした写真を撮ってポイントを集める期間限定イベント。ポイントが一定に達すると報酬を受け取れた。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharihoroukisha.name": {
+    "text": "パシャリ！ホロウ記者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharihoroukisha.summary": {
+    "text": "戦闘中にお題に合う写真を撮るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.pasharihoroukisha.body": {
+    "text": "戦闘中にお題に合った写真を撮って報酬を受け取る期間限定イベント。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15985,6 +18631,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hanakotobanihimetaomoi.name": {
+    "text": "花言葉に秘めた想い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanakotobanihimetaomoi.summary": {
+    "text": "フラワーショップの代理店長として経営するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanakotobanihimetaomoi.body": {
+    "text": "フラワーショップの代理店長として店を切り盛りするイベント。客の要望に合わせて花の種類や鉢を選ぶ。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬はサビザンボンプ、ポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.baniirekku.name": {
     "text": "バニーレック",
     "sourceHash": null,
@@ -16165,6 +18829,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.harunoeizouninosete.name": {
+    "text": "春の映像に乗せて",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.harunoeizouninosete.summary": {
+    "text": "条件に合う写真を撮るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.harunoeizouninosete.body": {
+    "text": "指定された条件を満たす写真を撮る期間限定イベント。戦闘はない。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ballet-twins.name": {
     "text": "バレエツインズ",
     "sourceHash": null,
@@ -16309,6 +18991,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hanbaagaayorishitashii.name": {
+    "text": "ハンバーガーより親しい",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanbaagaayorishitashii.summary": {
+    "text": "アンビーの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanbaagaayorishitashii.body": {
+    "text": "称号の一つ。アンビーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.grill-owisp.name": {
     "text": "燔火の朧夜",
     "sourceHash": null,
@@ -16431,6 +19131,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.reel-projector.body": {
     "text": "[[defense]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で[[impact]]を15%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hikarinagarurugekkon.name": {
+    "text": "光流るる月痕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hikarinagarurugekkon.summary": {
+    "text": "特殊なバフを選んで月城柳で戦うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hikarinagarurugekkon.body": {
+    "text": "特殊なバフを選んで月城柳で戦い、報酬のメダルをアイテムと交換する期間限定イベント。参加条件は「インターノットレベル20以上で参加可能」。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16561,6 +19279,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hibikiausenritsu.name": {
+    "text": "響き合う旋律",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hibikiausenritsu.summary": {
+    "text": "アストラを操作してステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hibikiausenritsu.body": {
+    "text": "アストラを操作して、段階的に追加されるステージをクリアする戦闘中心の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬は特化エーテルチップ、ベテラン調査員の記録、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bimisokkouenajiizerii.name": {
     "text": "「美味速攻」エナジーゼリー",
     "sourceHash": null,
@@ -16629,6 +19365,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.omnimunze.body": {
     "text": "徳豊質店だけで使えるメダル。飲茶仙で手に入り、報酬と交換する。Ver.2.0で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyakutenmantenmisurabitto.name": {
+    "text": "100点満点ミス・ラビット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyakutenmantenmisurabitto.summary": {
+    "text": "毎日の試練をこなして報酬を受け取るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hyakutenmantenmisurabitto.body": {
+    "text": "毎日「クランプスの黒枝」がもたらす試練を受けて報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16867,6 +19621,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.buiaarukikyokukyoushuusen.name": {
+    "text": "VR危局強襲戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaarukikyokukyoushuusen.summary": {
+    "text": "連合・戦線・特戦の3種類のステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaarukikyokukyoushuusen.body": {
+    "text": "連合、戦線、特戦の3種類のステージをクリアする戦闘型の期間限定イベント。お試しキャラクターで挑戦でき、特戦ではイーシェンとフーフーを使えた。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.vr-test-machine.name": {
     "text": "VRテスト機",
     "sourceHash": null,
@@ -16881,6 +19653,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.vr-test-machine.body": {
     "text": "1章「猫の落とし物」の進行中に解放される設備。自由訓練や特化訓練が行える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaarurankingusoudatsusen.name": {
+    "text": "VRランキング争奪戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaarurankingusoudatsusen.summary": {
+    "text": "連合・戦線・演武の3種類のステージに挑む戦闘イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buiaarurankingusoudatsusen.body": {
+    "text": "連合、戦線、演武の3種類のステージをクリアする戦闘型の期間限定イベント。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16975,6 +19765,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.fuuunkyokainessen.name": {
+    "text": "風雲・虚界熱戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuuunkyokainessen.summary": {
+    "text": "特殊なバフのもとで戦うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuuunkyokainessen.body": {
+    "text": "特殊なバフがかかった状態で戦う期間限定イベント。トリガー、0号アンビー、プルクラをお試し編成で使えた。インターノットレベル22以上、かつメインストーリー第二章で「エキスパート挑戦」を開放することが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.weathering.name": {
     "text": "風化",
     "sourceHash": null,
@@ -17007,6 +19815,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.fuusatsu-skill.body": {
     "text": "一部の敵が使用するスキルで、[[eigyo|鋭御]]特性の[[counter-assist|カウンター支援]]によって押し返し、無効化できるものがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buutopiawotasuketai.name": {
+    "text": "ブートピアを助け隊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buutopiawotasuketai.summary": {
+    "text": "イアスを操作して戦闘と探索を行う大規模イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.buutopiawotasuketai.body": {
+    "text": "[[eous|イアス]]を操作して戦ったりマップを探索したりしながら装備を集める、規模の大きな期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuundehanai.name": {
+    "text": "フウンではない",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuundehanai.summary": {
+    "text": "フウンの幸運スポットで3回連続幸運になると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuundehanai.body": {
+    "text": "称号の一つ。フウンの「『幸運』スポット」を利用して、3回続けて幸運に恵まれると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17295,6 +20139,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.futsuunokouseki.body": {
     "text": "ホロウのTVアレイモードに登場する要素。坑道内の障害物。削岩機で破壊できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.butchaawohofurumono.name": {
+    "text": "ブッチャーを屠る者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.butchaawohofurumono.summary": {
+    "text": "デッドエンドブッチャーをブレイク以外で跪かせると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.butchaawohofurumono.body": {
+    "text": "称号の一つ。ブレイク以外の方法で「デッドエンドブッチャー」を跪かせると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17803,6 +20665,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.purokishikaiseinokaidan.name": {
+    "text": "プロ起死回生の階段",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purokishikaiseinokaidan.summary": {
+    "text": "インターノットレベルを上げるとガチャの資源がもらえる常設イベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purokishikaiseinokaidan.body": {
+    "text": "[[proxy-level|インターノットレベル]]を指定のレベルまで上げるごとに報酬がもらえる常設イベント。レベル30までで、合計でガチャ50回分にあたる。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。主な報酬は未加工マスターテープ、ボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hollow-investigator-handbook.name": {
     "text": "プロキシガイド",
     "sourceHash": null,
@@ -17875,6 +20755,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.furokunoerii.name": {
+    "text": "付録のエリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furokunoerii.summary": {
+    "text": "ニューススタンドのパズルを解くイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.furokunoerii.body": {
+    "text": "ニューススタンドで挑戦できるパズルを解き、ポリクロームや名刺などを受け取る期間限定イベント。参加条件は「インターノットレベル15以上、・エージェント秘話「ホロウ：インポッシブル」をクリア」。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.frost-crescent.name": {
     "text": "フロスト・クレセント",
     "sourceHash": null,
@@ -17911,6 +20809,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.purotoisshoniboromouke.name": {
+    "text": "プロと一緒にボロ儲け",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purotoisshoniboromouke.summary": {
+    "text": "ニコの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purotoisshoniboromouke.body": {
+    "text": "称号の一つ。ニコの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.proto-punk.name": {
     "text": "プロト・パンク",
     "sourceHash": null,
@@ -17929,6 +20845,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.puronoafutaasaabisu.name": {
+    "text": "プロのアフターサービス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.puronoafutaasaabisu.summary": {
+    "text": "円が重なる瞬間にタップするミニゲームのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.puronoafutaasaabisu.body": {
+    "text": "円が重なるところでタイミングよくタップするミニゲームの期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル・上」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purofairutamashiinogahaku.name": {
+    "text": "プロファイル、魂の画伯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purofairutamashiinogahaku.summary": {
+    "text": "カチコミボンプが指定する人物を連れていくイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purofairutamashiinogahaku.body": {
+    "text": "[[baddieboo|カチコミボンプ]]が指定する人物に話しかけて連れていく期間限定イベント。会話だけで終わるため短時間で遊べる。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.funshitsushitaondouki.name": {
     "text": "紛失した音動機",
     "sourceHash": null,
@@ -17943,6 +20895,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.funshitsushitaondouki.body": {
     "text": "ホビーショップが紛失した音動機の一つで、早くスージーに返してあげることが求められる。探索依頼に関わる品。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funsouwoowaraserumono.name": {
+    "text": "紛争を終わらせる者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funsouwoowaraserumono.summary": {
+    "text": "式輿防衛戦の紛争ノード第八防衛線をクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funsouwoowaraserumono.body": {
+    "text": "称号の一つ。[[shiyu-defense|式輿防衛戦]]で紛争ノードの第八防衛線をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18069,6 +21039,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.beteranchousainnobusshibako.body": {
     "text": "エージェントの上級育成素材が入った容器で、頭脳を活かすための説明書が入っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beterantozanka.name": {
+    "text": "ベテラン登山家",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beterantozanka.summary": {
+    "text": "疑似的激戦試練で第25階に到達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.beterantozanka.body": {
+    "text": "称号の一つ。「疑似的激戦試練」で第25階に到達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18433,6 +21421,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.boushokukinshi.name": {
+    "text": "暴食禁止",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boushokukinshi.summary": {
+    "text": "スネーク・デュエルの2対2マルチプレイでポイントを稼ぐイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boushokukinshi.body": {
+    "text": "ゲームセンターの「スネーク・デュエル」で2対2のマルチプレイを行い、稼いだポイントを報酬と交換する期間限定イベント。参加条件は「インターノットレベル15以上かつ、エージェント依頼「紅への誘い」クリア」。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.housoukaishi.name": {
+    "text": "放送開始",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.housoukaishi.summary": {
+    "text": "7日間のログインで限定ガチャ10回分がもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.housoukaishi.body": {
+    "text": "7日間ログインすると、限定ガチャ10回分にあたる[[encrypted-master-tape|暗号化マスターテープ]]を受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.houden-guroobu.name": {
     "text": "放電グローブ",
     "sourceHash": null,
@@ -18537,6 +21561,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hoshi-no-hi.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果は防御力を強化する。4セット効果は会心率を高め、炎属性の鋭撃ダメージが敵の防御力を一部無視するようになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hoshiboshinokiramekuchi.name": {
+    "text": "星々のきらめく地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hoshiboshinokiramekuchi.summary": {
+    "text": "対ホロウ六課の資料や報酬を受け取れたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hoshiboshinokiramekuchi.body": {
+    "text": "対ホロウ六課に関する資料や報酬、[[boop|ボンプチケット]]を受け取れた期間限定のコンテンツ。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18663,6 +21705,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hopuritaichikuenekata.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は炎。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hoburingukuroukibunroku.name": {
+    "text": "ホブリングクロウ奇聞録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hoburingukuroukibunroku.summary": {
+    "text": "住民の依頼をこなし、真相に合う選択肢を選ぶイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hoburingukuroukibunroku.body": {
+    "text": "住民たちの依頼を達成し、その真相について正しい選択肢を選んでいく期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19027,6 +22087,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bonpuchanboueigunnishigan.name": {
+    "text": "ボンプちゃん、防衛軍に志願！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuchanboueigunnishigan.summary": {
+    "text": "ボンプを配置してエーテリアスを倒すタワーディフェンスのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpuchanboueigunnishigan.body": {
+    "text": "[[bangboo|ボンプ]]をマスに配置して[[ethereal|エーテリアス]]を倒す、タワーディフェンス形式の期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はセイケンボンプ、アクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpudegoo.name": {
+    "text": "ボンプでGO！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpudegoo.summary": {
+    "text": "ボンプ同士でアスレチックの順位を競うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpudegoo.body": {
+    "text": "[[bangboo|ボンプ]]同士でアスレチックに挑み、順位を競う期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bangboo-drone.name": {
     "text": "ボンプドローン",
     "sourceHash": null,
@@ -19059,6 +22155,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bonpunonuigurumi.body": {
     "text": "ローナの荷物を届けたことでもらったお礼の品で、縫い目は少々粗いがボンプの雰囲気はしっかり再現されているとされる。イベントで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpunorougoku.name": {
+    "text": "ボンプの牢獄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpunorougoku.summary": {
+    "text": "特定の手順で発生する隠しクエスト。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpunorougoku.body": {
+    "text": "特定の手順を踏むと発生する隠しクエスト。[[inter-knot|インターノット]]レベル42に達したあと、朝に[[lumina-square|ルミナスクエア]]の地下鉄入口前にいるアビゲイルに話しかけ、歩行者エリア付近の調査員フィリアと話す。もう一度アビゲイル、フィリアの順に話しかけると発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpubaasasueeteriasu.name": {
+    "text": "ボンプVSエーテリアス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpubaasasueeteriasu.summary": {
+    "text": "基地に来るエーテリアスをボンプで防ぐタワーディフェンス。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpubaasasueeteriasu.body": {
+    "text": "「基地」に入ってくる[[ethereal|エーテリアス]]を、配置した[[bangboo|ボンプ]]で倒して防ぐタワーディフェンス形式のミニゲームのイベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19243,6 +22375,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.majonodeshi.name": {
+    "text": "魔女の弟子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.majonodeshi.summary": {
+    "text": "グレースの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.majonodeshi.body": {
+    "text": "称号の一つ。グレースの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.masutaapiisu.name": {
+    "text": "マスターピース",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.masutaapiisu.summary": {
+    "text": "一部のコーヒーとラーメンが無料になったイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.masutaapiisu.body": {
+    "text": "期間中、一部のコーヒーとラーメンが無料になったイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mach-25.name": {
     "text": "マッハ25",
     "sourceHash": null,
@@ -19275,6 +22443,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.matsuri-you-no-gongu.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はブレイク状態から回復した敵の攻撃力を30秒間15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuronosenki.name": {
+    "text": "末路の鮮旗",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuronosenki.summary": {
+    "text": "激戦試練：末路の第100階をクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuronosenki.body": {
+    "text": "称号の一つ。「激戦試練：末路」の第100階をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuronosenpou.name": {
+    "text": "末路の先鋒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuronosenpou.summary": {
+    "text": "激戦試練：末路の第40階をクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuronosenpou.body": {
+    "text": "称号の一つ。「激戦試練：末路」の第40階をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19401,6 +22605,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.marionettoburakkubeeru.body": {
     "text": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mantenkaadokorekutaa.name": {
+    "text": "満点カードコレクター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mantenkaadokorekutaa.summary": {
+    "text": "模擬実戦のドロップが増えるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mantenkaadokorekutaa.body": {
+    "text": "期間中、[[combat-simulation|模擬実戦]]のドロップが毎日1回2倍になり、クリアで追加の報酬も受け取れたイベント。メインストーリー第一章「猫の落とし物」で「模擬実践」を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20071,6 +23293,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.myuujikkufurenjii.name": {
+    "text": "ミュージックフレンジー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.myuujikkufurenjii.summary": {
+    "text": "音楽に合わせてボタンを押すリズムゲームのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.myuujikkufurenjii.body": {
+    "text": "音楽に合わせてタイミングよくボタンを押すリズムゲームの期間限定イベント。一定のスコアで報酬を受け取れた。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム、名刺「ミュージックフレンジー」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.miritariibuutsu.name": {
     "text": "ミリタリーブーツ",
     "sourceHash": null,
@@ -20161,6 +23401,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.mujinnokyoumade.name": {
+    "text": "無人の境まで",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mujinnokyoumade.summary": {
+    "text": "エーテル活性9で戦線掃討・難易度5をクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mujinnokyoumade.body": {
+    "text": "称号の一つ。エーテル活性9で「戦線掃討・難易度5」をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.muhaichanpionnoshinyuu.name": {
+    "text": "無敗チャンピオンの親友",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.muhaichanpionnoshinyuu.summary": {
+    "text": "ライトの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.muhaichanpionnoshinyuu.body": {
+    "text": "称号の一つ。ライトの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.muhainochanpion.name": {
+    "text": "無敗のチャンピオン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.muhainochanpion.summary": {
+    "text": "ライトで横スクロールの戦闘を行うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.muhainochanpion.body": {
+    "text": "ライトを操作して横スクロール画面で戦う期間限定イベント。メダルを報酬と交換できた。参加条件は「インターノットレベル20以上で参加可能」。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sleepwalkerboo.name": {
     "text": "ムユウノボンプ",
     "sourceHash": null,
@@ -20211,6 +23505,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.dark-dungeon-survival.body": {
     "text": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のVer.3.4新シーズン。参加すると[[polychrome|ポリクローム]]やアイコン、新たなアクセサリーなどの報酬を獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meidoshashinkameraman.name": {
+    "text": "メイド写真カメラマン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meidoshashinkameraman.summary": {
+    "text": "カリンの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.meidoshashinkameraman.body": {
+    "text": "称号の一つ。カリンの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20359,6 +23671,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.menitomaruanata.name": {
+    "text": "目に留まるあなた",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.menitomaruanata.summary": {
+    "text": "トリガーの信頼度がランク4に達すると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.menitomaruanata.body": {
+    "text": "称号の一つ。トリガーの[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.meme.name": {
     "text": "メメ",
     "sourceHash": null,
@@ -20395,6 +23725,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.moukenchuui.name": {
+    "text": "猛犬注意",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.moukenchuui.summary": {
+    "text": "ソウルハウンドⅢの4人マルチプレイでポイントを稼ぐイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.moukenchuui.body": {
+    "text": "ゲームセンターの「ソウルハウンドⅢ」で4人のマルチプレイを行い、稼いだポイントを報酬と交換する期間限定イベント。インターノットレベル15以上、かつエージェント依頼「紅への誘い」を達成することが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tusks-of-fury.name": {
     "text": "猛進するキバ",
     "sourceHash": null,
@@ -20427,6 +23775,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.angels-of-delusion.body": {
     "text": "公式キャラクター一覧で、アリアや千夏が所属する陣営として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mousouenjerutokkunchuu.name": {
+    "text": "妄想エンジェル、特訓中！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mousouenjerutokkunchuu.summary": {
+    "text": "コーチとして「エンジェル」たちを特訓するイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mousouenjerutokkunchuu.body": {
+    "text": "コーチとして「エンジェル」たちの毎日のトレーニング内容を決め、能力を上げて毎週のテストに合格させる期間限定イベント。インターノットレベル20以上、かつメインストーリー第1章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20629,6 +23995,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.mondaiheishinohoshuujugyou.name": {
+    "text": "問題兵士の補習授業",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mondaiheishinohoshuujugyou.summary": {
+    "text": "シードとオルペウスで特殊な戦闘を行うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mondaiheishinohoshuujugyou.body": {
+    "text": "シードとオルペウスで特殊な戦闘を行う期間限定イベント。仕掛けを使ってフィールドの敵を倒す。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はボンプチケット、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.yakyuu-batto.name": {
     "text": "野球バット",
     "sourceHash": null,
@@ -20643,6 +24027,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.yakyuu-batto.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は通常攻撃の与えるブレイク値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yakusokusaretamasayume.name": {
+    "text": "約束された正夢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yakusokusaretamasayume.summary": {
+    "text": "パネルを合体させて大きな数字を作るパズルのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yakusokusaretamasayume.body": {
+    "text": "パネルを動かして合体させ、大きな数字を作るパズルの期間限定イベント。電気代を稼いで仲間を助ける設定になっている。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を解放することが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20791,6 +24193,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.yuureisennodaibouken.name": {
+    "text": "幽霊船の大冒険",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuureisennodaibouken.summary": {
+    "text": "アリスで横スクロールの戦闘を行うイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yuureisennodaibouken.body": {
+    "text": "アリスを操作して横スクロールの戦闘を行う期間限定イベント。独自のバフや支援キャラクターの仕組みがある。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.booltergeist.name": {
     "text": "ユウレイボンプ",
     "sourceHash": null,
@@ -20877,6 +24297,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.wish-bottle.body": {
     "text": "イベント「夢追うボトル物語」で使うアイテム。毎日の初回ログインやバッテリーの消費で手に入る、ガラス瓶とコルク栓の品である。Ver.2.2で登場した。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yumeoubotorumonogatari.name": {
+    "text": "夢追うボトル物語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yumeoubotorumonogatari.summary": {
+    "text": "願いを込めたボトルを海に投げるイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yumeoubotorumonogatari.body": {
+    "text": "[[fantasy-resort|ファンタジィ・リゾート]]でかもめちゃんを見つけ、願いを込めたボトルを海に投げて海神からの返事を待つ期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21093,6 +24531,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.youkeikaimarionetto.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。資料上の陣営は「エーテルの異形」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yokattapuu.name": {
+    "text": "よかったぷ～！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yokattapuu.summary": {
+    "text": "にゃんきち長官に信頼される模範市民になると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yokattapuu.body": {
+    "text": "称号の一つ。にゃんきち長官から信頼される模範市民になると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21997,6 +25453,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.roppungaikaranookurimono.name": {
+    "text": "六分街からの贈り物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.roppungaikaranookurimono.summary": {
+    "text": "7日間のログインで限定ガチャ10回分がもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.roppungaikaranookurimono.body": {
+    "text": "7日間ログインすると、限定ガチャ10回分にあたる[[encrypted-master-tape|暗号化マスターテープ]]を受け取れたイベント。インターノットレベル8かつ、序章幕間でイベント機能を解放していることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ro-de-utaiagerareru-yume.name": {
     "text": "炉で歌い上げられる夢",
     "sourceHash": null,
@@ -22123,6 +25597,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.waraukadonihafukukitaru.name": {
+    "text": "笑う門には福来る！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waraukadonihafukukitaru.summary": {
+    "text": "エージェントと新年を過ごすイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.waraukadonihafukukitaru.body": {
+    "text": "[[agent|エージェント]]と一緒に新年を過ごして報酬を受け取る期間限定イベント。インターノットレベル20以上、かつメインストーリー第一章・幕間をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.waretadisuku.name": {
     "text": "割れたディスク",
     "sourceHash": null,
@@ -22173,6 +25665,114 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.wanwanhikikaeken.body": {
     "text": "ソウルハウンドIIIの特別イベントで獲得できる引換券で、ゲームセンターGOD FINGERで報酬と交換できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnasentoushidouin.name": {
+    "text": "ンナ戦闘指導員",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnasentoushidouin.summary": {
+    "text": "ボンプVSエーテリアスで特別試験06をクリアすると得られる称号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnasentoushidouin.body": {
+    "text": "称号の一つ。イベント「ボンプVSエーテリアス」で特別試験06をクリアすると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanaotakarasagashi.name": {
+    "text": "『ンナナ』お宝探し",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanaotakarasagashi.summary": {
+    "text": "野菜のボンプを探して写真を撮るイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanaotakarasagashi.body": {
+    "text": "野菜の姿をした[[bangboo|ボンプ]]を見つけて写真を撮る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム、「ボンプ青果王国シリーズ」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanakishiden.name": {
+    "text": "ンナナ棋士伝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanakishiden.summary": {
+    "text": "ボンプを配置して戦うオートチェス形式のイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanakishiden.body": {
+    "text": "[[bangboo|ボンプ]]をマスに配置して敵を倒すオートチェス形式の期間限定イベント。ストーリーモードで遊び方を覚え、試合モードでランク形式の対戦ができる。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はアクセサリ「ハムスターケージ」、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanakibunroku.name": {
+    "text": "ンナナ棋聞録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanakibunroku.summary": {
+    "text": "ボンプを配置して戦うオートチェス形式のイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanakibunroku.body": {
+    "text": "[[bangboo|ボンプ]]をマスに配置して敵を倒すオートチェス形式の期間限定イベント。ストーリーモードと、ランク形式で対戦する試合モードがある。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬はポリクローム、ライブ壁紙・まんまるボンプの集会。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanajokyoupurojekuto.name": {
+    "text": "「ンナナ」助教プロジェクト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanajokyoupurojekuto.summary": {
+    "text": "ボンプの写真撮影や動画クイズのイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnanajokyoupurojekuto.body": {
+    "text": "[[bangboo|ボンプ]]の写真を撮ったり、動画の内容に関するクイズに答えたりして報酬を受け取る期間限定イベント。第三章「危うし、高楼の夜」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnannadaisapuraizu.name": {
+    "text": "「ンナンナ」大サプライズ！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnannadaisapuraizu.summary": {
+    "text": "累計7日のログインで報酬がもらえたイベント。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nnannadaisapuraizu.body": {
+    "text": "累計7日ログインすると[[encrypted-master-tape|暗号化マスターテープ]]と[[boop|ボンプチケット]]を10ずつ受け取れたイベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

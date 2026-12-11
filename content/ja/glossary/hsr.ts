@@ -32,6 +32,35 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.arlans-work-log.name",
+    "ja": "アーランの業務記録",
+    "context": "glossary hsr term arlans-work-log: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arlans-work-log.summary",
+    "ja": "アーランの直近2週間の業務記録。",
+    "context": "glossary hsr term arlans-work-log: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arlans-work-log.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。アーランが直近2週間に行った仕事の内容を記した記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term arlans-work-log: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.aeon-balloon.name",
     "ja": "星神バルーン",
     "context": "glossary hsr term aeon-balloon: Japanese official term name",
@@ -57,6 +86,35 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ice-storm-causes.name",
+    "ja": "アイスブリザードの成因",
+    "context": "glossary hsr term ice-storm-causes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ice-storm-causes.summary",
+    "ja": "アイスブリザードの成因を気象の専門家に聞いたインタビュー。",
+    "context": "glossary hsr term ice-storm-causes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ice-storm-causes.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。気象の専門家に対話形式で話を聞いたインタビュー記事。アイスブリザードの成因のほか、科学の豆知識にも触れている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ice-storm-causes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.this-love-forever.name",
@@ -500,6 +558,35 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.astas-equipment-purchase-contract.name",
+    "ja": "アスターの機材仕入れ契約書",
+    "context": "glossary hsr term astas-equipment-purchase-contract: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.astas-equipment-purchase-contract.summary",
+    "ja": "アスターが自腹で買った研究機材の契約書。",
+    "context": "glossary hsr term astas-equipment-purchase-contract: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.astas-equipment-purchase-contract.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。アスターが宇宙ステーションのために自費で購入した研究機材の仕入れ契約書。なぜか企みを持つ者の手に渡っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term astas-equipment-purchase-contract: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.asutaanoshoppingurisuto.name",
     "ja": "アスターのショッピングリスト",
     "context": "glossary hsr term asutaanoshoppingurisuto: Japanese official term name",
@@ -675,6 +762,35 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.adlers-research-report-on-ghost-stories.name",
+    "ja": "アドラーの怪談研究レポート",
+    "context": "glossary hsr term adlers-research-report-on-ghost-stories: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.adlers-research-report-on-ghost-stories.summary",
+    "ja": "宇宙ステーションの怪談を集めたレポート。",
+    "context": "glossary hsr term adlers-research-report-on-ghost-stories: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.adlers-research-report-on-ghost-stories.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。応物課のスタッフ、アドラーが書いたレポート。宇宙ステーションに伝わるさまざまな怪談を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term adlers-research-report-on-ghost-stories: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.annihilation-gang.name",
     "ja": "アナイアレイトギャング",
     "context": "glossary hsr term annihilation-gang: Japanese official term name",
@@ -756,6 +872,35 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.the-curlcademy-guidelines.name",
+    "ja": "アフロ協会綱領",
+    "context": "glossary hsr term the-curlcademy-guidelines: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-curlcademy-guidelines.summary",
+    "ja": "宇宙ステーションのアフロ協会の綱領。",
+    "context": "glossary hsr term the-curlcademy-guidelines: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-curlcademy-guidelines.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションにあるアフロ協会の綱領。強い主観がにじむ内容である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-curlcademy-guidelines: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.captain-of-tempestuous-waves.name",
     "ja": "荒海を越える船長",
     "context": "glossary hsr term captain-of-tempestuous-waves: Japanese official term name",
@@ -823,7 +968,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.hsr.the-finale-of-a-lie.summary",
     "ja": "「巡狩」の★5光円錐。",
@@ -970,10 +1118,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.hsr.alfalfa-family.summary",
     "ja": "ピノコニーを治めるファミリーの家系の一つである。",
@@ -992,6 +1137,35 @@ const block1: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[penacony|"
+    ]
+  },
+  {
+    "id": "term.hsr.diary-of-a-civilian-scientist.name",
+    "ja": "ある民間科学者の日記",
+    "context": "glossary hsr term diary-of-a-civilian-scientist: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.diary-of-a-civilian-scientist.summary",
+    "ja": "自称科学者が残した、怪しい内容の紙の束。",
+    "context": "glossary hsr term diary-of-a-civilian-scientist: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.diary-of-a-civilian-scientist.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。自分を科学者と称する人物が残した紙が散らばったもの。書かれている内容はどこか怪しい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term diary-of-a-civilian-scientist: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -1746,7 +1920,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.hsr.isoureika.body",
     "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1921,10 +2098,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.hsr.relics.body",
     "ja": "キャラクターに装備するアイテム。[[relic-main-stat|メインステータス]]や[[relic-sub-stat|サブステータス]]を持ち、装備の組み合わせによる効果もある。\n\n[[planar-ornaments|次元界オーナメント]]も遺物の一種。[[character-training-guide|育成ガイド]]で進度を、[[relic-smart-equip|スマート装備]]画面で装備プランやステータスを確認できる。",
@@ -2233,6 +2407,35 @@ const block2: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.verdict-the-great-rebellion-of.name",
+    "ja": "飲月大逆判牘",
+    "context": "glossary hsr term verdict-the-great-rebellion-of: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.verdict-the-great-rebellion-of.summary",
+    "ja": "「飲月の乱」の主犯に対する判決文。",
+    "context": "glossary hsr term verdict-the-great-rebellion-of: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.verdict-the-great-rebellion-of.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。「飲月の乱」を起こした主犯に対する判決。この判決は仙舟の未来に大きな影響を与えた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term verdict-the-great-rebellion-of: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.fragments-of-impression.name",
     "ja": "印象の残晶",
     "context": "glossary hsr term fragments-of-impression: Japanese official term name",
@@ -2346,6 +2549,64 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vaches-letter.name",
+    "ja": "ヴァフの手紙",
+    "context": "glossary hsr term vaches-letter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vaches-letter.summary",
+    "ja": "ナターシャの兄ヴァフが、追放後にひそかに送った手紙。",
+    "context": "glossary hsr term vaches-letter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vaches-letter.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ナターシャの兄ヴァフが雪原に追放された後、ひそかに送り出した手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term vaches-letter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.observation-on-wubbaboo-behavior.name",
+    "ja": "ウーウーボの行動考察",
+    "context": "glossary hsr term observation-on-wubbaboo-behavior: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.observation-on-wubbaboo-behavior.summary",
+    "ja": "霊質生物「ウーウーボ」の行動習性に関する研究報告。",
+    "context": "glossary hsr term observation-on-wubbaboo-behavior: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.observation-on-wubbaboo-behavior.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。界種課の収集品である霊質生物「ウーウーボ」の行動習性を調べた研究報告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term observation-on-wubbaboo-behavior: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
   },
   {
     "id": "term.hsr.fortune-bananadvisor.name",
@@ -2624,7 +2885,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.hsr.uchuusuteeshonkenkoushindannikansurutsuu.name",
     "ja": "宇宙ステーション健康診断に関する通知",
@@ -2882,10 +3146,7 @@ const block2: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.hsr.umai-sutikku.name",
     "ja": "うまいスティック",
@@ -3005,6 +3266,35 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.divination-report.name",
+    "ja": "占いの報告",
+    "context": "glossary hsr term divination-report: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.divination-report.summary",
+    "ja": "羅浮の災難を予見していた卜者の報告。",
+    "context": "glossary hsr term divination-report: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.divination-report.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある卜者が[[xianzhou-luofu|仙舟「羅浮」]]の災難を予見した報告。残念ながら重視されなかった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term divination-report: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.uranaihatodokei.name",
     "ja": "占い鳩時計",
     "context": "glossary hsr term uranaihatodokei: Japanese official term name",
@@ -3115,6 +3405,36 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.cloud-knights-patrol-report.name",
+    "ja": "雲騎軍巡視紀要",
+    "context": "glossary hsr term cloud-knights-patrol-report: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cloud-knights-patrol-report.summary",
+    "ja": "雲騎軍の探索隊が残した、事件当時の記録。",
+    "context": "glossary hsr term cloud-knights-patrol-report: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cloud-knights-patrol-report.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[cloud-knights|雲騎軍]]の探索隊が流雲渡しの東側の埠頭を調べたときの記録。仲間との連絡が途絶えた場所で異様な木と変わり果てた兵士に出会い、通信もつながらないまま記録が途切れている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term cloud-knights-patrol-report: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[cloud-knights|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.cloud-knights-patroller.name",
     "ja": "雲騎軍・見廻兵士",
     "context": "glossary hsr term cloud-knights-patroller: Japanese official term name",
@@ -3140,6 +3460,98 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.list-of-ten-lords-commission-criminals.name",
+    "ja": "雲騎軍より十王司に引き渡した重罪人リスト",
+    "context": "glossary hsr term list-of-ten-lords-commission-criminals: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.list-of-ten-lords-commission-criminals.summary",
+    "ja": "雲騎軍が十王司に引き渡した重罪人の一覧。",
+    "context": "glossary hsr term list-of-ten-lords-commission-criminals: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.list-of-ten-lords-commission-criminals.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[cloud-knights|雲騎軍]]が[[ten-lords-commission|十王司]]に引き渡した重罪人のリスト。全員が「不赦十悪」を犯している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term list-of-ten-lords-commission-criminals: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[cloud-knights|",
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.cloud-knights-against-the-borisin.name",
+    "ja": "雲騎と歩離の戦い",
+    "context": "glossary hsr term cloud-knights-against-the-borisin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cloud-knights-against-the-borisin.summary",
+    "ja": "雲騎軍の将軍と歩離人の血戦を描く狐太鼓の台本。",
+    "context": "glossary hsr term cloud-knights-against-the-borisin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cloud-knights-against-the-borisin.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。狐太鼓の台本。[[cloud-knights|雲騎軍]]の将軍と[[borisin|歩離人]]の血戦を描いており、仙舟で広く親しまれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term cloud-knights-against-the-borisin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[borisin|",
+      "[[cloud-knights|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.cloudcry-songbook.name",
+    "ja": "雲吟譜",
+    "context": "glossary hsr term cloudcry-songbook: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cloudcry-songbook.summary",
+    "ja": "持明族の民間歌謡集。",
+    "context": "glossary hsr term cloudcry-songbook: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cloudcry-songbook.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[vidyadhara|持明族]]の民間歌謡を、ある箜篌の奏者が編集した歌集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term cloudcry-songbook: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[vidyadhara|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.high-cloud-quintet.name",
@@ -3442,7 +3854,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.hsr.unmeinohankyousongo.summary",
     "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
@@ -3854,10 +4269,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.hsr.glory-aspersed-torso.summary",
     "ja": "敵のドロップで手に入る★4の育成素材。",
@@ -4410,7 +4822,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.hsr.enajii-dorinku-mutou.body",
     "ja": "指定した味方単体のEPを50%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4809,10 +5224,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.hsr.ougon-no-chi-no-kioku-no-seirei-ofisu.body",
     "ja": "黄金の血の記憶の精霊の一種で、強敵。弱点は物理・炎・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -5302,6 +5714,35 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.oratorio-supreme-guardian-premiere.name",
+    "ja": "オラトリオ「大守護者」大盛況の初演",
+    "context": "glossary hsr term oratorio-supreme-guardian-premiere: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oratorio-supreme-guardian-premiere.summary",
+    "ja": "大盛況だったオラトリオの初演を伝える新聞の切り抜き。",
+    "context": "glossary hsr term oratorio-supreme-guardian-premiere: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oratorio-supreme-guardian-premiere.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。オラトリオ「大守護者」の初演が大盛況だったことを伝える新聞の切り抜き。大事に保管されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oratorio-supreme-guardian-premiere: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.oratorionorihaasarujikannohenkounikansur.name",
     "ja": "オラトリオのリハーサル時間の変更に関する通知",
     "context": "glossary hsr term oratorionorihaasarujikannohenkounikansur: Japanese official term name",
@@ -5327,7 +5768,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.hsr.origami-setto.name",
     "ja": "折り紙セット",
@@ -5617,6 +6061,65 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.old-newspapers-of-backwater-pass.name",
+    "ja": "外縁通路に捨てられた古新聞",
+    "context": "glossary hsr term old-newspapers-of-backwater-pass: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.old-newspapers-of-backwater-pass.summary",
+    "ja": "昔のベロブルグの様子を伝える古新聞。",
+    "context": "glossary hsr term old-newspapers-of-backwater-pass: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.old-newspapers-of-backwater-pass.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。外縁通路に捨てられていた古い新聞。かつての[[belobog|ベロブルグ]]の様子を断片的に伝えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term old-newspapers-of-backwater-pass: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.views-of-the-universe-from-a-starskiff.name",
+    "ja": "涯海星槎勝覧・仙舟朱明",
+    "context": "glossary hsr term views-of-the-universe-from-a-starskiff: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.views-of-the-universe-from-a-starskiff.summary",
+    "ja": "飛行士の白珠が仙舟「朱明」を訪れた旅行記。",
+    "context": "glossary hsr term views-of-the-universe-from-a-starskiff: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.views-of-the-universe-from-a-starskiff.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の有名な飛行士、白珠が残した旅行記の一編。使節として仙舟「朱明」に出向いた時のことが書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term views-of-the-universe-from-a-starskiff: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.hero-of-triumphant-song.name",
     "ja": "凱歌を揚げる英雄",
     "context": "glossary hsr term hero-of-triumphant-song: Japanese official term name",
@@ -5760,10 +6263,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.hsr.crit-dmg.name",
     "ja": "会心ダメージ",
@@ -6228,7 +6728,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.hsr.kaimetutekityakuseki.summary",
     "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
@@ -6721,10 +7224,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.hsr.kazi.summary",
     "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
@@ -7166,6 +7666,35 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.update-notes-for-master-capotes-life.name",
+    "ja": "「カポ様大百科」バージョン12.0",
+    "context": "glossary hsr term update-notes-for-master-capotes-life: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.update-notes-for-master-capotes-life.summary",
+    "ja": "カポーティの熱心なファンが更新し続ける百科。",
+    "context": "glossary hsr term update-notes-for-master-capotes-life: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.update-notes-for-master-capotes-life.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。カポーティの熱心なファンが定期的に更新している資料。主にカポーティの日々の行動が記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term update-notes-for-master-capotes-life: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.lightning-element.name",
     "ja": "雷属性",
     "context": "glossary hsr term lightning-element: Japanese official term name",
@@ -7182,7 +7711,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.hsr.lightning-element.body",
     "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[shock]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7279,6 +7811,35 @@ const block7: SourceText[] = [
     "protectedTokens": [
       "[[planar-ornaments|",
       "[[speed]]"
+    ]
+  },
+  {
+    "id": "term.hsr.will-bite-do-not-approach.name",
+    "ja": "噛みます！近づかないで！",
+    "context": "glossary hsr term will-bite-do-not-approach: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.will-bite-do-not-approach.summary",
+    "ja": "ロボットの様子を記録したらしい、つたない筆跡のメモ。",
+    "context": "glossary hsr term will-bite-do-not-approach: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.will-bite-do-not-approach.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。つたない筆跡のメモ。どこかのロボットの暮らしぶりを記録したものらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term will-bite-do-not-approach: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -7392,6 +7953,35 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kapo-kali-secret-recipe.name",
+    "ja": "カリパ秘伝のレシピ",
+    "context": "glossary hsr term kapo-kali-secret-recipe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kapo-kali-secret-recipe.summary",
+    "ja": "ソフトドリンク「カリパ」の秘伝レシピ。",
+    "context": "glossary hsr term kapo-kali-secret-recipe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kapo-kali-secret-recipe.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ソフトドリンク界の無冠の王とされる「カリパ」のレシピ。男たちの荒っぽい友情とユーモアが感じられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kapo-kali-secret-recipe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
   },
   {
     "id": "term.hsr.kan-ikyuukyuuki.name",
@@ -7610,6 +8200,94 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.the-nature-of-emotion-a-physiological.name",
+    "ja": "感情の本質——ある生理学分析",
+    "context": "glossary hsr term the-nature-of-emotion-a-physiological: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-nature-of-emotion-a-physiological.summary",
+    "ja": "感情が生まれる仕組みを生理学から論じた論文。",
+    "context": "glossary hsr term the-nature-of-emotion-a-physiological: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-nature-of-emotion-a-physiological.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。作者不明の論文。感情が生じる原因と現れ方の仕組みを、生理学の観点から説明している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-nature-of-emotion-a-physiological: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.cold-foods-heliobi-and-injustice-a.name",
+    "ja": "寒食、歳陽と冤罪：禁火の日に対する民俗考察",
+    "context": "glossary hsr term cold-foods-heliobi-and-injustice-a: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cold-foods-heliobi-and-injustice-a.summary",
+    "ja": "「禁火の日」の民俗的な起源を探った研究報告。",
+    "context": "glossary hsr term cold-foods-heliobi-and-injustice-a: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cold-foods-heliobi-and-injustice-a.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の会員が、仙舟の「禁火の日」の民俗的な起源を研究した報告書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term cold-foods-heliobi-and-injustice-a: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[intelligentsia-guild|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.extracts-of-comprehensive-snack-recipe.name",
+    "ja": "完全お菓子レシピ抜粋",
+    "context": "glossary hsr term extracts-of-comprehensive-snack-recipe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.extracts-of-comprehensive-snack-recipe.summary",
+    "ja": "ルアン・メェイの注釈が入ったお菓子のレシピ。",
+    "context": "glossary hsr term extracts-of-comprehensive-snack-recipe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.extracts-of-comprehensive-snack-recipe.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ルアン・メェイの書き込みが残るお菓子のレシピ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term extracts-of-comprehensive-snack-recipe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.kansou-kata-hijoutou.name",
     "ja": "乾燥型非常灯",
     "context": "glossary hsr term kansou-kata-hijoutou: Japanese official term name",
@@ -7664,6 +8342,36 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.fleet-primer.name",
+    "ja": "艦隊基礎知識ハンドブック",
+    "context": "glossary hsr term fleet-primer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fleet-primer.summary",
+    "ja": "カンパニーが艦隊の隊員に配るガイドブック。",
+    "context": "glossary hsr term fleet-primer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fleet-primer.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]が編集し、艦隊の隊員に配ったガイドブック。宇宙での作戦の注意事項が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term fleet-primer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|",
+      "[[interastral-peace-corporation|"
+    ]
+  },
+  {
     "id": "term.hsr.oath-of-steel.name",
     "ja": "寒鉄の誓い",
     "context": "glossary hsr term oath-of-steel: Japanese official term name",
@@ -7680,10 +8388,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.hsr.oath-of-steel.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「[[supply-zone]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7696,6 +8401,64 @@ const block8: SourceText[] = [
       "[[light-cone]]",
       "[[supply-zone]]",
       "[[traces]]"
+    ]
+  },
+  {
+    "id": "term.hsr.miners-lamp-ancient-relic-appraisal.name",
+    "ja": "「カンテラ」古代遺物鑑定記録",
+    "context": "glossary hsr term miners-lamp-ancient-relic-appraisal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-lamp-ancient-relic-appraisal.summary",
+    "ja": "パフラヴィーが残した古代遺物の鑑定記録。",
+    "context": "glossary hsr term miners-lamp-ancient-relic-appraisal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-lamp-ancient-relic-appraisal.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。「カンテラ」のパフラヴィーが残した、古代遺物の鑑定記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term miners-lamp-ancient-relic-appraisal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.customer-notice-from-balaway-the-miners.name",
+    "ja": "「カンテラ」パフラヴィーの顧客への手紙",
+    "context": "glossary hsr term customer-notice-from-balaway-the-miners: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.customer-notice-from-balaway-the-miners.summary",
+    "ja": "「カンテラ」のパフラヴィーが出した、古代遺物の公開鑑定中止の知らせ。",
+    "context": "glossary hsr term customer-notice-from-balaway-the-miners: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.customer-notice-from-balaway-the-miners.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。パフラヴィーが顧客に宛てた手紙で、古代遺物の公開鑑定を取りやめることを知らせている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term customer-notice-from-balaway-the-miners: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -7726,6 +8489,66 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[damage-over-time|",
       "[[weakness-break|"
+    ]
+  },
+  {
+    "id": "term.hsr.ipc-worker-loan-script.name",
+    "ja": "カンパニー社員の借用書",
+    "context": "glossary hsr term ipc-worker-loan-script: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ipc-worker-loan-script.summary",
+    "ja": "カンパニー社員が地元の人に借金した時の借用書の写し。",
+    "context": "glossary hsr term ipc-worker-loan-script: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ipc-worker-loan-script.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]の社員が地元の人から借金をした時の借用書の写し。手本として貼り出されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ipc-worker-loan-script: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[interastral-peace-corporation|",
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.ipc-travel-safety-manual.name",
+    "ja": "カンパニー出航安全マニュアル",
+    "context": "glossary hsr term ipc-travel-safety-manual: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ipc-travel-safety-manual.summary",
+    "ja": "カンパニーのシャトル用の安全マニュアル。",
+    "context": "glossary hsr term ipc-travel-safety-manual: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ipc-travel-safety-manual.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]が傘下のシャトル向けに定めた安全マニュアル。厳しいルールが数多く並ぶ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ipc-travel-safety-manual: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[interastral-peace-corporation|",
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -7835,7 +8658,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.hsr.kanpekitaikenhuri.name",
     "ja": "完璧体験：浮黎",
@@ -8563,6 +9389,36 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.mech-mayhem-hot-blooded-radiance.name",
+    "ja": "『機甲大乱闘：熱血の輝き』",
+    "context": "glossary hsr term mech-mayhem-hot-blooded-radiance: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mech-mayhem-hot-blooded-radiance.summary",
+    "ja": "巨大ロボットが怪獣と戦う、ベロブルグで流行りのファンタジー小説。",
+    "context": "glossary hsr term mech-mayhem-hot-blooded-radiance: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mech-mayhem-hot-blooded-radiance.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]で急に流行りだしたファンタジー小説。未来人が巨大ロボットで怪獣と戦う物語で、造物エンジンによる巨大物ブームを映している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mech-mayhem-hot-blooded-radiance: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.calyx.name",
     "ja": "疑似花萼",
     "context": "glossary hsr term calyx: Japanese official term name",
@@ -8618,10 +9474,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.hsr.bestial-remnant.name",
     "ja": "奇獣の残留物",
@@ -8740,7 +9593,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.hsr.the-wondrous-bananamusement-park.summary",
     "ja": "会心ダメージを伸ばす次元界オーナメント。",
@@ -9011,6 +9867,36 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[divergent-universe]]",
       "[[simulated-universe]]"
+    ]
+  },
+  {
+    "id": "term.hsr.curio-management-log.name",
+    "ja": "奇物管理日誌",
+    "context": "glossary hsr term curio-management-log: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.curio-management-log.summary",
+    "ja": "アスターが管理する奇物のファイル。",
+    "context": "glossary hsr term curio-management-log: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.curio-management-log.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。アスターが管理・記載している[[curio|奇物]]のファイル。宇宙ステーションの端末で公開され、スタッフ全員が閲覧できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term curio-management-log: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[curio|",
+      "[[herta-space-station|"
     ]
   },
   {
@@ -9491,6 +10377,36 @@ const block9: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.memorial-to-the-illustrious-officials.name",
+    "ja": "暁虹二公弔文",
+    "context": "glossary hsr term memorial-to-the-illustrious-officials: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.memorial-to-the-illustrious-officials.summary",
+    "ja": "戦死した狐族の兄弟を悼む弔文。",
+    "context": "glossary hsr term memorial-to-the-illustrious-officials: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.memorial-to-the-illustrious-officials.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。薬王秘伝との戦いで命を落とした[[foxian|狐族]]の兄弟を、戦友が伝統的なやり方で弔った追悼文。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term memorial-to-the-illustrious-officials: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[foxian|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.night-of-fright.name",
     "ja": "驚魂の夜",
     "context": "glossary hsr term night-of-fright: Japanese official term name",
@@ -9560,10 +10476,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.hsr.todays-good-luck.summary",
     "ja": "「愉悦」の★4光円錐。",
@@ -9634,7 +10547,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.hsr.skysplitter.body",
     "ja": "[[xianzhou-luofu]]で探索できる区域の一つ。",
@@ -10094,6 +11010,64 @@ const block10: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.the-angler-mystery.name",
+    "ja": "漁公事件簿",
+    "context": "glossary hsr term the-angler-mystery: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-angler-mystery.summary",
+    "ja": "仙舟で人気の推理小説シリーズ。",
+    "context": "glossary hsr term the-angler-mystery: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-angler-mystery.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟で有名な推理小説シリーズ。毒で子供の姿になった探偵の漁公が謎を解いていく。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-angler-mystery: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.the-angler-mystery-anniversary-special.name",
+    "ja": "『漁公事件簿周年特別編』の感想",
+    "context": "glossary hsr term the-angler-mystery-anniversary-special: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-angler-mystery-anniversary-special.summary",
+    "ja": "『漁公事件簿周年特別編』の読書感想。",
+    "context": "glossary hsr term the-angler-mystery-anniversary-special: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-angler-mystery-anniversary-special.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。『漁公事件簿周年特別編』を読んだ感想。控えめな言葉づかいで、真剣な気持ちがこもっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-angler-mystery-anniversary-special: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.pure-fiction.name",
     "ja": "虚構叙事",
     "context": "glossary hsr term pure-fiction: Japanese official term name",
@@ -10475,6 +11449,35 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.cosmos-public-service-award.name",
+    "ja": "銀河正義表彰",
+    "context": "glossary hsr term cosmos-public-service-award: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cosmos-public-service-award.summary",
+    "ja": "「ヘルタ・銀河法政課」が出した功労賞。",
+    "context": "glossary hsr term cosmos-public-service-award: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cosmos-public-service-award.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ヘルタ・銀河法政課」が「部分正義」の仲間を表彰するために出した功労賞。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term cosmos-public-service-award: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.night-on-the-milky-way.name",
     "ja": "銀河鉄道の夜",
     "context": "glossary hsr term night-on-the-milky-way: Japanese official term name",
@@ -10505,7 +11508,10 @@ const block10: SourceText[] = [
       "[[path|",
       "[[weakness-break]]"
     ]
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.hsr.cosmic-sandpit.name",
     "ja": "銀河のサンドボックス",
@@ -10523,10 +11529,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.hsr.cosmic-sandpit.body",
     "ja": "知恵の運命のキャラクターが軌跡を強化する上位の素材。ある航海士が宇宙を見渡して描いた銀河の立体模型である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -11183,6 +12186,65 @@ const block11: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.clara-protection-society-is-seeking-new.name",
+    "ja": "『クラーラ守護会のメンバー絶賛募集中』",
+    "context": "glossary hsr term clara-protection-society-is-seeking-new: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.clara-protection-society-is-seeking-new.summary",
+    "ja": "クラーラを守る会の会員募集広告。",
+    "context": "glossary hsr term clara-protection-society-is-seeking-new: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.clara-protection-society-is-seeking-new.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。異様な熱意が込められた会員募集の広告。加入すればクラーラを守る人たちの一員になれるとうたっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term clara-protection-society-is-seeking-new: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.digital-save-of-kleins-handwritten.name",
+    "ja": "クライン直筆の手紙（抜粋）電子アーカイブ",
+    "context": "glossary hsr term digital-save-of-kleins-handwritten: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.digital-save-of-kleins-handwritten.summary",
+    "ja": "天才クラブ#9クラインによる、静寂の主の調査記録。",
+    "context": "glossary hsr term digital-save-of-kleins-handwritten: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.digital-save-of-kleins-handwritten.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[genius-society|天才クラブ]]#9のクライン（故人）が、静寂の主について行った限定的な調査の記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term digital-save-of-kleins-handwritten: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[genius-society|",
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.kurashikku-suraada.name",
     "ja": "クラシックスラーダ",
     "context": "glossary hsr term kurashikku-suraada: Japanese official term name",
@@ -11265,6 +12327,36 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-letter-to-scholar-cleo.name",
+    "ja": "クリオ学士への手紙",
+    "context": "glossary hsr term a-letter-to-scholar-cleo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-letter-to-scholar-cleo.summary",
+    "ja": "博識学会の会員が弟子に宛てた手紙。",
+    "context": "glossary hsr term a-letter-to-scholar-cleo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-letter-to-scholar-cleo.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の会員が弟子に書いた手紙。読んだら羅浮へ来るよう望んでいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-letter-to-scholar-cleo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[intelligentsia-guild|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.qlipoth.name",
@@ -11360,7 +12452,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.hsr.kuremunosu-no-tate.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -11378,6 +12473,35 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.black-market-dealer-investigative-notes.name",
+    "ja": "黒市商人調査筆記",
+    "context": "glossary hsr term black-market-dealer-investigative-notes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.black-market-dealer-investigative-notes.summary",
+    "ja": "金人巷の闇市商人を調べた記者の筆記。",
+    "context": "glossary hsr term black-market-dealer-investigative-notes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.black-market-dealer-investigative-notes.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ひそかに取材に来た記者が、金人巷の闇市の商人を徹底的に調べた筆記。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term black-market-dealer-investigative-notes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.kurokkupiza-1-piisu.name",
@@ -11463,10 +12587,7 @@ const block11: SourceText[] = [
       "[[penacony|",
       "[[stellar-jade|"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.hsr.kurokkumanee.name",
     "ja": "クロックマネー",
@@ -11554,6 +12675,64 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.military-machinery-routine-maintenance.name",
+    "ja": "軍用機械定期メンテナンス記録表",
+    "context": "glossary hsr term military-machinery-routine-maintenance: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.military-machinery-routine-maintenance.summary",
+    "ja": "シルバーメイン後方支援部門が貼り出す、軍用機械の点検通知。",
+    "context": "glossary hsr term military-machinery-routine-maintenance: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.military-machinery-routine-maintenance.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。シルバーメインの後方支援部門が定期的に貼り出す、軍用機械のメンテナンス通知。関心を持つ人は少ない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term military-machinery-routine-maintenance: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.a-drizzle-douses-dust.name",
+    "ja": "軽雨、塵埃を浥す",
+    "context": "glossary hsr term a-drizzle-douses-dust: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-drizzle-douses-dust.summary",
+    "ja": "星槎海の旅館「浥塵客舎」の広告。",
+    "context": "glossary hsr term a-drizzle-douses-dust: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-drizzle-douses-dust.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。星槎海の有名な旅館「浥塵客舎」の広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-drizzle-douses-dust: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.jing-yuans-affinitive-eidolon.name",
     "ja": "「景元」の奇縁星魂",
     "context": "glossary hsr term jing-yuans-affinitive-eidolon: Japanese official term name",
@@ -11579,6 +12758,93 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.warning.name",
+    "ja": "警告！！！",
+    "context": "glossary hsr term warning: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.warning.summary",
+    "ja": "界種課が植物栽培ルームに貼った警告。",
+    "context": "glossary hsr term warning: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.warning.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。界種課が植物栽培ルームに貼り付けた警告文。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term warning: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.tiger-boxing-gym-admissions-ad.name",
+    "ja": "形虎拳館 生徒募集広告",
+    "context": "glossary hsr term tiger-boxing-gym-admissions-ad: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tiger-boxing-gym-admissions-ad.summary",
+    "ja": "形虎拳館の生徒募集広告。",
+    "context": "glossary hsr term tiger-boxing-gym-admissions-ad: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tiger-boxing-gym-admissions-ad.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。拳法の道場「形虎拳館」の生徒募集広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tiger-boxing-gym-admissions-ad: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.guinaifens-script-for-videos-regarding.name",
+    "ja": "桂乃芬の美食探索台本",
+    "context": "glossary hsr term guinaifens-script-for-videos-regarding: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guinaifens-script-for-videos-regarding.summary",
+    "ja": "桂乃芬のグルメ探索動画の台本。",
+    "context": "glossary hsr term guinaifens-script-for-videos-regarding: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guinaifens-script-for-videos-regarding.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟のインフルエンサー、桂乃芬が作ったグルメ探索動画の台本。本気で取り組んでいることがうかがえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term guinaifens-script-for-videos-regarding: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.key-of-knowledge.name",
@@ -11666,6 +12932,65 @@ const block12: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[administrative-district]]"
+    ]
+  },
+  {
+    "id": "term.hsr.goethe-hotel-tea-time-menu.name",
+    "ja": "ゲーテホテル・アフタヌーンティーメニュー",
+    "context": "glossary hsr term goethe-hotel-tea-time-menu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.goethe-hotel-tea-time-menu.summary",
+    "ja": "有名なゲーテホテルのアフタヌーンティーのメニュー。",
+    "context": "glossary hsr term goethe-hotel-tea-time-menu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.goethe-hotel-tea-time-menu.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。有名なゲーテホテルのアフタヌーンティーのメニュー。かつての[[belobog|ベロブルグ]]の豊かさがうかがえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term goethe-hotel-tea-time-menu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.evening-ember-at-the-goethe-hotel.name",
+    "ja": "『ゲーテホテルの黄昏と夕焼け』",
+    "context": "glossary hsr term evening-ember-at-the-goethe-hotel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.evening-ember-at-the-goethe-hotel.summary",
+    "ja": "ゲーテホテルの歴史を下敷きにした恋愛小説。",
+    "context": "glossary hsr term evening-ember-at-the-goethe-hotel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.evening-ember-at-the-goethe-hotel.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。恋愛小説で知られる作家が、ゲーテホテルの歴史をもとに書いた小説。今は残された一部しかない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term evening-ember-at-the-goethe-hotel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -12080,7 +13405,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.hsr.izumo-gensei-and-takama-divine-realm.body",
     "ja": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[attack]]が12%上がる。条件を満たしたときに追加で得られる効果もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12236,6 +13564,37 @@ const block12: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[xianzhou-luofu]]"
+    ]
+  },
+  {
+    "id": "term.hsr.observational-monument-on-the-roots-of.name",
+    "ja": "建木の玄根の観測記録碑",
+    "context": "glossary hsr term observational-monument-on-the-roots-of: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.observational-monument-on-the-roots-of.summary",
+    "ja": "建木の跡を見守る持明族の観測記録。",
+    "context": "glossary hsr term observational-monument-on-the-roots-of: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.observational-monument-on-the-roots-of.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。羅浮の[[vidyadhara|持明族]]は命を受けて[[ambrosial-arbor|建木]]の跡を見守り、再生の兆しを観測してきた。その記録を刻んだ石碑。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term observational-monument-on-the-roots-of: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ambrosial-arbor|",
+      "[[vidyadhara|",
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -12415,10 +13774,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.hsr.outlying-snow-plains.summary",
     "ja": "ベロブルグの城門の外に広がる雪原。",
@@ -12667,6 +14023,64 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.miners-weekly.name",
+    "ja": "『鉱区ウィークリー』",
+    "context": "glossary hsr term miners-weekly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-weekly.summary",
+    "ja": "鉱区の監督が鉱夫向けに作った週報。",
+    "context": "glossary hsr term miners-weekly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-weekly.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。鉱区の監督が自ら作った週報。鉱区での生産や暮らしの話題を鉱夫たちに伝えることを目的としている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term miners-weekly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.miners-weekly-issue-226.name",
+    "ja": "『鉱区ウィークリー』 第226期",
+    "context": "glossary hsr term miners-weekly-issue-226: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-weekly-issue-226.summary",
+    "ja": "作業員向けの公式刊行物の第226期。",
+    "context": "glossary hsr term miners-weekly-issue-226: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-weekly-issue-226.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。作業員向けに出されている公式の刊行物『鉱区ウィークリー』の第226期。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term miners-weekly-issue-226: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.aggressive-reading-material.name",
     "ja": "攻撃的な書物",
     "context": "glossary hsr term aggressive-reading-material: Japanese official term name",
@@ -12721,6 +14135,124 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[defense|",
       "[[hp|"
+    ]
+  },
+  {
+    "id": "term.hsr.miners-safety-manual.name",
+    "ja": "『鉱山安全マニュアル』",
+    "context": "glossary hsr term miners-safety-manual: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-safety-manual.summary",
+    "ja": "下層部の鉱夫が持つ、使い込まれた安全マニュアル。",
+    "context": "glossary hsr term miners-safety-manual: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.miners-safety-manual.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[underworld|下層部]]で働く鉱夫なら誰もが持っているという安全マニュアル。ひどく傷んだ状態で見つかる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term miners-safety-manual: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[underworld|"
+    ]
+  },
+  {
+    "id": "term.hsr.site-safety-poster.name",
+    "ja": "工事現場の安全喚起ポスター",
+    "context": "glossary hsr term site-safety-poster: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.site-safety-poster.summary",
+    "ja": "作業員に安全管理を呼びかけるポスター。",
+    "context": "glossary hsr term site-safety-poster: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.site-safety-poster.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。建設現場での安全管理を作業員に訴えるポスター。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term site-safety-poster: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.records-of-yellowbell-resonance.name",
+    "ja": "黄鐘システム共鳴記録",
+    "context": "glossary hsr term records-of-yellowbell-resonance: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.records-of-yellowbell-resonance.summary",
+    "ja": "仙舟同士が現状を報告し合う黄鐘システムの記録。",
+    "context": "glossary hsr term records-of-yellowbell-resonance: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.records-of-yellowbell-resonance.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-alliance|仙舟同盟]]の各仙舟は黄鐘システムで互いの状況を報告し合う。これは[[xianzhou-luofu|仙舟「羅浮」]]の星暦8098年の記録である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term records-of-yellowbell-resonance: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-alliance|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.artisan-congyans-stone-engraving.name",
+    "ja": "工正流衍刻石",
+    "context": "glossary hsr term artisan-congyans-stone-engraving: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.artisan-congyans-stone-engraving.summary",
+    "ja": "ある職人の言葉が刻まれた、無念のにじむ石。",
+    "context": "glossary hsr term artisan-congyans-stone-engraving: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.artisan-congyans-stone-engraving.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある職人の言葉が刻まれた刻石。無念さがあふれ出しそうな内容である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term artisan-congyans-stone-engraving: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -12838,7 +14370,10 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.hsr.artisanship-commission.name",
     "ja": "工造司",
@@ -13341,6 +14876,36 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.advocate-legal-and-reasonable-care-for.name",
+    "ja": "合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる",
+    "context": "glossary hsr term advocate-legal-and-reasonable-care-for: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.advocate-legal-and-reasonable-care-for.summary",
+    "ja": "動物の違法な放逐を取り締まるお知らせ。",
+    "context": "glossary hsr term advocate-legal-and-reasonable-care-for: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.advocate-legal-and-reasonable-care-for.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[realm-keeping-commission|地衡司]]の執行所が張り出したお知らせ。合法的な動物愛護を呼びかけ、動物を勝手に放つことを取り締まるとしている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term advocate-legal-and-reasonable-care-for: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[realm-keeping-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.sigonia-the-unclaimed-desolation.name",
     "ja": "荒涼の惑星ツガンニヤ",
     "context": "glossary hsr term sigonia-the-unclaimed-desolation: Japanese official term name",
@@ -13357,10 +14922,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.hsr.sigonia-the-unclaimed-desolation.body",
     "ja": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[crit-rate]]が4%上がる。条件を満たしたときに追加で得られる効果もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13740,6 +15302,39 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.foxian-drum-chant-lament-of-the-six.name",
+    "ja": "狐太鼓『六昧嘆』",
+    "context": "glossary hsr term foxian-drum-chant-lament-of-the-six: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block16: SourceText[] = [
+  {
+    "id": "term.hsr.foxian-drum-chant-lament-of-the-six.summary",
+    "ja": "狐族の古い伝説を記した狐太鼓の台本。",
+    "context": "glossary hsr term foxian-drum-chant-lament-of-the-six: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.foxian-drum-chant-lament-of-the-six.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。狐太鼓の台本。[[foxian|狐族]]の古い伝説を記している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term foxian-drum-chant-lament-of-the-six: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[foxian|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.ancient-spindle.name",
     "ja": "古代シャフト",
     "context": "glossary hsr term ancient-spindle: Japanese official term name",
@@ -13859,7 +15454,7 @@ const block14: SourceText[] = [
   },
   {
     "id": "term.hsr.kodomoyamiochizuminokansatsunikki.name",
-    "ja": "子供（闇墜ち済み）の観察日記",
+    "ja": "子供（闇堕ち済み）の観察日記",
     "context": "glossary hsr term kodomoyamiochizuminokansatsunikki: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -13914,6 +15509,35 @@ const block14: SourceText[] = [
       "[[light-cone]]",
       "[[path|",
       "[[ultimate]]"
+    ]
+  },
+  {
+    "id": "term.hsr.the-startaro-bubble-tea-tastes-horrible.name",
+    "ja": "この星芋ぷるっぷる不味すぎる",
+    "context": "glossary hsr term the-startaro-bubble-tea-tastes-horrible: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-startaro-bubble-tea-tastes-horrible.summary",
+    "ja": "星槎海のお茶の味を論じたSNSの書き込み。",
+    "context": "glossary hsr term the-startaro-bubble-tea-tastes-horrible: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-startaro-bubble-tea-tastes-horrible.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。SNSの書き込みのスクリーンショット。星槎海のお茶の味について議論している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-startaro-bubble-tea-tastes-horrible: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -14065,6 +15689,35 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.densely-packed-schedule.name",
+    "ja": "細かく決まったスケジュール",
+    "context": "glossary hsr term densely-packed-schedule: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.densely-packed-schedule.summary",
+    "ja": "ブローニャの細かく詰まった日程表。",
+    "context": "glossary hsr term densely-packed-schedule: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.densely-packed-schedule.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。細かく決められた日程表。これを見れば、ブローニャがため息ばかりついている理由がわかる、とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term densely-packed-schedule: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.gomi.name",
     "ja": "ゴミ",
     "context": "glossary hsr term gomi: Japanese official term name",
@@ -14144,6 +15797,93 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-the-comet-hunter.name",
+    "ja": "コメットハンターからのお便り",
+    "context": "glossary hsr term letter-from-the-comet-hunter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-the-comet-hunter.summary",
+    "ja": "コメットハンターのホセ・ラサロからの、悪態だらけの手紙。",
+    "context": "glossary hsr term letter-from-the-comet-hunter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-the-comet-hunter.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。コメットハンターのホセ・ラサロが書いた手紙。罵詈雑言が並んでいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term letter-from-the-comet-hunter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.comet-hunters-treasure.name",
+    "ja": "コメットハンター秘蔵の宝物",
+    "context": "glossary hsr term comet-hunters-treasure: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.comet-hunters-treasure.summary",
+    "ja": "コメットハンターのホセ・ラサロが仕掛けた悪ふざけ。",
+    "context": "glossary hsr term comet-hunters-treasure: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.comet-hunters-treasure.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。コメットハンターのホセ・ラサロの「秘蔵の宝物」。事前に予告された悪ふざけである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term comet-hunters-treasure: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.kluzers-letter.name",
+    "ja": "コルゼの手紙",
+    "context": "glossary hsr term kluzers-letter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kluzers-letter.summary",
+    "ja": "コルゼが肌身離さず持つ、出せなかった家族への手紙。",
+    "context": "glossary hsr term kluzers-letter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.kluzers-letter.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。コルゼがいつも持ち歩いている手紙。家族に送れずにいるものらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term kluzers-letter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.this-is-me.name",
@@ -14318,10 +16058,7 @@ const block14: SourceText[] = [
       "[[forgotten-hall|",
       "[[pure-fiction]]"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.hsr.kontonnotokkoureiyaku.name",
     "ja": "混沌の特效霊薬",
@@ -14538,7 +16275,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.hsr.sainantekikyousin.body",
     "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を行った後、「戦意」効果がある場合に残りHPを消費し、ターゲットに失ったHPに応じた付加ダメージを与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14578,6 +16318,37 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.heliobus-purging-manual.name",
+    "ja": "歳陽祓い指導手帳",
+    "context": "glossary hsr term heliobus-purging-manual: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heliobus-purging-manual.summary",
+    "ja": "歳陽が制御不能になった時のための退魔手帳。",
+    "context": "glossary hsr term heliobus-purging-manual: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.heliobus-purging-manual.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[heliobus|歳陽]]が制御できなくなった時に備えた、[[ten-lords-commission|十王司]]内部の退魔の応急マニュアル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term heliobus-purging-manual: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[heliobus|",
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.boneflute-of-fish-calling.name",
     "ja": "魚を呼ぶ骨笛",
     "context": "glossary hsr term boneflute-of-fish-calling: Japanese official term name",
@@ -14603,6 +16374,35 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.anti-fraud-guide-edited-version.name",
+    "ja": "詐欺被害防止手引き訂正版",
+    "context": "glossary hsr term anti-fraud-guide-edited-version: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.anti-fraud-guide-edited-version.summary",
+    "ja": "詐欺被害者の会がまとめた、詐欺対策の手引き。",
+    "context": "glossary hsr term anti-fraud-guide-edited-version: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.anti-fraud-guide-edited-version.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ネイビーブルー詐欺被害者の会が編集した、詐欺対策のガイドブック。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term anti-fraud-guide-edited-version: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.authors-gratitude.name",
@@ -14826,6 +16626,35 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.salmon-bread.name",
+    "ja": "鮭パン",
+    "context": "glossary hsr term salmon-bread: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.salmon-bread.summary",
+    "ja": "郊外の新しい暮らし方を紹介する旅行雑誌のコラム。",
+    "context": "glossary hsr term salmon-bread: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.salmon-bread.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。旅行雑誌のコラムで、郊外での新しい生活様式を読者に紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term salmon-bread: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.sasupensu.name",
     "ja": "『サスペンス』",
     "context": "glossary hsr term sasupensu: Japanese official term name",
@@ -14996,6 +16825,35 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.bye-herta.name",
+    "ja": "さようならヘルタ",
+    "context": "glossary hsr term bye-herta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bye-herta.summary",
+    "ja": "スタッフのロキ・マルティネスが書いた詩。",
+    "context": "glossary hsr term bye-herta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bye-herta.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションのスタッフ、ロキ・マルティネスが書いた詩。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bye-herta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.yet-hope-is-priceless.name",
     "ja": "されど希望の銘は無価",
     "context": "glossary hsr term yet-hope-is-priceless: Japanese official term name",
@@ -15111,6 +16969,35 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-martial-arts-novel-that-stopped.name",
+    "ja": "300年前に連載が休止した武侠小説",
+    "context": "glossary hsr term a-martial-arts-novel-that-stopped: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-martial-arts-novel-that-stopped.summary",
+    "ja": "かつて大ヒットし、長く休載している武侠小説。",
+    "context": "glossary hsr term a-martial-arts-novel-that-stopped: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-martial-arts-novel-that-stopped.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。かつて仙舟で大ヒットした武侠小説。連載が止まってから長い時が経っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-martial-arts-novel-that-stopped: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.sunlight-gryphon.name",
@@ -15261,10 +17148,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.hsr.jiemutokagenokushiyakinoreshipi.summary",
     "ja": "本棚で読める書物。",
@@ -15336,7 +17220,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.hsr.reforged-remembrance.name",
     "ja": "時間の記憶を再構築して",
@@ -16194,6 +18081,35 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.confession-letter.name",
+    "ja": "自白書",
+    "context": "glossary hsr term confession-letter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.confession-letter.summary",
+    "ja": "ガン・コルノレフが残した自白書。",
+    "context": "glossary hsr term confession-letter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.confession-letter.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ガン・コルノレフが宇宙ステーションで謎の実験を行ったことについて書き残した陳情と自白書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term confession-letter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.xipe.name",
     "ja": "シペ",
     "context": "glossary hsr term xipe: Japanese official term name",
@@ -16210,10 +18126,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.hsr.xipe.body",
     "ja": "「調和」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16224,6 +18137,126 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[aeon|",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.review-on-the-ninefold-peace-set-menu.name",
+    "ja": "至味盛苑レビュー 九和宴",
+    "context": "glossary hsr term review-on-the-ninefold-peace-set-menu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.review-on-the-ninefold-peace-set-menu.summary",
+    "ja": "至味盛苑「九和宴」の実食レビュー。",
+    "context": "glossary hsr term review-on-the-ninefold-peace-set-menu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.review-on-the-ninefold-peace-set-menu.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。至味盛苑の「九和宴」を実際に食べたレビュー。細かな言葉選びで体験を伝えているが、全体に意地の悪い文章である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term review-on-the-ninefold-peace-set-menu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.glimpses-into-the-beyond.name",
+    "ja": "『覗密集』",
+    "context": "glossary hsr term glimpses-into-the-beyond: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block19: SourceText[] = [
+  {
+    "id": "term.hsr.glimpses-into-the-beyond.summary",
+    "ja": "符玄が暇な時に書いた、占いにまつわる原稿。",
+    "context": "glossary hsr term glimpses-into-the-beyond: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.glimpses-into-the-beyond.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。符玄が仕事の合間に書いた原稿。占いの道や算法、占いにまつわる逸話がつづられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term glimpses-into-the-beyond: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.an-appeal-from-the-vidyadhara.name",
+    "ja": "持明からの訴状",
+    "context": "glossary hsr term an-appeal-from-the-vidyadhara: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-appeal-from-the-vidyadhara.summary",
+    "ja": "持明族の龍師が六御に出した請願書。",
+    "context": "glossary hsr term an-appeal-from-the-vidyadhara: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-appeal-from-the-vidyadhara.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-luofu|仙舟「羅浮」]]の[[vidyadhara|持明族]]の龍師が六御に差し出した請願書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term an-appeal-from-the-vidyadhara: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[vidyadhara|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.vidyadhara-elegy-insight-on-six.name",
+    "ja": "持明時調『六御、飲月を審く』残編に関する探究",
+    "context": "glossary hsr term vidyadhara-elegy-insight-on-six: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vidyadhara-elegy-insight-on-six.summary",
+    "ja": "長く禁じられていた持明時調の唱本を探る研究。",
+    "context": "glossary hsr term vidyadhara-elegy-insight-on-six: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vidyadhara-elegy-insight-on-six.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。失われて久しい持明時調の唱本についての探究。内容が人々をあおるとして長く禁じられていたが、今では波風を立てるものではなくなっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term vidyadhara-elegy-insight-on-six: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -16256,6 +18289,35 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.citizen-alexandra-program.name",
+    "ja": "『市民アレキサンドラ』のパンフレット",
+    "context": "glossary hsr term citizen-alexandra-program: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.citizen-alexandra-program.summary",
+    "ja": "ミュージカル『市民アレキサンドラ』のパンフレット。",
+    "context": "glossary hsr term citizen-alexandra-program: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.citizen-alexandra-program.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ミュージカル『市民アレキサンドラ』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term citizen-alexandra-program: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.jimu-rojaa-pan-sooda.name",
     "ja": "ジム・ロジャーパンフレーバーのソーダ水",
     "context": "glossary hsr term jimu-rojaa-pan-sooda: Japanese official term name",
@@ -16281,6 +18343,36 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wanted-poster-gallery.name",
+    "ja": "指名手配記念アルバム",
+    "context": "glossary hsr term wanted-poster-gallery: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wanted-poster-gallery.summary",
+    "ja": "ベロブルグ中の自分の指名手配書を集めたアルバム。",
+    "context": "glossary hsr term wanted-poster-gallery: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wanted-poster-gallery.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]中に貼られた、自分に関する指名手配書を集めたアルバム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term wanted-poster-gallery: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.frostspawn.name",
@@ -16653,6 +18745,36 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.timetable-for-freight-starskiffs-at.name",
+    "ja": "柘落丙字三十六号埠頭輸送用星槎時刻表",
+    "context": "glossary hsr term timetable-for-freight-starskiffs-at: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.timetable-for-freight-starskiffs-at.summary",
+    "ja": "埠頭で入出港する輸送用星槎の時刻表。",
+    "context": "glossary hsr term timetable-for-freight-starskiffs-at: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.timetable-for-freight-starskiffs-at.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。柘落丙字三十六号埠頭に出入りする輸送用[[starskiff|星槎]]の時刻表。埠頭を請け負う運輸会社の名前と、時刻表は参考扱いで更新が遅れることがあるという注意書きが添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term timetable-for-freight-starskiffs-at: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[starskiff|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.finalitys-vision.name",
     "ja": "終焉の視界",
     "context": "glossary hsr term finalitys-vision: Japanese official term name",
@@ -16733,6 +18855,96 @@ const block17: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[xianzhou-luofu]]"
+    ]
+  },
+  {
+    "id": "term.hsr.ten-lords-commission-criminal-directory.name",
+    "ja": "十王司重罪人名簿",
+    "context": "glossary hsr term ten-lords-commission-criminal-directory: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ten-lords-commission-criminal-directory.summary",
+    "ja": "「不赦十悪」を犯した罪人の名簿。",
+    "context": "glossary hsr term ten-lords-commission-criminal-directory: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ten-lords-commission-criminal-directory.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の重罪人リスト。「不赦十悪」を犯した罪人が数名記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ten-lords-commission-criminal-directory: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.transcript-of-ten-lords-commission.name",
+    "ja": "十王司・造翼者ディエリの尋問記録",
+    "context": "glossary hsr term transcript-of-ten-lords-commission: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.transcript-of-ten-lords-commission.summary",
+    "ja": "十王司が造翼者の幹部を尋問した記録。",
+    "context": "glossary hsr term transcript-of-ten-lords-commission: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.transcript-of-ten-lords-commission.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]が[[wingweavers|造翼者]]の幹部を尋問した記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term transcript-of-ten-lords-commission: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ten-lords-commission|",
+      "[[wingweavers|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.gathering-place-message-board.name",
+    "ja": "集会場の掲示板",
+    "context": "glossary hsr term gathering-place-message-board: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gathering-place-message-board.summary",
+    "ja": "「地炎」の掲示板。",
+    "context": "glossary hsr term gathering-place-message-board: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.gathering-place-message-board.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。「地炎」の掲示板。日々の細かな出来事が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term gathering-place-message-board: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -16907,6 +19119,38 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.face-of-fourteen-illusions.name",
+    "ja": "十四種類の幻覚の顔",
+    "context": "glossary hsr term face-of-fourteen-illusions: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.face-of-fourteen-illusions.summary",
+    "ja": "名も知れぬ純美の騎士が残した告発状。",
+    "context": "glossary hsr term face-of-fourteen-illusions: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block20: SourceText[] = [
+  {
+    "id": "term.hsr.face-of-fourteen-illusions.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。名の知られていない純美の騎士が残した告発状。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term face-of-fourteen-illusions: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
   },
   {
     "id": "term.hsr.syukutekitoraerutensyuu.name",
@@ -17164,10 +19408,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.hsr.master-control-zone.name",
     "ja": "主制御部分",
@@ -17222,6 +19463,66 @@ const block18: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[xianzhou-luofu]]"
+    ]
+  },
+  {
+    "id": "term.hsr.100-common-xianzhou-proverbs-for.name",
+    "ja": "殊俗の民でも学べる生粋な仙舟の諺100句",
+    "context": "glossary hsr term 100-common-xianzhou-proverbs-for: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.100-common-xianzhou-proverbs-for.summary",
+    "ja": "殊俗の民向けに仙舟の諺を紹介する冊子。",
+    "context": "glossary hsr term 100-common-xianzhou-proverbs-for: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.100-common-xianzhou-proverbs-for.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]が出している冊子で、[[outworlders|殊俗の民]]が仙舟文化を理解できるよう諺を紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term 100-common-xianzhou-proverbs-for: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[outworlders|",
+      "[[sky-faring-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.code-of-conduct-for-expatriate.name",
+    "ja": "出向社員行動規範：ヤリーロ-VI版",
+    "context": "glossary hsr term code-of-conduct-for-expatriate: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.code-of-conduct-for-expatriate.summary",
+    "ja": "トパーズが社員に示した行動規範。",
+    "context": "glossary hsr term code-of-conduct-for-expatriate: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.code-of-conduct-for-expatriate.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。トパーズが出向社員に示した行動規範。戦略投資部の対外的なイメージを守るためのもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term code-of-conduct-for-expatriate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -17606,6 +19907,123 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.generals-diary.name",
+    "ja": "将軍の日記",
+    "context": "glossary hsr term generals-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.generals-diary.summary",
+    "ja": "神策府の将軍が書いた、猫の話ばかりの日記。",
+    "context": "glossary hsr term generals-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.generals-diary.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。神策府の将軍が自ら書いた日記。内容は少なく途切れがちで、なぜかすべて猫に関係している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term generals-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.records-of-the-early-nation-fragment.name",
+    "ja": "上国夢華録（残編）",
+    "context": "glossary hsr term records-of-the-early-nation-fragment: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.records-of-the-early-nation-fragment.summary",
+    "ja": "神降時代を追憶する、ある歴史学者の書。",
+    "context": "glossary hsr term records-of-the-early-nation-fragment: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.records-of-the-early-nation-fragment.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある歴史学者が神降時代を追憶した書物の残された部分。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term records-of-the-early-nation-fragment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.zhongshans-letter.name",
+    "ja": "鐘珊からの手紙",
+    "context": "glossary hsr term zhongshans-letter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zhongshans-letter.summary",
+    "ja": "放逐団の導師、鐘珊が残した手紙。",
+    "context": "glossary hsr term zhongshans-letter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.zhongshans-letter.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。「放逐団導師」鐘珊が残した手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term zhongshans-letter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.spices-supremes-perfect-reviews.name",
+    "ja": "「尚滋味」の満点好評コメント",
+    "context": "glossary hsr term spices-supremes-perfect-reviews: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.spices-supremes-perfect-reviews.summary",
+    "ja": "金人巷の店「尚滋味」への満点の口コミ。",
+    "context": "glossary hsr term spices-supremes-perfect-reviews: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.spices-supremes-perfect-reviews.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[outworlders|殊俗の民]]の向ヶ丘が、金人巷の「尚滋味」に残した満点の口コミ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term spices-supremes-perfect-reviews: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[outworlders|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.shousetsu-shuushuu.name",
     "ja": "章節収集",
     "context": "glossary hsr term shousetsu-shuushuu: Japanese official term name",
@@ -17696,7 +20114,10 @@ const block18: SourceText[] = [
     "protectedTokens": [
       "[[belobog|"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.hsr.zyoutyosyari.name",
     "ja": "情緒捨離",
@@ -17906,6 +20327,65 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.undestroyed-letter.name",
+    "ja": "処分されなかった手紙",
+    "context": "glossary hsr term undestroyed-letter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.undestroyed-letter.summary",
+    "ja": "禁じられた丹方奇術について書かれた手紙。",
+    "context": "glossary hsr term undestroyed-letter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.undestroyed-letter.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。処分が間に合わなかった手紙。禁じられた丹方奇術についての内容が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term undestroyed-letter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.undestroyed-notes.name",
+    "ja": "処分されなかった筆記",
+    "context": "glossary hsr term undestroyed-notes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.undestroyed-notes.summary",
+    "ja": "十王司の情報を探っていたらしい筆記。",
+    "context": "glossary hsr term undestroyed-notes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.undestroyed-notes.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。処分が間に合わなかった筆記。[[ten-lords-commission|十王司]]の情報を探っていたようだ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term undestroyed-notes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.joretsupuuman.name",
     "ja": "序列プーマン",
     "context": "glossary hsr term joretsupuuman: Japanese official term name",
@@ -17988,6 +20468,35 @@ const block18: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[belobog|"
+    ]
+  },
+  {
+    "id": "term.hsr.report-on-recent-activities-in-the.name",
+    "ja": "『シルバーメイン禁区の近況総括及び関連意見』",
+    "context": "glossary hsr term report-on-recent-activities-in-the: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.report-on-recent-activities-in-the.summary",
+    "ja": "シルバーメインの全軍の近況をまとめた報告書。",
+    "context": "glossary hsr term report-on-recent-activities-in-the: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.report-on-recent-activities-in-the.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。厳かな口調で書かれた報告書。シルバーメインの情報官が、全軍の近況をまとめたものとみられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term report-on-recent-activities-in-the: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -18103,6 +20612,35 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.oath-of-the-silvermane-guards.name",
+    "ja": "シルバーメインの宣誓句",
+    "context": "glossary hsr term oath-of-the-silvermane-guards: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oath-of-the-silvermane-guards.summary",
+    "ja": "シルバーメインの禁区のあちこちで見かける宣誓の言葉。",
+    "context": "glossary hsr term oath-of-the-silvermane-guards: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.oath-of-the-silvermane-guards.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。シルバーメインの禁区のどこでも見かける宣誓の言葉。会社の「企業価値観」のようなものと受け取られ、気にする人はあまりいない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term oath-of-the-silvermane-guards: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.silvermane-badge.name",
     "ja": "シルバーメインの釦",
     "context": "glossary hsr term silvermane-badge: Japanese official term name",
@@ -18139,10 +20677,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.hsr.silvermane-cannoneer.summary",
     "ja": "物理・氷・虚数が弱点の通常エネミー。",
@@ -18540,7 +21075,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.hsr.earthly-escapade.summary",
     "ja": "「調和」の★5光円錐。",
@@ -18676,6 +21214,35 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.note-to-intruders.name",
+    "ja": "侵入者への書付",
+    "context": "glossary hsr term note-to-intruders: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.note-to-intruders.summary",
+    "ja": "所長が侵入者に宛てて残した書付。",
+    "context": "glossary hsr term note-to-intruders: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.note-to-intruders.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。先見の明のある所長が侵入者に残した書付。罰ではなく褒美を与える内容で、好奇心に動かされた冒険を励ましている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term note-to-intruders: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.shinpinojiryoku.name",
     "ja": "「神秘」の磁力",
     "context": "glossary hsr term shinpinojiryoku: Japanese official term name",
@@ -18731,7 +21298,7 @@ const block19: SourceText[] = [
   },
   {
     "id": "term.hsr.shinyakiirekoubouoopun.name",
-    "ja": "「新・焼き入れ工房」オープン！",
+    "ja": "「新・焼入れ工房」オープン！",
     "context": "glossary hsr term shinyakiirekoubouoopun: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -18784,6 +21351,35 @@ const block19: SourceText[] = [
     "protectedTokens": [
       "[[calyx|",
       "[[light-cone|"
+    ]
+  },
+  {
+    "id": "term.hsr.xin-41-homeward-cloud-messaging.name",
+    "ja": "辛-41雲郷訊音",
+    "context": "glossary hsr term xin-41-homeward-cloud-messaging: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.xin-41-homeward-cloud-messaging.summary",
+    "ja": "スタッフの故郷から届くメッセージ「雲郷訊音」。",
+    "context": "glossary hsr term xin-41-homeward-cloud-messaging: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.xin-41-homeward-cloud-messaging.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。異なる星から届く通信「雲郷訊音」。スタッフの故郷や家族からのメッセージを運び、「ヘルタ・銀河法政課」が確認して本人へ届けている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term xin-41-homeward-cloud-messaging: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
     ]
   },
   {
@@ -18934,6 +21530,35 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.nighttales-of-fyxestroll-garden-loose.name",
+    "ja": "綏園夜譚のページ",
+    "context": "glossary hsr term nighttales-of-fyxestroll-garden-loose: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nighttales-of-fyxestroll-garden-loose.summary",
+    "ja": "綏園に散らばっていた怪異小説のページ。",
+    "context": "glossary hsr term nighttales-of-fyxestroll-garden-loose: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.nighttales-of-fyxestroll-garden-loose.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。綏園に散らばっていた志怪小説のページ。この地の幻境と関係があるようだ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term nighttales-of-fyxestroll-garden-loose: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.wishful-resin.name",
     "ja": "遂願樹脂",
     "context": "glossary hsr term wishful-resin: Japanese official term name",
@@ -18962,6 +21587,35 @@ const block19: SourceText[] = [
       "[[relic-sub-stat|",
       "[[relic-synthesis|",
       "[[self-modeling-resin|"
+    ]
+  },
+  {
+    "id": "term.hsr.crystal-dailys-sample-article-for-the.name",
+    "ja": "水晶日報の見本紙",
+    "context": "glossary hsr term crystal-dailys-sample-article-for-the: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.crystal-dailys-sample-article-for-the.summary",
+    "ja": "寒波到来直後に、上層部の審査用に送られた見本紙。",
+    "context": "glossary hsr term crystal-dailys-sample-article-for-the: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.crystal-dailys-sample-article-for-the.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。寒波が来たばかりの頃、シルバーメインの上層部へ審査用に送られた『水晶日報』の見本紙。初代大守護者アリサ・ランドが炎槍を手に戦う姿が載っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term crystal-dailys-sample-article-for-the: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -19089,10 +21743,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.hsr.suuiito-doriimushiroppu.body",
     "ja": "秘技PTを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19184,6 +21835,36 @@ const block20: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.screwllums-message.name",
+    "ja": "スクリューガムからのメッセージ",
+    "context": "glossary hsr term screwllums-message: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.screwllums-message.summary",
+    "ja": "スクリュー星の貴族が下層部の守護者に残した伝言。",
+    "context": "glossary hsr term screwllums-message: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.screwllums-message.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。スクリュー星の貴族スクリューガムが、[[underworld|下層部]]の守護者に残したメッセージ。[[jarilo-vi|ヤリーロ-VI]]のロボットが「ケイ素生命体」へ進化する可能性を探っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term screwllums-message: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[underworld|"
+    ]
+  },
+  {
     "id": "term.hsr.sukoshiayashigenakoodo.name",
     "ja": "少し怪しげなコード",
     "context": "glossary hsr term sukoshiayashigenakoodo: Japanese official term name",
@@ -19209,6 +21890,35 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.stardust-rose-program.name",
+    "ja": "『スターダストローズ』のパンフレット",
+    "context": "glossary hsr term stardust-rose-program: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.stardust-rose-program.summary",
+    "ja": "オペラ『スターダストローズ』のパンフレット。",
+    "context": "glossary hsr term stardust-rose-program: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.stardust-rose-program.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。オペラ『スターダストローズ』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term stardust-rose-program: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.interastral-peace-guide.name",
@@ -19302,6 +22012,67 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.researcher-eikura-shuus-diary.name",
+    "ja": "スタッフ‐栄倉終の日記",
+    "context": "glossary hsr term researcher-eikura-shuus-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-eikura-shuus-diary.summary",
+    "ja": "スタッフの栄倉終が不満をつづった日記のページ。",
+    "context": "glossary hsr term researcher-eikura-shuus-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block23: SourceText[] = [
+  {
+    "id": "term.hsr.researcher-eikura-shuus-diary.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。スタッフの栄倉終が、不満や偏った考えを書きつけたページ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term researcher-eikura-shuus-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.researchers-memo-notes.name",
+    "ja": "スタッフたちの伝言のメモ",
+    "context": "glossary hsr term researchers-memo-notes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researchers-memo-notes.summary",
+    "ja": "スタッフ同士が伝言を残し合うメモ帳。",
+    "context": "glossary hsr term researchers-memo-notes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researchers-memo-notes.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションのスタッフが互いに伝言を残すためのメモ帳。仕事や暮らしの細かな出来事が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term researchers-memo-notes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.sutaffunochattokiroku.name",
     "ja": "スタッフのチャット記録",
     "context": "glossary hsr term sutaffunochattokiroku: Japanese official term name",
@@ -19327,6 +22098,93 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-profile-eikura-shuu.name",
+    "ja": "【スタッフファイル】栄倉終",
+    "context": "glossary hsr term researcher-profile-eikura-shuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-profile-eikura-shuu.summary",
+    "ja": "「ヘルタ」が管理するスタッフ「栄倉終」のファイル。",
+    "context": "glossary hsr term researcher-profile-eikura-shuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-profile-eikura-shuu.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[herta-space-station|宇宙ステーション「ヘルタ」]]が収集・保管しているスタッフ情報のうち、栄倉終に関するファイル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term researcher-profile-eikura-shuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.researcher-profile-gunn.name",
+    "ja": "【スタッフファイル】ガン",
+    "context": "glossary hsr term researcher-profile-gunn: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-profile-gunn.summary",
+    "ja": "「ヘルタ」が管理するスタッフ「ガン」のファイル。",
+    "context": "glossary hsr term researcher-profile-gunn: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-profile-gunn.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[herta-space-station|宇宙ステーション「ヘルタ」]]が収集・保管しているスタッフ情報のうち、ガンに関するファイル。許可なく第三者に開示してはならないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term researcher-profile-gunn: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.researcher-profile-hosea.name",
+    "ja": "【スタッフファイル】ホセ",
+    "context": "glossary hsr term researcher-profile-hosea: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-profile-hosea.summary",
+    "ja": "「ヘルタ」が管理するスタッフ「ホセ」のファイル。",
+    "context": "glossary hsr term researcher-profile-hosea: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.researcher-profile-hosea.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[herta-space-station|宇宙ステーション「ヘルタ」]]が収集・保管しているスタッフ情報のうち、ホセに関するファイル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term researcher-profile-hosea: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
   },
   {
     "id": "term.hsr.punklorde-stage-zero.name",
@@ -20032,10 +22890,7 @@ const block20: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.hsr.seikansendankouzou.name",
     "ja": "星間：剪断構造",
@@ -20116,7 +22971,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.hsr.seikanmoujuugotchani.name",
     "ja": "星間猛獣ごっちゃ煮",
@@ -20379,6 +23237,36 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.starskiff-safety-inspection-guide.name",
+    "ja": "星槎安全検査指南",
+    "context": "glossary hsr term starskiff-safety-inspection-guide: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.starskiff-safety-inspection-guide.summary",
+    "ja": "星槎の出入りに必要な安全検査の公式ガイド。",
+    "context": "glossary hsr term starskiff-safety-inspection-guide: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.starskiff-safety-inspection-guide.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]が配布している、星槎が港を出入りする際の安全検査の公式ガイドブック。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term starskiff-safety-inspection-guide: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sky-faring-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.central-starskiff-haven.name",
     "ja": "星槎海中枢",
     "context": "glossary hsr term central-starskiff-haven: Japanese official term name",
@@ -20406,6 +23294,66 @@ const block21: SourceText[] = [
     "protectedTokens": [
       "[[starskiff]]",
       "[[xianzhou-luofu]]"
+    ]
+  },
+  {
+    "id": "term.hsr.protecting-starskiff-haven.name",
+    "ja": "星槎海を守ろう",
+    "context": "glossary hsr term protecting-starskiff-haven: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.protecting-starskiff-haven.summary",
+    "ja": "地衡司の日常を描いたドキュメンタリー動画。",
+    "context": "glossary hsr term protecting-starskiff-haven: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.protecting-starskiff-haven.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[realm-keeping-commission|地衡司]]の日常をテーマにしたドキュメンタリー動画のファイル。手に負えない民事のもめごとが記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term protecting-starskiff-haven: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[realm-keeping-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.management-strategy-for-reporting.name",
+    "ja": "星槎入出港報告管理方法",
+    "context": "glossary hsr term management-strategy-for-reporting: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.management-strategy-for-reporting.summary",
+    "ja": "星槎の入出港申請に関する規定。",
+    "context": "glossary hsr term management-strategy-for-reporting: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.management-strategy-for-reporting.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]が配布している、星槎の入港・出港に必要な申請書の規定。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term management-strategy-for-reporting: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sky-faring-commission|",
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -21020,7 +23968,7 @@ const block21: SourceText[] = [
   }
 ];
 
-const block22: SourceText[] = [
+const block25: SourceText[] = [
   {
     "id": "term.hsr.semete-imako-no-ichiji-wo-tomoni.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -21038,6 +23986,35 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cyrille.name",
+    "ja": "セリル",
+    "context": "glossary hsr term cyrille: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cyrille.summary",
+    "ja": "裂界で出会った、セリルという少女の物語。",
+    "context": "glossary hsr term cyrille: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cyrille.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。裂界で出会った、セリルという名の神秘的な少女にまつわる物語。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term cyrille: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.resin-of-valor.name",
@@ -21094,6 +24071,36 @@ const block22: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.overview-of-xianzhous-materia-medica.name",
+    "ja": "仙舟医典略述",
+    "context": "glossary hsr term overview-of-xianzhous-materia-medica: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.overview-of-xianzhous-materia-medica.summary",
+    "ja": "丹鼎司の医士向けの医学書のまとめ。",
+    "context": "glossary hsr term overview-of-xianzhous-materia-medica: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.overview-of-xianzhous-materia-medica.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の医士たちが調べ物に使う医学書をまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term overview-of-xianzhous-materia-medica: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[alchemy-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.xianzhou-yuque.name",
     "ja": "仙舟「玉殿」",
     "context": "glossary hsr term xianzhou-yuque: Japanese official term name",
@@ -21121,6 +24128,35 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[divination-commission]]",
       "[[xianzhou-alliance]]"
+    ]
+  },
+  {
+    "id": "term.hsr.surveillance-report-from-the-xianzhou.name",
+    "ja": "仙舟「玉殿」からの監察報告",
+    "context": "glossary hsr term surveillance-report-from-the-xianzhou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.surveillance-report-from-the-xianzhou.summary",
+    "ja": "仙舟「玉殿」から届いた情報。",
+    "context": "glossary hsr term surveillance-report-from-the-xianzhou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.surveillance-report-from-the-xianzhou.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟「玉殿」から届いた監察報告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term surveillance-report-from-the-xianzhou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -21211,6 +24247,36 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.history-of-the-xianzhou-errata.name",
+    "ja": "『仙舟通鑑』拾遺",
+    "context": "glossary hsr term history-of-the-xianzhou-errata: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.history-of-the-xianzhou-errata.summary",
+    "ja": "仙舟同盟の原始史料をまとめた書物。",
+    "context": "glossary hsr term history-of-the-xianzhou-errata: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.history-of-the-xianzhou-errata.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-alliance|仙舟同盟]]の原始史料をまとめたもの。同盟の歴史をたどる重要な注釈となる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term history-of-the-xianzhou-errata: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-alliance|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.xianzhou-alliance.name",
     "ja": "仙舟同盟",
     "context": "glossary hsr term xianzhou-alliance: Japanese official term name",
@@ -21238,6 +24304,95 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[astral-express]]",
       "[[interastral-peace-corporation|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.xianzhou-alliance-travel-guide.name",
+    "ja": "仙舟同盟快遊冊子",
+    "context": "glossary hsr term xianzhou-alliance-travel-guide: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.xianzhou-alliance-travel-guide.summary",
+    "ja": "仙舟同盟の名所を紹介する旅行冊子。",
+    "context": "glossary hsr term xianzhou-alliance-travel-guide: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.xianzhou-alliance-travel-guide.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。摘星社が出している旅行冊子。[[xianzhou-alliance|仙舟同盟]]各地の名所を紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term xianzhou-alliance-travel-guide: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-alliance|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.an-overview-of-the-faith-crises-in-the.name",
+    "ja": "仙舟同盟信仰危機小史",
+    "context": "glossary hsr term an-overview-of-the-faith-crises-in-the: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-overview-of-the-faith-crises-in-the.summary",
+    "ja": "仙舟人の信仰の移り変わりを紹介する歴史読み物。",
+    "context": "glossary hsr term an-overview-of-the-faith-crises-in-the: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-overview-of-the-faith-crises-in-the.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。一般向けの歴史読み物。仙舟人が「豊穣」に背いてから「巡狩」が神となるまでの信仰生活を紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term an-overview-of-the-faith-crises-in-the: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.travelogue-on-xianzhou.name",
+    "ja": "仙舟風物誌",
+    "context": "glossary hsr term travelogue-on-xianzhou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.travelogue-on-xianzhou.summary",
+    "ja": "博識学会の会員が仙舟についてまとめたノート。",
+    "context": "glossary hsr term travelogue-on-xianzhou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.travelogue-on-xianzhou.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の会員が、仙舟のさまざまな物事について考察したノート。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term travelogue-on-xianzhou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[intelligentsia-guild|",
       "[[xianzhou-luofu|"
     ]
   },
@@ -21327,6 +24482,64 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[astral-express|",
       "[[xianzhou-alliance|"
+    ]
+  },
+  {
+    "id": "term.hsr.xianzhou-luofu-wardance-guide.name",
+    "ja": "仙舟「羅浮」演武典礼案内",
+    "context": "glossary hsr term xianzhou-luofu-wardance-guide: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.xianzhou-luofu-wardance-guide.summary",
+    "ja": "演武典礼と競鋒艦についての案内。",
+    "context": "glossary hsr term xianzhou-luofu-wardance-guide: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.xianzhou-luofu-wardance-guide.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-luofu|仙舟「羅浮」]]で行われる演武典礼と、競鋒艦についての案内。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term xianzhou-luofu-wardance-guide: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.a-collection-of-intelligence-on-the.name",
+    "ja": "仙舟「羅浮」情報手記",
+    "context": "glossary hsr term a-collection-of-intelligence-on-the: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-collection-of-intelligence-on-the.summary",
+    "ja": "丹恒が整理した、仙舟「羅浮」の情報。",
+    "context": "glossary hsr term a-collection-of-intelligence-on-the: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-collection-of-intelligence-on-the.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。丹恒が整理した、[[xianzhou-luofu|仙舟「羅浮」]]に関する情報。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-collection-of-intelligence-on-the: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -21706,6 +24919,96 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.engine-of-creation-improvement-plan.name",
+    "ja": "造物エンジン修復計画の詳細",
+    "context": "glossary hsr term engine-of-creation-improvement-plan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.engine-of-creation-improvement-plan.summary",
+    "ja": "造物エンジンの修繕計画を本格的に論じた文書。",
+    "context": "glossary hsr term engine-of-creation-improvement-plan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block26: SourceText[] = [
+  {
+    "id": "term.hsr.engine-of-creation-improvement-plan.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。造物エンジンの修繕計画を本格的に論じた文書。はるか先の未来まで見据えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term engine-of-creation-improvement-plan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.engine-of-creation-component.name",
+    "ja": "造物エンジン部品修復案",
+    "context": "glossary hsr term engine-of-creation-component: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.engine-of-creation-component.summary",
+    "ja": "造物エンジンの部品について研究員が出した設計案。",
+    "context": "glossary hsr term engine-of-creation-component: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.engine-of-creation-component.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ある研究員が造物エンジンの部品について提案した設計図。内容は大げさで、実現できるかは疑わしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term engine-of-creation-component: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.engine-of-creation-project-proposal.name",
+    "ja": "造物エンジンプロジェクト計画書",
+    "context": "glossary hsr term engine-of-creation-project-proposal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.engine-of-creation-project-proposal.summary",
+    "ja": "造物エンジンを生まれ変わらせる企画書。",
+    "context": "glossary hsr term engine-of-creation-project-proposal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.engine-of-creation-project-proposal.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。立案を終えた企画書。造物エンジンを生まれ変わらせる内容である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term engine-of-creation-project-proposal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.pillars-of-creation.name",
     "ja": "造物の柱",
     "context": "glossary hsr term pillars-of-creation: Japanese official term name",
@@ -21913,6 +25216,35 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.admonition-from-ancestors.name",
+    "ja": "祖先の訓戒",
+    "context": "glossary hsr term admonition-from-ancestors: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.admonition-from-ancestors.summary",
+    "ja": "バラキンの祖先が子孫に残した、簡潔な訓戒。",
+    "context": "glossary hsr term admonition-from-ancestors: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.admonition-from-ancestors.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。バラキンの祖先が子孫に残した訓戒。短く力強い言葉で書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term admonition-from-ancestors: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.sozou-na-nekutaaru.name",
     "ja": "粗造なネクタール",
     "context": "glossary hsr term sozou-na-nekutaaru: Japanese official term name",
@@ -21989,10 +25321,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.hsr.long-may-rainbows-adorn-the-sky.body",
     "ja": "[[light-cone]]の一つで、[[path|記憶]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1164、[[attack]]476、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22555,7 +25884,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.hsr.daikoukunoseikatsuruuru.name",
     "ja": "大鉱区の生活ルール",
@@ -22609,6 +25941,67 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dahaos-diary.name",
+    "ja": "大毫の日記",
+    "context": "glossary hsr term dahaos-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dahaos-diary.summary",
+    "ja": "長楽天の地衡司執行官、大毫の日記。",
+    "context": "glossary hsr term dahaos-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dahaos-diary.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[exalting-sanctum|長楽天]]にある[[realm-keeping-commission|地衡司]]の執行官、大毫の日記。長い人生が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term dahaos-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[exalting-sanctum|",
+      "[[realm-keeping-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.echoes-of-antiquity-a-grand-overview-of.name",
+    "ja": "太古からの響き・仙舟伝統芸能大全",
+    "context": "glossary hsr term echoes-of-antiquity-a-grand-overview-of: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.echoes-of-antiquity-a-grand-overview-of.summary",
+    "ja": "観光客向けの仙舟伝統芸能の入門書。",
+    "context": "glossary hsr term echoes-of-antiquity-a-grand-overview-of: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.echoes-of-antiquity-a-grand-overview-of.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。シエン先生が[[outworlders|殊俗の民]]の観光客向けに書いた、仙舟の伝統芸能の入門書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term echoes-of-antiquity-a-grand-overview-of: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[outworlders|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.taisyoumetukaikihutousiki.name",
@@ -22781,6 +26174,65 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.list-of-archenemies.name",
+    "ja": "大敵名簿",
+    "context": "glossary hsr term list-of-archenemies: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.list-of-archenemies.summary",
+    "ja": "仙舟の敵対勢力を記録した神策府の公文書。",
+    "context": "glossary hsr term list-of-archenemies: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.list-of-archenemies.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。神策府の公文書で、仙舟の敵である各勢力を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term list-of-archenemies: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.selected-classic-case-studies.name",
+    "ja": "代表病例選",
+    "context": "glossary hsr term selected-classic-case-studies: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.selected-classic-case-studies.summary",
+    "ja": "丹鼎司がまとめた代表的な病例集。",
+    "context": "glossary hsr term selected-classic-case-studies: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.selected-classic-case-studies.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]が調べ物用に編集した代表的な病例集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term selected-classic-case-studies: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[alchemy-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.divination-commission.name",
     "ja": "太卜司",
     "context": "glossary hsr term divination-commission: Japanese official term name",
@@ -22835,6 +26287,35 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interview-of-daily-life-before-the.name",
+    "ja": "太陽の日の前の日常生活インタビュー",
+    "context": "glossary hsr term interview-of-daily-life-before-the: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interview-of-daily-life-before-the.summary",
+    "ja": "太陽の日にまつわる風習を伝える生活調査記事。",
+    "context": "glossary hsr term interview-of-daily-life-before-the: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interview-of-daily-life-before-the.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。『水晶日報・週末版』に載った生活調査。太陽の日にまつわるさまざまな風習がわかる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term interview-of-daily-life-before-the: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.taiyou-burinui.name",
@@ -22921,10 +26402,7 @@ const block23: SourceText[] = [
       "[[path|",
       "[[speed]]"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.hsr.taottokaado.name",
     "ja": "タオットカード",
@@ -23099,6 +26577,36 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unsent-letter.name",
+    "ja": "出せなかった家族への手紙",
+    "context": "glossary hsr term unsent-letter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unsent-letter.summary",
+    "ja": "昔のベロブルグの寒さと温かさが記された古い手紙。",
+    "context": "glossary hsr term unsent-letter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.unsent-letter.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。もろくなった便せんに書かれた手紙。昔の[[belobog|ベロブルグ]]の厳しい寒さと人々の温かさが記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term unsent-letter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.rise-and-sing.name",
@@ -23342,7 +26850,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.hsr.suppressing-edict.summary",
     "ja": "キャラクターの昇格に使う★4素材。",
@@ -23362,6 +26873,36 @@ const block24: SourceText[] = [
     "protectedTokens": [
       "[[artisanship-commission]]",
       "[[stagnant-shadow]]"
+    ]
+  },
+  {
+    "id": "term.hsr.the-pearlkeepers-communication-stele.name",
+    "ja": "珠守り人の通信石碑",
+    "context": "glossary hsr term the-pearlkeepers-communication-stele: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-pearlkeepers-communication-stele.summary",
+    "ja": "持明の卵を守る衛士が残した石碑。",
+    "context": "glossary hsr term the-pearlkeepers-communication-stele: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-pearlkeepers-communication-stele.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[vidyadhara|持明族]]の珠守り人は、古海で持明の卵を守る衛士である。これは彼らが残した石碑。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-pearlkeepers-communication-stele: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[vidyadhara|",
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -23473,6 +27014,36 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.dan-shus-diary.name",
+    "ja": "丹枢の日記",
+    "context": "glossary hsr term dan-shus-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dan-shus-diary.summary",
+    "ja": "盲目の丹士長、丹枢の日記。",
+    "context": "glossary hsr term dan-shus-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dan-shus-diary.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の丹士長、丹枢の日記。目の見えない彼女が運命に抗い続けた日々が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term dan-shus-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[alchemy-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.dance-dance-dance.name",
     "ja": "ダンス！ダンス！ダンス！",
     "context": "glossary hsr term dance-dance-dance: Japanese official term name",
@@ -23531,6 +27102,36 @@ const block24: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[xianzhou-luofu]]"
+    ]
+  },
+  {
+    "id": "term.hsr.a-page-from-the-alchemy-commissions.name",
+    "ja": "丹鼎司官報の一部",
+    "context": "glossary hsr term a-page-from-the-alchemy-commissions: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-page-from-the-alchemy-commissions.summary",
+    "ja": "丹鼎司の医士たちが語り合う官報の評議欄。",
+    "context": "glossary hsr term a-page-from-the-alchemy-commissions: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-page-from-the-alchemy-commissions.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の官報の評議欄。医士たちが雑談や自慢話をする場になっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-page-from-the-alchemy-commissions: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[alchemy-commission|",
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -23756,6 +27357,66 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.underground-encyclopedia-plants-and.name",
+    "ja": "『地下百科・植物と菌類』",
+    "context": "glossary hsr term underground-encyclopedia-plants-and: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.underground-encyclopedia-plants-and.summary",
+    "ja": "下層部の植物を扱った研究報告。",
+    "context": "glossary hsr term underground-encyclopedia-plants-and: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.underground-encyclopedia-plants-and.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[underworld|下層部]]の植物の生態をまとめた研究報告。紹介される植物の多くは食べられないか味が悪く、一部の項目には調理法も書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term underground-encyclopedia-plants-and: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[underworld|"
+    ]
+  },
+  {
+    "id": "term.hsr.underground-encyclopedia-animals.name",
+    "ja": "『地下百科・動物』",
+    "context": "glossary hsr term underground-encyclopedia-animals: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.underground-encyclopedia-animals.summary",
+    "ja": "下層部の動物を扱った古い報告書。",
+    "context": "glossary hsr term underground-encyclopedia-animals: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.underground-encyclopedia-animals.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。年季の入った、[[underworld|下層部]]の動物の生態をまとめた報告。載っている動物の多くはもう存在しない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term underground-encyclopedia-animals: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[underworld|"
+    ]
+  },
+  {
     "id": "term.hsr.arrow-of-the-starchaser.name",
     "ja": "逐星の矢",
     "context": "glossary hsr term arrow-of-the-starchaser: Japanese official term name",
@@ -23815,6 +27476,36 @@ const block24: SourceText[] = [
     "protectedTokens": [
       "[[exalting-sanctum]]",
       "[[xianzhou-luofu]]"
+    ]
+  },
+  {
+    "id": "term.hsr.correspondence-from-realm-keeping.name",
+    "ja": "地衡司司衡からの手紙",
+    "context": "glossary hsr term correspondence-from-realm-keeping: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.correspondence-from-realm-keeping.summary",
+    "ja": "地衡司の長が景元将軍に宛てた手紙。",
+    "context": "glossary hsr term correspondence-from-realm-keeping: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.correspondence-from-realm-keeping.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[realm-keeping-commission|地衡司]]の司衡が景元将軍に宛てた手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term correspondence-from-realm-keeping: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[realm-keeping-commission|",
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -23883,10 +27574,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.hsr.bloodbathed-battlefront.summary",
     "ja": "紛争のタイタンに関わるクレムノスの区域。",
@@ -24131,7 +27819,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.hsr.chyuutetsunogiayubiwa.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「速度」系のセプターを1台獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24521,6 +28212,35 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.butterfly-shadows-special-issue-the-ten.name",
+    "ja": "『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳",
+    "context": "glossary hsr term butterfly-shadows-special-issue-the-ten: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.butterfly-shadows-special-issue-the-ten.summary",
+    "ja": "胡蝶の幻境の名作10作を分析した雑誌の特集号。",
+    "context": "glossary hsr term butterfly-shadows-special-issue-the-ten: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.butterfly-shadows-special-issue-the-ten.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟同盟で最も権威のある胡蝶の幻境専門誌『蝶の影』の特別号。千年の歴史の中から優れた10作品を分析している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term butterfly-shadows-special-issue-the-ten: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.taunt.name",
     "ja": "挑発",
     "context": "glossary hsr term taunt: Japanese official term name",
@@ -24635,6 +28355,65 @@ const block25: SourceText[] = [
     "protectedTokens": [
       "[[realm-keeping-commission]]",
       "[[xianzhou-luofu]]"
+    ]
+  },
+  {
+    "id": "term.hsr.exalting-sanctum-chancery-report-to-the.name",
+    "ja": "長楽天官衙が総務庁に提出した報告書",
+    "context": "glossary hsr term exalting-sanctum-chancery-report-to-the: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.exalting-sanctum-chancery-report-to-the.summary",
+    "ja": "長楽天の官衙が出した業務報告。",
+    "context": "glossary hsr term exalting-sanctum-chancery-report-to-the: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.exalting-sanctum-chancery-report-to-the.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[exalting-sanctum|長楽天]]の官衙による業務報告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term exalting-sanctum-chancery-report-to-the: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[exalting-sanctum|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.an-evening-journey-through-exalting.name",
+    "ja": "長楽天夜遊記",
+    "context": "glossary hsr term an-evening-journey-through-exalting: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-evening-journey-through-exalting.summary",
+    "ja": "文芸評論欄に載った、仙舟の世相を嘆く随筆。",
+    "context": "glossary hsr term an-evening-journey-through-exalting: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-evening-journey-through-exalting.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。文芸評論のコーナーに載った雑文。世の中を憂える人が長々と語る様子が描かれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term an-evening-journey-through-exalting: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -24864,10 +28643,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.hsr.alien-tree-seed.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「[[fyxestroll-garden]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25030,7 +28806,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.hsr.fallen-star-anchorage.name",
     "ja": "墜星の出航地",
@@ -25382,6 +29161,65 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.record-of-reignbows-road.name",
+    "ja": "帝弓垂迹録",
+    "context": "glossary hsr term record-of-reignbows-road: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.record-of-reignbows-road.summary",
+    "ja": "太卜司が「巡狩」の降臨を観測した記録をまとめた冊子。",
+    "context": "glossary hsr term record-of-reignbows-road: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.record-of-reignbows-road.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[divination-commission|太卜司]]が「巡狩」の降臨を観測した記録を冊子にまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term record-of-reignbows-road: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[divination-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.annotations-from-ode-to-reignbow-path.name",
+    "ja": "『帝弓足跡歌』注釈",
+    "context": "glossary hsr term annotations-from-ode-to-reignbow-path: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.annotations-from-ode-to-reignbow-path.summary",
+    "ja": "英雄「帝弓」の生涯を描いた叙事詩の注釈。",
+    "context": "glossary hsr term annotations-from-ode-to-reignbow-path: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.annotations-from-ode-to-reignbow-path.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の歴史を題材にした叙事詩に注釈を付けたもの。英雄「帝弓」の波乱に満ちた生涯を描いている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term annotations-from-ode-to-reignbow-path: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.teishitsu-bougu.name",
     "ja": "低質防具",
     "context": "glossary hsr term teishitsu-bougu: Japanese official term name",
@@ -25462,6 +29300,122 @@ const block26: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[interastral-peace-guide|"
+    ]
+  },
+  {
+    "id": "term.hsr.data-record-chris.name",
+    "ja": "データ記録：クリス",
+    "context": "glossary hsr term data-record-chris: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.data-record-chris.summary",
+    "ja": "端末から得た、クリスの閲覧履歴。",
+    "context": "glossary hsr term data-record-chris: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.data-record-chris.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。端末から取り出したクリスの設備閲覧履歴。プライバシー保護のため、読んだら削除するよう求められている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term data-record-chris: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.data-record-joanne.name",
+    "ja": "データ記録：ジョアン",
+    "context": "glossary hsr term data-record-joanne: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.data-record-joanne.summary",
+    "ja": "端末から得た、ジョアンの閲覧履歴。",
+    "context": "glossary hsr term data-record-joanne: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.data-record-joanne.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。端末から取り出したジョアンの設備閲覧履歴。プライバシー保護のため、読んだら削除するよう求められている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term data-record-joanne: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.data-record-mare.name",
+    "ja": "データ記録：メイア",
+    "context": "glossary hsr term data-record-mare: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.data-record-mare.summary",
+    "ja": "端末から得た、メイアの閲覧履歴。",
+    "context": "glossary hsr term data-record-mare: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.data-record-mare.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。端末から取り出したメイアの設備閲覧履歴。プライバシー保護のため、読んだら削除するよう求められている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term data-record-mare: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.star-picking-tours-aurum-alley-travel.name",
+    "ja": "摘星社・金人巷旅行案内",
+    "context": "glossary hsr term star-picking-tours-aurum-alley-travel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.star-picking-tours-aurum-alley-travel.summary",
+    "ja": "金人巷の観光パンフレット。",
+    "context": "glossary hsr term star-picking-tours-aurum-alley-travel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.star-picking-tours-aurum-alley-travel.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。長楽天の旅行会社「摘星社」が作った、金人巷の観光パンフレット。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term star-picking-tours-aurum-alley-travel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -25810,6 +29764,39 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.genius-society-research-results.name",
+    "ja": "天才クラブ：研究成果考察",
+    "context": "glossary hsr term genius-society-research-results: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block31: SourceText[] = [
+  {
+    "id": "term.hsr.genius-society-research-results.summary",
+    "ja": "天才クラブ各メンバーの成果を論じた手稿。",
+    "context": "glossary hsr term genius-society-research-results: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.genius-society-research-results.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。匿名の人物が残した手稿。[[genius-society|天才クラブ]]の各メンバーの成果（未完成のものを含む）について論じている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term genius-society-research-results: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[genius-society|",
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.tensaikurabunotawaimonaiuwasabanashi.name",
     "ja": "天才クラブの他愛もない噂話",
     "context": "glossary hsr term tensaikurabunotawaimonaiuwasabanashi: Japanese official term name",
@@ -25835,10 +29822,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.hsr.greetings-from-geniuses.name",
     "ja": "天才たちの『挨拶』",
@@ -26377,6 +30361,36 @@ const block27: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.a-vidyadhara-youths-notes.name",
+    "ja": "とある持明族少年の筆記",
+    "context": "glossary hsr term a-vidyadhara-youths-notes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-vidyadhara-youths-notes.summary",
+    "ja": "持明族の学生が鱗淵境に置き忘れた筆記。",
+    "context": "glossary hsr term a-vidyadhara-youths-notes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-vidyadhara-youths-notes.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある[[vidyadhara|持明族]]の学生が鱗淵境に忘れていった筆記。持明族の歴史をしのぶ思いが記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-vidyadhara-youths-notes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[vidyadhara|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.on-the-fall-of-an-aeon.name",
     "ja": "とある星神の殞落を記す",
     "context": "glossary hsr term on-the-fall-of-an-aeon: Japanese official term name",
@@ -26711,7 +30725,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.hsr.echoing-wail.body",
     "ja": "育成に使う★3素材。均衡Lv.2に達した後、暗黒の潮の造物のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -26790,10 +30807,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.hsr.hidden-shadow.summary",
     "ja": "「虚無」の★3光円錐。",
@@ -26844,6 +30858,35 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dr-ratios-note.name",
+    "ja": "Dr.レイシオの伝言のメモ",
+    "context": "glossary hsr term dr-ratios-note: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dr-ratios-note.summary",
+    "ja": "Dr.レイシオが宇宙ステーションに残した意見。",
+    "context": "glossary hsr term dr-ratios-note: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.dr-ratios-note.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。Dr.レイシオが宇宙ステーションを訪れた際に残した意見。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term dr-ratios-note: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
   },
   {
     "id": "term.hsr.clockwork-inspiration-notebook.name",
@@ -27047,6 +31090,35 @@ const block28: SourceText[] = [
       "[[light-cone]]",
       "[[outlying-snow-plains]]",
       "[[traces]]"
+    ]
+  },
+  {
+    "id": "term.hsr.looking-for-a-friend.name",
+    "ja": "友達募集",
+    "context": "glossary hsr term looking-for-a-friend: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.looking-for-a-friend.summary",
+    "ja": "ウォレスが街中に貼らせた友達募集のポスター。",
+    "context": "glossary hsr term looking-for-a-friend: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.looking-for-a-friend.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ウォレスが人に頼んで街のあちこちに貼った友達募集のポスター。ほとんどはすでに剥がされている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term looking-for-a-friend: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -27613,7 +31685,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.hsr.dreamjolt-troupes-winder-goon.name",
     "ja": "ナイトメア劇団・ゼンマイ暴徒",
@@ -27739,10 +31814,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.hsr.to-evernights-stars.body",
     "ja": "[[light-cone]]の一つで、[[path|記憶]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1164、[[attack]]529、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27906,6 +31978,36 @@ const block29: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.natashas-list.name",
+    "ja": "ナターシャの名簿",
+    "context": "glossary hsr term natashas-list: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.natashas-list.summary",
+    "ja": "ナターシャがまとめた、子供の世話に関する名簿。",
+    "context": "glossary hsr term natashas-list: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.natashas-list.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。過酷な仕事に就く[[underworld|下層部]]の人々にとって、子供の世話はもう一つの重い負担であることを伝える名簿。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term natashas-list: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[underworld|"
+    ]
+  },
+  {
     "id": "term.hsr.nameless.name",
     "ja": "ナナシビト",
     "context": "glossary hsr term nameless: Japanese official term name",
@@ -28053,6 +32155,36 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[aeon|",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.marchs-trailblazing-diary.name",
+    "ja": "なのの開拓手帳",
+    "context": "glossary hsr term marchs-trailblazing-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.marchs-trailblazing-diary.summary",
+    "ja": "三月なのかがベロブルグで手に入れた手帳。",
+    "context": "glossary hsr term marchs-trailblazing-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.marchs-trailblazing-diary.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。三月なのかが[[belobog|ベロブルグ]]で手に入れた手帳。ベロブルグに着くまでの旅路を振り返っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term marchs-trailblazing-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -28411,6 +32543,65 @@ const block29: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.new-londinium-freight-check-report.name",
+    "ja": "ニューロンテネオン号貨物検査報告書",
+    "context": "glossary hsr term new-londinium-freight-check-report: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.new-londinium-freight-check-report.summary",
+    "ja": "輸送船「ニューロンテネオン号」の貨物検査報告書。",
+    "context": "glossary hsr term new-londinium-freight-check-report: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.new-londinium-freight-check-report.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。輸送船「ニューロンテネオン号」の貨物検査について作成された報告書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term new-londinium-freight-check-report: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.an-unsuitable-job-for-a-puppet.name",
+    "ja": "人形には向かない職業",
+    "context": "glossary hsr term an-unsuitable-job-for-a-puppet: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-unsuitable-job-for-a-puppet.summary",
+    "ja": "十王司の判官が主人公の、ネット連載小説。",
+    "context": "glossary hsr term an-unsuitable-job-for-a-puppet: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-unsuitable-job-for-a-puppet.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の判官を主人公にした小説。都市伝説を脚色しており、ネットで連載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term an-unsuitable-job-for-a-puppet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.ninja-record-sound-hunt.name",
     "ja": "忍事録・音律狩猟",
     "context": "glossary hsr term ninja-record-sound-hunt: Japanese official term name",
@@ -28484,7 +32675,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.hsr.nous.summary",
     "ja": "「知恵」の運命を司る星神。",
@@ -28726,10 +32920,7 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[trailblaze-power|"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.hsr.condensed-aether.name",
     "ja": "濃縮エーテル",
@@ -29062,6 +33253,36 @@ const block30: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.venerable-guards-will-defend-us-from.name",
+    "ja": "栄えあるシルバーメインが外敵から我らを守る！",
+    "context": "glossary hsr term venerable-guards-will-defend-us-from: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.venerable-guards-will-defend-us-from.summary",
+    "ja": "上層部・下層部の封鎖令が出された時の動員令。",
+    "context": "glossary hsr term venerable-guards-will-defend-us-from: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.venerable-guards-will-defend-us-from.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。カカリアが上層部と[[underworld|下層部]]の封鎖令を出した時の動員令。下層部の住民の一部は不満を示した。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term venerable-guards-will-defend-us-from: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[underworld|"
+    ]
+  },
+  {
     "id": "term.hsr.hakaitekihurea.name",
     "ja": "破壊的フレア",
     "context": "glossary hsr term hakaitekihurea: Japanese official term name",
@@ -29173,6 +33394,35 @@ const block30: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.beneath-the-white-cloak-program.name",
+    "ja": "『白衣の後』のパンフレット",
+    "context": "glossary hsr term beneath-the-white-cloak-program: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.beneath-the-white-cloak-program.summary",
+    "ja": "ミュージカル『白衣の後』のパンフレット。",
+    "context": "glossary hsr term beneath-the-white-cloak-program: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.beneath-the-white-cloak-program.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ミュージカル『白衣の後』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term beneath-the-white-cloak-program: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -29369,7 +33619,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.hsr.shattered-blade.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「[[storage-zone]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -29450,6 +33703,35 @@ const block30: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.pascals-diary.name",
+    "ja": "パスカルの日記",
+    "context": "glossary hsr term pascals-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pascals-diary.summary",
+    "ja": "自動機兵が残したとみられる日誌。",
+    "context": "glossary hsr term pascals-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pascals-diary.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ある自動機兵が残した日誌のようなもの。日付はすり減って読めない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pascals-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -29588,6 +33870,35 @@ const block30: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.back-to-the-future.name",
+    "ja": "バック・トゥ・ザ・未来",
+    "context": "glossary hsr term back-to-the-future: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.back-to-the-future.summary",
+    "ja": "民間向け最新型星槎の広告。",
+    "context": "glossary hsr term back-to-the-future: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.back-to-the-future.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の星槎ブランド「飛梭」が出した、民間向け最新型星槎の広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term back-to-the-future: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.badge-battle-robe.name",
     "ja": "バッジの大鎧",
     "context": "glossary hsr term badge-battle-robe: Japanese official term name",
@@ -29678,10 +33989,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.hsr.banacademic-offices-assistanana.summary",
     "ja": "氷・雷・虚数が弱点の通常エネミー。",
@@ -29896,6 +34204,36 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.factions.name",
+    "ja": "派閥",
+    "context": "glossary hsr term factions: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.factions.summary",
+    "ja": "列車のアーカイブにある「派閥」の項目。",
+    "context": "glossary hsr term factions: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.factions.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[astral-express|星穹列車]]のアーカイブの「派閥」の項目。宇宙にいるさまざまな派閥勢力について説明している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term factions: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[astral-express|",
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.buff-removal.name",
     "ja": "バフ解除",
     "context": "glossary hsr term buff-removal: Japanese official term name",
@@ -29952,6 +34290,35 @@ const block31: SourceText[] = [
     "protectedTokens": [
       "[[planarcadia|",
       "[[treasure|"
+    ]
+  },
+  {
+    "id": "term.hsr.a-letter-pieced-together.name",
+    "ja": "破片を組み合わせた手紙",
+    "context": "glossary hsr term a-letter-pieced-together: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-letter-pieced-together.summary",
+    "ja": "破片をつなぎ合わせて復元した手紙。",
+    "context": "glossary hsr term a-letter-pieced-together: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-letter-pieced-together.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。何とか破片を組み合わせて復元した手紙。復元しない方がよかったかもしれない、と添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-letter-pieced-together: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -30175,6 +34542,38 @@ const block31: SourceText[] = [
     "dependencies": [],
     "protectedTokens": []
   },
+  {
+    "id": "term.hsr.jarilo-god-of-spring-and-war.name",
+    "ja": "春と戦争の神ヤリーロ",
+    "context": "glossary hsr term jarilo-god-of-spring-and-war: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jarilo-god-of-spring-and-war.summary",
+    "ja": "北ネローシャ地区に伝わる神話と、その解説。",
+    "context": "glossary hsr term jarilo-god-of-spring-and-war: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.jarilo-god-of-spring-and-war.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。北ネローシャ地区に伝わる神話と、民俗学者による解説・分析をまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term jarilo-god-of-spring-and-war: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.hsr.harmonious-choir-the-great-septimus.name",
     "ja": "「ハルモニア聖歌隊」ディエス・ドミニ",
@@ -30599,10 +34998,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.hsr.hankyoukouonshyohoumuga.body",
     "ja": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -31086,7 +35482,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.hsr.hankyoukousakukaginotouchi.summary",
     "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
@@ -31509,10 +35908,7 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.hsr.hankyoukousakutenijyoushyou.name",
     "ja": "反響交錯：転位上昇",
@@ -31994,7 +36390,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.hsr.anti-creator-hatred-inundate.body",
     "ja": "暗黒の潮の造物の一種で、週ボス。弱点は氷・雷・量子。行動制限系デバフへの抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -32234,6 +36633,35 @@ const block33: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.codex-of-apocrypha.name",
+    "ja": "万類事典",
+    "context": "glossary hsr term codex-of-apocrypha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.codex-of-apocrypha.summary",
+    "ja": "仙舟の動物を網羅したノート。",
+    "context": "glossary hsr term codex-of-apocrypha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.codex-of-apocrypha.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の動物についてのノート。外見や習性のほか、関係する薬やレシピ、ことわざまで載っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term codex-of-apocrypha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.biikonchyakushyokuzai.name",
     "ja": "ビーコン着色剤",
     "context": "glossary hsr term biikonchyakushyokuzai: Japanese official term name",
@@ -32259,6 +36687,35 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sheilas-character-script.name",
+    "ja": "ヒーラの人物脚本",
+    "context": "glossary hsr term sheilas-character-script: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sheilas-character-script.summary",
+    "ja": "ガン・コルノレフが書いた、ヒーラの人物脚本。",
+    "context": "glossary hsr term sheilas-character-script: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sheilas-character-script.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ガン・コルノレフが作ったヒーラの人物脚本。書かれた動機は謎に包まれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sheilas-character-script: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
   },
   {
     "id": "term.hsr.pika-shirobudou-sooda.name",
@@ -32444,10 +36901,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.hsr.technique.summary",
     "ja": "戦闘に入る前に使うキャラクター固有の能力。",
@@ -32602,6 +37056,35 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-exchange-diary-between-pilots.name",
+    "ja": "飛行士の交換日記",
+    "context": "glossary hsr term an-exchange-diary-between-pilots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-exchange-diary-between-pilots.summary",
+    "ja": "ペアの飛行士が交わした交換日記。",
+    "context": "glossary hsr term an-exchange-diary-between-pilots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-exchange-diary-between-pilots.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ペアを組む飛行士たちの交換日記。長い時をまたいでいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term an-exchange-diary-between-pilots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.shadow-of-feixiao.name",
@@ -32858,7 +37341,10 @@ const block34: SourceText[] = [
     "protectedTokens": [
       "[[astral-express|"
     ]
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.hsr.paperfold-university.name",
     "ja": "ピノコニー折り紙大学",
@@ -33391,10 +37877,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.hsr.tear-of-phagousa.body",
     "ja": "虚無の運命のキャラクターが軌跡を強化する下位の素材。ガラスのように固まった水滴で、内側を泳ぐ魚の姿が見えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33821,7 +38304,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.hsr.fukanzennarokuonwojidoumojihenkanshitafa.summary",
     "ja": "本棚で読める書物。",
@@ -33839,6 +38325,65 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-locus-silentii.name",
+    "ja": "伏堂伝語",
+    "context": "glossary hsr term letter-from-locus-silentii: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-locus-silentii.summary",
+    "ja": "「伏堂空境解語人」を名乗る人物が出した密書。",
+    "context": "glossary hsr term letter-from-locus-silentii: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-locus-silentii.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「伏堂空境解語人」を自称する人物が提出した密書。水魈の共謀者を戒める内容とみられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term letter-from-locus-silentii: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.letter-from-fu-xuan-to-scholar-yaakob.name",
+    "ja": "符玄がヤコブ学士に宛てた手紙",
+    "context": "glossary hsr term letter-from-fu-xuan-to-scholar-yaakob: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-fu-xuan-to-scholar-yaakob.summary",
+    "ja": "符玄がヤコブ学士に宛てた礼状。",
+    "context": "glossary hsr term letter-from-fu-xuan-to-scholar-yaakob: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-fu-xuan-to-scholar-yaakob.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。協力への感謝として、符玄が[[intelligentsia-guild|博識学会]]に大衍窮観の陣の技術資料を提供した際の手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term letter-from-fu-xuan-to-scholar-yaakob: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[intelligentsia-guild|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.phantylia-the-undying.name",
@@ -33866,6 +38411,35 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ten-unpardonable-sins-detailed-breakdown.name",
+    "ja": "不赦十悪詳細解釈",
+    "context": "glossary hsr term ten-unpardonable-sins-detailed-breakdown: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ten-unpardonable-sins-detailed-breakdown.summary",
+    "ja": "仙舟で最も重い罪「十の悪逆」の法解釈。",
+    "context": "glossary hsr term ten-unpardonable-sins-detailed-breakdown: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ten-unpardonable-sins-detailed-breakdown.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟で最も重い罪とされる「十の悪逆」についての法解釈。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ten-unpardonable-sins-detailed-breakdown: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.sacerdos-relived-ordeal.name",
@@ -33960,6 +38534,35 @@ const block35: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.hooks-aetherium-wars-secrets.name",
+    "ja": "フックのエーテル戦線必勝の書",
+    "context": "glossary hsr term hooks-aetherium-wars-secrets: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hooks-aetherium-wars-secrets.summary",
+    "ja": "腕利きプレイヤーがつづった「エーテル戦線」の心得。",
+    "context": "glossary hsr term hooks-aetherium-wars-secrets: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hooks-aetherium-wars-secrets.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。謎めいた腕利きプレイヤーによる「エーテル戦線」の心得。完全に理解すれば誰でもチャンピオンになれるという。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hooks-aetherium-wars-secrets: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -34111,6 +38714,35 @@ const block35: SourceText[] = [
     "protectedTokens": [
       "[[corridor-of-fading-echoes]]",
       "[[stagnant-shadow]]"
+    ]
+  },
+  {
+    "id": "term.hsr.blizzard-immunity-lab-records.name",
+    "ja": "「吹雪免疫」実験記録",
+    "context": "glossary hsr term blizzard-immunity-lab-records: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.blizzard-immunity-lab-records.summary",
+    "ja": "ヴァフが「吹雪免疫」という薬の開発実験を記録した手記。",
+    "context": "glossary hsr term blizzard-immunity-lab-records: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.blizzard-immunity-lab-records.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ナターシャの兄ヴァフが残した手記。「吹雪免疫」という薬を作るために行った実験を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term blizzard-immunity-lab-records: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -34368,10 +39000,7 @@ const block35: SourceText[] = [
       "[[path|",
       "[[warp]]"
     ]
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.hsr.bronya.name",
     "ja": "ブローニャ",
@@ -34398,6 +39027,66 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-bronya.name",
+    "ja": "ブローニャの手紙",
+    "context": "glossary hsr term letter-from-bronya: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-bronya.summary",
+    "ja": "ブローニャが書いた手紙。",
+    "context": "glossary hsr term letter-from-bronya: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.letter-from-bronya.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ブローニャが書いた手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term letter-from-bronya: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.directory-of-lost-starskiffs.name",
+    "ja": "紛失星槎名録",
+    "context": "glossary hsr term directory-of-lost-starskiffs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.directory-of-lost-starskiffs.summary",
+    "ja": "流雲渡しの埠頭で失われた星槎の損害記録。",
+    "context": "glossary hsr term directory-of-lost-starskiffs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.directory-of-lost-starskiffs.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。流雲渡しの東側の埠頭で失われた[[starskiff|星槎]]の損害をまとめた記録。商船や[[interastral-peace-corporation|スターピースカンパニー]]の船などが並び、雲騎軍の戦闘艦の損害は機密として閲覧が制限されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term directory-of-lost-starskiffs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[interastral-peace-corporation|",
+      "[[starskiff|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.funsounokizashi.name",
@@ -34583,7 +39272,10 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.hsr.bunretsuhatodokei.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、キャラの攻撃力が5%下がり、戦闘に勝利した後に確率で分裂してクローンを作り出すとされる。入手方法は宇宙の蝗害の不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -34756,6 +39448,36 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.shredded-notes-of-scholar-bernini.name",
+    "ja": "ベニーニ学士の破損した記録",
+    "context": "glossary hsr term shredded-notes-of-scholar-bernini: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shredded-notes-of-scholar-bernini.summary",
+    "ja": "博識学会の学士が残した破損した記録。",
+    "context": "glossary hsr term shredded-notes-of-scholar-bernini: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.shredded-notes-of-scholar-bernini.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の学士が残した、破損した記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term shredded-notes-of-scholar-bernini: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[intelligentsia-guild|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.herutakenkyuuzukandainanakankoutsuuzanka.name",
     "ja": "『ヘルタ研究図鑑・第七巻・交通』残巻",
     "context": "glossary hsr term herutakenkyuuzukandainanakankoutsuuzanka: Japanese official term name",
@@ -34864,6 +39586,96 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.herta-asset-damage-evaluation-list.name",
+    "ja": "「ヘルタ」資産損害明細書",
+    "context": "glossary hsr term herta-asset-damage-evaluation-list: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.herta-asset-damage-evaluation-list.summary",
+    "ja": "「ヘルタ」の資産損害をまとめた明細書。",
+    "context": "glossary hsr term herta-asset-damage-evaluation-list: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.herta-asset-damage-evaluation-list.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ヘルタ・万有応物課」が見積もった資産損害の一覧。数千件の貨物損害が記録され、膨大な賠償金を[[interastral-peace-corporation|スターピースカンパニー]]が負担している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term herta-asset-damage-evaluation-list: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|",
+      "[[interastral-peace-corporation|"
+    ]
+  },
+  {
+    "id": "term.hsr.hertas-manuscripts.name",
+    "ja": "ヘルタの手稿",
+    "context": "glossary hsr term hertas-manuscripts: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hertas-manuscripts.summary",
+    "ja": "天才クラブ#83ヘルタが著した手稿。",
+    "context": "glossary hsr term hertas-manuscripts: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hertas-manuscripts.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]の出資で、[[genius-society|天才クラブ]]#83のヘルタが書いた手稿。宇宙や星神、派閥などあらゆることを扱っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hertas-manuscripts: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[genius-society|",
+      "[[herta-space-station|",
+      "[[interastral-peace-corporation|"
+    ]
+  },
+  {
+    "id": "term.hsr.space-station-love-poems.name",
+    "ja": "「ヘルタ」恋愛詩",
+    "context": "glossary hsr term space-station-love-poems: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.space-station-love-poems.summary",
+    "ja": "スタッフのロキ・マルティネスが想い人に宛てた詩。",
+    "context": "glossary hsr term space-station-love-poems: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.space-station-love-poems.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションのスタッフ、ロキ・マルティネスが想いを寄せる相手に向けて書いた詩。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term space-station-love-poems: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.belobog.name",
     "ja": "ベロブルグ",
     "context": "glossary hsr term belobog: Japanese official term name",
@@ -34894,6 +39706,36 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.belobog-academys-mid-term-exam-paper.name",
+    "ja": "ベロブルグ学院中間試験の解答用紙",
+    "context": "glossary hsr term belobog-academys-mid-term-exam-paper: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.belobog-academys-mid-term-exam-paper.summary",
+    "ja": "リュクセンという子の、赤点の解答用紙。",
+    "context": "glossary hsr term belobog-academys-mid-term-exam-paper: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.belobog-academys-mid-term-exam-paper.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]学院の中間試験で赤点を取った解答用紙。リュクセンという子のものらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term belobog-academys-mid-term-exam-paper: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.beroburugu-sooseeji.name",
     "ja": "ベロブルグソーセージ",
     "context": "glossary hsr term beroburugu-sooseeji: Japanese official term name",
@@ -34919,6 +39761,96 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-seven-wonders-of-belobog.name",
+    "ja": "ベロブルグ七大不思議",
+    "context": "glossary hsr term the-seven-wonders-of-belobog: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-seven-wonders-of-belobog.summary",
+    "ja": "ベロブルグの七つの不思議を紹介する文章。",
+    "context": "glossary hsr term the-seven-wonders-of-belobog: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-seven-wonders-of-belobog.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]の不思議な話をまとめた文章。読むと身の回りで不思議なことが起きるかもしれない、と前置きされている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-seven-wonders-of-belobog: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.belobog-chronicles-before-the-eternal.name",
+    "ja": "ベロブルグ年表・寒波の前",
+    "context": "glossary hsr term belobog-chronicles-before-the-eternal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.belobog-chronicles-before-the-eternal.summary",
+    "ja": "寒波以前のベロブルグの歴史をまとめた年表。",
+    "context": "glossary hsr term belobog-chronicles-before-the-eternal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.belobog-chronicles-before-the-eternal.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[qlipoth-fort|クリフォト城]]が公式に発表した年表で、寒波が来る前の[[belobog|ベロブルグ]]の歴史を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term belobog-chronicles-before-the-eternal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|",
+      "[[qlipoth-fort|"
+    ]
+  },
+  {
+    "id": "term.hsr.musicians-of-belobog.name",
+    "ja": "『ベロブルグの音楽家』",
+    "context": "glossary hsr term musicians-of-belobog: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musicians-of-belobog.summary",
+    "ja": "子供らしさにあふれた、装丁された童話。",
+    "context": "glossary hsr term musicians-of-belobog: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musicians-of-belobog.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。装丁された子供向けの童話。ある事情で、物語の一部が失われている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term musicians-of-belobog: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.belobog-museum.name",
@@ -35266,6 +40198,39 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.report-a-rare-plant-specimen.name",
+    "ja": "報告書：希少な植物サンプル",
+    "context": "glossary hsr term report-a-rare-plant-specimen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.report-a-rare-plant-specimen.summary",
+    "ja": "魔陰の身に関する実験データを記した調査報告。",
+    "context": "glossary hsr term report-a-rare-plant-specimen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.report-a-rare-plant-specimen.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。トッド・ライオットの調査報告書。[[mara-struck|魔陰の身]]に関する実験データが詳しく記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term report-a-rare-plant-specimen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[mara-struck|",
+      "[[xianzhou-luofu|"
+    ]
+  }
+];
+
+const block42: SourceText[] = [
+  {
     "id": "term.hsr.poet-of-mourning-collapse.name",
     "ja": "亡国の悲哀を詠う詩人",
     "context": "glossary hsr term poet-of-mourning-collapse: Japanese official term name",
@@ -35303,10 +40268,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.hsr.abundance.summary",
     "ja": "キャラクターや光円錐を分類する運命の一つ。",
@@ -35672,6 +40634,35 @@ const block37: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.home-use-object-finder-after-sales.name",
+    "ja": "「ホーム用探索器」アフターセールスの返信",
+    "context": "glossary hsr term home-use-object-finder-after-sales: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.home-use-object-finder-after-sales.summary",
+    "ja": "「ホーム用探索器」の製造会社からアスターへの返信。",
+    "context": "glossary hsr term home-use-object-finder-after-sales: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.home-use-object-finder-after-sales.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ホーム用探索器」の製造会社が、顧客のアスターに宛てた返信。なぜか良からぬ企みを持つ者の手に渡っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term home-use-object-finder-after-sales: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
     "id": "term.hsr.diggertron-1-1-replica-model.name",
     "ja": "「ホールマスター」1/1スケール（実物大モデル）",
     "context": "glossary hsr term diggertron-1-1-replica-model: Japanese official term name",
@@ -35697,6 +40688,36 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boxer-recruitment-form.name",
+    "ja": "ボクサー募集広告",
+    "context": "glossary hsr term boxer-recruitment-form: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boxer-recruitment-form.summary",
+    "ja": "下層部で配られているファイトクラブの募集ビラ。",
+    "context": "glossary hsr term boxer-recruitment-form: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boxer-recruitment-form.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[underworld|下層部]]のあちこちで配られているファイトクラブの募集ビラ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term boxer-recruitment-form: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[underworld|"
+    ]
   },
   {
     "id": "term.hsr.hoshiimo-puruppuru.name",
@@ -36067,6 +41088,36 @@ const block37: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.notice-under-bridge.name",
+    "ja": "歩道橋の下の告示",
+    "context": "glossary hsr term notice-under-bridge: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.notice-under-bridge.summary",
+    "ja": "リベットタウンの住民が避難時に貼ったとみられる告示。",
+    "context": "glossary hsr term notice-under-bridge: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.notice-under-bridge.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[rivet-town|リベットタウン]]の住民が避難する際、町の入口に貼ったとみられる一連の告示。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term notice-under-bridge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|",
+      "[[rivet-town|"
+    ]
+  },
+  {
     "id": "term.hsr.fire-element.name",
     "ja": "炎属性",
     "context": "glossary hsr term fire-element: Japanese official term name",
@@ -36133,7 +41184,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.hsr.horiokutikusesiunteki.summary",
     "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
@@ -36209,6 +41263,36 @@ const block37: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.borisin-folk-song-collection.name",
+    "ja": "歩離人民謡集",
+    "context": "glossary hsr term borisin-folk-song-collection: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.borisin-folk-song-collection.summary",
+    "ja": "学宮が整理した歩離人の民謡集。",
+    "context": "glossary hsr term borisin-folk-song-collection: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.borisin-folk-song-collection.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。善宏学宮の文化人類学科が整理し、注釈を付けた[[borisin|歩離人]]の民謡集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term borisin-folk-song-collection: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[borisin|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.borisin-teeth.name",
     "ja": "歩離の犬牙",
     "context": "glossary hsr term borisin-teeth: Japanese official term name",
@@ -36256,10 +41340,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.hsr.boulder-town.body",
     "ja": "[[belobog|ベロブルグ]]の地下にある鉱業の町。診療所やファイトクラブがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36409,6 +41490,37 @@ const block38: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.a-study-into-the-mara-struck.name",
+    "ja": "魔陰の身の考証",
+    "context": "glossary hsr term a-study-into-the-mara-struck: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-study-into-the-mara-struck.summary",
+    "ja": "魔陰の身の起源と研究を論じた丹鼎司の論文。",
+    "context": "glossary hsr term a-study-into-the-mara-struck: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-study-into-the-mara-struck.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の論文。仙舟人の[[mara-struck|魔陰の身]]の起源と研究を考証している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-study-into-the-mara-struck: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[alchemy-commission|",
+      "[[mara-struck|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.mara-struck-soldier.name",
     "ja": "魔陰の身・兵卒",
     "context": "glossary hsr term mara-struck-soldier: Japanese official term name",
@@ -36489,6 +41601,35 @@ const block38: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[xianzhou-alliance]]"
+    ]
+  },
+  {
+    "id": "term.hsr.majimas-labor-contract.name",
+    "ja": "真志摩の雇用契約書",
+    "context": "glossary hsr term majimas-labor-contract: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.majimas-labor-contract.summary",
+    "ja": "真志摩と世宏が交わした雇用契約書。",
+    "context": "glossary hsr term majimas-labor-contract: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.majimas-labor-contract.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。真志摩と世宏が交わした雇用契約書。世宏が内容をよく読んでいないことがひと目でわかる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term majimas-labor-contract: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
     ]
   },
   {
@@ -36869,6 +42010,35 @@ const block38: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.roadside-picnic-program.name",
+    "ja": "『道端のピクニック』のパンフレット",
+    "context": "glossary hsr term roadside-picnic-program: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.roadside-picnic-program.summary",
+    "ja": "現代劇『道端のピクニック』のパンフレット。",
+    "context": "glossary hsr term roadside-picnic-program: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.roadside-picnic-program.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。現代劇『道端のピクニック』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term roadside-picnic-program: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.squirming-core.name",
     "ja": "脈動する原核",
     "context": "glossary hsr term squirming-core: Japanese official term name",
@@ -36972,7 +42142,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.hsr.tomorrow-together.body",
     "ja": "[[light-cone]]の一つで、[[path|愉悦]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]476、[[defense]]330。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -37215,10 +42388,7 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.hsr.lifeless-blade.name",
     "ja": "無生の刃切",
@@ -37472,6 +42642,36 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.amnesic-meditation-therapy-a-guide-to-a.name",
+    "ja": "瞑想忘却療法：健康と長寿、永遠に！",
+    "context": "glossary hsr term amnesic-meditation-therapy-a-guide-to-a: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.amnesic-meditation-therapy-a-guide-to-a.summary",
+    "ja": "魔陰の身を防げるとうたう医療広告。",
+    "context": "glossary hsr term amnesic-meditation-therapy-a-guide-to-a: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.amnesic-meditation-therapy-a-guide-to-a.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[mara-struck|魔陰の身]]に陥らずに済むとうたう医療広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term amnesic-meditation-therapy-a-guide-to-a: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[mara-struck|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.meichyoururinomi.name",
@@ -37895,7 +43095,10 @@ const block39: SourceText[] = [
       "[[divergent-universe]]",
       "[[genius-society]]"
     ]
-  },
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.hsr.mokushishyugi.name",
     "ja": "漠視主義",
@@ -37922,6 +43125,36 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.journey-of-the-moles-belobog-ancient.name",
+    "ja": "『モグラ記』ベロブルグ古詩集",
+    "context": "glossary hsr term journey-of-the-moles-belobog-ancient: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.journey-of-the-moles-belobog-ancient.summary",
+    "ja": "ベロブルグの原住民が作った古い詩集。",
+    "context": "glossary hsr term journey-of-the-moles-belobog-ancient: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.journey-of-the-moles-belobog-ancient.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]の原住民が作った詩集。作者の名前はもう確かめられない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term journey-of-the-moles-belobog-ancient: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.the-moles-welcome-you.name",
@@ -37955,6 +43188,36 @@ const block39: SourceText[] = [
       "[[path|",
       "[[skill]]",
       "[[ultimate]]"
+    ]
+  },
+  {
+    "id": "term.hsr.the-adventurous-moles-hidden-treasure.name",
+    "ja": "『モグラ冒険隊・見えない宝物』",
+    "context": "glossary hsr term the-adventurous-moles-hidden-treasure: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-adventurous-moles-hidden-treasure.summary",
+    "ja": "ベロブルグで有名な児童向け冒険小説の最新作。",
+    "context": "glossary hsr term the-adventurous-moles-hidden-treasure: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-adventurous-moles-hidden-treasure.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]で有名な、子供向け冒険小説シリーズの最新作。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-adventurous-moles-hidden-treasure: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -38171,10 +43434,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.hsr.shadowburn.summary",
     "ja": "「記憶」の★3光円錐。",
@@ -38229,7 +43489,7 @@ const block40: SourceText[] = [
   },
   {
     "id": "term.hsr.yakiirekoubouaratanatabidachi.name",
-    "ja": "『「焼き入れ工房」新たな旅立ち！』",
+    "ja": "『「焼入れ工房」新たな旅立ち！』",
     "context": "glossary hsr term yakiirekoubouaratanatabidachi: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -38280,6 +43540,35 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-of-sanctus-medicus-collection.name",
+    "ja": "薬王秘伝・証拠物集冊",
+    "context": "glossary hsr term disciples-of-sanctus-medicus-collection: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-of-sanctus-medicus-collection.summary",
+    "ja": "薬王秘伝の一味から集めた証拠品の記録。",
+    "context": "glossary hsr term disciples-of-sanctus-medicus-collection: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-of-sanctus-medicus-collection.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。薬王秘伝の一味から集めたさまざまな証拠品をまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term disciples-of-sanctus-medicus-collection: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.yakuo-hiden-tanrensha.name",
@@ -38336,6 +43625,36 @@ const block40: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.official-announcement-on-the-origins-of.name",
+    "ja": "「薬王秘伝」の起源探求及び誤謬",
+    "context": "glossary hsr term official-announcement-on-the-origins-of: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.official-announcement-on-the-origins-of.summary",
+    "ja": "薬王秘伝の本質を説明する、十王司の判官の冊子。",
+    "context": "glossary hsr term official-announcement-on-the-origins-of: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.official-announcement-on-the-origins-of.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の判官が編集した冊子。公職に就く人が「薬王秘伝」の本質を理解する助けとなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term official-announcement-on-the-origins-of: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.yakuou-hiden-no-te.name",
     "ja": "薬王秘伝の手",
     "context": "glossary hsr term yakuou-hiden-no-te: Japanese official term name",
@@ -38361,6 +43680,37 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sanctus-medicus-devils-criminal.name",
+    "ja": "薬王妖寇罪証記録",
+    "context": "glossary hsr term sanctus-medicus-devils-criminal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sanctus-medicus-devils-criminal.summary",
+    "ja": "丹鼎司の文書整理で見つかった事柄の報告。",
+    "context": "glossary hsr term sanctus-medicus-devils-criminal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sanctus-medicus-devils-criminal.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]に提出された報告書。[[alchemy-commission|丹鼎司]]の文書館を整理した際の発見が記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sanctus-medicus-devils-criminal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[alchemy-commission|",
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.yakusainomigite.name",
@@ -38717,7 +44067,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.hsr.dance-at-sunset.summary",
     "ja": "「壊滅」の★5光円錐。",
@@ -39065,6 +44418,65 @@ const block40: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.once-upon-a-snowsieged-country-program.name",
+    "ja": "『雪国の過去』のパンフレット",
+    "context": "glossary hsr term once-upon-a-snowsieged-country-program: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.once-upon-a-snowsieged-country-program.summary",
+    "ja": "オペラ『雪国の過去』のパンフレット。",
+    "context": "glossary hsr term once-upon-a-snowsieged-country-program: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.once-upon-a-snowsieged-country-program.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。オペラ『雪国の過去』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term once-upon-a-snowsieged-country-program: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.tale-of-the-winterlands.name",
+    "ja": "雪国冒険奇譚",
+    "context": "glossary hsr term tale-of-the-winterlands: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tale-of-the-winterlands.summary",
+    "ja": "民衆の間で大人気の幻想小説。",
+    "context": "glossary hsr term tale-of-the-winterlands: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tale-of-the-winterlands.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。民間で人気が爆発している幻想小説。すでに[[belobog|ベロブルグ]]で取り締まりを受けているらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tale-of-the-winterlands: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[belobog|",
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.hunter-of-glacial-forest.name",
     "ja": "雪の密林の狩人",
     "context": "glossary hsr term hunter-of-glacial-forest: Japanese official term name",
@@ -39121,6 +44533,35 @@ const block40: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.new-londiniums-transport-log-record.name",
+    "ja": "輸送船ニューロンテネオン号の航海日誌",
+    "context": "glossary hsr term new-londiniums-transport-log-record: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.new-londiniums-transport-log-record.summary",
+    "ja": "輸送船「ニューロンテネオン号」の航海日誌。",
+    "context": "glossary hsr term new-londiniums-transport-log-record: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.new-londiniums-transport-log-record.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。輸送船「ニューロンテネオン号」の航海の記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term new-londiniums-transport-log-record: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.whereabouts-should-dreams-rest.name",
     "ja": "夢が帰り着く場所",
     "context": "glossary hsr term whereabouts-should-dreams-rest: Japanese official term name",
@@ -39137,10 +44578,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.hsr.whereabouts-should-dreams-rest.body",
     "ja": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。[[break-effect]]を上げ、[[weakness-break]]ダメージを与えた敵に撃破ダメージを受けやすくする効果と[[speed]]低下を付与する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39612,7 +45050,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.hsr.lesser-sting.body",
     "ja": "スウォーム（蟄虫の群れ）に属する通常エネミー。弱点は量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39621,6 +45062,36 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.compendium-of-remedies.name",
+    "ja": "要薬分剤",
+    "context": "glossary hsr term compendium-of-remedies: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.compendium-of-remedies.summary",
+    "ja": "丹鼎司の処方箋集の集大成。",
+    "context": "glossary hsr term compendium-of-remedies: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.compendium-of-remedies.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の処方箋を集大成した書物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term compendium-of-remedies: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[alchemy-commission|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.yoeinoruiseki.name",
@@ -39795,6 +45266,35 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.otherworldly-delights.name",
+    "ja": "世の言葉を嫌う",
+    "context": "glossary hsr term otherworldly-delights: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.otherworldly-delights.summary",
+    "ja": "シエン先生の志怪小説集。",
+    "context": "glossary hsr term otherworldly-delights: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.otherworldly-delights.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。シエン先生が書いた志怪小説集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term otherworldly-delights: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.reserved-trailblaze-power.name",
@@ -40114,10 +45614,7 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.hsr.band-of-sizzling-thunder.name",
     "ja": "雷鳴轟くバンド",
@@ -40340,6 +45837,95 @@ const block42: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.rap-battle-voting-channel-opens.name",
+    "ja": "ラップ大会投票開始",
+    "context": "glossary hsr term rap-battle-voting-channel-opens: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rap-battle-voting-channel-opens.summary",
+    "ja": "流浪者キャンプで開かれる大会の宣伝ポスター。",
+    "context": "glossary hsr term rap-battle-voting-channel-opens: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.rap-battle-voting-channel-opens.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。流浪者キャンプで開催される大会の宣伝ポスター。ラッパーが手がけた作品とみられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term rap-battle-voting-channel-opens: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.investigation-of-ancient-pattern.name",
+    "ja": "羅浮古代紋様の拓本に対する考察",
+    "context": "glossary hsr term investigation-of-ancient-pattern: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.investigation-of-ancient-pattern.summary",
+    "ja": "洞天各地の紋様の拓本についての考察。",
+    "context": "glossary hsr term investigation-of-ancient-pattern: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.investigation-of-ancient-pattern.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある学士が洞天の各地で取った紋様の拓本についての考察。仙舟の歴史上のある出来事を描いているようだ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term investigation-of-ancient-pattern: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.summary-of-the-luofus-ambrosial-arbor.name",
+    "ja": "羅浮若木災異の始末に関する考察・摘要",
+    "context": "glossary hsr term summary-of-the-luofus-ambrosial-arbor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.summary-of-the-luofus-ambrosial-arbor.summary",
+    "ja": "建木の危機に関する十王司の調査記録の抜粋。",
+    "context": "glossary hsr term summary-of-the-luofus-ambrosial-arbor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.summary-of-the-luofus-ambrosial-arbor.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の判官が[[ambrosial-arbor|建木]]の危機を調べた記録の抜き書き。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term summary-of-the-luofus-ambrosial-arbor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ambrosial-arbor|",
+      "[[ten-lords-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.rough-sketch.name",
     "ja": "ラフスケッチ",
     "context": "glossary hsr term rough-sketch: Japanese official term name",
@@ -40372,6 +45958,36 @@ const block42: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.the-luofu-sky-faring-commission-guilds.name",
+    "ja": "羅浮天舶司商会名簿",
+    "context": "glossary hsr term the-luofu-sky-faring-commission-guilds: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-luofu-sky-faring-commission-guilds.summary",
+    "ja": "天舶司がまとめた羅浮の商会名簿。",
+    "context": "glossary hsr term the-luofu-sky-faring-commission-guilds: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-luofu-sky-faring-commission-guilds.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]の商会目録。[[xianzhou-luofu|仙舟「羅浮」]]の各商会の営業範囲が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-luofu-sky-faring-commission-guilds: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sky-faring-commission|",
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
     "id": "term.hsr.lan.name",
     "ja": "嵐",
     "context": "glossary hsr term lan: Japanese official term name",
@@ -40400,7 +46016,10 @@ const block42: SourceText[] = [
       "[[aeon|",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.hsr.landaus-choice.name",
     "ja": "ランドゥーの選択",
@@ -40724,6 +46343,65 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.preceptor-assembly-chronicle-fragment.name",
+    "ja": "龍師会議記録残碑",
+    "context": "glossary hsr term preceptor-assembly-chronicle-fragment: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.preceptor-assembly-chronicle-fragment.summary",
+    "ja": "龍師会議の内容を刻んだ、古びた石碑。",
+    "context": "glossary hsr term preceptor-assembly-chronicle-fragment: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.preceptor-assembly-chronicle-fragment.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。歴史の転換点に開かれた龍師会議の記録。長年の風雨に耐えた残碑に刻まれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term preceptor-assembly-chronicle-fragment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.the-account-of-preceptor-sutuan.name",
+    "ja": "龍師溯湍、龍尊像造像記",
+    "context": "glossary hsr term the-account-of-preceptor-sutuan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-account-of-preceptor-sutuan.summary",
+    "ja": "古い龍尊像の下に刻まれた造像記。",
+    "context": "glossary hsr term the-account-of-preceptor-sutuan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-account-of-preceptor-sutuan.body",
+    "ja": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。古い[[high-elder|龍尊]]の像の下に刻まれた造像記。ある龍師が像を建てた経緯を記している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-account-of-preceptor-sutuan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[high-elder|",
+      "[[xianzhou-luofu|"
+    ]
   },
   {
     "id": "term.hsr.thief-of-shooting-meteor.name",
@@ -41077,10 +46755,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.hsr.meshing-cogs.summary",
     "ja": "「調和」の★3光円錐。",
@@ -41101,6 +46776,35 @@ const block43: SourceText[] = [
       "[[energy]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.notice-of-ad-hoc-transfer.name",
+    "ja": "臨時転任執行通知",
+    "context": "glossary hsr term notice-of-ad-hoc-transfer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.notice-of-ad-hoc-transfer.summary",
+    "ja": "奇物再収容チームの隊長が出した、所属変更の通知。",
+    "context": "glossary hsr term notice-of-ad-hoc-transfer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.notice-of-ad-hoc-transfer.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ヘルタ・万有応物課」の責任者で、奇物再収容チームの隊長でもある温明徳が出した、暫定的な所属変更の通知。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term notice-of-ad-hoc-transfer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
     ]
   },
   {
@@ -41156,6 +46860,64 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ruan-meis-lab-log.name",
+    "ja": "ルアン・メェイの実験ノート",
+    "context": "glossary hsr term ruan-meis-lab-log: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ruan-meis-lab-log.summary",
+    "ja": "ルアン・メェイが研究の過程で残した実験ノート。",
+    "context": "glossary hsr term ruan-meis-lab-log: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ruan-meis-lab-log.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ルアン・メェイが研究の途中で残した、不完全な実験ノート。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ruan-meis-lab-log: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.remnants-of-ruan-meis-diary.name",
+    "ja": "ルアン・メェイの日記のページ",
+    "context": "glossary hsr term remnants-of-ruan-meis-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.remnants-of-ruan-meis-diary.summary",
+    "ja": "ルアン・メェイの日記から破り取ったページ。",
+    "context": "glossary hsr term remnants-of-ruan-meis-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.remnants-of-ruan-meis-diary.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ルアン・メェイの日記から破り取られたページ。断片的な記録から、最近の研究テーマがうかがえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term remnants-of-ruan-meis-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
   },
   {
     "id": "term.hsr.ruusan-sarada.name",
@@ -41219,7 +46981,10 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block49: SourceText[] = [
   {
     "id": "term.hsr.rubii-karyuuzai.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -41293,6 +47058,35 @@ const block43: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.leisha-and-mrs-trude-program.name",
+    "ja": "『レイシャとトゥルーおばさん』のパンフレット",
+    "context": "glossary hsr term leisha-and-mrs-trude-program: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.leisha-and-mrs-trude-program.summary",
+    "ja": "ミュージカル『レイシャとトゥルーおばさん』のパンフレット。",
+    "context": "glossary hsr term leisha-and-mrs-trude-program: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.leisha-and-mrs-trude-program.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ミュージカル『レイシャとトゥルーおばさん』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term leisha-and-mrs-trude-program: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -41490,6 +47284,35 @@ const block43: SourceText[] = [
     "protectedTokens": [
       "[[jarilo-vi|",
       "[[stellaron|"
+    ]
+  },
+  {
+    "id": "term.hsr.a-call-from-the-fragmentum.name",
+    "ja": "裂界からの着信",
+    "context": "glossary hsr term a-call-from-the-fragmentum: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-call-from-the-fragmentum.summary",
+    "ja": "外縁通路の裂界から届いた着信にまつわる物語。",
+    "context": "glossary hsr term a-call-from-the-fragmentum: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-call-from-the-fragmentum.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。外縁通路の裂界から届いた着信がきっかけで起きた出来事を記したもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-call-from-the-fragmentum: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
     ]
   },
   {
@@ -41787,6 +47610,64 @@ const block43: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.recording-a-fools-play-calamitys-wrath.name",
+    "ja": "【録音テープ】風刺劇：禍祖は昔日の恨みを負い、愚者は剣を振るい金身を斬る",
+    "context": "glossary hsr term recording-a-fools-play-calamitys-wrath: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recording-a-fools-play-calamitys-wrath.summary",
+    "ja": "年配のスタッフが好んで聴く風刺劇の台詞。",
+    "context": "glossary hsr term recording-a-fools-play-calamitys-wrath: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recording-a-fools-play-calamitys-wrath.body",
+    "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。カセットから文字に起こした戯曲の台詞。宇宙ステーションの年配スタッフに好まれている風刺劇である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term recording-a-fools-play-calamitys-wrath: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.a-letter-to-all-of-furnace-core-base.name",
+    "ja": "「炉心」基地全員への手紙",
+    "context": "glossary hsr term a-letter-to-all-of-furnace-core-base: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-letter-to-all-of-furnace-core-base.summary",
+    "ja": "寡黙な機械生命体が大切に保管している、過去からの手紙。",
+    "context": "glossary hsr term a-letter-to-all-of-furnace-core-base: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-letter-to-all-of-furnace-core-base.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。過去から届いた手紙。寡黙で威厳のある機械生命体が、自分にとって大切なものとして保管している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-letter-to-all-of-furnace-core-base: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
+  },
+  {
     "id": "term.hsr.rocking-rebel.name",
     "ja": "ロックの狂人",
     "context": "glossary hsr term rocking-rebel: Japanese official term name",
@@ -41812,6 +47693,35 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.furnace-ash-tabloid-part-1.name",
+    "ja": "炉灰ポスト：第1号",
+    "context": "glossary hsr term furnace-ash-tabloid-part-1: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.furnace-ash-tabloid-part-1.summary",
+    "ja": "社会問題を鋭く批評する地下雑誌の第1号。",
+    "context": "glossary hsr term furnace-ash-tabloid-part-1: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.furnace-ash-tabloid-part-1.body",
+    "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。匿名の書き手による地下雑誌。社会問題を鋭く批評している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term furnace-ash-tabloid-part-1: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[jarilo-vi|"
+    ]
   },
   {
     "id": "term.hsr.long.name",
@@ -42044,7 +47954,7 @@ const block43: SourceText[] = [
   }
 ];
 
-const block44: SourceText[] = [
+const block50: SourceText[] = [
   {
     "id": "term.hsr.we-are-wildfire.body",
     "ja": "[[light-cone]]の一つで、[[path|存護]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]740、[[attack]]476、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -42095,4 +48005,4 @@ const block44: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50];

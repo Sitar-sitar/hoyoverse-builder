@@ -19,6 +19,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.arlans-work-log.name": {
+    "text": "アーランの業務記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arlans-work-log.summary": {
+    "text": "アーランの直近2週間の業務記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arlans-work-log.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。アーランが直近2週間に行った仕事の内容を記した記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.aeon-balloon.name": {
     "text": "星神バルーン",
     "sourceHash": null,
@@ -33,6 +51,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.aeon-balloon.body": {
     "text": "秘技ポイントを3回復する消耗品。海浜公園で売られる、星神をかたどった風船である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ice-storm-causes.name": {
+    "text": "アイスブリザードの成因",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ice-storm-causes.summary": {
+    "text": "アイスブリザードの成因を気象の専門家に聞いたインタビュー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ice-storm-causes.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。気象の専門家に対話形式で話を聞いたインタビュー記事。アイスブリザードの成因のほか、科学の豆知識にも触れている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -307,6 +343,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.astas-equipment-purchase-contract.name": {
+    "text": "アスターの機材仕入れ契約書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.astas-equipment-purchase-contract.summary": {
+    "text": "アスターが自腹で買った研究機材の契約書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.astas-equipment-purchase-contract.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。アスターが宇宙ステーションのために自費で購入した研究機材の仕入れ契約書。なぜか企みを持つ者の手に渡っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.asutaanoshoppingurisuto.name": {
     "text": "アスターのショッピングリスト",
     "sourceHash": null,
@@ -415,6 +469,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.adlers-research-report-on-ghost-stories.name": {
+    "text": "アドラーの怪談研究レポート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.adlers-research-report-on-ghost-stories.summary": {
+    "text": "宇宙ステーションの怪談を集めたレポート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.adlers-research-report-on-ghost-stories.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。応物課のスタッフ、アドラーが書いたレポート。宇宙ステーションに伝わるさまざまな怪談を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.annihilation-gang.name": {
     "text": "アナイアレイトギャング",
     "sourceHash": null,
@@ -465,6 +537,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.aburadebetabetashiteirushokurepohon.body": {
     "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンのゲーテレストランで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-curlcademy-guidelines.name": {
+    "text": "アフロ協会綱領",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-curlcademy-guidelines.summary": {
+    "text": "宇宙ステーションのアフロ協会の綱領。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-curlcademy-guidelines.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションにあるアフロ協会の綱領。強い主観がにじむ内容である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -609,6 +699,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.alfalfa-family.body": {
     "text": "[[penacony|ピノコニー]]を治める「ファミリー」を構成する家系の一つである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.diary-of-a-civilian-scientist.name": {
+    "text": "ある民間科学者の日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.diary-of-a-civilian-scientist.summary": {
+    "text": "自称科学者が残した、怪しい内容の紙の束。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.diary-of-a-civilian-scientist.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。自分を科学者と称する人物が残した紙が散らばったもの。書かれている内容はどこか怪しい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1387,6 +1495,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.verdict-the-great-rebellion-of.name": {
+    "text": "飲月大逆判牘",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.verdict-the-great-rebellion-of.summary": {
+    "text": "「飲月の乱」の主犯に対する判決文。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.verdict-the-great-rebellion-of.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。「飲月の乱」を起こした主犯に対する判決。この判決は仙舟の未来に大きな影響を与えた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fragments-of-impression.name": {
     "text": "印象の残晶",
     "sourceHash": null,
@@ -1455,6 +1581,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.inmetsunoshinkiri.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、オブジェクトを破壊するごとに、戦闘に入る時の味方全体の与ダメージが3%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vaches-letter.name": {
+    "text": "ヴァフの手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vaches-letter.summary": {
+    "text": "ナターシャの兄ヴァフが、追放後にひそかに送った手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vaches-letter.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ナターシャの兄ヴァフが雪原に追放された後、ひそかに送り出した手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.observation-on-wubbaboo-behavior.name": {
+    "text": "ウーウーボの行動考察",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.observation-on-wubbaboo-behavior.summary": {
+    "text": "霊質生物「ウーウーボ」の行動習性に関する研究報告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.observation-on-wubbaboo-behavior.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。界種課の収集品である霊質生物「ウーウーボ」の行動習性を調べた研究報告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1873,6 +2035,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.divination-report.name": {
+    "text": "占いの報告",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.divination-report.summary": {
+    "text": "羅浮の災難を予見していた卜者の報告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.divination-report.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある卜者が[[xianzhou-luofu|仙舟「羅浮」]]の災難を予見した報告。残念ながら重視されなかった。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.uranaihatodokei.name": {
     "text": "占い鳩時計",
     "sourceHash": null,
@@ -1945,6 +2125,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.cloud-knights-patrol-report.name": {
+    "text": "雲騎軍巡視紀要",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloud-knights-patrol-report.summary": {
+    "text": "雲騎軍の探索隊が残した、事件当時の記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloud-knights-patrol-report.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[cloud-knights|雲騎軍]]の探索隊が流雲渡しの東側の埠頭を調べたときの記録。仲間との連絡が途絶えた場所で異様な木と変わり果てた兵士に出会い、通信もつながらないまま記録が途切れている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.cloud-knights-patroller.name": {
     "text": "雲騎軍・見廻兵士",
     "sourceHash": null,
@@ -1959,6 +2157,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.cloud-knights-patroller.body": {
     "text": "雲騎軍の兵士で、通常エネミー。弱点は炎・風・虚数。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.list-of-ten-lords-commission-criminals.name": {
+    "text": "雲騎軍より十王司に引き渡した重罪人リスト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.list-of-ten-lords-commission-criminals.summary": {
+    "text": "雲騎軍が十王司に引き渡した重罪人の一覧。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.list-of-ten-lords-commission-criminals.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[cloud-knights|雲騎軍]]が[[ten-lords-commission|十王司]]に引き渡した重罪人のリスト。全員が「不赦十悪」を犯している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloud-knights-against-the-borisin.name": {
+    "text": "雲騎と歩離の戦い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloud-knights-against-the-borisin.summary": {
+    "text": "雲騎軍の将軍と歩離人の血戦を描く狐太鼓の台本。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloud-knights-against-the-borisin.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。狐太鼓の台本。[[cloud-knights|雲騎軍]]の将軍と[[borisin|歩離人]]の血戦を描いており、仙舟で広く親しまれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloudcry-songbook.name": {
+    "text": "雲吟譜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloudcry-songbook.summary": {
+    "text": "持明族の民間歌謡集。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cloudcry-songbook.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[vidyadhara|持明族]]の民間歌謡を、ある箜篌の奏者が編集した歌集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3313,6 +3565,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.oratorio-supreme-guardian-premiere.name": {
+    "text": "オラトリオ「大守護者」大盛況の初演",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oratorio-supreme-guardian-premiere.summary": {
+    "text": "大盛況だったオラトリオの初演を伝える新聞の切り抜き。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oratorio-supreme-guardian-premiere.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。オラトリオ「大守護者」の初演が大盛況だったことを伝える新聞の切り抜き。大事に保管されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.oratorionorihaasarujikannohenkounikansur.name": {
     "text": "オラトリオのリハーサル時間の変更に関する通知",
     "sourceHash": null,
@@ -3507,6 +3777,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.backwater-pass.body": {
     "text": "[[belobog|ベロブルグ]]のかつての商業街。裂界の拡大により往時の賑わいを失った。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.old-newspapers-of-backwater-pass.name": {
+    "text": "外縁通路に捨てられた古新聞",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.old-newspapers-of-backwater-pass.summary": {
+    "text": "昔のベロブルグの様子を伝える古新聞。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.old-newspapers-of-backwater-pass.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。外縁通路に捨てられていた古い新聞。かつての[[belobog|ベロブルグ]]の様子を断片的に伝えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.views-of-the-universe-from-a-starskiff.name": {
+    "text": "涯海星槎勝覧・仙舟朱明",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.views-of-the-universe-from-a-starskiff.summary": {
+    "text": "飛行士の白珠が仙舟「朱明」を訪れた旅行記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.views-of-the-universe-from-a-starskiff.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の有名な飛行士、白珠が残した旅行記の一編。使節として仙舟「朱明」に出向いた時のことが書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4465,6 +4771,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.update-notes-for-master-capotes-life.name": {
+    "text": "「カポ様大百科」バージョン12.0",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.update-notes-for-master-capotes-life.summary": {
+    "text": "カポーティの熱心なファンが更新し続ける百科。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.update-notes-for-master-capotes-life.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。カポーティの熱心なファンが定期的に更新している資料。主にカポーティの日々の行動が記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.lightning-element.name": {
     "text": "雷属性",
     "sourceHash": null,
@@ -4537,6 +4861,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.will-bite-do-not-approach.name": {
+    "text": "噛みます！近づかないで！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.will-bite-do-not-approach.summary": {
+    "text": "ロボットの様子を記録したらしい、つたない筆跡のメモ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.will-bite-do-not-approach.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。つたない筆跡のメモ。どこかのロボットの暮らしぶりを記録したものらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kamiwaza-wo-tankyusuru-meisho.name": {
     "text": "神業を探求する名匠",
     "sourceHash": null,
@@ -4605,6 +4947,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.karipa.body": {
     "text": "次の戦闘で味方全体のランダムな属性の与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kapo-kali-secret-recipe.name": {
+    "text": "カリパ秘伝のレシピ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kapo-kali-secret-recipe.summary": {
+    "text": "ソフトドリンク「カリパ」の秘伝レシピ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kapo-kali-secret-recipe.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ソフトドリンク界の無冠の王とされる「カリパ」のレシピ。男たちの荒っぽい友情とユーモアが感じられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4753,6 +5113,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.the-nature-of-emotion-a-physiological.name": {
+    "text": "感情の本質——ある生理学分析",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-nature-of-emotion-a-physiological.summary": {
+    "text": "感情が生まれる仕組みを生理学から論じた論文。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-nature-of-emotion-a-physiological.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。作者不明の論文。感情が生じる原因と現れ方の仕組みを、生理学の観点から説明している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cold-foods-heliobi-and-injustice-a.name": {
+    "text": "寒食、歳陽と冤罪：禁火の日に対する民俗考察",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cold-foods-heliobi-and-injustice-a.summary": {
+    "text": "「禁火の日」の民俗的な起源を探った研究報告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cold-foods-heliobi-and-injustice-a.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の会員が、仙舟の「禁火の日」の民俗的な起源を研究した報告書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.extracts-of-comprehensive-snack-recipe.name": {
+    "text": "完全お菓子レシピ抜粋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.extracts-of-comprehensive-snack-recipe.summary": {
+    "text": "ルアン・メェイの注釈が入ったお菓子のレシピ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.extracts-of-comprehensive-snack-recipe.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ルアン・メェイの書き込みが残るお菓子のレシピ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kansou-kata-hijoutou.name": {
     "text": "乾燥型非常灯",
     "sourceHash": null,
@@ -4789,6 +5203,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fleet-primer.name": {
+    "text": "艦隊基礎知識ハンドブック",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fleet-primer.summary": {
+    "text": "カンパニーが艦隊の隊員に配るガイドブック。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fleet-primer.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]が編集し、艦隊の隊員に配ったガイドブック。宇宙での作戦の注意事項が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.oath-of-steel.name": {
     "text": "寒鉄の誓い",
     "sourceHash": null,
@@ -4807,6 +5239,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.miners-lamp-ancient-relic-appraisal.name": {
+    "text": "「カンテラ」古代遺物鑑定記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-lamp-ancient-relic-appraisal.summary": {
+    "text": "パフラヴィーが残した古代遺物の鑑定記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-lamp-ancient-relic-appraisal.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。「カンテラ」のパフラヴィーが残した、古代遺物の鑑定記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.customer-notice-from-balaway-the-miners.name": {
+    "text": "「カンテラ」パフラヴィーの顧客への手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.customer-notice-from-balaway-the-miners.summary": {
+    "text": "「カンテラ」のパフラヴィーが出した、古代遺物の公開鑑定中止の知らせ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.customer-notice-from-balaway-the-miners.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。パフラヴィーが顧客に宛てた手紙で、古代遺物の公開鑑定を取りやめることを知らせている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shock.name": {
     "text": "感電",
     "sourceHash": null,
@@ -4821,6 +5289,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shock.body": {
     "text": "対象に[[damage-over-time|持続ダメージ]]を与える状態のひとつ。雷属性の[[weakness-break|弱点撃破]]などで付与される。発生のタイミングや持続時間は効果ごとに確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ipc-worker-loan-script.name": {
+    "text": "カンパニー社員の借用書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ipc-worker-loan-script.summary": {
+    "text": "カンパニー社員が地元の人に借金した時の借用書の写し。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ipc-worker-loan-script.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]の社員が地元の人から借金をした時の借用書の写し。手本として貼り出されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ipc-travel-safety-manual.name": {
+    "text": "カンパニー出航安全マニュアル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ipc-travel-safety-manual.summary": {
+    "text": "カンパニーのシャトル用の安全マニュアル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ipc-travel-safety-manual.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]が傘下のシャトル向けに定めた安全マニュアル。厳しいルールが数多く並ぶ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5365,6 +5869,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.mech-mayhem-hot-blooded-radiance.name": {
+    "text": "『機甲大乱闘：熱血の輝き』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mech-mayhem-hot-blooded-radiance.summary": {
+    "text": "巨大ロボットが怪獣と戦う、ベロブルグで流行りのファンタジー小説。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mech-mayhem-hot-blooded-radiance.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]で急に流行りだしたファンタジー小説。未来人が巨大ロボットで怪獣と戦う物語で、造物エンジンによる巨大物ブームを映している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.calyx.name": {
     "text": "疑似花萼",
     "sourceHash": null,
@@ -5649,6 +6171,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.curio.body": {
     "text": "[[simulated-universe]]や[[divergent-universe]]の挑戦に影響する特殊なアイテム。効果はそれぞれ異なり、有利なものだけでなく扱いに注意が必要なものもある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.curio-management-log.name": {
+    "text": "奇物管理日誌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.curio-management-log.summary": {
+    "text": "アスターが管理する奇物のファイル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.curio-management-log.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。アスターが管理・記載している[[curio|奇物]]のファイル。宇宙ステーションの端末で公開され、スタッフ全員が閲覧できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5955,6 +6495,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.stagnant-shadow.body": {
     "text": "敵に挑み、[[trailblaze-power|開拓力]]を使ってキャラクターの昇格に必要な素材を獲得できるステージ。必要な素材に対応した場所を選ぼう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.memorial-to-the-illustrious-officials.name": {
+    "text": "暁虹二公弔文",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.memorial-to-the-illustrious-officials.summary": {
+    "text": "戦死した狐族の兄弟を悼む弔文。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.memorial-to-the-illustrious-officials.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。薬王秘伝との戦いで命を落とした[[foxian|狐族]]の兄弟を、戦友が伝統的なやり方で弔った追悼文。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6337,6 +6895,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.the-angler-mystery.name": {
+    "text": "漁公事件簿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-angler-mystery.summary": {
+    "text": "仙舟で人気の推理小説シリーズ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-angler-mystery.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟で有名な推理小説シリーズ。毒で子供の姿になった探偵の漁公が謎を解いていく。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-angler-mystery-anniversary-special.name": {
+    "text": "『漁公事件簿周年特別編』の感想",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-angler-mystery-anniversary-special.summary": {
+    "text": "『漁公事件簿周年特別編』の読書感想。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-angler-mystery-anniversary-special.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。『漁公事件簿周年特別編』を読んだ感想。控えめな言葉づかいで、真剣な気持ちがこもっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.pure-fiction.name": {
     "text": "虚構叙事",
     "sourceHash": null,
@@ -6567,6 +7161,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.welcome-to-the-cosmic-city.body": {
     "text": "[[light-cone]]の一つで、[[path|愉悦]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1164、[[attack]]476、[[defense]]529。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cosmos-public-service-award.name": {
+    "text": "銀河正義表彰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cosmos-public-service-award.summary": {
+    "text": "「ヘルタ・銀河法政課」が出した功労賞。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cosmos-public-service-award.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ヘルタ・銀河法政課」が「部分正義」の仲間を表彰するために出した功労賞。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7021,6 +7633,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.clara-protection-society-is-seeking-new.name": {
+    "text": "『クラーラ守護会のメンバー絶賛募集中』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clara-protection-society-is-seeking-new.summary": {
+    "text": "クラーラを守る会の会員募集広告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clara-protection-society-is-seeking-new.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。異様な熱意が込められた会員募集の広告。加入すればクラーラを守る人たちの一員になれるとうたっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.digital-save-of-kleins-handwritten.name": {
+    "text": "クライン直筆の手紙（抜粋）電子アーカイブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.digital-save-of-kleins-handwritten.summary": {
+    "text": "天才クラブ#9クラインによる、静寂の主の調査記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.digital-save-of-kleins-handwritten.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[genius-society|天才クラブ]]#9のクライン（故人）が、静寂の主について行った限定的な調査の記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kurashikku-suraada.name": {
     "text": "クラシックスラーダ",
     "sourceHash": null,
@@ -7071,6 +7719,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kurabuchiketto.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利した後に獲得する宇宙の欠片の数が75%増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-to-scholar-cleo.name": {
+    "text": "クリオ学士への手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-to-scholar-cleo.summary": {
+    "text": "博識学会の会員が弟子に宛てた手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-to-scholar-cleo.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の会員が弟子に書いた手紙。読んだら羅浮へ来るよう望んでいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7143,6 +7809,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kuremunosu-no-tate.body": {
     "text": "次の戦闘で味方全体の防御力を15%、獲得するバリアの耐久値を18%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.black-market-dealer-investigative-notes.name": {
+    "text": "黒市商人調査筆記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.black-market-dealer-investigative-notes.summary": {
+    "text": "金人巷の闇市商人を調べた記者の筆記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.black-market-dealer-investigative-notes.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ひそかに取材に来た記者が、金人巷の闇市の商人を徹底的に調べた筆記。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7255,6 +7939,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.military-machinery-routine-maintenance.name": {
+    "text": "軍用機械定期メンテナンス記録表",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.military-machinery-routine-maintenance.summary": {
+    "text": "シルバーメイン後方支援部門が貼り出す、軍用機械の点検通知。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.military-machinery-routine-maintenance.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。シルバーメインの後方支援部門が定期的に貼り出す、軍用機械のメンテナンス通知。関心を持つ人は少ない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-drizzle-douses-dust.name": {
+    "text": "軽雨、塵埃を浥す",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-drizzle-douses-dust.summary": {
+    "text": "星槎海の旅館「浥塵客舎」の広告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-drizzle-douses-dust.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。星槎海の有名な旅館「浥塵客舎」の広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.jing-yuans-affinitive-eidolon.name": {
     "text": "「景元」の奇縁星魂",
     "sourceHash": null,
@@ -7269,6 +7989,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.jing-yuans-affinitive-eidolon.body": {
     "text": "景元の「奇縁星魂」を覚醒させるための専用素材。不思議な縁から生まれた星魂と説明されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.warning.name": {
+    "text": "警告！！！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.warning.summary": {
+    "text": "界種課が植物栽培ルームに貼った警告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.warning.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。界種課が植物栽培ルームに貼り付けた警告文。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tiger-boxing-gym-admissions-ad.name": {
+    "text": "形虎拳館 生徒募集広告",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tiger-boxing-gym-admissions-ad.summary": {
+    "text": "形虎拳館の生徒募集広告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tiger-boxing-gym-admissions-ad.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。拳法の道場「形虎拳館」の生徒募集広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guinaifens-script-for-videos-regarding.name": {
+    "text": "桂乃芬の美食探索台本",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guinaifens-script-for-videos-regarding.summary": {
+    "text": "桂乃芬のグルメ探索動画の台本。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guinaifens-script-for-videos-regarding.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟のインフルエンサー、桂乃芬が作ったグルメ探索動画の台本。本気で取り組んでいることがうかがえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7323,6 +8097,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.goethe-hotel.body": {
     "text": "[[administrative-district]]にある宿泊施設。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.goethe-hotel-tea-time-menu.name": {
+    "text": "ゲーテホテル・アフタヌーンティーメニュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.goethe-hotel-tea-time-menu.summary": {
+    "text": "有名なゲーテホテルのアフタヌーンティーのメニュー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.goethe-hotel-tea-time-menu.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。有名なゲーテホテルのアフタヌーンティーのメニュー。かつての[[belobog|ベロブルグ]]の豊かさがうかがえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.evening-ember-at-the-goethe-hotel.name": {
+    "text": "『ゲーテホテルの黄昏と夕焼け』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.evening-ember-at-the-goethe-hotel.summary": {
+    "text": "ゲーテホテルの歴史を下敷きにした恋愛小説。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.evening-ember-at-the-goethe-hotel.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。恋愛小説で知られる作家が、ゲーテホテルの歴史をもとに書いた小説。今は残された一部しかない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7687,6 +8497,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.observational-monument-on-the-roots-of.name": {
+    "text": "建木の玄根の観測記録碑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.observational-monument-on-the-roots-of.summary": {
+    "text": "建木の跡を見守る持明族の観測記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.observational-monument-on-the-roots-of.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。羅浮の[[vidyadhara|持明族]]は命を受けて[[ambrosial-arbor|建木]]の跡を見守り、再生の兆しを観測してきた。その記録を刻んだ石碑。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.steel-coil.name": {
     "text": "コイル鋼材",
     "sourceHash": null,
@@ -7957,6 +8785,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.miners-weekly.name": {
+    "text": "『鉱区ウィークリー』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-weekly.summary": {
+    "text": "鉱区の監督が鉱夫向けに作った週報。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-weekly.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。鉱区の監督が自ら作った週報。鉱区での生産や暮らしの話題を鉱夫たちに伝えることを目的としている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-weekly-issue-226.name": {
+    "text": "『鉱区ウィークリー』 第226期",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-weekly-issue-226.summary": {
+    "text": "作業員向けの公式刊行物の第226期。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-weekly-issue-226.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。作業員向けに出されている公式の刊行物『鉱区ウィークリー』の第226期。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.aggressive-reading-material.name": {
     "text": "攻撃的な書物",
     "sourceHash": null,
@@ -7989,6 +8853,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.attack.body": {
     "text": "攻撃などの効果量を決める際に参照されるステータス。能力によっては[[hp|HP]]や[[defense|防御力]]などを参照するため、各能力の説明を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-safety-manual.name": {
+    "text": "『鉱山安全マニュアル』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-safety-manual.summary": {
+    "text": "下層部の鉱夫が持つ、使い込まれた安全マニュアル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.miners-safety-manual.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[underworld|下層部]]で働く鉱夫なら誰もが持っているという安全マニュアル。ひどく傷んだ状態で見つかる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.site-safety-poster.name": {
+    "text": "工事現場の安全喚起ポスター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.site-safety-poster.summary": {
+    "text": "作業員に安全管理を呼びかけるポスター。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.site-safety-poster.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。建設現場での安全管理を作業員に訴えるポスター。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.records-of-yellowbell-resonance.name": {
+    "text": "黄鐘システム共鳴記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.records-of-yellowbell-resonance.summary": {
+    "text": "仙舟同士が現状を報告し合う黄鐘システムの記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.records-of-yellowbell-resonance.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-alliance|仙舟同盟]]の各仙舟は黄鐘システムで互いの状況を報告し合う。これは[[xianzhou-luofu|仙舟「羅浮」]]の星暦8098年の記録である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.artisan-congyans-stone-engraving.name": {
+    "text": "工正流衍刻石",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.artisan-congyans-stone-engraving.summary": {
+    "text": "ある職人の言葉が刻まれた、無念のにじむ石。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.artisan-congyans-stone-engraving.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある職人の言葉が刻まれた刻石。無念さがあふれ出しそうな内容である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8389,6 +9325,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.advocate-legal-and-reasonable-care-for.name": {
+    "text": "合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.advocate-legal-and-reasonable-care-for.summary": {
+    "text": "動物の違法な放逐を取り締まるお知らせ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.advocate-legal-and-reasonable-care-for.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[realm-keeping-commission|地衡司]]の執行所が張り出したお知らせ。合法的な動物愛護を呼びかけ、動物を勝手に放つことを取り締まるとしている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sigonia-the-unclaimed-desolation.name": {
     "text": "荒涼の惑星ツガンニヤ",
     "sourceHash": null,
@@ -8641,6 +9595,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.foxian-drum-chant-lament-of-the-six.name": {
+    "text": "狐太鼓『六昧嘆』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.foxian-drum-chant-lament-of-the-six.summary": {
+    "text": "狐族の古い伝説を記した狐太鼓の台本。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.foxian-drum-chant-lament-of-the-six.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。狐太鼓の台本。[[foxian|狐族]]の古い伝説を記している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ancient-spindle.name": {
     "text": "古代シャフト",
     "sourceHash": null,
@@ -8749,6 +9721,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.the-startaro-bubble-tea-tastes-horrible.name": {
+    "text": "この星芋ぷるっぷる不味すぎる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-startaro-bubble-tea-tastes-horrible.summary": {
+    "text": "星槎海のお茶の味を論じたSNSの書き込み。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-startaro-bubble-tea-tastes-horrible.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。SNSの書き込みのスクリーンショット。星槎海のお茶の味について議論している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.i-shall-be-my-own-sword.name": {
     "text": "この身は剣なり",
     "sourceHash": null,
@@ -8839,6 +9829,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.densely-packed-schedule.name": {
+    "text": "細かく決まったスケジュール",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.densely-packed-schedule.summary": {
+    "text": "ブローニャの細かく詰まった日程表。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.densely-packed-schedule.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。細かく決められた日程表。これを見れば、ブローニャがため息ばかりついている理由がわかる、とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.gomi.name": {
     "text": "ゴミ",
     "sourceHash": null,
@@ -8889,6 +9897,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.gomibako-no-songen.body": {
     "text": "次の戦闘で味方全体の防御力を20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-the-comet-hunter.name": {
+    "text": "コメットハンターからのお便り",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-the-comet-hunter.summary": {
+    "text": "コメットハンターのホセ・ラサロからの、悪態だらけの手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-the-comet-hunter.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。コメットハンターのホセ・ラサロが書いた手紙。罵詈雑言が並んでいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.comet-hunters-treasure.name": {
+    "text": "コメットハンター秘蔵の宝物",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.comet-hunters-treasure.summary": {
+    "text": "コメットハンターのホセ・ラサロが仕掛けた悪ふざけ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.comet-hunters-treasure.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。コメットハンターのホセ・ラサロの「秘蔵の宝物」。事前に予告された悪ふざけである。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kluzers-letter.name": {
+    "text": "コルゼの手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kluzers-letter.summary": {
+    "text": "コルゼが肌身離さず持つ、出せなかった家族への手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.kluzers-letter.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。コルゼがいつも持ち歩いている手紙。家族に送れずにいるものらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9163,6 +10225,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.heliobus-purging-manual.name": {
+    "text": "歳陽祓い指導手帳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heliobus-purging-manual.summary": {
+    "text": "歳陽が制御不能になった時のための退魔手帳。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.heliobus-purging-manual.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[heliobus|歳陽]]が制御できなくなった時に備えた、[[ten-lords-commission|十王司]]内部の退魔の応急マニュアル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.boneflute-of-fish-calling.name": {
     "text": "魚を呼ぶ骨笛",
     "sourceHash": null,
@@ -9177,6 +10257,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.boneflute-of-fish-calling.body": {
     "text": "次の戦闘で攻撃力と持続ダメージを上げる消耗品。味方全体の攻撃力が15%、持続ダメージが30%上がる。古代スティコシアの漁民が魚を誘うのに吹いたと伝わる笛である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anti-fraud-guide-edited-version.name": {
+    "text": "詐欺被害防止手引き訂正版",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anti-fraud-guide-edited-version.summary": {
+    "text": "詐欺被害者の会がまとめた、詐欺対策の手引き。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anti-fraud-guide-edited-version.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ネイビーブルー詐欺被害者の会が編集した、詐欺対策のガイドブック。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9325,6 +10423,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.salmon-bread.name": {
+    "text": "鮭パン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.salmon-bread.summary": {
+    "text": "郊外の新しい暮らし方を紹介する旅行雑誌のコラム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.salmon-bread.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。旅行雑誌のコラムで、郊外での新しい生活様式を読者に紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sasupensu.name": {
     "text": "『サスペンス』",
     "sourceHash": null,
@@ -9433,6 +10549,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.bye-herta.name": {
+    "text": "さようならヘルタ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bye-herta.summary": {
+    "text": "スタッフのロキ・マルティネスが書いた詩。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bye-herta.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションのスタッフ、ロキ・マルティネスが書いた詩。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.yet-hope-is-priceless.name": {
     "text": "されど希望の銘は無価",
     "sourceHash": null,
@@ -9501,6 +10635,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.decaying-shadow.body": {
     "text": "裂界造物の一種で、強敵。弱点は炎・雷・風。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-martial-arts-novel-that-stopped.name": {
+    "text": "300年前に連載が休止した武侠小説",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-martial-arts-novel-that-stopped.summary": {
+    "text": "かつて大ヒットし、長く休載している武侠小説。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-martial-arts-novel-that-stopped.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。かつて仙舟で大ヒットした武侠小説。連載が止まってから長い時が経っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10189,6 +11341,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.confession-letter.name": {
+    "text": "自白書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.confession-letter.summary": {
+    "text": "ガン・コルノレフが残した自白書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.confession-letter.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ガン・コルノレフが宇宙ステーションで謎の実験を行ったことについて書き残した陳情と自白書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.xipe.name": {
     "text": "シペ",
     "sourceHash": null,
@@ -10203,6 +11373,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.xipe.body": {
     "text": "「調和」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.review-on-the-ninefold-peace-set-menu.name": {
+    "text": "至味盛苑レビュー 九和宴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.review-on-the-ninefold-peace-set-menu.summary": {
+    "text": "至味盛苑「九和宴」の実食レビュー。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.review-on-the-ninefold-peace-set-menu.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。至味盛苑の「九和宴」を実際に食べたレビュー。細かな言葉選びで体験を伝えているが、全体に意地の悪い文章である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.glimpses-into-the-beyond.name": {
+    "text": "『覗密集』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.glimpses-into-the-beyond.summary": {
+    "text": "符玄が暇な時に書いた、占いにまつわる原稿。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.glimpses-into-the-beyond.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。符玄が仕事の合間に書いた原稿。占いの道や算法、占いにまつわる逸話がつづられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-appeal-from-the-vidyadhara.name": {
+    "text": "持明からの訴状",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-appeal-from-the-vidyadhara.summary": {
+    "text": "持明族の龍師が六御に出した請願書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-appeal-from-the-vidyadhara.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-luofu|仙舟「羅浮」]]の[[vidyadhara|持明族]]の龍師が六御に差し出した請願書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vidyadhara-elegy-insight-on-six.name": {
+    "text": "持明時調『六御、飲月を審く』残編に関する探究",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vidyadhara-elegy-insight-on-six.summary": {
+    "text": "長く禁じられていた持明時調の唱本を探る研究。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vidyadhara-elegy-insight-on-six.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。失われて久しい持明時調の唱本についての探究。内容が人々をあおるとして長く禁じられていたが、今では波風を立てるものではなくなっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10225,6 +11467,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.citizen-alexandra-program.name": {
+    "text": "『市民アレキサンドラ』のパンフレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.citizen-alexandra-program.summary": {
+    "text": "ミュージカル『市民アレキサンドラ』のパンフレット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.citizen-alexandra-program.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ミュージカル『市民アレキサンドラ』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.jimu-rojaa-pan-sooda.name": {
     "text": "ジム・ロジャーパンフレーバーのソーダ水",
     "sourceHash": null,
@@ -10239,6 +11499,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.jimu-rojaa-pan-sooda.body": {
     "text": "指定した味方単体のHPを最大HPの100%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wanted-poster-gallery.name": {
+    "text": "指名手配記念アルバム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wanted-poster-gallery.summary": {
+    "text": "ベロブルグ中の自分の指名手配書を集めたアルバム。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wanted-poster-gallery.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]中に貼られた、自分に関する指名手配書を集めたアルバム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10477,6 +11755,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.timetable-for-freight-starskiffs-at.name": {
+    "text": "柘落丙字三十六号埠頭輸送用星槎時刻表",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.timetable-for-freight-starskiffs-at.summary": {
+    "text": "埠頭で入出港する輸送用星槎の時刻表。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.timetable-for-freight-starskiffs-at.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。柘落丙字三十六号埠頭に出入りする輸送用[[starskiff|星槎]]の時刻表。埠頭を請け負う運輸会社の名前と、時刻表は参考扱いで更新が遅れることがあるという注意書きが添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.finalitys-vision.name": {
     "text": "終焉の視界",
     "sourceHash": null,
@@ -10527,6 +11823,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ten-lords-commission.body": {
     "text": "[[xianzhou-luofu]]の組織。雪衣や寒鴉、見習い判官のフォフォが公式紹介に登場する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-lords-commission-criminal-directory.name": {
+    "text": "十王司重罪人名簿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-lords-commission-criminal-directory.summary": {
+    "text": "「不赦十悪」を犯した罪人の名簿。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-lords-commission-criminal-directory.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の重罪人リスト。「不赦十悪」を犯した罪人が数名記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.transcript-of-ten-lords-commission.name": {
+    "text": "十王司・造翼者ディエリの尋問記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.transcript-of-ten-lords-commission.summary": {
+    "text": "十王司が造翼者の幹部を尋問した記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.transcript-of-ten-lords-commission.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]が[[wingweavers|造翼者]]の幹部を尋問した記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gathering-place-message-board.name": {
+    "text": "集会場の掲示板",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gathering-place-message-board.summary": {
+    "text": "「地炎」の掲示板。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.gathering-place-message-board.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。「地炎」の掲示板。日々の細かな出来事が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10635,6 +11985,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.storage-zone.body": {
     "text": "宇宙ステーション「ヘルタ」の区域。研究対象の奇物を調べる実験室などがある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.face-of-fourteen-illusions.name": {
+    "text": "十四種類の幻覚の顔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.face-of-fourteen-illusions.summary": {
+    "text": "名も知れぬ純美の騎士が残した告発状。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.face-of-fourteen-illusions.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。名の知られていない純美の騎士が残した告発状。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10833,6 +12201,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.outworlders.body": {
     "text": "[[xianzhou-luofu]]には商売や学問などのために訪れる、さまざまな世界の人々がいる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.100-common-xianzhou-proverbs-for.name": {
+    "text": "殊俗の民でも学べる生粋な仙舟の諺100句",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.100-common-xianzhou-proverbs-for.summary": {
+    "text": "殊俗の民向けに仙舟の諺を紹介する冊子。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.100-common-xianzhou-proverbs-for.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]が出している冊子で、[[outworlders|殊俗の民]]が仙舟文化を理解できるよう諺を紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.code-of-conduct-for-expatriate.name": {
+    "text": "出向社員行動規範：ヤリーロ-VI版",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.code-of-conduct-for-expatriate.summary": {
+    "text": "トパーズが社員に示した行動規範。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.code-of-conduct-for-expatriate.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。トパーズが出向社員に示した行動規範。戦略投資部の対外的なイメージを守るためのもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11071,6 +12475,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.generals-diary.name": {
+    "text": "将軍の日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.generals-diary.summary": {
+    "text": "神策府の将軍が書いた、猫の話ばかりの日記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.generals-diary.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。神策府の将軍が自ら書いた日記。内容は少なく途切れがちで、なぜかすべて猫に関係している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.records-of-the-early-nation-fragment.name": {
+    "text": "上国夢華録（残編）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.records-of-the-early-nation-fragment.summary": {
+    "text": "神降時代を追憶する、ある歴史学者の書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.records-of-the-early-nation-fragment.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある歴史学者が神降時代を追憶した書物の残された部分。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zhongshans-letter.name": {
+    "text": "鐘珊からの手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zhongshans-letter.summary": {
+    "text": "放逐団の導師、鐘珊が残した手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.zhongshans-letter.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。「放逐団導師」鐘珊が残した手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spices-supremes-perfect-reviews.name": {
+    "text": "「尚滋味」の満点好評コメント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spices-supremes-perfect-reviews.summary": {
+    "text": "金人巷の店「尚滋味」への満点の口コミ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spices-supremes-perfect-reviews.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[outworlders|殊俗の民]]の向ヶ丘が、金人巷の「尚滋味」に残した満点の口コミ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shousetsu-shuushuu.name": {
     "text": "章節収集",
     "sourceHash": null,
@@ -11251,6 +12727,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.undestroyed-letter.name": {
+    "text": "処分されなかった手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.undestroyed-letter.summary": {
+    "text": "禁じられた丹方奇術について書かれた手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.undestroyed-letter.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。処分が間に合わなかった手紙。禁じられた丹方奇術についての内容が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.undestroyed-notes.name": {
+    "text": "処分されなかった筆記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.undestroyed-notes.summary": {
+    "text": "十王司の情報を探っていたらしい筆記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.undestroyed-notes.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。処分が間に合わなかった筆記。[[ten-lords-commission|十王司]]の情報を探っていたようだ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.joretsupuuman.name": {
     "text": "序列プーマン",
     "sourceHash": null,
@@ -11301,6 +12813,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.silvermane-guard-restricted-zone.body": {
     "text": "[[belobog|ベロブルグ]]にある区域。シルバーメインが駐屯し、防衛にあたっている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.report-on-recent-activities-in-the.name": {
+    "text": "『シルバーメイン禁区の近況総括及び関連意見』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.report-on-recent-activities-in-the.summary": {
+    "text": "シルバーメインの全軍の近況をまとめた報告書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.report-on-recent-activities-in-the.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。厳かな口調で書かれた報告書。シルバーメインの情報官が、全軍の近況をまとめたものとみられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11373,6 +12903,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.silvermane-medal.body": {
     "text": "育成に使う★4素材。均衡Lv.4に達した後、永冬の災影、焚火の災影のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oath-of-the-silvermane-guards.name": {
+    "text": "シルバーメインの宣誓句",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oath-of-the-silvermane-guards.summary": {
+    "text": "シルバーメインの禁区のあちこちで見かける宣誓の言葉。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.oath-of-the-silvermane-guards.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。シルバーメインの禁区のどこでも見かける宣誓の言葉。会社の「企業価値観」のようなものと受け取られ、気にする人はあまりいない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11737,6 +13285,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.note-to-intruders.name": {
+    "text": "侵入者への書付",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.note-to-intruders.summary": {
+    "text": "所長が侵入者に宛てて残した書付。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.note-to-intruders.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。先見の明のある所長が侵入者に残した書付。罰ではなく褒美を与える内容で、好奇心に動かされた冒険を励ましている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shinpinojiryoku.name": {
     "text": "「神秘」の磁力",
     "sourceHash": null,
@@ -11805,6 +13371,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.credit.body": {
     "text": "キャラクターや[[light-cone|光円錐]]の育成など、さまざまな場面で使うゲーム内通貨。[[calyx|疑似花萼]]などの報酬で獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xin-41-homeward-cloud-messaging.name": {
+    "text": "辛-41雲郷訊音",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xin-41-homeward-cloud-messaging.summary": {
+    "text": "スタッフの故郷から届くメッセージ「雲郷訊音」。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xin-41-homeward-cloud-messaging.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。異なる星から届く通信「雲郷訊音」。スタッフの故郷や家族からのメッセージを運び、「ヘルタ・銀河法政課」が確認して本人へ届けている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11899,6 +13483,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.nighttales-of-fyxestroll-garden-loose.name": {
+    "text": "綏園夜譚のページ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nighttales-of-fyxestroll-garden-loose.summary": {
+    "text": "綏園に散らばっていた怪異小説のページ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.nighttales-of-fyxestroll-garden-loose.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。綏園に散らばっていた志怪小説のページ。この地の幻境と関係があるようだ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.wishful-resin.name": {
     "text": "遂願樹脂",
     "sourceHash": null,
@@ -11913,6 +13515,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.wishful-resin.body": {
     "text": "かつて[[relic-synthesis|遺物合成]]時の[[relic-sub-stat|サブステータス]]指定に使われたアイテム。Ver.3.5で[[self-modeling-resin|自塑樹脂]]へ統合され、所持分も自動で変換された。現在の合成には自塑樹脂を使う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.crystal-dailys-sample-article-for-the.name": {
+    "text": "水晶日報の見本紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.crystal-dailys-sample-article-for-the.summary": {
+    "text": "寒波到来直後に、上層部の審査用に送られた見本紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.crystal-dailys-sample-article-for-the.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。寒波が来たばかりの頃、シルバーメインの上層部へ審査用に送られた『水晶日報』の見本紙。初代大守護者アリサ・ランドが炎槍を手に戦う姿が載っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12061,6 +13681,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.screwllums-message.name": {
+    "text": "スクリューガムからのメッセージ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.screwllums-message.summary": {
+    "text": "スクリュー星の貴族が下層部の守護者に残した伝言。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.screwllums-message.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。スクリュー星の貴族スクリューガムが、[[underworld|下層部]]の守護者に残したメッセージ。[[jarilo-vi|ヤリーロ-VI]]のロボットが「ケイ素生命体」へ進化する可能性を探っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sukoshiayashigenakoodo.name": {
     "text": "少し怪しげなコード",
     "sourceHash": null,
@@ -12075,6 +13713,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sukoshiayashigenakoodo.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、修復期間中は必殺技を発動したキャラが残りHPの30%を失うが、修復後は必殺技を発動したキャラのHPが回復するとされる。入手方法はエラーアイテムイベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.stardust-rose-program.name": {
+    "text": "『スターダストローズ』のパンフレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.stardust-rose-program.summary": {
+    "text": "オペラ『スターダストローズ』のパンフレット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.stardust-rose-program.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。オペラ『スターダストローズ』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12133,6 +13789,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.researcher-eikura-shuus-diary.name": {
+    "text": "スタッフ‐栄倉終の日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-eikura-shuus-diary.summary": {
+    "text": "スタッフの栄倉終が不満をつづった日記のページ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-eikura-shuus-diary.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。スタッフの栄倉終が、不満や偏った考えを書きつけたページ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researchers-memo-notes.name": {
+    "text": "スタッフたちの伝言のメモ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researchers-memo-notes.summary": {
+    "text": "スタッフ同士が伝言を残し合うメモ帳。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researchers-memo-notes.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションのスタッフが互いに伝言を残すためのメモ帳。仕事や暮らしの細かな出来事が書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.sutaffunochattokiroku.name": {
     "text": "スタッフのチャット記録",
     "sourceHash": null,
@@ -12147,6 +13839,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sutaffunochattokiroku.body": {
     "text": "本棚に収録される書物の一つ。補助資料ではサポート部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-eikura-shuu.name": {
+    "text": "【スタッフファイル】栄倉終",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-eikura-shuu.summary": {
+    "text": "「ヘルタ」が管理するスタッフ「栄倉終」のファイル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-eikura-shuu.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[herta-space-station|宇宙ステーション「ヘルタ」]]が収集・保管しているスタッフ情報のうち、栄倉終に関するファイル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-gunn.name": {
+    "text": "【スタッフファイル】ガン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-gunn.summary": {
+    "text": "「ヘルタ」が管理するスタッフ「ガン」のファイル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-gunn.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[herta-space-station|宇宙ステーション「ヘルタ」]]が収集・保管しているスタッフ情報のうち、ガンに関するファイル。許可なく第三者に開示してはならないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-hosea.name": {
+    "text": "【スタッフファイル】ホセ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-hosea.summary": {
+    "text": "「ヘルタ」が管理するスタッフ「ホセ」のファイル。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.researcher-profile-hosea.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[herta-space-station|宇宙ステーション「ヘルタ」]]が収集・保管しているスタッフ情報のうち、ホセに関するファイル。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12817,6 +14563,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.starskiff-safety-inspection-guide.name": {
+    "text": "星槎安全検査指南",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.starskiff-safety-inspection-guide.summary": {
+    "text": "星槎の出入りに必要な安全検査の公式ガイド。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.starskiff-safety-inspection-guide.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]が配布している、星槎が港を出入りする際の安全検査の公式ガイドブック。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.central-starskiff-haven.name": {
     "text": "星槎海中枢",
     "sourceHash": null,
@@ -12831,6 +14595,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.central-starskiff-haven.body": {
     "text": "[[xianzhou-luofu]]の区域。[[starskiff]]が行き交う場所で、商業や交通の拠点となっている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.protecting-starskiff-haven.name": {
+    "text": "星槎海を守ろう",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.protecting-starskiff-haven.summary": {
+    "text": "地衡司の日常を描いたドキュメンタリー動画。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.protecting-starskiff-haven.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[realm-keeping-commission|地衡司]]の日常をテーマにしたドキュメンタリー動画のファイル。手に負えない民事のもめごとが記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.management-strategy-for-reporting.name": {
+    "text": "星槎入出港報告管理方法",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.management-strategy-for-reporting.summary": {
+    "text": "星槎の入出港申請に関する規定。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.management-strategy-for-reporting.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]が配布している、星槎の入港・出港に必要な申請書の規定。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13213,6 +15013,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.cyrille.name": {
+    "text": "セリル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cyrille.summary": {
+    "text": "裂界で出会った、セリルという少女の物語。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cyrille.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。裂界で出会った、セリルという名の神秘的な少女にまつわる物語。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.resin-of-valor.name": {
     "text": "戦魂の血珀",
     "sourceHash": null,
@@ -13249,6 +15067,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.overview-of-xianzhous-materia-medica.name": {
+    "text": "仙舟医典略述",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.overview-of-xianzhous-materia-medica.summary": {
+    "text": "丹鼎司の医士向けの医学書のまとめ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.overview-of-xianzhous-materia-medica.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の医士たちが調べ物に使う医学書をまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.xianzhou-yuque.name": {
     "text": "仙舟「玉闕」",
     "sourceHash": null,
@@ -13263,6 +15099,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.xianzhou-yuque.body": {
     "text": "[[xianzhou-alliance]]を構成する仙舟の一つ。公式資料では玉闕にも[[divination-commission]]があるとされる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.surveillance-report-from-the-xianzhou.name": {
+    "text": "仙舟「玉殿」からの監察報告",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.surveillance-report-from-the-xianzhou.summary": {
+    "text": "仙舟「玉殿」から届いた情報。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.surveillance-report-from-the-xianzhou.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟「玉殿」から届いた監察報告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13321,6 +15175,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.history-of-the-xianzhou-errata.name": {
+    "text": "『仙舟通鑑』拾遺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.history-of-the-xianzhou-errata.summary": {
+    "text": "仙舟同盟の原始史料をまとめた書物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.history-of-the-xianzhou-errata.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-alliance|仙舟同盟]]の原始史料をまとめたもの。同盟の歴史をたどる重要な注釈となる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.xianzhou-alliance.name": {
     "text": "仙舟同盟",
     "sourceHash": null,
@@ -13335,6 +15207,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.xianzhou-alliance.body": {
     "text": "仙舟「羅浮」などに関わる勢力。[[astral-express]]や[[interastral-peace-corporation|カンパニー]]とともに、さまざまな世界の物語に登場する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xianzhou-alliance-travel-guide.name": {
+    "text": "仙舟同盟快遊冊子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xianzhou-alliance-travel-guide.summary": {
+    "text": "仙舟同盟の名所を紹介する旅行冊子。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xianzhou-alliance-travel-guide.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。摘星社が出している旅行冊子。[[xianzhou-alliance|仙舟同盟]]各地の名所を紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-overview-of-the-faith-crises-in-the.name": {
+    "text": "仙舟同盟信仰危機小史",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-overview-of-the-faith-crises-in-the.summary": {
+    "text": "仙舟人の信仰の移り変わりを紹介する歴史読み物。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-overview-of-the-faith-crises-in-the.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。一般向けの歴史読み物。仙舟人が「豊穣」に背いてから「巡狩」が神となるまでの信仰生活を紹介している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.travelogue-on-xianzhou.name": {
+    "text": "仙舟風物誌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.travelogue-on-xianzhou.summary": {
+    "text": "博識学会の会員が仙舟についてまとめたノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.travelogue-on-xianzhou.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の会員が、仙舟のさまざまな物事について考察したノート。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13389,6 +15315,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.xianzhou-luofu.body": {
     "text": "[[xianzhou-alliance|仙舟同盟]]に属し、[[astral-express|星穹列車]]の旅の舞台となる仙舟。公式紹介では仙舟「羅浮」として登場する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xianzhou-luofu-wardance-guide.name": {
+    "text": "仙舟「羅浮」演武典礼案内",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xianzhou-luofu-wardance-guide.summary": {
+    "text": "演武典礼と競鋒艦についての案内。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.xianzhou-luofu-wardance-guide.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[xianzhou-luofu|仙舟「羅浮」]]で行われる演武典礼と、競鋒艦についての案内。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-collection-of-intelligence-on-the.name": {
+    "text": "仙舟「羅浮」情報手記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-collection-of-intelligence-on-the.summary": {
+    "text": "丹恒が整理した、仙舟「羅浮」の情報。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-collection-of-intelligence-on-the.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。丹恒が整理した、[[xianzhou-luofu|仙舟「羅浮」]]に関する情報。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13627,6 +15589,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.engine-of-creation-improvement-plan.name": {
+    "text": "造物エンジン修復計画の詳細",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-improvement-plan.summary": {
+    "text": "造物エンジンの修繕計画を本格的に論じた文書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-improvement-plan.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。造物エンジンの修繕計画を本格的に論じた文書。はるか先の未来まで見据えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-component.name": {
+    "text": "造物エンジン部品修復案",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-component.summary": {
+    "text": "造物エンジンの部品について研究員が出した設計案。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-component.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ある研究員が造物エンジンの部品について提案した設計図。内容は大げさで、実現できるかは疑わしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-project-proposal.name": {
+    "text": "造物エンジンプロジェクト計画書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-project-proposal.summary": {
+    "text": "造物エンジンを生まれ変わらせる企画書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.engine-of-creation-project-proposal.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。立案を終えた企画書。造物エンジンを生まれ変わらせる内容である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.pillars-of-creation.name": {
     "text": "造物の柱",
     "sourceHash": null,
@@ -13749,6 +15765,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.speed.body": {
     "text": "速度は[[action-order]]に影響し、値が高いほど一般に次の行動が早く回ってくる。[[relics]]などで調整できる。\n\n行動順を直接変えるスキルもあるため、速度だけで順番が決まるわけではない。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.admonition-from-ancestors.name": {
+    "text": "祖先の訓戒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.admonition-from-ancestors.summary": {
+    "text": "バラキンの祖先が子孫に残した、簡潔な訓戒。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.admonition-from-ancestors.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。バラキンの祖先が子孫に残した訓戒。短く力強い言葉で書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14203,6 +16237,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.dahaos-diary.name": {
+    "text": "大毫の日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dahaos-diary.summary": {
+    "text": "長楽天の地衡司執行官、大毫の日記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dahaos-diary.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[exalting-sanctum|長楽天]]にある[[realm-keeping-commission|地衡司]]の執行官、大毫の日記。長い人生が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.echoes-of-antiquity-a-grand-overview-of.name": {
+    "text": "太古からの響き・仙舟伝統芸能大全",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.echoes-of-antiquity-a-grand-overview-of.summary": {
+    "text": "観光客向けの仙舟伝統芸能の入門書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.echoes-of-antiquity-a-grand-overview-of.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。シエン先生が[[outworlders|殊俗の民]]の観光客向けに書いた、仙舟の伝統芸能の入門書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.taisyoumetukaikihutousiki.name": {
     "text": "対消滅回帰不等式",
     "sourceHash": null,
@@ -14311,6 +16381,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.list-of-archenemies.name": {
+    "text": "大敵名簿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.list-of-archenemies.summary": {
+    "text": "仙舟の敵対勢力を記録した神策府の公文書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.list-of-archenemies.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。神策府の公文書で、仙舟の敵である各勢力を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.selected-classic-case-studies.name": {
+    "text": "代表病例選",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.selected-classic-case-studies.summary": {
+    "text": "丹鼎司がまとめた代表的な病例集。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.selected-classic-case-studies.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]が調べ物用に編集した代表的な病例集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.divination-commission.name": {
     "text": "太卜司",
     "sourceHash": null,
@@ -14343,6 +16449,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.taiyounohinoshikitennikansurutorikime.body": {
     "text": "本棚に収録される書物の一つ。補助資料ではリベットタウンで拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interview-of-daily-life-before-the.name": {
+    "text": "太陽の日の前の日常生活インタビュー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interview-of-daily-life-before-the.summary": {
+    "text": "太陽の日にまつわる風習を伝える生活調査記事。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interview-of-daily-life-before-the.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。『水晶日報・週末版』に載った生活調査。太陽の日にまつわるさまざまな風習がわかる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14509,6 +16633,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.unsent-letter.name": {
+    "text": "出せなかった家族への手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unsent-letter.summary": {
+    "text": "昔のベロブルグの寒さと温かさが記された古い手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.unsent-letter.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。もろくなった便せんに書かれた手紙。昔の[[belobog|ベロブルグ]]の厳しい寒さと人々の温かさが記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.rise-and-sing.name": {
     "text": "立ち上がり高らかな歌を",
     "sourceHash": null,
@@ -14671,6 +16813,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.the-pearlkeepers-communication-stele.name": {
+    "text": "珠守り人の通信石碑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-pearlkeepers-communication-stele.summary": {
+    "text": "持明の卵を守る衛士が残した石碑。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-pearlkeepers-communication-stele.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[vidyadhara|持明族]]の珠守り人は、古海で持明の卵を守る衛士である。これは彼らが残した石碑。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.tarootoningyou.name": {
     "text": "タロート人形",
     "sourceHash": null,
@@ -14743,6 +16903,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.dan-shus-diary.name": {
+    "text": "丹枢の日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dan-shus-diary.summary": {
+    "text": "盲目の丹士長、丹枢の日記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dan-shus-diary.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の丹士長、丹枢の日記。目の見えない彼女が運命に抗い続けた日々が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dance-dance-dance.name": {
     "text": "ダンス！ダンス！ダンス！",
     "sourceHash": null,
@@ -14775,6 +16953,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.alchemy-commission.body": {
     "text": "[[xianzhou-luofu]]では医士の霊砂が司鼎を務める。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-page-from-the-alchemy-commissions.name": {
+    "text": "丹鼎司官報の一部",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-page-from-the-alchemy-commissions.summary": {
+    "text": "丹鼎司の医士たちが語り合う官報の評議欄。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-page-from-the-alchemy-commissions.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の官報の評議欄。医士たちが雑談や自慢話をする場になっている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14923,6 +17119,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.underground-encyclopedia-plants-and.name": {
+    "text": "『地下百科・植物と菌類』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.underground-encyclopedia-plants-and.summary": {
+    "text": "下層部の植物を扱った研究報告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.underground-encyclopedia-plants-and.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[underworld|下層部]]の植物の生態をまとめた研究報告。紹介される植物の多くは食べられないか味が悪く、一部の項目には調理法も書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.underground-encyclopedia-animals.name": {
+    "text": "『地下百科・動物』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.underground-encyclopedia-animals.summary": {
+    "text": "下層部の動物を扱った古い報告書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.underground-encyclopedia-animals.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。年季の入った、[[underworld|下層部]]の動物の生態をまとめた報告。載っている動物の多くはもう存在しない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.arrow-of-the-starchaser.name": {
     "text": "逐星の矢",
     "sourceHash": null,
@@ -14955,6 +17187,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.realm-keeping-commission.body": {
     "text": "[[xianzhou-luofu]]の[[exalting-sanctum]]に分部があり、災害対応などの仕事を担う。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.correspondence-from-realm-keeping.name": {
+    "text": "地衡司司衡からの手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.correspondence-from-realm-keeping.summary": {
+    "text": "地衡司の長が景元将軍に宛てた手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.correspondence-from-realm-keeping.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[realm-keeping-commission|地衡司]]の司衡が景元将軍に宛てた手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15391,6 +17641,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.butterfly-shadows-special-issue-the-ten.name": {
+    "text": "『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.butterfly-shadows-special-issue-the-ten.summary": {
+    "text": "胡蝶の幻境の名作10作を分析した雑誌の特集号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.butterfly-shadows-special-issue-the-ten.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟同盟で最も権威のある胡蝶の幻境専門誌『蝶の影』の特別号。千年の歴史の中から優れた10作品を分析している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.taunt.name": {
     "text": "挑発",
     "sourceHash": null,
@@ -15459,6 +17727,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.exalting-sanctum.body": {
     "text": "[[xianzhou-luofu]]にある、人々が暮らす区域の一つ。[[realm-keeping-commission]]の分部も置かれている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exalting-sanctum-chancery-report-to-the.name": {
+    "text": "長楽天官衙が総務庁に提出した報告書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exalting-sanctum-chancery-report-to-the.summary": {
+    "text": "長楽天の官衙が出した業務報告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exalting-sanctum-chancery-report-to-the.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[exalting-sanctum|長楽天]]の官衙による業務報告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-evening-journey-through-exalting.name": {
+    "text": "長楽天夜遊記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-evening-journey-through-exalting.summary": {
+    "text": "文芸評論欄に載った、仙舟の世相を嘆く随筆。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-evening-journey-through-exalting.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。文芸評論のコーナーに載った雑文。世の中を憂える人が長々と語る様子が描かれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15913,6 +18217,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.record-of-reignbows-road.name": {
+    "text": "帝弓垂迹録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.record-of-reignbows-road.summary": {
+    "text": "太卜司が「巡狩」の降臨を観測した記録をまとめた冊子。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.record-of-reignbows-road.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[divination-commission|太卜司]]が「巡狩」の降臨を観測した記録を冊子にまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.annotations-from-ode-to-reignbow-path.name": {
+    "text": "『帝弓足跡歌』注釈",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.annotations-from-ode-to-reignbow-path.summary": {
+    "text": "英雄「帝弓」の生涯を描いた叙事詩の注釈。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.annotations-from-ode-to-reignbow-path.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の歴史を題材にした叙事詩に注釈を付けたもの。英雄「帝弓」の波乱に満ちた生涯を描いている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.teishitsu-bougu.name": {
     "text": "低質防具",
     "sourceHash": null,
@@ -15963,6 +18303,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daily-training.body": {
     "text": "日々の目標に取り組み、条件を満たして報酬を受け取る仕組み。[[interastral-peace-guide|スターピースガイド]]から進捗を確認できる。目標や報酬はゲーム内で確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-chris.name": {
+    "text": "データ記録：クリス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-chris.summary": {
+    "text": "端末から得た、クリスの閲覧履歴。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-chris.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。端末から取り出したクリスの設備閲覧履歴。プライバシー保護のため、読んだら削除するよう求められている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-joanne.name": {
+    "text": "データ記録：ジョアン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-joanne.summary": {
+    "text": "端末から得た、ジョアンの閲覧履歴。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-joanne.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。端末から取り出したジョアンの設備閲覧履歴。プライバシー保護のため、読んだら削除するよう求められている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-mare.name": {
+    "text": "データ記録：メイア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-mare.summary": {
+    "text": "端末から得た、メイアの閲覧履歴。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.data-record-mare.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。端末から取り出したメイアの設備閲覧履歴。プライバシー保護のため、読んだら削除するよう求められている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.star-picking-tours-aurum-alley-travel.name": {
+    "text": "摘星社・金人巷旅行案内",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.star-picking-tours-aurum-alley-travel.summary": {
+    "text": "金人巷の観光パンフレット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.star-picking-tours-aurum-alley-travel.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。長楽天の旅行会社「摘星社」が作った、金人巷の観光パンフレット。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16179,6 +18591,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.genius-society.body": {
     "text": "「知恵」の星神ヌースの目に留まった天才が会員になる集まり。会員には番号があり、公式の紹介ではマダム・ヘルタが#83、ルアン・メェイが#81とされている。\n\n会員の出身や研究分野、目指すものはそれぞれ異なり、多くはひとりで研究を続けている。組織として一緒に活動するというより、ヌースに選ばれたという点でつながった集まりに近い。\n\n「模擬宇宙」は、ヘルタ、ルアン・メェイ、スクリューガム、スティーブンという天才クラブの会員たちが共同で開発したものとされている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.genius-society-research-results.name": {
+    "text": "天才クラブ：研究成果考察",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.genius-society-research-results.summary": {
+    "text": "天才クラブ各メンバーの成果を論じた手稿。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.genius-society-research-results.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。匿名の人物が残した手稿。[[genius-society|天才クラブ]]の各メンバーの成果（未完成のものを含む）について論じている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16543,6 +18973,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.a-vidyadhara-youths-notes.name": {
+    "text": "とある持明族少年の筆記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-vidyadhara-youths-notes.summary": {
+    "text": "持明族の学生が鱗淵境に置き忘れた筆記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-vidyadhara-youths-notes.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある[[vidyadhara|持明族]]の学生が鱗淵境に忘れていった筆記。持明族の歴史をしのぶ思いが記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.on-the-fall-of-an-aeon.name": {
     "text": "とある星神の殞落を記す",
     "sourceHash": null,
@@ -16831,6 +19279,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.dr-ratios-note.name": {
+    "text": "Dr.レイシオの伝言のメモ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dr-ratios-note.summary": {
+    "text": "Dr.レイシオが宇宙ステーションに残した意見。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.dr-ratios-note.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。Dr.レイシオが宇宙ステーションを訪れた際に残した意見。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.clockwork-inspiration-notebook.name": {
     "text": "時計屋のひらめき手帳",
     "sourceHash": null,
@@ -16953,6 +19419,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.arrow-of-the-demon-slayer.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★3素材。対応する[[calyx]]「郊外雪原」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.looking-for-a-friend.name": {
+    "text": "友達募集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.looking-for-a-friend.summary": {
+    "text": "ウォレスが街中に貼らせた友達募集のポスター。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.looking-for-a-friend.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ウォレスが人に頼んで街のあちこちに貼った友達募集のポスター。ほとんどはすでに剥がされている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17497,6 +19981,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.natashas-list.name": {
+    "text": "ナターシャの名簿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.natashas-list.summary": {
+    "text": "ナターシャがまとめた、子供の世話に関する名簿。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.natashas-list.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。過酷な仕事に就く[[underworld|下層部]]の人々にとって、子供の世話はもう一つの重い負担であることを伝える名簿。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.nameless.name": {
     "text": "ナナシビト",
     "sourceHash": null,
@@ -17583,6 +20085,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.nanook.body": {
     "text": "「壊滅」の[[path|運命]]を司る[[aeon|星神]]。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.marchs-trailblazing-diary.name": {
+    "text": "なのの開拓手帳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.marchs-trailblazing-diary.summary": {
+    "text": "三月なのかがベロブルグで手に入れた手帳。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.marchs-trailblazing-diary.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。三月なのかが[[belobog|ベロブルグ]]で手に入れた手帳。ベロブルグに着くまでの旅路を振り返っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17799,6 +20319,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.nyuumakikoutousotsusangei.body": {
     "text": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は風・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.new-londinium-freight-check-report.name": {
+    "text": "ニューロンテネオン号貨物検査報告書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.new-londinium-freight-check-report.summary": {
+    "text": "輸送船「ニューロンテネオン号」の貨物検査報告書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.new-londinium-freight-check-report.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。輸送船「ニューロンテネオン号」の貨物検査について作成された報告書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-unsuitable-job-for-a-puppet.name": {
+    "text": "人形には向かない職業",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-unsuitable-job-for-a-puppet.summary": {
+    "text": "十王司の判官が主人公の、ネット連載小説。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-unsuitable-job-for-a-puppet.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の判官を主人公にした小説。都市伝説を脚色しており、ネットで連載されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18217,6 +20773,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.venerable-guards-will-defend-us-from.name": {
+    "text": "栄えあるシルバーメインが外敵から我らを守る！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.venerable-guards-will-defend-us-from.summary": {
+    "text": "上層部・下層部の封鎖令が出された時の動員令。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.venerable-guards-will-defend-us-from.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。カカリアが上層部と[[underworld|下層部]]の封鎖令を出した時の動員令。下層部の住民の一部は不満を示した。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hakaitekihurea.name": {
     "text": "破壊的フレア",
     "sourceHash": null,
@@ -18285,6 +20859,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.a-little-getaway.body": {
     "text": "[[light-cone]]の一つで、[[path|愉悦]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]423、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.beneath-the-white-cloak-program.name": {
+    "text": "『白衣の後』のパンフレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.beneath-the-white-cloak-program.summary": {
+    "text": "ミュージカル『白衣の後』のパンフレット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.beneath-the-white-cloak-program.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ミュージカル『白衣の後』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18451,6 +21043,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.pascals-diary.name": {
+    "text": "パスカルの日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pascals-diary.summary": {
+    "text": "自動機兵が残したとみられる日誌。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pascals-diary.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ある自動機兵が残した日誌のようなもの。日付はすり減って読めない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.vibrant-zest-core.name": {
     "text": "弾むオレンジハート",
     "sourceHash": null,
@@ -18537,6 +21147,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daybreak-squadron-blazeweaver.body": {
     "text": "幻造種の一種で、強敵。弱点は物理・量子・虚数。炎属性への高い耐性を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.back-to-the-future.name": {
+    "text": "バック・トゥ・ザ・未来",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.back-to-the-future.summary": {
+    "text": "民間向け最新型星槎の広告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.back-to-the-future.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の星槎ブランド「飛梭」が出した、民間向け最新型星槎の広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18739,6 +21367,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.factions.name": {
+    "text": "派閥",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.factions.summary": {
+    "text": "列車のアーカイブにある「派閥」の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.factions.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[astral-express|星穹列車]]のアーカイブの「派閥」の項目。宇宙にいるさまざまな派閥勢力について説明している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.buff-removal.name": {
     "text": "バフ解除",
     "sourceHash": null,
@@ -18771,6 +21417,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.pub-world-end.body": {
     "text": "[[planarcadia|二相楽園]]で探索できるエリアの一つ。攻略ページには、パブ「ワールドエンド」の宝箱（[[treasure|戦利品]]）の場所と数が、マップごとに整理されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-pieced-together.name": {
+    "text": "破片を組み合わせた手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-pieced-together.summary": {
+    "text": "破片をつなぎ合わせて復元した手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-pieced-together.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。何とか破片を組み合わせて復元した手紙。復元しない方がよかったかもしれない、と添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18915,6 +21579,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daythunder-anamnesis.body": {
     "text": "歴戦余韻で手に入る、軌跡強化用の高級素材。「晨昏の目」の歴戦余韻で入手する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jarilo-god-of-spring-and-war.name": {
+    "text": "春と戦争の神ヤリーロ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jarilo-god-of-spring-and-war.summary": {
+    "text": "北ネローシャ地区に伝わる神話と、その解説。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.jarilo-god-of-spring-and-war.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。北ネローシャ地区に伝わる神話と、民俗学者による解説・分析をまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20269,6 +22951,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.codex-of-apocrypha.name": {
+    "text": "万類事典",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.codex-of-apocrypha.summary": {
+    "text": "仙舟の動物を網羅したノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.codex-of-apocrypha.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟の動物についてのノート。外見や習性のほか、関係する薬やレシピ、ことわざまで載っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.biikonchyakushyokuzai.name": {
     "text": "ビーコン着色剤",
     "sourceHash": null,
@@ -20283,6 +22983,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.biikonchyakushyokuzai.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、そのうち1つの祝福をランダムに強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sheilas-character-script.name": {
+    "text": "ヒーラの人物脚本",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sheilas-character-script.summary": {
+    "text": "ガン・コルノレフが書いた、ヒーラの人物脚本。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sheilas-character-script.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ガン・コルノレフが作ったヒーラの人物脚本。書かれた動機は謎に包まれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20499,6 +23217,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hiken-no-mokei.body": {
     "text": "次の戦闘で味方全体の攻撃力を100上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-exchange-diary-between-pilots.name": {
+    "text": "飛行士の交換日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-exchange-diary-between-pilots.summary": {
+    "text": "ペアの飛行士が交わした交換日記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-exchange-diary-between-pilots.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ペアを組む飛行士たちの交換日記。長い時をまたいでいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21277,6 +24013,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.letter-from-locus-silentii.name": {
+    "text": "伏堂伝語",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-locus-silentii.summary": {
+    "text": "「伏堂空境解語人」を名乗る人物が出した密書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-locus-silentii.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「伏堂空境解語人」を自称する人物が提出した密書。水魈の共謀者を戒める内容とみられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-fu-xuan-to-scholar-yaakob.name": {
+    "text": "符玄がヤコブ学士に宛てた手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-fu-xuan-to-scholar-yaakob.summary": {
+    "text": "符玄がヤコブ学士に宛てた礼状。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-fu-xuan-to-scholar-yaakob.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。協力への感謝として、符玄が[[intelligentsia-guild|博識学会]]に大衍窮観の陣の技術資料を提供した際の手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.phantylia-the-undying.name": {
     "text": "不死の神実・幻朧",
     "sourceHash": null,
@@ -21291,6 +24063,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.phantylia-the-undying.body": {
     "text": "反物質レギオンに属する週ボス。弱点は雷・風・虚数。凍結と量子もつれへの抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-unpardonable-sins-detailed-breakdown.name": {
+    "text": "不赦十悪詳細解釈",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-unpardonable-sins-detailed-breakdown.summary": {
+    "text": "仙舟で最も重い罪「十の悪逆」の法解釈。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ten-unpardonable-sins-detailed-breakdown.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟で最も重い罪とされる「十の悪逆」についての法解釈。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21345,6 +24135,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.concert-for-two.body": {
     "text": "[[light-cone]]の一つで、[[path|存護]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]370、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hooks-aetherium-wars-secrets.name": {
+    "text": "フックのエーテル戦線必勝の書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hooks-aetherium-wars-secrets.summary": {
+    "text": "腕利きプレイヤーがつづった「エーテル戦線」の心得。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hooks-aetherium-wars-secrets.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。謎めいた腕利きプレイヤーによる「エーテル戦線」の心得。完全に理解すれば誰でもチャンピオンになれるという。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21435,6 +24243,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.horn-of-snow.body": {
     "text": "キャラクターがレベル上限を解放する際に使う★4素材。主な入手先は[[stagnant-shadow]]「残響回廊」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.blizzard-immunity-lab-records.name": {
+    "text": "「吹雪免疫」実験記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.blizzard-immunity-lab-records.summary": {
+    "text": "ヴァフが「吹雪免疫」という薬の開発実験を記録した手記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.blizzard-immunity-lab-records.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ナターシャの兄ヴァフが残した手記。「吹雪免疫」という薬を作るために行った実験を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21615,6 +24441,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.bronya.body": {
     "text": "シルバーメインの指揮官で、ボスとして登場する。弱点は物理・炎・虚数。行動制限系デバフへの抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-bronya.name": {
+    "text": "ブローニャの手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-bronya.summary": {
+    "text": "ブローニャが書いた手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.letter-from-bronya.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ブローニャが書いた手紙。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.directory-of-lost-starskiffs.name": {
+    "text": "紛失星槎名録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.directory-of-lost-starskiffs.summary": {
+    "text": "流雲渡しの埠頭で失われた星槎の損害記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.directory-of-lost-starskiffs.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。流雲渡しの東側の埠頭で失われた[[starskiff|星槎]]の損害をまとめた記録。商船や[[interastral-peace-corporation|スターピースカンパニー]]の船などが並び、雲騎軍の戦闘艦の損害は機密として閲覧が制限されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21853,6 +24715,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.shredded-notes-of-scholar-bernini.name": {
+    "text": "ベニーニ学士の破損した記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shredded-notes-of-scholar-bernini.summary": {
+    "text": "博識学会の学士が残した破損した記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.shredded-notes-of-scholar-bernini.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[intelligentsia-guild|博識学会]]の学士が残した、破損した記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.herutakenkyuuzukandainanakankoutsuuzanka.name": {
     "text": "『ヘルタ研究図鑑・第七巻・交通』残巻",
     "sourceHash": null,
@@ -21925,6 +24805,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.herta-asset-damage-evaluation-list.name": {
+    "text": "「ヘルタ」資産損害明細書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herta-asset-damage-evaluation-list.summary": {
+    "text": "「ヘルタ」の資産損害をまとめた明細書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.herta-asset-damage-evaluation-list.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ヘルタ・万有応物課」が見積もった資産損害の一覧。数千件の貨物損害が記録され、膨大な賠償金を[[interastral-peace-corporation|スターピースカンパニー]]が負担している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hertas-manuscripts.name": {
+    "text": "ヘルタの手稿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hertas-manuscripts.summary": {
+    "text": "天才クラブ#83ヘルタが著した手稿。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hertas-manuscripts.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。[[interastral-peace-corporation|スターピースカンパニー]]の出資で、[[genius-society|天才クラブ]]#83のヘルタが書いた手稿。宇宙や星神、派閥などあらゆることを扱っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.space-station-love-poems.name": {
+    "text": "「ヘルタ」恋愛詩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.space-station-love-poems.summary": {
+    "text": "スタッフのロキ・マルティネスが想い人に宛てた詩。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.space-station-love-poems.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。宇宙ステーションのスタッフ、ロキ・マルティネスが想いを寄せる相手に向けて書いた詩。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.belobog.name": {
     "text": "ベロブルグ",
     "sourceHash": null,
@@ -21943,6 +24877,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.belobog-academys-mid-term-exam-paper.name": {
+    "text": "ベロブルグ学院中間試験の解答用紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.belobog-academys-mid-term-exam-paper.summary": {
+    "text": "リュクセンという子の、赤点の解答用紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.belobog-academys-mid-term-exam-paper.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]学院の中間試験で赤点を取った解答用紙。リュクセンという子のものらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.beroburugu-sooseeji.name": {
     "text": "ベロブルグソーセージ",
     "sourceHash": null,
@@ -21957,6 +24909,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.beroburugu-sooseeji.body": {
     "text": "指定した味方単体のEPを50%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-seven-wonders-of-belobog.name": {
+    "text": "ベロブルグ七大不思議",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-seven-wonders-of-belobog.summary": {
+    "text": "ベロブルグの七つの不思議を紹介する文章。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-seven-wonders-of-belobog.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]の不思議な話をまとめた文章。読むと身の回りで不思議なことが起きるかもしれない、と前置きされている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.belobog-chronicles-before-the-eternal.name": {
+    "text": "ベロブルグ年表・寒波の前",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.belobog-chronicles-before-the-eternal.summary": {
+    "text": "寒波以前のベロブルグの歴史をまとめた年表。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.belobog-chronicles-before-the-eternal.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[qlipoth-fort|クリフォト城]]が公式に発表した年表で、寒波が来る前の[[belobog|ベロブルグ]]の歴史を記録している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musicians-of-belobog.name": {
+    "text": "『ベロブルグの音楽家』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musicians-of-belobog.summary": {
+    "text": "子供らしさにあふれた、装丁された童話。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musicians-of-belobog.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。装丁された子供向けの童話。ある事情で、物語の一部が失われている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22173,6 +25179,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.howling-coffin.body": {
     "text": "仙舟「羅浮」に現れる強敵。弱点は雷・風・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.report-a-rare-plant-specimen.name": {
+    "text": "報告書：希少な植物サンプル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.report-a-rare-plant-specimen.summary": {
+    "text": "魔陰の身に関する実験データを記した調査報告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.report-a-rare-plant-specimen.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。トッド・ライオットの調査報告書。[[mara-struck|魔陰の身]]に関する実験データが詳しく記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22429,6 +25453,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.home-use-object-finder-after-sales.name": {
+    "text": "「ホーム用探索器」アフターセールスの返信",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.home-use-object-finder-after-sales.summary": {
+    "text": "「ホーム用探索器」の製造会社からアスターへの返信。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.home-use-object-finder-after-sales.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ホーム用探索器」の製造会社が、顧客のアスターに宛てた返信。なぜか良からぬ企みを持つ者の手に渡っている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.diggertron-1-1-replica-model.name": {
     "text": "「ホールマスター」1/1スケール（実物大モデル）",
     "sourceHash": null,
@@ -22443,6 +25485,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.diggertron-1-1-replica-model.body": {
     "text": "次の戦闘で味方全体の炎属性ダメージを上げる消耗品。炎属性ダメージが16%上がる。千星シティでのフック人気を背景にした実物大の模型である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boxer-recruitment-form.name": {
+    "text": "ボクサー募集広告",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boxer-recruitment-form.summary": {
+    "text": "下層部で配られているファイトクラブの募集ビラ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boxer-recruitment-form.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[underworld|下層部]]のあちこちで配られているファイトクラブの募集ビラ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22681,6 +25741,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.notice-under-bridge.name": {
+    "text": "歩道橋の下の告示",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.notice-under-bridge.summary": {
+    "text": "リベットタウンの住民が避難時に貼ったとみられる告示。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.notice-under-bridge.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[rivet-town|リベットタウン]]の住民が避難する際、町の入口に貼ったとみられる一連の告示。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fire-element.name": {
     "text": "炎属性",
     "sourceHash": null,
@@ -22767,6 +25845,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hoolay.body": {
     "text": "仙舟「羅浮」の歩離人を率いるボス。弱点は物理・炎・風。凍結・禁錮・量子もつれへの抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.borisin-folk-song-collection.name": {
+    "text": "歩離人民謡集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.borisin-folk-song-collection.summary": {
+    "text": "学宮が整理した歩離人の民謡集。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.borisin-folk-song-collection.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。善宏学宮の文化人類学科が整理し、注釈を付けた[[borisin|歩離人]]の民謡集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22897,6 +25993,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.a-study-into-the-mara-struck.name": {
+    "text": "魔陰の身の考証",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-study-into-the-mara-struck.summary": {
+    "text": "魔陰の身の起源と研究を論じた丹鼎司の論文。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-study-into-the-mara-struck.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の論文。仙舟人の[[mara-struck|魔陰の身]]の起源と研究を考証している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.mara-struck-soldier.name": {
     "text": "魔陰の身・兵卒",
     "sourceHash": null,
@@ -22947,6 +26061,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.mara-struck.body": {
     "text": "[[xianzhou-alliance]]の歴史で言及される状態。長命とともに現れる問題として公式資料に記されている。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.majimas-labor-contract.name": {
+    "text": "真志摩の雇用契約書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.majimas-labor-contract.summary": {
+    "text": "真志摩と世宏が交わした雇用契約書。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.majimas-labor-contract.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。真志摩と世宏が交わした雇用契約書。世宏が内容をよく読んでいないことがひと目でわかる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23181,6 +26313,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.misutaanishinremontaruto.body": {
     "text": "次の戦闘で味方全体の防御力を25%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.roadside-picnic-program.name": {
+    "text": "『道端のピクニック』のパンフレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.roadside-picnic-program.summary": {
+    "text": "現代劇『道端のピクニック』のパンフレット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.roadside-picnic-program.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。現代劇『道端のピクニック』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23563,6 +26713,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.amnesic-meditation-therapy-a-guide-to-a.name": {
+    "text": "瞑想忘却療法：健康と長寿、永遠に！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.amnesic-meditation-therapy-a-guide-to-a.summary": {
+    "text": "魔陰の身を防げるとうたう医療広告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.amnesic-meditation-therapy-a-guide-to-a.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[mara-struck|魔陰の身]]に陥らずに済むとうたう医療広告。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.meichyoururinomi.name": {
     "text": "明澄琉璃の身",
     "sourceHash": null,
@@ -23851,6 +27019,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.journey-of-the-moles-belobog-ancient.name": {
+    "text": "『モグラ記』ベロブルグ古詩集",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.journey-of-the-moles-belobog-ancient.summary": {
+    "text": "ベロブルグの原住民が作った古い詩集。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.journey-of-the-moles-belobog-ancient.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]の原住民が作った詩集。作者の名前はもう確かめられない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.the-moles-welcome-you.name": {
     "text": "モグラ党へようこそ",
     "sourceHash": null,
@@ -23865,6 +27051,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.the-moles-welcome-you.body": {
     "text": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。[[basic-attack]]・[[skill]]・[[ultimate]]の各攻撃に対応する累積効果で[[attack]]が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-adventurous-moles-hidden-treasure.name": {
+    "text": "『モグラ冒険隊・見えない宝物』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-adventurous-moles-hidden-treasure.summary": {
+    "text": "ベロブルグで有名な児童向け冒険小説の最新作。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-adventurous-moles-hidden-treasure.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[belobog|ベロブルグ]]で有名な、子供向け冒険小説シリーズの最新作。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24067,6 +27271,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.disciples-of-sanctus-medicus-collection.name": {
+    "text": "薬王秘伝・証拠物集冊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-of-sanctus-medicus-collection.summary": {
+    "text": "薬王秘伝の一味から集めた証拠品の記録。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-of-sanctus-medicus-collection.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。薬王秘伝の一味から集めたさまざまな証拠品をまとめたもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.yakuo-hiden-tanrensha.name": {
     "text": "薬王秘伝・鍛錬者",
     "sourceHash": null,
@@ -24103,6 +27325,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.official-announcement-on-the-origins-of.name": {
+    "text": "「薬王秘伝」の起源探求及び誤謬",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.official-announcement-on-the-origins-of.summary": {
+    "text": "薬王秘伝の本質を説明する、十王司の判官の冊子。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.official-announcement-on-the-origins-of.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の判官が編集した冊子。公職に就く人が「薬王秘伝」の本質を理解する助けとなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.yakuou-hiden-no-te.name": {
     "text": "薬王秘伝の手",
     "sourceHash": null,
@@ -24117,6 +27357,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yakuou-hiden-no-te.body": {
     "text": "次の戦闘で味方全体の攻撃力を190上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sanctus-medicus-devils-criminal.name": {
+    "text": "薬王妖寇罪証記録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sanctus-medicus-devils-criminal.summary": {
+    "text": "丹鼎司の文書整理で見つかった事柄の報告。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sanctus-medicus-devils-criminal.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]に提出された報告書。[[alchemy-commission|丹鼎司]]の文書館を整理した際の発見が記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24553,6 +27811,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.once-upon-a-snowsieged-country-program.name": {
+    "text": "『雪国の過去』のパンフレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.once-upon-a-snowsieged-country-program.summary": {
+    "text": "オペラ『雪国の過去』のパンフレット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.once-upon-a-snowsieged-country-program.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。オペラ『雪国の過去』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tale-of-the-winterlands.name": {
+    "text": "雪国冒険奇譚",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tale-of-the-winterlands.summary": {
+    "text": "民衆の間で大人気の幻想小説。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tale-of-the-winterlands.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。民間で人気が爆発している幻想小説。すでに[[belobog|ベロブルグ]]で取り締まりを受けているらしい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hunter-of-glacial-forest.name": {
     "text": "雪の密林の狩人",
     "sourceHash": null,
@@ -24585,6 +27879,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yugou-supuree.body": {
     "text": "指定した味方単体のHPを最大HPの38%と400回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.new-londiniums-transport-log-record.name": {
+    "text": "輸送船ニューロンテネオン号の航海日誌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.new-londiniums-transport-log-record.summary": {
+    "text": "輸送船「ニューロンテネオン号」の航海日誌。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.new-londiniums-transport-log-record.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。輸送船「ニューロンテネオン号」の航海の記録。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24895,6 +28207,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.compendium-of-remedies.name": {
+    "text": "要薬分剤",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.compendium-of-remedies.summary": {
+    "text": "丹鼎司の処方箋集の集大成。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.compendium-of-remedies.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[alchemy-commission|丹鼎司]]の処方箋を集大成した書物。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.yoeinoruiseki.name": {
     "text": "余栄の涙石",
     "sourceHash": null,
@@ -24999,6 +28329,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yotyoutekihisyakaisindo.body": {
     "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、「戦意」効果1層につき、キャラの被ダメージが下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.otherworldly-delights.name": {
+    "text": "世の言葉を嫌う",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.otherworldly-delights.summary": {
+    "text": "シエン先生の志怪小説集。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.otherworldly-delights.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。シエン先生が書いた志怪小説集。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25345,6 +28693,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.rap-battle-voting-channel-opens.name": {
+    "text": "ラップ大会投票開始",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rap-battle-voting-channel-opens.summary": {
+    "text": "流浪者キャンプで開かれる大会の宣伝ポスター。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.rap-battle-voting-channel-opens.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。流浪者キャンプで開催される大会の宣伝ポスター。ラッパーが手がけた作品とみられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.investigation-of-ancient-pattern.name": {
+    "text": "羅浮古代紋様の拓本に対する考察",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.investigation-of-ancient-pattern.summary": {
+    "text": "洞天各地の紋様の拓本についての考察。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.investigation-of-ancient-pattern.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。ある学士が洞天の各地で取った紋様の拓本についての考察。仙舟の歴史上のある出来事を描いているようだ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.summary-of-the-luofus-ambrosial-arbor.name": {
+    "text": "羅浮若木災異の始末に関する考察・摘要",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.summary-of-the-luofus-ambrosial-arbor.summary": {
+    "text": "建木の危機に関する十王司の調査記録の抜粋。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.summary-of-the-luofus-ambrosial-arbor.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[ten-lords-commission|十王司]]の判官が[[ambrosial-arbor|建木]]の危機を調べた記録の抜き書き。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.rough-sketch.name": {
     "text": "ラフスケッチ",
     "sourceHash": null,
@@ -25359,6 +28761,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.rough-sketch.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「ピノコニー大劇場」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-luofu-sky-faring-commission-guilds.name": {
+    "text": "羅浮天舶司商会名簿",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-luofu-sky-faring-commission-guilds.summary": {
+    "text": "天舶司がまとめた羅浮の商会名簿。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-luofu-sky-faring-commission-guilds.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。[[sky-faring-commission|天舶司]]の商会目録。[[xianzhou-luofu|仙舟「羅浮」]]の各商会の営業範囲が記録されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25575,6 +28995,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ryuukouburandoautosaido.body": {
     "text": "本棚に収録される書物の一つ。補助資料では行政区で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.preceptor-assembly-chronicle-fragment.name": {
+    "text": "龍師会議記録残碑",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.preceptor-assembly-chronicle-fragment.summary": {
+    "text": "龍師会議の内容を刻んだ、古びた石碑。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.preceptor-assembly-chronicle-fragment.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。歴史の転換点に開かれた龍師会議の記録。長年の風雨に耐えた残碑に刻まれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-account-of-preceptor-sutuan.name": {
+    "text": "龍師溯湍、龍尊像造像記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-account-of-preceptor-sutuan.summary": {
+    "text": "古い龍尊像の下に刻まれた造像記。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-account-of-preceptor-sutuan.body": {
+    "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。古い[[high-elder|龍尊]]の像の下に刻まれた造像記。ある龍師が像を建てた経緯を記している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25813,6 +29269,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.notice-of-ad-hoc-transfer.name": {
+    "text": "臨時転任執行通知",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.notice-of-ad-hoc-transfer.summary": {
+    "text": "奇物再収容チームの隊長が出した、所属変更の通知。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.notice-of-ad-hoc-transfer.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。「ヘルタ・万有応物課」の責任者で、奇物再収容チームの隊長でもある温明徳が出した、暫定的な所属変更の通知。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.rinjinotanezeni.name": {
     "text": "臨時の種銭",
     "sourceHash": null,
@@ -25845,6 +29319,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ruanbukuro.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、ランダムで祝福を3個獲得するが、祝福選択時に選択できる数が1になり、戦闘に2回勝利すると壊れるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ruan-meis-lab-log.name": {
+    "text": "ルアン・メェイの実験ノート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ruan-meis-lab-log.summary": {
+    "text": "ルアン・メェイが研究の過程で残した実験ノート。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ruan-meis-lab-log.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ルアン・メェイが研究の途中で残した、不完全な実験ノート。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.remnants-of-ruan-meis-diary.name": {
+    "text": "ルアン・メェイの日記のページ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.remnants-of-ruan-meis-diary.summary": {
+    "text": "ルアン・メェイの日記から破り取ったページ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.remnants-of-ruan-meis-diary.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。ルアン・メェイの日記から破り取られたページ。断片的な記録から、最近の研究テーマがうかがえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25935,6 +29445,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.passkey.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。テキストには「知識は永遠にあの扉の後ろにある」と記されている。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.leisha-and-mrs-trude-program.name": {
+    "text": "『レイシャとトゥルーおばさん』のパンフレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.leisha-and-mrs-trude-program.summary": {
+    "text": "ミュージカル『レイシャとトゥルーおばさん』のパンフレット。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.leisha-and-mrs-trude-program.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ミュージカル『レイシャとトゥルーおばさん』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26061,6 +29589,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.fragmentum.body": {
     "text": "[[stellaron|星核]]がもたらす侵蝕現象によって生じる領域。内部では地形や生態が変質し、裂界の生物が徘徊する。[[jarilo-vi|ヤリーロ-VI]]では星核の活性化に伴って裂界が広がり、人々の生活圏を脅かしてきた。探索では、育成素材を得る挑戦が裂界の中に現れることもある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-call-from-the-fragmentum.name": {
+    "text": "裂界からの着信",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-call-from-the-fragmentum.summary": {
+    "text": "外縁通路の裂界から届いた着信にまつわる物語。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-call-from-the-fragmentum.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。外縁通路の裂界から届いた着信がきっかけで起きた出来事を記したもの。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26245,6 +29791,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.recording-a-fools-play-calamitys-wrath.name": {
+    "text": "【録音テープ】風刺劇：禍祖は昔日の恨みを負い、愚者は剣を振るい金身を斬る",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recording-a-fools-play-calamitys-wrath.summary": {
+    "text": "年配のスタッフが好んで聴く風刺劇の台詞。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recording-a-fools-play-calamitys-wrath.body": {
+    "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。カセットから文字に起こした戯曲の台詞。宇宙ステーションの年配スタッフに好まれている風刺劇である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-to-all-of-furnace-core-base.name": {
+    "text": "「炉心」基地全員への手紙",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-to-all-of-furnace-core-base.summary": {
+    "text": "寡黙な機械生命体が大切に保管している、過去からの手紙。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-letter-to-all-of-furnace-core-base.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。過去から届いた手紙。寡黙で威厳のある機械生命体が、自分にとって大切なものとして保管している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.rocking-rebel.name": {
     "text": "ロックの狂人",
     "sourceHash": null,
@@ -26259,6 +29841,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.rocking-rebel.body": {
     "text": "幻造種の一種で、強敵。弱点は物理・炎・風。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furnace-ash-tabloid-part-1.name": {
+    "text": "炉灰ポスト：第1号",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furnace-ash-tabloid-part-1.summary": {
+    "text": "社会問題を鋭く批評する地下雑誌の第1号。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.furnace-ash-tabloid-part-1.body": {
+    "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。匿名の書き手による地下雑誌。社会問題を鋭く批評している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

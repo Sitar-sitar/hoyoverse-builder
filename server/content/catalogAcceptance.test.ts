@@ -48,7 +48,7 @@ describe("whole catalog revision acceptance", () => {
       expect(translationState({ ...source, context: `${source.context}追記` }, candidate).state, source.id).toBe("stale");
     }
     expect(JSON.stringify(index.catalog.translations)).toBe(saved);
-  });
+  }, 20_000); // 全カタログを走査するため、収録数の増加と並列実行の負荷で既定の5秒を超えることがある
 
   it("keeps candidate hashes and all section impacts after catalog ordering changes", () => {
     const index = contentRepository();
@@ -73,5 +73,5 @@ describe("whole catalog revision acceptance", () => {
       if (expected.length > 1) shared++;
     }
     expect(shared).toBeGreaterThan(0);
-  });
+  }, 20_000);
 });
