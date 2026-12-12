@@ -2005,6 +2005,11 @@ export const UI_TEXT: Record<string, {ja: string; en: string; "zh-CN": string}> 
     "en": "本文を表示",
     "zh-CN": "本文を表示"
   },
+  "ui.pages_Glossary.dictionary1.showMore": {
+    "ja": "もっと見る（残り{count}件）",
+    "en": "もっと見る（残り{count}件）",
+    "zh-CN": "もっと見る（残り{count}件）"
+  },
   "ui.pages_Glossary.dictionary1.sources": {
     "ja": "出典",
     "en": "出典",
@@ -2866,6 +2871,9 @@ export const UI_VARIABLES: Record<string, Record<string, "string" | "number">> =
     "total": "number"
   },
   "ui.pages_Glossary.dictionary1.count": {
+    "count": "number"
+  },
+  "ui.pages_Glossary.dictionary1.showMore": {
     "count": "number"
   },
   "ui.pages_Home_displayflow1.display2": {
