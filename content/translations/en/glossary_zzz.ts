@@ -127,6 +127,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ainogishikihainochigake.name": {
+    "text": "愛の儀式は命懸け",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ainogishikihainochigake.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ainogishikihainochigake.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料では、[[inter-knot|インターノット]]レベル43到達後、インターノットの依頼「ミジンコでも恋がしたい！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.aibyoukaimenbaa.name": {
     "text": "愛猫会メンバー",
     "sourceHash": null,
@@ -415,6 +433,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.anekinotamenarasuikamojisezu.name": {
+    "text": "姉貴のためなら水火も辞せず",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anekinotamenarasuikamojisezu.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anekinotamenarasuikamojisezu.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、ゲームセンター裏の路地にいるビクターに近づくと発生する依頼を進めると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ahriman.name": {
     "text": "アフリマン",
     "sourceHash": null,
@@ -483,6 +519,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.halfsugar-bunny.body": {
     "text": "[[defense]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加でHPを30%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.amachuahakka.name": {
+    "text": "アマチュアハッカー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.amachuahakka.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.amachuahakka.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「秘密の大掃除」において、パスワードをクラックすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -757,6 +811,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.anzenkyori.name": {
+    "text": "安全距離",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anzenkyori.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.anzenkyori.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「完全なる『裏切り』」において、見回りの敵に接近されなかった場合に達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.andaapurofeshii.name": {
     "text": "アンダープロフェシー",
     "sourceHash": null,
@@ -789,6 +861,60 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.stable-node.body": {
     "text": "[[shiyu-defense|式輿防衛戦]]で挑むノードの一つ。第一防衛線から第十防衛線までのステージがあり、ステージごとの攻略が攻略ページにまとめられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryukanchi.name": {
+    "text": "アンドリュー、完治？",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryukanchi.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryukanchi.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「アンドリューより再びのご愛願」をクリアし[[inter-knot|インターノット]]Lv45到達後、シェパードからのDMを読むと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryunokongan.name": {
+    "text": "アンドリューの懇願",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryunokongan.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryunokongan.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv25に到達した後、シェパードからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryuyorifutatabinogoaigan.name": {
+    "text": "アンドリューより再びのご愛願",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryuyorifutatabinogoaigan.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.andoryuyorifutatabinogoaigan.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「アンドリューの懇願」をクリアし[[inter-knot|インターノット]]Lv42到達後にシェパードからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1081,6 +1207,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ichinichiichizennideau.name": {
+    "text": "一日一「善」に出会う",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichinichiichizennideau.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ichinichiichizennideau.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「ホロウ専門サービス★バネ修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ichininmaenopurokishi.name": {
     "text": "一人前のプロキシ",
     "sourceHash": null,
@@ -1189,6 +1333,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ikkitousennoyuuki.name": {
+    "text": "一騎当千の勇気",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikkitousennoyuuki.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ikkitousennoyuuki.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「目指せ、ボンプマスター！」において、「有機のバンダナ」の効果を1回発動することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.isshuunendokusenhousou.name": {
     "text": "1周年独占放送",
     "sourceHash": null,
@@ -1203,6 +1365,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.isshuunendokusenhousou.body": {
     "text": "ログインするだけで、選んで受け取れる恒常Sランクのキャラクターと音動機、ポリクローム、記念の称号とアイコンがもらえた1周年記念イベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ittekimokobosanakatta.name": {
+    "text": "一滴もこぼさなかった",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ittekimokobosanakatta.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ittekimokobosanakatta.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「最後の配達」において、組み立てたルートがトラップを通らなかった場合に達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1243,6 +1423,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.inochigakenokenshuu.name": {
+    "text": "命がけの検収",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.inochigakenokenshuu.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.inochigakenokenshuu.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、黒雁街跡地にいる高坂に話しかけ[[inter-knot|インターノット]]で依頼「ホロウ内新型建材の検収」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.imadakienuyumenonakade.name": {
     "text": "未だ消えぬ夢の中で",
     "sourceHash": null,
@@ -1257,6 +1455,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.imadakienuyumenonakade.body": {
     "text": "[[ethereal|エーテリアス]]を仲間にし、最大4体を操作して敵と交互にスキルを使い合うバトルを行うイベント。タイミングよく「クイックアクション」を行うと、回避や強化ができる。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル」をクリアすることが参加条件。主な報酬は狛野真斗、ポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iyoiyokakyoune.name": {
+    "text": "いよいよ佳境ね",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iyoiyokakyoune.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.iyoiyokakyoune.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」の探索において、チームが合計で30回レベルアップすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1311,6 +1527,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.proxy-level.body": {
     "text": "イベントへの参加条件などに設定されるレベル。開放条件はイベントごとに異なる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.intanjikojitsuroku.name": {
+    "text": "インターン事故実録",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.intanjikojitsuroku.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.intanjikojitsuroku.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「ボンプ商人の失踪」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1401,6 +1635,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.vyrium-district.body": {
     "text": "ロスカリファの海上にある離島の市街地。フリンツ工房がある場所で、温暖な気候と景観から住民の休暇先として親しまれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ueidoshoutaiwomitodokeshimono.name": {
+    "text": "ウェイド小隊を見届けし者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ueidoshoutaiwomitodokeshimono.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ueidoshoutaiwomitodokeshimono.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、枯渇の都の隠し依頼「測定器」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1635,6 +1887,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.seashell.body": {
     "text": "屋台で水産物と交換できるイベントアイテム。毎日バッテリーを消費すると手に入り、「つよし」の屋台で使う。Ver.2.1で登場した。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.umiwowatarumayu.name": {
+    "text": "海を渡る繭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.umiwowatarumayu.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.umiwowatarumayu.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「星とのつながり」で「明けの明星」ともう1人のプロキシとの会話を聞くことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2035,6 +2305,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eiyuunotabi.name": {
+    "text": "英雄の旅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eiyuunotabi.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eiyuunotabi.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「アンダープロフェシー」において、一対一で華麗に勝つことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.agent.name": {
     "text": "エージェント",
     "sourceHash": null,
@@ -2175,6 +2463,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.beheboth.body": {
     "text": "100年後の新エリー都を舞台にした災害もののビデオ作品。人類がエーテリアスを完全に制御する技術を手にした未来を描く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eteriasunoannainin.name": {
+    "text": "エーテリアスの案内人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eteriasunoannainin.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eteriasunoannainin.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、メイン「ホロウの中心で…を叫んだ？」で2台の重機を発見した後、[[inter-knot|インターノット]]で依頼「爆破実験を手伝ってほしい！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2467,6 +2773,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.eterunogassou.name": {
+    "text": "エーテルの合奏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eterunogassou.summary": {
+    "text": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.eterunogassou.body": {
+    "text": "アチーブメントの一つ（迷いの地／戦術）。補助資料では、所持レゾブレム20枚超過で「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.eeterunotsuyu.name": {
     "text": "エーテルの露",
     "sourceHash": null,
@@ -2553,6 +2877,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.esukooto.body": {
     "text": "称号の一つ。イベント「花言葉に秘めた想い」で、すべての[[agent|エージェント]]の好みの花材、装飾、または植木鉢を選ぶと獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enuideiefuopunappu.name": {
+    "text": "NEDF！OPEN UP！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enuideiefuopunappu.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.enuideiefuopunappu.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「プレコストムス作戦」で防衛軍の人員をすべて救出することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2881,6 +3223,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.oiesoudou.name": {
+    "text": "お家騒動",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oiesoudou.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.oiesoudou.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、ビデオ屋にいるジョバードに話しかけ[[inter-knot|インターノット]]の依頼「狼が来た」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.ouenyousei.name": {
     "text": "応援要請",
     "sourceHash": null,
@@ -2913,6 +3273,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.oukyuukyoukasouchi.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は極限支援時にチーム全体の会心ダメージを10秒間20%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ougonbonpukyou.name": {
+    "text": "黄金ボンプ郷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ougonbonpukyou.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ougonbonpukyou.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「黄金ボンプ郷、初訪問」をクリア後、クローラからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ougonbonpukyouhatsuhoumon.name": {
+    "text": "「黄金ボンプ郷」、初訪問",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ougonbonpukyouhatsuhoumon.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ougonbonpukyouhatsuhoumon.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、クローラからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3079,6 +3475,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.okiteshukkinnojikanda.name": {
+    "text": "起きて、出勤の時間だ！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.okiteshukkinnojikanda.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.okiteshukkinnojikanda.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「ボンプの牢獄」において、調査員ジェフを目覚めさせることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.osaborinakama.name": {
     "text": "おサボり仲間",
     "sourceHash": null,
@@ -3169,6 +3583,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.otameshikeirokakuho.name": {
+    "text": "お試し：経路確保",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.otameshikeirokakuho.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.otameshikeirokakuho.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」で出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.otameshijunkaikeibi.name": {
+    "text": "お試し：巡回警備",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.otameshijunkaikeibi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.otameshijunkaikeibi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」で出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.oteseikugibatto.name": {
     "text": "お手製釘バット",
     "sourceHash": null,
@@ -3219,6 +3669,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.wises-lucky-money.body": {
     "text": "衛非地区の風習にちなんで贈られる、兄からのお年玉。開くとリンに宛てた祝福の言葉が添えられている。Ver.2.6で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ofuisunoaiwotorimodose.name": {
+    "text": "オフィスの愛を取り戻せ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ofuisunoaiwotorimodose.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ofuisunoaiwotorimodose.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「オフィスの愛を守るため」をクリアし、再び黒雁街跡地にいるダーナに話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ofuisunoaiwomamorutame.name": {
+    "text": "オフィスの愛を守るため",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ofuisunoaiwomamorutame.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ofuisunoaiwomamorutame.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で黒雁街跡地にいるダーナに話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3381,6 +3867,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.onshinfutsuu.body": {
     "text": "周囲にいた仲間の声が一瞬で途絶える出来事で、発生するとストレス値がアップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onzonguse.name": {
+    "text": "温存グセ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onzonguse.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.onzonguse.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、デシベル値が満タンの状態で戦闘を終わらせることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3655,6 +4159,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kaigishussekishahenomannenhitsusetto.name": {
+    "text": "会議出席者への万年筆セット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaigishussekishahenomannenhitsusetto.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaigishussekishahenomannenhitsusetto.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「共生関係」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bizarre-brigade.name": {
     "text": "怪奇旅団",
     "sourceHash": null,
@@ -3763,6 +4285,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kaitaisenmon.name": {
+    "text": "解体専門",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaitaisenmon.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaitaisenmon.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、戦闘で「部位破壊」を累計10回発動することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kaitainosupesharisutoseibutsu.name": {
     "text": "解体のスペシャリスト（生物）",
     "sourceHash": null,
@@ -3795,6 +4335,114 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.spook-shack.body": {
     "text": "公式キャラクター一覧で、リュシアや浮波柚葉などが所属する陣営として紹介される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyuutokaranochansu.name": {
+    "text": "ガイド：旧都からのチャンス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyuutokaranochansu.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyuutokaranochansu.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の視線」クリア後、喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyuutokaranochousen.name": {
+    "text": "ガイド：旧都からの挑戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyuutokaranochousen.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyuutokaranochousen.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の視線」クリア後、喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyouihaijo.name": {
+    "text": "ガイド：脅威排除",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyouihaijo.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidokyouihaijo.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、ルミナスクエアの喫茶店上にいる「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidozerogouhorounosoudou.name": {
+    "text": "ガイド：零号ホロウの騒動",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidozerogouhorounosoudou.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidozerogouhorounosoudou.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、依頼「ガイド：脅威排除」と「ガイド：虎の口から金を奪う」クリア後、「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidozerogouhorounochousen.name": {
+    "text": "ガイド：零号ホロウの挑戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidozerogouhorounochousen.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidozerogouhorounochousen.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、依頼「ガイド：脅威排除」と「ガイド：虎の口から金を奪う」クリア後、「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidotoranokuchikarakanewoubau.name": {
+    "text": "ガイド：虎の口から金を奪う",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidotoranokuchikarakanewoubau.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gaidotoranokuchikarakanewoubau.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、ルミナスクエアの喫茶店上にいる「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3871,6 +4519,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kaimuwoharauomoi.name": {
+    "text": "海霧を払う想い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaimuwoharauomoi.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kaimuwoharauomoi.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「予言通りの溺死」において、依頼人に協力してすべての証拠を集めた後、ポート・エルピスに戻って彼に会うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kaimetsu-no-tosshin.name": {
     "text": "壊滅の突進",
     "sourceHash": null,
@@ -3921,6 +4587,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kaenbin.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの炎属性の状態異常蓄積効率を30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kagakutekibakuhatsu.name": {
+    "text": "科学的「爆発」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kagakutekibakuhatsu.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kagakutekibakuhatsu.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「ひらめきを求めて」をクリアし、[[inter-knot|インターノット]]Lv44到達後にコルトからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4015,6 +4699,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kakurenbokyuuchikatetsu.name": {
+    "text": "かくれんぼ・旧地下鉄",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbokyuuchikatetsu.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbokyuuchikatetsu.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「列車ターミナル」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbokoujigenba.name": {
+    "text": "かくれんぼ・工事現場",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbokoujigenba.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbokoujigenba.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「旧市街地開発エリア」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbobareetsuinzu.name": {
+    "text": "かくれんぼ・バレエツインズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbobareetsuinzu.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kakurenbobareetsuinzu.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「プレコストムス作戦」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kage-o-ou-shiroki-kiba.name": {
     "text": "影を追う白き牙",
     "sourceHash": null,
@@ -4029,6 +4767,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kage-o-ou-shiroki-kiba.body": {
     "text": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加でエネルギー自動回復を60%伸ばせる。会心率が上がり、エネルギーをまとめて消費すると電気属性ダメージが敵の防御力を一部無視する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kajinotatsujin.name": {
+    "text": "鍛冶の達人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kajinotatsujin.summary": {
+    "text": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kajinotatsujin.body": {
+    "text": "アチーブメントの一つ（迷いの地／戦術）。補助資料では、任意の汎用武装をLv.4にして「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4465,6 +5221,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kateikyouiku.name": {
+    "text": "家庭教育",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kateikyouiku.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kateikyouiku.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「お家騒動」クリア後、黄鼠からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.katoriraketto.name": {
     "text": "蚊取りラケット",
     "sourceHash": null,
@@ -4753,6 +5527,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.karyokuzoufuku.name": {
+    "text": "火力増幅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karyokuzoufuku.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.karyokuzoufuku.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「オフィスの愛を取り戻せ」において、すべての砲台を強化することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.garou-no-toge.name": {
     "text": "餓狼の棘",
     "sourceHash": null,
@@ -4987,6 +5779,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kanpekinadorifuto.name": {
+    "text": "完璧なドリフト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kanpekinadorifuto.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kanpekinadorifuto.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「英雄誕生ツーリング」において障害物にぶつかった回数が5回未満であることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.giakoinnohako.name": {
     "text": "ギアコインの箱",
     "sourceHash": null,
@@ -5019,6 +5829,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.booressure.body": {
     "text": "編成に加えられる[[bangboo]]。泡を作り、泡に触れたメンバーのエネルギーを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kietaaburae.name": {
+    "text": "消えた油絵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kietaaburae.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kietaaburae.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、メイン3章クリア後の「幕間」で[[inter-knot|インターノット]]の依頼「家まで送るよ」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5527,6 +6355,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kimitachihasudenihouisareteiru.name": {
+    "text": "君達は既に包囲されている！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimitachihasudenihouisareteiru.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimitachihasudenihouisareteiru.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「列車ターミナル」で待ち伏せの敵をすべて見つけ、撃破することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.we-need-you.name": {
     "text": "キミの力が必要だ！",
     "sourceHash": null,
@@ -5541,6 +6387,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.we-need-you.body": {
     "text": "決まった時間に流れる求人広告の映像。料金を払えば、企業や機関が人材募集を載せられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimihachikarawoshinjiruka.name": {
+    "text": "君は力を信じるか？",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimihachikarawoshinjiruka.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimihachikarawoshinjiruka.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「物理」属性のエージェントを3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5613,6 +6477,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.peculiar-trials.body": {
     "text": "常設コンテンツ「[[enigma-of-the-labyrinth|迷い路の謎]]」のVer.3.3シーズン。自称「アックン先生」こと教官のアクマデボンプが、徐々に難易度の上がる3段階の挑戦を用意する。試練では[[candle-core|キャンドルコア]]を獲得できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimepozuhakakkoyoku.name": {
+    "text": "決めポーズはカッコよく",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimepozuhakakkoyoku.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kimepozuhakakkoyoku.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、戦闘の最後の敵を「終結スキル」で倒すことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5739,6 +6621,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kyuukeieria.body": {
     "text": "HPを回復できるエリアで、体を休めるための場所として機能する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushiisshou.name": {
+    "text": "九死一生",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushiisshou.summary": {
+    "text": "アチーブメント「枯渇の都」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushiisshou.body": {
+    "text": "アチーブメントの一つ（枯渇の都／戦術）。補助資料では、枯渇の都で「頑強」スタイルの全レゾブレムを獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushigaichikaihatsueriakita.name": {
+    "text": "旧市街地開発エリア・北",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushigaichikaihatsueriakita.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushigaichikaihatsueriakita.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushigaichikaihatsueriaminami.name": {
+    "text": "旧市街地開発エリア・南",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushigaichikaihatsueriaminami.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushigaichikaihatsueriaminami.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushikigarake.name": {
+    "text": "旧式ガラケー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushikigarake.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyuushikigarake.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「ホロウ銀行」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6175,6 +7129,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyoushuusakusennisonaeyo.name": {
+    "text": "強襲作戦に備えよ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushuusakusennisonaeyo.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoushuusakusennisonaeyo.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」のハードモードにおいて、リーダーの攻撃力が70に達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.abloom.name": {
     "text": "狂咲",
     "sourceHash": null,
@@ -6229,6 +7201,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyouseigataeteriasushoken.name": {
+    "text": "共生型エーテリアス初見",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyouseigataeteriasushoken.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyouseigataeteriasushoken.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、枯渇の都の隠し依頼「共生関係」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyouseikankei.name": {
+    "text": "共生関係",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyouseikankei.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyouseikankei.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「共生型エーテリアス初見」を獲得でき、旧都の落とし物「会議出席者への万年筆セット」、「書籍「共生関係」」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kyousei-hollow.name": {
     "text": "共生ホロウ",
     "sourceHash": null,
@@ -6261,6 +7269,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.concert.body": {
     "text": "コラボエージェントのロビンが控えにいる間も持続的に行う支援。協奏によって他のメンバーへシールドの付与や、防御力・与ダメージのアップといった支援効果をもたらす。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoutsuunoteki.name": {
+    "text": "共通の敵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoutsuunoteki.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyoutsuunoteki.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、オブシディアン大隊からの戦闘依頼を引き受けて、「ホロウは敵Ⅰ」「ホロウは敵Ⅱ」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6499,6 +7525,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kyotennookunihairu.name": {
+    "text": "拠点の奥に入る",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyotennookunihairu.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kyotennookunihairu.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「真相を求めて！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kyohakunarukouhainochihe.name": {
     "text": "虚白なる荒廃の地へ",
     "sourceHash": null,
@@ -6607,6 +7651,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kinkyuurojouchuusha.name": {
+    "text": "緊急路上駐車",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkyuurojouchuusha.summary": {
+    "text": "アチーブメント「敵対ターゲット」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkyuurojouchuusha.body": {
+    "text": "アチーブメントの一つ（敵対ターゲット／戦術）。補助資料では、「ポンペイ」2段階時においても、フック使用中に『パリィ支援』を発動して、ポンペイを転ばすことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kingyonokakurega.name": {
     "text": "金魚の隠れ家",
     "sourceHash": null,
@@ -6621,6 +7683,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kingyonokakurega.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はボンプ連携スキルの与ダメージを30%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkutotsunyuu.name": {
+    "text": "禁区突入",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkutotsunyuu.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kinkutotsunyuu.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、式輿防衛戦で激変ノード第七防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7219,6 +8299,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gunyouiyamafushikitsuushinki.name": {
+    "text": "軍用イヤーマフ式通信機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyouiyamafushikitsuushinki.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gunyouiyamafushikitsuushinki.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「廃墟の中に咲くものは」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gunyou-googuru.name": {
     "text": "軍用ゴーグル",
     "sourceHash": null,
@@ -7615,6 +8713,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ketahazurenogorudorasshu.name": {
+    "text": "桁外れのゴールドラッシュ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ketahazurenogorudorasshu.summary": {
+    "text": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ketahazurenogorudorasshu.body": {
+    "text": "アチーブメントの一つ（迷いの地／戦術）。補助資料では、ギアコインを6000枚獲得して「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.moonlight-lullaby.name": {
     "text": "月光騎士の讃歌",
     "sourceHash": null,
@@ -7867,6 +8983,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kenkyuuinkyuukeishitsunodakimakura.name": {
+    "text": "研究員休憩室の抱き枕",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kenkyuuinkyuukeishitsunodakimakura.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kenkyuuinkyuukeishitsunodakimakura.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「シェルター」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kenkyuujonochizu.name": {
+    "text": "研究所の地図",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kenkyuujonochizu.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kenkyuujonochizu.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の旧観測ステーションの谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.genkyoufudatsukikinaguriya.name": {
     "text": "元凶・札付き殴り屋",
     "sourceHash": null,
@@ -8029,6 +9181,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kouiutsukaikatamoaru.name": {
+    "text": "こういう使い方もある",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouiutsukaikatamoaru.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouiutsukaikatamoaru.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「超ド級のとっておき」において、音動機を見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouunnochiketto.name": {
+    "text": "幸運のチケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouunnochiketto.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouunnochiketto.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「幸か不幸か」を獲得でき、旧都の落とし物「粗末な作りの零号ホロウ調査員身分証」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougaisaikyoudensetsu.name": {
+    "text": "郊外最強伝説",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougaisaikyoudensetsu.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kougaisaikyoudensetsu.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「英雄誕生ツーリング」においてホロウ内のツーリングステージを150秒以内にクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kougaisaikyounojoukyaku.name": {
     "text": "郊外最強の乗客",
     "sourceHash": null,
@@ -8079,6 +9285,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.karma-core.body": {
     "text": "ドラキナ、リンドヴェルヌ、エルダの3人のサンブリンガーの体内に潜む核。リンドヴェルヌは業核の権能「原質再構」を用いて戦闘用メカを作り出すことができる。敵対者トリヴィアは、サンブリンガーたちの業核を集めることで[[enchainer|結使]]の頂点になろうと企てていた。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukafukouka.name": {
+    "text": "幸か不幸か",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukafukouka.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koukafukouka.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、枯渇の都の隠し依頼「幸運のチケット」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8389,6 +9613,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.koujisashitometsuuchisho.name": {
+    "text": "工事差止め通知書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koujisashitometsuuchisho.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.koujisashitometsuuchisho.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「シェルター」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.gousha-raitaa.name": {
     "text": "豪奢ライター",
     "sourceHash": null,
@@ -8587,6 +9829,114 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kouheikyousouseido.name": {
+    "text": "公平競争制度",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouheikyousouseido.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouheikyousouseido.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「インターン事故実録」において、すべてのボンプ商人を救出することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanotsuiseki.name": {
+    "text": "荒野の追跡",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanotsuiseki.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanotsuiseki.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshianzenkakuho.name": {
+    "text": "荒野の星：安全確保",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshianzenkakuho.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshianzenkakuho.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikiboseigyo.name": {
+    "text": "荒野の星：規模制御",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikiboseigyo.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikiboseigyo.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikyuutonoakutou.name": {
+    "text": "荒野の星：旧都の悪党",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikyuutonoakutou.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikyuutonoakutou.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、荒野の星：安全確保、荒野の星：規模制御をクリアすると発生とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikyuutonosoudou.name": {
+    "text": "荒野の星：旧都の騒動",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikyuutonosoudou.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouyanohoshikyuutonosoudou.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、荒野の星：安全確保、荒野の星：規模制御をクリアすると発生とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kouyanomappu.name": {
     "text": "荒野のマップ",
     "sourceHash": null,
@@ -8619,6 +9969,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.goyoku-shashu.body": {
     "text": "「エーテリアス」に分類される[[enemies|敵対ターゲット]]。弱点は炎。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouritsutekidatsugokuniuchiagehanabiwo.name": {
+    "text": "効率的脱獄に、打ち上げ花火を",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouritsutekidatsugokuniuchiagehanabiwo.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kouritsutekidatsugokuniuchiagehanabiwo.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「採石場の救済」において、坑道に埋もれた爆弾を10個連続起爆させることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8835,6 +10203,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.withered-domain.body": {
     "text": "零号ホロウにおける挑戦の一つ。調査ポイントに関する報酬がある。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kokatsubyoushinshokusanpuru.name": {
+    "text": "「枯渇病」侵食サンプル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kokatsubyoushinshokusanpuru.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kokatsubyoushinshokusanpuru.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「測定器」「シェルター」「ホロウでプロポーズ」「廃墟の中に咲くものは」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9145,6 +10531,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.gomigashabetteiru.name": {
+    "text": "ゴミが喋っている",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gomigashabetteiru.summary": {
+    "text": "インターノットなどで受けられるサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.gomigashabetteiru.body": {
+    "text": "サブ依頼の一つ。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」で出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.korekaragahonban.name": {
+    "text": "これからが本番！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.korekaragahonban.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.korekaragahonban.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「疑似的激戦試練」において、第5階に到達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.kororunseichounikki.name": {
     "text": "コロるん成長日記",
     "sourceHash": null,
@@ -9213,6 +10635,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.kowaretajamingusouchi.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は侵蝕状態の敵の攻撃力を15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretadoron.name": {
+    "text": "壊れたドローン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretadoron.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kowaretadoron.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の前哨の灯台の谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9289,6 +10729,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.kontonnochinifumiiru.name": {
+    "text": "混沌の地に踏み入る",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kontonnochinifumiiru.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.kontonnochinifumiiru.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、式輿防衛戦で安定ノード第六防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.chaotic-metal.name": {
     "text": "混沌のヘヴィメタル",
     "sourceHash": null,
@@ -9321,6 +10779,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.konpenseitaa.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は敵の背後から攻撃を命中させると、エージェントの会心ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabisushuutou.name": {
+    "text": "サービス周到",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabisushuutou.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabisushuutou.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「愛の儀式は命懸け」において、依頼人の助けを借りずに依頼を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9379,6 +10855,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.saigonohaitatsu.name": {
+    "text": "最後の配達",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saigonohaitatsu.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saigonohaitatsu.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メイン「ホロウの中心で…を叫んだ？」で2台の重機を発見し、サブ「生存者の執念」をクリア後、配達員からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saisekijounokyuusai.name": {
+    "text": "採石場の救済",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saisekijounokyuusai.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saisekijounokyuusai.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、遠方からのSOSをクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.saisou-no-ikaku.name": {
     "text": "再創の遺殻",
     "sourceHash": null,
@@ -9393,6 +10905,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.saisou-no-ikaku.body": {
     "text": "[[agent]]の高等コアスキルを強化するための素材。ミアズマの司祭から採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saitanruto.name": {
+    "text": "最短ルート",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saitanruto.summary": {
+    "text": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.saitanruto.body": {
+    "text": "アチーブメントの一つ（迷いの地／戦術）。補助資料では、経由した作戦エリアが7つ未満の状態で「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9811,6 +11341,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.sabotenbananosasoisonoichi.name": {
+    "text": "サボテン花の誘い・その一",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabotenbananosasoisonoichi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabotenbananosasoisonoichi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabotenbananosasoisononi.name": {
+    "text": "サボテン花の誘い・その二",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabotenbananosasoisononi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sabotenbananosasoisononi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、サボテン花の誘い・その一をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sameshoujoerennonayami.name": {
     "text": "サメ少女エレンの悩み",
     "sourceHash": null,
@@ -10099,6 +11665,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.jiainotsukaigokochi.name": {
+    "text": "爺iの使い心地",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiainotsukaigokochi.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiainotsukaigokochi.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、[[inter-knot|インターノット]]の依頼「オレっちの爺iには自我がある。」を受けて、「サボり魔」からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shiirudodifendaa.name": {
     "text": "「シールドディフェンダー」",
     "sourceHash": null,
@@ -10131,6 +11715,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shiirudodifendaaomega.body": {
     "text": "「機械」に分類される[[enemies|敵対ターゲット]]。弱点は電気。耐性は炎。資料上の陣営は「反乱軍」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shieruta.name": {
+    "text": "シェルター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shieruta.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shieruta.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成すると同名のアチーブメント「シェルター」を獲得でき、旧都の落とし物「工事差止め通知書」、「研究員休憩室の抱き枕」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10185,6 +11787,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.assist-follow-up.body": {
     "text": "[[defensive-assist]]や[[evasive-assist]]の後に、所定の操作で発動する攻撃。操作や効果は[[agent]]のスキル説明を確認する。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiendobutcha.name": {
+    "text": "ジ・エンドブッチャー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiendobutcha.summary": {
+    "text": "アチーブメント「敵対ターゲット」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jiendobutcha.body": {
+    "text": "アチーブメントの一つ（敵対ターゲット／戦術）。補助資料では、「ブレイク」以外の方法で「デッドエンドブッチャー」を跪かせることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10351,6 +11971,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shizukanarutabiji.name": {
+    "text": "静かなる旅路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shizukanarutabiji.summary": {
+    "text": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shizukanarutabiji.body": {
+    "text": "アチーブメントの一つ（迷いの地／戦術）。補助資料では、所持レゾブレム8枚未満で「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shisenkyouihaijo.name": {
+    "text": "視線：脅威排除",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shisenkyouihaijo.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shisenkyouihaijo.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々とのコンタクト」クリア後、「明けの明星」からの通信に出ると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shisenkeirokakuho.name": {
+    "text": "視線：経路確保",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shisenkeirokakuho.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shisenkeirokakuho.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々とのコンタクト」クリア後、「明けの明星」からの通信に出ると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shitahemukausakeme.name": {
     "text": "下へ向かう裂け目",
     "sourceHash": null,
@@ -10383,6 +12057,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shitahemukautsuuro.body": {
     "text": "ホロウのTVアレイモードに登場する要素。深層につながる通路。通った後に引き返せる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shieeteriasutohanasuna.name": {
+    "text": "しっ！エーテリアスと話すな！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shieeteriasutohanasuna.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shieeteriasutohanasuna.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、枯渇の都の隠し依頼「廃墟の中に咲くものは」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10441,6 +12133,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.jitsuryokuengiha.name": {
+    "text": "実力演技派",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jitsuryokuengiha.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jitsuryokuengiha.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shitiigaadianna.name": {
     "text": "シティー・ガーディアンナ",
     "sourceHash": null,
@@ -10473,6 +12183,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.lightning-surge.body": {
     "text": "コラボエージェントのカフカの機構で、[[attribute-anomaly|状態異常]]にかかった敵に斬撃を命中させると発動し、ダメージを与える。カフカの戦闘は状態異常と[[disorder|混沌]]ダメージを軸に組み立てられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shibakarishokunin.name": {
+    "text": "芝刈り職人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shibakarishokunin.summary": {
+    "text": "アチーブメント「枯渇の都」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shibakarishokunin.body": {
+    "text": "アチーブメントの一つ（枯渇の都／戦術）。補助資料では、メンバーの残りHPが70%以上で「凋落花園・苗床」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shibiresasechauwayo.name": {
+    "text": "痺れさせちゃうわよ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shibiresasechauwayo.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shibiresasechauwayo.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「電気」属性のエージェントを3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shiheinotsumattakaban.name": {
+    "text": "紙幣の詰まったカバン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shiheinotsumattakaban.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shiheinotsumattakaban.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「ホロウ銀行」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shimettaeterubakuyaku.name": {
+    "text": "湿ったエーテル爆薬",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shimettaeterubakuyaku.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shimettaeterubakuyaku.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の断層表面の上層で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10837,6 +12619,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shuumatsusekaideginkouwoosouna.name": {
+    "text": "終末世界で銀行を襲うな",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuumatsusekaideginkouwoosouna.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shuumatsusekaideginkouwoosouna.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、枯渇の都の隠し依頼「ホロウ銀行」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.the-heartbeat.name": {
     "text": "10万回の拍動",
     "sourceHash": null,
@@ -11013,6 +12813,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shunkoukaranotegami.body": {
     "text": "澄輝坪で失くした思い出の品を見つける協力への感謝の印として葉瞬光が残した手紙で、思い出の品の由来が書かれている。イベントで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunshunshun.name": {
+    "text": "シュンシュンシュン！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunshunshun.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shunshunshun.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、10秒以内に「極限支援」を3回発動することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11359,6 +13177,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shoukoatsumegatashi.name": {
+    "text": "証拠集め難し",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shoukoatsumegatashi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shoukoatsumegatashi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.attribute-anomaly.name": {
     "text": "属性異常",
     "sourceHash": null,
@@ -11481,6 +13317,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bounty-board.body": {
     "text": "[[proxy-network]]に参加した後、同じチャンネルのプロキシと代行依頼をやり取りできる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jourensannoshinkiirai.name": {
+    "text": "常連さんの新規依頼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jourensannoshinkiirai.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.jourensannoshinkiirai.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、レインからの戦闘依頼を引き受け、「夜雨のリクエスト：ファントムバトルⅠ」「夜雨のリクエスト：ファントムバトルⅡ」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11683,6 +13537,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shosekikyouseikankei.name": {
+    "text": "書籍「共生関係」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shosekikyouseikankei.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shosekikyouseikankei.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「共生関係」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shokkugan.name": {
     "text": "ショックガン",
     "sourceHash": null,
@@ -11845,6 +13717,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shininochigakenokenshuu.name": {
+    "text": "真・命がけの検収",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shininochigakenokenshuu.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shininochigakenokenshuu.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、サブ「命がけの検収」クリア後、黒雁街跡地にいる高坂に話しかけ[[inter-knot|インターノット]]で依頼「ホロウ内新型建材の検収・追加」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.new-eridu.name": {
     "text": "新エリー都",
     "sourceHash": null,
@@ -11931,6 +13821,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.shineriitomarumarukaimenoohayou.body": {
     "text": "称号の一つ。1周年記念イベント「1周年独占放送」で獲得できた。累計ログイン日数が30日以上の場合、日数に応じて称号の内容が変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinennosaraniokuhe.name": {
+    "text": "深淵の更に奥へ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinennosaraniokuhe.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinennosaraniokuhe.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、式輿防衛戦で安定ノード第十防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12187,6 +14095,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.shinsouhenomichihatsunenikodoku.name": {
+    "text": "真相への道は常に孤独",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinsouhenomichihatsunenikodoku.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinsouhenomichihatsunenikodoku.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「巻き戻し探偵」において、「カミノス」の誕生を見届けることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.shintokankoupasupooto.name": {
     "text": "新都観光パスポート",
     "sourceHash": null,
@@ -12327,6 +14253,114 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.agent-trust.body": {
     "text": "[[agent]]との信頼ランクを上げることで、一部のライブ壁紙などを開放できる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikyuutokaranokyoui.name": {
+    "text": "信頼：旧都からの脅威",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikyuutokaranokyoui.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikyuutokaranokyoui.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々の視線」をクリアし、2章クリア後の「幕間」で喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikyuutokaranosoudou.name": {
+    "text": "信頼：旧都からの騒動",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikyuutokaranosoudou.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikyuutokaranosoudou.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々の視線」をクリアし、2章クリア後の「幕間」で喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikeirokakuho.name": {
+    "text": "信頼：経路確保",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikeirokakuho.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraikeirokakuho.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、星々の信頼・その一をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraijunkaikeibi.name": {
+    "text": "信頼：巡回警備",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraijunkaikeibi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraijunkaikeibi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraizerogouhorounokyoui.name": {
+    "text": "信頼：零号ホロウの脅威",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraizerogouhorounokyoui.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraizerogouhorounokyoui.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、星々の信頼・その一をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraizerogouhorounokyouteki.name": {
+    "text": "信頼：零号ホロウの強敵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraizerogouhorounokyouteki.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.shinraizerogouhorounokyouteki.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12781,6 +14815,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.subetenoishizue.name": {
+    "text": "全ての礎",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.subetenoishizue.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.subetenoishizue.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章中に発生とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.subetehayorikanpekinabakuhatsunotameni.name": {
+    "text": "すべてはより完璧な爆発のために",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.subetehayorikanpekinabakuhatsunotameni.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.subetehayorikanpekinabakuhatsunotameni.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、[[inter-knot|インターノット]]レベル41到達後、DMの「コルトの爆発は芸術だ」を確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.supootsugooguru.name": {
     "text": "スポーツゴーグル",
     "sourceHash": null,
@@ -13015,6 +15085,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.seijakunogyarari.name": {
+    "text": "静寂のギャラリー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seijakunogyarari.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seijakunogyarari.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「消えた油絵」において、『ボンプを抱く男』をすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.seishingeppo.name": {
     "text": "星進月歩",
     "sourceHash": null,
@@ -13029,6 +15117,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.seishingeppo.body": {
     "text": "Ver.3.4で登場した限定ギフトボックス。3人のサンブリンガーと一緒にお出かけできる同行体験や、専用の日常モーションが含まれており、新エリー都の街中で彼女たちと過ごす日常を楽しめる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seizonshanokyuuen.name": {
+    "text": "生存者の救援",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seizonshanokyuuen.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seizonshanokyuuen.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「大コケしちまった！大至急救いの手求む！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seizonshanoshuunen.name": {
+    "text": "生存者の執念",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seizonshanoshuunen.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.seizonshanoshuunen.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「生存者の救援」クリア後、朝方ホビーショップ隣のベンチに座っている「優柔不断な人」に話しかけ、配達員からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13137,6 +15261,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sekyuriteidoa.body": {
     "text": "ホロウのTVアレイモードに登場する要素。鍵で開ける施錠されたドア。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sesshokuanzenkakuho.name": {
+    "text": "接触：安全確保",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sesshokuanzenkakuho.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sesshokuanzenkakuho.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の試し」クリア後、「明けの明星」からの依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sesshokukiboseigyo.name": {
+    "text": "接触：規模制御",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sesshokukiboseigyo.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sesshokukiboseigyo.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の試し」クリア後、「明けの明星」からの依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13267,6 +15427,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.zeneisensen.name": {
+    "text": "前衛戦線",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zeneisensen.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zeneisensen.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、式輿防衛戦で激変ノード第五防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.zenkinmohantenchou.name": {
     "text": "全勤模範店長",
     "sourceHash": null,
@@ -13393,6 +15571,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.zensenkiki.name": {
+    "text": "前線危機",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zensenkiki.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zensenkiki.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、式輿防衛戦で激変ノード第三防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.sentei-basami.name": {
     "text": "剪定ばさみ",
     "sourceHash": null,
@@ -13407,6 +15603,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sentei-basami.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenbukaishuukanryou.name": {
+    "text": "全部回収完了",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenbukaishuukanryou.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenbukaishuukanryou.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「ポート・エルピス」の3つのバトルラリー依頼で、隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13429,6 +15643,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.zenmenkousou.name": {
+    "text": "全面抗争",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenmenkousou.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenmenkousou.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「サボテン花の誘い」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.myriad-eclipse.name": {
     "text": "千面の落日",
     "sourceHash": null,
@@ -13443,6 +15675,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.myriad-eclipse.body": {
     "text": "[[attack]]向けの[[w-engine]]。Lv.60では基礎攻撃力が713で、追加で[[crit-rate]]を24%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenresugenkaisokuteiki.name": {
+    "text": "ゼンレス限界測定器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenresugenkaisokuteiki.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.zenresugenkaisokuteiki.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「測定器」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13515,6 +15765,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.weeping-gemini.body": {
     "text": "[[anomaly]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で攻撃力を25%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.souseireinobutou.name": {
+    "text": "双生霊の舞踏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.souseireinobutou.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.souseireinobutou.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「取り残された舞台」で、ジェミニシアターにいる幽霊のダンスを観ることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13713,6 +15981,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.attribute-flux.body": {
     "text": "[[lumen|流明]]属性のレミエールが持つ独自の機構。ダメージ属性がチーム内の次のエージェントの属性に同期して変化するため、敵の弱点に応じてメンバーを入れ替えることでダメージ属性を切り替えられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sokuteiki.name": {
+    "text": "測定器",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sokuteiki.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.sokuteiki.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「ウェイド小隊を見届けし者」を獲得でき、旧都の落とし物「ゼンレス限界測定器」、「枯渇病」侵食サンプルが手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.somatsunatsukurinozerogouhorouchousainmi.name": {
+    "text": "粗末な作りの零号ホロウ調査員身分証",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.somatsunatsukurinozerogouhorouchousainmi.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.somatsunatsukurinozerogouhorouchousainmi.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「幸運のチケット」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13987,6 +16291,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.daibonpujin.name": {
+    "text": "大ボンプ人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daibonpujin.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.daibonpujin.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「目指せ、ボンプマスター！」において、ボンプ1体のHPが20以上であることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.taiyo-no-nukegara.name": {
     "text": "太陽の抜け殻",
     "sourceHash": null,
@@ -14055,6 +16377,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.sunset-plaza.body": {
     "text": "新エリー都の大きな事件を扱う討論番組のビデオ。俳優や専門家、起業家、市民を招いて語り合う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tatakainowarutsu.name": {
+    "text": "戦いのワルツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tatakainowarutsu.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tatakainowarutsu.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、[[inter-knot|インターノット]]レベル39到達後、ビデオ屋にいるアンナに話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14239,6 +16579,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tayorerutomo.name": {
+    "text": "頼れる友",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tayorerutomo.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tayorerutomo.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「『荷』は口から出る」で、配達中に配達員と協力関係を結ぶことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tarasque-mixer.name": {
     "text": "タラスクミキサー",
     "sourceHash": null,
@@ -14289,6 +16647,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.exploreboo.body": {
     "text": "編成に加えられる[[bangboo]]。採掘結果に応じて、HP回復、シールド、エネルギー回復支援のいずれかを行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dansounosoujigakari.name": {
+    "text": "断層の掃除係",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dansounosoujigakari.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.dansounosoujigakari.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」のハードモードにおいて、探索中にエネミーを250体倒すことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14437,6 +16813,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.chiisanabonpuookinachikara.name": {
+    "text": "小さなボンプ、大きな力",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiisanabonpuookinachikara.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiisanabonpuookinachikara.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、作戦において、出撃ボンプの1回の攻撃で10000以上のダメージを与えることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiisanabonpunotewototte.name": {
+    "text": "小さなボンプの手を取って",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiisanabonpunotewototte.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiisanabonpunotewototte.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「ボンプの牢獄」において、テンサイちゃんを救出することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.chigarinosoujiya.name": {
     "text": "血狩りの掃除屋",
     "sourceHash": null,
@@ -14487,6 +16899,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.peacekeeper-specialized.body": {
     "text": "[[defense]]向けの[[w-engine]]。Lv.60では基礎攻撃力が624で、追加で攻撃力を25%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiniashigatsukanaishinyuu.name": {
+    "text": "地に足が着かない親友",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiniashigatsukanaishinyuu.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chiniashigatsukanaishinyuu.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chihatsunagaranakutemokazoku.name": {
+    "text": "血はつながらなくても家族！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chihatsunagaranakutemokazoku.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.chihatsunagaranakutemokazoku.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「爺iの使い心地」クリアし[[inter-knot|インターノット]]レベル40到達後、ビデオ屋の前にいる焦る治安官に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14559,6 +17007,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.choukikankougaido.body": {
     "text": "新エリア[[failume-heights|澄輝坪]]の周辺にある探索要素を紹介する期間限定イベント。メインストーリー シーズン2 第一章「雲霞の行き着く処」を解放後に参加できる。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukisennisonaeyo.name": {
+    "text": "長期戦に備えよ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukisennisonaeyo.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.choukisennisonaeyo.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」のハードモードにおいて、リーダーのHPが300に達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15283,6 +17749,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tekunorojidetomiwokizuku.name": {
+    "text": "テクノロジーで富を築く",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tekunorojidetomiwokizuku.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tekunorojidetomiwokizuku.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「エーテリアスの案内人」において、ギアコインを9999枚集めることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tegoro-na-renga.name": {
     "text": "手ごろなレンガ",
     "sourceHash": null,
@@ -15351,6 +17835,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.decibels.body": {
     "text": "戦闘中の行動などで蓄積し、必要量に達すると[[ultimate]]を発動できる。値はエージェントごとに管理される。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tejoudepuropozu.name": {
+    "text": "手錠でプロポーズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tejoudepuropozu.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tejoudepuropozu.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、枯渇の都の隠し依頼「ホロウでプロポーズ」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15715,6 +18217,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.tenpoutokouya.name": {
+    "text": "転蓬と荒野",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenpoutokouya.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.tenpoutokouya.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「遠い旅の幕開け」において、もうじき出発する蓬と小野の集合写真を撮って渡すことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.tenmetsushiteiruraito.name": {
     "text": "点滅しているライト",
     "sourceHash": null,
@@ -15927,6 +18447,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.toushika.body": {
     "text": "まず使ってみろ、支払いは後でいいと言う人物で、返済能力に自信があるならその賭けに乗るのも悪くないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toujikinozanpen.name": {
+    "text": "陶磁器の残片",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toujikinozanpen.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toujikinozanpen.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、刀耕火炎のミッション「ニネヴェ」に累計50,000,000ptのダメージを与えるで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16813,6 +19351,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.totsugekisakusen.name": {
+    "text": "突撃作戦",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.totsugekisakusen.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.totsugekisakusen.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「危局強襲戦」で星を3つ獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.totsugekihouhei.name": {
     "text": "突撃砲兵",
     "sourceHash": null,
@@ -16863,6 +19419,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.tops-financial-union.body": {
     "text": "実質的にエリー市を運営している複合企業体の連合。徹底した実力主義で知られ、傘下にポーセルメックスなどの企業を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toppuchousain.name": {
+    "text": "トップ調査員",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toppuchousain.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.toppuchousain.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「疑似的激戦試練」において、第25階に到達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17061,6 +19635,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.trivia.body": {
     "text": "高志グループ総帥の令嬢で、かつてプロキシと親しかった人物。過去のアクシデントにより別々の道を歩んだ。ロスカリファ編では、サンブリンガーたちの[[karma-core|業核]]を集めることで、ホロウが生んだ存在の頂点たる[[enchainer|結使]]になろうと企てていたことが明かされる。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.torinokosaretabutaisonoichi.name": {
+    "text": "取り残された舞台・その一",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.torinokosaretabutaisonoichi.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.torinokosaretabutaisonoichi.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.torinokosaretabutaisononi.name": {
+    "text": "取り残された舞台・その二",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.torinokosaretabutaisononi.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.torinokosaretabutaisononi.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、取り残された舞台・その一クリア後、ビデオ屋で受注とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17335,6 +19945,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.nanjigasuteshihakanotakara.name": {
+    "text": "汝が捨しは彼の宝",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nanjigasuteshihakanotakara.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nanjigasuteshihakanotakara.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.starlight-engine-replica.name": {
     "text": "なんちゃってスターライトエンジン",
     "sourceHash": null,
@@ -17403,6 +20031,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.daily-performance.body": {
     "text": "「ポテンシャルアルバム」ショップの交換に使う通貨。主に「エリー週記」で手に入る。Ver.2.5で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nihakuchikaraderu.name": {
+    "text": "荷は口から出る",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nihakuchikaraderu.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.nihakuchikaraderu.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、3章クリア後、[[inter-knot|インターノット]]の依頼「ボンプの行商のところまで連れて行ってください！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17713,6 +20359,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bacharuheyoukoso.name": {
+    "text": "バーチャルへようこそ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bacharuheyoukoso.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bacharuheyoukoso.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「模擬実戦」を1回クリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.baacharumatatabi.name": {
     "text": "バーチャルマタタビ",
     "sourceHash": null,
@@ -17853,6 +20517,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.haikyotokashitatatemono.body": {
     "text": "ホロウのTVアレイモードに登場する要素。爆弾で壊せる障害物。レゾブレムが現れる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikyononakanisakumonoha.name": {
+    "text": "廃墟の中に咲くものは",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikyononakanisakumonoha.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.haikyononakanisakumonoha.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「しっ！エーテリアスと話すな！」を獲得でき、旧都の落とし物「軍用イヤーマフ式通信機」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18163,6 +20845,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bakuhatsutoiugeijutsu.name": {
+    "text": "爆発という芸術",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakuhatsutoiugeijutsu.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bakuhatsutoiugeijutsu.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「科学的『爆発』」において、転化効果が「円形拡散」の結晶を獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hakubutsugakushakinenmedaru.name": {
     "text": "「博物学者」記念メダル",
     "sourceHash": null,
@@ -18397,6 +21097,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hasonshitanikkichou.name": {
+    "text": "破損した日記帳",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hasonshitanikkichou.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hasonshitanikkichou.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、刀耕火炎のミッションの1回の挑戦で「ニネヴェ」に10,000,000ダメージを与えるで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hasonshitapasuwadobokkusu.name": {
+    "text": "破損したパスワードボックス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hasonshitapasuwadobokkusu.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hasonshitapasuwadobokkusu.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の研究所跡地の建物の廃墟で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hataraitaramake.name": {
+    "text": "働いたら負け",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hataraitaramake.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hataraitaramake.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「黄金ボンプ郷」において、ホロウの第2階層でバイトをせずにクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bassaiki.name": {
     "text": "伐採機",
     "sourceHash": null,
@@ -18541,6 +21295,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hatenakishinen.name": {
+    "text": "「果てなき深淵」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatenakishinen.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hatenakishinen.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv40到達後、CDショップ前にいるホロウ調査員に話しかけ依頼「永遠なるボンプが我らを引きずり下ろす」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.badominton.name": {
     "text": "バドミントン",
     "sourceHash": null,
@@ -18649,6 +21421,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hanabitaikai.name": {
+    "text": "花火大会",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanabitaikai.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanabitaikai.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「オフィスの愛を守るため」において、すべての発射ボタンを解放することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanayakananunokire.name": {
+    "text": "華やかな布切れ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanayakananunokire.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanayakananunokire.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、刀耕火炎のミッション「ストラングルウィップ」を累計16体撃破するで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.baniirekku.name": {
     "text": "バニーレック",
     "sourceHash": null,
@@ -18753,6 +21561,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hamusutaakeeji.body": {
     "text": "ワンタイム・アクセスチップが内蔵された精巧な指輪で、最上級のシミュレーションルームを利用できるアイテム。イベントやエリーファンドで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hayasahaseigi.name": {
+    "text": "速さは正義",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hayasahaseigi.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hayasahaseigi.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「旧市街地開発エリア・南」の最初のエリアで「テューポーン・チャレンジャー」を撃破することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19045,6 +21871,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hanyouonseidetakado.name": {
+    "text": "汎用音声データカード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanyouonseidetakado.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hanyouonseidetakado.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼各種で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hanyoukitto.name": {
     "text": "汎用キット",
     "sourceHash": null,
@@ -19279,6 +22123,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hitotsunogigokunihonnodougaiawasetasanni.name": {
+    "text": "1つの疑獄、2本の動画、居合わせた3人",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hitotsunogigokunihonnodougaiawasetasanni.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hitotsunogigokunihonnodougaiawasetasanni.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料では、サブ「巻き戻し探偵」クリア後、ルミナスクエアにいるノスの依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hibikiausenritsu.name": {
     "text": "響き合う旋律",
     "sourceHash": null,
@@ -19329,6 +22191,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.himitsutsuuro.body": {
     "text": "隠されたエリアへ通じる通路で、通常の経路では見落としやすい場所にある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.himitsunooosouji.name": {
+    "text": "秘密の大掃除",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.himitsunooosouji.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.himitsunooosouji.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、メイン3章クリア後の「幕間」で、[[inter-knot|インターノット]]レベル37になり依頼「デカいビジネスに興味ある人はいる？」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19855,6 +22735,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.fuunnachisonoichi.name": {
+    "text": "不運なチー・その一",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuunnachisonoichi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuunnachisonoichi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuunnachisononi.name": {
+    "text": "不運なチー・その二",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuunnachisononi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fuunnachisononi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.fairy-proxy-mode.name": {
     "text": "Fairy代行モード",
     "sourceHash": null,
@@ -20013,6 +22929,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.bagboo.body": {
     "text": "編成に加えられる[[bangboo]]。二丁の包丁による連続斬撃で物理ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukouyofukouyoatchiike.name": {
+    "text": "不幸よ不幸よあっちいけ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukouyofukouyoatchiike.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.fukouyofukouyoatchiike.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、メイン3章でバレエツインズ前の星彩に話しかけサブ「ビンボンプ」を進めると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20629,6 +23563,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.purekosutomususakusenichidankai.name": {
+    "text": "プレコストムス作戦1段階",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purekosutomususakusenichidankai.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purekosutomususakusenichidankai.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、3章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べてサブクエを進めていくと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purekosutomususakusennidankai.name": {
+    "text": "プレコストムス作戦2段階",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purekosutomususakusennidankai.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purekosutomususakusennidankai.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、3章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べてサブクエを進めていくと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.furerarezarutomo.name": {
     "text": "触れられざる友",
     "sourceHash": null,
@@ -20881,6 +23851,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.purofueshinikotaeshimono.name": {
+    "text": "「プロフェシー」に応えし者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purofueshinikotaeshimono.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.purofueshinikotaeshimono.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「塔の逆位置」クリア後、深夜の六分街でラーメン屋裏の公衆電話を調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funsaikossetsu.name": {
+    "text": "粉砕骨折",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funsaikossetsu.summary": {
+    "text": "アチーブメント「敵対ターゲット」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.funsaikossetsu.body": {
+    "text": "アチーブメントの一つ（敵対ターゲット／戦術）。補助資料では、「複合侵蝕体」との戦闘中、1つの段階で足を累計3回「部位破壊」させることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.funshitsushitaondouki.name": {
     "text": "紛失した音動機",
     "sourceHash": null,
@@ -20985,6 +23991,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.thunder-metal.body": {
     "text": "[[drive-disc]]のセットの一つ。2セット効果は電気属性ダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.besutoshinario.name": {
+    "text": "ベストシナリオ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.besutoshinario.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.besutoshinario.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21601,6 +24625,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.hozonjoutainoiimemorikado.name": {
+    "text": "保存状態のいいメモリーカード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hozonjoutainoiimemorikado.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hozonjoutainoiimemorikado.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の乱流の回廊の谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.box-galaxy.name": {
     "text": "ボックスギャラクシー",
     "sourceHash": null,
@@ -21651,6 +24693,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.spring-embrace.body": {
     "text": "[[defense]]向けの[[w-engine]]。Lv.60では基礎攻撃力が594で、追加で攻撃力を25%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hottosuruhitotoki.name": {
+    "text": "ほっとするひと時",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hottosuruhitotoki.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.hottosuruhitotoki.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料では、サブ「またしても一「善」に出会う」をクリアして、2章間章「非常なる任務」をクリア後に出現する[[inter-knot|インターノット]]の依頼「ホロウ専門サービス★信号修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21799,6 +24859,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.horouginkou.name": {
+    "text": "ホロウ銀行",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouginkou.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouginkou.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「終末世界で銀行を襲うな」を獲得でき、旧都の落とし物「紙幣の詰まったカバン」、「旧式ガラケー」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.hand.name": {
     "text": "ホロウ事務無害化対策局",
     "sourceHash": null,
@@ -21813,6 +24891,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hand.body": {
     "text": "[[new-eridu]]を管理する上層組織の一つで、ホロウ災害への対応を主な業務とする。対ホロウ特別行動部を擁し、対ホロウ6課などが所属する。略称はH.A.N.D.。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoudaibingukunren.name": {
+    "text": "ホロウダイビング訓練",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoudaibingukunren.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoudaibingukunren.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「果てなき深淵」において、ホロウ第30層の探索を完了することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoutansakushisutemuka.name": {
+    "text": "ホロウ探索システム化",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoutansakushisutemuka.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoutansakushisutemuka.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」において、技術ツリーのレベルアップを30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21849,6 +24963,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.hollow-investigation-association.body": {
     "text": "[[hollow|ホロウ]]内部の探査を行い、拡大や縮小の傾向の把握やキャロットの作成を行っている組織。キャリアセンターを開設して人材募集も行う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouchousakyoukaigahakkoushitakoubunsho.name": {
+    "text": "ホロウ調査協会が発行した公文書",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouchousakyoukaigahakkoushitakoubunsho.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouchousakyoukaigahakkoushitakoubunsho.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、零号ホロウの隠し依頼「ホロウをかける夜」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoudepuropozu.name": {
+    "text": "ホロウでプロポーズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoudepuropozu.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horoudepuropozu.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「手錠でプロポーズ」を獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horounosatamodeinishidai.name": {
+    "text": "ホロウの沙汰もディニー次第",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horounosatamodeinishidai.summary": {
+    "text": "アチーブメント「枯渇の都」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horounosatamodeinishidai.body": {
+    "text": "アチーブメントの一つ（枯渇の都／戦術）。補助資料では、枯渇の都の探索でギアコインを累計30000枚以上獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouhatekiichi.name": {
+    "text": "ホロウは敵Ⅰ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouhatekiichi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouhatekiichi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouhatekini.name": {
+    "text": "ホロウは敵Ⅱ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouhatekini.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouhatekini.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21907,6 +25111,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.horouwokakerushoujo.name": {
+    "text": "ホロウをかける少女",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouwokakerushoujo.summary": {
+    "text": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouwokakerushoujo.body": {
+    "text": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、枯渇の都の隠し依頼「ホロウをかける夜」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouwokakeruyoru.name": {
+    "text": "ホロウをかける夜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouwokakeruyoru.summary": {
+    "text": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.horouwokakeruyoru.body": {
+    "text": "零号ホロウの[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「ホロウをかける少女」を獲得でき、旧都の落とし物「ホロウ調査協会が発行した公文書」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.horogurafikkuaaroo.name": {
     "text": "ホログラフィックアロー",
     "sourceHash": null,
@@ -21943,6 +25183,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.boroboronotaburetto.name": {
+    "text": "ボロボロのタブレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boroboronotaburetto.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.boroboronotaburetto.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の旧観測ステーションの深層で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.white-star-institute.name": {
     "text": "ホワイトスター学会",
     "sourceHash": null,
@@ -21975,6 +25233,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.howaitosutaagakkaikenkyuujo.body": {
     "text": "ホワイトスター学会の小型観測基地で、研究員たちの安全と貴重な研究成果は数名の特殊工作員と執行官によって守られている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitosutagakkainoshorui.name": {
+    "text": "ホワイトスター学会の書類",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitosutagakkainoshorui.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.howaitosutagakkainoshorui.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の旧観測ステーションの整備エリアで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22159,6 +25435,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.bonpunomemorikado.name": {
+    "text": "ボンプのメモリーカード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpunomemorikado.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.bonpunomemorikado.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の前哨の灯台の中層で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bonpunorougoku.name": {
     "text": "ボンプの牢獄",
     "sourceHash": null,
@@ -22321,6 +25615,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.maigonochousachimu.name": {
+    "text": "迷子の調査チーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maigonochousachimu.summary": {
+    "text": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.maigonochousachimu.body": {
+    "text": "アチーブメントの一つ（迷いの地／戦術）。補助資料では、「戦線掃討」で「探究勲章」の合計レベルがLv.72に達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.maizoukinpointo.name": {
     "text": "埋蔵金ポイント",
     "sourceHash": null,
@@ -22375,6 +25687,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.makimodoshitantei.name": {
+    "text": "巻き戻し探偵",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.makimodoshitantei.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.makimodoshitantei.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料では、メイン2章間章クリア後、ルミナスクエアのにゃんきち長官付近にいる奇妙な男に話しかけ依頼を進めていくと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.majonodeshi.name": {
     "text": "魔女の弟子",
     "sourceHash": null,
@@ -22411,6 +25741,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.matashitemoichizennideau.name": {
+    "text": "またしても一「善」に出会う",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matashitemoichizennideau.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matashitemoichizennideau.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「一日一「善」に出会う」クリアし、2章クリア後の「幕間」後に[[inter-knot|インターノット]]で依頼「ホロウ専門サービス★爆破修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matahottosuruhitotokigayattekita.name": {
+    "text": "またほっとするひと時がやって来た",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matahottosuruhitotokigayattekita.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matahottosuruhitotokigayattekita.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、サブ「ほっとするひと時」クリア後に、メイン3章で出現する[[inter-knot|インターノット]]の依頼「ホロウ専門サービス★電球修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mattakutenmaekusupuresuha.name": {
+    "text": "まったく、天馬エクスプレスは…",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mattakutenmaekusupuresuha.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mattakutenmaekusupuresuha.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「生存者の救援」において、組み立てたルートがトラップを通らなかった場合に達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mach-25.name": {
     "text": "マッハ25",
     "sourceHash": null,
@@ -22443,6 +25827,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.matsuri-you-no-gongu.body": {
     "text": "[[withered-domain]]の[[resonium]]。触媒反応前はブレイク状態から回復した敵の攻撃力を30秒間15%下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuroniashiwofumiirerusonomaeni.name": {
+    "text": "末路に足を踏み入れる、その前に…",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuroniashiwofumiirerusonomaeni.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.matsuroniashiwofumiirerusonomaeni.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「激戦試練：末路」で、隠しステージを発見することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23221,6 +26623,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.minatoekomasuta.name": {
+    "text": "港エコ・マスター",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.minatoekomasuta.summary": {
+    "text": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.minatoekomasuta.body": {
+    "text": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「ポート・エルピス」のバトルラリー依頼を3つ達成し、すべてリザルト「S」を獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.minarai-chousain-no-kiroku.name": {
     "text": "見習い調査員の記録",
     "sourceHash": null,
@@ -23581,6 +27001,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.mezasebonpumasuta.name": {
+    "text": "目指せ、ボンプマスター！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mezasebonpumasuta.summary": {
+    "text": "探索が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mezasebonpumasuta.body": {
+    "text": "サブ依頼の一つ（探索）。補助資料では、メイン3章で六分街のラーメン屋前にいるボンプ「ホワイトデーモン」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.mezameshi-tsubasa-no-seika.name": {
     "text": "目覚めし翼の聖歌",
     "sourceHash": null,
@@ -23833,6 +27271,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.moetekitaaa.name": {
+    "text": "燃えてきたぁぁ！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.moetekitaaa.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.moetekitaaa.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「炎」属性のエージェントを3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.combat-simulation.name": {
     "text": "模擬実戦",
     "sourceHash": null,
@@ -23955,6 +27411,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.monowakarinoiishougaibutsu.body": {
     "text": "動かせる障害物の一種で、壁際でさらに押すとそれと位置交換する。見た目以上に重いとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mohayareizoukononaka.name": {
+    "text": "もはや冷蔵庫の中",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mohayareizoukononaka.summary": {
+    "text": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.mohayareizoukononaka.body": {
+    "text": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「氷」属性のエージェントを3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24247,6 +27721,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.yugandakinzokunozangai.name": {
+    "text": "歪んだ金属の残骸",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yugandakinzokunozangai.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yugandakinzokunozangai.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の前哨の灯台の整備エリアで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.bunny-in-wonderland.name": {
     "text": "雪うさぎワンダーランド",
     "sourceHash": null,
@@ -24369,6 +27861,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.dawn-travelogue.body": {
     "text": "[[routine-cleanup]]の「パイロット&アーマード」に挑戦すると獲得できる[[drive-disc]]の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yoakewotsugerubikou.name": {
+    "text": "夜明けを告げる微光",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yoakewotsugerubikou.summary": {
+    "text": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.yoakewotsugerubikou.body": {
+    "text": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「星とのつながり」でブラックアンカー団の事件を完全解決した後、再びポート・エルピスで「明けの明星」と出会うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24877,6 +28387,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.ranryuuerianoshashin.name": {
+    "text": "乱流エリアの写真",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ranryuuerianoshashin.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.ranryuuerianoshashin.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の断層表面の谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rikishitarumonoshirizokukotonashi.name": {
+    "text": "力士たるもの、退くことなし！",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rikishitarumonoshirizokukotonashi.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.rikishitarumonoshirizokukotonashi.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.resurrection.name": {
     "text": "リザレクション",
     "sourceHash": null,
@@ -25273,6 +28819,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.zzz.resshataminarugaishuu.name": {
+    "text": "列車ターミナル・外周",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.resshataminarugaishuu.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.resshataminarugaishuu.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv25到達後にメイン「ホロウの中心で…を叫んだ？」を進めてビデオ屋入口のレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.resshataminaruchuuou.name": {
+    "text": "列車ターミナル・中央",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.resshataminaruchuuou.summary": {
+    "text": "戦闘が中心のサブ依頼の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.resshataminaruchuuou.body": {
+    "text": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv25到達後にメイン「ホロウの中心で…を叫んだ？」を進めてビデオ屋入口のレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.zzz.unlimited-players.name": {
     "text": "レディ・プレイヤー∞",
     "sourceHash": null,
@@ -25575,6 +29157,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.zzz.waifei-peninsula.body": {
     "text": "[[new-eridu]]の西にある半島。澄輝坪や随変寺があり、近海にはレムニアンホロウが存在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wakaijoseinoshashin.name": {
+    "text": "若い女性の写真",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wakaijoseinoshashin.summary": {
+    "text": "「旧都の落とし物」として集める品の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.zzz.wakaijoseinoshashin.body": {
+    "text": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の乱流の回廊のエーテル安定エリアで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

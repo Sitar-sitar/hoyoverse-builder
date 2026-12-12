@@ -818,6 +818,40 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.behold-those-fools.name",
+    "ja": "『あの愚者共を見よ』",
+    "context": "glossary hsr term behold-those-fools: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.behold-those-fools.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term behold-those-fools: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.behold-those-fools.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[follow-up-attack|追加攻撃]]の[[crit-dmg|会心ダメージ]]が44%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term behold-those-fools: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[crit-dmg|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.abiritipointo.name",
     "ja": "アビリティポイント",
     "context": "glossary hsr term abiritipointo: Japanese official term name",
@@ -937,7 +971,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.hsr.flower-of-laya.summary",
     "ja": "軌跡や光円錐に使う★4の育成素材。",
@@ -968,10 +1005,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.hsr.the-finale-of-a-lie.summary",
     "ja": "「巡狩」の★5光円錐。",
@@ -1448,6 +1482,39 @@ const block1: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.torch-of-anti-lag-ignition.name",
+    "ja": "アンチラグの炬火",
+    "context": "glossary hsr term torch-of-anti-lag-ignition: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.torch-of-anti-lag-ignition.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term torch-of-anti-lag-ignition: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.torch-of-anti-lag-ignition.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[ultimate|必殺技]]の後、次の攻撃の与ダメージが50%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term torch-of-anti-lag-ignition: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.anmin-hanmaa.name",
     "ja": "安眠ハンマー",
     "context": "glossary hsr term anmin-hanmaa: Japanese official term name",
@@ -1561,6 +1628,40 @@ const block1: SourceText[] = [
       "[[energy|",
       "[[light-cone|",
       "[[relics|"
+    ]
+  },
+  {
+    "id": "term.hsr.ion-thruster-sword.name",
+    "ja": "イオン推進の宝剣",
+    "context": "glossary hsr term ion-thruster-sword: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ion-thruster-sword.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term ion-thruster-sword: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ion-thruster-sword.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[ultimate|必殺技]]を使うとき、2ターンの間[[attack|攻撃力]]が24%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ion-thruster-sword: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
     ]
   },
   {
@@ -1836,7 +1937,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.hsr.lost-essence.body",
     "ja": "遺物経験値を2,000得られる強化素材。裂界の塵の結晶の中でも大きな塊である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1845,6 +1949,40 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.doctor-of-love.name",
+    "ja": "『医者の異常な愛情』",
+    "context": "glossary hsr term doctor-of-love: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.doctor-of-love.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term doctor-of-love: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.doctor-of-love.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[follow-up-attack|追加攻撃]]の後、最大[[hp|HP]]の10%に当たるHPを回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term doctor-of-love: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.izumo-miso.name",
@@ -1920,10 +2058,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.hsr.isoureika.body",
     "ja": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1959,6 +2094,39 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.simulacrum-disintegration.name",
+    "ja": "偽りの崩壊",
+    "context": "glossary hsr term simulacrum-disintegration: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.simulacrum-disintegration.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "context": "glossary hsr term simulacrum-disintegration: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.simulacrum-disintegration.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[nihility|虚無]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラの[[attack|攻撃力]]が18%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term simulacrum-disintegration: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[nihility|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.idrila.name",
@@ -2436,6 +2604,126 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.recluses-soft-suede-boots.name",
+    "ja": "隠者の鹿革ブーツ",
+    "context": "glossary hsr term recluses-soft-suede-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-soft-suede-boots.summary",
+    "ja": "トンネル遺物「星の光を隠した隠者」の脚部の部位。",
+    "context": "glossary hsr term recluses-soft-suede-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-soft-suede-boots.body",
+    "ja": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term recluses-soft-suede-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[self-enshrouded-recluse|"
+    ]
+  },
+  {
+    "id": "term.hsr.recluses-refined-timepiece.name",
+    "ja": "隠者のシンプルな腕時計",
+    "context": "glossary hsr term recluses-refined-timepiece: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-refined-timepiece.summary",
+    "ja": "トンネル遺物「星の光を隠した隠者」の手部の部位。",
+    "context": "glossary hsr term recluses-refined-timepiece: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-refined-timepiece.body",
+    "ja": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term recluses-refined-timepiece: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[self-enshrouded-recluse|"
+    ]
+  },
+  {
+    "id": "term.hsr.recluses-wide-brimmed-fedora.name",
+    "ja": "隠者のつば広帽子",
+    "context": "glossary hsr term recluses-wide-brimmed-fedora: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-wide-brimmed-fedora.summary",
+    "ja": "トンネル遺物「星の光を隠した隠者」の頭部の部位。",
+    "context": "glossary hsr term recluses-wide-brimmed-fedora: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-wide-brimmed-fedora.body",
+    "ja": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term recluses-wide-brimmed-fedora: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[self-enshrouded-recluse|"
+    ]
+  },
+  {
+    "id": "term.hsr.recluses-camel-colored-coat.name",
+    "ja": "隠者の駱駝色ジャケット",
+    "context": "glossary hsr term recluses-camel-colored-coat: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-camel-colored-coat.summary",
+    "ja": "トンネル遺物「星の光を隠した隠者」の胴体の部位。",
+    "context": "glossary hsr term recluses-camel-colored-coat: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.recluses-camel-colored-coat.body",
+    "ja": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term recluses-camel-colored-coat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[self-enshrouded-recluse|"
+    ]
+  },
+  {
     "id": "term.hsr.fragments-of-impression.name",
     "ja": "印象の残晶",
     "context": "glossary hsr term fragments-of-impression: Japanese official term name",
@@ -2524,6 +2812,41 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.implant-explicit-memory.name",
+    "ja": "インプラント：顕在的記憶",
+    "context": "glossary hsr term implant-explicit-memory: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.implant-explicit-memory.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term implant-explicit-memory: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.implant-explicit-memory.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、「缶詰の脳」で[[ultimate|必殺技]]を使った後、最大[[hp|HP]]の36%に当たる[[shield|バリア]]を2ターン得るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term implant-explicit-memory: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[hp|",
+      "[[path|",
+      "[[shield|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.inmetsunoshinkiri.name",
     "ja": "湮滅の芯切り",
     "context": "glossary hsr term inmetsunoshinkiri: Japanese official term name",
@@ -2607,7 +2930,10 @@ const block2: SourceText[] = [
     "protectedTokens": [
       "[[herta-space-station|"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.hsr.fortune-bananadvisor.name",
     "ja": "ウェルスバナ師（バナ研）",
@@ -2742,6 +3068,39 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arrow-shades-bow.name",
+    "ja": "烏号綦箭",
+    "context": "glossary hsr term arrow-shades-bow: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arrow-shades-bow.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "context": "glossary hsr term arrow-shades-bow: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arrow-shades-bow.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[the-hunt|巡狩]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラのターンが来ると、直前に行動した味方の[[attack|攻撃力]]の10%分だけ自身の攻撃力が上がり、次の自分のターンまで続くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term arrow-shades-bow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[the-hunt|"
+    ]
   },
   {
     "id": "term.hsr.utakatanochigo.name",
@@ -2885,10 +3244,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.hsr.uchuusuteeshonkenkoushindannikansurutsuu.name",
     "ja": "宇宙ステーション健康診断に関する通知",
@@ -3145,6 +3501,40 @@ const block3: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.offering-of-incinerated-flesh.name",
+    "ja": "腕を燃やして万物に捧げる",
+    "context": "glossary hsr term offering-of-incinerated-flesh: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.offering-of-incinerated-flesh.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "context": "glossary hsr term offering-of-incinerated-flesh: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.offering-of-incinerated-flesh.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[abundance|豊穣]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、味方の「珠露」ダメージの[[crit-rate|会心率]]が20%、[[crit-dmg|会心ダメージ]]が50%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term offering-of-incinerated-flesh: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abundance|",
+      "[[blessing|",
+      "[[crit-dmg|",
+      "[[crit-rate|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -3500,7 +3890,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.hsr.cloud-knights-against-the-borisin.summary",
     "ja": "雲騎軍の将軍と歩離人の血戦を描く狐太鼓の台本。",
@@ -3854,10 +4247,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.hsr.unmeinohankyousongo.summary",
     "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★3）。",
@@ -3875,6 +4265,40 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.path-resonance-erudition.name",
+    "ja": "運命の反響：「知恵」",
+    "context": "glossary hsr term path-resonance-erudition: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.path-resonance-erudition.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term path-resonance-erudition: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.path-resonance-erudition.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、RPを100使って発動する「[[erudition|知恵]]」の運命の反響とされ、最大[[hp|HP]]が最も高い敵とほかの敵をつないで「シナプス共鳴」状態にし、敵全体に[[imaginary-element|虚数属性]]ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term path-resonance-erudition: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[hp|",
+      "[[imaginary-element|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.unmeinohankyouhansyoku.name",
@@ -4229,6 +4653,40 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.eternally-collapsing-object.name",
+    "ja": "永久崩壊天体",
+    "context": "glossary hsr term eternally-collapsing-object: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eternally-collapsing-object.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term eternally-collapsing-object: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eternally-collapsing-object.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラは失った[[hp|HP]]の割合1%ごとに[[effect-res|効果抵抗]]が0.3%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term eternally-collapsing-object: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[effect-res|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.make-farewells-more-beautiful.name",
     "ja": "永訣よ美しくあれ",
     "context": "glossary hsr term make-farewells-more-beautiful: Japanese official term name",
@@ -4426,7 +4884,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.hsr.hp.body",
     "ja": "ダメージを受けると減少する値。HPが尽きると原則として戦闘不能になる。[[healing|治癒]]で回復でき、[[shield|バリア]]は受けるダメージを防ぐ。",
@@ -4521,6 +4982,39 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.vesicle.name",
+    "ja": "液嚢",
+    "context": "glossary hsr term vesicle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vesicle.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term vesicle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vesicle.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラが[[skill-point|SP]]を1使うたびに、最大[[hp|HP]]の10%分のHPを回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term vesicle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
+  },
+  {
     "id": "term.hsr.ekibyounosu.name",
     "ja": "疫病の巣",
     "context": "glossary hsr term ekibyounosu: Japanese official term name",
@@ -4573,6 +5067,39 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.smr-2-amygdala.name",
+    "ja": "SMR-2型扁桃体",
+    "context": "glossary hsr term smr-2-amygdala: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.smr-2-amygdala.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term smr-2-amygdala: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.smr-2-amygdala.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、敵の[[hp|HP]]を0にする攻撃をすると、「缶詰の脳」が50%たまるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term smr-2-amygdala: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.sd-civilian-mechatron.name",
@@ -4822,10 +5349,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.hsr.enajii-dorinku-mutou.body",
     "ja": "指定した味方単体のEPを50%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4834,6 +5358,40 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.scepter-of-energy-torque.name",
+    "ja": "エネルギー渦巻く王笏",
+    "context": "glossary hsr term scepter-of-energy-torque: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.scepter-of-energy-torque.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term scepter-of-energy-torque: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.scepter-of-energy-torque.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[ultimate|必殺技]]の[[crit-dmg|会心ダメージ]]が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term scepter-of-energy-torque: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[crit-dmg|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
   },
   {
     "id": "term.hsr.eyes-of-the-prey.name",
@@ -5287,7 +5845,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.hsr.ichor-memosprite-judge-of-oblivion.name",
     "ja": "黄金の血の記憶の精霊・忘却を定むもの",
@@ -5768,10 +6329,7 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.hsr.origami-setto.name",
     "ja": "折り紙セット",
@@ -6150,6 +6708,38 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.regressive-bull-market.name",
+    "ja": "回帰性暴騰",
+    "context": "glossary hsr term regressive-bull-market: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.regressive-bull-market.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "context": "glossary hsr term regressive-bull-market: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.regressive-bull-market.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、味方が戦闘に入るとき、「戦意」を12層得るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term regressive-bull-market: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.divergent-universe.name",
     "ja": "階差宇宙",
     "context": "glossary hsr term divergent-universe: Japanese official term name",
@@ -6218,7 +6808,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.hsr.kaishukanoshokubutsusaibaikeikakuhyou.summary",
     "ja": "本棚で読める書物。",
@@ -6637,6 +7230,126 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.thiefs-myriad-faced-mask.name",
+    "ja": "怪盗の千人仮面",
+    "context": "glossary hsr term thiefs-myriad-faced-mask: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-myriad-faced-mask.summary",
+    "ja": "トンネル遺物「流星の跡を追う怪盗」の頭部の部位。",
+    "context": "glossary hsr term thiefs-myriad-faced-mask: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-myriad-faced-mask.body",
+    "ja": "トンネル遺物「[[thief-of-shooting-meteor|流星の跡を追う怪盗]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term thiefs-myriad-faced-mask: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[thief-of-shooting-meteor|"
+    ]
+  },
+  {
+    "id": "term.hsr.thiefs-gloves-with-prints.name",
+    "ja": "怪盗の紋様手袋",
+    "context": "glossary hsr term thiefs-gloves-with-prints: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-gloves-with-prints.summary",
+    "ja": "トンネル遺物「流星の跡を追う怪盗」の手部の部位。",
+    "context": "glossary hsr term thiefs-gloves-with-prints: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-gloves-with-prints.body",
+    "ja": "トンネル遺物「[[thief-of-shooting-meteor|流星の跡を追う怪盗]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term thiefs-gloves-with-prints: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[thief-of-shooting-meteor|"
+    ]
+  },
+  {
+    "id": "term.hsr.thiefs-meteor-boots.name",
+    "ja": "怪盗の流星ブーツ",
+    "context": "glossary hsr term thiefs-meteor-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-meteor-boots.summary",
+    "ja": "トンネル遺物「流星の跡を追う怪盗」の脚部の部位。",
+    "context": "glossary hsr term thiefs-meteor-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-meteor-boots.body",
+    "ja": "トンネル遺物「[[thief-of-shooting-meteor|流星の跡を追う怪盗]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term thiefs-meteor-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[thief-of-shooting-meteor|"
+    ]
+  },
+  {
+    "id": "term.hsr.thiefs-steel-grappling-hook.name",
+    "ja": "怪盗のワイヤーかぎ爪",
+    "context": "glossary hsr term thiefs-steel-grappling-hook: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-steel-grappling-hook.summary",
+    "ja": "トンネル遺物「流星の跡を追う怪盗」の胴体の部位。",
+    "context": "glossary hsr term thiefs-steel-grappling-hook: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.thiefs-steel-grappling-hook.body",
+    "ja": "トンネル遺物「[[thief-of-shooting-meteor|流星の跡を追う怪盗]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term thiefs-steel-grappling-hook: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[thief-of-shooting-meteor|"
+    ]
+  },
+  {
     "id": "term.hsr.destruction.name",
     "ja": "壊滅",
     "context": "glossary hsr term destruction: Japanese official term name",
@@ -6728,10 +7441,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.hsr.kaimetutekityakuseki.summary",
     "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
@@ -6894,6 +7604,126 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.passerbys-rejuvenated-wooden-hairstick.name",
+    "ja": "過客の迎春かんざし",
+    "context": "glossary hsr term passerbys-rejuvenated-wooden-hairstick: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-rejuvenated-wooden-hairstick.summary",
+    "ja": "トンネル遺物「流雲無痕の過客」の頭部の部位。",
+    "context": "glossary hsr term passerbys-rejuvenated-wooden-hairstick: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-rejuvenated-wooden-hairstick.body",
+    "ja": "トンネル遺物「[[passerby-of-wandering-cloud|流雲無痕の過客]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term passerbys-rejuvenated-wooden-hairstick: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[passerby-of-wandering-cloud|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.passerbys-ragged-embroidered-coat.name",
+    "ja": "過客の刺繍の解れた外套",
+    "context": "glossary hsr term passerbys-ragged-embroidered-coat: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-ragged-embroidered-coat.summary",
+    "ja": "トンネル遺物「流雲無痕の過客」の胴体の部位。",
+    "context": "glossary hsr term passerbys-ragged-embroidered-coat: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-ragged-embroidered-coat.body",
+    "ja": "トンネル遺物「[[passerby-of-wandering-cloud|流雲無痕の過客]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term passerbys-ragged-embroidered-coat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[passerby-of-wandering-cloud|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.passerbys-stygian-hiking-boots.name",
+    "ja": "過客の冥途遊歴",
+    "context": "glossary hsr term passerbys-stygian-hiking-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-stygian-hiking-boots.summary",
+    "ja": "トンネル遺物「流雲無痕の過客」の脚部の部位。",
+    "context": "glossary hsr term passerbys-stygian-hiking-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-stygian-hiking-boots.body",
+    "ja": "トンネル遺物「[[passerby-of-wandering-cloud|流雲無痕の過客]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term passerbys-stygian-hiking-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[passerby-of-wandering-cloud|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.passerbys-roaming-dragon-bracer.name",
+    "ja": "過客の游龍腕甲",
+    "context": "glossary hsr term passerbys-roaming-dragon-bracer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-roaming-dragon-bracer.summary",
+    "ja": "トンネル遺物「流雲無痕の過客」の手部の部位。",
+    "context": "glossary hsr term passerbys-roaming-dragon-bracer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.passerbys-roaming-dragon-bracer.body",
+    "ja": "トンネル遺物「[[passerby-of-wandering-cloud|流雲無痕の過客]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term passerbys-roaming-dragon-bracer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[passerby-of-wandering-cloud|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
     "id": "term.hsr.past-self-in-mirror.name",
     "ja": "鏡の中の私",
     "context": "glossary hsr term past-self-in-mirror: Japanese official term name",
@@ -6943,7 +7773,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.hsr.kagayakutorapezohedoronsaikoro.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した後、所持するすべての奇物がランダムな奇物と入れ替わるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7034,6 +7867,40 @@ const block7: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.disruptive-pulse.name",
+    "ja": "撹乱性パルス",
+    "context": "glossary hsr term disruptive-pulse: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disruptive-pulse.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "context": "glossary hsr term disruptive-pulse: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disruptive-pulse.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、残り[[hp|HP]]が50%以上から50%未満に下がると、最大[[energy|EP]]の50%分のEPが回復する。再発動まで4ターンかかる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term disruptive-pulse: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[energy|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -7270,6 +8137,126 @@ const block7: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemy-weakness|"
+    ]
+  },
+  {
+    "id": "term.hsr.firesmiths-alloy-leg.name",
+    "ja": "火匠の合金義肢",
+    "context": "glossary hsr term firesmiths-alloy-leg: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-alloy-leg.summary",
+    "ja": "トンネル遺物「溶岩で鍛造する火匠」の脚部の部位。",
+    "context": "glossary hsr term firesmiths-alloy-leg: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-alloy-leg.body",
+    "ja": "トンネル遺物「[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term firesmiths-alloy-leg: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[firesmith-of-lava-forging|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.firesmiths-obsidian-goggles.name",
+    "ja": "火匠の黒曜レンズ",
+    "context": "glossary hsr term firesmiths-obsidian-goggles: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-obsidian-goggles.summary",
+    "ja": "トンネル遺物「溶岩で鍛造する火匠」の頭部の部位。",
+    "context": "glossary hsr term firesmiths-obsidian-goggles: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-obsidian-goggles.body",
+    "ja": "トンネル遺物「[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term firesmiths-obsidian-goggles: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[firesmith-of-lava-forging|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.firesmiths-ring-of-flame-mastery.name",
+    "ja": "火匠の操炎の指輪",
+    "context": "glossary hsr term firesmiths-ring-of-flame-mastery: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-ring-of-flame-mastery.summary",
+    "ja": "トンネル遺物「溶岩で鍛造する火匠」の手部の部位。",
+    "context": "glossary hsr term firesmiths-ring-of-flame-mastery: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-ring-of-flame-mastery.body",
+    "ja": "トンネル遺物「[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term firesmiths-ring-of-flame-mastery: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[firesmith-of-lava-forging|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.firesmiths-fireproof-apron.name",
+    "ja": "火匠の防炎エプロン",
+    "context": "glossary hsr term firesmiths-fireproof-apron: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-fireproof-apron.summary",
+    "ja": "トンネル遺物「溶岩で鍛造する火匠」の胴体の部位。",
+    "context": "glossary hsr term firesmiths-fireproof-apron: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.firesmiths-fireproof-apron.body",
+    "ja": "トンネル遺物「[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term firesmiths-fireproof-apron: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[firesmith-of-lava-forging|",
+      "[[relic-set-effect|"
     ]
   },
   {
@@ -7600,6 +8587,39 @@ const block7: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.perennial-prosperity-lush-longevity.name",
+    "ja": "彼の遐齢を延さん",
+    "context": "glossary hsr term perennial-prosperity-lush-longevity: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.perennial-prosperity-lush-longevity.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term perennial-prosperity-lush-longevity: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.perennial-prosperity-lush-longevity.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[abundance|豊穣]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、キャラが[[healing|治癒]]を受けると、その回復量と同じだけ「珠露」がたまるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term perennial-prosperity-lush-longevity: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abundance|",
+      "[[blessing|",
+      "[[healing|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.when-she-decided-to-see.name",
     "ja": "彼女が視ると決めた時",
     "context": "glossary hsr term when-she-decided-to-see: Japanese official term name",
@@ -7695,6 +8715,40 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.scythe-limbs.name",
+    "ja": "鎌状付属肢",
+    "context": "glossary hsr term scythe-limbs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.scythe-limbs.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term scythe-limbs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.scythe-limbs.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[ultimate|必殺技]]の後、次の[[skill-point|SP]]消費が1多く数えられる。SPを1使うごとに[[crit-dmg|会心ダメージ]]が40%上がり（2層まで）、そのキャラが攻撃するまで続く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term scythe-limbs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[crit-dmg|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.lightning-element.name",
     "ja": "雷属性",
     "context": "glossary hsr term lightning-element: Japanese official term name",
@@ -7711,10 +8765,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.hsr.lightning-element.body",
     "ja": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[shock]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7728,7 +8779,10 @@ const block8: SourceText[] = [
       "[[shock]]",
       "[[toughness]]"
     ]
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.hsr.thunderspawn.name",
     "ja": "雷の造物",
@@ -7984,6 +9038,126 @@ const block8: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.hunters-artaius-hood.name",
+    "ja": "狩人の荒ぶる神のフード",
+    "context": "glossary hsr term hunters-artaius-hood: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-artaius-hood.summary",
+    "ja": "トンネル遺物「雪の密林の狩人」の頭部の部位。",
+    "context": "glossary hsr term hunters-artaius-hood: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-artaius-hood.body",
+    "ja": "トンネル遺物「[[hunter-of-glacial-forest|雪の密林の狩人]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hunters-artaius-hood: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hunter-of-glacial-forest|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.hunters-lizard-gloves.name",
+    "ja": "狩人のオオトカゲグローブ",
+    "context": "glossary hsr term hunters-lizard-gloves: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-lizard-gloves.summary",
+    "ja": "トンネル遺物「雪の密林の狩人」の手部の部位。",
+    "context": "glossary hsr term hunters-lizard-gloves: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-lizard-gloves.body",
+    "ja": "トンネル遺物「[[hunter-of-glacial-forest|雪の密林の狩人]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hunters-lizard-gloves: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hunter-of-glacial-forest|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.hunters-soft-elkskin-boots.name",
+    "ja": "狩人の鹿革のブーツ",
+    "context": "glossary hsr term hunters-soft-elkskin-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-soft-elkskin-boots.summary",
+    "ja": "トンネル遺物「雪の密林の狩人」の脚部の部位。",
+    "context": "glossary hsr term hunters-soft-elkskin-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-soft-elkskin-boots.body",
+    "ja": "トンネル遺物「[[hunter-of-glacial-forest|雪の密林の狩人]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hunters-soft-elkskin-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hunter-of-glacial-forest|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.hunters-ice-dragon-cloak.name",
+    "ja": "狩人の氷竜マント",
+    "context": "glossary hsr term hunters-ice-dragon-cloak: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-ice-dragon-cloak.summary",
+    "ja": "トンネル遺物「雪の密林の狩人」の胴体の部位。",
+    "context": "glossary hsr term hunters-ice-dragon-cloak: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.hunters-ice-dragon-cloak.body",
+    "ja": "トンネル遺物「[[hunter-of-glacial-forest|雪の密林の狩人]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term hunters-ice-dragon-cloak: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hunter-of-glacial-forest|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
     "id": "term.hsr.kan-ikyuukyuuki.name",
     "ja": "簡易救急器",
     "context": "glossary hsr term kan-ikyuukyuuki: Japanese official term name",
@@ -8171,6 +9345,40 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.anointment.name",
+    "ja": "灌頂",
+    "context": "glossary hsr term anointment: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.anointment.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "context": "glossary hsr term anointment: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.anointment.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[abundance|豊穣]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、回復量が最大[[hp|HP]]を超えたとき、25%の固定確率で自身の[[debuff|デバフ]]を1つ消す。ターンごとに1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term anointment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abundance|",
+      "[[blessing|",
+      "[[debuff|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.interference-key.name",
@@ -8529,7 +9737,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.hsr.ipc-travel-safety-manual.summary",
     "ja": "カンパニーのシャトル用の安全マニュアル。",
@@ -8658,10 +9869,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.hsr.kanpekitaikenhuri.name",
     "ja": "完璧体験：浮黎",
@@ -8688,6 +9896,126 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-coarse-leather-gloves.name",
+    "ja": "ガンマンの荒い革手袋",
+    "context": "glossary hsr term musketeers-coarse-leather-gloves: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-coarse-leather-gloves.summary",
+    "ja": "トンネル遺物「草の穂ガンマン」の手部の部位。",
+    "context": "glossary hsr term musketeers-coarse-leather-gloves: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-coarse-leather-gloves.body",
+    "ja": "トンネル遺物「[[musketeer-of-wild-wheat|草の穂ガンマン]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term musketeers-coarse-leather-gloves: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[musketeer-of-wild-wheat|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.musketeers-wind-hunting-shawl.name",
+    "ja": "ガンマンの風狩りポンチョ",
+    "context": "glossary hsr term musketeers-wind-hunting-shawl: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-wind-hunting-shawl.summary",
+    "ja": "トンネル遺物「草の穂ガンマン」の胴体の部位。",
+    "context": "glossary hsr term musketeers-wind-hunting-shawl: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-wind-hunting-shawl.body",
+    "ja": "トンネル遺物「[[musketeer-of-wild-wheat|草の穂ガンマン]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term musketeers-wind-hunting-shawl: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[musketeer-of-wild-wheat|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.musketeers-wild-wheat-felt-hat.name",
+    "ja": "ガンマンの草の穂フェルト帽",
+    "context": "glossary hsr term musketeers-wild-wheat-felt-hat: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-wild-wheat-felt-hat.summary",
+    "ja": "トンネル遺物「草の穂ガンマン」の頭部の部位。",
+    "context": "glossary hsr term musketeers-wild-wheat-felt-hat: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-wild-wheat-felt-hat.body",
+    "ja": "トンネル遺物「[[musketeer-of-wild-wheat|草の穂ガンマン]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term musketeers-wild-wheat-felt-hat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[musketeer-of-wild-wheat|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.musketeers-rivets-riding-boots.name",
+    "ja": "ガンマンのリベットブーツ",
+    "context": "glossary hsr term musketeers-rivets-riding-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-rivets-riding-boots.summary",
+    "ja": "トンネル遺物「草の穂ガンマン」の脚部の部位。",
+    "context": "glossary hsr term musketeers-rivets-riding-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.musketeers-rivets-riding-boots.body",
+    "ja": "トンネル遺物「[[musketeer-of-wild-wheat|草の穂ガンマン]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term musketeers-rivets-riding-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[musketeer-of-wild-wheat|",
+      "[[relic-set-effect|"
+    ]
   },
   {
     "id": "term.hsr.wishpower.name",
@@ -9351,7 +10679,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.hsr.comediologist.body",
     "ja": "反物質レギオンに属する通常エネミー。弱点は物理・炎・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -9593,10 +10924,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.hsr.the-wondrous-bananamusement-park.summary",
     "ja": "会心ダメージを伸ばす次元界オーナメント。",
@@ -9673,6 +11001,39 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[light-cone|",
       "[[speed|"
+    ]
+  },
+  {
+    "id": "term.hsr.mimesis-tactile-pathway.name",
+    "ja": "擬態：神経路",
+    "context": "glossary hsr term mimesis-tactile-pathway: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mimesis-tactile-pathway.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term mimesis-tactile-pathway: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mimesis-tactile-pathway.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、攻撃の後、攻撃した敵に[[additional-damage|付加ダメージ]]が入り、攻撃した敵の数が多いほどダメージが増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mimesis-tactile-pathway: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[additional-damage|",
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -9757,6 +11118,39 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.orbital-redshift.name",
+    "ja": "軌道赤方偏移",
+    "context": "glossary hsr term orbital-redshift: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.orbital-redshift.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term orbital-redshift: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.orbital-redshift.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラの最大[[hp|HP]]が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term orbital-redshift: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.commemorative-cartridge.name",
@@ -9952,6 +11346,40 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.twenty-first-military-rule.name",
+    "ja": "『キャッチ=21』",
+    "context": "glossary hsr term twenty-first-military-rule: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.twenty-first-military-rule.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term twenty-first-military-rule: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.twenty-first-military-rule.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[follow-up-attack|追加攻撃]]の後、65%の固定確率で[[skill-point|SP]]が1回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term twenty-first-military-rule: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
   },
   {
     "id": "term.hsr.character-ascension.name",
@@ -10208,7 +11636,10 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.hsr.kyouka-nankou-koori.name",
     "ja": "強化軟膏：氷",
@@ -10469,6 +11900,40 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.coordination-resonance-nucleus.name",
+    "ja": "強調：共鳴コア",
+    "context": "glossary hsr term coordination-resonance-nucleus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.coordination-resonance-nucleus.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term coordination-resonance-nucleus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.coordination-resonance-nucleus.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、「缶詰の脳」で[[ultimate|必殺技]]を使った後、2ターンの間[[attack|攻撃力]]が60%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term coordination-resonance-nucleus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.todays-good-luck.name",
     "ja": "今日は好運",
     "context": "glossary hsr term todays-good-luck: Japanese official term name",
@@ -10547,10 +12012,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.hsr.skysplitter.body",
     "ja": "[[xianzhou-luofu]]で探索できる区域の一つ。",
@@ -10761,6 +12223,71 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.ultimate-experience-hesitance.name",
+    "ja": "極端体験：警戒",
+    "context": "glossary hsr term ultimate-experience-hesitance: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ultimate-experience-hesitance.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "context": "glossary hsr term ultimate-experience-hesitance: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ultimate-experience-hesitance.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[remembrance|記憶]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[frozen|凍結]]が解けた敵は、1ターンの間与ダメージが20%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ultimate-experience-hesitance: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[frozen|",
+      "[[path|",
+      "[[remembrance|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.ultimate-experience-cynicism.name",
+    "ja": "極端体験：世間を恨む",
+    "context": "glossary hsr term ultimate-experience-cynicism: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ultimate-experience-cynicism.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "context": "glossary hsr term ultimate-experience-cynicism: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ultimate-experience-cynicism.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[remembrance|記憶]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、味方が攻撃した後、40%の基礎確率で敵を「離神」状態にする。各敵に1戦闘1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ultimate-experience-cynicism: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[remembrance|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.kyokutantaikensenritu.name",
     "ja": "極端体験：戦慄",
     "context": "glossary hsr term kyokutantaikensenritu: Japanese official term name",
@@ -10867,6 +12394,40 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ultimate-experience-insight.name",
+    "ja": "極端体験：明白",
+    "context": "glossary hsr term ultimate-experience-insight: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ultimate-experience-insight.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "context": "glossary hsr term ultimate-experience-insight: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ultimate-experience-insight.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[remembrance|記憶]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[frozen|凍結]]を付けるときの[[effect-hit-rate|効果命中]]が30%上がり、凍結を付けた後は2ターンの間与ダメージが40%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ultimate-experience-insight: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[effect-hit-rate|",
+      "[[frozen|",
+      "[[path|",
+      "[[remembrance|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.kyokutantaikenmemai.name",
@@ -11046,7 +12607,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.hsr.the-angler-mystery-anniversary-special.summary",
     "ja": "『漁公事件簿周年特別編』の読書感想。",
@@ -11508,10 +13072,7 @@ const block11: SourceText[] = [
       "[[path|",
       "[[weakness-break]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.hsr.cosmic-sandpit.name",
     "ja": "銀河のサンドボックス",
@@ -11847,6 +13408,74 @@ const block12: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.quasar-jet.name",
+    "ja": "クエーサーの噴流",
+    "context": "glossary hsr term quasar-jet: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.quasar-jet.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term quasar-jet: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.quasar-jet.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、敵が受ける[[weakness-break|弱点撃破]]ダメージが24%増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term quasar-jet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[weakness-break|"
+    ]
+  },
+  {
+    "id": "term.hsr.quasar-meltdown-constant.name",
+    "ja": "クエーサー融解定数",
+    "context": "glossary hsr term quasar-meltdown-constant: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.quasar-meltdown-constant.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "context": "glossary hsr term quasar-meltdown-constant: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.quasar-meltdown-constant.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[hp|HP]]を最大HPの20%分失うか[[healing|治癒]]するたびに「戦意」が1層付く（1ターン8層まで）。合計で最大HPの100%分に達すると[[break-effect|撃破特効]]が30%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term quasar-meltdown-constant: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[break-effect|",
+      "[[destruction|",
+      "[[healing|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.gelid-chitin.name",
     "ja": "苦寒晶殻",
     "context": "glossary hsr term gelid-chitin: Japanese official term name",
@@ -11931,6 +13560,43 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.elixir-seekers.name",
+    "ja": "薬乞い",
+    "context": "glossary hsr term elixir-seekers: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.elixir-seekers.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term elixir-seekers: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block14: SourceText[] = [
+  {
+    "id": "term.hsr.elixir-seekers.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[abundance|豊穣]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、RPを100使って発動する「[[abundance|豊穣]]」の臨界共鳴とされ、味方全員が最大[[hp|HP]]の100%分回復して[[debuff|デバフ]]がすべて消え、3ターンの間「苦諦除滅」状態になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term elixir-seekers: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abundance|",
+      "[[blessing|",
+      "[[debuff|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.kudaketahoshinotsuriesa.name",
@@ -12452,10 +14118,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.hsr.kuremunosu-no-tate.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -12641,6 +14304,36 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.black-forest-cuckoo-clock.name",
+    "ja": "黒森鳩時計",
+    "context": "glossary hsr term black-forest-cuckoo-clock: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.black-forest-cuckoo-clock.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term black-forest-cuckoo-clock: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.black-forest-cuckoo-clock.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる[[curio|奇物]]の一つ。補助資料では、戦闘開始時、ランダムな味方1人が5ターンの間狙われやすくなるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term black-forest-cuckoo-clock: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[curio|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.stellaris-symphony.name",
@@ -12845,7 +14538,10 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[xianzhou-luofu|"
     ]
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.hsr.key-of-knowledge.name",
     "ja": "啓発のカギ",
@@ -13021,6 +14717,41 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.the-painted-albatross.name",
+    "ja": "『汚されたアホウドリ』",
+    "context": "glossary hsr term the-painted-albatross: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-painted-albatross.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term the-painted-albatross: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-painted-albatross.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[follow-up-attack|追加攻撃]]の後、命中した敵の数に応じて、命中した敵すべてに[[attack|攻撃力]]24%分の[[additional-damage|付加ダメージ]]が入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-painted-albatross: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[additional-damage|",
+      "[[attack|",
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.flaming-chili-sauce.name",
     "ja": "激辛ソース",
     "context": "glossary hsr term flaming-chili-sauce: Japanese official term name",
@@ -13140,6 +14871,37 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.medal-of-the-gloryblood-era.name",
+    "ja": "血錦の徽章",
+    "context": "glossary hsr term medal-of-the-gloryblood-era: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.medal-of-the-gloryblood-era.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term medal-of-the-gloryblood-era: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.medal-of-the-gloryblood-era.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる[[curio|奇物]]の一つ。補助資料では、★3の[[blessing|祝福]]を1個ランダムに得て、次に入る「イベント」エリアではイベントが起きなくなる。1回使うと壊れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term medal-of-the-gloryblood-era: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[curio|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.kettou-no-hane.name",
     "ja": "決闘の羽",
     "context": "glossary hsr term kettou-no-hane: Japanese official term name",
@@ -13165,6 +14927,39 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.conjunctiva.name",
+    "ja": "結膜",
+    "context": "glossary hsr term conjunctiva: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.conjunctiva.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term conjunctiva: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.conjunctiva.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[basic-attack|通常攻撃]]の後、1ターンの間[[defense|防御力]]が40%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term conjunctiva: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[defense|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.kenkajyoutou.name",
@@ -13405,10 +15200,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.hsr.izumo-gensei-and-takama-divine-realm.body",
     "ja": "同じ[[planar-ornaments|次元界オーナメント]]を2部位揃えると、装備者の[[attack]]が12%上がる。条件を満たしたときに追加で得られる効果もある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13598,6 +15390,40 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.garment-of-coiled-wires.name",
+    "ja": "コイルが織りなす装束",
+    "context": "glossary hsr term garment-of-coiled-wires: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.garment-of-coiled-wires.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term garment-of-coiled-wires: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.garment-of-coiled-wires.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[ultimate|必殺技]]の後、最大[[hp|HP]]の16%分のHPを回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term garment-of-coiled-wires: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.steel-coil.name",
     "ja": "コイル鋼材",
     "context": "glossary hsr term steel-coil: Japanese official term name",
@@ -13690,7 +15516,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.hsr.abundance-of-luck.summary",
     "ja": "味方全体のEP回復と火力強化を兼ねる飲み物の消耗品。",
@@ -14138,6 +15967,40 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.wreath-of-interlaced-pipes.name",
+    "ja": "交錯するパイプの冠",
+    "context": "glossary hsr term wreath-of-interlaced-pipes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wreath-of-interlaced-pipes.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term wreath-of-interlaced-pipes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wreath-of-interlaced-pipes.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[hp|HP]]が0になる攻撃を受けても倒れず、残り[[energy|EP]]をすべて使ってその割合の半分に当たるHPを回復する。1戦闘に1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term wreath-of-interlaced-pipes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[energy|",
+      "[[erudition|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.miners-safety-manual.name",
     "ja": "『鉱山安全マニュアル』",
     "context": "glossary hsr term miners-safety-manual: Japanese official term name",
@@ -14227,6 +16090,39 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.channeled-needle.name",
+    "ja": "口針",
+    "context": "glossary hsr term channeled-needle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.channeled-needle.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term channeled-needle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.channeled-needle.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[basic-attack|通常攻撃]]の[[crit-dmg|会心ダメージ]]が40%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term channeled-needle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[crit-dmg|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.artisan-congyans-stone-engraving.name",
     "ja": "工正流衍刻石",
     "context": "glossary hsr term artisan-congyans-stone-engraving: Japanese official term name",
@@ -14282,6 +16178,37 @@ const block14: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[relics]]"
+    ]
+  },
+  {
+    "id": "term.hsr.ambergris-cheese.name",
+    "ja": "香涎チーズ",
+    "context": "glossary hsr term ambergris-cheese: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ambergris-cheese.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term ambergris-cheese: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ambergris-cheese.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる[[curio|奇物]]の一つ。補助資料では、戦闘に勝つと、味方全員の[[hp|HP]]が最大HPの30%分回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ambergris-cheese: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[curio|",
+      "[[hp|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -14370,10 +16297,7 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[light-cone]]"
     ]
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.hsr.artisanship-commission.name",
     "ja": "工造司",
@@ -14557,7 +16481,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.hsr.kouchikusennen.body",
     "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★1）。補助資料では、バリアを持つキャラの会心率が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -14647,6 +16574,39 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.steel-forged-ribbon.name",
+    "ja": "鋼鉄で作りし綬帯",
+    "context": "glossary hsr term steel-forged-ribbon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.steel-forged-ribbon.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term steel-forged-ribbon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.steel-forged-ribbon.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、攻撃した敵1体ごとに最大[[hp|HP]]が5%上がり（5回まで）、次のターンまで続くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term steel-forged-ribbon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.action-order.name",
@@ -14818,6 +16778,39 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.excitatory-gland.name",
+    "ja": "興奮腺",
+    "context": "glossary hsr term excitatory-gland: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.excitatory-gland.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term excitatory-gland: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.excitatory-gland.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[skill-point|SP]]が0のときに[[basic-attack|通常攻撃]]をすると、SPがさらに1回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term excitatory-gland: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
   },
   {
     "id": "term.hsr.kouyanoyobigoe.name",
@@ -15309,10 +17302,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.hsr.foxian-drum-chant-lament-of-the-six.summary",
     "ja": "狐族の古い伝説を記した狐太鼓の台本。",
@@ -15393,6 +17383,38 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.osseus-blade.name",
+    "ja": "骨刃",
+    "context": "glossary hsr term osseus-blade: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.osseus-blade.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term osseus-blade: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.osseus-blade.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、持っている「繁殖」の[[blessing|祝福]]1個ごとに[[basic-attack|通常攻撃]]ダメージが9%上がり、最大6個分まで重なるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term osseus-blade: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.solitary-healing.name",
     "ja": "孤独の癒し",
     "context": "glossary hsr term solitary-healing: Japanese official term name",
@@ -15424,7 +17446,10 @@ const block16: SourceText[] = [
       "[[path|",
       "[[ultimate]]"
     ]
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.hsr.kodomonootegami.name",
     "ja": "子供のお手紙",
@@ -16087,6 +18112,38 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.swarm-king-progeny.name",
+    "ja": "災禍を生む王蟲",
+    "context": "glossary hsr term swarm-king-progeny: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.swarm-king-progeny.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term swarm-king-progeny: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.swarm-king-progeny.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、RPを100使って発動する「繁殖」の臨界共鳴とされ、[[skill-point|SP]]を5回復し、選んだ味方1人をすぐに行動させて「羽化」を付ける。「羽化」中の味方が敵を倒すとRPが50回復し、RPの上限は200になる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term swarm-king-progeny: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
+  },
+  {
     "id": "term.hsr.saikutsuchiimunotsuuchou.name",
     "ja": "採掘チームの通牒",
     "context": "glossary hsr term saikutsuchiimunotsuuchou: Japanese official term name",
@@ -16170,6 +18227,38 @@ const block16: SourceText[] = [
       "[[crit-dmg]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.last-of-the-taraka.name",
+    "ja": "『最後のタラーク人』",
+    "context": "glossary hsr term last-of-the-taraka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.last-of-the-taraka.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term last-of-the-taraka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.last-of-the-taraka.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、味方の「後味」ダメージが70%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term last-of-the-taraka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -16275,10 +18364,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.hsr.sainantekikyousin.body",
     "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を行った後、「戦意」効果がある場合に残りHPを消費し、ターゲットに失ったHPに応じた付加ダメージを与えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16325,7 +18411,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.hsr.heliobus-purging-manual.summary",
     "ja": "歳陽が制御不能になった時のための退魔手帳。",
@@ -16435,7 +18524,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "term.hsr.sakusiwotyuutuhikou.name",
-    "ja": "鑿齒を誅つ飛虹",
+    "ja": "鑿歯を誅つ飛虹",
     "context": "glossary hsr term sakusiwotyuutuhikou: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -16453,7 +18542,7 @@ const block17: SourceText[] = [
   },
   {
     "id": "term.hsr.sakusiwotyuutuhikou.body",
-    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、キャラが敵を倒した後、HPが最大HPの一部にあたる量だけ回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料では、キャラが敵を倒した後、HPが最大HPの一部にあたる量だけ回復するとされる。版によっては、味方それぞれが最大HPの30%分回復し、2ターンの間攻撃力も25%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term sakusiwotyuutuhikou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
@@ -17220,10 +19309,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.hsr.reforged-remembrance.name",
     "ja": "時間の記憶を再構築して",
@@ -17274,7 +19360,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.hsr.jikuunopurizumu.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に入る時、すべてのキャラの星魂同調レベルが1上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17283,6 +19372,41 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.stimulation-saltatory-conduction.name",
+    "ja": "刺激：跳躍伝導",
+    "context": "glossary hsr term stimulation-saltatory-conduction: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.stimulation-saltatory-conduction.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term stimulation-saltatory-conduction: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.stimulation-saltatory-conduction.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[weakness-break|弱点撃破]]状態の敵を[[ultimate|必殺技]]で攻撃すると、その敵の[[action-order|行動順]]が16%遅れる。敵が弱点撃破されるたびに3回まで発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term stimulation-saltatory-conduction: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[action-order|",
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|",
+      "[[weakness-break|"
+    ]
   },
   {
     "id": "term.hsr.planar-ornaments.name",
@@ -17452,6 +19576,40 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.self-manifestation.name",
+    "ja": "自己開示",
+    "context": "glossary hsr term self-manifestation: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.self-manifestation.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "context": "glossary hsr term self-manifestation: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.self-manifestation.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[nihility|虚無]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[weakness-break|弱点撃破]]状態の敵の[[defense|防御力]]が15%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term self-manifestation: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[defense|",
+      "[[nihility|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[weakness-break|"
+    ]
+  },
+  {
     "id": "term.hsr.zikogimankafe.name",
     "ja": "自己欺瞞カフェ",
     "context": "glossary hsr term zikogimankafe: Japanese official term name",
@@ -17477,6 +19635,126 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-ingenium-hand.name",
+    "ja": "蒔者の機巧義手",
+    "context": "glossary hsr term disciples-ingenium-hand: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-ingenium-hand.summary",
+    "ja": "トンネル遺物「宝命長存の蒔者」の手部の部位。",
+    "context": "glossary hsr term disciples-ingenium-hand: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-ingenium-hand.body",
+    "ja": "トンネル遺物「[[longevous-disciple|宝命長存の蒔者]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term disciples-ingenium-hand: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[longevous-disciple|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.disciples-dewy-feather-garb.name",
+    "ja": "蒔者の露払いの羽衣",
+    "context": "glossary hsr term disciples-dewy-feather-garb: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-dewy-feather-garb.summary",
+    "ja": "トンネル遺物「宝命長存の蒔者」の胴体の部位。",
+    "context": "glossary hsr term disciples-dewy-feather-garb: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-dewy-feather-garb.body",
+    "ja": "トンネル遺物「[[longevous-disciple|宝命長存の蒔者]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term disciples-dewy-feather-garb: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[longevous-disciple|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.disciples-celestial-silk-sandals.name",
+    "ja": "蒔者の天人絲鞋",
+    "context": "glossary hsr term disciples-celestial-silk-sandals: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-celestial-silk-sandals.summary",
+    "ja": "トンネル遺物「宝命長存の蒔者」の脚部の部位。",
+    "context": "glossary hsr term disciples-celestial-silk-sandals: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-celestial-silk-sandals.body",
+    "ja": "トンネル遺物「[[longevous-disciple|宝命長存の蒔者]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term disciples-celestial-silk-sandals: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[longevous-disciple|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.disciples-prosthetic-eye.name",
+    "ja": "蒔者の光をもたらす義眼",
+    "context": "glossary hsr term disciples-prosthetic-eye: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-prosthetic-eye.summary",
+    "ja": "トンネル遺物「宝命長存の蒔者」の頭部の部位。",
+    "context": "glossary hsr term disciples-prosthetic-eye: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.disciples-prosthetic-eye.body",
+    "ja": "トンネル遺物「[[longevous-disciple|宝命長存の蒔者]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term disciples-prosthetic-eye: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[longevous-disciple|",
+      "[[relic-set-effect|"
+    ]
   },
   {
     "id": "term.hsr.sneering.name",
@@ -17973,6 +20251,40 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.auto-harmonica-whitest-night.name",
+    "ja": "『自動ハーモニカ・茫々たる白夜』",
+    "context": "glossary hsr term auto-harmonica-whitest-night: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.auto-harmonica-whitest-night.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "context": "glossary hsr term auto-harmonica-whitest-night: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.auto-harmonica-whitest-night.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[follow-up-attack|追加攻撃]]の後、攻撃した敵に[[attack|攻撃力]]55%分の「後味」ダメージが1～3回入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term auto-harmonica-whitest-night: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.jidou-mokujin-chin.name",
     "ja": "自動木人椿",
     "context": "glossary hsr term jidou-mokujin-chin: Japanese official term name",
@@ -18025,6 +20337,42 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block21: SourceText[] = [
+  {
+    "id": "term.hsr.fatal-ailment.name",
+    "ja": "死に至る病",
+    "context": "glossary hsr term fatal-ailment: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fatal-ailment.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "context": "glossary hsr term fatal-ailment: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fatal-ailment.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[nihility|虚無]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[damage-over-time|持続ダメージ]]を受けた敵は、ターンの終わりまで与ダメージが5%ずつ下がる（4回まで）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term fatal-ailment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[damage-over-time|",
+      "[[nihility|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.shini-giwa.name",
@@ -18079,6 +20427,38 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.spore-discharge.name",
+    "ja": "子嚢放出",
+    "context": "glossary hsr term spore-discharge: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.spore-discharge.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term spore-discharge: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.spore-discharge.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、キャラが[[skill-point|SP]]を1使うたびに、敵全体に「胞子」が1個付くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term spore-discharge: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
   },
   {
     "id": "term.hsr.confession-letter.name",
@@ -18176,10 +20556,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.hsr.glimpses-into-the-beyond.summary",
     "ja": "符玄が暇な時に書いた、占いにまつわる原稿。",
@@ -18375,6 +20752,43 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.self-annihilator.name",
+    "ja": "自滅者",
+    "context": "glossary hsr term self-annihilator: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.self-annihilator.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term self-annihilator: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.self-annihilator.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[nihility|虚無]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、RPを100使って発動する「[[nihility|虚無]]」の臨界共鳴とされ、敵全体を3ターンの間、[[burn|燃焼]]・[[shock|感電]]・[[bleed|裂創]]と2層の[[wind-shear|風化]]状態にし、キャラの攻撃を受けるたびにそれらの[[damage-over-time|持続ダメージ]]の25%分のダメージが発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term self-annihilator: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bleed|",
+      "[[blessing|",
+      "[[burn|",
+      "[[damage-over-time|",
+      "[[nihility|",
+      "[[path|",
+      "[[shock|",
+      "[[simulated-universe|",
+      "[[wind-shear|"
+    ]
+  },
+  {
     "id": "term.hsr.frostspawn.name",
     "ja": "霜の造物",
     "context": "glossary hsr term frostspawn: Japanese official term name",
@@ -18427,6 +20841,36 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vile-mechanical-satellite-900.name",
+    "ja": "邪悪な機械衛星#900",
+    "context": "glossary hsr term vile-mechanical-satellite-900: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vile-mechanical-satellite-900.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term vile-mechanical-satellite-900: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vile-mechanical-satellite-900.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる[[curio|奇物]]の一つ。補助資料では、「取引」エリアの商品が30%安くなるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term vile-mechanical-satellite-900: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[curio|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.shaataanmoatebamotonokajusumibiyaki.name",
@@ -18865,7 +21309,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.hsr.ten-lords-commission-criminal-directory.summary",
     "ja": "「不赦十悪」を犯した罪人の名簿。",
@@ -18978,6 +21425,126 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.prisoners-restrictive-fetters.name",
+    "ja": "囚人の歩みを阻む足枷",
+    "context": "glossary hsr term prisoners-restrictive-fetters: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-restrictive-fetters.summary",
+    "ja": "トンネル遺物「深い牢獄の囚人」の脚部の部位。",
+    "context": "glossary hsr term prisoners-restrictive-fetters: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-restrictive-fetters.body",
+    "ja": "トンネル遺物「[[prisoner-in-deep-confinement|深い牢獄の囚人]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term prisoners-restrictive-fetters: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[prisoner-in-deep-confinement|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.prisoners-sealed-muzzle.name",
+    "ja": "囚人の獣面口輪",
+    "context": "glossary hsr term prisoners-sealed-muzzle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-sealed-muzzle.summary",
+    "ja": "トンネル遺物「深い牢獄の囚人」の頭部の部位。",
+    "context": "glossary hsr term prisoners-sealed-muzzle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-sealed-muzzle.body",
+    "ja": "トンネル遺物「[[prisoner-in-deep-confinement|深い牢獄の囚人]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term prisoners-sealed-muzzle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[prisoner-in-deep-confinement|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.prisoners-leadstone-shackles.name",
+    "ja": "囚人の鉛の手枷",
+    "context": "glossary hsr term prisoners-leadstone-shackles: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-leadstone-shackles.summary",
+    "ja": "トンネル遺物「深い牢獄の囚人」の手部の部位。",
+    "context": "glossary hsr term prisoners-leadstone-shackles: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-leadstone-shackles.body",
+    "ja": "トンネル遺物「[[prisoner-in-deep-confinement|深い牢獄の囚人]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term prisoners-leadstone-shackles: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[prisoner-in-deep-confinement|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.prisoners-repressive-straitjacket.name",
+    "ja": "囚人の幽閉拘束衣",
+    "context": "glossary hsr term prisoners-repressive-straitjacket: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-repressive-straitjacket.summary",
+    "ja": "トンネル遺物「深い牢獄の囚人」の胴体の部位。",
+    "context": "glossary hsr term prisoners-repressive-straitjacket: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.prisoners-repressive-straitjacket.body",
+    "ja": "トンネル遺物「[[prisoner-in-deep-confinement|深い牢獄の囚人]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term prisoners-repressive-straitjacket: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[prisoner-in-deep-confinement|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
     "id": "term.hsr.see-you-at-the-end.name",
     "ja": "終点でまた会おう",
     "context": "glossary hsr term see-you-at-the-end: Japanese official term name",
@@ -19008,6 +21575,39 @@ const block19: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.12-monkeys-and-angry-men.name",
+    "ja": "『十二のサルと怒れる男』",
+    "context": "glossary hsr term 12-monkeys-and-angry-men: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.12-monkeys-and-angry-men.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term 12-monkeys-and-angry-men: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.12-monkeys-and-angry-men.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[follow-up-attack|追加攻撃]]でダメージを与えるたびに、その攻撃の追加攻撃ダメージが4%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term 12-monkeys-and-angry-men: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -19137,10 +21737,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.hsr.face-of-fourteen-illusions.body",
     "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。名の知られていない純美の騎士が残した告発状。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19150,6 +21747,39 @@ const block20: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[herta-space-station|"
+    ]
+  },
+  {
+    "id": "term.hsr.plague-purging-warfare.name",
+    "ja": "寿瘟を討つ金槍",
+    "context": "glossary hsr term plague-purging-warfare: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.plague-purging-warfare.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "context": "glossary hsr term plague-purging-warfare: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.plague-purging-warfare.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[the-hunt|巡狩]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、ターン開始時に「会心」が4層以上あると、2ターンの間[[speed|速度]]が24%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term plague-purging-warfare: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[speed|",
+      "[[the-hunt|"
     ]
   },
   {
@@ -19662,7 +22292,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.hsr.jyunshyunofuurou.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「巡狩」の祝福をランダムで1つ獲得し、祝福選択時に「巡狩」の祝福の出現率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19849,6 +22482,40 @@ const block20: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.sentinel-satellite.name",
+    "ja": "哨戒衛星",
+    "context": "glossary hsr term sentinel-satellite: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sentinel-satellite.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term sentinel-satellite: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sentinel-satellite.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、残り[[hp|HP]]が50%を下回ったキャラは、最大HPの20%に当たる[[shield|バリア]]を2ターン得る。発動は各キャラ1戦闘に1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sentinel-satellite: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[hp|",
+      "[[path|",
+      "[[shield|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.shoukantan.name",
     "ja": "小還丹",
     "context": "glossary hsr term shoukantan: Japanese official term name",
@@ -19903,6 +22570,40 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[action-order|",
       "[[buff|",
+      "[[speed|"
+    ]
+  },
+  {
+    "id": "term.hsr.force-victoire.name",
+    "ja": "勝軍",
+    "context": "glossary hsr term force-victoire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.force-victoire.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "context": "glossary hsr term force-victoire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.force-victoire.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[abundance|豊穣]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラは[[healing|治癒]]を受けた後、1ターンの間[[speed|速度]]が10%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term force-victoire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abundance|",
+      "[[blessing|",
+      "[[healing|",
+      "[[path|",
+      "[[simulated-universe|",
       "[[speed|"
     ]
   },
@@ -20114,10 +22815,7 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[belobog|"
     ]
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.hsr.zyoutyosyari.name",
     "ja": "情緒捨離",
@@ -20325,6 +23023,38 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.catalyst.name",
+    "ja": "触媒",
+    "context": "glossary hsr term catalyst: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.catalyst.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term catalyst: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.catalyst.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、攻撃しない[[skill|戦闘スキル]]を使った後、味方全体の与ダメージが1ターンの間20%上がる（3回まで重なる）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term catalyst: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill|"
+    ]
   },
   {
     "id": "term.hsr.undestroyed-letter.name",
@@ -20552,7 +23282,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.hsr.silvermane-insignia.name",
     "ja": "シルバーメインの記章",
@@ -21075,10 +23808,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.hsr.earthly-escapade.summary",
     "ja": "「調和」の★5光円錐。",
@@ -21508,7 +24238,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.hsr.fyxestroll-garden.summary",
     "ja": "仙舟「羅浮」で訪れる区域。",
@@ -21644,6 +24377,41 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.decaying-implosion.name",
+    "ja": "衰退性爆縮",
+    "context": "glossary hsr term decaying-implosion: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.decaying-implosion.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "context": "glossary hsr term decaying-implosion: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.decaying-implosion.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[hp|HP]]の増減が合計40%に達した味方は、全[[resistance-penetration|属性耐性貫通]]が10%上がり、[[weakness-break|弱点撃破]]ダメージではさらに20%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term decaying-implosion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[hp|",
+      "[[path|",
+      "[[resistance-penetration|",
+      "[[simulated-universe|",
+      "[[weakness-break|"
+    ]
   },
   {
     "id": "term.hsr.the-swimsuit.name",
@@ -22028,10 +24796,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.hsr.researcher-eikura-shuus-diary.body",
     "ja": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。スタッフの栄倉終が、不満や偏った考えを書きつけたページ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22271,6 +25036,40 @@ const block23: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.the-hourglass-kindergarten.name",
+    "ja": "『砂時計の幼稚園』",
+    "context": "glossary hsr term the-hourglass-kindergarten: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-hourglass-kindergarten.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term the-hourglass-kindergarten: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.the-hourglass-kindergarten.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、敵は別[[element|属性]]の「後味」ダメージを受けるたびに[[attack|攻撃力]]が4%下がり、次の行動が終わるまで続くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term the-hourglass-kindergarten: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[elation|",
+      "[[element|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.supana-nanko-konna-pasusarada.name",
     "ja": "スパナ何個こんなパスサラダ",
     "context": "glossary hsr term supana-nanko-konna-pasusarada: Japanese official term name",
@@ -22398,7 +25197,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.hsr.soulglad-scorchsand.body",
     "ja": "[[penacony|ピノコニー]]の「熱砂の刻」にある、挑戦者が集まる会場。",
@@ -22726,7 +25528,7 @@ const block23: SourceText[] = [
   },
   {
     "id": "term.hsr.seikanakyousyou.name",
-    "ja": "星間：亜共晶",
+    "ja": "星間構築・亜共晶",
     "context": "glossary hsr term seikanakyousyou: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -22753,7 +25555,7 @@ const block23: SourceText[] = [
   },
   {
     "id": "term.hsr.seikananzenkazyuu.name",
-    "ja": "星間：安全荷重",
+    "ja": "星間構築・安全荷重",
     "context": "glossary hsr term seikananzenkazyuu: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -22779,8 +25581,41 @@ const block23: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.interstellar-construct-hypereutectoid.name",
+    "ja": "星間構築・過共晶",
+    "context": "glossary hsr term interstellar-construct-hypereutectoid: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interstellar-construct-hypereutectoid.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "context": "glossary hsr term interstellar-construct-hypereutectoid: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interstellar-construct-hypereutectoid.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[preservation|存護]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、味方に[[shield|バリア]]を付けると、自身と付けた相手の与ダメージが1ターンの間20%上がる（5回まで重なる）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term interstellar-construct-hypereutectoid: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[preservation|",
+      "[[shield|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.seikankousikekkan.name",
-    "ja": "星間：格子欠陥",
+    "ja": "星間構築・格子欠陥",
     "context": "glossary hsr term seikankousikekkan: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -22807,7 +25642,7 @@ const block23: SourceText[] = [
   },
   {
     "id": "term.hsr.seikankoyoukyouka.name",
-    "ja": "星間：固溶強化",
+    "ja": "星間構築・固溶強化",
     "context": "glossary hsr term seikankoyoukyouka: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -22834,7 +25669,7 @@ const block23: SourceText[] = [
   },
   {
     "id": "term.hsr.seikanshikakusui.name",
-    "ja": "星間：四角錐",
+    "ja": "星間構築・四角錐",
     "context": "glossary hsr term seikanshikakusui: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -22854,6 +25689,94 @@ const block23: SourceText[] = [
     "id": "term.hsr.seikanshikakusui.body",
     "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、バリアの耐久値が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term seikanshikakusui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikansendankouzou.name",
+    "ja": "星間構築・剪断構造",
+    "context": "glossary hsr term seikansendankouzou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikansendankouzou.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "context": "glossary hsr term seikansendankouzou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikansendankouzou.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、キャラが与える「反震」ダメージが上がり、隣接する敵にもその一部が及ぶとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term seikansendankouzou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interstellar-construct-inversion-cube.name",
+    "ja": "星間構築・相互立方",
+    "context": "glossary hsr term interstellar-construct-inversion-cube: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interstellar-construct-inversion-cube.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "context": "glossary hsr term interstellar-construct-inversion-cube: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.interstellar-construct-inversion-cube.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[preservation|存護]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、味方の「反震」ダメージの[[crit-rate|会心率]]が20%、[[crit-dmg|会心ダメージ]]が50%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term interstellar-construct-inversion-cube: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[crit-dmg|",
+      "[[crit-rate|",
+      "[[path|",
+      "[[preservation|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.seikanhansayouhigo.name",
+    "ja": "星間構築・反作用庇護",
+    "context": "glossary hsr term seikanhansayouhigo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikanhansayouhigo.summary",
+    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "context": "glossary hsr term seikanhansayouhigo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.seikanhansayouhigo.body",
+    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、ターン終了時、一定の固定確率で自身の最大HPに応じたバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term seikanhansayouhigo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -22892,60 +25815,6 @@ const block23: SourceText[] = [
     ]
   },
   {
-    "id": "term.hsr.seikansendankouzou.name",
-    "ja": "星間：剪断構造",
-    "context": "glossary hsr term seikansendankouzou: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.seikansendankouzou.summary",
-    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
-    "context": "glossary hsr term seikansendankouzou: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.seikansendankouzou.body",
-    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、キャラが与える「反震」ダメージが上がり、隣接する敵にもその一部が及ぶとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary hsr term seikansendankouzou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.seikanhansayouhigo.name",
-    "ja": "星間：反作用庇護",
-    "context": "glossary hsr term seikanhansayouhigo: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.seikanhansayouhigo.summary",
-    "ja": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
-    "context": "glossary hsr term seikanhansayouhigo: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.seikanhansayouhigo.body",
-    "ja": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、ターン終了時、一定の固定確率で自身の最大HPに応じたバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary hsr term seikanhansayouhigo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
     "id": "term.hsr.seikanbiggurottarii.name",
     "ja": "星間ビッグロッタリー",
     "context": "glossary hsr term seikanbiggurottarii: Japanese official term name",
@@ -22971,10 +25840,7 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.hsr.seikanmoujuugotchani.name",
     "ja": "星間猛獣ごっちゃ煮",
@@ -23001,6 +25867,126 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-solemn-breastplate.name",
+    "ja": "聖騎士の厳かな鎧",
+    "context": "glossary hsr term knights-solemn-breastplate: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-solemn-breastplate.summary",
+    "ja": "トンネル遺物「純庭教会の聖騎士」の胴体の部位。",
+    "context": "glossary hsr term knights-solemn-breastplate: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-solemn-breastplate.body",
+    "ja": "トンネル遺物「[[knight-of-purity-palace|純庭教会の聖騎士]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term knights-solemn-breastplate: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[knight-of-purity-palace|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.knights-iron-boots-of-order.name",
+    "ja": "聖騎士の秩序の鉄靴",
+    "context": "glossary hsr term knights-iron-boots-of-order: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-iron-boots-of-order.summary",
+    "ja": "トンネル遺物「純庭教会の聖騎士」の脚部の部位。",
+    "context": "glossary hsr term knights-iron-boots-of-order: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-iron-boots-of-order.body",
+    "ja": "トンネル遺物「[[knight-of-purity-palace|純庭教会の聖騎士]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term knights-iron-boots-of-order: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[knight-of-purity-palace|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.knights-silent-oath-ring.name",
+    "ja": "聖騎士の沈黙の誓いの指輪",
+    "context": "glossary hsr term knights-silent-oath-ring: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-silent-oath-ring.summary",
+    "ja": "トンネル遺物「純庭教会の聖騎士」の手部の部位。",
+    "context": "glossary hsr term knights-silent-oath-ring: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-silent-oath-ring.body",
+    "ja": "トンネル遺物「[[knight-of-purity-palace|純庭教会の聖騎士]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term knights-silent-oath-ring: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[knight-of-purity-palace|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.knights-forgiving-casque.name",
+    "ja": "聖騎士の赦しのヘルム",
+    "context": "glossary hsr term knights-forgiving-casque: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-forgiving-casque.summary",
+    "ja": "トンネル遺物「純庭教会の聖騎士」の頭部の部位。",
+    "context": "glossary hsr term knights-forgiving-casque: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.knights-forgiving-casque.body",
+    "ja": "トンネル遺物「[[knight-of-purity-palace|純庭教会の聖騎士]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term knights-forgiving-casque: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[knight-of-purity-palace|",
+      "[[relic-set-effect|"
+    ]
   },
   {
     "id": "term.hsr.star-rail-special-pass.name",
@@ -23175,7 +26161,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.hsr.eidolon.name",
     "ja": "星魂",
@@ -23814,6 +26803,71 @@ const block24: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.load-striated-cortex.name",
+    "ja": "積載：有線皮質",
+    "context": "glossary hsr term load-striated-cortex: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.load-striated-cortex.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term load-striated-cortex: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.load-striated-cortex.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、全体攻撃のスキルが敵1体にしか当たらなかったとき、本来のダメージの40%に当たる固定ダメージが追加で入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term load-striated-cortex: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.spinal-spur.name",
+    "ja": "脊刺",
+    "context": "glossary hsr term spinal-spur: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.spinal-spur.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term spinal-spur: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.spinal-spur.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[basic-attack|通常攻撃]]の[[crit-rate|会心率]]が24%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term spinal-spur: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[crit-rate|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.scent-alone-stays-true.name",
     "ja": "昔日の香りは今も猶",
     "context": "glossary hsr term scent-alone-stays-true: Japanese official term name",
@@ -23872,6 +26926,38 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.intersegmental-membrane.name",
+    "ja": "節関膜",
+    "context": "glossary hsr term intersegmental-membrane: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.intersegmental-membrane.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term intersegmental-membrane: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.intersegmental-membrane.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、キャラが[[skill-point|SP]]を1使うごとに、1ターンの間受けるダメージが8%減る（2層まで）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term intersegmental-membrane: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
   },
   {
     "id": "term.hsr.setsugen-nandemo-nikomi.name",
@@ -23958,6 +27044,42 @@ const block24: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.tide-of-devastation.name",
+    "ja": "絶滅性潮汐",
+    "context": "glossary hsr term tide-of-devastation: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tide-of-devastation.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "context": "glossary hsr term tide-of-devastation: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tide-of-devastation.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[hp|HP]]の増減が合計40%に達した味方は、[[weakness-break|弱点撃破]]状態の敵を攻撃すると、その攻撃の[[toughness-reduction|削靭値]]の70%分が[[super-break-damage|超撃破ダメージ]]になるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tide-of-devastation: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[super-break-damage|",
+      "[[toughness-reduction|",
+      "[[weakness-break|"
+    ]
+  },
+  {
     "id": "term.hsr.semete-imako-no-ichiji-wo-tomoni.name",
     "ja": "せめて今この一時を共に",
     "context": "glossary hsr term semete-imako-no-ichiji-wo-tomoni: Japanese official term name",
@@ -23965,10 +27087,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.hsr.semete-imako-no-ichiji-wo-tomoni.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -24014,6 +27133,129 @@ const block25: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.pioneers-lacuna-compass.name",
+    "ja": "先駆者の虚極コンパス",
+    "context": "glossary hsr term pioneers-lacuna-compass: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pioneers-lacuna-compass.summary",
+    "ja": "トンネル遺物「死水に潜る先駆者」の手部の部位。",
+    "context": "glossary hsr term pioneers-lacuna-compass: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pioneers-lacuna-compass.body",
+    "ja": "トンネル遺物「[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pioneers-lacuna-compass: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[pioneer-diver-of-dead-waters|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.pioneers-heatproof-shell.name",
+    "ja": "先駆者の断熱ヘルメット",
+    "context": "glossary hsr term pioneers-heatproof-shell: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block28: SourceText[] = [
+  {
+    "id": "term.hsr.pioneers-heatproof-shell.summary",
+    "ja": "トンネル遺物「死水に潜る先駆者」の頭部の部位。",
+    "context": "glossary hsr term pioneers-heatproof-shell: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pioneers-heatproof-shell.body",
+    "ja": "トンネル遺物「[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pioneers-heatproof-shell: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[pioneer-diver-of-dead-waters|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.pioneers-starfaring-anchor.name",
+    "ja": "先駆者の星に泊まるアンカー",
+    "context": "glossary hsr term pioneers-starfaring-anchor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pioneers-starfaring-anchor.summary",
+    "ja": "トンネル遺物「死水に潜る先駆者」の脚部の部位。",
+    "context": "glossary hsr term pioneers-starfaring-anchor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pioneers-starfaring-anchor.body",
+    "ja": "トンネル遺物「[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pioneers-starfaring-anchor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[pioneer-diver-of-dead-waters|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.pioneers-sealed-lead-apron.name",
+    "ja": "先駆者の密閉された鉛の潜水服",
+    "context": "glossary hsr term pioneers-sealed-lead-apron: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pioneers-sealed-lead-apron.summary",
+    "ja": "トンネル遺物「死水に潜る先駆者」の胴体の部位。",
+    "context": "glossary hsr term pioneers-sealed-lead-apron: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pioneers-sealed-lead-apron.body",
+    "ja": "トンネル遺物「[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pioneers-sealed-lead-apron: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[pioneer-diver-of-dead-waters|",
+      "[[relic-set-effect|"
     ]
   },
   {
@@ -24863,6 +28105,39 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.arboreal-volley.name",
+    "ja": "桑弧蓬矢",
+    "context": "glossary hsr term arboreal-volley: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arboreal-volley.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "context": "glossary hsr term arboreal-volley: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.arboreal-volley.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[the-hunt|巡狩]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラのターンが来るたびに、[[energy|EP]]が4回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term arboreal-volley: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[energy|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[the-hunt|"
+    ]
+  },
+  {
     "id": "term.hsr.murata-graphia-founding-artist.name",
     "ja": "創始の絵師、無量塔グラフィエ",
     "context": "glossary hsr term murata-graphia-founding-artist: Japanese official term name",
@@ -24879,7 +28154,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.hsr.murata-graphia-founding-artist.body",
     "ja": "幻造種の一種で、ボスとして登場する。弱点は炎・雷・量子。物理・氷・風・虚数属性への耐性を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24935,10 +28213,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.hsr.engine-of-creation-improvement-plan.body",
     "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。造物エンジンの修繕計画を本格的に論じた文書。はるか先の未来まで見据えている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25216,6 +28491,39 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.exemplary-conduct.name",
+    "ja": "『素行満点』",
+    "context": "glossary hsr term exemplary-conduct: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.exemplary-conduct.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term exemplary-conduct: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.exemplary-conduct.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、持っている「[[elation|愉悦]]」の[[blessing|祝福]]1個ごとに[[follow-up-attack|追加攻撃]]ダメージが9%上がり、最大6個分まで重なるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term exemplary-conduct: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.admonition-from-ancestors.name",
     "ja": "祖先の訓戒",
     "context": "glossary hsr term admonition-from-ancestors: Japanese official term name",
@@ -25302,6 +28610,126 @@ const block26: SourceText[] = [
       "[[light-cone]]",
       "[[path|",
       "[[ultimate]]"
+    ]
+  },
+  {
+    "id": "term.hsr.eagles-quilted-puttees.name",
+    "ja": "空飛ぶ鷹の羽毛バンド",
+    "context": "glossary hsr term eagles-quilted-puttees: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-quilted-puttees.summary",
+    "ja": "トンネル遺物「昼夜の狭間を翔ける鷹」の脚部の部位。",
+    "context": "glossary hsr term eagles-quilted-puttees: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-quilted-puttees.body",
+    "ja": "トンネル遺物「[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term eagles-quilted-puttees: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eagle-of-twilight-line|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.eagles-soaring-ring.name",
+    "ja": "空飛ぶ鷹の双翼指輪",
+    "context": "glossary hsr term eagles-soaring-ring: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-soaring-ring.summary",
+    "ja": "トンネル遺物「昼夜の狭間を翔ける鷹」の手部の部位。",
+    "context": "glossary hsr term eagles-soaring-ring: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-soaring-ring.body",
+    "ja": "トンネル遺物「[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term eagles-soaring-ring: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eagle-of-twilight-line|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.eagles-beaked-helmet.name",
+    "ja": "空飛ぶ鷹の長嘴ヘルメット",
+    "context": "glossary hsr term eagles-beaked-helmet: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-beaked-helmet.summary",
+    "ja": "トンネル遺物「昼夜の狭間を翔ける鷹」の頭部の部位。",
+    "context": "glossary hsr term eagles-beaked-helmet: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-beaked-helmet.body",
+    "ja": "トンネル遺物「[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term eagles-beaked-helmet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eagle-of-twilight-line|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.eagles-winged-suit-harness.name",
+    "ja": "空飛ぶ鷹の翼装ベルト",
+    "context": "glossary hsr term eagles-winged-suit-harness: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-winged-suit-harness.summary",
+    "ja": "トンネル遺物「昼夜の狭間を翔ける鷹」の胴体の部位。",
+    "context": "glossary hsr term eagles-winged-suit-harness: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.eagles-winged-suit-harness.body",
+    "ja": "トンネル遺物「[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term eagles-winged-suit-harness: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eagle-of-twilight-line|",
+      "[[relic-set-effect|"
     ]
   },
   {
@@ -25615,7 +29043,7 @@ const block26: SourceText[] = [
   },
   {
     "id": "term.hsr.taikenienaihimitu.name",
-    "ja": "体験：言えない秘密",
+    "ja": "体験：言えない恥",
     "context": "glossary hsr term taikenienaihimitu: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -25693,7 +29121,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.hsr.taikenzyousyounosigeki.name",
     "ja": "体験：上昇の刺激",
@@ -25803,6 +29234,39 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.experience-chronic-ruin.name",
+    "ja": "体験：不治の苦痛",
+    "context": "glossary hsr term experience-chronic-ruin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.experience-chronic-ruin.summary",
+    "ja": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "context": "glossary hsr term experience-chronic-ruin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.experience-chronic-ruin.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[remembrance|記憶]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、敵が[[frozen|凍結]]に抵抗する確率が30%下がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term experience-chronic-ruin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[frozen|",
+      "[[path|",
+      "[[remembrance|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.taikenyamainoitami.name",
     "ja": "体験：病の苛み",
     "context": "glossary hsr term taikenyamainoitami: Japanese official term name",
@@ -25884,10 +29348,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.hsr.daikoukunoseikatsuruuru.name",
     "ja": "大鉱区の生活ルール",
@@ -25943,6 +29404,36 @@ const block27: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.grand-dukes-robe-of-grace.name",
+    "ja": "大公の恩恵のロングジャケット",
+    "context": "glossary hsr term grand-dukes-robe-of-grace: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-robe-of-grace.summary",
+    "ja": "トンネル遺物「灰燼を燃やし尽くす大公」の胴体の部位。",
+    "context": "glossary hsr term grand-dukes-robe-of-grace: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-robe-of-grace.body",
+    "ja": "トンネル遺物「[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term grand-dukes-robe-of-grace: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[the-ashblazing-grand-duke|"
+    ]
+  },
+  {
     "id": "term.hsr.dahaos-diary.name",
     "ja": "大毫の日記",
     "context": "glossary hsr term dahaos-diary: Japanese official term name",
@@ -25974,6 +29465,96 @@ const block27: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.grand-dukes-gloves-of-fieryfur.name",
+    "ja": "大公の炎の手袋",
+    "context": "glossary hsr term grand-dukes-gloves-of-fieryfur: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-gloves-of-fieryfur.summary",
+    "ja": "トンネル遺物「灰燼を燃やし尽くす大公」の手部の部位。",
+    "context": "glossary hsr term grand-dukes-gloves-of-fieryfur: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-gloves-of-fieryfur.body",
+    "ja": "トンネル遺物「[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term grand-dukes-gloves-of-fieryfur: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[the-ashblazing-grand-duke|"
+    ]
+  },
+  {
+    "id": "term.hsr.grand-dukes-crown-of-netherflame.name",
+    "ja": "大公の冥焔の冠",
+    "context": "glossary hsr term grand-dukes-crown-of-netherflame: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-crown-of-netherflame.summary",
+    "ja": "トンネル遺物「灰燼を燃やし尽くす大公」の頭部の部位。",
+    "context": "glossary hsr term grand-dukes-crown-of-netherflame: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-crown-of-netherflame.body",
+    "ja": "トンネル遺物「[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term grand-dukes-crown-of-netherflame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[the-ashblazing-grand-duke|"
+    ]
+  },
+  {
+    "id": "term.hsr.grand-dukes-ceremonial-boots.name",
+    "ja": "大公の優雅なブーツ",
+    "context": "glossary hsr term grand-dukes-ceremonial-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-ceremonial-boots.summary",
+    "ja": "トンネル遺物「灰燼を燃やし尽くす大公」の脚部の部位。",
+    "context": "glossary hsr term grand-dukes-ceremonial-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.grand-dukes-ceremonial-boots.body",
+    "ja": "トンネル遺物「[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term grand-dukes-ceremonial-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[the-ashblazing-grand-duke|"
+    ]
+  },
+  {
     "id": "term.hsr.echoes-of-antiquity-a-grand-overview-of.name",
     "ja": "太古からの響き・仙舟伝統芸能大全",
     "context": "glossary hsr term echoes-of-antiquity-a-grand-overview-of: Japanese official term name",
@@ -26001,6 +29582,38 @@ const block27: SourceText[] = [
     "protectedTokens": [
       "[[outworlders|",
       "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.metabolic-cavity.name",
+    "ja": "代謝腔",
+    "context": "glossary hsr term metabolic-cavity: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.metabolic-cavity.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term metabolic-cavity: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.metabolic-cavity.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、「胞子」が1個破裂するたびに、[[hp|HP]]の割合が最も低いキャラが最大HPの10%分回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term metabolic-cavity: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -26472,7 +30085,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.hsr.incineration-shadewalker.summary",
     "ja": "氷・風・虚数が弱点の通常エネミー。",
@@ -26850,10 +30466,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.hsr.suppressing-edict.summary",
     "ja": "キャラクターの昇格に使う★4素材。",
@@ -27135,6 +30748,40 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.invitation-to-a-beheading-weeping.name",
+    "ja": "『断頭台への招待・不正と涙』",
+    "context": "glossary hsr term invitation-to-a-beheading-weeping: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.invitation-to-a-beheading-weeping.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "context": "glossary hsr term invitation-to-a-beheading-weeping: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.invitation-to-a-beheading-weeping.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[follow-up-attack|追加攻撃]]をした敵の[[action-order|行動順]]が25%遅れる。敵のターンごとに2回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term invitation-to-a-beheading-weeping: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[action-order|",
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.tanpakumai.name",
     "ja": "タンパク米",
     "context": "glossary hsr term tanpakumai: Japanese official term name",
@@ -27330,6 +30977,39 @@ const block28: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.candle-of-delayed-diffraction.name",
+    "ja": "遅延回折の燭光",
+    "context": "glossary hsr term candle-of-delayed-diffraction: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.candle-of-delayed-diffraction.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term candle-of-delayed-diffraction: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.candle-of-delayed-diffraction.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、全体攻撃のスキルを使った後、2ターンの間[[attack|攻撃力]]が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term candle-of-delayed-diffraction: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.tikakunokabe.name",
     "ja": "知覚の壁",
     "context": "glossary hsr term tikakunokabe: Japanese official term name",
@@ -27373,7 +31053,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.hsr.underground-encyclopedia-plants-and.body",
     "ja": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。[[underworld|下層部]]の植物の生態をまとめた研究報告。紹介される植物の多くは食べられないか味が悪く、一部の項目には調理法も書かれている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27746,6 +31429,160 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.champions-headgear.name",
+    "ja": "チャンピオンの王冠ヘッドギア",
+    "context": "glossary hsr term champions-headgear: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-headgear.summary",
+    "ja": "トンネル遺物「成り上がりチャンピオン」の頭部の部位。",
+    "context": "glossary hsr term champions-headgear: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-headgear.body",
+    "ja": "トンネル遺物「[[champion-of-streetwise-boxing|成り上がりチャンピオン]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term champions-headgear: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[champion-of-streetwise-boxing|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.champions-fleetfoot-boots.name",
+    "ja": "チャンピオンの弧歩シューズ",
+    "context": "glossary hsr term champions-fleetfoot-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-fleetfoot-boots.summary",
+    "ja": "トンネル遺物「成り上がりチャンピオン」の脚部の部位。",
+    "context": "glossary hsr term champions-fleetfoot-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-fleetfoot-boots.body",
+    "ja": "トンネル遺物「[[champion-of-streetwise-boxing|成り上がりチャンピオン]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term champions-fleetfoot-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[champion-of-streetwise-boxing|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.champions-heavy-gloves.name",
+    "ja": "チャンピオンの重砲グローブ",
+    "context": "glossary hsr term champions-heavy-gloves: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-heavy-gloves.summary",
+    "ja": "トンネル遺物「成り上がりチャンピオン」の手部の部位。",
+    "context": "glossary hsr term champions-heavy-gloves: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-heavy-gloves.body",
+    "ja": "トンネル遺物「[[champion-of-streetwise-boxing|成り上がりチャンピオン]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term champions-heavy-gloves: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[champion-of-streetwise-boxing|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.champions-chest-guard.name",
+    "ja": "チャンピオンのチェストガード",
+    "context": "glossary hsr term champions-chest-guard: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-chest-guard.summary",
+    "ja": "トンネル遺物「成り上がりチャンピオン」の胴体の部位。",
+    "context": "glossary hsr term champions-chest-guard: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-chest-guard.body",
+    "ja": "トンネル遺物「[[champion-of-streetwise-boxing|成り上がりチャンピオン]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term champions-chest-guard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[champion-of-streetwise-boxing|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.champions-dinner-cats-cradle.name",
+    "ja": "『チャンピオンのディナー・猫のゆりかご』",
+    "context": "glossary hsr term champions-dinner-cats-cradle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-dinner-cats-cradle.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "context": "glossary hsr term champions-dinner-cats-cradle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.champions-dinner-cats-cradle.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[ultimate|必殺技]]でダメージを与えると[[follow-up-attack|追加攻撃]]を行ったものとして扱われ、追加攻撃ダメージも15%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term champions-dinner-cats-cradle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.healing.name",
     "ja": "治癒",
     "context": "glossary hsr term healing: Japanese official term name",
@@ -27819,10 +31656,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.hsr.chyuutetsunogiayubiwa.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「速度」系のセプターを1台獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -28210,7 +32044,10 @@ const block29: SourceText[] = [
       "[[light-cone]]",
       "[[path|"
     ]
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.hsr.butterfly-shadows-special-issue-the-ten.name",
     "ja": "『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳",
@@ -28806,10 +32643,7 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.hsr.fallen-star-anchorage.name",
     "ja": "墜星の出航地",
@@ -29198,7 +33032,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.hsr.annotations-from-ode-to-reignbow-path.summary",
     "ja": "英雄「帝弓」の生涯を描いた叙事詩の注釈。",
@@ -29268,6 +33105,33 @@ const block30: SourceText[] = [
     "id": "term.hsr.teiseinozomebakyuusouwoseisu.body",
     "ja": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★3）。補助資料では、ターンが回ってくるたびに「会心」が1層累積し、会心率が上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary hsr term teiseinozomebakyuusouwoseisu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tonzoutekisyuumatu.name",
+    "ja": "逓増的終末",
+    "context": "glossary hsr term tonzoutekisyuumatu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tonzoutekisyuumatu.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "context": "glossary hsr term tonzoutekisyuumatu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tonzoutekisyuumatu.body",
+    "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を受けた時、「戦意」効果1層につき攻撃者に付加ダメージを与えるとされる。このダメージで敵を倒すことはできないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tonzoutekisyuumatu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -29444,6 +33308,126 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-silvery-armor.name",
+    "ja": "鉄騎の銀影アーマー",
+    "context": "glossary hsr term iron-cavalrys-silvery-armor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-silvery-armor.summary",
+    "ja": "トンネル遺物「蝗害を一掃せし鉄騎」の胴体の部位。",
+    "context": "glossary hsr term iron-cavalrys-silvery-armor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-silvery-armor.body",
+    "ja": "トンネル遺物「[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term iron-cavalrys-silvery-armor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[iron-cavalry-against-the-scourge|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-homing-helm.name",
+    "ja": "鉄騎の索敵用ヘルム",
+    "context": "glossary hsr term iron-cavalrys-homing-helm: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-homing-helm.summary",
+    "ja": "トンネル遺物「蝗害を一掃せし鉄騎」の頭部の部位。",
+    "context": "glossary hsr term iron-cavalrys-homing-helm: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-homing-helm.body",
+    "ja": "トンネル遺物「[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term iron-cavalrys-homing-helm: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[iron-cavalry-against-the-scourge|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-skywalk-greaves.name",
+    "ja": "鉄騎の飛翔グリーブ",
+    "context": "glossary hsr term iron-cavalrys-skywalk-greaves: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-skywalk-greaves.summary",
+    "ja": "トンネル遺物「蝗害を一掃せし鉄騎」の脚部の部位。",
+    "context": "glossary hsr term iron-cavalrys-skywalk-greaves: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-skywalk-greaves.body",
+    "ja": "トンネル遺物「[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term iron-cavalrys-skywalk-greaves: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[iron-cavalry-against-the-scourge|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-crushing-wristguard.name",
+    "ja": "鉄騎の粉砕アーム",
+    "context": "glossary hsr term iron-cavalrys-crushing-wristguard: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-crushing-wristguard.summary",
+    "ja": "トンネル遺物「蝗害を一掃せし鉄騎」の手部の部位。",
+    "context": "glossary hsr term iron-cavalrys-crushing-wristguard: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.iron-cavalrys-crushing-wristguard.body",
+    "ja": "トンネル遺物「[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term iron-cavalrys-crushing-wristguard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[iron-cavalry-against-the-scourge|",
+      "[[relic-set-effect|"
+    ]
   },
   {
     "id": "term.hsr.tetsumado-bodisoopu.name",
@@ -29771,10 +33755,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.hsr.genius-society-research-results.summary",
     "ja": "天才クラブ各メンバーの成果を論じた手稿。",
@@ -29887,6 +33868,126 @@ const block31: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.geniuss-gravity-walker.name",
+    "ja": "天才の引力漫歩",
+    "context": "glossary hsr term geniuss-gravity-walker: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-gravity-walker.summary",
+    "ja": "トンネル遺物「星の如く輝く天才」の脚部の部位。",
+    "context": "glossary hsr term geniuss-gravity-walker: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-gravity-walker.body",
+    "ja": "トンネル遺物「[[genius-of-brilliant-stars|星の如く輝く天才]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term geniuss-gravity-walker: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[genius-of-brilliant-stars|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.geniuss-frequency-catcher.name",
+    "ja": "天才の周波数変動キャッチャー",
+    "context": "glossary hsr term geniuss-frequency-catcher: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-frequency-catcher.summary",
+    "ja": "トンネル遺物「星の如く輝く天才」の手部の部位。",
+    "context": "glossary hsr term geniuss-frequency-catcher: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-frequency-catcher.body",
+    "ja": "トンネル遺物「[[genius-of-brilliant-stars|星の如く輝く天才]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term geniuss-frequency-catcher: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[genius-of-brilliant-stars|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.geniuss-ultraremote-sensing-visor.name",
+    "ja": "天才の超距離センシング",
+    "context": "glossary hsr term geniuss-ultraremote-sensing-visor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-ultraremote-sensing-visor.summary",
+    "ja": "トンネル遺物「星の如く輝く天才」の頭部の部位。",
+    "context": "glossary hsr term geniuss-ultraremote-sensing-visor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-ultraremote-sensing-visor.body",
+    "ja": "トンネル遺物「[[genius-of-brilliant-stars|星の如く輝く天才]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term geniuss-ultraremote-sensing-visor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[genius-of-brilliant-stars|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.geniuss-metafield-suit.name",
+    "ja": "天才のメタバース深潜",
+    "context": "glossary hsr term geniuss-metafield-suit: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-metafield-suit.summary",
+    "ja": "トンネル遺物「星の如く輝く天才」の胴体の部位。",
+    "context": "glossary hsr term geniuss-metafield-suit: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.geniuss-metafield-suit.body",
+    "ja": "トンネル遺物「[[genius-of-brilliant-stars|星の如く輝く天才]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term geniuss-metafield-suit: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[genius-of-brilliant-stars|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
     "id": "term.hsr.tenshigatashyasaihakkouki.name",
     "ja": "天使型謝債発行機",
     "context": "glossary hsr term tenshigatashyasaihakkouki: Japanese official term name",
@@ -29903,7 +34004,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.hsr.tenshigatashyasaihakkouki.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利しても宇宙の欠片を獲得できなくなるが、効果を5回発動すると壊れて所持する宇宙の欠片が倍になるとされる。入手方法は謝債発行機イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30651,6 +34755,40 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.ring-of-bent-wires.name",
+    "ja": "導線が取り巻く指輪",
+    "context": "glossary hsr term ring-of-bent-wires: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ring-of-bent-wires.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term ring-of-bent-wires: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.ring-of-bent-wires.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[ultimate|必殺技]]の[[crit-rate|会心率]]が18%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term ring-of-bent-wires: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[crit-rate|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.touzokukoukokutaria.name",
     "ja": "盗賊公国タリア",
     "context": "glossary hsr term touzokukoukokutaria: Japanese official term name",
@@ -30676,6 +34814,40 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.back-to-the-lighthouse.name",
+    "ja": "『灯台へ戻ろう』",
+    "context": "glossary hsr term back-to-the-lighthouse: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.back-to-the-lighthouse.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term back-to-the-lighthouse: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.back-to-the-lighthouse.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[follow-up-attack|追加攻撃]]でダメージを与えると、[[energy-regeneration-rate|EP回復効率]]が24%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term back-to-the-lighthouse: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[energy-regeneration-rate|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.mediation.name",
@@ -30725,10 +34897,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.hsr.echoing-wail.body",
     "ja": "育成に使う★3素材。均衡Lv.2に達した後、暗黒の潮の造物のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30798,7 +34967,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.hsr.hidden-shadow.name",
     "ja": "匿影",
@@ -30889,6 +35061,130 @@ const block32: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.clockwork-apple.name",
+    "ja": "『時計仕掛けのリンゴ』",
+    "context": "glossary hsr term clockwork-apple: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.clockwork-apple.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term clockwork-apple: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.clockwork-apple.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[follow-up-attack|追加攻撃]]の後、1ターンの間[[speed|速度]]が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term clockwork-apple: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[speed|"
+    ]
+  },
+  {
+    "id": "term.hsr.watchmakers-fortuitous-wristwatch.name",
+    "ja": "時計屋の運を引き寄せる腕時計",
+    "context": "glossary hsr term watchmakers-fortuitous-wristwatch: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-fortuitous-wristwatch.summary",
+    "ja": "トンネル遺物「夢を弄ぶ時計屋」の手部の部位。",
+    "context": "glossary hsr term watchmakers-fortuitous-wristwatch: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-fortuitous-wristwatch.body",
+    "ja": "トンネル遺物「[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term watchmakers-fortuitous-wristwatch: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[watchmaker-master-of-dream-machinations|"
+    ]
+  },
+  {
+    "id": "term.hsr.watchmakers-dream-concealing-dress-shoes.name",
+    "ja": "時計屋の隠された夢の革靴",
+    "context": "glossary hsr term watchmakers-dream-concealing-dress-shoes: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-dream-concealing-dress-shoes.summary",
+    "ja": "トンネル遺物「夢を弄ぶ時計屋」の脚部の部位。",
+    "context": "glossary hsr term watchmakers-dream-concealing-dress-shoes: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-dream-concealing-dress-shoes.body",
+    "ja": "トンネル遺物「[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term watchmakers-dream-concealing-dress-shoes: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[watchmaker-master-of-dream-machinations|"
+    ]
+  },
+  {
+    "id": "term.hsr.watchmakers-illusory-formal-suit.name",
+    "ja": "時計屋の虚空礼服",
+    "context": "glossary hsr term watchmakers-illusory-formal-suit: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-illusory-formal-suit.summary",
+    "ja": "トンネル遺物「夢を弄ぶ時計屋」の胴体の部位。",
+    "context": "glossary hsr term watchmakers-illusory-formal-suit: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-illusory-formal-suit.body",
+    "ja": "トンネル遺物「[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term watchmakers-illusory-formal-suit: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[watchmaker-master-of-dream-machinations|"
+    ]
+  },
+  {
     "id": "term.hsr.clockwork-inspiration-notebook.name",
     "ja": "時計屋のひらめき手帳",
     "context": "glossary hsr term clockwork-inspiration-notebook: Japanese official term name",
@@ -30914,6 +35210,36 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-telescoping-lens.name",
+    "ja": "時計屋の望遠レンズ",
+    "context": "glossary hsr term watchmakers-telescoping-lens: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-telescoping-lens.summary",
+    "ja": "トンネル遺物「夢を弄ぶ時計屋」の頭部の部位。",
+    "context": "glossary hsr term watchmakers-telescoping-lens: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.watchmakers-telescoping-lens.body",
+    "ja": "トンネル遺物「[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term watchmakers-telescoping-lens: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[watchmaker-master-of-dream-machinations|"
+    ]
   },
   {
     "id": "term.hsr.tokenai-rippoutai-pazuru.name",
@@ -31031,6 +35357,39 @@ const block32: SourceText[] = [
       "[[hp|",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.cleft-singularity.name",
+    "ja": "突発的特異点",
+    "context": "glossary hsr term cleft-singularity: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cleft-singularity.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term cleft-singularity: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.cleft-singularity.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラの[[break-effect|撃破特効]]が50%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term cleft-singularity: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[break-effect|",
+      "[[destruction|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -31523,33 +35882,6 @@ const block32: SourceText[] = [
     "protectedTokens": []
   },
   {
-    "id": "term.hsr.tonzoutekisyuumatu.name",
-    "ja": "遁増的終末",
-    "context": "glossary hsr term tonzoutekisyuumatu: Japanese official term name",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.tonzoutekisyuumatu.summary",
-    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
-    "context": "glossary hsr term tonzoutekisyuumatu: one-sentence summary shown in the list and link hints",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
-    "id": "term.hsr.tonzoutekisyuumatu.body",
-    "ja": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を受けた時、「戦意」効果1層につき攻撃者に付加ダメージを与えるとされる。このダメージで敵を倒すことはできないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "context": "glossary hsr term tonzoutekisyuumatu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
-    "audience": "public",
-    "placeholders": {},
-    "dependencies": [],
-    "protectedTokens": []
-  },
-  {
     "id": "term.hsr.nightingale-family.name",
     "ja": "ナイトインゲール家",
     "context": "glossary hsr term nightingale-family: Japanese official term name",
@@ -31613,7 +35945,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.hsr.dreamjolt-troupes-birdskull.summary",
     "ja": "雷・虚数が弱点の通常エネミー。",
@@ -31685,10 +36020,7 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.hsr.dreamjolt-troupes-winder-goon.name",
     "ja": "ナイトメア劇団・ゼンマイ暴徒",
@@ -31892,6 +36224,39 @@ const block33: SourceText[] = [
       "[[hp]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.just-keep-on-crying.name",
+    "ja": "『流れよ汝が涙』",
+    "context": "glossary hsr term just-keep-on-crying: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.just-keep-on-crying.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term just-keep-on-crying: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.just-keep-on-crying.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、敵は別[[element|属性]]の「後味」ダメージを受けるたびに受けるダメージが8%増え、次の行動が終わるまで続くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term just-keep-on-crying: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[element|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -32307,6 +36672,39 @@ const block33: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.mudra-of-blessing.name",
+    "ja": "若の罪福、皆に施願を",
+    "context": "glossary hsr term mudra-of-blessing: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mudra-of-blessing.summary",
+    "ja": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "context": "glossary hsr term mudra-of-blessing: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mudra-of-blessing.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[abundance|豊穣]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、キャラのターンが来るたびに、残り[[hp|HP]]の60%に当たる量の「珠露」がたまるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mudra-of-blessing: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[abundance|",
+      "[[blessing|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.nowhere-to-run.name",
     "ja": "逃げ場なし",
     "context": "glossary hsr term nowhere-to-run: Japanese official term name",
@@ -32530,7 +36928,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.hsr.nyuumakikoutousotsusangei.body",
     "ja": "敵対種の一つ。補助資料では通常に分類される。掲載された[[enemy-weakness|弱点属性]]は風・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -32675,10 +37076,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.hsr.nous.summary",
     "ja": "「知恵」の運命を司る星神。",
@@ -32922,6 +37320,38 @@ const block34: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.fungal-pustule.name",
+    "ja": "膿菌",
+    "context": "glossary hsr term fungal-pustule: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fungal-pustule.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term fungal-pustule: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.fungal-pustule.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、キャラが[[skill-point|SP]]を1回復するたびに、ランダムな敵2体に「胞子」が1個付くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term fungal-pustule: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
+  },
+  {
     "id": "term.hsr.condensed-aether.name",
     "ja": "濃縮エーテル",
     "context": "glossary hsr term condensed-aether: Japanese official term name",
@@ -33061,7 +37491,7 @@ const block34: SourceText[] = [
   },
   {
     "id": "term.hsr.haikogekikyo.name",
-    "ja": "背狐撃虚",
+    "ja": "背孤撃虚",
     "context": "glossary hsr term haikogekikyo: Japanese official term name",
     "audience": "public",
     "placeholders": {},
@@ -33166,6 +37596,126 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-desert-terminal.name",
+    "ja": "廃土客の荒涼端末",
+    "context": "glossary hsr term wastelanders-desert-terminal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-desert-terminal.summary",
+    "ja": "トンネル遺物「荒地で盗みを働く廃土客」の手部の部位。",
+    "context": "glossary hsr term wastelanders-desert-terminal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-desert-terminal.body",
+    "ja": "トンネル遺物「[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term wastelanders-desert-terminal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[wastelander-of-banditry-desert|"
+    ]
+  },
+  {
+    "id": "term.hsr.wastelanders-breathing-mask.name",
+    "ja": "廃土客の呼吸マスク",
+    "context": "glossary hsr term wastelanders-breathing-mask: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-breathing-mask.summary",
+    "ja": "トンネル遺物「荒地で盗みを働く廃土客」の頭部の部位。",
+    "context": "glossary hsr term wastelanders-breathing-mask: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-breathing-mask.body",
+    "ja": "トンネル遺物「[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term wastelanders-breathing-mask: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[wastelander-of-banditry-desert|"
+    ]
+  },
+  {
+    "id": "term.hsr.wastelanders-friar-robe.name",
+    "ja": "廃土客の修道服",
+    "context": "glossary hsr term wastelanders-friar-robe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-friar-robe.summary",
+    "ja": "トンネル遺物「荒地で盗みを働く廃土客」の胴体の部位。",
+    "context": "glossary hsr term wastelanders-friar-robe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-friar-robe.body",
+    "ja": "トンネル遺物「[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term wastelanders-friar-robe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[wastelander-of-banditry-desert|"
+    ]
+  },
+  {
+    "id": "term.hsr.wastelanders-powered-greaves.name",
+    "ja": "廃土客の動力腿甲",
+    "context": "glossary hsr term wastelanders-powered-greaves: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-powered-greaves.summary",
+    "ja": "トンネル遺物「荒地で盗みを働く廃土客」の脚部の部位。",
+    "context": "glossary hsr term wastelanders-powered-greaves: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.wastelanders-powered-greaves.body",
+    "ja": "トンネル遺物「[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term wastelanders-powered-greaves: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[relic-set-effect|",
+      "[[wastelander-of-banditry-desert|"
+    ]
   },
   {
     "id": "term.hsr.painappuru.name",
@@ -33335,7 +37885,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.hsr.hakarishirenaihako.name",
     "ja": "計り知れない匣",
@@ -33576,6 +38129,39 @@ const block34: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.throne-of-engaged-gears.name",
+    "ja": "歯車が組合う王座",
+    "context": "glossary hsr term throne-of-engaged-gears: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.throne-of-engaged-gears.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term throne-of-engaged-gears: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.throne-of-engaged-gears.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、持っている「[[erudition|知恵]]」の[[blessing|祝福]]1個ごとに[[ultimate|必殺技]]ダメージが7%上がり、最大6個分まで重なるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term throne-of-engaged-gears: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.hakonihaittahito.name",
     "ja": "箱に入った人",
     "context": "glossary hsr term hakonihaittahito: Japanese official term name",
@@ -33619,10 +38205,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.hsr.shattered-blade.body",
     "ja": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「[[storage-zone]]」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33868,6 +38451,40 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.platinum-age.name",
+    "ja": "『白金時代』",
+    "context": "glossary hsr term platinum-age: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.platinum-age.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term platinum-age: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.platinum-age.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[follow-up-attack|追加攻撃]]の後、1ターンの間[[defense|防御力]]が40%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term platinum-age: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[defense|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.back-to-the-future.name",
@@ -34241,7 +38858,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.hsr.buff-removal.summary",
     "ja": "敵が持つバフを取り除く効果。",
@@ -34375,6 +38995,38 @@ const block35: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemy-weakness|"
+    ]
+  },
+  {
+    "id": "term.hsr.path-through-the-woods.name",
+    "ja": "林の中の小道",
+    "context": "glossary hsr term path-through-the-woods: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.path-through-the-woods.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "context": "glossary hsr term path-through-the-woods: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.path-through-the-woods.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[nihility|虚無]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、戦闘に入った敵に「懐疑」が30層付くとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term path-through-the-woods: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[nihility|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -34570,10 +39222,7 @@ const block35: SourceText[] = [
     "protectedTokens": [
       "[[jarilo-vi|"
     ]
-  }
-];
-
-const block36: SourceText[] = [
+  },
   {
     "id": "term.hsr.harmonious-choir-the-great-septimus.name",
     "ja": "「ハルモニア聖歌隊」ディエス・ドミニ",
@@ -35133,7 +39782,10 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.hsr.hankyoukouonnaegigasodatuodori.body",
     "ja": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -35252,6 +39904,39 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.resonance-formation-memetic-inversion.name",
+    "ja": "反響構音：ミーム遡及",
+    "context": "glossary hsr term resonance-formation-memetic-inversion: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-formation-memetic-inversion.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-formation-memetic-inversion: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-formation-memetic-inversion.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、敵が現れるたびに、運命の反響のRPが全キャラの最大[[energy|EP]]合計の5%分回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-formation-memetic-inversion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[energy|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.hankyoukouonmuyonehan.name",
     "ja": "反響構音：無余涅槃",
     "context": "glossary hsr term hankyoukouonmuyonehan: Japanese official term name",
@@ -35279,6 +39964,41 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.resonance-formation-melt-core.name",
+    "ja": "反響構音：メルトダウン",
+    "context": "glossary hsr term resonance-formation-melt-core: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-formation-melt-core.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-formation-melt-core: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-formation-melt-core.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、「シナプス共鳴」中の敵が[[ultimate|必殺技]]を受けると、最大[[hp|HP]]が最も高い敵へのダメージの基礎値が[[attack|攻撃力]]の50%分増えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-formation-melt-core: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[erudition|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.hankyoukouonmouippon.name",
     "ja": "反響構音：もう1本",
     "context": "glossary hsr term hankyoukouonmouippon: Japanese official term name",
@@ -35304,6 +40024,38 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-formation-chain-contagion.name",
+    "ja": "反響構音：連帯伝染",
+    "context": "glossary hsr term resonance-formation-chain-contagion: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-formation-chain-contagion.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-formation-chain-contagion: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-formation-chain-contagion.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、「シナプス共鳴」中の敵が倒されると、その効果がさらに2回発動するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-formation-chain-contagion: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.hankyou-kousaku.name",
@@ -35482,10 +40234,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.hsr.hankyoukousakukaginotouchi.summary",
     "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
@@ -35503,6 +40252,38 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-condensation-cavity.name",
+    "ja": "反響交錯：凝縮腔体",
+    "context": "glossary hsr term resonance-interplay-condensation-cavity: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-condensation-cavity.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-interplay-condensation-cavity: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-condensation-cavity.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、「変成」状態のキャラは[[frozen|凍結]]中の敵への与ダメージが20%上がり、攻撃が当たると10%の基礎確率で敵を1ターン凍結させるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-interplay-condensation-cavity: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[frozen|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.hankyoukousakukyoufutosenritsu.name",
@@ -35557,6 +40338,39 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-adherent-microbial.name",
+    "ja": "反響交錯：菌膜付着",
+    "context": "glossary hsr term resonance-interplay-adherent-microbial: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-adherent-microbial.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-interplay-adherent-microbial: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-adherent-microbial.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、運命の反響の発動時、選んだ味方1人が最大[[hp|HP]]の60%に当たる[[shield|バリア]]を3ターン得るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-interplay-adherent-microbial: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[hp|",
+      "[[path|",
+      "[[shield|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.hankyoukousakukoahoukai.name",
@@ -35856,6 +40670,39 @@ const block37: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.resonance-interplay-data-reinforcement.name",
+    "ja": "反響交錯：セキュリティ強化",
+    "context": "glossary hsr term resonance-interplay-data-reinforcement: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-data-reinforcement.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-interplay-data-reinforcement: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-data-reinforcement.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[weakness-break|弱点撃破]]状態の敵は、攻撃を受けても「シナプス共鳴」の回数が減らない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-interplay-data-reinforcement: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[weakness-break|"
+    ]
+  },
+  {
     "id": "term.hsr.hankyoukousakusendannotakigitsukiru.name",
     "ja": "反響交錯：センダンの薪尽きる",
     "context": "glossary hsr term hankyoukousakusendannotakigitsukiru: Japanese official term name",
@@ -35881,6 +40728,75 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block42: SourceText[] = [
+  {
+    "id": "term.hsr.resonance-interplay-compounded.name",
+    "ja": "反響交錯：増大胞子",
+    "context": "glossary hsr term resonance-interplay-compounded: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-compounded.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-interplay-compounded: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-compounded.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、運命の反響の発動時、選んだ味方1人の[[hp|HP]]を最大HPの50%分回復し、あふれた分の2倍をほかの味方に均等に分けるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-interplay-compounded: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.resonance-interplay-superposition-eye.name",
+    "ja": "反響交錯：重複像眼",
+    "context": "glossary hsr term resonance-interplay-superposition-eye: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-superposition-eye.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-interplay-superposition-eye: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-superposition-eye.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、運命の反響の発動後、選んだ味方1人が[[damage-over-time|持続ダメージ]]以外のダメージを一度だけ防ぐ。その味方の残り[[hp|HP]]が50%未満なら、共鳴時に[[skill-point|SP]]も1回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-interplay-superposition-eye: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[damage-over-time|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
   },
   {
     "id": "term.hsr.hankyoukousakuteionzeisei.name",
@@ -36016,6 +40932,39 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-full-scan.name",
+    "ja": "反響交錯：フルスキャン",
+    "context": "glossary hsr term resonance-interplay-full-scan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-full-scan.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term resonance-interplay-full-scan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.resonance-interplay-full-scan.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、「シナプス共鳴」中の敵が[[follow-up-attack|追加攻撃]]を受けると効果がもう1回発動し、その分は共鳴の回数を減らさない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term resonance-interplay-full-scan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
   },
   {
     "id": "term.hsr.hankyoukousakumorinonakanomichi.name",
@@ -36390,10 +41339,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.hsr.anti-creator-hatred-inundate.body",
     "ja": "暗黒の潮の造物の一種で、週ボス。弱点は氷・雷・量子。行動制限系デバフへの抵抗を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36402,6 +41348,126 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-leather-jacket-with-studs.name",
+    "ja": "バンドのスパイク付き革ジャン",
+    "context": "glossary hsr term bands-leather-jacket-with-studs: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-leather-jacket-with-studs.summary",
+    "ja": "トンネル遺物「雷鳴轟くバンド」の胴体の部位。",
+    "context": "glossary hsr term bands-leather-jacket-with-studs: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-leather-jacket-with-studs.body",
+    "ja": "トンネル遺物「[[band-of-sizzling-thunder|雷鳴轟くバンド]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bands-leather-jacket-with-studs: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[band-of-sizzling-thunder|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.bands-touring-bracelet.name",
+    "ja": "バンドのツアーブレスレット",
+    "context": "glossary hsr term bands-touring-bracelet: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-touring-bracelet.summary",
+    "ja": "トンネル遺物「雷鳴轟くバンド」の手部の部位。",
+    "context": "glossary hsr term bands-touring-bracelet: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-touring-bracelet.body",
+    "ja": "トンネル遺物「[[band-of-sizzling-thunder|雷鳴轟くバンド]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bands-touring-bracelet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[band-of-sizzling-thunder|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.bands-polarized-sunglasses.name",
+    "ja": "バンドの偏光サングラス",
+    "context": "glossary hsr term bands-polarized-sunglasses: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-polarized-sunglasses.summary",
+    "ja": "トンネル遺物「雷鳴轟くバンド」の頭部の部位。",
+    "context": "glossary hsr term bands-polarized-sunglasses: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-polarized-sunglasses.body",
+    "ja": "トンネル遺物「[[band-of-sizzling-thunder|雷鳴轟くバンド]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bands-polarized-sunglasses: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[band-of-sizzling-thunder|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.bands-ankle-boots-with-rivets.name",
+    "ja": "バンドのリベットブーツ",
+    "context": "glossary hsr term bands-ankle-boots-with-rivets: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-ankle-boots-with-rivets.summary",
+    "ja": "トンネル遺物「雷鳴轟くバンド」の脚部の部位。",
+    "context": "glossary hsr term bands-ankle-boots-with-rivets: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bands-ankle-boots-with-rivets.body",
+    "ja": "トンネル遺物「[[band-of-sizzling-thunder|雷鳴轟くバンド]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bands-ankle-boots-with-rivets: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[band-of-sizzling-thunder|",
+      "[[relic-set-effect|"
+    ]
   },
   {
     "id": "term.hsr.hannin-no-manazashi.name",
@@ -36607,7 +41673,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.hsr.though-worlds-apart.summary",
     "ja": "「存護」の★5光円錐。",
@@ -36687,6 +41756,39 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bci-34-gray-matter.name",
+    "ja": "BCI-34型灰白質",
+    "context": "glossary hsr term bci-34-gray-matter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bci-34-gray-matter.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term bci-34-gray-matter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.bci-34-gray-matter.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、戦闘開始時に「缶詰の脳」が65%たまり、[[weakness-break|弱点撃破]]のたびにさらに35%たまるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term bci-34-gray-matter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[weakness-break|"
+    ]
   },
   {
     "id": "term.hsr.sheilas-character-script.name",
@@ -37143,6 +42245,40 @@ const block38: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.metric-reservation.name",
+    "ja": "備蓄計量",
+    "context": "glossary hsr term metric-reservation: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.metric-reservation.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term metric-reservation: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.metric-reservation.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、戦闘開始時、失っている[[hp|HP]]の36%に当たる[[shield|バリア]]を2ターン得るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term metric-reservation: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[hp|",
+      "[[path|",
+      "[[shield|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.echoes-of-the-coffin.name",
     "ja": "棺のこだま",
     "context": "glossary hsr term echoes-of-the-coffin: Japanese official term name",
@@ -37341,10 +42477,7 @@ const block38: SourceText[] = [
     "protectedTokens": [
       "[[astral-express|"
     ]
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.hsr.paperfold-university.name",
     "ja": "ピノコニー折り紙大学",
@@ -37504,7 +42637,10 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.hsr.a-secret-vow.body",
     "ja": "[[path|壊滅]]のキャラクターが効果を発動できる[[light-cone]]。与ダメージが上がり、残り[[hp]]の割合が装備者以上の敵に対しては与ダメージがさらに上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -37687,6 +42823,40 @@ const block39: SourceText[] = [
     "protectedTokens": [
       "[[gold-and-gears|",
       "[[interastral-peace-corporation|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.a-fish-discovered-fire.name",
+    "ja": "『火を発見したのは魚』",
+    "context": "glossary hsr term a-fish-discovered-fire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-fish-discovered-fire.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term a-fish-discovered-fire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.a-fish-discovered-fire.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[follow-up-attack|追加攻撃]]のダメージが敵の[[defense|防御力]]を20%無視するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term a-fish-discovered-fire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[defense|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
       "[[simulated-universe|"
     ]
   },
@@ -37945,6 +43115,74 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.instability-strip.name",
+    "ja": "不安定帯",
+    "context": "glossary hsr term instability-strip: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.instability-strip.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term instability-strip: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.instability-strip.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラが攻撃を受けたり[[hp|HP]]を消費したりすると、[[energy|EP]]が4回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term instability-strip: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[energy|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.vep-18-occipital-lobe.name",
+    "ja": "VEP-18型後頭葉",
+    "context": "glossary hsr term vep-18-occipital-lobe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vep-18-occipital-lobe.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term vep-18-occipital-lobe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vep-18-occipital-lobe.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[ultimate|必殺技]]ダメージの全[[resistance-penetration|属性耐性貫通]]が20%上がり、必殺技で攻撃した敵1体ごとに次の必殺技まで3%ずつ上乗せされるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term vep-18-occipital-lobe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[erudition|",
+      "[[path|",
+      "[[resistance-penetration|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
   },
   {
     "id": "term.hsr.the-wind-soaring-valorous.name",
@@ -38212,6 +43450,40 @@ const block39: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.attachment-vestibular-system.name",
+    "ja": "付加：前庭器官",
+    "context": "glossary hsr term attachment-vestibular-system: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.attachment-vestibular-system.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term attachment-vestibular-system: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.attachment-vestibular-system.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、「缶詰の脳」で[[ultimate|必殺技]]を使うと、その攻撃の間だけ[[crit-dmg|会心ダメージ]]が80%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term attachment-vestibular-system: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[crit-dmg|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.additional-damage.name",
     "ja": "付加ダメージ",
     "context": "glossary hsr term additional-damage: Japanese official term name",
@@ -38304,10 +43576,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.hsr.fukanzennarokuonwojidoumojihenkanshitafa.summary",
     "ja": "本棚で読める書物。",
@@ -38326,6 +43595,41 @@ const block40: SourceText[] = [
     "dependencies": [],
     "protectedTokens": []
   },
+  {
+    "id": "term.hsr.compound-eye.name",
+    "ja": "複眼",
+    "context": "glossary hsr term compound-eye: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.compound-eye.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term compound-eye: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.compound-eye.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、戦闘開始後、味方が行動するたびに[[skill-point|SP]]が1回復し、味方全体で3回まで発動するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term compound-eye: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
+    ]
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.hsr.letter-from-locus-silentii.name",
     "ja": "伏堂伝語",
@@ -38439,6 +43743,37 @@ const block40: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[xianzhou-luofu|"
+    ]
+  },
+  {
+    "id": "term.hsr.putrefaction-ulcer.name",
+    "ja": "腐植腫",
+    "context": "glossary hsr term putrefaction-ulcer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.putrefaction-ulcer.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term putrefaction-ulcer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.putrefaction-ulcer.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、破裂した「胞子」が2回まで広がり、すでに「胞子」を持つ敵にも広がるようになるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term putrefaction-ulcer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -38628,6 +43963,43 @@ const block40: SourceText[] = [
       "[[element|",
       "[[enemy-weakness|",
       "[[toughness]]"
+    ]
+  },
+  {
+    "id": "term.hsr.vineyard-against-the-night.name",
+    "ja": "『葡萄園・夜への抵抗』",
+    "context": "glossary hsr term vineyard-against-the-night: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vineyard-against-the-night.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "context": "glossary hsr term vineyard-against-the-night: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.vineyard-against-the-night.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[basic-attack|通常攻撃]]・[[skill|戦闘スキル]]・[[ultimate|必殺技]]の後に[[follow-up-attack|追加攻撃]]をすると、[[attack|攻撃力]]80%分の「後味」ダメージが入る。1回の追加攻撃につき5回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term vineyard-against-the-night: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill|",
+      "[[ultimate|"
     ]
   },
   {
@@ -38944,6 +44316,39 @@ const block40: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.canopy-of-mottled-metal.name",
+    "ja": "古びた金属の華蓋",
+    "context": "glossary hsr term canopy-of-mottled-metal: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.canopy-of-mottled-metal.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "context": "glossary hsr term canopy-of-mottled-metal: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.canopy-of-mottled-metal.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、全体攻撃のスキルを使った後、2ターンの間[[defense|防御力]]が30%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term canopy-of-mottled-metal: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[defense|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.furubitadaikyuushi.name",
     "ja": "古びた大臼歯",
     "context": "glossary hsr term furubitadaikyuushi: Japanese official term name",
@@ -38999,6 +44404,39 @@ const block40: SourceText[] = [
       "[[light-cone]]",
       "[[path|",
       "[[warp]]"
+    ]
+  },
+  {
+    "id": "term.hsr.as-good-as-fleming.name",
+    "ja": "『フレミングのように素晴らしい』",
+    "context": "glossary hsr term as-good-as-fleming: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.as-good-as-fleming.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term as-good-as-fleming: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.as-good-as-fleming.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[follow-up-attack|追加攻撃]]をした敵は1ターンの間受けるダメージが8%増える（3回まで重なる）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term as-good-as-fleming: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
     ]
   },
   {
@@ -39058,6 +44496,69 @@ const block40: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.blocker-amine.name",
+    "ja": "ブロッカーアミン",
+    "context": "glossary hsr term blocker-amine: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.blocker-amine.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term blocker-amine: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.blocker-amine.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、「胞子」ダメージを受けた敵は[[defense|防御力]]が1%ずつ下がる（15層まで）。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term blocker-amine: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[defense|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.lytic-enzyme.name",
+    "ja": "分解酵素",
+    "context": "glossary hsr term lytic-enzyme: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.lytic-enzyme.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term lytic-enzyme: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.lytic-enzyme.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、「胞子」の破裂ダメージが35%増える。また、倒された敵が持っていた「胞子」は隣の敵に移る。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term lytic-enzyme: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.directory-of-lost-starskiffs.name",
     "ja": "紛失星槎名録",
     "context": "glossary hsr term directory-of-lost-starskiffs: Japanese official term name",
@@ -39089,6 +44590,40 @@ const block40: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.analysis-subliminal-sensation.name",
+    "ja": "分析：サブリミナル効果",
+    "context": "glossary hsr term analysis-subliminal-sensation: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.analysis-subliminal-sensation.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term analysis-subliminal-sensation: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.analysis-subliminal-sensation.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、最初の[[ultimate|必殺技]]を使うまで必殺技ダメージが50%上がり、戦闘開始後に最大[[energy|EP]]の60%分のEPが回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term analysis-subliminal-sensation: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[energy|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[ultimate|"
+    ]
+  },
+  {
     "id": "term.hsr.funsounokizashi.name",
     "ja": "紛争の兆し",
     "context": "glossary hsr term funsounokizashi: Japanese official term name",
@@ -39096,7 +44631,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.hsr.funsounokizashi.summary",
     "ja": "虚数属性キャラクターの昇格に使う素材。",
@@ -39272,10 +44810,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.hsr.bunretsuhatodokei.body",
     "ja": "模擬宇宙で獲得できる奇物の一つ。補助資料では、キャラの攻撃力が5%下がり、戦闘に勝利した後に確率で分裂してクローンを作り出すとされる。入手方法は宇宙の蝗害の不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39284,6 +44819,126 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-uniform-of-old.name",
+    "ja": "兵士の旧制軍服",
+    "context": "glossary hsr term guards-uniform-of-old: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-uniform-of-old.summary",
+    "ja": "トンネル遺物「吹雪と対峙する兵士」の胴体の部位。",
+    "context": "glossary hsr term guards-uniform-of-old: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-uniform-of-old.body",
+    "ja": "トンネル遺物「[[guard-of-wuthering-snow|吹雪と対峙する兵士]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term guards-uniform-of-old: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[guard-of-wuthering-snow|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.guards-shining-gauntlets.name",
+    "ja": "兵士の銀鱗ガントレット",
+    "context": "glossary hsr term guards-shining-gauntlets: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-shining-gauntlets.summary",
+    "ja": "トンネル遺物「吹雪と対峙する兵士」の手部の部位。",
+    "context": "glossary hsr term guards-shining-gauntlets: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-shining-gauntlets.body",
+    "ja": "トンネル遺物「[[guard-of-wuthering-snow|吹雪と対峙する兵士]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term guards-shining-gauntlets: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[guard-of-wuthering-snow|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.guards-cast-iron-helmet.name",
+    "ja": "兵士の鉄製ヘルム",
+    "context": "glossary hsr term guards-cast-iron-helmet: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-cast-iron-helmet.summary",
+    "ja": "トンネル遺物「吹雪と対峙する兵士」の頭部の部位。",
+    "context": "glossary hsr term guards-cast-iron-helmet: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-cast-iron-helmet.body",
+    "ja": "トンネル遺物「[[guard-of-wuthering-snow|吹雪と対峙する兵士]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term guards-cast-iron-helmet: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[guard-of-wuthering-snow|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.guards-silver-greaves.name",
+    "ja": "兵士の白銀グリーブ",
+    "context": "glossary hsr term guards-silver-greaves: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-silver-greaves.summary",
+    "ja": "トンネル遺物「吹雪と対峙する兵士」の脚部の部位。",
+    "context": "glossary hsr term guards-silver-greaves: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.guards-silver-greaves.body",
+    "ja": "トンネル遺物「[[guard-of-wuthering-snow|吹雪と対峙する兵士]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term guards-silver-greaves: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[guard-of-wuthering-snow|",
+      "[[relic-set-effect|"
+    ]
   },
   {
     "id": "term.hsr.heisuto-funjin.name",
@@ -39882,6 +45537,40 @@ const block41: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.polarization-receptor.name",
+    "ja": "偏光受容体",
+    "context": "glossary hsr term polarization-receptor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.polarization-receptor.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "context": "glossary hsr term polarization-receptor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.polarization-receptor.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラは失った[[hp|HP]]の割合1%ごとに[[defense|防御力]]が0.4%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term polarization-receptor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[defense|",
+      "[[destruction|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.variable-dice.name",
     "ja": "変数サイコロ",
     "context": "glossary hsr term variable-dice: Japanese official term name",
@@ -39898,7 +45587,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.hsr.variable-dice.body",
     "ja": "レベル15まで強化した[[relics|遺物]]の[[relic-sub-stat|サブステータス]]の強化回数をランダムに再分配するアイテム。再分配の前後から保存する結果を選べる。",
@@ -40226,10 +45918,7 @@ const block41: SourceText[] = [
       "[[mara-struck|",
       "[[xianzhou-luofu|"
     ]
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.hsr.poet-of-mourning-collapse.name",
     "ja": "亡国の悲哀を詠う詩人",
@@ -40258,6 +45947,39 @@ const block42: SourceText[] = [
     "protectedTokens": [
       "[[cavern-of-corrosion]]",
       "[[relics]]"
+    ]
+  },
+  {
+    "id": "term.hsr.sporangium.name",
+    "ja": "胞子嚢",
+    "context": "glossary hsr term sporangium: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sporangium.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term sporangium: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.sporangium.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、キャラが[[skill-point|SP]]を1使うたびに、[[energy|EP]]も3回復するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term sporangium: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[energy|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[skill-point|"
     ]
   },
   {
@@ -40720,6 +46442,36 @@ const block42: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.tousled-detective.name",
+    "ja": "『ボサ頭探偵』",
+    "context": "glossary hsr term tousled-detective: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tousled-detective.summary",
+    "ja": "模擬宇宙で獲得できる奇物の一つ。",
+    "context": "glossary hsr term tousled-detective: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.tousled-detective.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる[[curio|奇物]]の一つ。補助資料では、スウォームの戦闘・イベント・ボスのエリアでは、キャラの与ダメージが8%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term tousled-detective: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[curio|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.hoshiimo-puruppuru.name",
     "ja": "星芋ぷるっぷる",
     "context": "glossary hsr term hoshiimo-puruppuru: Japanese official term name",
@@ -40747,6 +46499,40 @@ const block42: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.astral-ecology-school.name",
+    "ja": "星空生態学派",
+    "context": "glossary hsr term astral-ecology-school: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.astral-ecology-school.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "context": "glossary hsr term astral-ecology-school: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.astral-ecology-school.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、RPを100使って発動する「[[erudition|知恵]]」の臨界共鳴とされ、敵全体に少しの[[imaginary-element|虚数属性]]ダメージを与えて「中枢リンク」状態にし、味方全員の[[energy|EP]]を最大EPの50%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term astral-ecology-school: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[energy|",
+      "[[erudition|",
+      "[[imaginary-element|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.dreamlit-actor.name",
     "ja": "星灯す夢芝居の伶人",
     "context": "glossary hsr term dreamlit-actor: Japanese official term name",
@@ -40772,7 +46558,10 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.hsr.genius-of-brilliant-stars.name",
     "ja": "星の如く輝く天才",
@@ -41118,6 +46907,40 @@ const block42: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.mostly-harmful.name",
+    "ja": "『ほとんど有害』",
+    "context": "glossary hsr term mostly-harmful: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mostly-harmful.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term mostly-harmful: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.mostly-harmful.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[follow-up-attack|追加攻撃]]でダメージを与えるとき、[[weakness-break-efficiency|弱点撃破効率]]が35%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term mostly-harmful: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[weakness-break-efficiency|"
+    ]
+  },
+  {
     "id": "term.hsr.fire-element.name",
     "ja": "炎属性",
     "context": "glossary hsr term fire-element: Japanese official term name",
@@ -41177,6 +47000,40 @@ const block42: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.pale-fire.name",
+    "ja": "『仄暗い炎』",
+    "context": "glossary hsr term pale-fire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pale-fire.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "context": "glossary hsr term pale-fire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.pale-fire.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[follow-up-attack|追加攻撃]]の[[crit-rate|会心率]]が26%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term pale-fire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[crit-rate|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.horiokutikusesiunteki.name",
     "ja": "歩離を駆逐せし雲鏑",
     "context": "glossary hsr term horiokutikusesiunteki: Japanese official term name",
@@ -41184,10 +47041,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.hsr.horiokutikusesiunteki.summary",
     "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
@@ -41667,7 +47521,10 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block49: SourceText[] = [
   {
     "id": "term.hsr.we-will-meet-again.summary",
     "ja": "「虚無」の★4光円錐。",
@@ -42142,10 +47999,7 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block44: SourceText[] = [
+  },
   {
     "id": "term.hsr.tomorrow-together.body",
     "ja": "[[light-cone]]の一つで、[[path|愉悦]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]476、[[defense]]330。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -42633,7 +48487,10 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block50: SourceText[] = [
   {
     "id": "term.hsr.meisai-penki.body",
     "ja": "75秒間、敵に発見される確率を下げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -42872,6 +48729,126 @@ const block44: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.messengers-par-kool-sneakers.name",
+    "ja": "メッセンジャーのパルクールシューズ",
+    "context": "glossary hsr term messengers-par-kool-sneakers: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-par-kool-sneakers.summary",
+    "ja": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の脚部の部位。",
+    "context": "glossary hsr term messengers-par-kool-sneakers: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-par-kool-sneakers.body",
+    "ja": "トンネル遺物「[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term messengers-par-kool-sneakers: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[messenger-traversing-hackerspace|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.messengers-transformative-arm.name",
+    "ja": "メッセンジャーの百変義手",
+    "context": "glossary hsr term messengers-transformative-arm: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-transformative-arm.summary",
+    "ja": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の手部の部位。",
+    "context": "glossary hsr term messengers-transformative-arm: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-transformative-arm.body",
+    "ja": "トンネル遺物「[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term messengers-transformative-arm: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[messenger-traversing-hackerspace|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.messengers-holovisor.name",
+    "ja": "メッセンジャーのホログラフィーゴーグル",
+    "context": "glossary hsr term messengers-holovisor: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-holovisor.summary",
+    "ja": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の頭部の部位。",
+    "context": "glossary hsr term messengers-holovisor: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-holovisor.body",
+    "ja": "トンネル遺物「[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term messengers-holovisor: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[messenger-traversing-hackerspace|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.messengers-secret-satchel.name",
+    "ja": "メッセンジャーの密書ショルダーバッグ",
+    "context": "glossary hsr term messengers-secret-satchel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-secret-satchel.summary",
+    "ja": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の胴体の部位。",
+    "context": "glossary hsr term messengers-secret-satchel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.messengers-secret-satchel.body",
+    "ja": "トンネル遺物「[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term messengers-secret-satchel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[messenger-traversing-hackerspace|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
     "id": "term.hsr.vanquished-flows-reticence.name",
     "ja": "滅流の沈黙",
     "context": "glossary hsr term vanquished-flows-reticence: Japanese official term name",
@@ -43095,10 +49072,7 @@ const block44: SourceText[] = [
       "[[divergent-universe]]",
       "[[genius-society]]"
     ]
-  }
-];
-
-const block45: SourceText[] = [
+  },
   {
     "id": "term.hsr.mokushishyugi.name",
     "ja": "漠視主義",
@@ -43426,6 +49400,75 @@ const block45: SourceText[] = [
     "dependencies": [],
     "protectedTokens": []
   },
+  {
+    "id": "term.hsr.imitation-transmitter-synthesis.name",
+    "ja": "模倣：神経伝達物質合成",
+    "context": "glossary hsr term imitation-transmitter-synthesis: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.imitation-transmitter-synthesis.summary",
+    "ja": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "context": "glossary hsr term imitation-transmitter-synthesis: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.imitation-transmitter-synthesis.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[erudition|知恵]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[energy|EP]]が上限を超えた分1につき、「缶詰の脳」が0.8%たまるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term imitation-transmitter-synthesis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[energy|",
+      "[[erudition|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
+    "id": "term.hsr.portrait-of-a-man-on-fire.name",
+    "ja": "『燃ゆる男の肖像』",
+    "context": "glossary hsr term portrait-of-a-man-on-fire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.portrait-of-a-man-on-fire.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term portrait-of-a-man-on-fire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.portrait-of-a-man-on-fire.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、「後味」ダメージを与えると、その60%に当たる別[[element|属性]]の「後味」ダメージが1回追加で入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term portrait-of-a-man-on-fire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[elation|",
+      "[[element|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  }
+];
+
+const block51: SourceText[] = [
   {
     "id": "term.hsr.shadowburn.name",
     "ja": "燃ゆる影",
@@ -44067,10 +50110,7 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block46: SourceText[] = [
+  },
   {
     "id": "term.hsr.dance-at-sunset.summary",
     "ja": "「壊滅」の★5光円錐。",
@@ -44398,7 +50438,10 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block52: SourceText[] = [
   {
     "id": "term.hsr.yuetsunofuurou.summary",
     "ja": "模擬宇宙で獲得できる奇物の一つ。",
@@ -45034,6 +51077,38 @@ const block46: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.starward-demonhunt.name",
+    "ja": "妖星を討つ参連",
+    "context": "glossary hsr term starward-demonhunt: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.starward-demonhunt.summary",
+    "ja": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "context": "glossary hsr term starward-demonhunt: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.starward-demonhunt.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[the-hunt|巡狩]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、攻撃の後、受けるダメージが12%減る（2層まで）。攻撃を受けると消える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term starward-demonhunt: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[the-hunt|"
+    ]
+  },
+  {
     "id": "term.hsr.lesser-sting.name",
     "ja": "幼蟄虫",
     "context": "glossary hsr term lesser-sting: Japanese official term name",
@@ -45050,10 +51125,7 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block47: SourceText[] = [
+  },
   {
     "id": "term.hsr.lesser-sting.body",
     "ja": "スウォーム（蟄虫の群れ）に属する通常エネミー。弱点は量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -45179,6 +51251,39 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-extra-persons-diary.name",
+    "ja": "余計者の日記",
+    "context": "glossary hsr term an-extra-persons-diary: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-extra-persons-diary.summary",
+    "ja": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "context": "glossary hsr term an-extra-persons-diary: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.an-extra-persons-diary.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[nihility|虚無]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、敵を[[weakness-break|弱点撃破]]すると15層、弱点撃破状態の敵を攻撃すると3層の「懐疑」をその敵に付けるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term an-extra-persons-diary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[nihility|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[weakness-break|"
+    ]
   },
   {
     "id": "term.hsr.day-one-of-my-new-life.name",
@@ -45313,7 +51418,10 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block53: SourceText[] = [
   {
     "id": "term.hsr.reserved-trailblaze-power.body",
     "ja": "通常の[[trailblaze-power|開拓力]]が上限に達した後に蓄積され、必要なときに開拓力として取り出せる。蓄積や使用の条件はゲーム内で確認しよう。",
@@ -45506,6 +51614,41 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.slaughterhouse-no-4-rest-in-peace.name",
+    "ja": "『四番屠畜場・皆眠りて』",
+    "context": "glossary hsr term slaughterhouse-no-4-rest-in-peace: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.slaughterhouse-no-4-rest-in-peace.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "context": "glossary hsr term slaughterhouse-no-4-rest-in-peace: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.slaughterhouse-no-4-rest-in-peace.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[follow-up-attack|追加攻撃]]の後、攻撃した敵に[[attack|攻撃力]]80%分の「後味」ダメージが1回入り、敵が[[weakness-break|弱点撃破]]状態ならもう1回入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term slaughterhouse-no-4-rest-in-peace: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[attack|",
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[weakness-break|"
+    ]
   },
   {
     "id": "term.hsr.raisyadouti.name",
@@ -45866,6 +52009,38 @@ const block47: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.exposed-brain-matter.name",
+    "ja": "裸脳質",
+    "context": "glossary hsr term exposed-brain-matter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.exposed-brain-matter.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "context": "glossary hsr term exposed-brain-matter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.exposed-brain-matter.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[basic-attack|通常攻撃]]のダメージの30%が、隣にいるランダムな敵1体にも入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term exposed-brain-matter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.investigation-of-ancient-pattern.name",
     "ja": "羅浮古代紋様の拓本に対する考察",
     "context": "glossary hsr term investigation-of-ancient-pattern: Japanese official term name",
@@ -46016,10 +52191,7 @@ const block47: SourceText[] = [
       "[[aeon|",
       "[[path|"
     ]
-  }
-];
-
-const block48: SourceText[] = [
+  },
   {
     "id": "term.hsr.landaus-choice.name",
     "ja": "ランドゥーの選択",
@@ -46227,7 +52399,10 @@ const block48: SourceText[] = [
       "[[antimatter-legion]]",
       "[[light-cone]]"
     ]
-  },
+  }
+];
+
+const block54: SourceText[] = [
   {
     "id": "term.hsr.cloudford.name",
     "ja": "流雲渡",
@@ -46661,6 +52836,40 @@ const block48: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.hsr.aiden-gravitational-rainbow.name",
+    "ja": "『リルタ重力の虹』",
+    "context": "glossary hsr term aiden-gravitational-rainbow: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.aiden-gravitational-rainbow.summary",
+    "ja": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "context": "glossary hsr term aiden-gravitational-rainbow: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.aiden-gravitational-rainbow.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[elation|愉悦]]」の[[path|運命]]の[[blessing|祝福]]（★2）。補助資料では、[[follow-up-attack|追加攻撃]]の後、敵の[[action-order|行動順]]が12%遅れるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term aiden-gravitational-rainbow: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[action-order|",
+      "[[blessing|",
+      "[[elation|",
+      "[[follow-up-attack|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.rin-entenmondou.name",
     "ja": "鱗淵天門冬",
     "context": "glossary hsr term rin-entenmondou: Japanese official term name",
@@ -46748,6 +52957,40 @@ const block48: SourceText[] = [
     ]
   },
   {
+    "id": "term.hsr.boundary-density-expansion-group.name",
+    "ja": "臨界密度拡張群",
+    "context": "glossary hsr term boundary-density-expansion-group: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boundary-density-expansion-group.summary",
+    "ja": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "context": "glossary hsr term boundary-density-expansion-group: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.boundary-density-expansion-group.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「[[destruction|壊滅]]」の[[path|運命]]の[[blessing|祝福]]（★3）。補助資料では、[[hp|HP]]を失うか[[healing|治癒]]するたびに「戦意」が2層付く。攻撃を受けるたびに1回まで。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term boundary-density-expansion-group: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[blessing|",
+      "[[destruction|",
+      "[[healing|",
+      "[[hp|",
+      "[[path|",
+      "[[simulated-universe|"
+    ]
+  },
+  {
     "id": "term.hsr.meshing-cogs.name",
     "ja": "輪契",
     "context": "glossary hsr term meshing-cogs: Japanese official term name",
@@ -46776,6 +53019,39 @@ const block48: SourceText[] = [
       "[[energy]]",
       "[[light-cone]]",
       "[[path|"
+    ]
+  },
+  {
+    "id": "term.hsr.scaled-wing.name",
+    "ja": "鱗翅",
+    "context": "glossary hsr term scaled-wing: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.scaled-wing.summary",
+    "ja": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "context": "glossary hsr term scaled-wing: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.scaled-wing.body",
+    "ja": "[[simulated-universe|模擬宇宙]]で獲得できる「繁殖」の[[path|運命]]の[[blessing|祝福]]（★1）。補助資料では、[[basic-attack|通常攻撃]]の後、1ターンの間[[speed|速度]]が16%上がるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term scaled-wing: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[basic-attack|",
+      "[[blessing|",
+      "[[path|",
+      "[[simulated-universe|",
+      "[[speed|"
     ]
   },
   {
@@ -46981,10 +53257,7 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block49: SourceText[] = [
+  },
   {
     "id": "term.hsr.rubii-karyuuzai.summary",
     "ja": "使用すると効果を得られる消耗品。",
@@ -47087,6 +53360,129 @@ const block49: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[jarilo-vi|"
+    ]
+  },
+  {
+    "id": "term.hsr.actors-jester-garb.name",
+    "ja": "伶人のおどけた衣装",
+    "context": "glossary hsr term actors-jester-garb: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block55: SourceText[] = [
+  {
+    "id": "term.hsr.actors-jester-garb.summary",
+    "ja": "トンネル遺物「星灯す夢芝居の伶人」の胴体の部位。",
+    "context": "glossary hsr term actors-jester-garb: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.actors-jester-garb.body",
+    "ja": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term actors-jester-garb: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dreamlit-actor|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.actors-vibrant-handfan.name",
+    "ja": "伶人のカラフルな扇子",
+    "context": "glossary hsr term actors-vibrant-handfan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.actors-vibrant-handfan.summary",
+    "ja": "トンネル遺物「星灯す夢芝居の伶人」の手部の部位。",
+    "context": "glossary hsr term actors-vibrant-handfan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.actors-vibrant-handfan.body",
+    "ja": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term actors-vibrant-handfan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dreamlit-actor|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.actors-crescent-dance-boots.name",
+    "ja": "伶人のダンスシューズ",
+    "context": "glossary hsr term actors-crescent-dance-boots: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.actors-crescent-dance-boots.summary",
+    "ja": "トンネル遺物「星灯す夢芝居の伶人」の脚部の部位。",
+    "context": "glossary hsr term actors-crescent-dance-boots: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.actors-crescent-dance-boots.body",
+    "ja": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term actors-crescent-dance-boots: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dreamlit-actor|",
+      "[[relic-set-effect|"
+    ]
+  },
+  {
+    "id": "term.hsr.actors-weeping-masque.name",
+    "ja": "伶人の泣き顔仮面",
+    "context": "glossary hsr term actors-weeping-masque: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.actors-weeping-masque.summary",
+    "ja": "トンネル遺物「星灯す夢芝居の伶人」の頭部の部位。",
+    "context": "glossary hsr term actors-weeping-masque: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.hsr.actors-weeping-masque.body",
+    "ja": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary hsr term actors-weeping-masque: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dreamlit-actor|",
+      "[[relic-set-effect|"
     ]
   },
   {
@@ -47954,7 +54350,7 @@ const block49: SourceText[] = [
   }
 ];
 
-const block50: SourceText[] = [
+const block56: SourceText[] = [
   {
     "id": "term.hsr.we-are-wildfire.body",
     "ja": "[[light-cone]]の一つで、[[path|存護]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]740、[[attack]]476、[[defense]]463。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -48005,4 +54401,4 @@ const block50: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52, ...block53, ...block54, ...block55, ...block56];

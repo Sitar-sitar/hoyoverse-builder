@@ -633,6 +633,62 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.azuregaze-crystal-eye.name",
+    "ja": "青空デメニギス",
+    "context": "glossary genshin term azuregaze-crystal-eye: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.azuregaze-crystal-eye.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term azuregaze-crystal-eye: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.azuregaze-crystal-eye.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、[[nod-krai|ナド・クライ]]水域でよく見かける、水晶のように透き通った頭を持った、目立つ魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term azuregaze-crystal-eye: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
+    "id": "term.genshin.greenwave-sunfish.name",
+    "ja": "青波マンボウ",
+    "context": "glossary genshin term greenwave-sunfish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.greenwave-sunfish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term greenwave-sunfish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.greenwave-sunfish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、温厚な性格をした、平たい中型の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term greenwave-sunfish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.aobunazai.name",
     "ja": "青ブナ材",
     "context": "glossary genshin term aobunazai: Japanese official term name",
@@ -660,6 +716,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.blue-mountain-spoonbill.name",
+    "ja": "アオヤマヘラサギ",
+    "context": "glossary genshin term blue-mountain-spoonbill: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blue-mountain-spoonbill.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term blue-mountain-spoonbill: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blue-mountain-spoonbill.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、大きな声で鳴く水鳥で、繊細な青い羽毛を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term blue-mountain-spoonbill: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.akaironosenryou.name",
     "ja": "赤色の染料",
     "context": "glossary genshin term akaironosenryou: Japanese official term name",
@@ -681,6 +764,33 @@ const block0: SourceText[] = [
     "id": "term.genshin.akaironosenryou.body",
     "ja": "調度品の製作に使う材料。染料作成の画面で製作できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term akaironosenryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-tailed-weasel.name",
+    "ja": "赤尾イタチ",
+    "context": "glossary genshin term red-tailed-weasel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-tailed-weasel.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term red-tailed-weasel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-tailed-weasel.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、器用で細長い、いたずら好きのトラブルメーカーとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term red-tailed-weasel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -716,6 +826,60 @@ const block0: SourceText[] = [
       "[[flower-of-paradise-lost|",
       "[[sumeru|"
     ]
+  },
+  {
+    "id": "term.genshin.redbill-pelican.name",
+    "ja": "赤喙ペリカン",
+    "context": "glossary genshin term redbill-pelican: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.redbill-pelican.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term redbill-pelican: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.redbill-pelican.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、河川や湖沼などの広い水系に生息する鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term redbill-pelican: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-red-mane-boar.name",
+    "ja": "赤毛イノシシ・古種",
+    "context": "glossary genshin term ancient-red-mane-boar: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-red-mane-boar.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term ancient-red-mane-boar: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-red-mane-boar.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、赤みを帯びたたてがみを持つ、比較的体が大きい古代のイノシシとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ancient-red-mane-boar: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.staff-of-the-scarlet-sands.name",
@@ -754,7 +918,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.genshin.aubade-of-morningstar-and-moon.summary",
     "ja": "月反応に関係する聖遺物セット。",
@@ -884,6 +1051,35 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.red-bellied-plover.name",
+    "ja": "アカハラチドリ",
+    "context": "glossary genshin term red-bellied-plover: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-bellied-plover.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term red-bellied-plover: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-bellied-plover.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[snezhnaya|スネージナヤ]]の小型の鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term red-bellied-plover: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
     "id": "term.genshin.akahikinikuesa.name",
     "ja": "赤挽肉餌",
     "context": "glossary genshin term akahikinikuesa: Japanese official term name",
@@ -911,6 +1107,33 @@ const block0: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.red-finned-unagi.name",
+    "ja": "赤鰭陸ウナギ",
+    "context": "glossary genshin term red-finned-unagi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-finned-unagi.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term red-finned-unagi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.red-finned-unagi.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、細長い、水陸両生の魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term red-finned-unagi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.akamaou.name",
     "ja": "赤魔王",
     "context": "glossary genshin term akamaou: Japanese official term name",
@@ -918,10 +1141,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.genshin.akamaou.summary",
     "ja": "釣りで得られる魚で、真っ赤な体と凶悪な見た目を持つトゲウオ類の魚である。",
@@ -1627,7 +1847,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.genshin.abyss-herald-frost-fall.body",
     "ja": "氷霜の刃を操り戦う、アビス教団の魔物である。武器が暗く染まった状態で攻撃が命中すると、命中したキャラクターのスタミナが減少する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1845,10 +2068,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.genshin.amaebi-no-nigirizushi.body",
     "ja": "甘エビの握り寿司は復活系の通常料理で、美味しい品質では選択したキャラを復活させ、HPを150回復する。材料はエビのむき身x2と米x1で、レシピは稲妻の「志村屋」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -2542,7 +2762,10 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.genshin.sands-of-al-azif.name",
     "ja": "アル・アジフの砂",
@@ -2774,10 +2997,61 @@ const block2: SourceText[] = [
       "[[long-nights-oath|",
       "[[natlan|"
     ]
-  }
-];
-
-const block3: SourceText[] = [
+  },
+  {
+    "id": "term.genshin.bubbly-seahorse.name",
+    "ja": "アワアワタツノコ",
+    "context": "glossary genshin term bubbly-seahorse: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bubbly-seahorse.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term bubbly-seahorse: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bubbly-seahorse.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bubbly-seahorse: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.angelic-sea-hare.name",
+    "ja": "アンジェリックアプリシア",
+    "context": "glossary genshin term angelic-sea-hare: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.angelic-sea-hare.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term angelic-sea-hare: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.angelic-sea-hare.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term angelic-sea-hare: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
   {
     "id": "term.genshin.dark-iron-sword.name",
     "ja": "暗鉄剣",
@@ -3092,6 +3366,116 @@ const block3: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.iktomisaurus-chick.name",
+    "ja": "イクトミ仔竜",
+    "context": "glossary genshin term iktomisaurus-chick: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-chick.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term iktomisaurus-chick: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-chick.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼い[[iktomisaurus|イクトミ竜]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iktomisaurus-chick: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[iktomisaurus|"
+    ]
+  },
+  {
+    "id": "term.genshin.iktomisaurus.name",
+    "ja": "イクトミ竜",
+    "context": "glossary genshin term iktomisaurus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term iktomisaurus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、「霊覚」状態に入る能力を持つ唯一の竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iktomisaurus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-warrior-icy-tidebearer.name",
+    "ja": "イクトミ竜戦士・寒流を運ぶ者",
+    "context": "glossary genshin term iktomisaurus-warrior-icy-tidebearer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-warrior-icy-tidebearer.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term iktomisaurus-warrior-icy-tidebearer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-warrior-icy-tidebearer.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iktomisaurus-warrior-icy-tidebearer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-warrior-cryocrystal-cannon.name",
+    "ja": "イクトミ竜戦士・氷晶の砲手",
+    "context": "glossary genshin term iktomisaurus-warrior-cryocrystal-cannon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-warrior-cryocrystal-cannon.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term iktomisaurus-warrior-cryocrystal-cannon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iktomisaurus-warrior-cryocrystal-cannon.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iktomisaurus-warrior-cryocrystal-cannon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ishisurouto.name",
     "ja": "石素人",
     "context": "glossary genshin term ishisurouto: Japanese official term name",
@@ -3113,6 +3497,33 @@ const block3: SourceText[] = [
     "id": "term.genshin.ishisurouto.body",
     "ja": "石素人は、ゲーム内の図鑑で読める書籍コレクションの一つ。石を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term ishisurouto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lapis-glede.name",
+    "ja": "石鳶",
+    "context": "glossary genshin term lapis-glede: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lapis-glede.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term lapis-glede: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lapis-glede.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、鋭い目を持つ孤高な鷹とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term lapis-glede: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -3296,7 +3707,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.genshin.ruin-guard.summary",
     "ja": "古代の人型戦闘機械。",
@@ -3713,10 +4127,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.genshin.inazumahibunroku.summary",
     "ja": "図鑑に収められる書籍で、稲妻の秘められた出来事を記した記録を扱う。",
@@ -4234,7 +4645,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.genshin.faded-castle.body",
     "ja": "色褪せた城は[[nostoi-region|ノストイ地区]]にある小地域である。",
@@ -4608,6 +5022,122 @@ const block4: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.volkodlak-sharpshooter.name",
+    "ja": "ヴァルコドラクの狙撃手",
+    "context": "glossary genshin term volkodlak-sharpshooter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-sharpshooter.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term volkodlak-sharpshooter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-sharpshooter.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[snezhnaya|スネージナヤ]]の数ある異怪の獣の中でも、比較的小柄で敏捷な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term volkodlak-sharpshooter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
+    "id": "term.genshin.volkodlak-basher.name",
+    "ja": "ヴァルコドラクの打撃手",
+    "context": "glossary genshin term volkodlak-basher: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-basher.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term volkodlak-basher: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-basher.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[snezhnaya|スネージナヤ]]の数ある異怪の獣の中でも、比較的屈強な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term volkodlak-basher: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
+    "id": "term.genshin.volkodlak-lobber.name",
+    "ja": "ヴァルコドラクの投擲手",
+    "context": "glossary genshin term volkodlak-lobber: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-lobber.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term volkodlak-lobber: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-lobber.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[snezhnaya|スネージナヤ]]の数ある異怪の獣の中でも、比較的屈強な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term volkodlak-lobber: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
+    "id": "term.genshin.volkodlak-raider.name",
+    "ja": "ヴァルコドラクの略奪手",
+    "context": "glossary genshin term volkodlak-raider: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-raider.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term volkodlak-raider: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.volkodlak-raider.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[snezhnaya|スネージナヤ]]の数ある異怪の獣の中でも、比較的小柄で敏捷な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term volkodlak-raider: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
     "id": "term.genshin.valberry.name",
     "ja": "ヴァルベリー",
     "context": "glossary genshin term valberry: Japanese official term name",
@@ -4653,10 +5183,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.genshin.vivid-notions.body",
     "ja": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。同イベントの軌定対象に選べる。",
@@ -5055,7 +5582,10 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block6: SourceText[] = [
   {
     "id": "term.genshin.guide-to-transience.name",
     "ja": "「浮世」の導き",
@@ -5590,10 +6120,7 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[erinnyes-forest|"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.genshin.urin-sarada.name",
     "ja": "雨林サラダ",
@@ -5988,7 +6515,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.genshin.erinnyes-forest.summary",
     "ja": "フォンテーヌ北東部の山林地域である。",
@@ -6035,6 +6565,35 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thick-feathered-ruffed-pheasant.name",
+    "ja": "エリマキキジ",
+    "context": "glossary genshin term thick-feathered-ruffed-pheasant: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thick-feathered-ruffed-pheasant.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term thick-feathered-ruffed-pheasant: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thick-feathered-ruffed-pheasant.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[natlan|ナタ]]に生息する中型の鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term thick-feathered-ruffed-pheasant: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
   },
   {
     "id": "term.genshin.elton-trench.name",
@@ -6515,10 +7074,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.genshin.enkanomiya.summary",
     "ja": "海祇島の地下にある古代の地下世界である。",
@@ -6619,6 +7175,36 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pyro-crystalfly.name",
+    "ja": "炎晶蝶",
+    "context": "glossary genshin term pyro-crystalfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pyro-crystalfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term pyro-crystalfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pyro-crystalfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、空中に漂う炎[[elemental-particle|元素粒子]]が集まってできた、純粋な[[element|元素]]からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pyro-crystalfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[elemental-particle|",
+      "[[element|"
+    ]
   },
   {
     "id": "term.genshin.entokusen.name",
@@ -6861,7 +7447,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.genshin.ougonoujuu.body",
     "ja": "黄金王獣は、異界から来た獣域ウルブズの王で、稲妻の鶴観に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7450,10 +8039,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.genshin.wolfs-gravestone.body",
     "ja": "Lv.90時の基礎攻撃力は608。同レベルで攻撃力を49.6%伸ばせる。残りHPが少ない敵に命中すると、一定時間チーム全体の攻撃力が上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7518,6 +8104,33 @@ const block8: SourceText[] = [
     "protectedTokens": [
       "[[fontaine|"
     ]
+  },
+  {
+    "id": "term.genshin.winged-soarer-knight.name",
+    "ja": "大空の羽騎士",
+    "context": "glossary genshin term winged-soarer-knight: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-soarer-knight.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term winged-soarer-knight: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-soarer-knight.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、双翼を持ち、空中を飛行できる風の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term winged-soarer-knight: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.oowan-no-ocha.name",
@@ -7765,7 +8378,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.genshin.otogizai.name",
     "ja": "御伽材",
@@ -8372,10 +8988,7 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.genshin.kaitoutonanteirenbooburoochinonazo.name",
     "ja": "怪盗と名探偵:レインボーブローチの謎",
@@ -8683,7 +9296,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.genshin.kaede-checkered-ceiling.summary",
     "ja": "塵歌壺で配置できる屋内調度品（天井）。",
@@ -9085,6 +9701,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.puffin.name",
+    "ja": "ガケツノメドリ",
+    "context": "glossary genshin term puffin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.puffin.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term puffin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.puffin.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、鮮やかなオレンジ色のくちばしと水かきを持った、白黒のタキシードを着たような色の小さな鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term puffin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kage-ni-shizumu-maboroshi.name",
     "ja": "影に沈む幻",
     "context": "glossary genshin term kage-ni-shizumu-maboroshi: Japanese official term name",
@@ -9251,6 +9894,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fanged-zealot.name",
+    "ja": "牙獣の狂信者",
+    "context": "glossary genshin term fanged-zealot: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fanged-zealot.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term fanged-zealot: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fanged-zealot.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、血に秘められた力をより多く受け継ぎ、極めて強くなった異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fanged-zealot: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kasure.name",
     "ja": "カスレ",
     "context": "glossary genshin term kasure: Japanese official term name",
@@ -9285,10 +9955,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.genshin.galesong-hill.summary",
     "ja": "モンド中東部の丘陵地域である。",
@@ -9529,6 +10196,38 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.windvigil-angler-gull.name",
+    "ja": "風乗りカモメ",
+    "context": "glossary genshin term windvigil-angler-gull: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.windvigil-angler-gull.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term windvigil-angler-gull: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block11: SourceText[] = [
+  {
+    "id": "term.genshin.windvigil-angler-gull.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[mondstadt|モンド]]に生息する中型の鳥で、灰白と金色の入り混じった風切羽を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term windvigil-angler-gull: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[mondstadt|"
+    ]
   },
   {
     "id": "term.genshin.anemo-specter.name",
@@ -10212,10 +10911,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.genshin.land-of-lower-setekh.body",
     "ja": "下風蝕地は[[sumeru|スメール]]砂漠地帯の南部の地域。アアル村を含む。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10403,6 +11099,35 @@ const block11: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.electro-cicin.name",
+    "ja": "雷蛍",
+    "context": "glossary genshin term electro-cicin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electro-cicin.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term electro-cicin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electro-cicin.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[electro|雷元素]]をわずかに導く小さな生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term electro-cicin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[electro|"
+    ]
+  },
+  {
     "id": "term.genshin.prayers-for-wisdom.name",
     "ja": "雷祭りの人",
     "context": "glossary genshin term prayers-for-wisdom: Japanese official term name",
@@ -10428,7 +11153,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block12: SourceText[] = [
   {
     "id": "term.genshin.thundersoother.name",
     "ja": "雷を鎮める尊者",
@@ -10514,6 +11242,33 @@ const block11: SourceText[] = [
       "[[element|",
       "[[teyvat]]"
     ]
+  },
+  {
+    "id": "term.genshin.masked-weasel.name",
+    "ja": "仮面イタチ",
+    "context": "glossary genshin term masked-weasel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.masked-weasel.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term masked-weasel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.masked-weasel.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、細身で機敏ないたずらっ子とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term masked-weasel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.kamoniku-no-konfi.name",
@@ -11153,10 +11908,7 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.genshin.luxurious-sea-lord.name",
     "ja": "銜玉の海皇",
@@ -11319,6 +12071,39 @@ const block12: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[fishing]]"
+    ]
+  },
+  {
+    "id": "term.genshin.geo-crystalfly.name",
+    "ja": "岩晶蝶",
+    "context": "glossary genshin term geo-crystalfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block13: SourceText[] = [
+  {
+    "id": "term.genshin.geo-crystalfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term geo-crystalfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.geo-crystalfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、空中に漂う岩[[elemental-particle|元素粒子]]が集まってできた、純粋な[[element|元素]]からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term geo-crystalfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[elemental-particle|",
+      "[[element|"
     ]
   },
   {
@@ -12080,10 +12865,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.genshin.a-stunning-stratagem.summary",
     "ja": "珊瑚宮心海のオリジナル料理で、HPを回復する。",
@@ -12157,6 +12939,33 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.phony-phlogiston-unihornfish.name",
+    "ja": "疑似燃素ツノ魚",
+    "context": "glossary genshin term phony-phlogiston-unihornfish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.phony-phlogiston-unihornfish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term phony-phlogiston-unihornfish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.phony-phlogiston-unihornfish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、一本角を持つユニークな魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term phony-phlogiston-unihornfish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.die-heilige-sinfonie.name",
     "ja": "祈聖シンフォニー",
     "context": "glossary genshin term die-heilige-sinfonie: Japanese official term name",
@@ -12200,7 +13009,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.genshin.sanctifying-elixir.body",
     "ja": "[[artifact-transmuter]]で消費し、指定したセットや部位の[[artifact]]との交換に使える。",
@@ -12299,6 +13111,33 @@ const block13: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.severelk.name",
+    "ja": "北ヘラジカ",
+    "context": "glossary genshin term severelk: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.severelk.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term severelk: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.severelk.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、背が高く温厚な動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term severelk: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.neatly-placed-books.name",
     "ja": "きちんと置かれた本",
     "context": "glossary genshin term neatly-placed-books: Japanese official term name",
@@ -12324,6 +13163,35 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lucklight-fly.name",
+    "ja": "吉光虫",
+    "context": "glossary genshin term lucklight-fly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lucklight-fly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term lucklight-fly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lucklight-fly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、[[the-chasm|層岩巨淵]]の地下にある奇石のエネルギーを吸収し、微かな光を放つ無害な生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term lucklight-fly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[the-chasm|"
+    ]
   },
   {
     "id": "term.genshin.impeccably-organized.name",
@@ -12490,6 +13358,33 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[talent|"
     ]
+  },
+  {
+    "id": "term.genshin.shroomboar.name",
+    "ja": "キノシシ",
+    "context": "glossary genshin term shroomboar: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shroomboar.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term shroomboar: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shroomboar.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、雨林に生息するイノシシとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shroomboar: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.kibanda-tegami.name",
@@ -13006,10 +13901,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.genshin.royal-grimoire.body",
     "ja": "Lv.90の基礎攻撃力は565。同レベルで攻撃力を27.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13045,7 +13937,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block15: SourceText[] = [
   {
     "id": "term.genshin.blade-of-atonement.name",
     "ja": "救済の剣",
@@ -13840,6 +14735,33 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.jadestone-turtle.name",
+    "ja": "玉璜ガメ",
+    "context": "glossary genshin term jadestone-turtle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.jadestone-turtle.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term jadestone-turtle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.jadestone-turtle.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、分厚い甲羅を持つ爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term jadestone-turtle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.far-north-birch-corner-counter.name",
     "ja": "極北樺のコーナーカウンター",
     "context": "glossary genshin term far-north-birch-corner-counter: Japanese official term name",
@@ -13919,10 +14841,7 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.genshin.serpents-cave.name",
     "ja": "巨蛇岩穴",
@@ -13931,7 +14850,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.genshin.serpents-cave.summary",
     "ja": "層岩巨淵・地下鉱区にある小地域である。",
@@ -13951,6 +14873,33 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[the-chasm-underground-mines|"
     ]
+  },
+  {
+    "id": "term.genshin.malachitin-lumibug.name",
+    "ja": "玉光虫",
+    "context": "glossary genshin term malachitin-lumibug: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.malachitin-lumibug.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term malachitin-lumibug: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.malachitin-lumibug.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、玉の中に残る微弱なエネルギーを摂取して生命を維持する珍しい生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term malachitin-lumibug: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.gyoniku.name",
@@ -14331,6 +15280,33 @@ const block15: SourceText[] = [
     "id": "term.genshin.gilded-chest.body",
     "ja": "ニコのオリジナル料理。材料はキノコ、獣肉、塩、豆腐。食べると、スタミナを130回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term gilded-chest: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-loach.name",
+    "ja": "金サンショウウオ",
+    "context": "glossary genshin term golden-loach: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-loach.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term golden-loach: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-loach.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、伝説の宝玉を吐き出す淡水両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term golden-loach: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -14793,7 +15769,10 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.genshin.kuu-no-shinden.body",
     "ja": "空の神殿は[[mondstadt|モンド]]にある地域である。",
@@ -14843,10 +15822,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.genshin.tome-of-the-eternal-flow.summary",
     "ja": "会心ダメージが上がる★5の法器。",
@@ -14864,6 +15840,35 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qucusaurus-chick.name",
+    "ja": "クク仔竜",
+    "context": "glossary genshin term qucusaurus-chick: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qucusaurus-chick.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term qucusaurus-chick: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qucusaurus-chick.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼い[[qucusaurus|クク竜]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term qucusaurus-chick: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[qucusaurus|"
+    ]
   },
   {
     "id": "term.genshin.wolfhook.name",
@@ -14916,6 +15921,33 @@ const block16: SourceText[] = [
     "id": "term.genshin.gugupuramu-no-juusu.body",
     "ja": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term gugupuramu-no-juusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qucusaurus.name",
+    "ja": "クク竜",
+    "context": "glossary genshin term qucusaurus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qucusaurus.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term qucusaurus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.qucusaurus.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、大きくしなやかな翼を持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term qucusaurus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -15345,6 +16377,35 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.long-necked-rhino.name",
+    "ja": "クビナガライノ",
+    "context": "glossary genshin term long-necked-rhino: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.long-necked-rhino.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term long-necked-rhino: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.long-necked-rhino.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、[[natlan|ナタ]]に生息する、大きな身体を持つ獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term long-necked-rhino: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
+  },
+  {
     "id": "term.genshin.kubinashinokokuitao.name",
     "ja": "首無しのコクイタオ",
     "context": "glossary genshin term kubinashinokokuitao: Japanese official term name",
@@ -15426,6 +16487,33 @@ const block16: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.lord-of-the-hidden-depths-whisperer-of.name",
+    "ja": "昏き魘夢の主",
+    "context": "glossary genshin term lord-of-the-hidden-depths-whisperer-of: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lord-of-the-hidden-depths-whisperer-of.summary",
+    "ja": "アビスに分類されるボス敵。",
+    "context": "glossary genshin term lord-of-the-hidden-depths-whisperer-of: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.lord-of-the-hidden-depths-whisperer-of.body",
+    "ja": "魔物図鑑でアビスに分類されるボスの敵。補助資料では、暗闇の裂け目からこちらの世界を窺う、アビスの魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term lord-of-the-hidden-depths-whisperer-of: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.abyssal-bounty.name",
     "ja": "「暗き淵の獲物」",
     "context": "glossary genshin term abyssal-bounty: Japanese official term name",
@@ -15474,6 +16562,62 @@ const block16: SourceText[] = [
     "id": "term.genshin.kuriimu.body",
     "ja": "牛乳から分離させた脂肪分で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kuriimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chestnut-goat.name",
+    "ja": "栗皮ヤギ",
+    "context": "glossary genshin term chestnut-goat: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chestnut-goat.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term chestnut-goat: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chestnut-goat.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、光を放つ角と模様を除けば、[[teyvat|テイワット]]大陸の他の地域で生息している羊と変わらないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chestnut-goat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[teyvat|"
+    ]
+  },
+  {
+    "id": "term.genshin.crystal-beetle.name",
+    "ja": "クリスタルビートル",
+    "context": "glossary genshin term crystal-beetle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.crystal-beetle.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term crystal-beetle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.crystal-beetle.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、活発な甲虫とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term crystal-beetle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -15561,7 +16705,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.genshin.spinning-special.name",
     "ja": "くるくるスペシャル",
@@ -15770,10 +16917,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.genshin.gureinchippusu.body",
     "ja": "星2の料理。レシピの入手方法として「ナタ「聖火闘技場」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -15940,6 +17084,33 @@ const block17: SourceText[] = [
     "id": "term.genshin.kuwasu.body",
     "ja": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term kuwasu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cerulean-doppeldrake.name",
+    "ja": "群青リュウノコ",
+    "context": "glossary genshin term cerulean-doppeldrake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cerulean-doppeldrake.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term cerulean-doppeldrake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cerulean-doppeldrake.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、龍の末裔と噂される大型魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cerulean-doppeldrake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -16451,7 +17622,10 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.genshin.shimoyo-no-keireisha-gekiryu.summary",
     "ja": "霜夜の継霊者の水元素個体。体の大半が澄んだ水でできており、気性は比較的穏やか。",
@@ -16471,6 +17645,33 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[nod-krai|"
     ]
+  },
+  {
+    "id": "term.genshin.winged-warrior-skymaster.name",
+    "ja": "結羽の勇士・空を統べる者",
+    "context": "glossary genshin term winged-warrior-skymaster: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-warrior-skymaster.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term winged-warrior-skymaster: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-warrior-skymaster.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、崖の上から来た勇士であり、険しい山々を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term winged-warrior-skymaster: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.winged-warrior-skysoarer.name",
@@ -16500,6 +17701,33 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[natlan|"
     ]
+  },
+  {
+    "id": "term.genshin.winged-warrior-feathershedder.name",
+    "ja": "結羽の勇士・羽を削ぐ者",
+    "context": "glossary genshin term winged-warrior-feathershedder: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-warrior-feathershedder.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term winged-warrior-feathershedder: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-warrior-feathershedder.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、崖の上から来た勇士であり、険しい山々を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term winged-warrior-feathershedder: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.lunar-bloom.name",
@@ -16616,6 +17844,116 @@ const block17: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.moonfin.name",
+    "ja": "月光魚",
+    "context": "glossary genshin term moonfin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonfin.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term moonfin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonfin.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、漆黒の海で明かりを放つ珍しいチョウチョウウオとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term moonfin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-jellyfish.name",
+    "ja": "月光クラゲ",
+    "context": "glossary genshin term moonglow-jellyfish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-jellyfish.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term moonglow-jellyfish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-jellyfish.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、極めてシンプルな構造の原始生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term moonglow-jellyfish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-frostfin-whale.name",
+    "ja": "月光フロストフィンイルカ",
+    "context": "glossary genshin term moonglow-frostfin-whale: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-frostfin-whale.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term moonglow-frostfin-whale: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-frostfin-whale.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、クーヴァキの影響を受けて変化した不思議な水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term moonglow-frostfin-whale: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonlight-snowfin.name",
+    "ja": "ゲッコウマルウオ",
+    "context": "glossary genshin term moonlight-snowfin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonlight-snowfin.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term moonlight-snowfin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonlight-snowfin.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、全身が丸みを帯びた[[snezhnaya|スネージナヤ]]の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term moonlight-snowfin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
     "id": "term.genshin.crystallize.name",
     "ja": "結晶",
     "context": "glossary genshin term crystallize: Japanese official term name",
@@ -16699,10 +18037,7 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.genshin.duel-soul.name",
     "ja": "決闘の魂",
@@ -17011,6 +18346,35 @@ const block18: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.sternshield-crab.name",
+    "ja": "堅盾重甲ヤドカニ",
+    "context": "glossary genshin term sternshield-crab: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sternshield-crab.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term sternshield-crab: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sternshield-crab.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、巻貝や貝殻の中に住んでいる[[kani|カニ]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sternshield-crab: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kani|"
+    ]
+  },
+  {
     "id": "term.genshin.primordial-greenbloom.name",
     "ja": "原初のオアシスの初咲き",
     "context": "glossary genshin term primordial-greenbloom: Japanese official term name",
@@ -17198,7 +18562,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block20: SourceText[] = [
   {
     "id": "term.genshin.elemental-resonance.body",
     "ja": "戦闘中の[[elemental-reaction|元素反応]]とは別に、パーティ編成時にキャラクターの元素タイプによってチーム全体へボーナスが発生する仕組み。同じ元素のキャラクターを2人入れるか、異なる4種類の元素を揃えることで発動し、最大で2つまでの効果を得られる。効果は元素ごとに異なり、攻撃力やHP上限、[[elemental-mastery|元素熟知]]などの上昇がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -17658,10 +19025,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.genshin.xuanwen-beast.summary",
     "ja": "璃月・沈玉の谷に棲む獣。黒い体の模様から名付けられ、地元の人々に恐れられている。",
@@ -18125,6 +19489,144 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.chimeric-armored-beast.name",
+    "ja": "合成獣・アーマービースト",
+    "context": "glossary genshin term chimeric-armored-beast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-armored-beast.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term chimeric-armored-beast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-armored-beast.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土でかつて盛んに行われていた生物錬金術の産物である、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chimeric-armored-beast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block21: SourceText[] = [
+  {
+    "id": "term.genshin.chimeric-winged-elephant.name",
+    "ja": "合成獣・ウィングエレファント",
+    "context": "glossary genshin term chimeric-winged-elephant: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-winged-elephant.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term chimeric-winged-elephant: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-winged-elephant.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土でかつて盛んに行われていた生物錬金術の産物である、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chimeric-winged-elephant: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-crocohoof.name",
+    "ja": "合成獣・クロコダイルビースト",
+    "context": "glossary genshin term chimeric-crocohoof: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-crocohoof.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term chimeric-crocohoof: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-crocohoof.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土の上でかつて盛んだった生物錬金の産物、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chimeric-crocohoof: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-skorp.name",
+    "ja": "合成獣・スコーピオンテイル",
+    "context": "glossary genshin term chimeric-skorp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-skorp.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term chimeric-skorp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-skorp.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、生物錬金の産物であり、非常に特殊な形態をした合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chimeric-skorp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-burrowbeast.name",
+    "ja": "合成獣・バロウビースト",
+    "context": "glossary genshin term chimeric-burrowbeast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-burrowbeast.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term chimeric-burrowbeast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-burrowbeast.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土でかつて盛んに行われていた生物錬金術の産物である、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chimeric-burrowbeast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.synthetic-beast-flugel-leve.name",
     "ja": "合成獣・フリューゲルレーヴェ",
     "context": "glossary genshin term synthetic-beast-flugel-leve: Japanese official term name",
@@ -18146,6 +19648,33 @@ const block19: SourceText[] = [
     "id": "term.genshin.synthetic-beast-flugel-leve.body",
     "ja": "雷と風を使うフィールドBOSSで、Ver.7.0にて実装された。スレトモロスクから北西、あるいはザーリャ駅から南西に歩いた先におり、近くにワープポイントがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term synthetic-beast-flugel-leve: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-horned-bear.name",
+    "ja": "合成獣・ホーンベア",
+    "context": "glossary genshin term chimeric-horned-bear: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-horned-bear.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term chimeric-horned-bear: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chimeric-horned-bear.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、生物錬金術の産物であり、非常に特殊な成型を遂げた合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chimeric-horned-bear: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -18580,10 +20109,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.genshin.snow-on-the-hearth.body",
     "ja": "神里綾華のオリジナル料理。材料は米、緋櫻毬、砂糖。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -18796,6 +20322,60 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.glacial-warden.name",
+    "ja": "氷の番人",
+    "context": "glossary genshin term glacial-warden: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.glacial-warden.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term glacial-warden: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.glacial-warden.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、氷雪の中、愛のために生まれた雪の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term glacial-warden: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.glaciomancer.name",
+    "ja": "氷の秘法師",
+    "context": "glossary genshin term glaciomancer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.glaciomancer.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term glaciomancer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.glaciomancer.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、氷雪の中、愛のために生まれた雪の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term glaciomancer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.cryo-specter.name",
     "ja": "氷フライム",
     "context": "glossary genshin term cryo-specter: Japanese official term name",
@@ -18823,6 +20403,35 @@ const block20: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.cryo-cicin.name",
+    "ja": "氷蛍",
+    "context": "glossary genshin term cryo-cicin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryo-cicin.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term cryo-cicin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryo-cicin.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[cryo|氷元素]]をわずかに導く小さな生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cryo-cicin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[cryo|"
+    ]
+  },
+  {
     "id": "term.genshin.prayers-to-springtime.name",
     "ja": "氷祭りの人",
     "context": "glossary genshin term prayers-to-springtime: Japanese official term name",
@@ -18830,7 +20439,10 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.genshin.prayers-to-springtime.summary",
     "ja": "受けた氷元素付着の継続時間を短くする1セット効果の聖遺物セット。",
@@ -19511,10 +21123,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.genshin.kokoro-zukushi.name",
     "ja": "心尽くし",
@@ -19714,6 +21323,33 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.atapetra-conch.name",
+    "ja": "古代シーマイマイ",
+    "context": "glossary genshin term atapetra-conch: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.atapetra-conch.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term atapetra-conch: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.atapetra-conch.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、ヘルメットのような形をしたホラガイとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term atapetra-conch: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.kodaishu-kachikachi-nezumi.name",
     "ja": "古代種・カチカチネズミ",
     "context": "glossary genshin term kodaishu-kachikachi-nezumi: Japanese official term name",
@@ -19730,7 +21366,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.genshin.kodaishu-kachikachi-nezumi.body",
     "ja": "太古の血を引く個体が氷の中で保存されていたとされるモコモコネズミで、巨体で獰猛である。岩元素攻撃を行い、放たれた棘を打ち返すとダウンさせられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19908,6 +21547,33 @@ const block21: SourceText[] = [
     "id": "term.genshin.pine-amber.body",
     "ja": "ナド・クライで採集できる地域特産の樹脂の宝石。かつて一帯を覆った巨木の樹脂が結晶になったものとされる。厄影の沼地などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term pine-amber: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amber-hunting-hound.name",
+    "ja": "琥珀ハウンド",
+    "context": "glossary genshin term amber-hunting-hound: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amber-hunting-hound.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term amber-hunting-hound: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amber-hunting-hound.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、人間の最良の友とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amber-hunting-hound: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -20134,6 +21800,62 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.koholasaur-whelp.name",
+    "ja": "コホラ仔竜",
+    "context": "glossary genshin term koholasaur-whelp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.koholasaur-whelp.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term koholasaur-whelp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.koholasaur-whelp.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼い[[koholasaurus|コホラ竜]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term koholasaur-whelp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[koholasaurus|"
+    ]
+  },
+  {
+    "id": "term.genshin.koholasaurus.name",
+    "ja": "コホラ竜",
+    "context": "glossary genshin term koholasaurus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.koholasaurus.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term koholasaurus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.koholasaurus.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、丈夫なヒレと長いしっぽを持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term koholasaurus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.koholasaurus-warrior-reefsplitter.name",
     "ja": "コホラ竜戦士·裂礁のガトリング",
     "context": "glossary genshin term koholasaurus-warrior-reefsplitter: Japanese official term name",
@@ -20327,6 +22049,33 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.common-axehead-fish.name",
+    "ja": "コモンアックスフィッシュ",
+    "context": "glossary genshin term common-axehead-fish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.common-axehead-fish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term common-axehead-fish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.common-axehead-fish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、ユニークな形をした魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term common-axehead-fish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.innate-talent.name",
     "ja": "固有天賦",
     "context": "glossary genshin term innate-talent: Japanese official term name",
@@ -20449,10 +22198,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.genshin.konseihachettouo.summary",
     "ja": "釣りで得られる魚で、金青色の模様を持ち穏やかな性格のハチェットウオ類の魚である。",
@@ -20551,7 +22297,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.genshin.surfs-up.name",
     "ja": "サーフィンタイム",
@@ -20897,6 +22646,35 @@ const block22: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[the-chasm|"
+    ]
+  },
+  {
+    "id": "term.genshin.veggie-mauler-shark.name",
+    "ja": "サイショクゲキオコザメ",
+    "context": "glossary genshin term veggie-mauler-shark: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.veggie-mauler-shark.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term veggie-mauler-shark: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.veggie-mauler-shark.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、[[nod-krai|ナド・クライ]]水域を泳ぐハンターであり、凶暴な肉食魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term veggie-mauler-shark: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
     ]
   },
   {
@@ -21396,10 +23174,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.genshin.sashimi-no-moriawase.body",
     "ja": "刺身の盛り合わせは星4の通常料理で、レシピは世界任務「全能グルメチーム・まんぷくの重要性」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21475,7 +23250,10 @@ const block23: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.genshin.desert-pavilion-chronicle.summary",
     "ja": "風元素ダメージに関わる聖遺物セット。",
@@ -21748,6 +23526,33 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[realm-of-farakhkert|"
     ]
+  },
+  {
+    "id": "term.genshin.pseudoshark-unihornfish.name",
+    "ja": "サメモドキツノ魚",
+    "context": "glossary genshin term pseudoshark-unihornfish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pseudoshark-unihornfish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term pseudoshark-unihornfish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pseudoshark-unihornfish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、一本角を持つユニークな魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pseudoshark-unihornfish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.samosa.name",
@@ -22061,6 +23866,33 @@ const block23: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.coral-butterfly.name",
+    "ja": "珊瑚蝶",
+    "context": "glossary genshin term coral-butterfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.coral-butterfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term coral-butterfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.coral-butterfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、珊瑚王蟲が渡りをするときの形態とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term coral-butterfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sangonomiya-shrine.name",
     "ja": "珊瑚宮",
     "context": "glossary genshin term sangonomiya-shrine: Japanese official term name",
@@ -22334,10 +24166,7 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt|"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.genshin.shield.name",
     "ja": "シールド",
@@ -22355,7 +24184,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.genshin.shield.body",
     "ja": "生成時に決められた量のHPを持ち、シールド状態のキャラクターがダメージを受けると先にシールドのHPが減り、0になると破壊されて残りのダメージがキャラクターに入る。天賦や命ノ星座のほか、[[crystallize|結晶]]反応で生成される結晶を拾うことでも展開できる。シールド中は中断耐性が上がり、怯んだり吹き飛ばされたりしにくくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22389,6 +24221,33 @@ const block24: SourceText[] = [
     "id": "term.genshin.shield-strength.body",
     "ja": "シールド自体のHPを増やす効果ではなく、シールドがダメージを受けたときにHPの減少を小さくする効果。装備や元素共鳴、料理によって上昇し、効果は加算される。キャラクター画面のステータス詳細情報から現在の強化値を確認できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term shield-strength: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shaleshell.name",
+    "ja": "シェールガメ",
+    "context": "glossary genshin term shaleshell: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shaleshell.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term shaleshell: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shaleshell.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、山体や鉱洞の中に生息する、分厚い甲殻を持った爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shaleshell: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -22588,6 +24447,33 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.magma-rapidfighting-fish.name",
+    "ja": "熾岩の闘流魚",
+    "context": "glossary genshin term magma-rapidfighting-fish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.magma-rapidfighting-fish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term magma-rapidfighting-fish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.magma-rapidfighting-fish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、名前に「魚」と入っているが、魚ではなく中型の両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term magma-rapidfighting-fish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.encompassing-gladness.name",
     "ja": "四喜円満",
     "context": "glossary genshin term encompassing-gladness: Japanese official term name",
@@ -22640,6 +24526,35 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.violetgold-angler-gull.name",
+    "ja": "紫金オオズグロカモメ",
+    "context": "glossary genshin term violetgold-angler-gull: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.violetgold-angler-gull.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term violetgold-angler-gull: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.violetgold-angler-gull.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[fontaine|フォンテーヌ]]に生息する中型の鳥類で、紫金色の交じった風切羽を持っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term violetgold-angler-gull: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
   },
   {
     "id": "term.genshin.goldflame-tajine.name",
@@ -22999,6 +24914,35 @@ const block24: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.foliar-swift-wayob-manifestation.name",
+    "ja": "疾葉·大霊の化身",
+    "context": "glossary genshin term foliar-swift-wayob-manifestation: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.foliar-swift-wayob-manifestation.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term foliar-swift-wayob-manifestation: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.foliar-swift-wayob-manifestation.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、部族「[[scions-of-the-canopy|懸木の民]]」が信仰し崇拝する「大霊」は、トーテムと夜魂の力を借りて地上に顕現する存在であるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term foliar-swift-wayob-manifestation: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[scions-of-the-canopy|"
+    ]
+  },
+  {
     "id": "term.genshin.deathmatch.name",
     "ja": "死闘の槍",
     "context": "glossary genshin term deathmatch: Japanese official term name",
@@ -23170,7 +25114,10 @@ const block24: SourceText[] = [
     "protectedTokens": [
       "[[crit-rate]]"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.genshin.teachings-of-ballad.name",
     "ja": "「詩文」の教え",
@@ -23260,10 +25207,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.genshin.shihou-heiwa.summary",
     "ja": "食材を使って作る料理。",
@@ -24095,7 +26039,10 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.genshin.elegy-for-the-end.summary",
     "ja": "元素チャージ効率が上がる★5の弓。",
@@ -24147,6 +26094,197 @@ const block25: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.radiant-moonfly.name",
+    "ja": "集光の幻月蝶",
+    "context": "glossary genshin term radiant-moonfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-moonfly.summary",
+    "ja": "異種の魔獣に分類されるボス敵。",
+    "context": "glossary genshin term radiant-moonfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-moonfly.body",
+    "ja": "魔物図鑑で異種の魔獣に分類されるボスの敵。補助資料では、月下で舞う蝶のような姿をした魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term radiant-moonfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-antelope.name",
+    "ja": "集光の幻羊",
+    "context": "glossary genshin term radiant-antelope: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-antelope.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term radiant-antelope: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-antelope.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term radiant-antelope: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-moongecko.name",
+    "ja": "集光の月ヤモリ",
+    "context": "glossary genshin term radiant-moongecko: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-moongecko.summary",
+    "ja": "異種の魔獣に分類されるボス敵。",
+    "context": "glossary genshin term radiant-moongecko: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-moongecko.body",
+    "ja": "魔物図鑑で異種の魔獣に分類されるボスの敵。補助資料では、月光を慕う古の魔物、岩層の深くに棲むヤモリとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term radiant-moongecko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-bladehorn.name",
+    "ja": "集光のブレイドライノ",
+    "context": "glossary genshin term radiant-bladehorn: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-bladehorn.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term radiant-bladehorn: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-bladehorn.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term radiant-bladehorn: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-lunapod.name",
+    "ja": "集光の螺旋蛸",
+    "context": "glossary genshin term radiant-lunapod: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-lunapod.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term radiant-lunapod: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-lunapod.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term radiant-lunapod: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-glacial-wolf.name",
+    "ja": "集光の凛狼",
+    "context": "glossary genshin term radiant-glacial-wolf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-glacial-wolf.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term radiant-glacial-wolf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.radiant-glacial-wolf.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term radiant-glacial-wolf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.armored-crab.name",
+    "ja": "重甲ヤドカニ",
+    "context": "glossary genshin term armored-crab: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.armored-crab.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term armored-crab: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.armored-crab.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、巻貝や貝殻の中に住んでいる[[kani|カニ]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term armored-crab: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kani|"
+    ]
+  },
+  {
     "id": "term.genshin.jukotsu-ramen.name",
     "ja": "獣骨ラーメン",
     "context": "glossary genshin term jukotsu-ramen: Japanese official term name",
@@ -24190,10 +26328,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.genshin.juuniku.body",
     "ja": "獣類から得られる新鮮な肉で、多くの肉料理に使う基本食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24416,6 +26551,33 @@ const block26: SourceText[] = [
     "id": "term.genshin.juumin-request.body",
     "ja": "都市評判に関わる活動。住民からのリクエストに応える。",
     "context": "glossary genshin term juumin-request: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-scarlet-plume-finch.name",
+    "ja": "朱羽ヤマガラ・古種",
+    "context": "glossary genshin term ancient-scarlet-plume-finch: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-scarlet-plume-finch.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term ancient-scarlet-plume-finch: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-scarlet-plume-finch.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、羽が炎のように見える古代種のヤマガラとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ancient-scarlet-plume-finch: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -24645,6 +26807,33 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.rugged-elder-leshy.name",
+    "ja": "宿老の樹霊",
+    "context": "glossary genshin term rugged-elder-leshy: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rugged-elder-leshy.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term rugged-elder-leshy: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rugged-elder-leshy.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、林野に生息する木の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rugged-elder-leshy: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shugosha-daten.name",
     "ja": "守護者・堕天",
     "context": "glossary genshin term shugosha-daten: Japanese official term name",
@@ -24701,6 +26890,33 @@ const block26: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.hunters-ray.name",
+    "ja": "狩猟刀エイ",
+    "context": "glossary genshin term hunters-ray: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hunters-ray.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term hunters-ray: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hunters-ray.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水刃を放つことができるエイとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hunters-ray: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.hunters-bow.name",
     "ja": "狩猟弓",
     "context": "glossary genshin term hunters-bow: Japanese official term name",
@@ -24744,7 +26960,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.genshin.shurochomonogatari.body",
     "ja": "朱鷺町物語は、ゲーム内の図鑑で読める書籍コレクションの一つ。朱鷺町を舞台とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -24890,6 +27109,33 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.dualblaze-longplume-ibis.name",
+    "ja": "照羽トキ",
+    "context": "glossary genshin term dualblaze-longplume-ibis: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dualblaze-longplume-ibis.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term dualblaze-longplume-ibis: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dualblaze-longplume-ibis.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、細長い翼を持った、威厳ある鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dualblaze-longplume-ibis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.majestic-hooked-beak.name",
     "ja": "茸王の鉤状のくちばし",
     "context": "glossary genshin term majestic-hooked-beak: Japanese official term name",
@@ -24971,6 +27217,33 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[inazuma]]"
     ]
+  },
+  {
+    "id": "term.genshin.kristall-bug.name",
+    "ja": "晶鉱虫",
+    "context": "glossary genshin term kristall-bug: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kristall-bug.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term kristall-bug: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.kristall-bug.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、鉱洞付近でよく見られる甲虫とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term kristall-bug: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.shoukou-no-suien-to-hyakumi.name",
@@ -25106,10 +27379,7 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.genshin.eye-of-perception.name",
     "ja": "昭心",
@@ -25416,6 +27686,35 @@ const block27: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.cacaua-goat.name",
+    "ja": "ショコアトルヤギ",
+    "context": "glossary genshin term cacaua-goat: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cacaua-goat.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term cacaua-goat: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cacaua-goat.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、[[teyvat|テイワット]]大陸の各地に生息する動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cacaua-goat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[teyvat|"
+    ]
+  },
+  {
     "id": "term.genshin.beginners-wish.name",
     "ja": "初心者応援祈願",
     "context": "glossary genshin term beginners-wish: Japanese official term name",
@@ -25584,7 +27883,10 @@ const block27: SourceText[] = [
     "protectedTokens": [
       "[[fontaine|"
     ]
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.genshin.shirubaashidaazai.name",
     "ja": "シルバーシダー材",
@@ -25696,6 +27998,33 @@ const block27: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.tenebrous-mimiflora.name",
+    "ja": "深遠なるミミックフローラ",
+    "context": "glossary genshin term tenebrous-mimiflora: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tenebrous-mimiflora.summary",
+    "ja": "アビスに分類される精鋭敵。",
+    "context": "glossary genshin term tenebrous-mimiflora: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tenebrous-mimiflora.body",
+    "ja": "魔物図鑑でアビスに分類される精鋭の敵。補助資料では、深邃暗晦の歪んだ異界からこの世に降臨したアビスの魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tenebrous-mimiflora: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.sacred-sakura-cleansing-summary.name",
     "ja": "神櫻大祓要略",
     "context": "glossary genshin term sacred-sakura-cleansing-summary: Japanese official term name",
@@ -25717,6 +28046,33 @@ const block27: SourceText[] = [
     "id": "term.genshin.sacred-sakura-cleansing-summary.body",
     "ja": "神櫻大祓に関する情報が書かれた任務アイテムで、神社の朱印のようなものが押されたページがある。Fandomの他言語表では日本語読みが Shin'ou Ooharae Youryaku と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term sacred-sakura-cleansing-summary: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deep-sea-unagi.name",
+    "ja": "深海ウナギ",
+    "context": "glossary genshin term deep-sea-unagi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deep-sea-unagi.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term deep-sea-unagi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.deep-sea-unagi.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、細長い、水陸両生の魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term deep-sea-unagi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -25945,6 +28301,87 @@ const block27: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.swiftstep-seeker.name",
+    "ja": "迅疾の勇士·シーカー",
+    "context": "glossary genshin term swiftstep-seeker: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-seeker.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term swiftstep-seeker: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-seeker.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、懸木の里から来た勇士であり、森の渓谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term swiftstep-seeker: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-armed-courier.name",
+    "ja": "迅疾の勇士·重刃の伝達使",
+    "context": "glossary genshin term swiftstep-armed-courier: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-armed-courier.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term swiftstep-armed-courier: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-armed-courier.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、懸木の里から来た勇士であり、森の渓谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term swiftstep-armed-courier: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-storm-scout.name",
+    "ja": "迅疾の勇士·ストームスカウト",
+    "context": "glossary genshin term swiftstep-storm-scout: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-storm-scout.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term swiftstep-storm-scout: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.swiftstep-storm-scout.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、懸木の里から来た勇士であり、森の渓谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term swiftstep-storm-scout: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shinju-hisui-hakugyokutou.name",
     "ja": "真珠翡翠白玉湯",
     "context": "glossary genshin term shinju-hisui-hakugyokutou: Japanese official term name",
@@ -26033,10 +28470,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.genshin.echoes-of-the-deep-tides.summary",
     "ja": "フォンテーヌの武器突破素材が入手できる煉武秘境。水元素関連反応で水ダメージが上がる。",
@@ -26374,7 +28808,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.genshin.deepwood-memories.summary",
     "ja": "草元素ダメージに関わる聖遺物セット。",
@@ -26751,6 +29188,33 @@ const block28: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.marrow-lizard.name",
+    "ja": "髄喰いトカゲ",
+    "context": "glossary genshin term marrow-lizard: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marrow-lizard.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term marrow-lizard: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.marrow-lizard.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、頭にとげが生えた小さなトカゲ、陰の多い草むらによく出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term marrow-lizard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.suikeitarupa.name",
     "ja": "水形タルパ",
     "context": "glossary genshin term suikeitarupa: Japanese official term name",
@@ -26960,10 +29424,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.genshin.cuihua-checkered-ceiling.body",
     "ja": "原神 Wiki*の屋内調度品ページで天井に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27163,6 +29624,36 @@ const block29: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.hydro-crystalfly.name",
+    "ja": "水晶蝶",
+    "context": "glossary genshin term hydro-crystalfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hydro-crystalfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term hydro-crystalfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hydro-crystalfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、空中に漂う水[[elemental-particle|元素粒子]]が集まってできた、純粋な[[element|元素]]からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hydro-crystalfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[elemental-particle|",
+      "[[element|"
+    ]
+  },
+  {
     "id": "term.genshin.suishounokatamari.name",
     "ja": "水晶の塊",
     "context": "glossary genshin term suishounokatamari: Japanese official term name",
@@ -27233,7 +29724,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.genshin.nymphs-dream.body",
     "ja": "2セット効果で水元素ダメージ+15%。4セット効果では、攻撃が命中するたびに「鏡中の水仙」を1層得て、1/2/3層で攻撃力+7%/16%/25%、水元素ダメージ+4%/9%/15%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27885,10 +30379,34 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[teyvat|"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
+  {
+    "id": "term.genshin.morozhound.name",
+    "ja": "スノーハウンド",
+    "context": "glossary genshin term morozhound: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.morozhound.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term morozhound: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.morozhound.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、人類の最高の友達とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term morozhound: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
   {
     "id": "term.genshin.sunoopopurazai.name",
     "ja": "スノーポプラ材",
@@ -28079,6 +30597,33 @@ const block30: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.spinocrocodile.name",
+    "ja": "スピノクロコ",
+    "context": "glossary genshin term spinocrocodile: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spinocrocodile.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term spinocrocodile: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spinocrocodile.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、太古の昔から沼と湖に生息している生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term spinocrocodile: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.birch-steamed-pork-ribs.name",
     "ja": "スペアリブの樺蒸し",
     "context": "glossary genshin term birch-steamed-pork-ribs: Japanese official term name",
@@ -28104,7 +30649,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.genshin.supearibu-no-roosuto.name",
     "ja": "スペアリブのロースト",
@@ -28210,6 +30758,33 @@ const block30: SourceText[] = [
     "id": "term.genshin.sumireuri.body",
     "ja": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term sumireuri: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.violet-ibis.name",
+    "ja": "スミレトキ",
+    "context": "glossary genshin term violet-ibis: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.violet-ibis.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term violet-ibis: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.violet-ibis.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、広い翼と細い脚を持つ高貴優雅な鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term violet-ibis: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -28361,6 +30936,33 @@ const block30: SourceText[] = [
       "[[slime|",
       "[[talent|"
     ]
+  },
+  {
+    "id": "term.genshin.slate-umbrellafinch.name",
+    "ja": "スレートカサガラ",
+    "context": "glossary genshin term slate-umbrellafinch: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.slate-umbrellafinch.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term slate-umbrellafinch: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.slate-umbrellafinch.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、丸々とした体型の小鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term slate-umbrellafinch: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.suretomorosuku.name",
@@ -28826,10 +31428,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.genshin.rightful-reward.summary",
     "ja": "HPが上がる★4の長柄武器。",
@@ -28997,7 +31596,10 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.genshin.artifact-transmuter.summary",
     "ja": "聖遺物の抽出と交換に使う便利アイテム。",
@@ -29468,6 +32070,33 @@ const block31: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.sunny-loach.name",
+    "ja": "晴天サンショウウオ",
+    "context": "glossary genshin term sunny-loach: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sunny-loach.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term sunny-loach: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sunny-loach.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、伝説の宝玉を吐き出す淡水両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sunny-loach: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.apprentices-notes.name",
     "ja": "生徒ノート",
     "context": "glossary genshin term apprentices-notes: Japanese official term name",
@@ -29723,6 +32352,35 @@ const block31: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.bluethunder-weasel.name",
+    "ja": "青雷イタチ",
+    "context": "glossary genshin term bluethunder-weasel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bluethunder-weasel.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term bluethunder-weasel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bluethunder-weasel.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、[[the-chasm|層岩巨淵]]の坑道や洞窟の奥深くでみられる、地下に生息する賢いイタチの仲間とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bluethunder-weasel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[the-chasm|"
+    ]
+  },
+  {
     "id": "term.genshin.seirai-island.name",
     "ja": "セイライ島",
     "context": "glossary genshin term seirai-island: Japanese official term name",
@@ -29768,10 +32426,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.genshin.seiraimaru.body",
     "ja": "セイライ丸は[[seirai-island|セイライ島]]にある小地域である。",
@@ -29881,7 +32536,10 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.genshin.world-level.body",
     "ja": "上昇すると魔物やボスのレベル、挑戦の難易度、報酬に影響する。上げるために[[adventure-rank]]や突破任務の条件がある。",
@@ -30714,10 +33372,7 @@ const block32: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.genshin.seraagaaden-sumookusooseeji.name",
     "ja": "セラーガーデン・スモークソーセージ",
@@ -30825,7 +33480,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.genshin.tenacity-of-the-millelith.name",
     "ja": "千岩牢固",
@@ -31642,6 +34300,36 @@ const block33: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.dendro-crystalfly.name",
+    "ja": "草晶蝶",
+    "context": "glossary genshin term dendro-crystalfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dendro-crystalfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term dendro-crystalfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dendro-crystalfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、空中に漂う草[[elemental-particle|元素粒子]]が集まってできた、純粋な[[element|元素]]からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dendro-crystalfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[elemental-particle|",
+      "[[element|"
+    ]
+  },
+  {
     "id": "term.genshin.beryl-conch.name",
     "ja": "蒼晶螺",
     "context": "glossary genshin term beryl-conch: Japanese official term name",
@@ -31649,10 +34337,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.genshin.beryl-conch.summary",
     "ja": "フォンテーヌの特産品。",
@@ -31739,7 +34424,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block37: SourceText[] = [
   {
     "id": "term.genshin.souseifeishiryaku.summary",
     "ja": "図鑑に収められる書籍で、蒼星フェイの歴史を略述した書物を扱う。",
@@ -32070,6 +34758,33 @@ const block34: SourceText[] = [
     "protectedTokens": [
       "[[lunar-bloom|"
     ]
+  },
+  {
+    "id": "term.genshin.voywolf-hunter.name",
+    "ja": "蒼狼の追跡者",
+    "context": "glossary genshin term voywolf-hunter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.voywolf-hunter.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term voywolf-hunter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.voywolf-hunter.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、血に秘められた力をより多く受け継ぎ、極めて強くなった異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term voywolf-hunter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.sooseeji.name",
@@ -32590,10 +35305,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.genshin.dar-al-shifa.body",
     "ja": "ダールアルシファは[[land-of-lower-setekh|下風蝕地]]にある小地域である。",
@@ -32651,7 +35363,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.genshin.boredom-busting-bubblegum.body",
     "ja": "ローエンのオリジナル料理。材料はミント、ヴァルベリー、砂糖。食べると、選んだキャラクターを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -33163,6 +35878,62 @@ const block35: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.dusk-sunfish.name",
+    "ja": "黄昏マンボウ",
+    "context": "glossary genshin term dusk-sunfish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusk-sunfish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term dusk-sunfish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusk-sunfish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、温厚な性格をした、平たい中型の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dusk-sunfish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusky-goat.name",
+    "ja": "黄昏ヤギ",
+    "context": "glossary genshin term dusky-goat: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusky-goat.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term dusky-goat: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusky-goat.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、光を放つ角と模様を除けば、[[teyvat|テイワット]]大陸の他の地域で生息している羊と変わらないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dusky-goat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[teyvat|"
+    ]
+  },
+  {
     "id": "term.genshin.dadaupa-gorge.name",
     "ja": "ダダウパの谷",
     "context": "glossary genshin term dadaupa-gorge: Japanese official term name",
@@ -33523,7 +36294,7 @@ const block35: SourceText[] = [
   }
 ];
 
-const block36: SourceText[] = [
+const block39: SourceText[] = [
   {
     "id": "term.genshin.tamarisukuzai.name",
     "ja": "タマリスク材",
@@ -34298,6 +37069,35 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.cherubic-sea-hare.name",
+    "ja": "チェルビックアプリシア",
+    "context": "glossary genshin term cherubic-sea-hare: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cherubic-sea-hare.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term cherubic-sea-hare: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cherubic-sea-hare.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[angelic-sea-hare|アンジェリックアプリシア]]の成体後の形態とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cherubic-sea-hare: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[angelic-sea-hare|"
+    ]
+  },
+  {
     "id": "term.genshin.fillet-blade.name",
     "ja": "チ虎魚の刀",
     "context": "glossary genshin term fillet-blade: Japanese official term name",
@@ -34417,7 +37217,10 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block40: SourceText[] = [
   {
     "id": "term.genshin.chicken-kitezhgrad.summary",
     "ja": "パン粉の衣の中からバターが溢れ出す鶏肉料理。",
@@ -34444,10 +37247,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.genshin.cloudforged.summary",
     "ja": "元素熟知が上がる★4の弓。",
@@ -34782,6 +37582,33 @@ const block37: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.brownwing-falcon.name",
+    "ja": "茶羽鷹",
+    "context": "glossary genshin term brownwing-falcon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.brownwing-falcon.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term brownwing-falcon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.brownwing-falcon.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、鋭い目を持つ孤高な鷹とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term brownwing-falcon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.central-laboratory-ruins.name",
     "ja": "中央実験室跡地",
     "context": "glossary genshin term central-laboratory-ruins: Japanese official term name",
@@ -35083,6 +37910,60 @@ const block37: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.forged-sand-shieldbreaker.name",
+    "ja": "鋳砂の勇士·シールドブレイカー",
+    "context": "glossary genshin term forged-sand-shieldbreaker: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.forged-sand-shieldbreaker.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term forged-sand-shieldbreaker: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.forged-sand-shieldbreaker.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、峡谷から来た勇士であり、琉晶の山や川を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term forged-sand-shieldbreaker: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.forged-sand-javelineer.name",
+    "ja": "鋳砂の勇士·ジャベリニア",
+    "context": "glossary genshin term forged-sand-javelineer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.forged-sand-javelineer.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term forged-sand-javelineer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.forged-sand-javelineer.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、峡谷から来た勇士であり、琉晶の山や川を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term forged-sand-javelineer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.interruption-resistance.name",
     "ja": "中断耐性",
     "context": "glossary genshin term interruption-resistance: Japanese official term name",
@@ -35268,7 +38149,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.genshin.chousaiyogoudoreiku.body",
     "ja": "兆載永劫ドレイクは、古代の飛行機械ドレイクで、スメールのデーヴァーンタカ山付近に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -35376,10 +38260,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.genshin.superconduct.body",
     "ja": "氷元素と雷元素が接触すると発生する[[elemental-reaction|元素反応]]で、氷元素の範囲ダメージを与える。影響を受けた生物は物理耐性が下がるため、物理ダメージ主体の攻撃と相性がよい。ダメージは反応を起こしたキャラクターのレベルと[[elemental-mastery|元素熟知]]で決まる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36208,7 +39089,10 @@ const block38: SourceText[] = [
     "protectedTokens": [
       "[[nod-krai|"
     ]
-  },
+  }
+];
+
+const block42: SourceText[] = [
   {
     "id": "term.genshin.tsuki-no-kouchi.name",
     "ja": "月の高地",
@@ -36293,6 +39177,35 @@ const block38: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.moonglow-firefly.name",
+    "ja": "月蛍",
+    "context": "glossary genshin term moonglow-firefly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-firefly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term moonglow-firefly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.moonglow-firefly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、[[nod-krai|ナド・クライ]]でよく見られる奇妙な生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term moonglow-firefly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.name",
     "ja": "月を紡ぐ夜の歌",
     "context": "glossary genshin term tsuki-wo-tsumugu-yoru-no-uta: Japanese official term name",
@@ -36318,10 +39231,7 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.genshin.hymn-of-gathered-flame.name",
     "ja": "「集いし炎の賛歌」",
@@ -36344,6 +39254,33 @@ const block39: SourceText[] = [
     "id": "term.genshin.hymn-of-gathered-flame.body",
     "ja": "マーヴィカのオリジナル料理。材料は玉ねぎ、ジャガイモ、魚肉、グレインの実。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term hymn-of-gathered-flame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rimehorn-deer.name",
+    "ja": "ツノシカ",
+    "context": "glossary genshin term rimehorn-deer: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rimehorn-deer.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term rimehorn-deer: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rimehorn-deer.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、大きくて大人しい動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rimehorn-deer: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -37079,7 +40016,10 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.genshin.tequemecan-valley.summary",
     "ja": "ナタ南東部の谷間の地域である。",
@@ -37249,10 +40189,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.genshin.iron-point.summary",
     "ja": "副ステータスを持たない★2の長柄武器。",
@@ -37473,6 +40410,62 @@ const block40: SourceText[] = [
     "protectedTokens": [
       "[[tequemecan-valley|"
     ]
+  },
+  {
+    "id": "term.genshin.tepetlisaur-whelp.name",
+    "ja": "テペトル仔竜",
+    "context": "glossary genshin term tepetlisaur-whelp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tepetlisaur-whelp.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term tepetlisaur-whelp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tepetlisaur-whelp.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼い[[tepetlisaurus|テペトル竜]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tepetlisaur-whelp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tepetlisaurus|"
+    ]
+  },
+  {
+    "id": "term.genshin.tepetlisaurus.name",
+    "ja": "テペトル竜",
+    "context": "glossary genshin term tepetlisaurus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tepetlisaurus.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term tepetlisaurus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tepetlisaurus.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、テペトル竜は、ドリルのような角と強靭な爪を持ち、山石や固体燃素の中を掘り進むことができるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tepetlisaurus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.tepetlisaurus-warrior-rockbreaker-blade.name",
@@ -37968,7 +40961,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.genshin.guide-to-light.body",
     "ja": "稲妻の天賦素材「天光」系列の中位素材。熟知秘境「真葛の廃都」で手に入るほか、下位の素材から合成できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38118,6 +41114,33 @@ const block40: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.tent-tortoise.name",
+    "ja": "テントガメ",
+    "context": "glossary genshin term tent-tortoise: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tent-tortoise.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term tent-tortoise: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tent-tortoise.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、厚い甲羅を持つ爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tent-tortoise: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.original-resin.name",
     "ja": "天然樹脂",
     "context": "glossary genshin term original-resin: Japanese official term name",
@@ -38196,10 +41219,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.genshin.talent-book.body",
     "ja": "[[talent|天賦]]レベルを上げるための素材。「教え」「導き」「哲学」の3段階があり、曜日ごとに入手できる種類が変わる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -38883,7 +41903,10 @@ const block41: SourceText[] = [
     "protectedTokens": [
       "[[sumeru]]"
     ]
-  },
+  }
+];
+
+const block45: SourceText[] = [
   {
     "id": "term.genshin.toochizai.name",
     "ja": "トーチ材",
@@ -39134,10 +42157,7 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.genshin.drink-455.name",
     "ja": "特製ドリンク「455」",
@@ -39413,6 +42433,33 @@ const block42: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.chestnut-hunting-hound.name",
+    "ja": "栃栗ハウンド",
+    "context": "glossary genshin term chestnut-hunting-hound: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chestnut-hunting-hound.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term chestnut-hunting-hound: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chestnut-hunting-hound.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、人間の最良の友とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chestnut-hunting-hound: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.twin-nephrite.name",
     "ja": "特級の宝玉",
     "context": "glossary genshin term twin-nephrite: Japanese official term name",
@@ -39637,6 +42684,33 @@ const block42: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.flying-serpent.name",
+    "ja": "トビヘビ",
+    "context": "glossary genshin term flying-serpent: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flying-serpent.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term flying-serpent: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flying-serpent.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、ある程度の浮遊ができる爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flying-serpent: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.tobaketsuzuku.name",
     "ja": "扉に通ずる対局",
     "context": "glossary genshin term tobaketsuzuku: Japanese official term name",
@@ -39691,6 +42765,33 @@ const block42: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.ancient-firewalker-spoonbill.name",
+    "ja": "トモシビヘラサギ・古種",
+    "context": "glossary genshin term ancient-firewalker-spoonbill: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-firewalker-spoonbill.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term ancient-firewalker-spoonbill: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-firewalker-spoonbill.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、液体燃素の上で自由自在に泳ぐことができる鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ancient-firewalker-spoonbill: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.toyac-springs.name",
     "ja": "トヤック源泉地",
     "context": "glossary genshin term toyac-springs: Japanese official term name",
@@ -39727,7 +42828,10 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.genshin.imported-poultry.summary",
     "ja": "下味を付けた鳥肉にタレをかけ、さっぱりさせた肉料理。",
@@ -40055,10 +43159,7 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block43: SourceText[] = [
+  },
   {
     "id": "term.genshin.lakkaberry-madame.summary",
     "ja": "ナシャタウンの「スペランザ」でレシピを買える、星2のHP回復料理である。",
@@ -40410,6 +43511,33 @@ const block43: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.long-eared-striker.name",
+    "ja": "長耳のストライカー",
+    "context": "glossary genshin term long-eared-striker: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.long-eared-striker.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term long-eared-striker: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.long-eared-striker.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、普段は細い体をマントの下に隠し、密かに行動する異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term long-eared-striker: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.naku-weed.name",
     "ja": "鳴草",
     "context": "glossary genshin term naku-weed: Japanese official term name",
@@ -40621,7 +43749,10 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.genshin.natsumeyashikyandi.body",
     "ja": "星3の料理。レシピの入手方法として「スメールシティ「プスパカフェ」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -40984,10 +44115,7 @@ const block43: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block44: SourceText[] = [
+  },
   {
     "id": "term.genshin.thick-cut-duelists-burger.body",
     "ja": "分厚いパティを使ったボリュームのあるバーガー。材料は獣肉、鳥の卵、小麦粉、チーズ。食べると、チーム全員の攻撃力+224〜320、会心率+6%〜10%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -41324,6 +44452,35 @@ const block44: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.neon-mauler-shark.name",
+    "ja": "ネオンゲキオコザメ",
+    "context": "glossary genshin term neon-mauler-shark: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.neon-mauler-shark.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term neon-mauler-shark: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.neon-mauler-shark.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、[[nod-krai|ナド・クライ]]水域を泳ぐハンターであり、凶暴な肉食魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term neon-mauler-shark: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.sunny-morning-sleep-in.name",
     "ja": "寝正月の初晴",
     "context": "glossary genshin term sunny-morning-sleep-in: Japanese official term name",
@@ -41409,6 +44566,33 @@ const block44: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.phlogiston-aphid.name",
+    "ja": "燃素ミツムシ",
+    "context": "glossary genshin term phlogiston-aphid: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.phlogiston-aphid.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term phlogiston-aphid: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.phlogiston-aphid.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、燃素を愛し炎の周りを舞い踊る不思議な生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term phlogiston-aphid: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.phlogiston-lamp-umbrella-cover.name",
     "ja": "燃素ランプ-「傘型カバー」",
     "context": "glossary genshin term phlogiston-lamp-umbrella-cover: Japanese official term name",
@@ -41490,7 +44674,10 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.genshin.condensed-resin.name",
     "ja": "濃縮樹脂",
@@ -41722,6 +44909,90 @@ const block44: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.blunthorn-rhino.name",
+    "ja": "ノロツノライノ",
+    "context": "glossary genshin term blunthorn-rhino: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blunthorn-rhino.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term blunthorn-rhino: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blunthorn-rhino.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、[[natlan|ナタ]]に生息する[[long-necked-rhino|クビナガライノ]]の近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term blunthorn-rhino: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[long-necked-rhino|",
+      "[[natlan|"
+    ]
+  },
+  {
+    "id": "term.genshin.leisurely-otter.name",
+    "ja": "ノンビリラッコ",
+    "context": "glossary genshin term leisurely-otter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.leisurely-otter.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term leisurely-otter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.leisurely-otter.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、水中に生息する珍しい生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term leisurely-otter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.burgundy-umbrellafinch.name",
+    "ja": "バーガンディカサガラ",
+    "context": "glossary genshin term burgundy-umbrellafinch: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.burgundy-umbrellafinch.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term burgundy-umbrellafinch: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.burgundy-umbrellafinch.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、丸々とした体型の小鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term burgundy-umbrellafinch: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.paato-dou-furyui.name",
     "ja": "パート・ドゥ・フリュイ",
     "context": "glossary genshin term paato-dou-furyui: Japanese official term name",
@@ -41743,6 +45014,33 @@ const block44: SourceText[] = [
     "id": "term.genshin.paato-dou-furyui.body",
     "ja": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term paato-dou-furyui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blazing-axehead-fish.name",
+    "ja": "バーニングアックスフィッシュ",
+    "context": "glossary genshin term blazing-axehead-fish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blazing-axehead-fish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term blazing-axehead-fish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.blazing-axehead-fish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、ユニークな形をした魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term blazing-axehead-fish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -41797,6 +45095,33 @@ const block44: SourceText[] = [
     "id": "term.genshin.haabesuto-buun.body",
     "ja": "星4の料理。レシピの入手方法として「「豊穣の邦」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term haabesuto-buun: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pale-furred-wolf.name",
+    "ja": "灰青オオカミ",
+    "context": "glossary genshin term pale-furred-wolf: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pale-furred-wolf.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term pale-furred-wolf: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.pale-furred-wolf.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、北方の凍土のように厳かで凛々しい、荒野と森を駆け巡るハンターとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term pale-furred-wolf: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -41888,6 +45213,35 @@ const block44: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.charcoal-snowfin.name",
+    "ja": "ハイマルウオ",
+    "context": "glossary genshin term charcoal-snowfin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.charcoal-snowfin.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term charcoal-snowfin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.charcoal-snowfin.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、全身が丸みを帯びた[[snezhnaya|スネージナヤ]]の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term charcoal-snowfin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
+  },
+  {
     "id": "term.genshin.drunken-plums-in-snow.name",
     "ja": "梅落雪間酔",
     "context": "glossary genshin term drunken-plums-in-snow: Japanese official term name",
@@ -41913,10 +45267,7 @@ const block44: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block45: SourceText[] = [
+  },
   {
     "id": "term.genshin.pain-touge.name",
     "ja": "パイン峠",
@@ -42260,7 +45611,10 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block49: SourceText[] = [
   {
     "id": "term.genshin.gambler.summary",
     "ja": "元素スキルのダメージが上がり、クールタイムをリセットできる聖遺物セット。",
@@ -42839,10 +46193,7 @@ const block45: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block46: SourceText[] = [
+  },
   {
     "id": "term.genshin.hakkouzui.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -43181,7 +46532,10 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block50: SourceText[] = [
   {
     "id": "term.genshin.flower-wreathed-feathers.body",
     "ja": "Ver.7.2第2期の集録[[wish|祈願]]「炎天に刻む名」の限定ラインナップに含まれる。",
@@ -43764,10 +47118,7 @@ const block46: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block47: SourceText[] = [
+  },
   {
     "id": "term.genshin.pardis-dhyai.body",
     "ja": "パルディスディアイは[[ashavan-realm|アシャヴァンレルム]]にある小地域である。",
@@ -43778,6 +47129,62 @@ const block47: SourceText[] = [
     "protectedTokens": [
       "[[ashavan-realm|"
     ]
+  },
+  {
+    "id": "term.genshin.halberd-crest-bird.name",
+    "ja": "ハルバード·サイチョウ",
+    "context": "glossary genshin term halberd-crest-bird: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.halberd-crest-bird.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term halberd-crest-bird: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.halberd-crest-bird.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[natlan|ナタ]]に生息する中型の鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term halberd-crest-bird: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[natlan|"
+    ]
+  },
+  {
+    "id": "term.genshin.winged-halberd-knight.name",
+    "ja": "ハルバードの羽騎士",
+    "context": "glossary genshin term winged-halberd-knight: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-halberd-knight.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term winged-halberd-knight: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.winged-halberd-knight.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、双翼を持ち、空中を飛行できる風の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term winged-halberd-knight: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.caesareum-palace.name",
@@ -44056,7 +47463,10 @@ const block47: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block51: SourceText[] = [
   {
     "id": "term.genshin.master-key.name",
     "ja": "万能の鍵",
@@ -44476,6 +47886,33 @@ const block47: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.thornback-gecko.name",
+    "ja": "ヒカリトゲヤモリ",
+    "context": "glossary genshin term thornback-gecko: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thornback-gecko.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term thornback-gecko: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.thornback-gecko.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、身軽なヤモリとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term thornback-gecko: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.lightless-mass.name",
     "ja": "光なき一塊",
     "context": "glossary genshin term lightless-mass: Japanese official term name",
@@ -44697,10 +48134,7 @@ const block47: SourceText[] = [
     "protectedTokens": [
       "[[elemental-mastery]]"
     ]
-  }
-];
-
-const block48: SourceText[] = [
+  },
   {
     "id": "term.genshin.higenkibyoukikou.name",
     "ja": "秘源機兵・機巧デバイス",
@@ -44777,6 +48211,33 @@ const block48: SourceText[] = [
     "id": "term.genshin.secret-source-automaton-hunter-seeker.body",
     "ja": "古代遺跡での採取作業のために作られたとされる機械。サンプルの捕獲や収集が主な目的で、戦闘機能は基礎的なものにとどまる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term secret-source-automaton-hunter-seeker: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.secret-source-scout-sweeper.name",
+    "ja": "秘源装置・スカウトスイーパー",
+    "context": "glossary genshin term secret-source-scout-sweeper: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.secret-source-scout-sweeper.summary",
+    "ja": "生物図鑑で魚類の項目に載る小型の装置。",
+    "context": "glossary genshin term secret-source-scout-sweeper: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.secret-source-scout-sweeper.body",
+    "ja": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、魚のような形をした、機敏に動く小型の機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term secret-source-scout-sweeper: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -44929,7 +48390,10 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block52: SourceText[] = [
   {
     "id": "term.genshin.pita.summary",
     "ja": "食材を使って作る料理。",
@@ -45254,6 +48718,33 @@ const block48: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.ledobug.name",
+    "ja": "氷魂虫",
+    "context": "glossary genshin term ledobug: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ledobug.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term ledobug: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ledobug.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、鉱洞付近でよく見られる羽虫とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ledobug: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.shimoyo-no-keireisha-hyosho.name",
     "ja": "氷晶・霜夜の継霊者",
     "context": "glossary genshin term shimoyo-no-keireisha-hyosho: Japanese official term name",
@@ -45280,6 +48771,36 @@ const block48: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[nod-krai|"
+    ]
+  },
+  {
+    "id": "term.genshin.cryo-crystalfly.name",
+    "ja": "氷晶蝶",
+    "context": "glossary genshin term cryo-crystalfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryo-crystalfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term cryo-crystalfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cryo-crystalfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、空中に漂う氷[[elemental-particle|元素粒子]]が集まってできた、純粋な[[element|元素]]からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cryo-crystalfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[elemental-particle|",
+      "[[element|"
     ]
   },
   {
@@ -45425,6 +48946,35 @@ const block48: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.flatcrest-fulmar.name",
+    "ja": "平冠フルマカモメ",
+    "context": "glossary genshin term flatcrest-fulmar: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flatcrest-fulmar.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term flatcrest-fulmar: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flatcrest-fulmar.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[fontaine|フォンテーヌ]]に生息する大型の海鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flatcrest-fulmar: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fontaine|"
+    ]
+  },
+  {
     "id": "term.genshin.piramida.name",
     "ja": "ピラミダ",
     "context": "glossary genshin term piramida: Japanese official term name",
@@ -45535,6 +49085,33 @@ const block48: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.viridian-fantail-pigeon.name",
+    "ja": "ビリジアンクジャクバト",
+    "context": "glossary genshin term viridian-fantail-pigeon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.viridian-fantail-pigeon.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term viridian-fantail-pigeon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.viridian-fantail-pigeon.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、ビリジアンクジャクバトはハトと同属の近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term viridian-fantail-pigeon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.hilichurl.name",
     "ja": "ヒルチャール",
     "context": "glossary genshin term hilichurl: Japanese official term name",
@@ -45625,10 +49202,7 @@ const block48: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block49: SourceText[] = [
+  },
   {
     "id": "term.genshin.stonehide-lawachurl.summary",
     "ja": "岩元素をまとうヒルチャールの王。",
@@ -45745,7 +49319,10 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block53: SourceText[] = [
   {
     "id": "term.genshin.geo-samachurl.body",
     "ja": "杖を持ち、元素力を扱う老齢のヒルチャール。後方からの支援や妨害を得意とする。岩柱を立てて周囲の敵を上に乗せ、地面の突き上げによる岩元素攻撃を行う。主に璃月に出現する。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -46542,10 +50119,7 @@ const block49: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block50: SourceText[] = [
+  },
   {
     "id": "term.genshin.thick-library-long-table.body",
     "ja": "原神 Wiki*の屋内調度品ページでテーブルに分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -46669,7 +50243,10 @@ const block50: SourceText[] = [
       "[[nod-krai|",
       "[[snezhnaya|"
     ]
-  },
+  }
+];
+
+const block54: SourceText[] = [
   {
     "id": "term.genshin.fatui-cryogunner.name",
     "ja": "ファデュイ先遣隊・重衛士・氷銃",
@@ -47479,10 +51056,7 @@ const block50: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block51: SourceText[] = [
+  },
   {
     "id": "term.genshin.guide-to-elegance.name",
     "ja": "「風雅」の導き",
@@ -47540,6 +51114,36 @@ const block51: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.anemo-crystalfly.name",
+    "ja": "風晶蝶",
+    "context": "glossary genshin term anemo-crystalfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.anemo-crystalfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term anemo-crystalfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.anemo-crystalfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、空中に漂う風[[elemental-particle|元素粒子]]が集まってできた、純粋な[[element|元素]]からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term anemo-crystalfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[elemental-particle|",
+      "[[element|"
+    ]
+  },
+  {
     "id": "term.genshin.fuushokuweneto.name",
     "ja": "風蝕ウェネト",
     "context": "glossary genshin term fuushokuweneto: Japanese official term name",
@@ -47574,7 +51178,10 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block55: SourceText[] = [
   {
     "id": "term.genshin.anemoculus.summary",
     "ja": "モンドで集められる収集物。場所が一覧にまとめられている。",
@@ -47672,6 +51279,33 @@ const block51: SourceText[] = [
     "id": "term.genshin.fuujin-hyuttsupotto.body",
     "ja": "モンドの「望風海角」で会話してレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term fuujin-hyuttsupotto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.boot-weasel.name",
+    "ja": "ブーツイタチ",
+    "context": "glossary genshin term boot-weasel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.boot-weasel.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term boot-weasel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.boot-weasel.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、器用で細長い、いたずら好きのトラブルメーカーとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term boot-weasel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -48369,6 +52003,33 @@ const block51: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.adorned-unagi.name",
+    "ja": "藤紋陸ウナギ",
+    "context": "glossary genshin term adorned-unagi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-unagi.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term adorned-unagi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.adorned-unagi.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、細長い、水陸両生の魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term adorned-unagi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.pushupanouta.name",
     "ja": "プシュパの歌",
     "context": "glossary genshin term pushupanouta: Japanese official term name",
@@ -48403,10 +52064,7 @@ const block51: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block52: SourceText[] = [
+  },
   {
     "id": "term.genshin.festering-desire.summary",
     "ja": "元素チャージ効率が上がる★4の片手剣。",
@@ -48444,7 +52102,10 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block56: SourceText[] = [
   {
     "id": "term.genshin.martial-artist.body",
     "ja": "2セット効果で通常攻撃と重撃のダメージ+15%。4セット効果では、元素スキル発動後、通常攻撃と重撃のダメージがさらに+25%。継続時間8秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -48590,6 +52251,33 @@ const block52: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.flowfire-bird.name",
+    "ja": "浮燃ペンギン",
+    "context": "glossary genshin term flowfire-bird: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowfire-bird.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term flowfire-bird: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowfire-bird.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、二足歩行はできるが、飛ぶことはできない変わった鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flowfire-bird: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.messenger.name",
     "ja": "文使い",
     "context": "glossary genshin term messenger: Japanese official term name",
@@ -48665,6 +52353,33 @@ const block52: SourceText[] = [
     "id": "term.genshin.fumetsu-no-fukusanbutsu.body",
     "ja": "炎と物理を使うフィールドBOSSで、Ver.7.0にて実装された。スネージナヤ・セントラルステーションの西を下った先にある洞窟の中にいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term fumetsu-no-fukusanbutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.floating-ray.name",
+    "ja": "浮遊エイ",
+    "context": "glossary genshin term floating-ray: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.floating-ray.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term floating-ray: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.floating-ray.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、非常に珍しい、空中を浮遊する生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term floating-ray: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -48806,6 +52521,33 @@ const block52: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.flying-squirrel.name",
+    "ja": "フライングモモンガ",
+    "context": "glossary genshin term flying-squirrel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flying-squirrel.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term flying-squirrel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flying-squirrel.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、独特な身体構造を持つ小型獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flying-squirrel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.furawaa-berii-kyandi.name",
     "ja": "フラワーベリーキャンディ",
     "context": "glossary genshin term furawaa-berii-kyandi: Japanese official term name",
@@ -48858,6 +52600,35 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iridescent-starbloom-fish.name",
+    "ja": "プリズムスターフィッシュ",
+    "context": "glossary genshin term iridescent-starbloom-fish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iridescent-starbloom-fish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term iridescent-starbloom-fish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.iridescent-starbloom-fish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、[[snezhnaya|スネージナヤ]]の水域を泳ぐ特殊な魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term iridescent-starbloom-fish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.prism-slime.name",
@@ -48914,6 +52685,33 @@ const block52: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.flowcurrent-bird.name",
+    "ja": "浮流ペンギン",
+    "context": "glossary genshin term flowcurrent-bird: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowcurrent-bird.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term flowcurrent-bird: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowcurrent-bird.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、二足歩行はできるが、飛ぶことはできない変わった鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flowcurrent-bird: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.furui-shokan.name",
     "ja": "古い書巻",
     "context": "glossary genshin term furui-shokan: Japanese official term name",
@@ -48939,6 +52737,35 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostpetal-starbloom-fish.name",
+    "ja": "ブルースターフィッシュ",
+    "context": "glossary genshin term frostpetal-starbloom-fish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostpetal-starbloom-fish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term frostpetal-starbloom-fish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostpetal-starbloom-fish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、[[snezhnaya|スネージナヤ]]の水域を泳ぐ特殊な魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term frostpetal-starbloom-fish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.furuutsunekutaa.name",
@@ -49185,7 +53012,10 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block57: SourceText[] = [
   {
     "id": "term.genshin.shadow-of-the-warrior.name",
     "ja": "武煉の魂・孤影",
@@ -49270,6 +53100,60 @@ const block52: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.frosted-axehead-fish.name",
+    "ja": "フロストアックスフィッシュ",
+    "context": "glossary genshin term frosted-axehead-fish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frosted-axehead-fish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term frosted-axehead-fish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frosted-axehead-fish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、ユニークな形をした魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term frosted-axehead-fish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostfin-whale.name",
+    "ja": "フロストフィンイルカ",
+    "context": "glossary genshin term frostfin-whale: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostfin-whale.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term frostfin-whale: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.frostfin-whale.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、ほとんどの生き物にとって、フロストフィンイルカは凶暴な捕食者だが、人間に対しては違うとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term frostfin-whale: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.frostfairy-flower.name",
     "ja": "フロストフラワー",
     "context": "glossary genshin term frostfairy-flower: Japanese official term name",
@@ -49313,10 +53197,7 @@ const block52: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block53: SourceText[] = [
+  },
   {
     "id": "term.genshin.furosuto-buryuu.body",
     "ja": "チーム全員の会心率を300秒間16%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -49435,6 +53316,35 @@ const block53: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluff-fleece-goat.name",
+    "ja": "フワフワヤギ",
+    "context": "glossary genshin term fluff-fleece-goat: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluff-fleece-goat.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term fluff-fleece-goat: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluff-fleece-goat.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、[[teyvat|テイワット]]大陸の各地に生息する動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fluff-fleece-goat: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[teyvat|"
+    ]
   },
   {
     "id": "term.genshin.funsho-dairei-no-keshin.name",
@@ -50029,7 +53939,10 @@ const block53: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block58: SourceText[] = [
   {
     "id": "term.genshin.dune-of-feasts.summary",
     "ja": "列柱砂原にある小地域である。",
@@ -50247,10 +54160,7 @@ const block53: SourceText[] = [
       "[[heros-wit]]",
       "[[wanderers-advice]]"
     ]
-  }
-];
-
-const block54: SourceText[] = [
+  },
   {
     "id": "term.genshin.adventurer.name",
     "ja": "冒険者",
@@ -50448,6 +54358,33 @@ const block54: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.hat-jellyfish.name",
+    "ja": "ボウシクラゲ",
+    "context": "glossary genshin term hat-jellyfish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hat-jellyfish.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term hat-jellyfish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hat-jellyfish.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hat-jellyfish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.lucky-snow-delight.name",
     "ja": "豊穣瑞雪餅",
     "context": "glossary genshin term lucky-snow-delight: Japanese official term name",
@@ -50552,6 +54489,87 @@ const block54: SourceText[] = [
     "id": "term.genshin.wangshu-inn.body",
     "ja": "望舒旅館は荻花洲の高台に建つ大きな旅館。旅人の休憩所であると同時に、璃月の防衛拠点の一面も持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term wangshu-inn: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-weasel-thief.name",
+    "ja": "宝盗イタチ·黄金",
+    "context": "glossary genshin term golden-weasel-thief: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-weasel-thief.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term golden-weasel-thief: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.golden-weasel-thief.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、神出鬼没な怪盗とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term golden-weasel-thief: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amateur-weasel-thief.name",
+    "ja": "宝盗イタチ·新米",
+    "context": "glossary genshin term amateur-weasel-thief: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amateur-weasel-thief.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term amateur-weasel-thief: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.amateur-weasel-thief.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、神出鬼没な怪盗とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term amateur-weasel-thief: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hoarder-weasel-thief.name",
+    "ja": "宝盗イタチ·中堅",
+    "context": "glossary genshin term hoarder-weasel-thief: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hoarder-weasel-thief.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term hoarder-weasel-thief: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hoarder-weasel-thief.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、神出鬼没な怪盗とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hoarder-weasel-thief: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -50848,7 +54866,10 @@ const block54: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block59: SourceText[] = [
   {
     "id": "term.genshin.treasure-hoarders-hydro-potioneer.body",
     "ja": "財宝を狙う盗賊集団「宝盗団」の一員。水元素の薬瓶を投げつけ、着弾した場所に水元素ダメージを与える。注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -51169,10 +55190,7 @@ const block54: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block55: SourceText[] = [
+  },
   {
     "id": "term.genshin.barrowmoss-barrens.summary",
     "ja": "レンポ島にある小地域である。",
@@ -51761,7 +55779,10 @@ const block55: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block60: SourceText[] = [
   {
     "id": "term.genshin.starsnatch-cliff.name",
     "ja": "星拾いの崖",
@@ -52088,10 +56109,7 @@ const block55: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block56: SourceText[] = [
+  },
   {
     "id": "term.genshin.philanemo-mushroom.body",
     "ja": "[[mondstadt]]で採れる育成素材。建物の壁や屋根の縁に生えるキノコ。バーバラやモナの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -52430,6 +56448,35 @@ const block56: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.white-sumpter-beast.name",
+    "ja": "ホワイト駄獣",
+    "context": "glossary genshin term white-sumpter-beast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.white-sumpter-beast.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term white-sumpter-beast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.white-sumpter-beast.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、白い体毛を持つ四足歩行の動物で、[[sumeru|スメール]]駄獣の遠い親戚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term white-sumpter-beast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
+    ]
+  },
+  {
     "id": "term.genshin.howaitoberii.name",
     "ja": "ホワイトベリー",
     "context": "glossary genshin term howaitoberii: Japanese official term name",
@@ -52646,6 +56693,38 @@ const block56: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tiny-ironquill.name",
+    "ja": "マイクロカチカチネズミ",
+    "context": "glossary genshin term tiny-ironquill: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block61: SourceText[] = [
+  {
+    "id": "term.genshin.tiny-ironquill.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term tiny-ironquill: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tiny-ironquill.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、かつて氷に閉ざされたことで、古代の血脈を留めることになった[[fluffahog|モコモコネズミ]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tiny-ironquill: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[fluffahog|"
+    ]
   },
   {
     "id": "term.genshin.maite-no-note.name",
@@ -52924,6 +57003,33 @@ const block56: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.furnace-shell-mountain-weasel.name",
+    "ja": "マグマイタチ",
+    "context": "glossary genshin term furnace-shell-mountain-weasel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furnace-shell-mountain-weasel.summary",
+    "ja": "異種の魔獣に分類される精鋭敵。",
+    "context": "glossary genshin term furnace-shell-mountain-weasel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.furnace-shell-mountain-weasel.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、外界から隔絶された特殊な燃素環境で生息しているがために、特殊な姿を持つ古代種のイタチとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term furnace-shell-mountain-weasel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.maguro-no-nigirizushi.name",
     "ja": "マグロの握り寿司",
     "context": "glossary genshin term maguro-no-nigirizushi: Japanese official term name",
@@ -53003,10 +57109,7 @@ const block56: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block57: SourceText[] = [
+  },
   {
     "id": "term.genshin.majikku-supesharu.name",
     "ja": "マジックスペシャル",
@@ -53395,6 +57498,33 @@ const block57: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.magenta-fantail-pigeon.name",
+    "ja": "マゼンタクジャクバト",
+    "context": "glossary genshin term magenta-fantail-pigeon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.magenta-fantail-pigeon.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term magenta-fantail-pigeon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.magenta-fantail-pigeon.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、マゼンタクジャクバトはハトと同属の近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term magenta-fantail-pigeon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.praetorian-golem.name",
     "ja": "魔像プラエトリアニ",
     "context": "glossary genshin term praetorian-golem: Japanese official term name",
@@ -53492,7 +57622,10 @@ const block57: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block62: SourceText[] = [
   {
     "id": "term.genshin.matsuzai.body",
     "ja": "調度品の製作に使う木材。ドラゴンスパインで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -53917,10 +58050,7 @@ const block57: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block58: SourceText[] = [
+  },
   {
     "id": "term.genshin.marouzai.summary",
     "ja": "探索や製作に関係するアイテム。",
@@ -54073,6 +58203,33 @@ const block58: SourceText[] = [
     "id": "term.genshin.satiety-gel.body",
     "ja": "アーロイのオリジナル料理。材料はミント、砂糖。食べると、選んだキャラクターのHP上限の16%を回復し、さらにHPを1350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term satiety-gel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ball-octopus.name",
+    "ja": "マンマルタコ",
+    "context": "glossary genshin term ball-octopus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ball-octopus.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term ball-octopus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ball-octopus.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ball-octopus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -54387,6 +58544,38 @@ const block58: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block63: SourceText[] = [
+  {
+    "id": "term.genshin.hydro-cicin.name",
+    "ja": "水蛍",
+    "context": "glossary genshin term hydro-cicin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hydro-cicin.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term hydro-cicin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.hydro-cicin.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、[[hydro|水元素]]をわずかに導く小さな生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term hydro-cicin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hydro|"
+    ]
   },
   {
     "id": "term.genshin.prayers-for-destiny.name",
@@ -54841,10 +59030,7 @@ const block58: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block59: SourceText[] = [
+  },
   {
     "id": "term.genshin.minto-no-ae-mono.body",
     "ja": "星2の料理。レシピの入手方法として「璃月港「万民堂」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -55276,7 +59462,10 @@ const block59: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block64: SourceText[] = [
   {
     "id": "term.genshin.mushounokaminari.summary",
     "ja": "強敵として戦うボスで、雷元素の高純度元素生命体で、モンドの達達ウパ山地に現れるフィールドボスである。",
@@ -55766,10 +59955,7 @@ const block59: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block60: SourceText[] = [
+  },
   {
     "id": "term.genshin.mingyun-town.name",
     "ja": "明蘊町",
@@ -55856,6 +60042,33 @@ const block60: SourceText[] = [
     "protectedTokens": [
       "[[tezticatepetl-mountain-range|"
     ]
+  },
+  {
+    "id": "term.genshin.glittergray-hunting-hound.name",
+    "ja": "明灰ハウンド",
+    "context": "glossary genshin term glittergray-hunting-hound: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.glittergray-hunting-hound.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term glittergray-hunting-hound: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.glittergray-hunting-hound.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、人間の最良の友とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term glittergray-hunting-hound: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.brightcrown-canyon.name",
@@ -55971,6 +60184,35 @@ const block60: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusk-bird.name",
+    "ja": "暝彩鳥",
+    "context": "glossary genshin term dusk-bird: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusk-bird.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term dusk-bird: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.dusk-bird.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[sumeru|スメール]]の森に生息している鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term dusk-bird: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sumeru|"
+    ]
   },
   {
     "id": "term.genshin.namecard.name",
@@ -56153,7 +60395,10 @@ const block60: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block65: SourceText[] = [
   {
     "id": "term.genshin.fortress-of-meropide.body",
     "ja": "メロピデ要塞は[[liffey-region|リフィー地区]]にある小地域である。",
@@ -56164,6 +60409,114 @@ const block60: SourceText[] = [
     "protectedTokens": [
       "[[liffey-region|"
     ]
+  },
+  {
+    "id": "term.genshin.maintenance-mek-gold-leader.name",
+    "ja": "メンテマシナリー·黄金統率型",
+    "context": "glossary genshin term maintenance-mek-gold-leader: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-gold-leader.summary",
+    "ja": "生物図鑑で魚類の項目に載る小型の装置。",
+    "context": "glossary genshin term maintenance-mek-gold-leader: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-gold-leader.body",
+    "ja": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term maintenance-mek-gold-leader: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-initial-configuration.name",
+    "ja": "メンテマシナリー·基礎能力型",
+    "context": "glossary genshin term maintenance-mek-initial-configuration: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-initial-configuration.summary",
+    "ja": "生物図鑑で魚類の項目に載る小型の装置。",
+    "context": "glossary genshin term maintenance-mek-initial-configuration: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-initial-configuration.body",
+    "ja": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term maintenance-mek-initial-configuration: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-water-body-cleaner.name",
+    "ja": "メンテマシナリー·水域清掃員",
+    "context": "glossary genshin term maintenance-mek-water-body-cleaner: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-water-body-cleaner.summary",
+    "ja": "生物図鑑で魚類の項目に載る小型の装置。",
+    "context": "glossary genshin term maintenance-mek-water-body-cleaner: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-water-body-cleaner.body",
+    "ja": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term maintenance-mek-water-body-cleaner: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-situation-controller.name",
+    "ja": "メンテマシナリー·態勢制御者",
+    "context": "glossary genshin term maintenance-mek-situation-controller: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-situation-controller.summary",
+    "ja": "生物図鑑で魚類の項目に載る小型の装置。",
+    "context": "glossary genshin term maintenance-mek-situation-controller: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-situation-controller.body",
+    "ja": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term maintenance-mek-situation-controller: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.mentemashinariinosenkoutsurie.name",
@@ -56187,6 +60540,33 @@ const block60: SourceText[] = [
     "id": "term.genshin.mentemashinariinosenkoutsurie.body",
     "ja": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term mentemashinariinosenkoutsurie: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-platinum-collection.name",
+    "ja": "メンテマシナリー·白金秘蔵型",
+    "context": "glossary genshin term maintenance-mek-platinum-collection: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-platinum-collection.summary",
+    "ja": "生物図鑑で魚類の項目に載る小型の装置。",
+    "context": "glossary genshin term maintenance-mek-platinum-collection: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.maintenance-mek-platinum-collection.body",
+    "ja": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term maintenance-mek-platinum-collection: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -56305,6 +60685,87 @@ const block60: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.ferocious-warrior-grappler.name",
+    "ja": "猛進の勇士・グラップラー",
+    "context": "glossary genshin term ferocious-warrior-grappler: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-grappler.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term ferocious-warrior-grappler: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-grappler.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、平原出身の戦士で、金色の田んぼを巡回する部族の守衛とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ferocious-warrior-grappler: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-human-ram.name",
+    "ja": "猛進の勇士・スマッシャー",
+    "context": "glossary genshin term ferocious-warrior-human-ram: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-human-ram.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term ferocious-warrior-human-ram: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-human-ram.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、平原出身の戦士で、金色の田んぼを巡回する部族の守衛とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ferocious-warrior-human-ram: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-wrestler.name",
+    "ja": "猛進の勇士・マイティガイ",
+    "context": "glossary genshin term ferocious-warrior-wrestler: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-wrestler.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term ferocious-warrior-wrestler: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ferocious-warrior-wrestler.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、平原出身の戦士で、金色の田んぼを巡回する部族の守衛とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ferocious-warrior-wrestler: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.crimson-witch-of-flames.name",
     "ja": "燃え盛る炎の魔女",
     "context": "glossary genshin term crimson-witch-of-flames: Japanese official term name",
@@ -56332,6 +60793,114 @@ const block60: SourceText[] = [
     "protectedTokens": [
       "[[artifact]]"
     ]
+  },
+  {
+    "id": "term.genshin.alpaca.name",
+    "ja": "モコモコ駄獣",
+    "context": "glossary genshin term alpaca: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.alpaca.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term alpaca: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.alpaca.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、モコモコの四足獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term alpaca: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluffahog.name",
+    "ja": "モコモコネズミ",
+    "context": "glossary genshin term fluffahog: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluffahog.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term fluffahog: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluffahog.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、全身に棘がびっしりと生えた獣だが、腹部だけはとても柔らかいとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fluffahog: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chic-badger.name",
+    "ja": "モサモサアナグマ",
+    "context": "glossary genshin term chic-badger: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chic-badger.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term chic-badger: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.chic-badger.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、肩の上から下に伸びる二本の長い飾り毛にちなんで、モサモサアナグマと命名されたとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term chic-badger: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shaggy-sumpter-beast.name",
+    "ja": "モジャモジャ駄獣",
+    "context": "glossary genshin term shaggy-sumpter-beast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shaggy-sumpter-beast.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term shaggy-sumpter-beast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.shaggy-sumpter-beast.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、駄獣は人類の友達とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term shaggy-sumpter-beast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.moshiri-ceremonial-site.name",
@@ -56415,6 +60984,36 @@ const block60: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fuzzbadger.name",
+    "ja": "モフモフアナグマ",
+    "context": "glossary genshin term fuzzbadger: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fuzzbadger.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term fuzzbadger: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fuzzbadger.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、[[snezhnaya|スネージナヤ]]内陸に生息する動物で、[[chic-badger|モサモサアナグマ]]の近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fuzzbadger: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[chic-badger|",
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.replica.name",
@@ -56705,10 +61304,7 @@ const block60: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block61: SourceText[] = [
+  },
   {
     "id": "term.genshin.mondojou.summary",
     "ja": "シードル湖に浮かぶモンドの中心都市である。",
@@ -56728,7 +61324,10 @@ const block61: SourceText[] = [
     "protectedTokens": [
       "[[mondstadt|"
     ]
-  },
+  }
+];
+
+const block66: SourceText[] = [
   {
     "id": "term.genshin.mondotawaa.name",
     "ja": "モンドタワー",
@@ -57623,6 +62222,33 @@ const block61: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.fisher-of-hidden-depths.name",
+    "ja": "闇の漁師",
+    "context": "glossary genshin term fisher-of-hidden-depths: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fisher-of-hidden-depths.summary",
+    "ja": "アビスに分類される精鋭敵。",
+    "context": "glossary genshin term fisher-of-hidden-depths: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fisher-of-hidden-depths.body",
+    "ja": "魔物図鑑でアビスに分類される精鋭の敵。補助資料では、暗黒の裂け目を抜けて、異界から侵入してきたアビスの魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fisher-of-hidden-depths: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.yummy-yum-cha.name",
     "ja": "飲茶しようぜ！",
     "context": "glossary genshin term yummy-yum-cha: Japanese official term name",
@@ -57630,7 +62256,10 @@ const block61: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block67: SourceText[] = [
   {
     "id": "term.genshin.yummy-yum-cha.summary",
     "ja": "嘉明のオリジナル料理で、HPを回復する。",
@@ -57639,10 +62268,7 @@ const block61: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block62: SourceText[] = [
+  },
   {
     "id": "term.genshin.yummy-yum-cha.body",
     "ja": "嘉明のオリジナル料理。材料は獣肉、砂糖。食べると、選んだキャラクターのHP上限の14%を回復し、その後30秒間、5秒毎にHPを350回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -58091,6 +62717,33 @@ const block62: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.snow-weasel.name",
+    "ja": "雪隠れのイタチ",
+    "context": "glossary genshin term snow-weasel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snow-weasel.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term snow-weasel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snow-weasel.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、器用で細長い、いたずら好きのトラブルメーカーとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term snow-weasel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.wings-of-concealing-snow.name",
     "ja": "雪隠れの翼",
     "context": "glossary genshin term wings-of-concealing-snow: Japanese official term name",
@@ -58139,6 +62792,33 @@ const block62: SourceText[] = [
     "id": "term.genshin.snowrealm-okroshkas.body",
     "ja": "雪国スープは星3の通常料理で、レシピは「古獣の氷原」の精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term snowrealm-okroshkas: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.polyarbear.name",
+    "ja": "ユキグマ",
+    "context": "glossary genshin term polyarbear: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.polyarbear.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term polyarbear: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.polyarbear.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、極寒の環境下でも生存できる動物で、巨大な体と分厚い毛を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term polyarbear: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -58199,6 +62879,33 @@ const block62: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.snowboar.name",
+    "ja": "雪のイノシシ",
+    "context": "glossary genshin term snowboar: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snowboar.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term snowboar: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.snowboar.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、極寒の地に住むイノシシは、暖かい地域の同種より厚い毛皮を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term snowboar: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.yukinokimi.name",
     "ja": "雪ノ君",
     "context": "glossary genshin term yukinokimi: Japanese official term name",
@@ -58224,6 +62931,35 @@ const block62: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cream-snowfin.name",
+    "ja": "ユキマルウオ",
+    "context": "glossary genshin term cream-snowfin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cream-snowfin.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term cream-snowfin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.cream-snowfin.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、全身が丸みを帯びた[[snezhnaya|スネージナヤ]]の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term cream-snowfin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.rust.name",
@@ -58253,6 +62989,62 @@ const block62: SourceText[] = [
     "protectedTokens": [
       "[[wish|"
     ]
+  },
+  {
+    "id": "term.genshin.yumkasaur-whelp.name",
+    "ja": "ユムカ仔竜",
+    "context": "glossary genshin term yumkasaur-whelp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumkasaur-whelp.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term yumkasaur-whelp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumkasaur-whelp.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼い[[yumkasaurus|ユムカ竜]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yumkasaur-whelp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[yumkasaurus|"
+    ]
+  },
+  {
+    "id": "term.genshin.yumkasaurus.name",
+    "ja": "ユムカ竜",
+    "context": "glossary genshin term yumkasaurus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumkasaurus.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term yumkasaurus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.yumkasaurus.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、強靭な後腿とふわふわのしっぽを持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term yumkasaurus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.yumkasaurus-warrior-whirling-leaves.name",
@@ -58383,7 +63175,10 @@ const block62: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block68: SourceText[] = [
   {
     "id": "term.genshin.yumemizai.body",
     "ja": "調度品の製作に使う木材。鳴神島で伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -58506,6 +63301,60 @@ const block62: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.eroding-avatar-of-lava.name",
+    "ja": "溶岩の像·土蝕者",
+    "context": "glossary genshin term eroding-avatar-of-lava: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eroding-avatar-of-lava.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term eroding-avatar-of-lava: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.eroding-avatar-of-lava.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、熱を吸収し続けなければ活動状態を維持できない特異な魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term eroding-avatar-of-lava: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluid-avatar-of-lava.name",
+    "ja": "溶岩の像·流燃体",
+    "context": "glossary genshin term fluid-avatar-of-lava: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluid-avatar-of-lava.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term fluid-avatar-of-lava: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.fluid-avatar-of-lava.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、熱を吸収し続けなければ活動状態を維持できない特異な魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term fluid-avatar-of-lava: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.mt-yougou.name",
     "ja": "影向山",
     "context": "glossary genshin term mt-yougou: Japanese official term name",
@@ -58558,10 +63407,7 @@ const block62: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block63: SourceText[] = [
+  },
   {
     "id": "term.genshin.molten-iron-fortress.name",
     "ja": "熔鉄の孤砦",
@@ -58642,6 +63488,33 @@ const block63: SourceText[] = [
     "id": "term.genshin.molten-moment.body",
     "ja": "週ボス「淑女」の報酬で得られる、異形の欠片の素材。本来の力を解放した「淑女」との戦いで手に入る、強い力を秘めた欠片である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term molten-moment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bake-danuki.name",
+    "ja": "妖狸",
+    "context": "glossary genshin term bake-danuki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bake-danuki.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term bake-danuki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.bake-danuki.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、気ままな性格で、神出鬼没な狸とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term bake-danuki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -58758,6 +63631,35 @@ const block63: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.nightgaze-crystal-eye.name",
+    "ja": "夜色デメニギス",
+    "context": "glossary genshin term nightgaze-crystal-eye: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nightgaze-crystal-eye.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term nightgaze-crystal-eye: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nightgaze-crystal-eye.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、[[nod-krai|ナド・クライ]]水域でよく見かける、水晶のように透き通った頭を持った、目立つ魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nightgaze-crystal-eye: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[nod-krai|"
+    ]
+  },
+  {
     "id": "term.genshin.chatter-of-joyful-nights.name",
     "ja": "「夜の歓談」",
     "context": "glossary genshin term chatter-of-joyful-nights: Japanese official term name",
@@ -58783,6 +63685,35 @@ const block63: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nochhornowl.name",
+    "ja": "ヨルミミズク",
+    "context": "glossary genshin term nochhornowl: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nochhornowl.summary",
+    "ja": "生物図鑑で鳥類に分類される野生生物。",
+    "context": "glossary genshin term nochhornowl: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.nochhornowl.body",
+    "ja": "生物図鑑に載る野生生物（鳥類）。補助資料では、[[snezhnaya|スネージナヤ]]に生息する鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term nochhornowl: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
+    ]
   },
   {
     "id": "term.genshin.nightweavers-looking-glass.name",
@@ -58924,6 +63855,36 @@ const block63: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.electro-crystalfly.name",
+    "ja": "雷晶蝶",
+    "context": "glossary genshin term electro-crystalfly: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electro-crystalfly.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term electro-crystalfly: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.electro-crystalfly.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、空中に漂う雷[[elemental-particle|元素粒子]]が集まってできた、純粋な[[element|元素]]からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term electro-crystalfly: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[elemental-particle|",
+      "[[element|"
+    ]
+  },
+  {
     "id": "term.genshin.electroculus.name",
     "ja": "雷神の瞳",
     "context": "glossary genshin term electroculus: Japanese official term name",
@@ -58975,6 +63936,116 @@ const block63: SourceText[] = [
     "id": "term.genshin.storm-beads.body",
     "ja": "雷音権現が落とすキャラクター育成素材。雷音権現が残す、電気を秘めた数珠である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term storm-beads: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaur-whelp.name",
+    "ja": "ライノ仔竜",
+    "context": "glossary genshin term tatankasaur-whelp: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaur-whelp.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term tatankasaur-whelp: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaur-whelp.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼い[[tatankasaurus|ライノ竜]]とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tatankasaur-whelp: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[tatankasaurus|"
+    ]
+  },
+  {
+    "id": "term.genshin.tatankasaurus.name",
+    "ja": "ライノ竜",
+    "context": "glossary genshin term tatankasaurus: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term tatankasaurus: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、火山周辺の野原を素早く駆け回る、硬い頭骨と強靭な体を持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tatankasaurus: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus-warrior-skybreaker.name",
+    "ja": "ライノ竜戦士・破空の響動",
+    "context": "glossary genshin term tatankasaurus-warrior-skybreaker: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus-warrior-skybreaker.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term tatankasaurus-warrior-skybreaker: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus-warrior-skybreaker.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、肥沃な土地に生まれ育ち、武勇が認められて竜冠を授かった逞しい戦士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tatankasaurus-warrior-skybreaker: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus-warrior-spiritlight-chaser.name",
+    "ja": "ライノ竜戦士・霊明の追縛",
+    "context": "glossary genshin term tatankasaurus-warrior-spiritlight-chaser: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus-warrior-spiritlight-chaser.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term tatankasaurus-warrior-spiritlight-chaser: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.tatankasaurus-warrior-spiritlight-chaser.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、肥沃な土地に生まれ育ち、武勇が認められて竜冠を授かった逞しい戦士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term tatankasaurus-warrior-spiritlight-chaser: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -59033,7 +64104,10 @@ const block63: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block69: SourceText[] = [
   {
     "id": "term.genshin.flower-of-paradise-lost.name",
     "ja": "楽園の絶花",
@@ -59091,6 +64165,60 @@ const block63: SourceText[] = [
     "protectedTokens": [
       "[[energy-recharge]]"
     ]
+  },
+  {
+    "id": "term.genshin.sunset-loach.name",
+    "ja": "落日サンショウウオ",
+    "context": "glossary genshin term sunset-loach: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sunset-loach.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term sunset-loach: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.sunset-loach.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、伝説の宝玉を吐き出す淡水両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term sunset-loach: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.desert-sumpter-beast.name",
+    "ja": "ラクラク駄獣",
+    "context": "glossary genshin term desert-sumpter-beast: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.desert-sumpter-beast.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term desert-sumpter-beast: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.desert-sumpter-beast.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、駄獣は人類の友達とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term desert-sumpter-beast: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.raskolnikov.name",
@@ -59493,10 +64621,7 @@ const block63: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block64: SourceText[] = [
+  },
   {
     "id": "term.genshin.liyue-house-inkyo-yashiki.summary",
     "ja": "塵歌壺に配置できる璃月風の屋外調度品で、厨房と煙突が独立した広々とした民居。",
@@ -59819,6 +64944,33 @@ const block64: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.rishboland-tiger.name",
+    "ja": "リシュボラン虎",
+    "context": "glossary genshin term rishboland-tiger: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rishboland-tiger.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term rishboland-tiger: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.rishboland-tiger.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、林に生息する猛獣で、森の王者でもあるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term rishboland-tiger: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ideal-circumstance.name",
     "ja": "「理想的状況」",
     "context": "glossary genshin term ideal-circumstance: Japanese official term name",
@@ -59880,7 +65032,10 @@ const block64: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block70: SourceText[] = [
   {
     "id": "term.genshin.liffey-region.summary",
     "ja": "フォンテーヌ北西部の地域である。",
@@ -60043,6 +65198,60 @@ const block64: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.ancient-glazeback-turtle.name",
+    "ja": "琉彩ガメ・古種",
+    "context": "glossary genshin term ancient-glazeback-turtle: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-glazeback-turtle.summary",
+    "ja": "生物図鑑で獣類に分類される野生生物。",
+    "context": "glossary genshin term ancient-glazeback-turtle: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ancient-glazeback-turtle.body",
+    "ja": "生物図鑑に載る野生生物（獣類）。補助資料では、固体燃素結晶が背中の甲羅に堆積している爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ancient-glazeback-turtle: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.quicksand-eel.name",
+    "ja": "流砂ウナギ",
+    "context": "glossary genshin term quicksand-eel: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.quicksand-eel.summary",
+    "ja": "生物図鑑に載る野生生物の一つ。",
+    "context": "glossary genshin term quicksand-eel: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.quicksand-eel.body",
+    "ja": "生物図鑑に載る野生生物。補助資料では、細長い両生類の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term quicksand-eel: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.dragon-beard-noodles.name",
     "ja": "龍髭麺",
     "context": "glossary genshin term dragon-beard-noodles: Japanese official term name",
@@ -60097,6 +65306,60 @@ const block64: SourceText[] = [
     "protectedTokens": [
       "[[tequemecan-valley|"
     ]
+  },
+  {
+    "id": "term.genshin.flowing-blade-grease-saw.name",
+    "ja": "流刃の勇士·グリースソウ",
+    "context": "glossary genshin term flowing-blade-grease-saw: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowing-blade-grease-saw.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term flowing-blade-grease-saw: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowing-blade-grease-saw.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、流泉の源から来た勇士であり、水域と岸辺を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flowing-blade-grease-saw: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowing-blade-harpoon-thrower.name",
+    "ja": "流刃の勇士·ジャベリックスロワー",
+    "context": "glossary genshin term flowing-blade-harpoon-thrower: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowing-blade-harpoon-thrower.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term flowing-blade-harpoon-thrower: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.flowing-blade-harpoon-thrower.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、流泉の源から来た勇士であり、水域と岸辺を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term flowing-blade-harpoon-thrower: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.genshin.flowing-blade-skirmisher.name",
@@ -60236,6 +65499,33 @@ const block64: SourceText[] = [
     "id": "term.genshin.dracolite.body",
     "ja": "ナタで採集できる地域特産の赤い晶石。燃素の多い場所に沈殿した物質が固まったもので、鱗のような形と大きなエネルギーを持つ。アトクパンの大地などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary genshin term dracolite: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.domain-keeper.name",
+    "ja": "領域の番人",
+    "context": "glossary genshin term domain-keeper: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.domain-keeper.summary",
+    "ja": "自律装置に分類される精鋭敵。",
+    "context": "glossary genshin term domain-keeper: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.domain-keeper.body",
+    "ja": "魔物図鑑で自律装置に分類される精鋭の敵。補助資料では、原初の大いなる者から溢れ出た影の造物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term domain-keeper: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -60426,10 +65716,7 @@ const block64: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block65: SourceText[] = [
+  },
   {
     "id": "term.genshin.compound-bow.body",
     "ja": "Lv.90時の基礎攻撃力は454。同レベルで物理ダメージを69.0%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -60635,6 +65922,33 @@ const block65: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.channel-contact.name",
+    "ja": "ルートコネクター",
+    "context": "glossary genshin term channel-contact: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.channel-contact.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term channel-contact: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.channel-contact.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、ハンドキャノンを木の幹に偽装した狡猾な異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term channel-contact: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.ruuretto-kakuteru.name",
     "ja": "ルーレットカクテル",
     "context": "glossary genshin term ruuretto-kakuteru: Japanese official term name",
@@ -60651,7 +65965,10 @@ const block65: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block71: SourceText[] = [
   {
     "id": "term.genshin.ruuretto-kakuteru.body",
     "ja": "ルーレットカクテルは冒険系の通常料理で、美味しい品質ではチーム全員の登りとダッシュのスタミナ消費が25%減り、効果は900秒続く。材料はホワイトベリーx3、ソマルの実x3、宿影花x2、ミントx1で、レシピは「フラッグシップ」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -61064,6 +66381,87 @@ const block65: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.spiritspeaker-warrior-determinator.name",
+    "ja": "霊覚の勇士・掌意師",
+    "context": "glossary genshin term spiritspeaker-warrior-determinator: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-determinator.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term spiritspeaker-warrior-determinator: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-determinator.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士であり、霧に覆われた峡谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term spiritspeaker-warrior-determinator: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-psychokinetic.name",
+    "ja": "霊覚の勇士・念力師",
+    "context": "glossary genshin term spiritspeaker-warrior-psychokinetic: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-psychokinetic.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term spiritspeaker-warrior-psychokinetic: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-psychokinetic.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士であり、霧に覆われた峡谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term spiritspeaker-warrior-psychokinetic: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-contemplator.name",
+    "ja": "霊覚の勇士・冥思師",
+    "context": "glossary genshin term spiritspeaker-warrior-contemplator: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-contemplator.summary",
+    "ja": "その他人間勢力に分類される敵。",
+    "context": "glossary genshin term spiritspeaker-warrior-contemplator: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.spiritspeaker-warrior-contemplator.body",
+    "ja": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士であり、霧に覆われた峡谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term spiritspeaker-warrior-contemplator: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.lingju-pass.name",
     "ja": "霊矩関",
     "context": "glossary genshin term lingju-pass: Japanese official term name",
@@ -61346,6 +66744,33 @@ const block65: SourceText[] = [
     ]
   },
   {
+    "id": "term.genshin.leomastiff-guard.name",
+    "ja": "レオマスティフ・ガード",
+    "context": "glossary genshin term leomastiff-guard: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.leomastiff-guard.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term leomastiff-guard: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.leomastiff-guard.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、普段は少し気だるげに見える犬類氏族の異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term leomastiff-guard: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.seasoned-hunters-bow.name",
     "ja": "歴戦の狩猟弓",
     "context": "glossary genshin term seasoned-hunters-bow: Japanese official term name",
@@ -61371,10 +66796,7 @@ const block65: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block66: SourceText[] = [
+  },
   {
     "id": "term.genshin.restaurant-wooden-sign.name",
     "ja": "レストランの木製看板",
@@ -61484,7 +66906,10 @@ const block66: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block72: SourceText[] = [
   {
     "id": "term.genshin.scion-of-the-blazing-sun.name",
     "ja": "烈日の後嗣",
@@ -61541,6 +66966,35 @@ const block66: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[sumeru|"
+    ]
+  },
+  {
+    "id": "term.genshin.ruby-starbloom-fish.name",
+    "ja": "レッドスターフィッシュ",
+    "context": "glossary genshin term ruby-starbloom-fish: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ruby-starbloom-fish.summary",
+    "ja": "生物図鑑で魚類に分類される野生生物。",
+    "context": "glossary genshin term ruby-starbloom-fish: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.ruby-starbloom-fish.body",
+    "ja": "生物図鑑に載る野生生物（魚類）。補助資料では、[[snezhnaya|スネージナヤ]]の水域を泳ぐ特殊な魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term ruby-starbloom-fish: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[snezhnaya|"
     ]
   },
   {
@@ -62188,6 +67642,87 @@ const block66: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.genshin.wilderness-hunter.name",
+    "ja": "ワイルド・マッドウォーリアー",
+    "context": "glossary genshin term wilderness-hunter: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wilderness-hunter.summary",
+    "ja": "アビスに分類される精鋭敵。",
+    "context": "glossary genshin term wilderness-hunter: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wilderness-hunter.body",
+    "ja": "魔物図鑑でアビスに分類される精鋭の敵。補助資料では、漆黒の謎の霧と共に、荒野の凍土を彷徨う亡霊とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wilderness-hunter: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wilderness-exile.name",
+    "ja": "ワイルド・ワンダラー",
+    "context": "glossary genshin term wilderness-exile: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wilderness-exile.summary",
+    "ja": "アビスに分類される敵。",
+    "context": "glossary genshin term wilderness-exile: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.wilderness-exile.body",
+    "ja": "魔物図鑑でアビスに分類される敵。補助資料では、漆黒の謎の霧と共に、荒野の凍土を彷徨う亡霊とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term wilderness-exile: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juvenile-tree-segment.name",
+    "ja": "若枝の木霊",
+    "context": "glossary genshin term juvenile-tree-segment: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juvenile-tree-segment.summary",
+    "ja": "異種の魔獣に分類される敵。",
+    "context": "glossary genshin term juvenile-tree-segment: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.genshin.juvenile-tree-segment.body",
+    "ja": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、林野に生息する木の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary genshin term juvenile-tree-segment: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.genshin.wakatake-ni.name",
     "ja": "若竹煮",
     "context": "glossary genshin term wakatake-ni: Japanese official term name",
@@ -62310,7 +67845,7 @@ const block66: SourceText[] = [
   }
 ];
 
-const block67: SourceText[] = [
+const block73: SourceText[] = [
   {
     "id": "term.genshin.watatsumi-island.summary",
     "ja": "珊瑚宮を中心とする島である。",
@@ -62416,4 +67951,4 @@ const block67: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52, ...block53, ...block54, ...block55, ...block56, ...block57, ...block58, ...block59, ...block60, ...block61, ...block62, ...block63, ...block64, ...block65, ...block66, ...block67];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48, ...block49, ...block50, ...block51, ...block52, ...block53, ...block54, ...block55, ...block56, ...block57, ...block58, ...block59, ...block60, ...block61, ...block62, ...block63, ...block64, ...block65, ...block66, ...block67, ...block68, ...block69, ...block70, ...block71, ...block72, ...block73];

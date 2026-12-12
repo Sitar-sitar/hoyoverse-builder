@@ -1,5 +1,9 @@
 import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
+  "guide.glossary.20261212b.title": {"text":"用語集にさらに600件を追加","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261212b.summary": {"text":"崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を、さらに200件ずつ追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261212b.change": {"text":"模擬宇宙の祝福・奇物、遺物の部位、敵、野生生物、サブ依頼、アチーブメントなど600件を追加し、収録数はスターレイル1868件、原神2437件、ゼンレスゾーンゼロ1632件になりました。スターレイルの既存の祝福11件は、名称を現在の表記に改めました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261212b.rationale": {"text":"ゲーム内で目にする名称を調べられる範囲をさらに広げるため。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261212.title": {"text":"用語集の関連情報を追加","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261212.summary": {"text":"書物の関連キャラクターと、用語どうしの関連を追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261212.change": {"text":"スターレイルの書物13件に関連キャラクターを、ゼンレスゾーンゼロと原神の用語14件に関連用語を追加しました。ゼンレスゾーンゼロのイベント6件は、物語の主役を基準に関連キャラクターを見直しました。","sourceHash":null,"origin":"legacy","review":"pending"},
