@@ -2,7 +2,7 @@ import type { TranslationRecord } from "../../../shared/content/types";
 export const records: Record<string, TranslationRecord> = {
   "guide.glossary.20261212.title": {"text":"用語集の関連情報を追加","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261212.summary": {"text":"書物の関連キャラクターと、用語どうしの関連を追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
-  "guide.glossary.20261212.change": {"text":"スターレイルの書物13件に関連キャラクターを、ゼンレスゾーンゼロと原神の用語14件に関連用語を追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
+  "guide.glossary.20261212.change": {"text":"スターレイルの書物13件に関連キャラクターを、ゼンレスゾーンゼロと原神の用語14件に関連用語を追加しました。ゼンレスゾーンゼロのイベント6件は、物語の主役を基準に関連キャラクターを見直しました。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261212.rationale": {"text":"書物の書き手や、イベントと称号のつながりをたどりやすくするため。","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261211b.title": {"text":"用語集に600件を追加","sourceHash":null,"origin":"legacy","review":"pending"},
   "guide.glossary.20261211b.summary": {"text":"崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を200件ずつ追加しました。","sourceHash":null,"origin":"legacy","review":"pending"},
