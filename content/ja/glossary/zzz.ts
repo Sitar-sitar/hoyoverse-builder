@@ -210,6 +210,35 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.ainogishikihainochigake.name",
+    "ja": "愛の儀式は命懸け",
+    "context": "glossary zzz term ainogishikihainochigake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ainogishikihainochigake.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term ainogishikihainochigake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ainogishikihainochigake.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料では、[[inter-knot|インターノット]]レベル43到達後、[[inter-knot|インターノット]]の依頼「ミジンコでも恋がしたい！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ainogishikihainochigake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.aibyoukaimenbaa.name",
     "ja": "愛猫会メンバー",
     "context": "glossary zzz term aibyoukaimenbaa: Japanese official term name",
@@ -666,6 +695,33 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.anekinotamenarasuikamojisezu.name",
+    "ja": "姉貴のためなら水火も辞せず",
+    "context": "glossary zzz term anekinotamenarasuikamojisezu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anekinotamenarasuikamojisezu.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term anekinotamenarasuikamojisezu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anekinotamenarasuikamojisezu.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、ゲームセンター裏の路地にいるビクターに近づくと発生する依頼を進めると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term anekinotamenarasuikamojisezu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.ahriman.name",
     "ja": "アフリマン",
     "context": "glossary zzz term ahriman: Japanese official term name",
@@ -785,6 +841,35 @@ const block0: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.amachuahakka.name",
+    "ja": "アマチュアハッカー",
+    "context": "glossary zzz term amachuahakka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.amachuahakka.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term amachuahakka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.amachuahakka.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[himitsunooosouji|秘密の大掃除]]」において、パスワードをクラックすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term amachuahakka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[himitsunooosouji|"
+    ]
+  },
+  {
     "id": "term.zzz.amillion.name",
     "ja": "アミリオン",
     "context": "glossary zzz term amillion: Japanese official term name",
@@ -876,7 +961,10 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block1: SourceText[] = [
   {
     "id": "term.zzz.eye-of-the-storm.summary",
     "ja": "ロクシーが強化特殊スキルで召喚する竜巻の核。",
@@ -963,10 +1051,7 @@ const block0: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block1: SourceText[] = [
+  },
   {
     "id": "term.zzz.ariel.summary",
     "ja": "戦闘に同行するS級ボンプ。",
@@ -1222,6 +1307,33 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.anzenkyori.name",
+    "ja": "安全距離",
+    "context": "glossary zzz term anzenkyori: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anzenkyori.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term anzenkyori: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.anzenkyori.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「完全なる『裏切り』」において、見回りの敵に接近されなかった場合に達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term anzenkyori: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.andaapurofeshii.name",
     "ja": "アンダープロフェシー",
     "context": "glossary zzz term andaapurofeshii: Japanese official term name",
@@ -1277,6 +1389,95 @@ const block1: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[shiyu-defense|"
+    ]
+  },
+  {
+    "id": "term.zzz.andoryukanchi.name",
+    "ja": "アンドリュー、完治？",
+    "context": "glossary zzz term andoryukanchi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andoryukanchi.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term andoryukanchi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andoryukanchi.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「[[andoryuyorifutatabinogoaigan|アンドリューより再びのご愛願]]」をクリアし[[inter-knot|インターノット]]Lv45到達後、シェパードからのDMを読むと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term andoryukanchi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[andoryuyorifutatabinogoaigan|",
+      "[[inter-knot|"
+    ]
+  },
+  {
+    "id": "term.zzz.andoryunokongan.name",
+    "ja": "アンドリューの懇願",
+    "context": "glossary zzz term andoryunokongan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andoryunokongan.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term andoryunokongan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andoryunokongan.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv25に到達した後、シェパードからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term andoryunokongan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
+    "id": "term.zzz.andoryuyorifutatabinogoaigan.name",
+    "ja": "アンドリューより再びのご愛願",
+    "context": "glossary zzz term andoryuyorifutatabinogoaigan: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andoryuyorifutatabinogoaigan.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term andoryuyorifutatabinogoaigan: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.andoryuyorifutatabinogoaigan.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「[[andoryunokongan|アンドリューの懇願]]」をクリアし[[inter-knot|インターノット]]Lv42到達後にシェパードからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term andoryuyorifutatabinogoaigan: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[andoryunokongan|",
+      "[[inter-knot|"
     ]
   },
   {
@@ -1733,7 +1934,10 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block2: SourceText[] = [
   {
     "id": "term.zzz.gro-er-aufbauer-zertifikat.body",
     "ja": "手に入れるとファンドのギフトが解放される証明書。エリーファンドの成長プランやプレミアムプランに関わる品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1742,6 +1946,36 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichinichiichizennideau.name",
+    "ja": "一日一「善」に出会う",
+    "context": "glossary zzz term ichinichiichizennideau: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichinichiichizennideau.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term ichinichiichizennideau: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ichinichiichizennideau.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「[[hollow|ホロウ]]専門サービス★バネ修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ichinichiichizennideau: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[inter-knot|"
+    ]
   },
   {
     "id": "term.zzz.ichininmaenopurokishi.name",
@@ -1912,6 +2146,35 @@ const block1: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.ikkitousennoyuuki.name",
+    "ja": "一騎当千の勇気",
+    "context": "glossary zzz term ikkitousennoyuuki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ikkitousennoyuuki.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term ikkitousennoyuuki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ikkitousennoyuuki.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[mezasebonpumasuta|目指せ、ボンプマスター！]]」において、「有機のバンダナ」の効果を1回発動することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ikkitousennoyuuki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[mezasebonpumasuta|"
+    ]
+  },
+  {
     "id": "term.zzz.isshuunendokusenhousou.name",
     "ja": "1周年独占放送",
     "context": "glossary zzz term isshuunendokusenhousou: Japanese official term name",
@@ -1928,10 +2191,7 @@ const block1: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block2: SourceText[] = [
+  },
   {
     "id": "term.zzz.isshuunendokusenhousou.body",
     "ja": "ログインするだけで、選んで受け取れる恒常Sランクのキャラクターと音動機、ポリクローム、記念の称号とアイコンがもらえた1周年記念イベント。インターノットレベル8以上、かつメインストーリー序章・幕間で「イベント」機能を開放することが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -1940,6 +2200,35 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ittekimokobosanakatta.name",
+    "ja": "一滴もこぼさなかった",
+    "context": "glossary zzz term ittekimokobosanakatta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ittekimokobosanakatta.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term ittekimokobosanakatta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ittekimokobosanakatta.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[saigonohaitatsu|最後の配達]]」において、組み立てたルートがトラップを通らなかった場合に達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ittekimokobosanakatta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[saigonohaitatsu|"
+    ]
   },
   {
     "id": "term.zzz.first-piece-of-soil.name",
@@ -1999,6 +2288,37 @@ const block2: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.inochigakenokenshuu.name",
+    "ja": "命がけの検収",
+    "context": "glossary zzz term inochigakenokenshuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.inochigakenokenshuu.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term inochigakenokenshuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.inochigakenokenshuu.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、[[brant-street-construction-site|黒雁街跡地]]にいる高坂に話しかけ[[inter-knot|インターノット]]で依頼「[[hollow|ホロウ]]内新型建材の検収」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term inochigakenokenshuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[brant-street-construction-site|",
+      "[[hollow|",
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.imadakienuyumenonakade.name",
     "ja": "未だ消えぬ夢の中で",
     "context": "glossary zzz term imadakienuyumenonakade: Japanese official term name",
@@ -2025,6 +2345,35 @@ const block2: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[ethereal|"
+    ]
+  },
+  {
+    "id": "term.zzz.iyoiyokakyoune.name",
+    "ja": "いよいよ佳境ね",
+    "context": "glossary zzz term iyoiyokakyoune: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.iyoiyokakyoune.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term iyoiyokakyoune: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.iyoiyokakyoune.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」の探索において、チームが合計で30回レベルアップすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term iyoiyokakyoune: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
     ]
   },
   {
@@ -2109,6 +2458,36 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.intanjikojitsuroku.name",
+    "ja": "インターン事故実録",
+    "context": "glossary zzz term intanjikojitsuroku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.intanjikojitsuroku.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term intanjikojitsuroku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.intanjikojitsuroku.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「[[bonpushounin|ボンプ商人]]の失踪」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term intanjikojitsuroku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bonpushounin|",
+      "[[inter-knot|"
+    ]
   },
   {
     "id": "term.zzz.invasion-next-gen.name",
@@ -2249,6 +2628,36 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ueidoshoutaiwomitodokeshimono.name",
+    "ja": "ウェイド小隊を見届けし者",
+    "context": "glossary zzz term ueidoshoutaiwomitodokeshimono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ueidoshoutaiwomitodokeshimono.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term ueidoshoutaiwomitodokeshimono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ueidoshoutaiwomitodokeshimono.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、[[withered-domain|枯渇の都]]の隠し依頼「[[sokuteiki|測定器]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ueidoshoutaiwomitodokeshimono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sokuteiki|",
+      "[[withered-domain|"
+    ]
   },
   {
     "id": "term.zzz.uehemukausakeme.name",
@@ -2482,7 +2891,10 @@ const block2: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  },
+  }
+];
+
+const block3: SourceText[] = [
   {
     "id": "term.zzz.fallen-mecha-stronghold.name",
     "ja": "失われた機動要塞",
@@ -2619,6 +3031,35 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.umiwowatarumayu.name",
+    "ja": "海を渡る繭",
+    "context": "glossary zzz term umiwowatarumayu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.umiwowatarumayu.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term umiwowatarumayu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.umiwowatarumayu.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「星とのつながり」で「明けの明星」ともう1人の[[proxy|プロキシ]]との会話を聞くことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term umiwowatarumayu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[proxy|"
+    ]
   },
   {
     "id": "term.zzz.uridinmu.name",
@@ -2878,10 +3319,7 @@ const block2: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block3: SourceText[] = [
+  },
   {
     "id": "term.zzz.eakusshonsuniikaa.name",
     "ja": "エアクッションスニーカー",
@@ -3252,6 +3690,35 @@ const block3: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.eiyuunotabi.name",
+    "ja": "英雄の旅",
+    "context": "glossary zzz term eiyuunotabi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eiyuunotabi.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term eiyuunotabi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eiyuunotabi.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[andaapurofeshii|アンダープロフェシー]]」において、一対一で華麗に勝つことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eiyuunotabi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[andaapurofeshii|"
+    ]
+  },
+  {
     "id": "term.zzz.agent.name",
     "ja": "エージェント",
     "context": "glossary zzz term agent: Japanese official term name",
@@ -3377,7 +3844,10 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block4: SourceText[] = [
   {
     "id": "term.zzz.eesuchousachiimu.summary",
     "ja": "戦線掃討の探究勲章の合計レベルで得られる称号。",
@@ -3484,6 +3954,36 @@ const block3: SourceText[] = [
     "protectedTokens": [
       "[[ethereal]]",
       "[[new-eridu]]"
+    ]
+  },
+  {
+    "id": "term.zzz.eteriasunoannainin.name",
+    "ja": "エーテリアスの案内人",
+    "context": "glossary zzz term eteriasunoannainin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eteriasunoannainin.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term eteriasunoannainin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eteriasunoannainin.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、メイン「[[hollow|ホロウ]]の中心で…を叫んだ？」で2台の重機を発見した後、[[inter-knot|インターノット]]で依頼「爆破実験を手伝ってほしい！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eteriasunoannainin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[inter-knot|"
     ]
   },
   {
@@ -3823,10 +4323,7 @@ const block3: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block4: SourceText[] = [
+  },
   {
     "id": "term.zzz.eeteru-denkaieki.summary",
     "ja": "エージェントや装備の育成に使う素材。",
@@ -3929,6 +4426,36 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eterunogassou.name",
+    "ja": "エーテルの合奏",
+    "context": "glossary zzz term eterunogassou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eterunogassou.summary",
+    "ja": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term eterunogassou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.eterunogassou.body",
+    "ja": "アチーブメントの一つ（[[lost-void|迷いの地]]／戦術）。補助資料では、所持[[resonium|レゾブレム]]20枚超過で「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term eterunogassou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lost-void|",
+      "[[resonium|"
+    ]
   },
   {
     "id": "term.zzz.eeterunotsuyu.name",
@@ -4071,6 +4598,33 @@ const block4: SourceText[] = [
     "protectedTokens": [
       "[[agent|"
     ]
+  },
+  {
+    "id": "term.zzz.enuideiefuopunappu.name",
+    "ja": "NEDF！OPEN UP！",
+    "context": "glossary zzz term enuideiefuopunappu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enuideiefuopunappu.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term enuideiefuopunappu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.enuideiefuopunappu.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「プレコストムス作戦」で防衛軍の人員をすべて救出することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term enuideiefuopunappu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.energy-district.name",
@@ -4230,7 +4784,10 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block5: SourceText[] = [
   {
     "id": "term.zzz.eriitoboueirain.body",
     "ja": "[[shiyu-defense|式輿防衛戦]]の安定ノード3をクリアすると蒼角を受け取れる常設イベント。主な報酬は蒼角。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4591,6 +5148,35 @@ const block4: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.oiesoudou.name",
+    "ja": "お家騒動",
+    "context": "glossary zzz term oiesoudou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.oiesoudou.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term oiesoudou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.oiesoudou.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、ビデオ屋にいるジョバードに話しかけ[[inter-knot|インターノット]]の依頼「狼が来た」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term oiesoudou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.ouenyousei.name",
     "ja": "応援要請",
     "context": "glossary zzz term ouenyousei: Japanese official term name",
@@ -4646,6 +5232,62 @@ const block4: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.ougonbonpukyou.name",
+    "ja": "黄金ボンプ郷",
+    "context": "glossary zzz term ougonbonpukyou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ougonbonpukyou.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term ougonbonpukyou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ougonbonpukyou.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「黄金[[bangboo|ボンプ]]郷、初訪問」をクリア後、クローラからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ougonbonpukyou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
+    "id": "term.zzz.ougonbonpukyouhatsuhoumon.name",
+    "ja": "「黄金ボンプ郷」、初訪問",
+    "context": "glossary zzz term ougonbonpukyouhatsuhoumon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ougonbonpukyouhatsuhoumon.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term ougonbonpukyouhatsuhoumon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ougonbonpukyouhatsuhoumon.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、クローラからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ougonbonpukyouhatsuhoumon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.ougonmajingiagorudo.name",
@@ -4778,10 +5420,7 @@ const block4: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block5: SourceText[] = [
+  },
   {
     "id": "term.zzz.special-custom-ordered-cake.body",
     "ja": "知能構造体のパティシエが作ったという小さなケーキのアイテム。名前の書かれていないカードが添えられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -4899,6 +5538,36 @@ const block5: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[hollow]]"
+    ]
+  },
+  {
+    "id": "term.zzz.okiteshukkinnojikanda.name",
+    "ja": "起きて、出勤の時間だ！",
+    "context": "glossary zzz term okiteshukkinnojikanda: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.okiteshukkinnojikanda.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term okiteshukkinnojikanda: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.okiteshukkinnojikanda.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[bonpunorougoku|ボンプの牢獄]]」において、[[chousain|調査員]]ジェフを目覚めさせることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term okiteshukkinnojikanda: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bonpunorougoku|",
+      "[[chousain|"
     ]
   },
   {
@@ -5048,6 +5717,63 @@ const block5: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.otameshikeirokakuho.name",
+    "ja": "お試し：経路確保",
+    "context": "glossary zzz term otameshikeirokakuho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.otameshikeirokakuho.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term otameshikeirokakuho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.otameshikeirokakuho.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」で出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term otameshikeirokakuho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block6: SourceText[] = [
+  {
+    "id": "term.zzz.otameshijunkaikeibi.name",
+    "ja": "お試し：巡回警備",
+    "context": "glossary zzz term otameshijunkaikeibi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.otameshijunkaikeibi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term otameshijunkaikeibi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.otameshijunkaikeibi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」で出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term otameshijunkaikeibi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.oteseikugibatto.name",
     "ja": "お手製釘バット",
     "context": "glossary zzz term oteseikugibatto: Japanese official term name",
@@ -5132,6 +5858,65 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ofuisunoaiwotorimodose.name",
+    "ja": "オフィスの愛を取り戻せ",
+    "context": "glossary zzz term ofuisunoaiwotorimodose: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ofuisunoaiwotorimodose.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term ofuisunoaiwotorimodose: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ofuisunoaiwotorimodose.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「[[ofuisunoaiwomamorutame|オフィスの愛を守るため]]」をクリアし、再び[[brant-street-construction-site|黒雁街跡地]]にいるダーナに話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ofuisunoaiwotorimodose: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[brant-street-construction-site|",
+      "[[ofuisunoaiwomamorutame|"
+    ]
+  },
+  {
+    "id": "term.zzz.ofuisunoaiwomamorutame.name",
+    "ja": "オフィスの愛を守るため",
+    "context": "glossary zzz term ofuisunoaiwomamorutame: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ofuisunoaiwomamorutame.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term ofuisunoaiwomamorutame: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ofuisunoaiwomamorutame.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で[[brant-street-construction-site|黒雁街跡地]]にいるダーナに話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ofuisunoaiwomamorutame: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[brant-street-construction-site|"
+    ]
   },
   {
     "id": "term.zzz.obol-squad.name",
@@ -5390,6 +6175,35 @@ const block5: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.onzonguse.name",
+    "ja": "温存グセ",
+    "context": "glossary zzz term onzonguse: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.onzonguse.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term onzonguse: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.onzonguse.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、[[decibels|デシベル値]]が満タンの状態で戦闘を終わらせることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term onzonguse: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[decibels|"
+    ]
   },
   {
     "id": "term.zzz.w-engine.name",
@@ -5732,10 +6546,7 @@ const block5: SourceText[] = [
     "protectedTokens": [
       "[[enemies|"
     ]
-  }
-];
-
-const block6: SourceText[] = [
+  },
   {
     "id": "term.zzz.kaatenkoorunojikan.name",
     "ja": "カーテンコールの時間",
@@ -5822,6 +6633,36 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kaigishussekishahenomannenhitsusetto.name",
+    "ja": "会議出席者への万年筆セット",
+    "context": "glossary zzz term kaigishussekishahenomannenhitsusetto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaigishussekishahenomannenhitsusetto.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term kaigishussekishahenomannenhitsusetto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaigishussekishahenomannenhitsusetto.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[kyouseikankei|共生関係]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kaigishussekishahenomannenhitsusetto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[kyouseikankei|"
+    ]
+  },
+  {
     "id": "term.zzz.bizarre-brigade.name",
     "ja": "怪奇旅団",
     "context": "glossary zzz term bizarre-brigade: Japanese official term name",
@@ -5856,7 +6697,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block7: SourceText[] = [
   {
     "id": "term.zzz.gaikokkakuaamaa.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -5997,6 +6841,35 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kaitaisenmon.name",
+    "ja": "解体専門",
+    "context": "glossary zzz term kaitaisenmon: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaitaisenmon.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kaitaisenmon: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaitaisenmon.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、戦闘で「[[part-break|部位破壊]]」を累計10回発動することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kaitaisenmon: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[part-break|"
+    ]
+  },
+  {
     "id": "term.zzz.kaitainosupesharisutoseibutsu.name",
     "ja": "解体のスペシャリスト（生物）",
     "context": "glossary zzz term kaitainosupesharisutoseibutsu: Japanese official term name",
@@ -6050,6 +6923,178 @@ const block6: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[agent|"
+    ]
+  },
+  {
+    "id": "term.zzz.gaidokyuutokaranochansu.name",
+    "ja": "ガイド：旧都からのチャンス",
+    "context": "glossary zzz term gaidokyuutokaranochansu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyuutokaranochansu.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term gaidokyuutokaranochansu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyuutokaranochansu.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の視線」クリア後、喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gaidokyuutokaranochansu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyuutokaranochousen.name",
+    "ja": "ガイド：旧都からの挑戦",
+    "context": "glossary zzz term gaidokyuutokaranochousen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyuutokaranochousen.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term gaidokyuutokaranochousen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyuutokaranochousen.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の視線」クリア後、喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gaidokyuutokaranochousen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyouihaijo.name",
+    "ja": "ガイド：脅威排除",
+    "context": "glossary zzz term gaidokyouihaijo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyouihaijo.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term gaidokyouihaijo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidokyouihaijo.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、[[lumina-square|ルミナスクエア]]の喫茶店上にいる「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gaidokyouihaijo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lumina-square|"
+    ]
+  },
+  {
+    "id": "term.zzz.gaidozerogouhorounosoudou.name",
+    "ja": "ガイド：零号ホロウの騒動",
+    "context": "glossary zzz term gaidozerogouhorounosoudou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidozerogouhorounosoudou.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term gaidozerogouhorounosoudou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidozerogouhorounosoudou.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、依頼「[[gaidokyouihaijo|ガイド：脅威排除]]」と「[[gaidotoranokuchikarakanewoubau|ガイド：虎の口から金を奪う]]」クリア後、「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gaidozerogouhorounosoudou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[gaidokyouihaijo|",
+      "[[gaidotoranokuchikarakanewoubau|"
+    ]
+  },
+  {
+    "id": "term.zzz.gaidozerogouhorounochousen.name",
+    "ja": "ガイド：零号ホロウの挑戦",
+    "context": "glossary zzz term gaidozerogouhorounochousen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidozerogouhorounochousen.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term gaidozerogouhorounochousen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidozerogouhorounochousen.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、依頼「[[gaidokyouihaijo|ガイド：脅威排除]]」と「[[gaidotoranokuchikarakanewoubau|ガイド：虎の口から金を奪う]]」クリア後、「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gaidozerogouhorounochousen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[gaidokyouihaijo|",
+      "[[gaidotoranokuchikarakanewoubau|"
+    ]
+  },
+  {
+    "id": "term.zzz.gaidotoranokuchikarakanewoubau.name",
+    "ja": "ガイド：虎の口から金を奪う",
+    "context": "glossary zzz term gaidotoranokuchikarakanewoubau: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidotoranokuchikarakanewoubau.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term gaidotoranokuchikarakanewoubau: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gaidotoranokuchikarakanewoubau.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章クリア後、[[lumina-square|ルミナスクエア]]の喫茶店上にいる「明けの明星」に話しかけ依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gaidotoranokuchikarakanewoubau: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lumina-square|"
     ]
   },
   {
@@ -6170,6 +7215,35 @@ const block6: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.kaimuwoharauomoi.name",
+    "ja": "海霧を払う想い",
+    "context": "glossary zzz term kaimuwoharauomoi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaimuwoharauomoi.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kaimuwoharauomoi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kaimuwoharauomoi.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「予言通りの溺死」において、依頼人に協力してすべての証拠を集めた後、[[port-elpis|ポート・エルピス]]に戻って彼に会うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kaimuwoharauomoi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[port-elpis|"
+    ]
+  },
+  {
     "id": "term.zzz.kaimetsu-no-tosshin.name",
     "ja": "壊滅の突進",
     "context": "glossary zzz term kaimetsu-no-tosshin: Japanese official term name",
@@ -6256,6 +7330,35 @@ const block6: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kagakutekibakuhatsu.name",
+    "ja": "科学的「爆発」",
+    "context": "glossary zzz term kagakutekibakuhatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kagakutekibakuhatsu.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kagakutekibakuhatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kagakutekibakuhatsu.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「ひらめきを求めて」をクリアし、[[inter-knot|インターノット]]Lv44到達後にコルトからのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kagakutekibakuhatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
     ]
   },
   {
@@ -6406,6 +7509,87 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kakurenbokyuuchikatetsu.name",
+    "ja": "かくれんぼ・旧地下鉄",
+    "context": "glossary zzz term kakurenbokyuuchikatetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbokyuuchikatetsu.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kakurenbokyuuchikatetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbokyuuchikatetsu.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「列車ターミナル」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kakurenbokyuuchikatetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbokoujigenba.name",
+    "ja": "かくれんぼ・工事現場",
+    "context": "glossary zzz term kakurenbokoujigenba: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbokoujigenba.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kakurenbokoujigenba: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbokoujigenba.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「旧市街地開発エリア」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kakurenbokoujigenba: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbobareetsuinzu.name",
+    "ja": "かくれんぼ・バレエツインズ",
+    "context": "glossary zzz term kakurenbobareetsuinzu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbobareetsuinzu.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kakurenbobareetsuinzu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kakurenbobareetsuinzu.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「プレコストムス作戦」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kakurenbobareetsuinzu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kage-o-ou-shiroki-kiba.name",
     "ja": "影を追う白き牙",
     "context": "glossary zzz term kage-o-ou-shiroki-kiba: Japanese official term name",
@@ -6436,6 +7620,35 @@ const block6: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kajinotatsujin.name",
+    "ja": "鍛冶の達人",
+    "context": "glossary zzz term kajinotatsujin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kajinotatsujin.summary",
+    "ja": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kajinotatsujin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kajinotatsujin.body",
+    "ja": "アチーブメントの一つ（[[lost-void|迷いの地]]／戦術）。補助資料では、任意の汎用武装をLv.4にして「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kajinotatsujin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lost-void|"
+    ]
+  },
+  {
     "id": "term.zzz.kajunomokutan.name",
     "ja": "果樹の木炭",
     "context": "glossary zzz term kajunomokutan: Japanese official term name",
@@ -6452,7 +7665,10 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block8: SourceText[] = [
   {
     "id": "term.zzz.kajunomokutan.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキル発動時にチーム全体が闘志を1重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -6705,10 +7921,7 @@ const block6: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block7: SourceText[] = [
+  },
   {
     "id": "term.zzz.kasokajozai.summary",
     "ja": "ドライバディスクの経験値を100Pt上げる強化素材。",
@@ -7120,6 +8333,35 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kateikyouiku.name",
+    "ja": "家庭教育",
+    "context": "glossary zzz term kateikyouiku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kateikyouiku.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kateikyouiku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kateikyouiku.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「[[oiesoudou|お家騒動]]」クリア後、黄鼠からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kateikyouiku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[oiesoudou|"
+    ]
+  },
+  {
     "id": "term.zzz.katoriraketto.name",
     "ja": "蚊取りラケット",
     "context": "glossary zzz term katoriraketto: Japanese official term name",
@@ -7372,7 +8614,10 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block9: SourceText[] = [
   {
     "id": "term.zzz.garasuyouhanmaa.name",
     "ja": "ガラス用ハンマー",
@@ -7577,6 +8822,35 @@ const block7: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.karyokuzoufuku.name",
+    "ja": "火力増幅",
+    "context": "glossary zzz term karyokuzoufuku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karyokuzoufuku.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term karyokuzoufuku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.karyokuzoufuku.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[ofuisunoaiwotorimodose|オフィスの愛を取り戻せ]]」において、すべての砲台を強化することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term karyokuzoufuku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ofuisunoaiwotorimodose|"
+    ]
+  },
+  {
     "id": "term.zzz.garou-no-toge.name",
     "ja": "餓狼の棘",
     "context": "glossary zzz term garou-no-toge: Japanese official term name",
@@ -7652,10 +8926,7 @@ const block7: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block8: SourceText[] = [
+  },
   {
     "id": "term.zzz.kawaiireikanpaddo.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は氷属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -7951,6 +9222,33 @@ const block8: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.kanpekinadorifuto.name",
+    "ja": "完璧なドリフト",
+    "context": "glossary zzz term kanpekinadorifuto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kanpekinadorifuto.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kanpekinadorifuto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kanpekinadorifuto.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「英雄誕生ツーリング」において障害物にぶつかった回数が5回未満であることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kanpekinadorifuto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.giakoinnohako.name",
     "ja": "ギアコインの箱",
     "context": "glossary zzz term giakoinnohako: Japanese official term name",
@@ -8004,6 +9302,35 @@ const block8: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[bangboo]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kietaaburae.name",
+    "ja": "消えた油絵",
+    "context": "glossary zzz term kietaaburae: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kietaaburae.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kietaaburae: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kietaaburae.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、メイン3章クリア後の「幕間」で[[inter-knot|インターノット]]の依頼「家まで送るよ」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kietaaburae: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
     ]
   },
   {
@@ -8236,7 +9563,10 @@ const block8: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block10: SourceText[] = [
   {
     "id": "term.zzz.knightboo.summary",
     "ja": "戦闘に同行するA級ボンプ。",
@@ -8605,10 +9935,7 @@ const block8: SourceText[] = [
       "[[stun-specialty]]",
       "[[w-engine]]"
     ]
-  }
-];
-
-const block9: SourceText[] = [
+  },
   {
     "id": "term.zzz.kidou.name",
     "ja": "軌道",
@@ -8807,6 +10134,33 @@ const block9: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.kimitachihasudenihouisareteiru.name",
+    "ja": "君達は既に包囲されている！",
+    "context": "glossary zzz term kimitachihasudenihouisareteiru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimitachihasudenihouisareteiru.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kimitachihasudenihouisareteiru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimitachihasudenihouisareteiru.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「列車ターミナル」で待ち伏せの敵をすべて見つけ、撃破することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kimitachihasudenihouisareteiru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.we-need-you.name",
     "ja": "キミの力が必要だ！",
     "context": "glossary zzz term we-need-you: Japanese official term name",
@@ -8832,6 +10186,36 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimihachikarawoshinjiruka.name",
+    "ja": "君は力を信じるか？",
+    "context": "glossary zzz term kimihachikarawoshinjiruka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimihachikarawoshinjiruka.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kimihachikarawoshinjiruka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimihachikarawoshinjiruka.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「物理」[[attribute|属性]]の[[agent|エージェント]]を3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kimihachikarawoshinjiruka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|",
+      "[[attribute|"
+    ]
   },
   {
     "id": "term.zzz.kimyounaingashuuseiki.name",
@@ -8942,6 +10326,35 @@ const block9: SourceText[] = [
     "protectedTokens": [
       "[[candle-core|",
       "[[enigma-of-the-labyrinth|"
+    ]
+  },
+  {
+    "id": "term.zzz.kimepozuhakakkoyoku.name",
+    "ja": "決めポーズはカッコよく",
+    "context": "glossary zzz term kimepozuhakakkoyoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimepozuhakakkoyoku.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kimepozuhakakkoyoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kimepozuhakakkoyoku.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、戦闘の最後の敵を「[[ultimate|終結スキル]]」で倒すことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kimepozuhakakkoyoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ultimate|"
     ]
   },
   {
@@ -9108,7 +10521,10 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block11: SourceText[] = [
   {
     "id": "term.zzz.candle-trick.body",
     "ja": "「鋭御」の[[specialty|特性]]に対応する[[w-engine]]。Ver.3.3のアップデートで追加された。",
@@ -9147,6 +10563,120 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushiisshou.name",
+    "ja": "九死一生",
+    "context": "glossary zzz term kyuushiisshou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushiisshou.summary",
+    "ja": "アチーブメント「枯渇の都」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kyuushiisshou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushiisshou.body",
+    "ja": "アチーブメントの一つ（[[withered-domain|枯渇の都]]／戦術）。補助資料では、[[withered-domain|枯渇の都]]で「頑強」スタイルの全[[resonium|レゾブレム]]を獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyuushiisshou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[resonium|",
+      "[[withered-domain|"
+    ]
+  },
+  {
+    "id": "term.zzz.kyuushigaichikaihatsueriakita.name",
+    "ja": "旧市街地開発エリア・北",
+    "context": "glossary zzz term kyuushigaichikaihatsueriakita: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushigaichikaihatsueriakita.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kyuushigaichikaihatsueriakita: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushigaichikaihatsueriakita.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyuushigaichikaihatsueriakita: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushigaichikaihatsueriaminami.name",
+    "ja": "旧市街地開発エリア・南",
+    "context": "glossary zzz term kyuushigaichikaihatsueriaminami: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushigaichikaihatsueriaminami.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kyuushigaichikaihatsueriaminami: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushigaichikaihatsueriaminami.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyuushigaichikaihatsueriaminami: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushikigarake.name",
+    "ja": "旧式ガラケー",
+    "context": "glossary zzz term kyuushikigarake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushikigarake.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term kyuushikigarake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyuushikigarake.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[horouginkou|ホロウ銀行]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyuushikigarake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[horouginkou|"
+    ]
   },
   {
     "id": "term.zzz.kyuuchi.name",
@@ -9549,10 +11079,7 @@ const block9: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block10: SourceText[] = [
+  },
   {
     "id": "term.zzz.kyoukagatagekihakitto.summary",
     "ja": "撃破の音動機用改造素材。",
@@ -9838,6 +11365,35 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kyoushuusakusennisonaeyo.name",
+    "ja": "強襲作戦に備えよ",
+    "context": "glossary zzz term kyoushuusakusennisonaeyo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoushuusakusennisonaeyo.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kyoushuusakusennisonaeyo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoushuusakusennisonaeyo.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」のハードモードにおいて、リーダーの攻撃力が70に達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoushuusakusennisonaeyo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
+    ]
+  },
+  {
     "id": "term.zzz.abloom.name",
     "ja": "狂咲",
     "context": "glossary zzz term abloom: Japanese official term name",
@@ -9923,6 +11479,71 @@ const block10: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
+  }
+];
+
+const block12: SourceText[] = [
+  {
+    "id": "term.zzz.kyouseigataeteriasushoken.name",
+    "ja": "共生型エーテリアス初見",
+    "context": "glossary zzz term kyouseigataeteriasushoken: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyouseigataeteriasushoken.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kyouseigataeteriasushoken: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyouseigataeteriasushoken.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、[[withered-domain|枯渇の都]]の隠し依頼「[[kyouseikankei|共生関係]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyouseigataeteriasushoken: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kyouseikankei|",
+      "[[withered-domain|"
+    ]
+  },
+  {
+    "id": "term.zzz.kyouseikankei.name",
+    "ja": "共生関係",
+    "context": "glossary zzz term kyouseikankei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyouseikankei.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term kyouseikankei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyouseikankei.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「[[kyouseigataeteriasushoken|共生型エーテリアス初見]]」を獲得でき、旧都の落とし物「[[kaigishussekishahenomannenhitsusetto|会議出席者への万年筆セット]]」、「書籍「共生関係」」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyouseikankei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[kaigishussekishahenomannenhitsusetto|",
+      "[[kyouseigataeteriasushoken|",
+      "[[withered-domain|"
+    ]
   },
   {
     "id": "term.zzz.kyousei-hollow.name",
@@ -9977,6 +11598,36 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoutsuunoteki.name",
+    "ja": "共通の敵",
+    "context": "glossary zzz term kyoutsuunoteki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoutsuunoteki.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kyoutsuunoteki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyoutsuunoteki.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、オブシディアン大隊からの戦闘依頼を引き受けて、「[[horouhatekiichi|ホロウは敵Ⅰ]]」「[[horouhatekini|ホロウは敵Ⅱ]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyoutsuunoteki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[horouhatekiichi|",
+      "[[horouhatekini|"
+    ]
   },
   {
     "id": "term.zzz.kyoutousakusenhiramekuyaiba.name",
@@ -10350,6 +12001,35 @@ const block10: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kyotennookunihairu.name",
+    "ja": "拠点の奥に入る",
+    "context": "glossary zzz term kyotennookunihairu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyotennookunihairu.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kyotennookunihairu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kyotennookunihairu.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「真相を求めて！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kyotennookunihairu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.kyohakunarukouhainochihe.name",
     "ja": "虚白なる荒廃の地へ",
     "context": "glossary zzz term kyohakunarukouhainochihe: Japanese official term name",
@@ -10508,10 +12188,7 @@ const block10: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block11: SourceText[] = [
+  },
   {
     "id": "term.zzz.kinkyuuridatsupointo.body",
     "ja": "ホロウ調査協会の小型通信ステーションで、コントロールパネルの真っ赤なSOSボタンはホロウを脱出したい者にとって最後の希望になるかもしれないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -10520,6 +12197,36 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kinkyuurojouchuusha.name",
+    "ja": "緊急路上駐車",
+    "context": "glossary zzz term kinkyuurojouchuusha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kinkyuurojouchuusha.summary",
+    "ja": "アチーブメント「敵対ターゲット」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kinkyuurojouchuusha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kinkyuurojouchuusha.body",
+    "ja": "アチーブメントの一つ（[[enemies|敵対ターゲット]]／戦術）。補助資料では、「ポンペイ」2段階時においても、フック使用中に『[[defensive-assist|パリィ支援]]』を発動して、ポンペイを転ばすことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kinkyuurojouchuusha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[defensive-assist|",
+      "[[enemies|"
+    ]
   },
   {
     "id": "term.zzz.kingyonokakurega.name",
@@ -10549,6 +12256,36 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kinkutotsunyuu.name",
+    "ja": "禁区突入",
+    "context": "glossary zzz term kinkutotsunyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kinkutotsunyuu.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kinkutotsunyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kinkutotsunyuu.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、[[shiyu-defense|式輿防衛戦]]で[[upheaval-node|激変ノード]]第七防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kinkutotsunyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shiyu-defense|",
+      "[[upheaval-node|"
     ]
   },
   {
@@ -10704,7 +12441,10 @@ const block11: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block13: SourceText[] = [
   {
     "id": "term.zzz.quick-assist.summary",
     "ja": "特定の状況で味方に切り替えて行う支援行動。",
@@ -11471,10 +13211,7 @@ const block11: SourceText[] = [
     "protectedTokens": [
       "[[hollow]]"
     ]
-  }
-];
-
-const block12: SourceText[] = [
+  },
   {
     "id": "term.zzz.quiet-isle.name",
     "ja": "クワイエット・アイル",
@@ -11502,6 +13239,36 @@ const block12: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[roscaelifer|"
+    ]
+  },
+  {
+    "id": "term.zzz.gunyouiyamafushikitsuushinki.name",
+    "ja": "軍用イヤーマフ式通信機",
+    "context": "glossary zzz term gunyouiyamafushikitsuushinki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gunyouiyamafushikitsuushinki.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term gunyouiyamafushikitsuushinki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gunyouiyamafushikitsuushinki.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[haikyononakanisakumonoha|廃墟の中に咲くものは]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gunyouiyamafushikitsuushinki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[haikyononakanisakumonoha|",
+      "[[hollow-zero|"
     ]
   },
   {
@@ -11640,7 +13407,10 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block14: SourceText[] = [
   {
     "id": "term.zzz.keikenchipuraguin.body",
     "ja": "チームの経験値をアップできる小型の汎用プラグインで、どこかのチームが落としたものと思われるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -12146,6 +13916,35 @@ const block12: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.ketahazurenogorudorasshu.name",
+    "ja": "桁外れのゴールドラッシュ",
+    "context": "glossary zzz term ketahazurenogorudorasshu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ketahazurenogorudorasshu.summary",
+    "ja": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term ketahazurenogorudorasshu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ketahazurenogorudorasshu.body",
+    "ja": "アチーブメントの一つ（[[lost-void|迷いの地]]／戦術）。補助資料では、ギアコインを6000枚獲得して「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ketahazurenogorudorasshu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lost-void|"
+    ]
+  },
+  {
     "id": "term.zzz.moonlight-lullaby.name",
     "ja": "月光騎士の讃歌",
     "context": "glossary zzz term moonlight-lullaby: Japanese official term name",
@@ -12440,10 +14239,7 @@ const block12: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block13: SourceText[] = [
+  },
   {
     "id": "term.zzz.getemonoryouriajimishi.summary",
     "ja": "リナの信頼度がランク4に達すると得られる称号。",
@@ -12550,6 +14346,69 @@ const block13: SourceText[] = [
     "protectedTokens": [
       "[[hollow-zero]]",
       "[[resonium]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kenkyuuinkyuukeishitsunodakimakura.name",
+    "ja": "研究員休憩室の抱き枕",
+    "context": "glossary zzz term kenkyuuinkyuukeishitsunodakimakura: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kenkyuuinkyuukeishitsunodakimakura.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term kenkyuuinkyuukeishitsunodakimakura: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kenkyuuinkyuukeishitsunodakimakura.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[shieruta|シェルター]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kenkyuuinkyuukeishitsunodakimakura: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[shieruta|"
+    ]
+  }
+];
+
+const block15: SourceText[] = [
+  {
+    "id": "term.zzz.kenkyuujonochizu.name",
+    "ja": "研究所の地図",
+    "context": "glossary zzz term kenkyuujonochizu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kenkyuujonochizu.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term kenkyuujonochizu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kenkyuujonochizu.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の旧[[kansokusuteeshon|観測ステーション]]の谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kenkyuujonochizu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|",
+      "[[kansokusuteeshon|"
     ]
   },
   {
@@ -12815,6 +14674,96 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kouiutsukaikatamoaru.name",
+    "ja": "こういう使い方もある",
+    "context": "glossary zzz term kouiutsukaikatamoaru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouiutsukaikatamoaru.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kouiutsukaikatamoaru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouiutsukaikatamoaru.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「超ド級のとっておき」において、[[w-engine|音動機]]を見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouiutsukaikatamoaru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[w-engine|"
+    ]
+  },
+  {
+    "id": "term.zzz.kouunnochiketto.name",
+    "ja": "幸運のチケット",
+    "context": "glossary zzz term kouunnochiketto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouunnochiketto.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term kouunnochiketto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouunnochiketto.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「[[koukafukouka|幸か不幸か]]」を獲得でき、旧都の落とし物「[[somatsunatsukurinozerogouhorouchousainmi|粗末な作りの零号ホロウ調査員身分証]]」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouunnochiketto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[koukafukouka|",
+      "[[somatsunatsukurinozerogouhorouchousainmi|",
+      "[[withered-domain|"
+    ]
+  },
+  {
+    "id": "term.zzz.kougaisaikyoudensetsu.name",
+    "ja": "郊外最強伝説",
+    "context": "glossary zzz term kougaisaikyoudensetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kougaisaikyoudensetsu.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kougaisaikyoudensetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kougaisaikyoudensetsu.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「英雄誕生ツーリング」において[[hollow|ホロウ]]内のツーリングステージを150秒以内にクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kougaisaikyoudensetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|"
+    ]
+  },
+  {
     "id": "term.zzz.kougaisaikyounojoukyaku.name",
     "ja": "郊外最強の乗客",
     "context": "glossary zzz term kougaisaikyounojoukyaku: Japanese official term name",
@@ -12897,6 +14846,36 @@ const block13: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enchainer|"
+    ]
+  },
+  {
+    "id": "term.zzz.koukafukouka.name",
+    "ja": "幸か不幸か",
+    "context": "glossary zzz term koukafukouka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukafukouka.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term koukafukouka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koukafukouka.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、[[withered-domain|枯渇の都]]の隠し依頼「[[kouunnochiketto|幸運のチケット]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koukafukouka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kouunnochiketto|",
+      "[[withered-domain|"
     ]
   },
   {
@@ -13364,7 +15343,10 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block16: SourceText[] = [
   {
     "id": "term.zzz.higher-dimensional-data-mortal-cleave.summary",
     "ja": "エージェントのコアスキル強化に使う素材「高次元データ」の一つ。",
@@ -13386,6 +15368,36 @@ const block13: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.koujisashitometsuuchisho.name",
+    "ja": "工事差止め通知書",
+    "context": "glossary zzz term koujisashitometsuuchisho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koujisashitometsuuchisho.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term koujisashitometsuuchisho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.koujisashitometsuuchisho.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[shieruta|シェルター]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term koujisashitometsuuchisho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[shieruta|"
+    ]
+  },
+  {
     "id": "term.zzz.gousha-raitaa.name",
     "ja": "豪奢ライター",
     "context": "glossary zzz term gousha-raitaa: Japanese official term name",
@@ -13402,10 +15414,7 @@ const block13: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block14: SourceText[] = [
+  },
   {
     "id": "term.zzz.gousha-raitaa.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前はエージェントの炎属性ダメージを15%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -13709,6 +15718,177 @@ const block14: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kouheikyousouseido.name",
+    "ja": "公平競争制度",
+    "context": "glossary zzz term kouheikyousouseido: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouheikyousouseido.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kouheikyousouseido: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouheikyousouseido.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[intanjikojitsuroku|インターン事故実録]]」において、すべての[[bonpushounin|ボンプ商人]]を救出することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouheikyousouseido: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bonpushounin|",
+      "[[intanjikojitsuroku|"
+    ]
+  },
+  {
+    "id": "term.zzz.kouyanotsuiseki.name",
+    "ja": "荒野の追跡",
+    "context": "glossary zzz term kouyanotsuiseki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanotsuiseki.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kouyanotsuiseki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanotsuiseki.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouyanotsuiseki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshianzenkakuho.name",
+    "ja": "荒野の星：安全確保",
+    "context": "glossary zzz term kouyanohoshianzenkakuho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshianzenkakuho.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kouyanohoshianzenkakuho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshianzenkakuho.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouyanohoshianzenkakuho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikiboseigyo.name",
+    "ja": "荒野の星：規模制御",
+    "context": "glossary zzz term kouyanohoshikiboseigyo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikiboseigyo.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kouyanohoshikiboseigyo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikiboseigyo.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouyanohoshikiboseigyo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikyuutonoakutou.name",
+    "ja": "荒野の星：旧都の悪党",
+    "context": "glossary zzz term kouyanohoshikyuutonoakutou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikyuutonoakutou.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kouyanohoshikyuutonoakutou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikyuutonoakutou.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、[[kouyanohoshianzenkakuho|荒野の星：安全確保]]、[[kouyanohoshikiboseigyo|荒野の星：規模制御]]をクリアすると発生とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouyanohoshikyuutonoakutou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kouyanohoshianzenkakuho|",
+      "[[kouyanohoshikiboseigyo|"
+    ]
+  },
+  {
+    "id": "term.zzz.kouyanohoshikyuutonosoudou.name",
+    "ja": "荒野の星：旧都の騒動",
+    "context": "glossary zzz term kouyanohoshikyuutonosoudou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikyuutonosoudou.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term kouyanohoshikyuutonosoudou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouyanohoshikyuutonosoudou.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、[[kouyanohoshianzenkakuho|荒野の星：安全確保]]、[[kouyanohoshikiboseigyo|荒野の星：規模制御]]をクリアすると発生とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouyanohoshikyuutonosoudou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kouyanohoshianzenkakuho|",
+      "[[kouyanohoshikiboseigyo|"
+    ]
+  },
+  {
     "id": "term.zzz.kouyanomappu.name",
     "ja": "荒野のマップ",
     "context": "glossary zzz term kouyanomappu: Japanese official term name",
@@ -13766,6 +15946,36 @@ const block14: SourceText[] = [
     "protectedTokens": [
       "[[enemies|",
       "[[ethereal]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kouritsutekidatsugokuniuchiagehanabiwo.name",
+    "ja": "効率的脱獄に、打ち上げ花火を",
+    "context": "glossary zzz term kouritsutekidatsugokuniuchiagehanabiwo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouritsutekidatsugokuniuchiagehanabiwo.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term kouritsutekidatsugokuniuchiagehanabiwo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kouritsutekidatsugokuniuchiagehanabiwo.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[saisekijounokyuusai|採石場の救済]]」において、坑道に埋もれた[[bakudan|爆弾]]を10個連続起爆させることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kouritsutekidatsugokuniuchiagehanabiwo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bakudan|",
+      "[[saisekijounokyuusai|"
     ]
   },
   {
@@ -14089,7 +16299,10 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block17: SourceText[] = [
   {
     "id": "term.zzz.withered-domain.body",
     "ja": "零号ホロウにおける挑戦の一つ。調査ポイントに関する報酬がある。",
@@ -14098,6 +16311,39 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kokatsubyoushinshokusanpuru.name",
+    "ja": "「枯渇病」侵食サンプル",
+    "context": "glossary zzz term kokatsubyoushinshokusanpuru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kokatsubyoushinshokusanpuru.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term kokatsubyoushinshokusanpuru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kokatsubyoushinshokusanpuru.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[sokuteiki|測定器]]」「[[shieruta|シェルター]]」「[[horoudepuropozu|ホロウでプロポーズ]]」「[[haikyononakanisakumonoha|廃墟の中に咲くものは]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kokatsubyoushinshokusanpuru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[haikyononakanisakumonoha|",
+      "[[hollow-zero|",
+      "[[horoudepuropozu|",
+      "[[shieruta|",
+      "[[sokuteiki|"
+    ]
   },
   {
     "id": "term.zzz.void-hunter.name",
@@ -14362,10 +16608,7 @@ const block14: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block15: SourceText[] = [
+  },
   {
     "id": "term.zzz.goshinyoubureikugan.name",
     "ja": "護身用ブレイクガン",
@@ -14598,6 +16841,60 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.gomigashabetteiru.name",
+    "ja": "ゴミが喋っている",
+    "context": "glossary zzz term gomigashabetteiru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gomigashabetteiru.summary",
+    "ja": "インターノットなどで受けられるサブ依頼の一つ。",
+    "context": "glossary zzz term gomigashabetteiru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.gomigashabetteiru.body",
+    "ja": "サブ依頼の一つ。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」で出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term gomigashabetteiru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.korekaragahonban.name",
+    "ja": "これからが本番！",
+    "context": "glossary zzz term korekaragahonban: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.korekaragahonban.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term korekaragahonban: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.korekaragahonban.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「疑似的激戦試練」において、第5階に到達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term korekaragahonban: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.kororunseichounikki.name",
     "ja": "コロるん成長日記",
     "context": "glossary zzz term kororunseichounikki: Japanese official term name",
@@ -14711,6 +17008,35 @@ const block15: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.kowaretadoron.name",
+    "ja": "壊れたドローン",
+    "context": "glossary zzz term kowaretadoron: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowaretadoron.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term kowaretadoron: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kowaretadoron.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の前哨の灯台の谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kowaretadoron: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
     ]
   },
   {
@@ -14830,6 +17156,36 @@ const block15: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.kontonnochinifumiiru.name",
+    "ja": "混沌の地に踏み入る",
+    "context": "glossary zzz term kontonnochinifumiiru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kontonnochinifumiiru.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term kontonnochinifumiiru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.kontonnochinifumiiru.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、[[shiyu-defense|式輿防衛戦]]で[[stable-node|安定ノード]]第六防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term kontonnochinifumiiru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shiyu-defense|",
+      "[[stable-node|"
+    ]
+  },
+  {
     "id": "term.zzz.chaotic-metal.name",
     "ja": "混沌のヘヴィメタル",
     "context": "glossary zzz term chaotic-metal: Japanese official term name",
@@ -14888,6 +17244,38 @@ const block15: SourceText[] = [
       "[[withered-domain]]"
     ]
   },
+  {
+    "id": "term.zzz.sabisushuutou.name",
+    "ja": "サービス周到",
+    "context": "glossary zzz term sabisushuutou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabisushuutou.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term sabisushuutou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabisushuutou.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[ainogishikihainochigake|愛の儀式は命懸け]]」において、依頼人の助けを借りずに依頼を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sabisushuutou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ainogishikihainochigake|"
+    ]
+  }
+];
+
+const block18: SourceText[] = [
   {
     "id": "term.zzz.saiketsuki.name",
     "ja": "「採血器」",
@@ -14974,6 +17362,63 @@ const block15: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.saigonohaitatsu.name",
+    "ja": "最後の配達",
+    "context": "glossary zzz term saigonohaitatsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saigonohaitatsu.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term saigonohaitatsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saigonohaitatsu.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メイン「[[hollow|ホロウ]]の中心で…を叫んだ？」で2台の重機を発見し、サブ「[[seizonshanoshuunen|生存者の執念]]」をクリア後、配達員からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term saigonohaitatsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[seizonshanoshuunen|"
+    ]
+  },
+  {
+    "id": "term.zzz.saisekijounokyuusai.name",
+    "ja": "採石場の救済",
+    "context": "glossary zzz term saisekijounokyuusai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saisekijounokyuusai.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term saisekijounokyuusai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saisekijounokyuusai.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、遠方からのSOSをクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term saisekijounokyuusai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.saisou-no-ikaku.name",
     "ja": "再創の遺殻",
     "context": "glossary zzz term saisou-no-ikaku: Japanese official term name",
@@ -15000,6 +17445,35 @@ const block15: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.saitanruto.name",
+    "ja": "最短ルート",
+    "context": "glossary zzz term saitanruto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saitanruto.summary",
+    "ja": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term saitanruto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.saitanruto.body",
+    "ja": "アチーブメントの一つ（[[lost-void|迷いの地]]／戦術）。補助資料では、経由した作戦エリアが7つ未満の状態で「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term saitanruto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lost-void|"
     ]
   },
   {
@@ -15323,10 +17797,7 @@ const block15: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block16: SourceText[] = [
+  },
   {
     "id": "term.zzz.sasayakuningyousousei.summary",
     "ja": "ホロウ見聞に登場する双子の囁く人形。",
@@ -15669,6 +18140,62 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.sabotenbananosasoisonoichi.name",
+    "ja": "サボテン花の誘い・その一",
+    "context": "glossary zzz term sabotenbananosasoisonoichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabotenbananosasoisonoichi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term sabotenbananosasoisonoichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabotenbananosasoisonoichi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sabotenbananosasoisonoichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabotenbananosasoisononi.name",
+    "ja": "サボテン花の誘い・その二",
+    "context": "glossary zzz term sabotenbananosasoisononi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabotenbananosasoisononi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term sabotenbananosasoisononi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sabotenbananosasoisononi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、[[sabotenbananosasoisonoichi|サボテン花の誘い・その一]]をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sabotenbananosasoisononi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[sabotenbananosasoisonoichi|"
+    ]
+  },
+  {
     "id": "term.zzz.sameshoujoerennonayami.name",
     "ja": "サメ少女エレンの悩み",
     "context": "glossary zzz term sameshoujoerennonayami: Japanese official term name",
@@ -15703,7 +18230,10 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block19: SourceText[] = [
   {
     "id": "term.zzz.saragoorudenwiiku.summary",
     "ja": "毎日開放されるエリアを探索するイベント。",
@@ -16123,6 +18653,35 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.jiainotsukaigokochi.name",
+    "ja": "爺iの使い心地",
+    "context": "glossary zzz term jiainotsukaigokochi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiainotsukaigokochi.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term jiainotsukaigokochi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiainotsukaigokochi.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、2章クリア後の「幕間」で、[[inter-knot|インターノット]]の依頼「オレっちの爺iには自我がある。」を受けて、「サボり魔」からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jiainotsukaigokochi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.shiirudodifendaa.name",
     "ja": "「シールドディフェンダー」",
     "context": "glossary zzz term shiirudodifendaa: Japanese official term name",
@@ -16178,6 +18737,38 @@ const block16: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[enemies|"
+    ]
+  },
+  {
+    "id": "term.zzz.shieruta.name",
+    "ja": "シェルター",
+    "context": "glossary zzz term shieruta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shieruta.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term shieruta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shieruta.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成すると同名のアチーブメント「シェルター」を獲得でき、旧都の落とし物「[[koujisashitometsuuchisho|工事差止め通知書]]」、「[[kenkyuuinkyuukeishitsunodakimakura|研究員休憩室の抱き枕]]」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shieruta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[kenkyuuinkyuukeishitsunodakimakura|",
+      "[[koujisashitometsuuchisho|",
+      "[[withered-domain|"
     ]
   },
   {
@@ -16271,6 +18862,37 @@ const block16: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.jiendobutcha.name",
+    "ja": "ジ・エンドブッチャー",
+    "context": "glossary zzz term jiendobutcha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiendobutcha.summary",
+    "ja": "アチーブメント「敵対ターゲット」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term jiendobutcha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jiendobutcha.body",
+    "ja": "アチーブメントの一つ（[[enemies|敵対ターゲット]]／戦術）。補助資料では、「[[stun|ブレイク]]」以外の方法で「[[deddoendobucchaa|デッドエンドブッチャー]]」を跪かせることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jiendobutcha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[deddoendobucchaa|",
+      "[[enemies|",
+      "[[stun|"
+    ]
+  },
+  {
     "id": "term.zzz.assist-counter.name",
     "ja": "支援反撃",
     "context": "glossary zzz term assist-counter: Japanese official term name",
@@ -16287,10 +18909,7 @@ const block16: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block17: SourceText[] = [
+  },
   {
     "id": "term.zzz.assist-counter.body",
     "ja": "敵の黄色い閃光が見えたタイミングで、[[dodge-counter|回避反撃]]と[[defensive-assist|パリィ支援]]をほぼ同時に出す手法。コマンドは、回避、回避反撃、交代、[[assist-follow-up|支援突撃]]の順で紹介されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -16536,6 +19155,93 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.shizukanarutabiji.name",
+    "ja": "静かなる旅路",
+    "context": "glossary zzz term shizukanarutabiji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shizukanarutabiji.summary",
+    "ja": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term shizukanarutabiji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shizukanarutabiji.body",
+    "ja": "アチーブメントの一つ（[[lost-void|迷いの地]]／戦術）。補助資料では、所持[[resonium|レゾブレム]]8枚未満で「戦線掃討・難易度5」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shizukanarutabiji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lost-void|",
+      "[[resonium|"
+    ]
+  },
+  {
+    "id": "term.zzz.shisenkyouihaijo.name",
+    "ja": "視線：脅威排除",
+    "context": "glossary zzz term shisenkyouihaijo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shisenkyouihaijo.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shisenkyouihaijo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block20: SourceText[] = [
+  {
+    "id": "term.zzz.shisenkyouihaijo.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々とのコンタクト」クリア後、「明けの明星」からの通信に出ると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shisenkyouihaijo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shisenkeirokakuho.name",
+    "ja": "視線：経路確保",
+    "context": "glossary zzz term shisenkeirokakuho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shisenkeirokakuho.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shisenkeirokakuho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shisenkeirokakuho.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々とのコンタクト」クリア後、「明けの明星」からの通信に出ると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shisenkeirokakuho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.shitahemukausakeme.name",
     "ja": "下へ向かう裂け目",
     "context": "glossary zzz term shitahemukausakeme: Japanese official term name",
@@ -16588,6 +19294,36 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shieeteriasutohanasuna.name",
+    "ja": "しっ！エーテリアスと話すな！",
+    "context": "glossary zzz term shieeteriasutohanasuna: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shieeteriasutohanasuna.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term shieeteriasutohanasuna: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shieeteriasutohanasuna.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、[[withered-domain|枯渇の都]]の隠し依頼「[[haikyononakanisakumonoha|廃墟の中に咲くものは]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shieeteriasutohanasuna: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[haikyononakanisakumonoha|",
+      "[[withered-domain|"
+    ]
   },
   {
     "id": "term.zzz.six-shooter.name",
@@ -16675,6 +19411,33 @@ const block17: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.jitsuryokuengiha.name",
+    "ja": "実力演技派",
+    "context": "glossary zzz term jitsuryokuengiha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jitsuryokuengiha.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term jitsuryokuengiha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jitsuryokuengiha.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jitsuryokuengiha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.shitiigaadianna.name",
     "ja": "シティー・ガーディアンナ",
     "context": "glossary zzz term shitiigaadianna: Japanese official term name",
@@ -16731,6 +19494,124 @@ const block17: SourceText[] = [
     "protectedTokens": [
       "[[attribute-anomaly|",
       "[[disorder|"
+    ]
+  },
+  {
+    "id": "term.zzz.shibakarishokunin.name",
+    "ja": "芝刈り職人",
+    "context": "glossary zzz term shibakarishokunin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shibakarishokunin.summary",
+    "ja": "アチーブメント「枯渇の都」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term shibakarishokunin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shibakarishokunin.body",
+    "ja": "アチーブメントの一つ（[[withered-domain|枯渇の都]]／戦術）。補助資料では、メンバーの残りHPが70%以上で「凋落花園・苗床」をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shibakarishokunin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[withered-domain|"
+    ]
+  },
+  {
+    "id": "term.zzz.shibiresasechauwayo.name",
+    "ja": "痺れさせちゃうわよ",
+    "context": "glossary zzz term shibiresasechauwayo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shibiresasechauwayo.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term shibiresasechauwayo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shibiresasechauwayo.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「電気」[[attribute|属性]]の[[agent|エージェント]]を3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shibiresasechauwayo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|",
+      "[[attribute|"
+    ]
+  },
+  {
+    "id": "term.zzz.shiheinotsumattakaban.name",
+    "ja": "紙幣の詰まったカバン",
+    "context": "glossary zzz term shiheinotsumattakaban: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shiheinotsumattakaban.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term shiheinotsumattakaban: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shiheinotsumattakaban.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[horouginkou|ホロウ銀行]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shiheinotsumattakaban: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[horouginkou|"
+    ]
+  },
+  {
+    "id": "term.zzz.shimettaeterubakuyaku.name",
+    "ja": "湿ったエーテル爆薬",
+    "context": "glossary zzz term shimettaeterubakuyaku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shimettaeterubakuyaku.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term shimettaeterubakuyaku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shimettaeterubakuyaku.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の断層表面の上層で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shimettaeterubakuyaku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
     ]
   },
   {
@@ -17256,10 +20137,7 @@ const block17: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block18: SourceText[] = [
+  },
   {
     "id": "term.zzz.shuuha-henkan-ondouki-dengen.name",
     "ja": "周波数変換型音動機電源",
@@ -17288,7 +20166,10 @@ const block18: SourceText[] = [
     "protectedTokens": [
       "[[w-engine]]"
     ]
-  },
+  }
+];
+
+const block21: SourceText[] = [
   {
     "id": "term.zzz.shuumaku-no-dansu-shuuzu.name",
     "ja": "終幕のダンスシューズ",
@@ -17316,6 +20197,36 @@ const block18: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[agent]]"
+    ]
+  },
+  {
+    "id": "term.zzz.shuumatsusekaideginkouwoosouna.name",
+    "ja": "終末世界で銀行を襲うな",
+    "context": "glossary zzz term shuumatsusekaideginkouwoosouna: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shuumatsusekaideginkouwoosouna.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term shuumatsusekaideginkouwoosouna: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shuumatsusekaideginkouwoosouna.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、[[withered-domain|枯渇の都]]の隠し依頼「[[horouginkou|ホロウ銀行]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shuumatsusekaideginkouwoosouna: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[horouginkou|",
+      "[[withered-domain|"
     ]
   },
   {
@@ -17604,6 +20515,35 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shunshunshun.name",
+    "ja": "シュンシュンシュン！",
+    "context": "glossary zzz term shunshunshun: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shunshunshun.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term shunshunshun: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shunshunshun.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、10秒以内に「[[perfect-assist|極限支援]]」を3回発動することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shunshunshun: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[perfect-assist|"
+    ]
   },
   {
     "id": "term.zzz.severed-innocence.name",
@@ -18157,6 +21097,33 @@ const block18: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.shoukoatsumegatashi.name",
+    "ja": "証拠集め難し",
+    "context": "glossary zzz term shoukoatsumegatashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shoukoatsumegatashi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shoukoatsumegatashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shoukoatsumegatashi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shoukoatsumegatashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.attribute-anomaly.name",
     "ja": "状態異常",
     "context": "glossary zzz term attribute-anomaly: Japanese official term name",
@@ -18164,7 +21131,10 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block22: SourceText[] = [
   {
     "id": "term.zzz.attribute-anomaly.summary",
     "ja": "属性の蓄積によって敵に発生する効果。",
@@ -18225,10 +21195,7 @@ const block18: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block19: SourceText[] = [
+  },
   {
     "id": "term.zzz.shoutenzanka.summary",
     "ja": "氷・風が弱点のボス。",
@@ -18361,6 +21328,33 @@ const block19: SourceText[] = [
     "protectedTokens": [
       "[[proxy-network]]"
     ]
+  },
+  {
+    "id": "term.zzz.jourensannoshinkiirai.name",
+    "ja": "常連さんの新規依頼",
+    "context": "glossary zzz term jourensannoshinkiirai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jourensannoshinkiirai.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term jourensannoshinkiirai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.jourensannoshinkiirai.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、レインからの戦闘依頼を引き受け、「夜雨のリクエスト：ファントムバトルⅠ」「夜雨のリクエスト：ファントムバトルⅡ」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term jourensannoshinkiirai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.joojoonomujuuryokunatanken.name",
@@ -18679,6 +21673,36 @@ const block19: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.shosekikyouseikankei.name",
+    "ja": "書籍「共生関係」",
+    "context": "glossary zzz term shosekikyouseikankei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shosekikyouseikankei.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term shosekikyouseikankei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shosekikyouseikankei.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[kyouseikankei|共生関係]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shosekikyouseikankei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[kyouseikankei|"
+    ]
+  },
+  {
     "id": "term.zzz.shokkugan.name",
     "ja": "ショックガン",
     "context": "glossary zzz term shokkugan: Japanese official term name",
@@ -18927,6 +21951,38 @@ const block19: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.shininochigakenokenshuu.name",
+    "ja": "真・命がけの検収",
+    "context": "glossary zzz term shininochigakenokenshuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shininochigakenokenshuu.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shininochigakenokenshuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shininochigakenokenshuu.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、サブ「[[inochigakenokenshuu|命がけの検収]]」クリア後、[[brant-street-construction-site|黒雁街跡地]]にいる高坂に話しかけ[[inter-knot|インターノット]]で依頼「[[hollow|ホロウ]]内新型建材の検収・追加」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shininochigakenokenshuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[brant-street-construction-site|",
+      "[[hollow|",
+      "[[inochigakenokenshuu|",
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.new-eridu.name",
     "ja": "新エリー都",
     "context": "glossary zzz term new-eridu: Japanese official term name",
@@ -19028,7 +22084,10 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block23: SourceText[] = [
   {
     "id": "term.zzz.new-eridu-defense-force.body",
     "ja": "[[new-eridu]]の防衛軍。超大型[[hollow|ホロウ]]内での対エーテリアス戦闘などを担い、傘下にオボルス小隊やシルバー小隊がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19067,6 +22126,36 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinennosaraniokuhe.name",
+    "ja": "深淵の更に奥へ",
+    "context": "glossary zzz term shinennosaraniokuhe: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinennosaraniokuhe.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term shinennosaraniokuhe: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinennosaraniokuhe.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、[[shiyu-defense|式輿防衛戦]]で[[stable-node|安定ノード]]第十防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinennosaraniokuhe: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shiyu-defense|",
+      "[[stable-node|"
+    ]
   },
   {
     "id": "term.zzz.shinougonmajingou.name",
@@ -19172,10 +22261,7 @@ const block19: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block20: SourceText[] = [
+  },
   {
     "id": "term.zzz.shinku-no-shoushi.body",
     "ja": "[[agent]]の高等コアスキルを強化するための素材。ワンダリングハンターから採取される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -19476,6 +22562,35 @@ const block20: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.shinsouhenomichihatsunenikodoku.name",
+    "ja": "真相への道は常に孤独",
+    "context": "glossary zzz term shinsouhenomichihatsunenikodoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinsouhenomichihatsunenikodoku.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term shinsouhenomichihatsunenikodoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinsouhenomichihatsunenikodoku.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[makimodoshitantei|巻き戻し探偵]]」において、「カミノス」の誕生を見届けることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinsouhenomichihatsunenikodoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[makimodoshitantei|"
+    ]
+  },
+  {
     "id": "term.zzz.shintokankoupasupooto.name",
     "ja": "新都観光パスポート",
     "context": "glossary zzz term shintokankoupasupooto: Japanese official term name",
@@ -19706,6 +22821,168 @@ const block20: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.shinraikyuutokaranokyoui.name",
+    "ja": "信頼：旧都からの脅威",
+    "context": "glossary zzz term shinraikyuutokaranokyoui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikyuutokaranokyoui.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shinraikyuutokaranokyoui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikyuutokaranokyoui.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々の視線」をクリアし、2章クリア後の「幕間」で喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinraikyuutokaranokyoui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikyuutokaranosoudou.name",
+    "ja": "信頼：旧都からの騒動",
+    "context": "glossary zzz term shinraikyuutokaranosoudou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikyuutokaranosoudou.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shinraikyuutokaranosoudou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikyuutokaranosoudou.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「星々の視線」をクリアし、2章クリア後の「幕間」で喫茶店前にいる「明けの明星」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinraikyuutokaranosoudou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikeirokakuho.name",
+    "ja": "信頼：経路確保",
+    "context": "glossary zzz term shinraikeirokakuho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikeirokakuho.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shinraikeirokakuho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraikeirokakuho.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、星々の信頼・その一をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinraikeirokakuho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraijunkaikeibi.name",
+    "ja": "信頼：巡回警備",
+    "context": "glossary zzz term shinraijunkaikeibi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraijunkaikeibi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shinraijunkaikeibi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraijunkaikeibi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinraijunkaikeibi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraizerogouhorounokyoui.name",
+    "ja": "信頼：零号ホロウの脅威",
+    "context": "glossary zzz term shinraizerogouhorounokyoui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraizerogouhorounokyoui.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shinraizerogouhorounokyoui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraizerogouhorounokyoui.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、星々の信頼・その一をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinraizerogouhorounokyoui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraizerogouhorounokyouteki.name",
+    "ja": "信頼：零号ホロウの強敵",
+    "context": "glossary zzz term shinraizerogouhorounokyouteki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraizerogouhorounokyouteki.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term shinraizerogouhorounokyouteki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.shinraizerogouhorounokyouteki.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term shinraizerogouhorounokyouteki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.trust-event.name",
     "ja": "信頼度イベント",
     "context": "glossary zzz term trust-event: Japanese official term name",
@@ -19762,7 +23039,10 @@ const block20: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]"
     ]
-  },
+  }
+];
+
+const block24: SourceText[] = [
   {
     "id": "term.zzz.suupaarandamueria.name",
     "ja": "「スーパーランダム」エリア",
@@ -20132,10 +23412,7 @@ const block20: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block21: SourceText[] = [
+  },
   {
     "id": "term.zzz.starlight-visor.name",
     "ja": "スターライトバイザー",
@@ -20432,6 +23709,62 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.subetenoishizue.name",
+    "ja": "全ての礎",
+    "context": "glossary zzz term subetenoishizue: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.subetenoishizue.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term subetenoishizue: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.subetenoishizue.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料では、メイン2章間章中に発生とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term subetenoishizue: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.subetehayorikanpekinabakuhatsunotameni.name",
+    "ja": "すべてはより完璧な爆発のために",
+    "context": "glossary zzz term subetehayorikanpekinabakuhatsunotameni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.subetehayorikanpekinabakuhatsunotameni.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term subetehayorikanpekinabakuhatsunotameni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.subetehayorikanpekinabakuhatsunotameni.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、[[inter-knot|インターノット]]レベル41到達後、DMの「コルトの爆発は芸術だ」を確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term subetehayorikanpekinabakuhatsunotameni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.supootsugooguru.name",
     "ja": "スポーツゴーグル",
     "context": "glossary zzz term supootsugooguru: Japanese official term name",
@@ -20665,7 +23998,10 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block25: SourceText[] = [
   {
     "id": "term.zzz.original-transmorpher.summary",
     "ja": "HPが上がる防護向けのA級音動機。",
@@ -20806,6 +24142,36 @@ const block21: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.seijakunogyarari.name",
+    "ja": "静寂のギャラリー",
+    "context": "glossary zzz term seijakunogyarari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seijakunogyarari.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term seijakunogyarari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seijakunogyarari.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[kietaaburae|消えた油絵]]」において、『[[bangboo|ボンプ]]を抱く男』をすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term seijakunogyarari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[kietaaburae|"
+    ]
+  },
+  {
     "id": "term.zzz.seishingeppo.name",
     "ja": "星進月歩",
     "context": "glossary zzz term seishingeppo: Japanese official term name",
@@ -20831,6 +24197,65 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seizonshanokyuuen.name",
+    "ja": "生存者の救援",
+    "context": "glossary zzz term seizonshanokyuuen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seizonshanokyuuen.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term seizonshanokyuuen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seizonshanokyuuen.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、メインクエスト「先行避難チケット」クリア後の「幕間」後、[[inter-knot|インターノット]]で依頼「大コケしちまった！大至急救いの手求む！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term seizonshanokyuuen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
+  },
+  {
+    "id": "term.zzz.seizonshanoshuunen.name",
+    "ja": "生存者の執念",
+    "context": "glossary zzz term seizonshanoshuunen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seizonshanoshuunen.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term seizonshanoshuunen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.seizonshanoshuunen.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「[[seizonshanokyuuen|生存者の救援]]」クリア後、朝方[[hobby-shop|ホビーショップ]]隣のベンチに座っている「優柔不断な人」に話しかけ、配達員からのDMを確認すると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term seizonshanoshuunen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hobby-shop|",
+      "[[seizonshanokyuuen|"
+    ]
   },
   {
     "id": "term.zzz.seimu-tourikyoku.name",
@@ -21004,6 +24429,60 @@ const block21: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.sesshokuanzenkakuho.name",
+    "ja": "接触：安全確保",
+    "context": "glossary zzz term sesshokuanzenkakuho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sesshokuanzenkakuho.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term sesshokuanzenkakuho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sesshokuanzenkakuho.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の試し」クリア後、「明けの明星」からの依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sesshokuanzenkakuho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sesshokukiboseigyo.name",
+    "ja": "接触：規模制御",
+    "context": "glossary zzz term sesshokukiboseigyo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sesshokukiboseigyo.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term sesshokukiboseigyo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sesshokukiboseigyo.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、サブ「星々の試し」クリア後、「明けの明星」からの依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sesshokukiboseigyo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.select-store.name",
     "ja": "セレクトストア",
     "context": "glossary zzz term select-store: Japanese official term name",
@@ -21096,10 +24575,7 @@ const block21: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block22: SourceText[] = [
+  },
   {
     "id": "term.zzz.zerogoubankueigyouten.summary",
     "ja": "TVアレイモードで資源とポイントを貯蓄できる施設。",
@@ -21200,6 +24676,36 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zeneisensen.name",
+    "ja": "前衛戦線",
+    "context": "glossary zzz term zeneisensen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zeneisensen.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term zeneisensen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zeneisensen.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、[[shiyu-defense|式輿防衛戦]]で[[upheaval-node|激変ノード]]第五防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zeneisensen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shiyu-defense|",
+      "[[upheaval-node|"
+    ]
   },
   {
     "id": "term.zzz.zenkinmohantenchou.name",
@@ -21399,6 +24905,36 @@ const block22: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.zensenkiki.name",
+    "ja": "前線危機",
+    "context": "glossary zzz term zensenkiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zensenkiki.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term zensenkiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zensenkiki.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、[[shiyu-defense|式輿防衛戦]]で[[upheaval-node|激変ノード]]第三防衛線をクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zensenkiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[shiyu-defense|",
+      "[[upheaval-node|"
+    ]
+  },
+  {
     "id": "term.zzz.sentei-basami.name",
     "ja": "剪定ばさみ",
     "context": "glossary zzz term sentei-basami: Japanese official term name",
@@ -21415,7 +24951,10 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block26: SourceText[] = [
   {
     "id": "term.zzz.sentei-basami.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は強撃によるダメージを40%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -21426,6 +24965,36 @@ const block22: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.zenbukaishuukanryou.name",
+    "ja": "全部回収完了",
+    "context": "glossary zzz term zenbukaishuukanryou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenbukaishuukanryou.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term zenbukaishuukanryou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenbukaishuukanryou.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「[[port-elpis|ポート・エルピス]]」の3つの[[battle-rally|バトルラリー]]依頼で、隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zenbukaishuukanryou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[battle-rally|",
+      "[[port-elpis|"
     ]
   },
   {
@@ -21458,6 +25027,33 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.zenmenkousou.name",
+    "ja": "全面抗争",
+    "context": "glossary zzz term zenmenkousou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenmenkousou.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term zenmenkousou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenmenkousou.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「サボテン花の誘い」で隠された自走カーゴをすべて見つけることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zenmenkousou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.myriad-eclipse.name",
     "ja": "千面の落日",
     "context": "glossary zzz term myriad-eclipse: Japanese official term name",
@@ -21486,6 +25082,36 @@ const block22: SourceText[] = [
       "[[attack]]",
       "[[crit-rate]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.zenresugenkaisokuteiki.name",
+    "ja": "ゼンレス限界測定器",
+    "context": "glossary zzz term zenresugenkaisokuteiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenresugenkaisokuteiki.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term zenresugenkaisokuteiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.zenresugenkaisokuteiki.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[sokuteiki|測定器]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term zenresugenkaisokuteiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[sokuteiki|"
     ]
   },
   {
@@ -21603,6 +25229,33 @@ const block22: SourceText[] = [
       "[[anomaly]]",
       "[[w-engine]]"
     ]
+  },
+  {
+    "id": "term.zzz.souseireinobutou.name",
+    "ja": "双生霊の舞踏",
+    "context": "glossary zzz term souseireinobutou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.souseireinobutou.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term souseireinobutou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.souseireinobutou.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「取り残された舞台」で、ジェミニシアターにいる幽霊のダンスを観ることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term souseireinobutou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.zoufukuburesuretto.name",
@@ -21917,6 +25570,68 @@ const block22: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.sokuteiki.name",
+    "ja": "測定器",
+    "context": "glossary zzz term sokuteiki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sokuteiki.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term sokuteiki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.sokuteiki.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「[[ueidoshoutaiwomitodokeshimono|ウェイド小隊を見届けし者]]」を獲得でき、旧都の落とし物「[[zenresugenkaisokuteiki|ゼンレス限界測定器]]」、「枯渇病」侵食サンプルが手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term sokuteiki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[ueidoshoutaiwomitodokeshimono|",
+      "[[withered-domain|",
+      "[[zenresugenkaisokuteiki|"
+    ]
+  },
+  {
+    "id": "term.zzz.somatsunatsukurinozerogouhorouchousainmi.name",
+    "ja": "粗末な作りの零号ホロウ調査員身分証",
+    "context": "glossary zzz term somatsunatsukurinozerogouhorouchousainmi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.somatsunatsukurinozerogouhorouchousainmi.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term somatsunatsukurinozerogouhorouchousainmi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.somatsunatsukurinozerogouhorouchousainmi.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[kouunnochiketto|幸運のチケット]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term somatsunatsukurinozerogouhorouchousainmi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[kouunnochiketto|"
+    ]
+  },
+  {
     "id": "term.zzz.sorudedousu.name",
     "ja": "ソルデドゥス",
     "context": "glossary zzz term sorudedousu: Japanese official term name",
@@ -22047,10 +25762,7 @@ const block22: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block23: SourceText[] = [
+  },
   {
     "id": "term.zzz.daianedeshigatsuiteru.body",
     "ja": "称号の一つ。橘福福の[[proxy|プロキシ]]に対する信頼度がランク4に達すると獲得できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -22206,7 +25918,10 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[blazewood]]"
     ]
-  },
+  }
+];
+
+const block27: SourceText[] = [
   {
     "id": "term.zzz.dainamikkukyaribureeta.name",
     "ja": "ダイナミックキャリブレータ",
@@ -22349,6 +26064,36 @@ const block23: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.daibonpujin.name",
+    "ja": "大ボンプ人",
+    "context": "glossary zzz term daibonpujin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daibonpujin.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term daibonpujin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.daibonpujin.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[mezasebonpumasuta|目指せ、ボンプマスター！]]」において、[[bangboo|ボンプ]]1体のHPが20以上であることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term daibonpujin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[mezasebonpumasuta|"
+    ]
+  },
+  {
     "id": "term.zzz.taiyo-no-nukegara.name",
     "ja": "太陽の抜け殻",
     "context": "glossary zzz term taiyo-no-nukegara: Japanese official term name",
@@ -22464,6 +26209,35 @@ const block23: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[new-eridu]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tatakainowarutsu.name",
+    "ja": "戦いのワルツ",
+    "context": "glossary zzz term tatakainowarutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tatakainowarutsu.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term tatakainowarutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tatakainowarutsu.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、[[inter-knot|インターノット]]レベル39到達後、ビデオ屋にいるアンナに話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tatakainowarutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
     ]
   },
   {
@@ -22757,6 +26531,33 @@ const block23: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.tayorerutomo.name",
+    "ja": "頼れる友",
+    "context": "glossary zzz term tayorerutomo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tayorerutomo.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term tayorerutomo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tayorerutomo.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「『荷』は口から出る」で、配達中に配達員と協力関係を結ぶことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tayorerutomo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.tarasque-mixer.name",
     "ja": "タラスクミキサー",
     "context": "glossary zzz term tarasque-mixer: Japanese official term name",
@@ -22843,6 +26644,35 @@ const block23: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[bangboo]]"
+    ]
+  },
+  {
+    "id": "term.zzz.dansounosoujigakari.name",
+    "ja": "断層の掃除係",
+    "context": "glossary zzz term dansounosoujigakari: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dansounosoujigakari.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term dansounosoujigakari: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.dansounosoujigakari.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」のハードモードにおいて、探索中にエネミーを250体倒すことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term dansounosoujigakari: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
     ]
   },
   {
@@ -23011,10 +26841,7 @@ const block23: SourceText[] = [
     "protectedTokens": [
       "[[proxy|"
     ]
-  }
-];
-
-const block24: SourceText[] = [
+  },
   {
     "id": "term.zzz.lumina-security-branch.name",
     "ja": "治安局ルミナ分署",
@@ -23053,7 +26880,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block28: SourceText[] = [
   {
     "id": "term.zzz.small-body-big-crisis.summary",
     "ja": "ビデオ屋で扱うコメディのビデオ作品。",
@@ -23072,6 +26902,64 @@ const block24: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[bangboo]]"
+    ]
+  },
+  {
+    "id": "term.zzz.chiisanabonpuookinachikara.name",
+    "ja": "小さなボンプ、大きな力",
+    "context": "glossary zzz term chiisanabonpuookinachikara: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiisanabonpuookinachikara.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term chiisanabonpuookinachikara: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiisanabonpuookinachikara.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、作戦において、出撃[[bangboo|ボンプ]]の1回の攻撃で10000以上のダメージを与えることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chiisanabonpuookinachikara: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|"
+    ]
+  },
+  {
+    "id": "term.zzz.chiisanabonpunotewototte.name",
+    "ja": "小さなボンプの手を取って",
+    "context": "glossary zzz term chiisanabonpunotewototte: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiisanabonpunotewototte.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term chiisanabonpunotewototte: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiisanabonpunotewototte.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[bonpunorougoku|ボンプの牢獄]]」において、テンサイちゃんを救出することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chiisanabonpunotewototte: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bonpunorougoku|"
     ]
   },
   {
@@ -23160,6 +27048,63 @@ const block24: SourceText[] = [
     "protectedTokens": [
       "[[defense]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.chiniashigatsukanaishinyuu.name",
+    "ja": "地に足が着かない親友",
+    "context": "glossary zzz term chiniashigatsukanaishinyuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiniashigatsukanaishinyuu.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term chiniashigatsukanaishinyuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chiniashigatsukanaishinyuu.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第4章の区分に載る。補助資料では、メインストーリー「ゆったりとしたひと時・予期せぬ新規顧客」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chiniashigatsukanaishinyuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chihatsunagaranakutemokazoku.name",
+    "ja": "血はつながらなくても家族！",
+    "context": "glossary zzz term chihatsunagaranakutemokazoku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chihatsunagaranakutemokazoku.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term chihatsunagaranakutemokazoku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.chihatsunagaranakutemokazoku.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「[[jiainotsukaigokochi|爺iの使い心地]]」クリアし[[inter-knot|インターノット]]レベル40到達後、ビデオ屋の前にいる焦る治安官に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term chihatsunagaranakutemokazoku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|",
+      "[[jiainotsukaigokochi|"
     ]
   },
   {
@@ -23275,6 +27220,35 @@ const block24: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[failume-heights|"
+    ]
+  },
+  {
+    "id": "term.zzz.choukisennisonaeyo.name",
+    "ja": "長期戦に備えよ",
+    "context": "glossary zzz term choukisennisonaeyo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.choukisennisonaeyo.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term choukisennisonaeyo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.choukisennisonaeyo.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」のハードモードにおいて、リーダーのHPが300に達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term choukisennisonaeyo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
     ]
   },
   {
@@ -23852,7 +27826,10 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block29: SourceText[] = [
   {
     "id": "term.zzz.tsukaisutepuraguinee.body",
     "ja": "使うとA級のボンププラグインを獲得できる使い捨てプラグインで、種類によって効果が異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -23951,10 +27928,7 @@ const block24: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block25: SourceText[] = [
+  },
   {
     "id": "term.zzz.tsukaisutepuraguinbii.summary",
     "ja": "TVアレイモードでB級ボンププラグインを得られるリソース。",
@@ -24400,6 +28374,35 @@ const block25: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.tekunorojidetomiwokizuku.name",
+    "ja": "テクノロジーで富を築く",
+    "context": "glossary zzz term tekunorojidetomiwokizuku: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tekunorojidetomiwokizuku.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term tekunorojidetomiwokizuku: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tekunorojidetomiwokizuku.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[eteriasunoannainin|エーテリアスの案内人]]」において、ギアコインを9999枚集めることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tekunorojidetomiwokizuku: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[eteriasunoannainin|"
+    ]
+  },
+  {
     "id": "term.zzz.tegoro-na-renga.name",
     "ja": "手ごろなレンガ",
     "context": "glossary zzz term tegoro-na-renga: Japanese official term name",
@@ -24510,6 +28513,36 @@ const block25: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[ultimate]]"
+    ]
+  },
+  {
+    "id": "term.zzz.tejoudepuropozu.name",
+    "ja": "手錠でプロポーズ",
+    "context": "glossary zzz term tejoudepuropozu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tejoudepuropozu.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term tejoudepuropozu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tejoudepuropozu.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、[[withered-domain|枯渇の都]]の隠し依頼「[[horoudepuropozu|ホロウでプロポーズ]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tejoudepuropozu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[horoudepuropozu|",
+      "[[withered-domain|"
     ]
   },
   {
@@ -24748,7 +28781,10 @@ const block25: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
-  },
+  }
+];
+
+const block30: SourceText[] = [
   {
     "id": "term.zzz.deyurahanchikuenekata.name",
     "ja": "デュラハン・蓄エネ型",
@@ -24915,10 +28951,7 @@ const block25: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block26: SourceText[] = [
+  },
   {
     "id": "term.zzz.tensaikisekibonpuchippu.body",
     "ja": "オートチェス系のイベントで、Ver.3.0から常設のイベントとして遊べるようになった。メインストーリー シーズン3第一章「天の算枢」にて「ボンピューター」を解放することが参加条件。主な報酬はポリクローム、名刺「明日があるから」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -25103,6 +29136,33 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[roscaelifer|"
     ]
+  },
+  {
+    "id": "term.zzz.tenpoutokouya.name",
+    "ja": "転蓬と荒野",
+    "context": "glossary zzz term tenpoutokouya: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tenpoutokouya.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term tenpoutokouya: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.tenpoutokouya.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「遠い旅の幕開け」において、もうじき出発する蓬と小野の集合写真を撮って渡すことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term tenpoutokouya: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.tenmetsushiteiruraito.name",
@@ -25457,6 +29517,33 @@ const block26: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.toujikinozanpen.name",
+    "ja": "陶磁器の残片",
+    "context": "glossary zzz term toujikinozanpen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.toujikinozanpen.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term toujikinozanpen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.toujikinozanpen.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、刀耕火炎のミッション「ニネヴェ」に累計50,000,000ptのダメージを与えるで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term toujikinozanpen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.sheer-damage.name",
     "ja": "透徹ダメージ",
     "context": "glossary zzz term sheer-damage: Japanese official term name",
@@ -25675,7 +29762,10 @@ const block26: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block31: SourceText[] = [
   {
     "id": "term.zzz.tokusenkeisouryouhei.summary",
     "ja": "電気が弱点の通常エネミー。",
@@ -25898,10 +29988,7 @@ const block26: SourceText[] = [
     "protectedTokens": [
       "[[agent]]"
     ]
-  }
-];
-
-const block27: SourceText[] = [
+  },
   {
     "id": "term.zzz.tokubetsuhokyuukoshou.name",
     "ja": "特別補給-故障",
@@ -26612,7 +30699,10 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block32: SourceText[] = [
   {
     "id": "term.zzz.tokkagatabougokitto.body",
     "ja": "防護タイプの[[w-engine]]のレベル上限を60まで上げるための改造素材。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -26835,10 +30925,7 @@ const block27: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block28: SourceText[] = [
+  },
   {
     "id": "term.zzz.tokkyuuryourininnoshokkaku.summary",
     "ja": "潘引壺の信頼度がランク4に達すると得られる称号。",
@@ -26857,6 +30944,35 @@ const block28: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[proxy|"
+    ]
+  },
+  {
+    "id": "term.zzz.totsugekisakusen.name",
+    "ja": "突撃作戦",
+    "context": "glossary zzz term totsugekisakusen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.totsugekisakusen.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term totsugekisakusen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.totsugekisakusen.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「[[deadly-assault|危局強襲戦]]」で星を3つ獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term totsugekisakusen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[deadly-assault|"
     ]
   },
   {
@@ -26939,6 +31055,33 @@ const block28: SourceText[] = [
     "id": "term.zzz.tops-financial-union.body",
     "ja": "実質的にエリー市を運営している複合企業体の連合。徹底した実力主義で知られ、傘下にポーセルメックスなどの企業を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term tops-financial-union: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.toppuchousain.name",
+    "ja": "トップ調査員",
+    "context": "glossary zzz term toppuchousain: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.toppuchousain.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term toppuchousain: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.toppuchousain.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「疑似的激戦試練」において、第25階に到達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term toppuchousain: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -27271,6 +31414,62 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.torinokosaretabutaisonoichi.name",
+    "ja": "取り残された舞台・その一",
+    "context": "glossary zzz term torinokosaretabutaisonoichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.torinokosaretabutaisonoichi.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term torinokosaretabutaisonoichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.torinokosaretabutaisonoichi.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term torinokosaretabutaisonoichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.torinokosaretabutaisononi.name",
+    "ja": "取り残された舞台・その二",
+    "context": "glossary zzz term torinokosaretabutaisononi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.torinokosaretabutaisononi.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term torinokosaretabutaisononi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.torinokosaretabutaisononi.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、[[torinokosaretabutaisonoichi|取り残された舞台・その一]]クリア後、ビデオ屋で受注とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term torinokosaretabutaisononi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[torinokosaretabutaisonoichi|"
+    ]
+  },
+  {
     "id": "term.zzz.flight-of-fancy.name",
     "ja": "鳥は夢へと羽ばたいて",
     "context": "glossary zzz term flight-of-fancy: Japanese official term name",
@@ -27473,7 +31672,10 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block33: SourceText[] = [
   {
     "id": "term.zzz.nagareyukuhikarinokiroku.name",
     "ja": "流れゆく光の記録",
@@ -27700,6 +31902,33 @@ const block28: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.nanjigasuteshihakanotakara.name",
+    "ja": "汝が捨しは彼の宝",
+    "context": "glossary zzz term nanjigasuteshihakanotakara: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nanjigasuteshihakanotakara.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term nanjigasuteshihakanotakara: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nanjigasuteshihakanotakara.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nanjigasuteshihakanotakara: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.starlight-engine-replica.name",
     "ja": "なんちゃってスターライトエンジン",
     "context": "glossary zzz term starlight-engine-replica: Japanese official term name",
@@ -27801,10 +32030,7 @@ const block28: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block29: SourceText[] = [
+  },
   {
     "id": "term.zzz.daily-performance.body",
     "ja": "「ポテンシャルアルバム」ショップの交換に使う通貨。主に「エリー週記」で手に入る。Ver.2.5で追加された。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -27813,6 +32039,36 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nihakuchikaraderu.name",
+    "ja": "荷は口から出る",
+    "context": "glossary zzz term nihakuchikaraderu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nihakuchikaraderu.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term nihakuchikaraderu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.nihakuchikaraderu.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、3章クリア後、[[inter-knot|インターノット]]の依頼「[[bangboo|ボンプ]]の行商のところまで連れて行ってください！」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term nihakuchikaraderu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[inter-knot|"
+    ]
   },
   {
     "id": "term.zzz.catty-luck.name",
@@ -28299,6 +32555,35 @@ const block29: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.bacharuheyoukoso.name",
+    "ja": "バーチャルへようこそ",
+    "context": "glossary zzz term bacharuheyoukoso: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bacharuheyoukoso.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term bacharuheyoukoso: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bacharuheyoukoso.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「[[combat-simulation|模擬実戦]]」を1回クリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bacharuheyoukoso: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[combat-simulation|"
+    ]
+  },
+  {
     "id": "term.zzz.baacharumatatabi.name",
     "ja": "バーチャルマタタビ",
     "context": "glossary zzz term baacharumatatabi: Japanese official term name",
@@ -28335,7 +32620,10 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block34: SourceText[] = [
   {
     "id": "term.zzz.bardic-needle.summary",
     "ja": "六分街にある楽器店で、ドライバディスクの調律が行える店である。",
@@ -28521,6 +32809,38 @@ const block29: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haikyononakanisakumonoha.name",
+    "ja": "廃墟の中に咲くものは",
+    "context": "glossary zzz term haikyononakanisakumonoha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haikyononakanisakumonoha.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term haikyononakanisakumonoha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.haikyononakanisakumonoha.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「[[shieeteriasutohanasuna|しっ！エーテリアスと話すな！]]」を獲得でき、旧都の落とし物「[[gunyouiyamafushikitsuushinki|軍用イヤーマフ式通信機]]」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term haikyononakanisakumonoha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[gunyouiyamafushikitsuushinki|",
+      "[[hollow-zero|",
+      "[[shieeteriasutohanasuna|",
+      "[[withered-domain|"
+    ]
   },
   {
     "id": "term.zzz.haishinsha.name",
@@ -28758,10 +33078,7 @@ const block29: SourceText[] = [
     "protectedTokens": [
       "[[proxy|"
     ]
-  }
-];
-
-const block30: SourceText[] = [
+  },
   {
     "id": "term.zzz.phaethons-melody.name",
     "ja": "「パエトーン」の歌",
@@ -29018,6 +33335,33 @@ const block30: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.bakuhatsutoiugeijutsu.name",
+    "ja": "爆発という芸術",
+    "context": "glossary zzz term bakuhatsutoiugeijutsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bakuhatsutoiugeijutsu.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term bakuhatsutoiugeijutsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bakuhatsutoiugeijutsu.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「科学的『爆発』」において、転化効果が「円形拡散」の結晶を獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bakuhatsutoiugeijutsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.hakubutsugakushakinenmedaru.name",
     "ja": "「博物学者」記念メダル",
     "context": "glossary zzz term hakubutsugakushakinenmedaru: Japanese official term name",
@@ -29234,7 +33578,10 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block35: SourceText[] = [
   {
     "id": "term.zzz.pasharikagayakudaishingeki.body",
     "ja": "戦闘中にお題に合った写真を撮って報酬を受け取る期間限定イベント。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。主な報酬はポリクローム。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -29386,6 +33733,92 @@ const block30: SourceText[] = [
     "protectedTokens": [
       "[[resonium]]",
       "[[withered-domain]]"
+    ]
+  },
+  {
+    "id": "term.zzz.hasonshitanikkichou.name",
+    "ja": "破損した日記帳",
+    "context": "glossary zzz term hasonshitanikkichou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hasonshitanikkichou.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term hasonshitanikkichou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hasonshitanikkichou.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、刀耕火炎のミッションの1回の挑戦で「ニネヴェ」に10,000,000ダメージを与えるで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hasonshitanikkichou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hasonshitapasuwadobokkusu.name",
+    "ja": "破損したパスワードボックス",
+    "context": "glossary zzz term hasonshitapasuwadobokkusu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hasonshitapasuwadobokkusu.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term hasonshitapasuwadobokkusu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hasonshitapasuwadobokkusu.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の研究所跡地の建物の廃墟で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hasonshitapasuwadobokkusu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
+    ]
+  },
+  {
+    "id": "term.zzz.hataraitaramake.name",
+    "ja": "働いたら負け",
+    "context": "glossary zzz term hataraitaramake: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hataraitaramake.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term hataraitaramake: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hataraitaramake.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[ougonbonpukyou|黄金ボンプ郷]]」において、[[hollow|ホロウ]]の第2階層でバイトをせずにクリアすることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hataraitaramake: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[ougonbonpukyou|"
     ]
   },
   {
@@ -29622,6 +34055,38 @@ const block30: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hatenakishinen.name",
+    "ja": "「果てなき深淵」",
+    "context": "glossary zzz term hatenakishinen: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hatenakishinen.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term hatenakishinen: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hatenakishinen.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv40到達後、CDショップ前にいる[[hollow|ホロウ]][[chousain|調査員]]に話しかけ依頼「永遠なる[[bangboo|ボンプ]]が我らを引きずり下ろす」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hatenakishinen: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[chousain|",
+      "[[hollow|",
+      "[[inter-knot|"
+    ]
+  },
+  {
     "id": "term.zzz.badominton.name",
     "ja": "バドミントン",
     "context": "glossary zzz term badominton: Japanese official term name",
@@ -29718,10 +34183,7 @@ const block30: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block31: SourceText[] = [
+  },
   {
     "id": "term.zzz.patorooraamidoru.summary",
     "ja": "電気が弱点の通常エネミー。",
@@ -29793,6 +34255,62 @@ const block31: SourceText[] = [
     "id": "term.zzz.hanakotobanihimetaomoi.body",
     "ja": "フラワーショップの代理店長として店を切り盛りするイベント。客の要望に合わせて花の種類や鉢を選ぶ。インターノットレベル23以上、かつメインストーリーを第二章・幕間まで進めることが参加条件。主な報酬はサビザンボンプ、ポリクローム、調律チューナー。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term hanakotobanihimetaomoi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanabitaikai.name",
+    "ja": "花火大会",
+    "context": "glossary zzz term hanabitaikai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanabitaikai.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term hanabitaikai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanabitaikai.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[ofuisunoaiwomamorutame|オフィスの愛を守るため]]」において、すべての発射ボタンを解放することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hanabitaikai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ofuisunoaiwomamorutame|"
+    ]
+  },
+  {
+    "id": "term.zzz.hanayakananunokire.name",
+    "ja": "華やかな布切れ",
+    "context": "glossary zzz term hanayakananunokire: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanayakananunokire.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term hanayakananunokire: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanayakananunokire.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、刀耕火炎のミッション「ストラングルウィップ」を累計16体撃破するで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hanayakananunokire: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -29974,6 +34492,35 @@ const block31: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.hayasahaseigi.name",
+    "ja": "速さは正義",
+    "context": "glossary zzz term hayasahaseigi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hayasahaseigi.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term hayasahaseigi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hayasahaseigi.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「[[kyuushigaichikaihatsueriaminami|旧市街地開発エリア・南]]」の最初のエリアで「テューポーン・チャレンジャー」を撃破することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hayasahaseigi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[kyuushigaichikaihatsueriaminami|"
+    ]
+  },
+  {
     "id": "term.zzz.rocketboo.name",
     "ja": "ハヤスギボンプ",
     "context": "glossary zzz term rocketboo: Japanese official term name",
@@ -30001,7 +34548,10 @@ const block31: SourceText[] = [
     "protectedTokens": [
       "[[bangboo]]"
     ]
-  },
+  }
+];
+
+const block36: SourceText[] = [
   {
     "id": "term.zzz.defensive-assist.name",
     "ja": "パリィ支援",
@@ -30435,6 +34985,35 @@ const block31: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hanyouonseidetakado.name",
+    "ja": "汎用音声データカード",
+    "context": "glossary zzz term hanyouonseidetakado: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanyouonseidetakado.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term hanyouonseidetakado: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hanyouonseidetakado.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼各種で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hanyouonseidetakado: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|"
+    ]
+  },
+  {
     "id": "term.zzz.hanyoukitto.name",
     "ja": "汎用キット",
     "context": "glossary zzz term hanyoukitto: Japanese official term name",
@@ -30677,10 +35256,7 @@ const block31: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block32: SourceText[] = [
+  },
   {
     "id": "term.zzz.hizouzanryuubutsu.body",
     "ja": "使用すると殺戮を掴む掌や活性ドライブなど高等コアスキル素材の中から1つを選んで獲得できる。希少なエーテル固結物の保存容器とされる。前哨兵站で入手できた。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -30812,6 +35388,36 @@ const block32: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.hitotsunogigokunihonnodougaiawasetasanni.name",
+    "ja": "1つの疑獄、2本の動画、居合わせた3人",
+    "context": "glossary zzz term hitotsunogigokunihonnodougaiawasetasanni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hitotsunogigokunihonnodougaiawasetasanni.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term hitotsunogigokunihonnodougaiawasetasanni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hitotsunogigokunihonnodougaiawasetasanni.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料では、サブ「[[makimodoshitantei|巻き戻し探偵]]」クリア後、[[lumina-square|ルミナスクエア]]にいるノスの依頼を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hitotsunogigokunihonnodougaiawasetasanni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lumina-square|",
+      "[[makimodoshitantei|"
+    ]
+  },
+  {
     "id": "term.zzz.hibikiausenritsu.name",
     "ja": "響き合う旋律",
     "context": "glossary zzz term hibikiausenritsu: Japanese official term name",
@@ -30891,6 +35497,38 @@ const block32: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.himitsunooosouji.name",
+    "ja": "秘密の大掃除",
+    "context": "glossary zzz term himitsunooosouji: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block37: SourceText[] = [
+  {
+    "id": "term.zzz.himitsunooosouji.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term himitsunooosouji: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.himitsunooosouji.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、メイン3章クリア後の「幕間」で、[[inter-knot|インターノット]]レベル37になり依頼「デカいビジネスに興味ある人はいる？」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term himitsunooosouji: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inter-knot|"
+    ]
   },
   {
     "id": "term.zzz.byaku-burikku.name",
@@ -31624,10 +36262,7 @@ const block32: SourceText[] = [
       "[[disorder|",
       "[[turbulence]]"
     ]
-  }
-];
-
-const block33: SourceText[] = [
+  },
   {
     "id": "term.zzz.fuusatsu-skill.name",
     "ja": "封殺スキル",
@@ -31715,6 +36350,60 @@ const block33: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.fuunnachisonoichi.name",
+    "ja": "不運なチー・その一",
+    "context": "glossary zzz term fuunnachisonoichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuunnachisonoichi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term fuunnachisonoichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuunnachisonoichi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term fuunnachisonoichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuunnachisononi.name",
+    "ja": "不運なチー・その二",
+    "context": "glossary zzz term fuunnachisononi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuunnachisononi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term fuunnachisononi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fuunnachisononi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term fuunnachisononi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.fairy-proxy-mode.name",
     "ja": "Fairy代行モード",
     "context": "glossary zzz term fairy-proxy-mode: Japanese official term name",
@@ -31758,7 +36447,10 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block38: SourceText[] = [
   {
     "id": "term.zzz.fossoru.body",
     "ja": "「[[ethereal]]」に分類される[[enemies|敵対ターゲット]]。弱点はエーテル・氷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -31973,6 +36665,36 @@ const block33: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[bangboo]]"
+    ]
+  },
+  {
+    "id": "term.zzz.fukouyofukouyoatchiike.name",
+    "ja": "不幸よ不幸よあっちいけ",
+    "context": "glossary zzz term fukouyofukouyoatchiike: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fukouyofukouyoatchiike.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term fukouyofukouyoatchiike: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.fukouyofukouyoatchiike.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、メイン3章で[[ballet-twins|バレエツインズ]]前の星彩に話しかけサブ「ビン[[bangboo|ボンプ]]」を進めると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term fukouyofukouyoatchiike: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[ballet-twins|",
+      "[[bangboo|"
     ]
   },
   {
@@ -32578,10 +37300,7 @@ const block33: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block34: SourceText[] = [
+  },
   {
     "id": "term.zzz.freedom-blues.summary",
     "ja": "異常マスタリーに関わるドライバディスク。",
@@ -32687,7 +37406,10 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block39: SourceText[] = [
   {
     "id": "term.zzz.purukura.name",
     "ja": "プルクラ",
@@ -32941,6 +37663,60 @@ const block34: SourceText[] = [
     "id": "term.zzz.blazewood.body",
     "ja": "郊外の町で、カリュドーンの子が活動する地域。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "context": "glossary zzz term blazewood: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purekosutomususakusenichidankai.name",
+    "ja": "プレコストムス作戦1段階",
+    "context": "glossary zzz term purekosutomususakusenichidankai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purekosutomususakusenichidankai.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term purekosutomususakusenichidankai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purekosutomususakusenichidankai.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、3章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べてサブクエを進めていくと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term purekosutomususakusenichidankai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purekosutomususakusennidankai.name",
+    "ja": "プレコストムス作戦2段階",
+    "context": "glossary zzz term purekosutomususakusennidankai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purekosutomususakusennidankai.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term purekosutomususakusennidankai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purekosutomususakusennidankai.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、3章クリア後の「幕間」で、ビデオ屋の前にあるレコードラックを調べてサブクエを進めていくと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term purekosutomususakusennidankai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
     "audience": "public",
     "placeholders": {},
     "dependencies": [],
@@ -33346,6 +38122,66 @@ const block34: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.purofueshinikotaeshimono.name",
+    "ja": "「プロフェシー」に応えし者",
+    "context": "glossary zzz term purofueshinikotaeshimono: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purofueshinikotaeshimono.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term purofueshinikotaeshimono: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.purofueshinikotaeshimono.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「塔の逆位置」クリア後、深夜の[[sixth-street|六分街]]でラーメン屋裏の[[public-phone|公衆電話]]を調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term purofueshinikotaeshimono: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[public-phone|",
+      "[[sixth-street|"
+    ]
+  },
+  {
+    "id": "term.zzz.funsaikossetsu.name",
+    "ja": "粉砕骨折",
+    "context": "glossary zzz term funsaikossetsu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.funsaikossetsu.summary",
+    "ja": "アチーブメント「敵対ターゲット」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term funsaikossetsu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.funsaikossetsu.body",
+    "ja": "アチーブメントの一つ（[[enemies|敵対ターゲット]]／戦術）。補助資料では、「複合侵蝕体」との戦闘中、1つの段階で足を累計3回「[[part-break|部位破壊]]」させることで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term funsaikossetsu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[enemies|",
+      "[[part-break|"
+    ]
+  },
+  {
     "id": "term.zzz.funshitsushitaondouki.name",
     "ja": "紛失した音動機",
     "context": "glossary zzz term funshitsushitaondouki: Japanese official term name",
@@ -33523,6 +38359,36 @@ const block34: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.besutoshinario.name",
+    "ja": "ベストシナリオ",
+    "context": "glossary zzz term besutoshinario: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  }
+];
+
+const block40: SourceText[] = [
+  {
+    "id": "term.zzz.besutoshinario.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term besutoshinario: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.besutoshinario.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term besutoshinario: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "term.zzz.best-bid.name",
     "ja": "ベスト・ビド",
     "context": "glossary zzz term best-bid: Japanese official term name",
@@ -33539,10 +38405,7 @@ const block34: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block35: SourceText[] = [
+  },
   {
     "id": "term.zzz.best-bid.body",
     "ja": "テレビ通販番組のビデオ。役に立つものも立たないものも、幅広く紹介して売る番組である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -34463,7 +39326,10 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block41: SourceText[] = [
   {
     "id": "term.zzz.hoshiboshinokiramekuchi.body",
     "ja": "対ホロウ六課に関する資料や報酬、[[boop|ボンプチケット]]を受け取れた期間限定のコンテンツ。インターノットレベル15以上、かつエージェント秘話「ホロウ：インポッシブル（上）」をクリアすることが参加条件。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -34501,10 +39367,36 @@ const block35: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block36: SourceText[] = [
+  },
+  {
+    "id": "term.zzz.hozonjoutainoiimemorikado.name",
+    "ja": "保存状態のいいメモリーカード",
+    "context": "glossary zzz term hozonjoutainoiimemorikado: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hozonjoutainoiimemorikado.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term hozonjoutainoiimemorikado: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hozonjoutainoiimemorikado.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の乱流の回廊の谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hozonjoutainoiimemorikado: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
+    ]
+  },
   {
     "id": "term.zzz.box-galaxy.name",
     "ja": "ボックスギャラクシー",
@@ -34587,6 +39479,36 @@ const block36: SourceText[] = [
     "protectedTokens": [
       "[[defense]]",
       "[[w-engine]]"
+    ]
+  },
+  {
+    "id": "term.zzz.hottosuruhitotoki.name",
+    "ja": "ほっとするひと時",
+    "context": "glossary zzz term hottosuruhitotoki: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hottosuruhitotoki.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term hottosuruhitotoki: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.hottosuruhitotoki.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料では、サブ「またしても一「善」に出会う」をクリアして、2章間章「非常なる任務」をクリア後に出現する[[inter-knot|インターノット]]の依頼「[[hollow|ホロウ]]専門サービス★信号修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term hottosuruhitotoki: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[inter-knot|"
     ]
   },
   {
@@ -34823,6 +39745,39 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.horouginkou.name",
+    "ja": "ホロウ銀行",
+    "context": "glossary zzz term horouginkou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouginkou.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term horouginkou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouginkou.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「[[shuumatsusekaideginkouwoosouna|終末世界で銀行を襲うな]]」を獲得でき、旧都の落とし物「[[shiheinotsumattakaban|紙幣の詰まったカバン]]」、「[[kyuushikigarake|旧式ガラケー]]」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horouginkou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[kyuushikigarake|",
+      "[[shiheinotsumattakaban|",
+      "[[shuumatsusekaideginkouwoosouna|",
+      "[[withered-domain|"
+    ]
+  },
+  {
     "id": "term.zzz.hand.name",
     "ja": "ホロウ事務無害化対策局",
     "context": "glossary zzz term hand: Japanese official term name",
@@ -34849,6 +39804,64 @@ const block36: SourceText[] = [
     "dependencies": [],
     "protectedTokens": [
       "[[new-eridu]]"
+    ]
+  },
+  {
+    "id": "term.zzz.horoudaibingukunren.name",
+    "ja": "ホロウダイビング訓練",
+    "context": "glossary zzz term horoudaibingukunren: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horoudaibingukunren.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term horoudaibingukunren: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horoudaibingukunren.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「果てなき深淵」において、[[hollow|ホロウ]]第30層の探索を完了することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horoudaibingukunren: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|"
+    ]
+  },
+  {
+    "id": "term.zzz.horoutansakushisutemuka.name",
+    "ja": "ホロウ探索システム化",
+    "context": "glossary zzz term horoutansakushisutemuka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horoutansakushisutemuka.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term horoutansakushisutemuka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horoutansakushisutemuka.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、「[[dansounonazo|断層の謎]]」において、技術ツリーのレベルアップを30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horoutansakushisutemuka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
     ]
   },
   {
@@ -34908,6 +39921,150 @@ const block36: SourceText[] = [
     "protectedTokens": [
       "[[hollow|"
     ]
+  },
+  {
+    "id": "term.zzz.horouchousakyoukaigahakkoushitakoubunsho.name",
+    "ja": "ホロウ調査協会が発行した公文書",
+    "context": "glossary zzz term horouchousakyoukaigahakkoushitakoubunsho: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouchousakyoukaigahakkoushitakoubunsho.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term horouchousakyoukaigahakkoushitakoubunsho: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouchousakyoukaigahakkoushitakoubunsho.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[hollow-zero|零号ホロウ]]の隠し依頼「[[horouwokakeruyoru|ホロウをかける夜]]」で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horouchousakyoukaigahakkoushitakoubunsho: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[horouwokakeruyoru|"
+    ]
+  },
+  {
+    "id": "term.zzz.horoudepuropozu.name",
+    "ja": "ホロウでプロポーズ",
+    "context": "glossary zzz term horoudepuropozu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horoudepuropozu.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term horoudepuropozu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horoudepuropozu.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「[[tejoudepuropozu|手錠でプロポーズ]]」を獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horoudepuropozu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[tejoudepuropozu|",
+      "[[withered-domain|"
+    ]
+  },
+  {
+    "id": "term.zzz.horounosatamodeinishidai.name",
+    "ja": "ホロウの沙汰もディニー次第",
+    "context": "glossary zzz term horounosatamodeinishidai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horounosatamodeinishidai.summary",
+    "ja": "アチーブメント「枯渇の都」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term horounosatamodeinishidai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horounosatamodeinishidai.body",
+    "ja": "アチーブメントの一つ（[[withered-domain|枯渇の都]]／戦術）。補助資料では、[[withered-domain|枯渇の都]]の探索でギアコインを累計30000枚以上獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horounosatamodeinishidai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[withered-domain|"
+    ]
+  },
+  {
+    "id": "term.zzz.horouhatekiichi.name",
+    "ja": "ホロウは敵Ⅰ",
+    "context": "glossary zzz term horouhatekiichi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouhatekiichi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term horouhatekiichi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouhatekiichi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horouhatekiichi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouhatekini.name",
+    "ja": "ホロウは敵Ⅱ",
+    "context": "glossary zzz term horouhatekini: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouhatekini.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term horouhatekini: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouhatekini.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horouhatekini: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.rookies-guide-to-the-hollow.name",
@@ -34991,6 +40148,68 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.horouwokakerushoujo.name",
+    "ja": "ホロウをかける少女",
+    "context": "glossary zzz term horouwokakerushoujo: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouwokakerushoujo.summary",
+    "ja": "アチーブメント「零号暗号化キー」の分類に入る探索系の項目。",
+    "context": "glossary zzz term horouwokakerushoujo: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouwokakerushoujo.body",
+    "ja": "アチーブメントの一つ（零号暗号化キー／探索）。補助資料では、[[withered-domain|枯渇の都]]の隠し依頼「[[horouwokakeruyoru|ホロウをかける夜]]」を達成すると獲得できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horouwokakerushoujo: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[horouwokakeruyoru|",
+      "[[withered-domain|"
+    ]
+  },
+  {
+    "id": "term.zzz.horouwokakeruyoru.name",
+    "ja": "ホロウをかける夜",
+    "context": "glossary zzz term horouwokakeruyoru: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouwokakeruyoru.summary",
+    "ja": "零号ホロウの「枯渇の都」で発生する隠し依頼。",
+    "context": "glossary zzz term horouwokakeruyoru: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.horouwokakeruyoru.body",
+    "ja": "[[hollow-zero|零号ホロウ]]の[[withered-domain|枯渇の都]]で発生する隠し依頼。補助資料では、達成するとアチーブメント「[[horouwokakerushoujo|ホロウをかける少女]]」を獲得でき、旧都の落とし物「[[horouchousakyoukaigahakkoushitakoubunsho|ホロウ調査協会が発行した公文書]]」が手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term horouwokakeruyoru: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow-zero|",
+      "[[horouchousakyoukaigahakkoushitakoubunsho|",
+      "[[horouwokakerushoujo|",
+      "[[withered-domain|"
+    ]
+  },
+  {
     "id": "term.zzz.horogurafikkuaaroo.name",
     "ja": "ホログラフィックアロー",
     "context": "glossary zzz term horogurafikkuaaroo: Japanese official term name",
@@ -35050,6 +40269,39 @@ const block36: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.boroboronotaburetto.name",
+    "ja": "ボロボロのタブレット",
+    "context": "glossary zzz term boroboronotaburetto: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boroboronotaburetto.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term boroboronotaburetto: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.boroboronotaburetto.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の旧[[kansokusuteeshon|観測ステーション]]の深層で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term boroboronotaburetto: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|",
+      "[[kansokusuteeshon|"
+    ]
+  }
+];
+
+const block42: SourceText[] = [
+  {
     "id": "term.zzz.white-star-institute.name",
     "ja": "ホワイトスター学会",
     "context": "glossary zzz term white-star-institute: Japanese official term name",
@@ -35104,6 +40356,36 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.howaitosutagakkainoshorui.name",
+    "ja": "ホワイトスター学会の書類",
+    "context": "glossary zzz term howaitosutagakkainoshorui: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.howaitosutagakkainoshorui.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term howaitosutagakkainoshorui: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.howaitosutagakkainoshorui.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の旧[[kansokusuteeshon|観測ステーション]]の整備エリアで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term howaitosutagakkainoshorui: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|",
+      "[[kansokusuteeshon|"
+    ]
   },
   {
     "id": "term.zzz.howaitonnozendamakin.name",
@@ -35388,6 +40670,35 @@ const block36: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.bonpunomemorikado.name",
+    "ja": "ボンプのメモリーカード",
+    "context": "glossary zzz term bonpunomemorikado: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpunomemorikado.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term bonpunomemorikado: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.bonpunomemorikado.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の前哨の灯台の中層で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term bonpunomemorikado: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
+    ]
+  },
+  {
     "id": "term.zzz.bonpunorougoku.name",
     "ja": "ボンプの牢獄",
     "context": "glossary zzz term bonpunorougoku: Japanese official term name",
@@ -35455,10 +40766,7 @@ const block36: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block37: SourceText[] = [
+  },
   {
     "id": "term.zzz.bangboo-knows.summary",
     "ja": "子供向けにホロウの防災知識を教える番組のビデオ。",
@@ -35649,6 +40957,35 @@ const block37: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.maigonochousachimu.name",
+    "ja": "迷子の調査チーム",
+    "context": "glossary zzz term maigonochousachimu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.maigonochousachimu.summary",
+    "ja": "アチーブメント「迷いの地」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term maigonochousachimu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.maigonochousachimu.body",
+    "ja": "アチーブメントの一つ（[[lost-void|迷いの地]]／戦術）。補助資料では、「戦線掃討」で「探究勲章」の合計レベルがLv.72に達することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term maigonochousachimu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[lost-void|"
+    ]
+  },
+  {
     "id": "term.zzz.maizoukinpointo.name",
     "ja": "埋蔵金ポイント",
     "context": "glossary zzz term maizoukinpointo: Japanese official term name",
@@ -35733,6 +41070,36 @@ const block37: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.makimodoshitantei.name",
+    "ja": "巻き戻し探偵",
+    "context": "glossary zzz term makimodoshitantei: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.makimodoshitantei.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term makimodoshitantei: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.makimodoshitantei.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料では、メイン2章間章クリア後、[[lumina-square|ルミナスクエア]]の[[inspector-mewmew|にゃんきち長官]]付近にいる奇妙な男に話しかけ依頼を進めていくと出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term makimodoshitantei: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[inspector-mewmew|",
+      "[[lumina-square|"
+    ]
+  },
+  {
     "id": "term.zzz.majonodeshi.name",
     "ja": "魔女の弟子",
     "context": "glossary zzz term majonodeshi: Japanese official term name",
@@ -35789,6 +41156,96 @@ const block37: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.matashitemoichizennideau.name",
+    "ja": "またしても一「善」に出会う",
+    "context": "glossary zzz term matashitemoichizennideau: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matashitemoichizennideau.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term matashitemoichizennideau: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matashitemoichizennideau.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第2章の区分に載る。補助資料では、サブ「一日一「善」に出会う」クリアし、2章クリア後の「幕間」後に[[inter-knot|インターノット]]で依頼「[[hollow|ホロウ]]専門サービス★爆破修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term matashitemoichizennideau: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[inter-knot|"
+    ]
+  },
+  {
+    "id": "term.zzz.matahottosuruhitotokigayattekita.name",
+    "ja": "またほっとするひと時がやって来た",
+    "context": "glossary zzz term matahottosuruhitotokigayattekita: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matahottosuruhitotokigayattekita.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term matahottosuruhitotokigayattekita: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matahottosuruhitotokigayattekita.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、サブ「[[hottosuruhitotoki|ほっとするひと時]]」クリア後に、メイン3章で出現する[[inter-knot|インターノット]]の依頼「[[hollow|ホロウ]]専門サービス★電球修理」を受けると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term matahottosuruhitotokigayattekita: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[hottosuruhitotoki|",
+      "[[inter-knot|"
+    ]
+  },
+  {
+    "id": "term.zzz.mattakutenmaekusupuresuha.name",
+    "ja": "まったく、天馬エクスプレスは…",
+    "context": "glossary zzz term mattakutenmaekusupuresuha: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mattakutenmaekusupuresuha.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term mattakutenmaekusupuresuha: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mattakutenmaekusupuresuha.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「[[seizonshanokyuuen|生存者の救援]]」において、組み立てたルートがトラップを通らなかった場合に達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term mattakutenmaekusupuresuha: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[seizonshanokyuuen|"
+    ]
+  },
+  {
     "id": "term.zzz.mach-25.name",
     "ja": "マッハ25",
     "context": "glossary zzz term mach-25: Japanese official term name",
@@ -35796,7 +41253,10 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block43: SourceText[] = [
   {
     "id": "term.zzz.mach-25.summary",
     "ja": "ゲームセンター「GOD FINGER」で遊べるレースのミニゲーム。",
@@ -35844,6 +41304,33 @@ const block37: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
+  },
+  {
+    "id": "term.zzz.matsuroniashiwofumiirerusonomaeni.name",
+    "ja": "末路に足を踏み入れる、その前に…",
+    "context": "glossary zzz term matsuroniashiwofumiirerusonomaeni: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matsuroniashiwofumiirerusonomaeni.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term matsuroniashiwofumiirerusonomaeni: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.matsuroniashiwofumiirerusonomaeni.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「激戦試練：末路」で、隠しステージを発見することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term matsuroniashiwofumiirerusonomaeni: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.matsuronosenki.name",
@@ -36417,10 +41904,7 @@ const block37: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block38: SourceText[] = [
+  },
   {
     "id": "term.zzz.miazumaremunantodifendaa.body",
     "ja": "「サクリファイス」に分類される[[enemies|敵対ターゲット]]。弱点は炎・電気。資料上の陣営は「侵蝕体」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -36743,7 +42227,10 @@ const block38: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block44: SourceText[] = [
   {
     "id": "term.zzz.miazumikkuburasutosupaidaa.body",
     "ja": "[[ethereal]]に分類される[[enemies|敵対ターゲット]]。弱点は物理・電気。資料上の陣営は「侵蝕体」。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -37104,6 +42591,36 @@ const block38: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.minatoekomasuta.name",
+    "ja": "港エコ・マスター",
+    "context": "glossary zzz term minatoekomasuta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.minatoekomasuta.summary",
+    "ja": "アチーブメント「戦闘アチーブメント」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term minatoekomasuta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.minatoekomasuta.body",
+    "ja": "アチーブメントの一つ（戦闘アチーブメント／戦術）。補助資料では、「[[port-elpis|ポート・エルピス]]」の[[battle-rally|バトルラリー]]依頼を3つ達成し、すべてリザルト「S」を獲得することで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term minatoekomasuta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[battle-rally|",
+      "[[port-elpis|"
+    ]
+  },
+  {
     "id": "term.zzz.minarai-chousain-no-kiroku.name",
     "ja": "見習い調査員の記録",
     "context": "glossary zzz term minarai-chousain-no-kiroku: Japanese official term name",
@@ -37389,10 +42906,7 @@ const block38: SourceText[] = [
       "[[enemies|",
       "[[ethereal]]"
     ]
-  }
-];
-
-const block39: SourceText[] = [
+  },
   {
     "id": "term.zzz.mujinnokyoumade.name",
     "ja": "無人の境まで",
@@ -37680,6 +43194,39 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  }
+];
+
+const block45: SourceText[] = [
+  {
+    "id": "term.zzz.mezasebonpumasuta.name",
+    "ja": "目指せ、ボンプマスター！",
+    "context": "glossary zzz term mezasebonpumasuta: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mezasebonpumasuta.summary",
+    "ja": "探索が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term mezasebonpumasuta: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mezasebonpumasuta.body",
+    "ja": "サブ依頼の一つ（探索）。補助資料では、メイン3章で[[sixth-street|六分街]]のラーメン屋前にいる[[bangboo|ボンプ]]「ホワイトデーモン」に話しかけると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term mezasebonpumasuta: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[bangboo|",
+      "[[sixth-street|"
+    ]
   },
   {
     "id": "term.zzz.mezameshi-tsubasa-no-seika.name",
@@ -38093,6 +43640,36 @@ const block39: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.moetekitaaa.name",
+    "ja": "燃えてきたぁぁ！",
+    "context": "glossary zzz term moetekitaaa: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.moetekitaaa.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term moetekitaaa: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.moetekitaaa.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「炎」[[attribute|属性]]の[[agent|エージェント]]を3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term moetekitaaa: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|",
+      "[[attribute|"
+    ]
+  },
+  {
     "id": "term.zzz.combat-simulation.name",
     "ja": "模擬実戦",
     "context": "glossary zzz term combat-simulation: Japanese official term name",
@@ -38293,6 +43870,36 @@ const block39: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "term.zzz.mohayareizoukononaka.name",
+    "ja": "もはや冷蔵庫の中",
+    "context": "glossary zzz term mohayareizoukononaka: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mohayareizoukononaka.summary",
+    "ja": "アチーブメント「戦闘テクニック」の分類に入る戦術系の項目。",
+    "context": "glossary zzz term mohayareizoukononaka: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.mohayareizoukononaka.body",
+    "ja": "アチーブメントの一つ（戦闘テクニック／戦術）。補助資料では、「氷」[[attribute|属性]]の[[agent|エージェント]]を3名編成した状態で戦闘を30回行うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term mohayareizoukononaka: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[agent|",
+      "[[attribute|"
+    ]
+  },
+  {
     "id": "term.zzz.mors.name",
     "ja": "モルス",
     "context": "glossary zzz term mors: Japanese official term name",
@@ -38357,10 +43964,7 @@ const block39: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block40: SourceText[] = [
+  },
   {
     "id": "term.zzz.mondaiheishinohoshuujugyou.summary",
     "ja": "シードとオルペウスで特殊な戦闘を行うイベント。",
@@ -38552,7 +44156,10 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block46: SourceText[] = [
   {
     "id": "term.zzz.yuatsushikidanpaa.summary",
     "ja": "枯渇の都で登場するレゾブレム。",
@@ -38738,6 +44345,35 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yugandakinzokunozangai.name",
+    "ja": "歪んだ金属の残骸",
+    "context": "glossary zzz term yugandakinzokunozangai: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yugandakinzokunozangai.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term yugandakinzokunozangai: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yugandakinzokunozangai.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の前哨の灯台の整備エリアで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yugandakinzokunozangai: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
+    ]
   },
   {
     "id": "term.zzz.bunny-in-wonderland.name",
@@ -38940,6 +44576,35 @@ const block40: SourceText[] = [
     "protectedTokens": [
       "[[drive-disc]]",
       "[[routine-cleanup]]"
+    ]
+  },
+  {
+    "id": "term.zzz.yoakewotsugerubikou.name",
+    "ja": "夜明けを告げる微光",
+    "context": "glossary zzz term yoakewotsugerubikou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yoakewotsugerubikou.summary",
+    "ja": "アチーブメント「ホロウ探索マニュアル」の分類に入る探索系の項目。",
+    "context": "glossary zzz term yoakewotsugerubikou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.yoakewotsugerubikou.body",
+    "ja": "アチーブメントの一つ（ホロウ探索マニュアル／探索）。補助資料では、「星とのつながり」でブラックアンカー団の事件を完全解決した後、再び[[port-elpis|ポート・エルピス]]で「明けの明星」と出会うことで達成できるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term yoakewotsugerubikou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[port-elpis|"
     ]
   },
   {
@@ -39310,10 +44975,7 @@ const block40: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  }
-];
-
-const block41: SourceText[] = [
+  },
   {
     "id": "term.zzz.restsignal.body",
     "ja": "発信源ストアで貴重なアイテムと交換できる通貨。変調を行うと手に入る、かすかな信号の余波という設定の品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39459,7 +45121,10 @@ const block41: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
-  },
+  }
+];
+
+const block47: SourceText[] = [
   {
     "id": "term.zzz.raigekisupia.body",
     "ja": "[[withered-domain]]の[[resonium]]。触媒反応前は強化特殊スキルが命中するとチーム全体が電力を6重獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
@@ -39765,6 +45430,62 @@ const block41: SourceText[] = [
       "[[disorder]]",
       "[[weathering]]"
     ]
+  },
+  {
+    "id": "term.zzz.ranryuuerianoshashin.name",
+    "ja": "乱流エリアの写真",
+    "context": "glossary zzz term ranryuuerianoshashin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ranryuuerianoshashin.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term ranryuuerianoshashin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.ranryuuerianoshashin.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・上の断層表面の谷底で手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term ranryuuerianoshashin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|"
+    ]
+  },
+  {
+    "id": "term.zzz.rikishitarumonoshirizokukotonashi.name",
+    "ja": "力士たるもの、退くことなし！",
+    "context": "glossary zzz term rikishitarumonoshirizokukotonashi: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.rikishitarumonoshirizokukotonashi.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term rikishitarumonoshirizokukotonashi: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.rikishitarumonoshirizokukotonashi.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第3章の区分に載る。補助資料では、特別劇場「ネズミ色のブルース」をクリアとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term rikishitarumonoshirizokukotonashi: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   },
   {
     "id": "term.zzz.resurrection.name",
@@ -40280,10 +46001,7 @@ const block41: SourceText[] = [
       "[[attribute-anomaly]]",
       "[[bangboo]]"
     ]
-  }
-];
-
-const block42: SourceText[] = [
+  },
   {
     "id": "term.zzz.resonium.name",
     "ja": "レゾブレム",
@@ -40369,7 +46087,10 @@ const block42: SourceText[] = [
       "[[resonium]]",
       "[[withered-domain]]"
     ]
-  },
+  }
+];
+
+const block48: SourceText[] = [
   {
     "id": "term.zzz.ressha.name",
     "ja": "列車",
@@ -40396,6 +46117,66 @@ const block42: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.resshataminarugaishuu.name",
+    "ja": "列車ターミナル・外周",
+    "context": "glossary zzz term resshataminarugaishuu: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.resshataminarugaishuu.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term resshataminarugaishuu: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.resshataminarugaishuu.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv25到達後にメイン「[[hollow|ホロウ]]の中心で…を叫んだ？」を進めてビデオ屋入口のレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term resshataminarugaishuu: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[inter-knot|"
+    ]
+  },
+  {
+    "id": "term.zzz.resshataminaruchuuou.name",
+    "ja": "列車ターミナル・中央",
+    "context": "glossary zzz term resshataminaruchuuou: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.resshataminaruchuuou.summary",
+    "ja": "戦闘が中心のサブ依頼の一つ。",
+    "context": "glossary zzz term resshataminaruchuuou: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.resshataminaruchuuou.body",
+    "ja": "サブ依頼の一つ（戦闘）。補助資料の一覧ではメインストーリー第1章の区分に載る。補助資料では、[[inter-knot|インターノット]]Lv25到達後にメイン「[[hollow|ホロウ]]の中心で…を叫んだ？」を進めてビデオ屋入口のレコードラックを調べると出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term resshataminaruchuuou: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[hollow|",
+      "[[inter-knot|"
+    ]
   },
   {
     "id": "term.zzz.unlimited-players.name",
@@ -40885,6 +46666,36 @@ const block42: SourceText[] = [
     ]
   },
   {
+    "id": "term.zzz.wakaijoseinoshashin.name",
+    "ja": "若い女性の写真",
+    "context": "glossary zzz term wakaijoseinoshashin: Japanese official term name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.wakaijoseinoshashin.summary",
+    "ja": "「旧都の落とし物」として集める品の一つ。",
+    "context": "glossary zzz term wakaijoseinoshashin: one-sentence summary shown in the list and link hints",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "term.zzz.wakaijoseinoshashin.body",
+    "ja": "「旧都の落とし物」として集める品の一つ。補助資料では、[[dansounonazo|断層の謎]]・下の乱流の回廊の[[ether|エーテル]]安定エリアで手に入るとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "context": "glossary zzz term wakaijoseinoshashin: body; blank lines separate paragraphs and [[id]] / [[id|label]] are glossary links to keep intact",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "[[dansounonazo|",
+      "[[ether|"
+    ]
+  },
+  {
     "id": "term.zzz.this-is-how-i-am.name",
     "ja": "私たちのあるべき姿",
     "context": "glossary zzz term this-is-how-i-am: Japanese official term name",
@@ -41201,4 +47012,4 @@ const block42: SourceText[] = [
   }
 ];
 
-export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42];
+export const sources: SourceText[] = [...block0, ...block1, ...block2, ...block3, ...block4, ...block5, ...block6, ...block7, ...block8, ...block9, ...block10, ...block11, ...block12, ...block13, ...block14, ...block15, ...block16, ...block17, ...block18, ...block19, ...block20, ...block21, ...block22, ...block23, ...block24, ...block25, ...block26, ...block27, ...block28, ...block29, ...block30, ...block31, ...block32, ...block33, ...block34, ...block35, ...block36, ...block37, ...block38, ...block39, ...block40, ...block41, ...block42, ...block43, ...block44, ...block45, ...block46, ...block47, ...block48];

@@ -505,6 +505,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.behold-those-fools.name": {
+    "text": "『あの愚者共を見よ』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.behold-those-fools.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.behold-those-fools.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、キャラの追加攻撃ダメージの会心ダメージ+44%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.abiritipointo.name": {
     "text": "アビリティポイント",
     "sourceHash": null,
@@ -901,6 +919,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.torch-of-anti-lag-ignition.name": {
+    "text": "アンチラグの炬火",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.torch-of-anti-lag-ignition.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.torch-of-anti-lag-ignition.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラが必殺技を発動した後、次の攻撃の与ダメージ+50%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.anmin-hanmaa.name": {
     "text": "安眠ハンマー",
     "sourceHash": null,
@@ -969,6 +1005,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.energy-regeneration-rate.body": {
     "text": "[[energy|EP]]を回復する際の量に関係する。[[relics|遺物]]や[[light-cone|光円錐]]などで調整できる。\n\n効果の説明に固定量の回復とある場合などは個別の記述を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ion-thruster-sword.name": {
+    "text": "イオン推進の宝剣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ion-thruster-sword.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ion-thruster-sword.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラが必殺技を発動する時、攻撃力+24%、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1153,6 +1207,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.doctor-of-love.name": {
+    "text": "『医者の異常な愛情』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.doctor-of-love.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.doctor-of-love.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、キャラが追加攻撃を行った後、HPを最大HP10%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.izumo-miso.name": {
     "text": "出雲味噌",
     "sourceHash": null,
@@ -1221,6 +1293,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ichiji-no-jiyuu.body": {
     "text": "次の戦闘で味方全体の最大HPを15%と100上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.simulacrum-disintegration.name": {
+    "text": "偽りの崩壊",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.simulacrum-disintegration.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.simulacrum-disintegration.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料によると、キャラの攻撃力+18%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1513,6 +1603,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.recluses-soft-suede-boots.name": {
+    "text": "隠者の鹿革ブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-soft-suede-boots.summary": {
+    "text": "トンネル遺物「星の光を隠した隠者」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-soft-suede-boots.body": {
+    "text": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-refined-timepiece.name": {
+    "text": "隠者のシンプルな腕時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-refined-timepiece.summary": {
+    "text": "トンネル遺物「星の光を隠した隠者」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-refined-timepiece.body": {
+    "text": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-wide-brimmed-fedora.name": {
+    "text": "隠者のつば広帽子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-wide-brimmed-fedora.summary": {
+    "text": "トンネル遺物「星の光を隠した隠者」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-wide-brimmed-fedora.body": {
+    "text": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-camel-colored-coat.name": {
+    "text": "隠者の駱駝色ジャケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-camel-colored-coat.summary": {
+    "text": "トンネル遺物「星の光を隠した隠者」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.recluses-camel-colored-coat.body": {
+    "text": "トンネル遺物「[[self-enshrouded-recluse|星の光を隠した隠者]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fragments-of-impression.name": {
     "text": "印象の残晶",
     "sourceHash": null,
@@ -1563,6 +1725,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.meteoric-bullet.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「スラーダ™熱砂オーディション会場」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.implant-explicit-memory.name": {
+    "text": "インプラント：顕在的記憶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.implant-explicit-memory.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.implant-explicit-memory.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、キャラが「缶詰の脳」を使って必殺技を発動した後、自身の最大HP36%分のバリアを獲得する、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1707,6 +1887,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.voidranger-reaver.body": {
     "text": "反物質レギオンに属する通常エネミー。弱点は物理・雷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arrow-shades-bow.name": {
+    "text": "烏号綦箭",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arrow-shades-bow.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arrow-shades-bow.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料によると、キャラのターンが回ってきた時、自身の攻撃力が、一つ前に行動した味方の攻撃力10%分アップする、この効果は次のターンが回ってくるまで継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1959,6 +2157,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.poised-to-bloom.body": {
     "text": "[[light-cone]]の一つで、[[path|調和]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]423、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.offering-of-incinerated-flesh.name": {
+    "text": "腕を燃やして万物に捧げる",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.offering-of-incinerated-flesh.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.offering-of-incinerated-flesh.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★2）。補助資料によると、味方キャラの「珠露」ダメージの会心率+20%、会心ダメージ+50%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -2413,6 +2629,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.path-resonance-erudition.name": {
+    "text": "運命の反響：「知恵」",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.path-resonance-erudition.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.path-resonance-erudition.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、RPを100消費してスキルを発動できる。「知恵」の運命と共鳴し、最大HPが最も高い敵を他の敵と接続し、敵全体を「シナプス共鳴」状態にする。敵全体に虚数属性ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.unmeinohankyouhansyoku.name": {
     "text": "運命の反響：「繁殖」",
     "sourceHash": null,
@@ -2629,6 +2863,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.eternally-collapsing-object.name": {
+    "text": "永久崩壊天体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eternally-collapsing-object.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eternally-collapsing-object.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、キャラはHPを1%失うごとに、効果抵抗+0.30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.make-farewells-more-beautiful.name": {
     "text": "永訣よ美しくあれ",
     "sourceHash": null,
@@ -2809,6 +3061,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.vesicle.name": {
+    "text": "液嚢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vesicle.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vesicle.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、キャラがSPを1消費するたびに、最大HP10%分のHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.ekibyounosu.name": {
     "text": "疫病の巣",
     "sourceHash": null,
@@ -2841,6 +3111,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.dark-sun-gryphon.body": {
     "text": "暗黒の潮の造物の一種で、強敵。弱点は物理・炎・量子。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.smr-2-amygdala.name": {
+    "text": "SMR-2型扁桃体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.smr-2-amygdala.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.smr-2-amygdala.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、キャラが敵にHPが0になる攻撃を与える時、「缶詰の脳」を50%チャージする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3003,6 +3291,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.enajii-dorinku-mutou.body": {
     "text": "指定した味方単体のEPを50%回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scepter-of-energy-torque.name": {
+    "text": "エネルギー渦巻く王笏",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scepter-of-energy-torque.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scepter-of-energy-torque.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラの必殺技ダメージの会心ダメージ+30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3835,6 +4141,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.regressive-bull-market.name": {
+    "text": "回帰性暴騰",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.regressive-bull-market.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.regressive-bull-market.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料によると、味方キャラが戦闘に入る時、「戦意」を12層獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.divergent-universe.name": {
     "text": "階差宇宙",
     "sourceHash": null,
@@ -4141,6 +4465,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.thiefs-myriad-faced-mask.name": {
+    "text": "怪盗の千人仮面",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-myriad-faced-mask.summary": {
+    "text": "トンネル遺物「流星の跡を追う怪盗」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-myriad-faced-mask.body": {
+    "text": "トンネル遺物[[thief-of-shooting-meteor|流星の跡を追う怪盗]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-gloves-with-prints.name": {
+    "text": "怪盗の紋様手袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-gloves-with-prints.summary": {
+    "text": "トンネル遺物「流星の跡を追う怪盗」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-gloves-with-prints.body": {
+    "text": "トンネル遺物[[thief-of-shooting-meteor|流星の跡を追う怪盗]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-meteor-boots.name": {
+    "text": "怪盗の流星ブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-meteor-boots.summary": {
+    "text": "トンネル遺物「流星の跡を追う怪盗」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-meteor-boots.body": {
+    "text": "トンネル遺物[[thief-of-shooting-meteor|流星の跡を追う怪盗]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-steel-grappling-hook.name": {
+    "text": "怪盗のワイヤーかぎ爪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-steel-grappling-hook.summary": {
+    "text": "トンネル遺物「流星の跡を追う怪盗」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.thiefs-steel-grappling-hook.body": {
+    "text": "トンネル遺物[[thief-of-shooting-meteor|流星の跡を追う怪盗]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.destruction.name": {
     "text": "壊滅",
     "sourceHash": null,
@@ -4303,6 +4699,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.passerbys-rejuvenated-wooden-hairstick.name": {
+    "text": "過客の迎春かんざし",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-rejuvenated-wooden-hairstick.summary": {
+    "text": "トンネル遺物「流雲無痕の過客」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-rejuvenated-wooden-hairstick.body": {
+    "text": "トンネル遺物[[passerby-of-wandering-cloud|流雲無痕の過客]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-ragged-embroidered-coat.name": {
+    "text": "過客の刺繍の解れた外套",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-ragged-embroidered-coat.summary": {
+    "text": "トンネル遺物「流雲無痕の過客」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-ragged-embroidered-coat.body": {
+    "text": "トンネル遺物[[passerby-of-wandering-cloud|流雲無痕の過客]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-stygian-hiking-boots.name": {
+    "text": "過客の冥途遊歴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-stygian-hiking-boots.summary": {
+    "text": "トンネル遺物「流雲無痕の過客」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-stygian-hiking-boots.body": {
+    "text": "トンネル遺物[[passerby-of-wandering-cloud|流雲無痕の過客]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-roaming-dragon-bracer.name": {
+    "text": "過客の游龍腕甲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-roaming-dragon-bracer.summary": {
+    "text": "トンネル遺物「流雲無痕の過客」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.passerbys-roaming-dragon-bracer.body": {
+    "text": "トンネル遺物[[passerby-of-wandering-cloud|流雲無痕の過客]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.past-self-in-mirror.name": {
     "text": "鏡の中の私",
     "sourceHash": null,
@@ -4389,6 +4857,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.true-damage.body": {
     "text": "能力の効果などによって発生するダメージ。公式紹介ではキュレネの結界中に味方のダメージをきっかけとして追加発生する例がある。発生条件はそれぞれの能力を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disruptive-pulse.name": {
+    "text": "撹乱性パルス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disruptive-pulse.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disruptive-pulse.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料によると、キャラの残りHPが50%以上から、50%未満になる時、自身の最大EP50%分のEPを回復する。この効果は4ターン後に再度発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4533,6 +5019,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kajitsunokozue.body": {
     "text": "敵対種の一つ。補助資料ではボスに分類される。掲載された[[enemy-weakness|弱点属性]]は炎・量子・虚数。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-alloy-leg.name": {
+    "text": "火匠の合金義肢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-alloy-leg.summary": {
+    "text": "トンネル遺物「溶岩で鍛造する火匠」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-alloy-leg.body": {
+    "text": "トンネル遺物[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-obsidian-goggles.name": {
+    "text": "火匠の黒曜レンズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-obsidian-goggles.summary": {
+    "text": "トンネル遺物「溶岩で鍛造する火匠」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-obsidian-goggles.body": {
+    "text": "トンネル遺物[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-ring-of-flame-mastery.name": {
+    "text": "火匠の操炎の指輪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-ring-of-flame-mastery.summary": {
+    "text": "トンネル遺物「溶岩で鍛造する火匠」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-ring-of-flame-mastery.body": {
+    "text": "トンネル遺物[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-fireproof-apron.name": {
+    "text": "火匠の防炎エプロン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-fireproof-apron.summary": {
+    "text": "トンネル遺物「溶岩で鍛造する火匠」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.firesmiths-fireproof-apron.body": {
+    "text": "トンネル遺物[[firesmith-of-lava-forging|溶岩で鍛造する火匠]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4735,6 +5293,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.perennial-prosperity-lush-longevity.name": {
+    "text": "彼の遐齢を延さん",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.perennial-prosperity-lush-longevity.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.perennial-prosperity-lush-longevity.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料によると、キャラが治癒を受ける時、「珠露」をチャージする。チャージ量は回復量の100%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.when-she-decided-to-see.name": {
     "text": "彼女が視ると決めた時",
     "sourceHash": null,
@@ -4785,6 +5361,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.update-notes-for-master-capotes-life.body": {
     "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。カポーティの熱心なファンが定期的に更新している資料。主にカポーティの日々の行動が記されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scythe-limbs.name": {
+    "text": "鎌状付属肢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scythe-limbs.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scythe-limbs.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、キャラが必殺技を発動した後、次にSPを消費する時に、追加でSPを1消費したと見なされる。SPを1消費するたびに、キャラの会心ダメージ+40%、この効果は最大で2層累積でき、そのキャラが攻撃を行った後まで継続する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -4969,6 +5563,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.hunters-artaius-hood.name": {
+    "text": "狩人の荒ぶる神のフード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-artaius-hood.summary": {
+    "text": "トンネル遺物「雪の密林の狩人」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-artaius-hood.body": {
+    "text": "トンネル遺物[[hunter-of-glacial-forest|雪の密林の狩人]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-lizard-gloves.name": {
+    "text": "狩人のオオトカゲグローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-lizard-gloves.summary": {
+    "text": "トンネル遺物「雪の密林の狩人」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-lizard-gloves.body": {
+    "text": "トンネル遺物[[hunter-of-glacial-forest|雪の密林の狩人]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-soft-elkskin-boots.name": {
+    "text": "狩人の鹿革のブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-soft-elkskin-boots.summary": {
+    "text": "トンネル遺物「雪の密林の狩人」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-soft-elkskin-boots.body": {
+    "text": "トンネル遺物[[hunter-of-glacial-forest|雪の密林の狩人]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-ice-dragon-cloak.name": {
+    "text": "狩人の氷竜マント",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-ice-dragon-cloak.summary": {
+    "text": "トンネル遺物「雪の密林の狩人」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.hunters-ice-dragon-cloak.body": {
+    "text": "トンネル遺物[[hunter-of-glacial-forest|雪の密林の狩人]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kan-ikyuukyuuki.name": {
     "text": "簡易救急器",
     "sourceHash": null,
@@ -5091,6 +5757,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kankyoujunoha.body": {
     "text": "4級合成素材。合成の材料となる。入手先は敵からのドロップ、店舗や依頼など素材ごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anointment.name": {
+    "text": "灌頂",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anointment.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.anointment.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料によると、キャラの回復するHPが最大HPを超える時、25%の固定確率で自身のデバフを1つ解除する。この効果はターンが回ってくるたびに1回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5415,6 +6099,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kanpekitaikenhuri.body": {
     "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、キャラが凍結状態の敵に攻撃を行った後、その敵を「離神」状態にするとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-coarse-leather-gloves.name": {
+    "text": "ガンマンの荒い革手袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-coarse-leather-gloves.summary": {
+    "text": "トンネル遺物「草の穂ガンマン」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-coarse-leather-gloves.body": {
+    "text": "トンネル遺物[[musketeer-of-wild-wheat|草の穂ガンマン]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-wind-hunting-shawl.name": {
+    "text": "ガンマンの風狩りポンチョ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-wind-hunting-shawl.summary": {
+    "text": "トンネル遺物「草の穂ガンマン」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-wind-hunting-shawl.body": {
+    "text": "トンネル遺物[[musketeer-of-wild-wheat|草の穂ガンマン]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-wild-wheat-felt-hat.name": {
+    "text": "ガンマンの草の穂フェルト帽",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-wild-wheat-felt-hat.summary": {
+    "text": "トンネル遺物「草の穂ガンマン」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-wild-wheat-felt-hat.body": {
+    "text": "トンネル遺物[[musketeer-of-wild-wheat|草の穂ガンマン]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-rivets-riding-boots.name": {
+    "text": "ガンマンのリベットブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-rivets-riding-boots.summary": {
+    "text": "トンネル遺物「草の穂ガンマン」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.musketeers-rivets-riding-boots.body": {
+    "text": "トンネル遺物[[musketeer-of-wild-wheat|草の穂ガンマン]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6049,6 +6805,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.mimesis-tactile-pathway.name": {
+    "text": "擬態：神経路",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mimesis-tactile-pathway.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mimesis-tactile-pathway.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、キャラが攻撃を行った後、攻撃を受けた敵に付加ダメージを与える。攻撃した敵1体につき、付加ダメージが、キャラの攻撃力15%分アップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kitairyuutai.name": {
     "text": "気態流体",
     "sourceHash": null,
@@ -6099,6 +6873,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kikkounohane.body": {
     "text": "育成素材の一つ。補助資料では、死の直前にのみ舞い落ちる様子を目にできるとされる神聖な羽で、軌跡の高級素材である。入手方法として歴戦余韻「競鋒艦」が挙げられている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.orbital-redshift.name": {
+    "text": "軌道赤方偏移",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.orbital-redshift.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.orbital-redshift.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、キャラの最大HP+16%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6225,6 +7017,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kimyou-nao-kashi.body": {
     "text": "秘技PTを2回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.twenty-first-military-rule.name": {
+    "text": "『キャッチ=21』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.twenty-first-military-rule.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.twenty-first-military-rule.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、キャラが追加攻撃を行った後、65%の固定確率でSPを1回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6553,6 +7363,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.coordination-resonance-nucleus.name": {
+    "text": "強調：共鳴コア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.coordination-resonance-nucleus.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.coordination-resonance-nucleus.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、味方キャラが「缶詰の脳」を使用して必殺技を発動した後、攻撃力+60%、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.todays-good-luck.name": {
     "text": "今日は好運",
     "sourceHash": null,
@@ -6733,6 +7561,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ultimate-experience-hesitance.name": {
+    "text": "極端体験：警戒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-hesitance.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-hesitance.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料によると、凍結状態が解除される時、敵の与ダメージ-20%、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-cynicism.name": {
+    "text": "極端体験：世間を恨む",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-cynicism.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-cynicism.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料によると、味方が攻撃を行った後、40%の基礎確率で攻撃された敵を「離神」状態にする。この効果は一度の戦闘で、敵それぞれに対して1回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kyokutantaikensenritu.name": {
     "text": "極端体験：戦慄",
     "sourceHash": null,
@@ -6801,6 +7665,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kyokutantaikenmukankaku.body": {
     "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料では、敵の「離神」状態が解除された後、その敵が一定の基礎確率で凍結状態になるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-insight.name": {
+    "text": "極端体験：明白",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-insight.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ultimate-experience-insight.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★2）。補助資料によると、キャラが敵に凍結状態を付与する時、効果命中+30%。キャラが敵に凍結状態を付与した後、与ダメージ+40%、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7417,6 +8299,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.quasar-jet.name": {
+    "text": "クエーサーの噴流",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.quasar-jet.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.quasar-jet.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、敵の受ける弱点撃破ダメージ+24%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.quasar-meltdown-constant.name": {
+    "text": "クエーサー融解定数",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.quasar-meltdown-constant.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.quasar-meltdown-constant.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料によると、キャラが自身のHPを最大HP20%分失う、または治癒するたびに、「戦意」を1層獲得する、ターンが回ってくるたびに8層まで獲得できる。累計で自身のHPを最大HP100%分失う、または治癒した後、キャラの撃破特効+30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.gelid-chitin.name": {
     "text": "苦寒晶殻",
     "sourceHash": null,
@@ -7467,6 +8385,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.gushyanokamen.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、すべての祝福がランダムな祝福に入れ替わり、確率でより高いレア度の祝福になるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.elixir-seekers.name": {
+    "text": "薬乞い",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.elixir-seekers.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.elixir-seekers.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料によると、RPを100消費してスキルを発動できる。「豊穣」の運命と臨界共鳴し、味方それぞれが最大HP100%分のHPを回復し、すべてのデバフを解除する。「苦諦除滅」状態を付与する、3ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7921,6 +8857,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.black-forest-cuckoo-clock.name": {
+    "text": "黒森鳩時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.black-forest-cuckoo-clock.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.black-forest-cuckoo-clock.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料によると、戦闘に入る時、ランダムな味方1名の、敵に攻撃される確率を大アップする、5ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.stellaris-symphony.name": {
     "text": "群星の楽章",
     "sourceHash": null,
@@ -8155,6 +9109,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.the-painted-albatross.name": {
+    "text": "『汚されたアホウドリ』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-painted-albatross.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-painted-albatross.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、キャラが追加攻撃を行った後、1体の敵に攻撃が命中するにつき、攻撃が命中したすべての敵にキャラの攻撃力24%分の付加ダメージを1回与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.flaming-chili-sauce.name": {
     "text": "激辛ソース",
     "sourceHash": null,
@@ -8227,6 +9199,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.medal-of-the-gloryblood-era.name": {
+    "text": "血錦の徽章",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.medal-of-the-gloryblood-era.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.medal-of-the-gloryblood-era.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料によると、★3の祝福をランダムに1個獲得する。また、次に「イベント」エリアに入った時、イベントが起こらなくなる。効果を1回発動した後、この奇物は壊れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.kettou-no-hane.name": {
     "text": "決闘の羽",
     "sourceHash": null,
@@ -8241,6 +9231,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.kettou-no-hane.body": {
     "text": "次の戦闘で味方全体の攻撃力を40%上げる。戦闘開始時にランダムな味方1名が狙われやすくなる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.conjunctiva.name": {
+    "text": "結膜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.conjunctiva.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.conjunctiva.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、キャラが通常攻撃を行った後、防御力+40%、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8511,6 +9519,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.observational-monument-on-the-roots-of.body": {
     "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。羅浮の[[vidyadhara|持明族]]は命を受けて[[ambrosial-arbor|建木]]の跡を見守り、再生の兆しを観測してきた。その記録を刻んだ石碑。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.garment-of-coiled-wires.name": {
+    "text": "コイルが織りなす装束",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.garment-of-coiled-wires.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.garment-of-coiled-wires.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラが必殺技を発動した後、自身の最大HP16%分のHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8857,6 +9883,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.wreath-of-interlaced-pipes.name": {
+    "text": "交錯するパイプの冠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wreath-of-interlaced-pipes.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wreath-of-interlaced-pipes.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラはHPが0になる攻撃を受けても戦闘不能状態にならず、自身の残りEPをすべて消費して、消費した残りEP割合50%分のHPを回復する。この効果は一度の戦闘で1回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.miners-safety-manual.name": {
     "text": "『鉱山安全マニュアル』",
     "sourceHash": null,
@@ -8911,6 +9955,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.channeled-needle.name": {
+    "text": "口針",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.channeled-needle.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.channeled-needle.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、キャラの通常攻撃ダメージの会心ダメージ+40%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.artisan-congyans-stone-engraving.name": {
     "text": "工正流衍刻石",
     "sourceHash": null,
@@ -8943,6 +10005,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.koseki-kagayaku-maho-shojo.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は会心ダメージに関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ambergris-cheese.name": {
+    "text": "香涎チーズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ambergris-cheese.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ambergris-cheese.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料によると、戦闘に勝利した後、味方全体のHPをそれぞれ最大HP30%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9181,6 +10261,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.steel-forged-ribbon.name": {
+    "text": "鋼鉄で作りし綬帯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.steel-forged-ribbon.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.steel-forged-ribbon.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラが攻撃を行った後、攻撃した敵1体につき、自身の最大HP+5.0%、最大で5回累積できる、次のターンが回ってくるまで継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.action-order.name": {
     "text": "行動順",
     "sourceHash": null,
@@ -9285,6 +10383,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.koufubyoushindansho.body": {
     "text": "本棚に収録される書物の一つ。補助資料ではボルダータウンのナターシャの診療所で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.excitatory-gland.name": {
+    "text": "興奮腺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.excitatory-gland.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.excitatory-gland.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、通常攻撃を行った時、SPが0の場合、追加でSPを1回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9645,6 +10761,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ancient-part.body": {
     "text": "育成に使う★2素材。自動機兵のドロップで入手でき、対象キャラクターや[[light-cone]]の育成に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.osseus-blade.name": {
+    "text": "骨刃",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.osseus-blade.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.osseus-blade.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、所持する「繁殖」の祝福1個につき、キャラの通常攻撃ダメージ+9%、この効果は最大で6層累積できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10081,6 +11215,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.swarm-king-progeny.name": {
+    "text": "災禍を生む王蟲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.swarm-king-progeny.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.swarm-king-progeny.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、RPを100消費してスキルを発動できる。「繁殖」の運命と臨界共鳴し、SPを5回復する。指定した味方単体を即座に行動させ、「羽化」を付与する。「羽化」状態の味方が敵を倒した後、臨界方程式のRPを50回復する。最大RPは200。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.saikutsuchiimunotsuuchou.name": {
     "text": "採掘チームの通牒",
     "sourceHash": null,
@@ -10131,6 +11283,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.final-victor.body": {
     "text": "[[path|巡狩]]のキャラクターが効果を発動できる[[light-cone]]。[[attack]]が上がる。装備者が会心を出すと、そのターン中に[[crit-dmg]]を伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.last-of-the-taraka.name": {
+    "text": "『最後のタラーク人』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.last-of-the-taraka.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.last-of-the-taraka.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、味方キャラの「後味」ダメージ+70%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10837,6 +12007,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.stimulation-saltatory-conduction.name": {
+    "text": "刺激：跳躍伝導",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.stimulation-saltatory-conduction.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.stimulation-saltatory-conduction.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、キャラが必殺技で弱点撃破状態の敵を攻撃した後、その敵の行動順を16%遅延する。この効果は敵が弱点撃破状態に陥るたびに3回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.planar-ornaments.name": {
     "text": "次元界オーナメント",
     "sourceHash": null,
@@ -10945,6 +12133,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.self-manifestation.name": {
+    "text": "自己開示",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.self-manifestation.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.self-manifestation.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★1）。補助資料によると、弱点撃破状態の敵の防御力-15%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.zikogimankafe.name": {
     "text": "自己欺瞞カフェ",
     "sourceHash": null,
@@ -10959,6 +12165,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.zikogimankafe.body": {
     "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料では、敵が「懐疑」効果を付与される時、さらに追加で「懐疑」効果を付与されるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-ingenium-hand.name": {
+    "text": "蒔者の機巧義手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-ingenium-hand.summary": {
+    "text": "トンネル遺物「宝命長存の蒔者」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-ingenium-hand.body": {
+    "text": "トンネル遺物[[longevous-disciple|宝命長存の蒔者]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-dewy-feather-garb.name": {
+    "text": "蒔者の露払いの羽衣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-dewy-feather-garb.summary": {
+    "text": "トンネル遺物「宝命長存の蒔者」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-dewy-feather-garb.body": {
+    "text": "トンネル遺物[[longevous-disciple|宝命長存の蒔者]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-celestial-silk-sandals.name": {
+    "text": "蒔者の天人絲鞋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-celestial-silk-sandals.summary": {
+    "text": "トンネル遺物「宝命長存の蒔者」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-celestial-silk-sandals.body": {
+    "text": "トンネル遺物[[longevous-disciple|宝命長存の蒔者]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-prosthetic-eye.name": {
+    "text": "蒔者の光をもたらす義眼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-prosthetic-eye.summary": {
+    "text": "トンネル遺物「宝命長存の蒔者」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.disciples-prosthetic-eye.body": {
+    "text": "トンネル遺物[[longevous-disciple|宝命長存の蒔者]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11269,6 +12547,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.auto-harmonica-whitest-night.name": {
+    "text": "『自動ハーモニカ・茫々たる白夜』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.auto-harmonica-whitest-night.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.auto-harmonica-whitest-night.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料によると、キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力55%分の「後味」ダメージを1～3回与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.jidou-mokujin-chin.name": {
     "text": "自動木人椿",
     "sourceHash": null,
@@ -11305,6 +12601,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fatal-ailment.name": {
+    "text": "死に至る病",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fatal-ailment.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fatal-ailment.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料によると、敵は持続ダメージを受けた後、与ダメージ-5%、最大で4回累積できる、ターン終了まで継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shini-giwa.name": {
     "text": "死に際",
     "sourceHash": null,
@@ -11337,6 +12651,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shiniku-no-toukyuu-itame.body": {
     "text": "次の戦闘で味方全体の氷属性与ダメージを35%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spore-discharge.name": {
+    "text": "子嚢放出",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spore-discharge.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spore-discharge.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、キャラがSPを1消費するたびに、敵全体が「胞子」を1個獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11521,6 +12853,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.self-annihilator.name": {
+    "text": "自滅者",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.self-annihilator.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.self-annihilator.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料によると、RPを100消費してスキルを発動できる。「虚無」の運命と臨界共鳴し、敵全体を燃焼、感電、裂創および2層の風化状態にする、3ターン継続。敵がキャラの攻撃を受けた後、上記持続ダメージ系デバフが、本来のダメージ25%分のダメージを発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.frostspawn.name": {
     "text": "霜の造物",
     "sourceHash": null,
@@ -11553,6 +12903,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.shimofuri-sakepan.body": {
     "text": "次の戦闘で味方全体が受ける炎属性ダメージを16%減らす。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vile-mechanical-satellite-900.name": {
+    "text": "邪悪な機械衛星#900",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vile-mechanical-satellite-900.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vile-mechanical-satellite-900.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料によると、「取引」エリアの商品価格-30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11899,6 +13267,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.prisoners-restrictive-fetters.name": {
+    "text": "囚人の歩みを阻む足枷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-restrictive-fetters.summary": {
+    "text": "トンネル遺物「深い牢獄の囚人」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-restrictive-fetters.body": {
+    "text": "トンネル遺物[[prisoner-in-deep-confinement|深い牢獄の囚人]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-sealed-muzzle.name": {
+    "text": "囚人の獣面口輪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-sealed-muzzle.summary": {
+    "text": "トンネル遺物「深い牢獄の囚人」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-sealed-muzzle.body": {
+    "text": "トンネル遺物[[prisoner-in-deep-confinement|深い牢獄の囚人]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-leadstone-shackles.name": {
+    "text": "囚人の鉛の手枷",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-leadstone-shackles.summary": {
+    "text": "トンネル遺物「深い牢獄の囚人」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-leadstone-shackles.body": {
+    "text": "トンネル遺物[[prisoner-in-deep-confinement|深い牢獄の囚人]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-repressive-straitjacket.name": {
+    "text": "囚人の幽閉拘束衣",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-repressive-straitjacket.summary": {
+    "text": "トンネル遺物「深い牢獄の囚人」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.prisoners-repressive-straitjacket.body": {
+    "text": "トンネル遺物[[prisoner-in-deep-confinement|深い牢獄の囚人]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.see-you-at-the-end.name": {
     "text": "終点でまた会おう",
     "sourceHash": null,
@@ -11913,6 +13353,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.see-you-at-the-end.body": {
     "text": "[[light-cone]]の一つで、[[path|巡狩]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]952、[[attack]]529、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.12-monkeys-and-angry-men.name": {
+    "text": "『十二のサルと怒れる男』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.12-monkeys-and-angry-men.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.12-monkeys-and-angry-men.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、キャラが敵に追加攻撃ダメージを与える時、その回の攻撃の追加攻撃ダメージ+4%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12003,6 +13461,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.face-of-fourteen-illusions.body": {
     "text": "本棚に収録される、[[herta-space-station|宇宙ステーション「ヘルタ」]]の書物。名の知られていない純美の騎士が残した告発状。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.plague-purging-warfare.name": {
+    "text": "寿瘟を討つ金槍",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.plague-purging-warfare.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.plague-purging-warfare.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料によると、味方キャラのターンが回ってくる時、「会心」を4層以上持っている場合、速度+24%、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12439,6 +13915,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.sentinel-satellite.name": {
+    "text": "哨戒衛星",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sentinel-satellite.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sentinel-satellite.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、キャラの残りHPが50%未満の時、最大HP20%分の耐久値を持つバリアを獲得する、2ターン継続。この効果はキャラ1人につき、一度の戦闘で1回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.shoukantan.name": {
     "text": "小還丹",
     "sourceHash": null,
@@ -12471,6 +13965,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.summon.body": {
     "text": "召喚系スキルで呼び出される存在。他のキャラクターと同じようにタイムラインに並び、自身のターンが来ると自動で攻撃する。召喚物ごとに独自の[[speed|速度]]があり、味方の[[speed|速度]][[buff|バフ]]や[[action-order|行動順]]を早める効果の対象にはならない。ただし、一部のキャラクターは召喚物の行動順を早められる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.force-victoire.name": {
+    "text": "勝軍",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.force-victoire.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.force-victoire.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★1）。補助資料によると、キャラが治癒を受けた後、速度+10%、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12723,6 +14235,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.gnaw-sting.body": {
     "text": "スウォームの一種で、通常エネミー。弱点は物理・氷。量子属性への耐性を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.catalyst.name": {
+    "text": "触媒",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.catalyst.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.catalyst.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、キャラが戦闘スキルを発動した後、その戦闘スキルで攻撃を行わなかった場合、味方全体の与ダメージ+20%、1ターン継続。この効果は最大で3回累積できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13555,6 +15085,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.decaying-implosion.name": {
+    "text": "衰退性爆縮",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.decaying-implosion.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.decaying-implosion.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料によると、味方キャラが累計で自身のHPの40%失う、または治癒した後、全属性耐性貫通+10%、さらに弱点撃破ダメージを与える時に全属性耐性貫通+20%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.the-swimsuit.name": {
     "text": "スイムウェア号",
     "sourceHash": null,
@@ -13951,6 +15499,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.the-hourglass-kindergarten.name": {
+    "text": "『砂時計の幼稚園』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-hourglass-kindergarten.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.the-hourglass-kindergarten.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、敵が異なる属性の「後味」ダメージを受けるごとに、攻撃力-4%、次の行動終了まで継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.supana-nanko-konna-pasusarada.name": {
     "text": "スパナ何個こんなパスサラダ",
     "sourceHash": null,
@@ -14275,6 +15841,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.interstellar-construct-hypereutectoid.name": {
+    "text": "星間構築・過共晶",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interstellar-construct-hypereutectoid.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interstellar-construct-hypereutectoid.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料によると、キャラが味方にバリアを付与する時、自身とバリア付与対象の与ダメージ+20%、最大で5回累積でき、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.seikankousikekkan.name": {
     "text": "星間：格子欠陥",
     "sourceHash": null,
@@ -14329,24 +15913,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.hsr.trend-of-the-universal-market.name": {
-    "text": "星間市場のトレンド",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.trend-of-the-universal-market.summary": {
-    "text": "「存護」の★4光円錐。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.trend-of-the-universal-market.body": {
-    "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。[[defense]]を上げ、攻撃を受けると確率で攻撃者に[[burn]]を付ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.hsr.seikansendankouzou.name": {
     "text": "星間：剪断構造",
     "sourceHash": null,
@@ -14365,6 +15931,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.interstellar-construct-inversion-cube.name": {
+    "text": "星間構築・相互立方",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interstellar-construct-inversion-cube.summary": {
+    "text": "模擬宇宙で獲得できる「存護」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.interstellar-construct-inversion-cube.body": {
+    "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料によると、味方キャラの「反震」ダメージの会心率+20%、会心ダメージ+50%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.seikanhansayouhigo.name": {
     "text": "星間：反作用庇護",
     "sourceHash": null,
@@ -14379,6 +15963,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.seikanhansayouhigo.body": {
     "text": "模擬宇宙で獲得できる「存護」の運命の祝福（★2）。補助資料では、ターン終了時、一定の固定確率で自身の最大HPに応じたバリアを獲得するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.trend-of-the-universal-market.name": {
+    "text": "星間市場のトレンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.trend-of-the-universal-market.summary": {
+    "text": "「存護」の★4光円錐。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.trend-of-the-universal-market.body": {
+    "text": "[[path|存護]]のキャラクターが効果を発動できる[[light-cone]]。[[defense]]を上げ、攻撃を受けると確率で攻撃者に[[burn]]を付ける。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14415,6 +16017,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.seikanmoujuugotchani.body": {
     "text": "選んだ味方1名のHPを高確率で最大HPの50%回復するが、低確率で最大HPの99%分消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-solemn-breastplate.name": {
+    "text": "聖騎士の厳かな鎧",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-solemn-breastplate.summary": {
+    "text": "トンネル遺物「純庭教会の聖騎士」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-solemn-breastplate.body": {
+    "text": "トンネル遺物[[knight-of-purity-palace|純庭教会の聖騎士]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-iron-boots-of-order.name": {
+    "text": "聖騎士の秩序の鉄靴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-iron-boots-of-order.summary": {
+    "text": "トンネル遺物「純庭教会の聖騎士」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-iron-boots-of-order.body": {
+    "text": "トンネル遺物[[knight-of-purity-palace|純庭教会の聖騎士]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-silent-oath-ring.name": {
+    "text": "聖騎士の沈黙の誓いの指輪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-silent-oath-ring.summary": {
+    "text": "トンネル遺物「純庭教会の聖騎士」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-silent-oath-ring.body": {
+    "text": "トンネル遺物[[knight-of-purity-palace|純庭教会の聖騎士]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-forgiving-casque.name": {
+    "text": "聖騎士の赦しのヘルム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-forgiving-casque.summary": {
+    "text": "トンネル遺物「純庭教会の聖騎士」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.knights-forgiving-casque.body": {
+    "text": "トンネル遺物[[knight-of-purity-palace|純庭教会の聖騎士]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14905,6 +16579,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.load-striated-cortex.name": {
+    "text": "積載：有線皮質",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.load-striated-cortex.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.load-striated-cortex.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、キャラの全体攻撃スキルが1体の敵しか攻撃しなかった場合、攻撃を受けた敵に追加で本来のダメージ40%分の固定ダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spinal-spur.name": {
+    "text": "脊刺",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spinal-spur.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.spinal-spur.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、キャラの通常攻撃の会心率+24%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.scent-alone-stays-true.name": {
     "text": "昔日の香りは今も猶",
     "sourceHash": null,
@@ -14937,6 +16647,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.sekidoshiryou.body": {
     "text": "選んだ味方1名のHPを最大HPの20%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.intersegmental-membrane.name": {
+    "text": "節関膜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.intersegmental-membrane.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.intersegmental-membrane.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、キャラがSPを1消費するごとに、受けるダメージ-8%、1ターン継続。この効果は最大で2層累積できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14995,6 +16723,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tide-of-devastation.name": {
+    "text": "絶滅性潮汐",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tide-of-devastation.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tide-of-devastation.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料によると、味方キャラが累計で自身のHPを40%失う、または治癒した後、弱点撃破状態の敵に攻撃を行った後、その回の攻撃の削靭値を70%分の超撃破ダメージに転換する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.semete-imako-no-ichiji-wo-tomoni.name": {
     "text": "せめて今この一時を共に",
     "sourceHash": null,
@@ -15027,6 +16773,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.cyrille.body": {
     "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。裂界で出会った、セリルという名の神秘的な少女にまつわる物語。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-lacuna-compass.name": {
+    "text": "先駆者の虚極コンパス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-lacuna-compass.summary": {
+    "text": "トンネル遺物「死水に潜る先駆者」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-lacuna-compass.body": {
+    "text": "トンネル遺物[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-heatproof-shell.name": {
+    "text": "先駆者の断熱ヘルメット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-heatproof-shell.summary": {
+    "text": "トンネル遺物「死水に潜る先駆者」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-heatproof-shell.body": {
+    "text": "トンネル遺物[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-starfaring-anchor.name": {
+    "text": "先駆者の星に泊まるアンカー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-starfaring-anchor.summary": {
+    "text": "トンネル遺物「死水に潜る先駆者」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-starfaring-anchor.body": {
+    "text": "トンネル遺物[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-sealed-lead-apron.name": {
+    "text": "先駆者の密閉された鉛の潜水服",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-sealed-lead-apron.summary": {
+    "text": "トンネル遺物「死水に潜る先駆者」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pioneers-sealed-lead-apron.body": {
+    "text": "トンネル遺物[[pioneer-diver-of-dead-waters|死水に潜る先駆者]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15553,6 +17371,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.arboreal-volley.name": {
+    "text": "桑弧蓬矢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arboreal-volley.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.arboreal-volley.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★1）。補助資料によると、キャラのターンが回ってきた時、EPを4回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.murata-graphia-founding-artist.name": {
     "text": "創始の絵師、無量塔グラフィエ",
     "sourceHash": null,
@@ -15769,6 +17605,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.exemplary-conduct.name": {
+    "text": "『素行満点』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exemplary-conduct.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exemplary-conduct.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、所持する「愉悦」の祝福1個につき、キャラの追加攻撃ダメージ+9%、この効果は最大で6層累積できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.admonition-from-ancestors.name": {
     "text": "祖先の訓戒",
     "sourceHash": null,
@@ -15819,6 +17673,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.an-instant-before-a-gaze.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。[[crit-dmg]]が上がる。[[ultimate]]の与ダメージは、その[[ultimate]]の消費[[energy]]が大きいほど伸びる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-quilted-puttees.name": {
+    "text": "空飛ぶ鷹の羽毛バンド",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-quilted-puttees.summary": {
+    "text": "トンネル遺物「昼夜の狭間を翔ける鷹」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-quilted-puttees.body": {
+    "text": "トンネル遺物[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-soaring-ring.name": {
+    "text": "空飛ぶ鷹の双翼指輪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-soaring-ring.summary": {
+    "text": "トンネル遺物「昼夜の狭間を翔ける鷹」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-soaring-ring.body": {
+    "text": "トンネル遺物[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-beaked-helmet.name": {
+    "text": "空飛ぶ鷹の長嘴ヘルメット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-beaked-helmet.summary": {
+    "text": "トンネル遺物「昼夜の狭間を翔ける鷹」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-beaked-helmet.body": {
+    "text": "トンネル遺物[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-winged-suit-harness.name": {
+    "text": "空飛ぶ鷹の翼装ベルト",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-winged-suit-harness.summary": {
+    "text": "トンネル遺物「昼夜の狭間を翔ける鷹」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.eagles-winged-suit-harness.body": {
+    "text": "トンネル遺物[[eagle-of-twilight-line|昼夜の狭間を翔ける鷹]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16147,6 +18073,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.experience-chronic-ruin.name": {
+    "text": "体験：不治の苦痛",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.experience-chronic-ruin.summary": {
+    "text": "模擬宇宙で獲得できる「記憶」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.experience-chronic-ruin.body": {
+    "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★1）。補助資料によると、敵が凍結状態に抵抗する確率-30%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.taikenyamainoitami.name": {
     "text": "体験：病の苛み",
     "sourceHash": null,
@@ -16237,6 +18181,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.grand-dukes-robe-of-grace.name": {
+    "text": "大公の恩恵のロングジャケット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-robe-of-grace.summary": {
+    "text": "トンネル遺物「灰燼を燃やし尽くす大公」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-robe-of-grace.body": {
+    "text": "トンネル遺物[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.dahaos-diary.name": {
     "text": "大毫の日記",
     "sourceHash": null,
@@ -16255,6 +18217,60 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.grand-dukes-gloves-of-fieryfur.name": {
+    "text": "大公の炎の手袋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-gloves-of-fieryfur.summary": {
+    "text": "トンネル遺物「灰燼を燃やし尽くす大公」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-gloves-of-fieryfur.body": {
+    "text": "トンネル遺物[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-crown-of-netherflame.name": {
+    "text": "大公の冥焔の冠",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-crown-of-netherflame.summary": {
+    "text": "トンネル遺物「灰燼を燃やし尽くす大公」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-crown-of-netherflame.body": {
+    "text": "トンネル遺物[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-ceremonial-boots.name": {
+    "text": "大公の優雅なブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-ceremonial-boots.summary": {
+    "text": "トンネル遺物「灰燼を燃やし尽くす大公」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.grand-dukes-ceremonial-boots.body": {
+    "text": "トンネル遺物[[the-ashblazing-grand-duke|灰燼を燃やし尽くす大公]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.echoes-of-antiquity-a-grand-overview-of.name": {
     "text": "太古からの響き・仙舟伝統芸能大全",
     "sourceHash": null,
@@ -16269,6 +18285,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.echoes-of-antiquity-a-grand-overview-of.body": {
     "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。シエン先生が[[outworlders|殊俗の民]]の観光客向けに書いた、仙舟の伝統芸能の入門書。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metabolic-cavity.name": {
+    "text": "代謝腔",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metabolic-cavity.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metabolic-cavity.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、「胞子」が1つ破裂するたびに、残りHP割合が最も低いキャラが自身の最大HP10%分のHPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16975,6 +19009,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.invitation-to-a-beheading-weeping.name": {
+    "text": "『断頭台への招待・不正と涙』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.invitation-to-a-beheading-weeping.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.invitation-to-a-beheading-weeping.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料によると、キャラが敵に追加攻撃を行った後、その敵の行動順を25%遅延する。この効果は敵のターンが回ってくるたびに2回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.tanpakumai.name": {
     "text": "タンパク米",
     "sourceHash": null,
@@ -17097,6 +19149,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.chienofuurou.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、獲得した時、「知恵」の祝福をランダムで1つ獲得し、祝福選択時に「知恵」の祝福の出現率が上がるとされる。入手方法は黄金と機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.candle-of-delayed-diffraction.name": {
+    "text": "遅延回折の燭光",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.candle-of-delayed-diffraction.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.candle-of-delayed-diffraction.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラが全体攻撃スキルを発動した後、攻撃力+30%、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17349,6 +19419,96 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.key-of-inspiration.body": {
     "text": "[[traces]]の強化や対応する[[light-cone]]の昇格に使う★2素材。対応する[[calyx]]「リベットタウン」などで入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-headgear.name": {
+    "text": "チャンピオンの王冠ヘッドギア",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-headgear.summary": {
+    "text": "トンネル遺物「成り上がりチャンピオン」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-headgear.body": {
+    "text": "トンネル遺物[[champion-of-streetwise-boxing|成り上がりチャンピオン]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-fleetfoot-boots.name": {
+    "text": "チャンピオンの弧歩シューズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-fleetfoot-boots.summary": {
+    "text": "トンネル遺物「成り上がりチャンピオン」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-fleetfoot-boots.body": {
+    "text": "トンネル遺物[[champion-of-streetwise-boxing|成り上がりチャンピオン]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-heavy-gloves.name": {
+    "text": "チャンピオンの重砲グローブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-heavy-gloves.summary": {
+    "text": "トンネル遺物「成り上がりチャンピオン」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-heavy-gloves.body": {
+    "text": "トンネル遺物[[champion-of-streetwise-boxing|成り上がりチャンピオン]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-chest-guard.name": {
+    "text": "チャンピオンのチェストガード",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-chest-guard.summary": {
+    "text": "トンネル遺物「成り上がりチャンピオン」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-chest-guard.body": {
+    "text": "トンネル遺物[[champion-of-streetwise-boxing|成り上がりチャンピオン]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-dinner-cats-cradle.name": {
+    "text": "『チャンピオンのディナー・猫のゆりかご』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-dinner-cats-cradle.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.champions-dinner-cats-cradle.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料によると、キャラの必殺技が敵にダメージを与えた後、追加攻撃が発動したと見なされる。追加攻撃ダメージ+15%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18289,6 +20449,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tonzoutekisyuumatu.name": {
+    "text": "遁増的終末",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tonzoutekisyuumatu.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tonzoutekisyuumatu.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を受けた時、「戦意」効果1層につき攻撃者に付加ダメージを与えるとされる。このダメージで敵を倒すことはできないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.daily-training.name": {
     "text": "デイリー訓練",
     "sourceHash": null,
@@ -18393,6 +20571,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.teki-no-fushouji.body": {
     "text": "次の戦闘では敵全体の受けるダメージを12%増やす。効果は5ターン続く。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-silvery-armor.name": {
+    "text": "鉄騎の銀影アーマー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-silvery-armor.summary": {
+    "text": "トンネル遺物「蝗害を一掃せし鉄騎」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-silvery-armor.body": {
+    "text": "トンネル遺物[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-homing-helm.name": {
+    "text": "鉄騎の索敵用ヘルム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-homing-helm.summary": {
+    "text": "トンネル遺物「蝗害を一掃せし鉄騎」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-homing-helm.body": {
+    "text": "トンネル遺物[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-skywalk-greaves.name": {
+    "text": "鉄騎の飛翔グリーブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-skywalk-greaves.summary": {
+    "text": "トンネル遺物「蝗害を一掃せし鉄騎」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-skywalk-greaves.body": {
+    "text": "トンネル遺物[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-crushing-wristguard.name": {
+    "text": "鉄騎の粉砕アーム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-crushing-wristguard.summary": {
+    "text": "トンネル遺物「蝗害を一掃せし鉄騎」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.iron-cavalrys-crushing-wristguard.body": {
+    "text": "トンネル遺物[[iron-cavalry-against-the-scourge|蝗害を一掃せし鉄騎]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18663,6 +20913,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.geniuses-repose.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。[[attack]]が上がる。敵を倒すと一定ターンの間、[[crit-dmg]]も上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-gravity-walker.name": {
+    "text": "天才の引力漫歩",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-gravity-walker.summary": {
+    "text": "トンネル遺物「星の如く輝く天才」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-gravity-walker.body": {
+    "text": "トンネル遺物[[genius-of-brilliant-stars|星の如く輝く天才]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-frequency-catcher.name": {
+    "text": "天才の周波数変動キャッチャー",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-frequency-catcher.summary": {
+    "text": "トンネル遺物「星の如く輝く天才」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-frequency-catcher.body": {
+    "text": "トンネル遺物[[genius-of-brilliant-stars|星の如く輝く天才]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-ultraremote-sensing-visor.name": {
+    "text": "天才の超距離センシング",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-ultraremote-sensing-visor.summary": {
+    "text": "トンネル遺物「星の如く輝く天才」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-ultraremote-sensing-visor.body": {
+    "text": "トンネル遺物[[genius-of-brilliant-stars|星の如く輝く天才]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-metafield-suit.name": {
+    "text": "天才のメタバース深潜",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-metafield-suit.summary": {
+    "text": "トンネル遺物「星の如く輝く天才」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.geniuss-metafield-suit.body": {
+    "text": "トンネル遺物[[genius-of-brilliant-stars|星の如く輝く天才]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19153,6 +21475,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.ring-of-bent-wires.name": {
+    "text": "導線が取り巻く指輪",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ring-of-bent-wires.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.ring-of-bent-wires.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラの必殺技の会心率+18%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.touzokukoukokutaria.name": {
     "text": "盗賊公国タリア",
     "sourceHash": null,
@@ -19167,6 +21507,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.touzokukoukokutaria.body": {
     "text": "次元界オーナメント（遺物）のセットの一つ。次元界オーブと連結縄の2部位で構成され、2セットを揃えると撃破特効が16%上がり、速度が145以上ならさらに撃破特効が20%上がる。入手場所は模擬宇宙・第四世界とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.back-to-the-lighthouse.name": {
+    "text": "『灯台へ戻ろう』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.back-to-the-lighthouse.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.back-to-the-lighthouse.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、キャラの追加攻撃がダメージを与えた時、自身のEP回復効率+24%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19297,6 +21655,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.clockwork-apple.name": {
+    "text": "『時計仕掛けのリンゴ』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockwork-apple.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.clockwork-apple.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、キャラが追加攻撃を行った後、速度+16%、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-fortuitous-wristwatch.name": {
+    "text": "時計屋の運を引き寄せる腕時計",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-fortuitous-wristwatch.summary": {
+    "text": "トンネル遺物「夢を弄ぶ時計屋」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-fortuitous-wristwatch.body": {
+    "text": "トンネル遺物[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-dream-concealing-dress-shoes.name": {
+    "text": "時計屋の隠された夢の革靴",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-dream-concealing-dress-shoes.summary": {
+    "text": "トンネル遺物「夢を弄ぶ時計屋」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-dream-concealing-dress-shoes.body": {
+    "text": "トンネル遺物[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-illusory-formal-suit.name": {
+    "text": "時計屋の虚空礼服",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-illusory-formal-suit.summary": {
+    "text": "トンネル遺物「夢を弄ぶ時計屋」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-illusory-formal-suit.body": {
+    "text": "トンネル遺物[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.clockwork-inspiration-notebook.name": {
     "text": "時計屋のひらめき手帳",
     "sourceHash": null,
@@ -19311,6 +21741,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.clockwork-inspiration-notebook.body": {
     "text": "光円錐「明日のための旅」の重畳に使うアイテム。「時計屋」が作品の着想を書き留めた手帳である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-telescoping-lens.name": {
+    "text": "時計屋の望遠レンズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-telescoping-lens.summary": {
+    "text": "トンネル遺物「夢を弄ぶ時計屋」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.watchmakers-telescoping-lens.body": {
+    "text": "トンネル遺物[[watchmaker-master-of-dream-machinations|夢を弄ぶ時計屋]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19383,6 +21831,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.she-already-shut-her-eyes.body": {
     "text": "[[light-cone]]の一つで、[[path|存護]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1270、[[attack]]423、[[defense]]529。[[hp|最大HP]]と[[energy-regeneration-rate]]を上げ、装備者の[[hp]]が減った際には味方全体の与ダメージ強化が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cleft-singularity.name": {
+    "text": "突発的特異点",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cleft-singularity.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.cleft-singularity.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、キャラの撃破特効+50%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19693,24 +22159,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.hsr.tonzoutekisyuumatu.name": {
-    "text": "遁増的終末",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.tonzoutekisyuumatu.summary": {
-    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★2）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.hsr.tonzoutekisyuumatu.body": {
-    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★2）。補助資料では、キャラが攻撃を受けた時、「戦意」効果1層につき攻撃者に付加ダメージを与えるとされる。このダメージで敵を倒すことはできないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.hsr.nightingale-family.name": {
     "text": "ナイトインゲール家",
     "sourceHash": null,
@@ -19923,6 +22371,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.along-the-passing-shore.body": {
     "text": "[[light-cone]]の一つで、[[path|虚無]]の装備者が固有効果を発動できる。最大レベルの基礎値は[[hp]]1058、[[attack]]635、[[defense]]396。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.just-keep-on-crying.name": {
+    "text": "『流れよ汝が涙』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.just-keep-on-crying.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.just-keep-on-crying.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、敵が異なる属性の「後味」ダメージを受けるごとに、受けるダメージ+8%、次の行動終了まで継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20175,6 +22641,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.champion-of-streetwise-boxing.body": {
     "text": "[[relics]]のセットの一つ。2セット効果は物理ダメージに関わる。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mudra-of-blessing.name": {
+    "text": "若の罪福、皆に施願を",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mudra-of-blessing.summary": {
+    "text": "模擬宇宙で獲得できる「豊穣」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mudra-of-blessing.body": {
+    "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料によると、キャラのターンが回ってきた時、「珠露」をチャージする。チャージ量は、キャラの残りHPの60%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20557,6 +23041,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.fungal-pustule.name": {
+    "text": "膿菌",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fungal-pustule.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.fungal-pustule.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、キャラがSPを1回復するたびに、ランダムな敵2体が「胞子」を1つ獲得する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.condensed-aether.name": {
     "text": "濃縮エーテル",
     "sourceHash": null,
@@ -20715,6 +23217,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.haiteku-bougu.body": {
     "text": "次の戦闘で味方全体の防御力を15%、獲得するバリアの耐久値を10%上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-desert-terminal.name": {
+    "text": "廃土客の荒涼端末",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-desert-terminal.summary": {
+    "text": "トンネル遺物「荒地で盗みを働く廃土客」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-desert-terminal.body": {
+    "text": "トンネル遺物[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-breathing-mask.name": {
+    "text": "廃土客の呼吸マスク",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-breathing-mask.summary": {
+    "text": "トンネル遺物「荒地で盗みを働く廃土客」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-breathing-mask.body": {
+    "text": "トンネル遺物[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-friar-robe.name": {
+    "text": "廃土客の修道服",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-friar-robe.summary": {
+    "text": "トンネル遺物「荒地で盗みを働く廃土客」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-friar-robe.body": {
+    "text": "トンネル遺物[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-powered-greaves.name": {
+    "text": "廃土客の動力腿甲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-powered-greaves.summary": {
+    "text": "トンネル遺物「荒地で盗みを働く廃土客」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.wastelanders-powered-greaves.body": {
+    "text": "トンネル遺物[[wastelander-of-banditry-desert|荒地で盗みを働く廃土客]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20971,6 +23545,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.throne-of-engaged-gears.name": {
+    "text": "歯車が組合う王座",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.throne-of-engaged-gears.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.throne-of-engaged-gears.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、「知恵」の祝福を1つ所持するごとに、キャラの必殺技ダメージ+7%、最大で6回累積可能。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hakonihaittahito.name": {
     "text": "箱に入った人",
     "sourceHash": null,
@@ -21147,6 +23739,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.daybreak-squadron-blazeweaver.body": {
     "text": "幻造種の一種で、強敵。弱点は物理・量子・虚数。炎属性への高い耐性を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.platinum-age.name": {
+    "text": "『白金時代』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.platinum-age.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.platinum-age.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、キャラが追加攻撃を行った後、防御力+40%、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -21471,6 +24081,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hametsunogenren.body": {
     "text": "敵対種の一つ。補助資料では週ボスに分類される。掲載された[[enemy-weakness|弱点属性]]は量子・虚数・雷。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.path-through-the-woods.name": {
+    "text": "林の中の小道",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.path-through-the-woods.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.path-through-the-woods.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★2）。補助資料によると、敵が戦闘に入る時、30層の「懐疑」を付与される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22051,6 +24679,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.resonance-formation-memetic-inversion.name": {
+    "text": "反響構音：ミーム遡及",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-formation-memetic-inversion.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-formation-memetic-inversion.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、敵が出現した時、運命の反響のRPを、各キャラの最大EPの合計5.0%分回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukouonmuyonehan.name": {
     "text": "反響構音：無余涅槃",
     "sourceHash": null,
@@ -22069,6 +24715,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.resonance-formation-melt-core.name": {
+    "text": "反響構音：メルトダウン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-formation-melt-core.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-formation-melt-core.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、「シナプス共鳴」状態の敵が必殺技を受けた後、最大HPが最も高い敵に対するダメージ基礎値が、キャラの攻撃力50%分アップする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukouonmouippon.name": {
     "text": "反響構音：もう1本",
     "sourceHash": null,
@@ -22083,6 +24747,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukouonmouippon.body": {
     "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料では、運命の反響の効果を強化する「反響構音」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-formation-chain-contagion.name": {
+    "text": "反響構音：連帯伝染",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-formation-chain-contagion.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-formation-chain-contagion.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、「シナプス共鳴」状態の敵が倒された後、さらに効果を2回発動する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22213,6 +24895,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.resonance-interplay-condensation-cavity.name": {
+    "text": "反響交錯：凝縮腔体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-condensation-cavity.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-condensation-cavity.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、凍結状態の敵に対する、「変成」状態のキャラの与ダメージ+20%。「変成」状態のキャラの攻撃が敵に命中した後、10%の基礎確率でその敵を凍結状態にする、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukousakukyoufutosenritsu.name": {
     "text": "反響交錯：恐怖と戦慄",
     "sourceHash": null,
@@ -22245,6 +24945,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukousakukirinonakanofuukei.body": {
     "text": "模擬宇宙で獲得できる「記憶」の運命の祝福（★3）。補助資料では、「記憶」と「巡狩」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-adherent-microbial.name": {
+    "text": "反響交錯：菌膜付着",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-adherent-microbial.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-adherent-microbial.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、運命の反響を発動した時、指定した味方単体が自身の最大HP60%分の耐久値を持つバリアを獲得する、3ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22447,6 +25165,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.resonance-interplay-data-reinforcement.name": {
+    "text": "反響交錯：セキュリティ強化",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-data-reinforcement.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-data-reinforcement.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、弱点撃破状態の敵は、攻撃を受けた後に「シナプス共鳴」の回数を消費しない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hankyoukousakusendannotakigitsukiru.name": {
     "text": "反響交錯：センダンの薪尽きる",
     "sourceHash": null,
@@ -22461,6 +25197,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukousakusendannotakigitsukiru.body": {
     "text": "模擬宇宙で獲得できる「豊穣」の運命の祝福（★3）。補助資料では、「豊穣」と「虚無」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-compounded.name": {
+    "text": "反響交錯：増大胞子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-compounded.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-compounded.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、運命の反響を発動する時、指定した味方単体のHPを最大HPの50%分回復する。最大HPを超えた治癒量の200%分で他のキャラを均等に治癒する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-superposition-eye.name": {
+    "text": "反響交錯：重複像眼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-superposition-eye.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-superposition-eye.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★3）。補助資料によると、運命の反響を発動した後、指定した味方単体は持続ダメージ以外のすべてのダメージを防ぐ。この効果は攻撃を受けた後に解除される。その味方の残りHPが50%未満の場合、運命の反響と共鳴した時に追加でSPを1回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22551,6 +25323,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hankyoukousakubyakuya.body": {
     "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料では、「虚無」と「繁殖」両方の運命の祝福を揃えることで解放される「反響交錯」の祝福とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-full-scan.name": {
+    "text": "反響交錯：フルスキャン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-full-scan.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.resonance-interplay-full-scan.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、「シナプス共鳴」状態の敵が追加攻撃を受ける時、さらに効果を1回発動する。この効果発動は「シナプス共鳴」の回数を消費しない。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22807,6 +25597,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.bands-leather-jacket-with-studs.name": {
+    "text": "バンドのスパイク付き革ジャン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-leather-jacket-with-studs.summary": {
+    "text": "トンネル遺物「雷鳴轟くバンド」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-leather-jacket-with-studs.body": {
+    "text": "トンネル遺物[[band-of-sizzling-thunder|雷鳴轟くバンド]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-touring-bracelet.name": {
+    "text": "バンドのツアーブレスレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-touring-bracelet.summary": {
+    "text": "トンネル遺物「雷鳴轟くバンド」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-touring-bracelet.body": {
+    "text": "トンネル遺物[[band-of-sizzling-thunder|雷鳴轟くバンド]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-polarized-sunglasses.name": {
+    "text": "バンドの偏光サングラス",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-polarized-sunglasses.summary": {
+    "text": "トンネル遺物「雷鳴轟くバンド」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-polarized-sunglasses.body": {
+    "text": "トンネル遺物[[band-of-sizzling-thunder|雷鳴轟くバンド]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-ankle-boots-with-rivets.name": {
+    "text": "バンドのリベットブーツ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-ankle-boots-with-rivets.summary": {
+    "text": "トンネル遺物「雷鳴轟くバンド」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bands-ankle-boots-with-rivets.body": {
+    "text": "トンネル遺物[[band-of-sizzling-thunder|雷鳴轟くバンド]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hannin-no-manazashi.name": {
     "text": "犯人の眼差し",
     "sourceHash": null,
@@ -22983,6 +25845,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.biikonchyakushyokuzai.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、戦闘に勝利して祝福を選択する時、そのうち1つの祝福をランダムに強化するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bci-34-gray-matter.name": {
+    "text": "BCI-34型灰白質",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bci-34-gray-matter.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.bci-34-gray-matter.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、戦闘に入る時、「缶詰の脳」を65%チャージする。キャラが敵を弱点撃破した後、「缶詰の脳」を35%チャージする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23271,6 +26151,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.damage-vulnerability.body": {
     "text": "対象が受けるダメージに影響する効果。[[damage-boost|与ダメージアップ]]と記載の対象や条件が異なるため、能力説明を確認しよう。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metric-reservation.name": {
+    "text": "備蓄計量",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metric-reservation.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.metric-reservation.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、戦闘に入る時、自身が失ったHP36%分の耐久値を持つバリアを獲得する、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23617,6 +26515,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.a-fish-discovered-fire.name": {
+    "text": "『火を発見したのは魚』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-fish-discovered-fire.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.a-fish-discovered-fire.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、キャラの追加攻撃ダメージは敵の防御力を20%無視する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fly-into-a-pink-tomorrow.name": {
     "text": "ピンク色の明日へ",
     "sourceHash": null,
@@ -23775,6 +26691,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.famiriinokizunamusubi.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、所持している壊れた奇物1つにつき、キャラの与ダメージが30%上がるとされる。入手方法は宇宙の蝗害とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.instability-strip.name": {
+    "text": "不安定帯",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.instability-strip.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.instability-strip.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、キャラが攻撃を受ける、またはHPを消費した後、EPを4回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vep-18-occipital-lobe.name": {
+    "text": "VEP-18型後頭葉",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vep-18-occipital-lobe.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vep-18-occipital-lobe.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、キャラが与える必殺技ダメージの全属性耐性貫通+20%。必殺技を発動する時、攻撃を受ける敵1体につき、さらに必殺技ダメージの全属性耐性貫通+3%、次の必殺技を発動した後まで継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23941,6 +26893,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.attachment-vestibular-system.name": {
+    "text": "付加：前庭器官",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.attachment-vestibular-system.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.attachment-vestibular-system.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、キャラが「缶詰の脳」を使って必殺技を発動する時、会心ダメージ+80%。この効果は今回の攻撃が終わるまで継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.additional-damage.name": {
     "text": "付加ダメージ",
     "sourceHash": null,
@@ -24013,6 +26983,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.compound-eye.name": {
+    "text": "複眼",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.compound-eye.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.compound-eye.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、戦闘に入った後、味方単体が行動した後にSPを1回復する。この効果は味方全体で3回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.letter-from-locus-silentii.name": {
     "text": "伏堂伝語",
     "sourceHash": null,
@@ -24081,6 +27069,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.ten-unpardonable-sins-detailed-breakdown.body": {
     "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。仙舟で最も重い罪とされる「十の悪逆」についての法解釈。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.putrefaction-ulcer.name": {
+    "text": "腐植腫",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.putrefaction-ulcer.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.putrefaction-ulcer.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、「胞子」が破裂した後の伝播回数が2回になり、「胞子」を持つ敵にも伝播できるようになる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24189,6 +27195,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.physical-element.body": {
     "text": "[[element|七つの属性]]の一つ。敵の[[enemy-weakness|弱点属性]]を突いて[[toughness]]を削りきると、[[bleed]]が発生する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vineyard-against-the-night.name": {
+    "text": "『葡萄園・夜への抵抗』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vineyard-against-the-night.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.vineyard-against-the-night.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料によると、キャラが通常攻撃/戦闘スキル/必殺技を発動した後、追加攻撃を行った場合、キャラの攻撃力80%分の「後味」ダメージを1回与える。この効果を通して、1回の追加攻撃で5回まで「後味」ダメージを与えられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24391,6 +27415,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.canopy-of-mottled-metal.name": {
+    "text": "古びた金属の華蓋",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.canopy-of-mottled-metal.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.canopy-of-mottled-metal.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★1）。補助資料によると、キャラが全体攻撃スキルを発動した後、防御力+30%、2ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.furubitadaikyuushi.name": {
     "text": "古びた大臼歯",
     "sourceHash": null,
@@ -24423,6 +27465,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.into-the-unreachable-veil.body": {
     "text": "[[path|知恵]]のキャラクターが効果を発動できる[[light-cone]]。Ver.3.0のイベント跳躍「光陰を定めし影」で登場した。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.as-good-as-fleming.name": {
+    "text": "『フレミングのように素晴らしい』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.as-good-as-fleming.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.as-good-as-fleming.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、キャラが敵に追加攻撃を行った後、その敵の受けるダメージ+8%、最大で3回累積でき、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24463,6 +27523,42 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.blocker-amine.name": {
+    "text": "ブロッカーアミン",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.blocker-amine.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.blocker-amine.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、敵が「胞子」ダメージを受けた後、防御力-1%。この効果は最大で15層累積できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lytic-enzyme.name": {
+    "text": "分解酵素",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lytic-enzyme.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.lytic-enzyme.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、「胞子」が破裂する時のダメージが、本来のダメージ35%分アップする。敵が倒された後、攻撃を受ける前に持っていた「胞子」を隣接する敵に伝播する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.directory-of-lost-starskiffs.name": {
     "text": "紛失星槎名録",
     "sourceHash": null,
@@ -24477,6 +27573,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.directory-of-lost-starskiffs.body": {
     "text": "本棚に収録される、[[xianzhou-luofu|仙舟「羅浮」]]の書物。流雲渡しの東側の埠頭で失われた[[starskiff|星槎]]の損害をまとめた記録。商船や[[interastral-peace-corporation|スターピースカンパニー]]の船などが並び、雲騎軍の戦闘艦の損害は機密として閲覧が制限されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.analysis-subliminal-sensation.name": {
+    "text": "分析：サブリミナル効果",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.analysis-subliminal-sensation.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.analysis-subliminal-sensation.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、キャラの必殺技ダメージ+50%、初めて必殺技を発動した後まで継続。戦闘に入った後、最大EP60%分のEPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24603,6 +27717,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.bunretsuhatodokei.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、キャラの攻撃力が5%下がり、戦闘に勝利した後に確率で分裂してクローンを作り出すとされる。入手方法は宇宙の蝗害の不利奇物獲得イベントとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-uniform-of-old.name": {
+    "text": "兵士の旧制軍服",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-uniform-of-old.summary": {
+    "text": "トンネル遺物「吹雪と対峙する兵士」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-uniform-of-old.body": {
+    "text": "トンネル遺物[[guard-of-wuthering-snow|吹雪と対峙する兵士]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-shining-gauntlets.name": {
+    "text": "兵士の銀鱗ガントレット",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-shining-gauntlets.summary": {
+    "text": "トンネル遺物「吹雪と対峙する兵士」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-shining-gauntlets.body": {
+    "text": "トンネル遺物[[guard-of-wuthering-snow|吹雪と対峙する兵士]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-cast-iron-helmet.name": {
+    "text": "兵士の鉄製ヘルム",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-cast-iron-helmet.summary": {
+    "text": "トンネル遺物「吹雪と対峙する兵士」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-cast-iron-helmet.body": {
+    "text": "トンネル遺物[[guard-of-wuthering-snow|吹雪と対峙する兵士]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-silver-greaves.name": {
+    "text": "兵士の白銀グリーブ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-silver-greaves.summary": {
+    "text": "トンネル遺物「吹雪と対峙する兵士」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.guards-silver-greaves.body": {
+    "text": "トンネル遺物[[guard-of-wuthering-snow|吹雪と対峙する兵士]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -24985,6 +28171,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.polarization-receptor.name": {
+    "text": "偏光受容体",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.polarization-receptor.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.polarization-receptor.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★1）。補助資料によると、キャラはHPを1%失うごとに、防御力+0.40%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.variable-dice.name": {
     "text": "変数サイコロ",
     "sourceHash": null,
@@ -25215,6 +28419,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.poet-of-mourning-collapse.body": {
     "text": "[[cavern-of-corrosion]]・弦歌の路をクリアすると獲得できる[[relics]]の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sporangium.name": {
+    "text": "胞子嚢",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sporangium.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.sporangium.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、キャラがSPを1消費するたびに、さらにEPを3回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25507,6 +28729,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.tousled-detective.name": {
+    "text": "『ボサ頭探偵』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tousled-detective.summary": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.tousled-detective.body": {
+    "text": "模擬宇宙で獲得できる奇物の一つ。補助資料によると、「戦闘・スウォーム」、「イベント・スウォーム」、または「ボス・スウォーム」エリアに入るたび、上記種類のエリア内におけるキャラの与ダメージ+8%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.hoshiimo-puruppuru.name": {
     "text": "星芋ぷるっぷる",
     "sourceHash": null,
@@ -25521,6 +28761,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.hoshiimo-puruppuru.body": {
     "text": "秘技PTを2回復し、味方全体のHPを最大HPの15%ずつ消費する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.astral-ecology-school.name": {
+    "text": "星空生態学派",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.astral-ecology-school.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.astral-ecology-school.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★3）。補助資料によると、RPを100消費してスキルを発動できる。「知恵」の運命と臨界共鳴し、敵全体に少量の虚数属性ダメージを与え、最大HPが最も高い敵を他の敵と接続し、敵全体を「中枢リンク」状態にする。味方それぞれが最大EP50%分のEPを回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25759,6 +29017,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.mostly-harmful.name": {
+    "text": "『ほとんど有害』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mostly-harmful.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.mostly-harmful.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、キャラが追加攻撃ダメージを与える時、弱点撃破効率+35%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.fire-element.name": {
     "text": "炎属性",
     "sourceHash": null,
@@ -25791,6 +29067,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.flamespawn.body": {
     "text": "裂界造物の一種で、通常エネミー。弱点は物理・氷。炎属性への耐性と燃焼への抵抗を持つ。\\n\\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pale-fire.name": {
+    "text": "『仄暗い炎』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pale-fire.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.pale-fire.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★1）。補助資料によると、キャラの追加攻撃の会心率+26%。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26857,6 +30151,78 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.messengers-par-kool-sneakers.name": {
+    "text": "メッセンジャーのパルクールシューズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-par-kool-sneakers.summary": {
+    "text": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-par-kool-sneakers.body": {
+    "text": "トンネル遺物[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-transformative-arm.name": {
+    "text": "メッセンジャーの百変義手",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-transformative-arm.summary": {
+    "text": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-transformative-arm.body": {
+    "text": "トンネル遺物[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-holovisor.name": {
+    "text": "メッセンジャーのホログラフィーゴーグル",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-holovisor.summary": {
+    "text": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-holovisor.body": {
+    "text": "トンネル遺物[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-secret-satchel.name": {
+    "text": "メッセンジャーの密書ショルダーバッグ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-secret-satchel.summary": {
+    "text": "トンネル遺物「仮想空間を漫遊するメッセンジャー」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.messengers-secret-satchel.body": {
+    "text": "トンネル遺物[[messenger-traversing-hackerspace|仮想空間を漫遊するメッセンジャー]]のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせてセット効果を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.vanquished-flows-reticence.name": {
     "text": "滅流の沈黙",
     "sourceHash": null,
@@ -27195,6 +30561,42 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.the-fluffy-serialization-memorial-issue.body": {
     "text": "愉悦の運命のキャラクターが軌跡を強化する中位の素材。『青天航路もふもふ号』を連載している雑誌の記念号という体裁の品である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.imitation-transmitter-synthesis.name": {
+    "text": "模倣：神経伝達物質合成",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.imitation-transmitter-synthesis.summary": {
+    "text": "模擬宇宙で獲得できる「知恵」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.imitation-transmitter-synthesis.body": {
+    "text": "模擬宇宙で獲得できる「知恵」の運命の祝福（★2）。補助資料によると、キャラのEPが上限を超えた時、1超過するにつき、「缶詰の脳」を0.8%チャージする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.portrait-of-a-man-on-fire.name": {
+    "text": "『燃ゆる男の肖像』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.portrait-of-a-man-on-fire.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.portrait-of-a-man-on-fire.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、キャラが敵に「後味」ダメージを与える時、本来のダメージ60%分の、異なる属性の「後味」ダメージを1回与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28189,6 +31591,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.starward-demonhunt.name": {
+    "text": "妖星を討つ参連",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.starward-demonhunt.summary": {
+    "text": "模擬宇宙で獲得できる「巡狩」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.starward-demonhunt.body": {
+    "text": "模擬宇宙で獲得できる「巡狩」の運命の祝福（★2）。補助資料によると、キャラが攻撃を行った後、受けるダメージ-12%。この効果は最大で2層累積でき、攻撃を受けた後に解除される。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.lesser-sting.name": {
     "text": "幼蟄虫",
     "sourceHash": null,
@@ -28275,6 +31695,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yootontaihaishidearu.body": {
     "text": "本棚に収録される書物の一つ。補助資料では主制御部分で拾えるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-extra-persons-diary.name": {
+    "text": "余計者の日記",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-extra-persons-diary.summary": {
+    "text": "模擬宇宙で獲得できる「虚無」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.an-extra-persons-diary.body": {
+    "text": "模擬宇宙で獲得できる「虚無」の運命の祝福（★3）。補助資料によると、キャラが敵を弱点撃破した、または弱点撃破状態の敵に攻撃を行った後、その敵に「懐疑」を15層または3層付与する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28473,6 +31911,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.yorokobinokaori.body": {
     "text": "模擬宇宙で獲得できる奇物の一つ。補助資料では、エリアに入るたびに宇宙の欠片を50個消費してコンポーネントをランダムで1個獲得するとされる。入手方法は不可知域とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.slaughterhouse-no-4-rest-in-peace.name": {
+    "text": "『四番屠畜場・皆眠りて』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.slaughterhouse-no-4-rest-in-peace.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.slaughterhouse-no-4-rest-in-peace.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★3）。補助資料によると、キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力80%分の「後味」ダメージを1回与える。敵が弱点撃破状態の場合、さらにダメージを1回与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28707,6 +32163,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.rap-battle-voting-channel-opens.body": {
     "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。流浪者キャンプで開催される大会の宣伝ポスター。ラッパーが手がけた作品とみられる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exposed-brain-matter.name": {
+    "text": "裸脳質",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exposed-brain-matter.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.exposed-brain-matter.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★2）。補助資料によると、味方キャラの通常攻撃ダメージが隣接するランダムな敵単体に、本来のダメージ30%分のダメージを与える。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29197,6 +32671,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.aiden-gravitational-rainbow.name": {
+    "text": "『リルタ重力の虹』",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aiden-gravitational-rainbow.summary": {
+    "text": "模擬宇宙で獲得できる「愉悦」の祝福の一つ（★2）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.aiden-gravitational-rainbow.body": {
+    "text": "模擬宇宙で獲得できる「愉悦」の運命の祝福（★2）。補助資料によると、キャラが敵に追加攻撃を行った後、敵の行動順を12%遅延させる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.rin-entenmondou.name": {
     "text": "鱗淵天門冬",
     "sourceHash": null,
@@ -29251,6 +32743,24 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "term.hsr.boundary-density-expansion-group.name": {
+    "text": "臨界密度拡張群",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boundary-density-expansion-group.summary": {
+    "text": "模擬宇宙で獲得できる「壊滅」の祝福の一つ（★3）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.boundary-density-expansion-group.body": {
+    "text": "模擬宇宙で獲得できる「壊滅」の運命の祝福（★3）。補助資料によると、キャラが自身のHPを失う、または治癒するたびに、「戦意」を2層獲得する。この効果は攻撃を受けるたびに1回まで発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "term.hsr.meshing-cogs.name": {
     "text": "輪契",
     "sourceHash": null,
@@ -29265,6 +32775,24 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.meshing-cogs.body": {
     "text": "[[path|調和]]のキャラクターが効果を発動できる[[light-cone]]。装備者が攻撃するか攻撃を受けると、条件に応じて[[energy]]を回復できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scaled-wing.name": {
+    "text": "鱗翅",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scaled-wing.summary": {
+    "text": "模擬宇宙で獲得できる「繁殖」の祝福の一つ（★1）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.scaled-wing.body": {
+    "text": "模擬宇宙で獲得できる「繁殖」の運命の祝福（★1）。補助資料によると、キャラが通常攻撃を行った後、速度+16%、1ターン継続。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29463,6 +32991,78 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.hsr.leisha-and-mrs-trude-program.body": {
     "text": "本棚に収録される、[[jarilo-vi|ヤリーロ-VI]]の書物。ミュージカル『レイシャとトゥルーおばさん』のパンフレット。チケットを買うと無料でもらえる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-jester-garb.name": {
+    "text": "伶人のおどけた衣装",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-jester-garb.summary": {
+    "text": "トンネル遺物「星灯す夢芝居の伶人」の胴体の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-jester-garb.body": {
+    "text": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる胴体の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-vibrant-handfan.name": {
+    "text": "伶人のカラフルな扇子",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-vibrant-handfan.summary": {
+    "text": "トンネル遺物「星灯す夢芝居の伶人」の手部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-vibrant-handfan.body": {
+    "text": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる手部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-crescent-dance-boots.name": {
+    "text": "伶人のダンスシューズ",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-crescent-dance-boots.summary": {
+    "text": "トンネル遺物「星灯す夢芝居の伶人」の脚部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-crescent-dance-boots.body": {
+    "text": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる脚部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-weeping-masque.name": {
+    "text": "伶人の泣き顔仮面",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-weeping-masque.summary": {
+    "text": "トンネル遺物「星灯す夢芝居の伶人」の頭部の部位。",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "term.hsr.actors-weeping-masque.body": {
+    "text": "トンネル遺物「[[dreamlit-actor|星灯す夢芝居の伶人]]」のセットに含まれる頭部の部位。装備すると、ほかの部位と組み合わせて[[relic-set-effect|セット効果]]を発動できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
