@@ -87,6 +87,31 @@ describe("用語集の画面", () => {
     cleanup();
   });
 
+  it("用語が多いときは先頭150件だけを描き、「もっと見る」で続きを足す。検索は全件が対象", () => {
+    const many = Array.from({ length: 400 }, (_, i) => ({ id: `bulk-${String(i).padStart(3, "0")}`, category: "world", name: `大量用語${i}`, reading: "たいりょう", aliases: [], summary: `要約${i}` }));
+    indexOverride = () => ({ isLoading: false, isError: false, refetch: () => undefined, data: { schemaVersion: 1, contentRevision: "rev", language: "ja", game: "hsr", categories: dto.categories, entries: many, redirects: {} } });
+    renderAt("?game=hsr");
+    const list = () => within(screen.getByTestId("glossary-list")).getAllByRole("link");
+    expect(list()).toHaveLength(150);
+    expect(screen.getByText("400件")).toBeTruthy();
+    fireEvent.click(screen.getByTestId("glossary-show-more"));
+    expect(list()).toHaveLength(300);
+    fireEvent.click(screen.getByTestId("glossary-show-more"));
+    expect(list()).toHaveLength(400);
+    expect(screen.queryByTestId("glossary-show-more")).toBeNull();
+    fireEvent.change(screen.getByRole("textbox"), { target: { value: "大量用語399" } });
+    expect(list()).toHaveLength(1);
+  });
+
+  it("描画範囲の外の用語を選んでいても、一覧には残る", () => {
+    const many = Array.from({ length: 400 }, (_, i) => ({ id: `bulk-${String(i).padStart(3, "0")}`, category: "world", name: `大量用語${i}`, reading: "たいりょう", aliases: [], summary: `要約${i}` }));
+    indexOverride = () => ({ isLoading: false, isError: false, refetch: () => undefined, data: { schemaVersion: 1, contentRevision: "rev", language: "ja", game: "hsr", categories: dto.categories, entries: many, redirects: {} } });
+    renderAt("?game=hsr&term=bulk-250");
+    const links = within(screen.getByTestId("glossary-list")).getAllByRole("link");
+    expect(links).toHaveLength(251);
+    expect(links[250]!.getAttribute("aria-current")).toBe("true");
+  });
+
   it("ヘッダーに用語集が現在地として出て、一覧は五十音順のまま件数とカテゴリを示す", () => {
     renderAt("?game=hsr");
     const nav = within(screen.getByTestId("site-header")).getByRole("navigation", { name: "サイト内の移動" });

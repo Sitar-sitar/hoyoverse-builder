@@ -120,6 +120,17 @@ export const sources: SourceText[] = [
     "protectedTokens": []
   },
   {
+    "id": "ui.pages_Glossary.dictionary1.showMore",
+    "ja": "もっと見る（残り{count}件）",
+    "context": "pages_Glossary UI dictionary field showMore",
+    "audience": "public",
+    "placeholders": {
+      "count": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
     "id": "ui.pages_Glossary.dictionary1.loading",
     "ja": "用語集を読み込んでいます。",
     "context": "pages_Glossary UI dictionary field loading",
