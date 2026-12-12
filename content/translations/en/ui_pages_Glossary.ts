@@ -78,6 +78,12 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "ui.pages_Glossary.dictionary1.showMore": {
+    "text": "もっと見る（残り{count}件）",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
   "ui.pages_Glossary.dictionary1.loading": {
     "text": "用語集を読み込んでいます。",
     "sourceHash": null,

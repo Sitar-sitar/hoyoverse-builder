@@ -22,6 +22,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from "react"
 type GameId = "hsr" | "genshin" | "zzz";
 const ALL_GAMES: readonly GameId[] = ["hsr", "genshin", "zzz"];
 const AVAILABLE_GAMES = CONTENT_MANIFEST.glossaryGames as readonly GameId[];
+/** 一覧に一度に描く件数。全件（原神で2000件超）を描くと、初回表示と絞り込みのたびに重くなるため、段階的に増やす。 */
+const LIST_PAGE_SIZE = 150;
 
 const copyText = uiDictionary({
   eyebrow: "ui.pages_Glossary.dictionary1.eyebrow",
@@ -95,6 +97,7 @@ export default function Glossary() {
   const [keyword, setKeyword] = useState("");
   const [category, setCategory] = useState("all");
   const [revealed, setRevealed] = useState(false);
+  const [listLimit, setListLimit] = useState(LIST_PAGE_SIZE);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const focusPending = useRef(false);
 
@@ -167,6 +170,13 @@ export default function Glossary() {
 
   const normalized = normalizeSearchText(keyword);
   const entries = useMemo(() => (data?.entries ?? []).filter((entry) => (category === "all" || entry.category === category) && matches(entry, normalized)), [data, category, normalized]);
+  // 絞り込み条件やゲームが変わったら、先頭の件数に戻す。
+  useEffect(() => setListLimit(LIST_PAGE_SIZE), [game, category, normalized]);
+  // 選択中の用語が描画範囲の外にあっても、一覧からは消さない。
+  const selectedIndex = useMemo(() => (selectedId ? entries.findIndex((entry) => entry.id === selectedId || entry.id === data?.redirects[selectedId]) : -1), [entries, selectedId, data]);
+  const visibleLimit = Math.max(listLimit, selectedIndex + 1);
+  const visibleEntries = useMemo(() => entries.slice(0, visibleLimit), [entries, visibleLimit]);
+  const hiddenCount = entries.length - visibleEntries.length;
   const categoryLabel = useMemo(() => new Map((data?.categories ?? []).map((item) => [item.id, item.label])), [data]);
   const hrefFor = useCallback((id: string) => glossaryHref(game, id), [game]);
   const summaryFor = useCallback((id: string) => byId.get(id)?.summary, [byId]);
@@ -294,7 +304,7 @@ export default function Glossary() {
               <p className="detail-mono mt-4 text-[10px] text-stone-500">{uiFormat("ui.pages_Glossary.dictionary1.count", { count: entries.length }, language)}</p>
               {entries.length ? (
                 <ul className="mt-2 border-t border-stone-300" data-testid="glossary-list">
-                  {entries.map((entry) => (
+                  {visibleEntries.map((entry) => (
                     <li key={entry.id} className="border-b border-stone-200">
                       <a href={hrefFor(entry.id)} aria-current={entry.id === selectedId ? "true" : undefined} onClick={(event) => {
                         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -308,6 +318,11 @@ export default function Glossary() {
                   ))}
                 </ul>
               ) : <p className="mt-4 text-sm text-stone-600">{copy.noMatch}</p>}
+              {hiddenCount > 0 && (
+                <button type="button" data-testid="glossary-show-more" onClick={() => setListLimit(visibleLimit + LIST_PAGE_SIZE)} className="mt-3 min-h-10 w-full border border-stone-300 px-3 text-sm text-stone-700 hover:bg-stone-100">
+                  {uiFormat("ui.pages_Glossary.dictionary1.showMore", { count: hiddenCount }, language)}
+                </button>
+              )}
             </section>
             <section className={cn(resolvedId || missingTerm ? "block" : "hidden lg:block")}>{detail}</section>
           </div>
