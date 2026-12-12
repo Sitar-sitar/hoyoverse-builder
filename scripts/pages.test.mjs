@@ -98,6 +98,64 @@ test("reject maintenance, different revision, preview mismatch, CORS and RPC err
     )
   );
 });
+test("retry timeouts, network errors and 5xx, but not gate failures", async () => {
+  const plan = buildPlan(env).plans[1];
+  const revision = "a".repeat(40);
+  const health = {
+    ok: true,
+    revision,
+    maintenance: false,
+    migrationPreview: true,
+  };
+  const ok = body =>
+    new Response(JSON.stringify(body), {
+      headers: { "access-control-allow-origin": "https://sitar-sitar.github.io" },
+    });
+  const body = url =>
+    url.endsWith("health") ? health : { result: { data: { json: {} } } };
+  const sleeps = [];
+  const options = { sleep: async ms => void sleeps.push(ms) };
+  const failures = [
+    () => {
+      throw Object.assign(new Error("aborted"), { name: "TimeoutError" });
+    },
+    () => {
+      throw new TypeError("fetch failed");
+    },
+    () => new Response("", { status: 503 }),
+  ];
+  let calls = 0;
+  await verifyApi(
+    plan,
+    revision,
+    async url => (calls < 3 ? failures[calls++]() : ok(body(url))),
+    options
+  );
+  assert.deepEqual(sleeps, [10000, 10000, 10000]);
+  sleeps.length = 0;
+  await assert.rejects(
+    verifyApi(plan, revision, async () => new Response("", { status: 503 }), {
+      ...options,
+      attempts: 2,
+    }),
+    /API HTTP 503/
+  );
+  assert.equal(sleeps.length, 1);
+  sleeps.length = 0;
+  await assert.rejects(
+    verifyApi(
+      plan,
+      revision,
+      async url =>
+        ok(url.endsWith("health") ? { ...health, revision: "b".repeat(40) } : body(url)),
+      options
+    )
+  );
+  await assert.rejects(
+    verifyApi(plan, revision, async () => new Response("{}", { status: 404 }), options)
+  );
+  assert.equal(sleeps.length, 0);
+});
 test("redirect only exact known paths, strip query/fragment, and avoid loops", () => {
   for (const route of ROUTES)
     for (const suffix of ["", "/"]) {
