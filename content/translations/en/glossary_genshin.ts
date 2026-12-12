@@ -415,42 +415,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.azuregaze-crystal-eye.name": {
-    "text": "青空デメニギス",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.azuregaze-crystal-eye.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.azuregaze-crystal-eye.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ナド・クライ水域でよく見かける、水晶のように透き通った頭を持った、目立つ魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.greenwave-sunfish.name": {
-    "text": "青波マンボウ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.greenwave-sunfish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.greenwave-sunfish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、温厚な性格をした、平たい中型の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.aobunazai.name": {
     "text": "青ブナ材",
     "sourceHash": null,
@@ -465,24 +429,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.aobunazai.body": {
     "text": "調度品の製作に使う木材。スネージナヤで伐採できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blue-mountain-spoonbill.name": {
-    "text": "アオヤマヘラサギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blue-mountain-spoonbill.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blue-mountain-spoonbill.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、大きな声で鳴く水鳥で、繊細な青い羽毛を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -505,24 +451,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.red-tailed-weasel.name": {
-    "text": "赤尾イタチ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.red-tailed-weasel.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.red-tailed-weasel.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、器用で細長い、いたずら好きのトラブルメーカーとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.city-of-gold.name": {
     "text": "赤金の廃城",
     "sourceHash": null,
@@ -537,42 +465,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.city-of-gold.body": {
     "text": "[[sumeru|スメール]]の祈聖秘境で、聖遺物「[[desert-pavilion-chronicle|砂上の楼閣の史話]]」「[[flower-of-paradise-lost|楽園の絶花]]」が入手でき、推奨元素は風である。地脈異常では拡散反応を起こすとチーム全員の風元素ダメージが50%上がる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.redbill-pelican.name": {
-    "text": "赤喙ペリカン",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.redbill-pelican.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.redbill-pelican.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、河川や湖沼などの広い水系に生息する鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-red-mane-boar.name": {
-    "text": "赤毛イノシシ・古種",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-red-mane-boar.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-red-mane-boar.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、赤みを帯びたたてがみを持つ、比較的体が大きい古代のイノシシとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -685,24 +577,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.red-bellied-plover.name": {
-    "text": "アカハラチドリ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.red-bellied-plover.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.red-bellied-plover.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、スネージナヤの小型の鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.akahikinikuesa.name": {
     "text": "赤挽肉餌",
     "sourceHash": null,
@@ -717,24 +591,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.akahikinikuesa.body": {
     "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.red-finned-unagi.name": {
-    "text": "赤鰭陸ウナギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.red-finned-unagi.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.red-finned-unagi.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、細長い、水陸両生の魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -1945,42 +1801,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.bubbly-seahorse.name": {
-    "text": "アワアワタツノコ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.bubbly-seahorse.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.bubbly-seahorse.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.angelic-sea-hare.name": {
-    "text": "アンジェリックアプリシア",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.angelic-sea-hare.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.angelic-sea-hare.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.dark-iron-sword.name": {
     "text": "暗鉄剣",
     "sourceHash": null,
@@ -2179,78 +1999,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.iktomisaurus-chick.name": {
-    "text": "イクトミ仔竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-chick.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-chick.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼いイクトミ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus.name": {
-    "text": "イクトミ竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、「霊覚」状態に入る能力を持つ唯一の竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-warrior-icy-tidebearer.name": {
-    "text": "イクトミ竜戦士・寒流を運ぶ者",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-warrior-icy-tidebearer.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-warrior-icy-tidebearer.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-warrior-cryocrystal-cannon.name": {
-    "text": "イクトミ竜戦士・氷晶の砲手",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-warrior-cryocrystal-cannon.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iktomisaurus-warrior-cryocrystal-cannon.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.ishisurouto.name": {
     "text": "石素人",
     "sourceHash": null,
@@ -2265,24 +2013,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ishisurouto.body": {
     "text": "石素人は、ゲーム内の図鑑で読める書籍コレクションの一つ。石を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lapis-glede.name": {
-    "text": "石鳶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lapis-glede.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lapis-glede.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、鋭い目を持つ孤高な鷹とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -3241,78 +2971,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.volkodlak-sharpshooter.name": {
-    "text": "ヴァルコドラクの狙撃手",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-sharpshooter.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-sharpshooter.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、スネージナヤの数ある異怪の獣の中でも、比較的小柄で敏捷な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-basher.name": {
-    "text": "ヴァルコドラクの打撃手",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-basher.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-basher.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、スネージナヤの数ある異怪の獣の中でも、比較的屈強な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-lobber.name": {
-    "text": "ヴァルコドラクの投擲手",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-lobber.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-lobber.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、スネージナヤの数ある異怪の獣の中でも、比較的屈強な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-raider.name": {
-    "text": "ヴァルコドラクの略奪手",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-raider.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.volkodlak-raider.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、スネージナヤの数ある異怪の獣の中でも、比較的小柄で敏捷な部類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.valberry.name": {
     "text": "ヴァルベリー",
     "sourceHash": null,
@@ -4231,24 +3889,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.thick-feathered-ruffed-pheasant.name": {
-    "text": "エリマキキジ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.thick-feathered-ruffed-pheasant.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.thick-feathered-ruffed-pheasant.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、ナタに生息する中型の鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.elton-trench.name": {
     "text": "エルトン海溝",
     "sourceHash": null,
@@ -4623,24 +4263,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.enshentovishappu-iwa.body": {
     "text": "エンシェントヴィシャップ・岩は、岩元素の力を帯びた古いヴィシャップで、璃月に現れるフィールドボス。倒した後に現れる花から天然樹脂を消費して、キャラクターの育成素材などの報酬を受け取れる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pyro-crystalfly.name": {
-    "text": "炎晶蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pyro-crystalfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pyro-crystalfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、空中に漂う炎元素粒子が集まってできた、純粋な元素からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -5217,24 +4839,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ocean-circuit-judge.body": {
     "text": "[[fontaine|フォンテーヌ]]の地方伝説で、水中のエリナスの頭部の近くに現れる重甲ヤドカニである。回転体当たりや弾の打ち返しによるカウンターなど、鉄皮の子爵と同様の戦い方をする。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-soarer-knight.name": {
-    "text": "大空の羽騎士",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-soarer-knight.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-soarer-knight.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、双翼を持ち、空中を飛行できる風の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6265,24 +5869,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.puffin.name": {
-    "text": "ガケツノメドリ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.puffin.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.puffin.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、鮮やかなオレンジ色のくちばしと水かきを持った、白黒のタキシードを着たような色の小さな鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.kage-ni-shizumu-maboroshi.name": {
     "text": "影に沈む幻",
     "sourceHash": null,
@@ -6387,24 +5973,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kazandaioutokagenuihari.body": {
     "text": "火山大王と陰縫いの針は、ゲーム内の図鑑で読める書籍コレクションの一つ。火山大王と陰縫いの針を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fanged-zealot.name": {
-    "text": "牙獣の狂信者",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fanged-zealot.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fanged-zealot.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、血に秘められた力をより多く受け継ぎ、極めて強くなった異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -6585,24 +6153,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.anemo-treasure-compass.body": {
     "text": "使用するとモンドで近くの宝箱の位置へ案内する。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.windvigil-angler-gull.name": {
-    "text": "風乗りカモメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.windvigil-angler-gull.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.windvigil-angler-gull.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、モンドに生息する中型の鳥で、灰白と金色の入り混じった風切羽を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7165,24 +6715,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.electro-cicin.name": {
-    "text": "雷蛍",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.electro-cicin.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.electro-cicin.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、雷元素をわずかに導く小さな生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.prayers-for-wisdom.name": {
     "text": "雷祭りの人",
     "sourceHash": null,
@@ -7251,24 +6783,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vision.body": {
     "text": "[[teyvat]]において、人間の[[element|元素]]を操る力は神の目となって現れると公式の開発者説明で語られている。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.masked-weasel.name": {
-    "text": "仮面イタチ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.masked-weasel.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.masked-weasel.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、細身で機敏ないたずらっ子とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -7791,24 +7305,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ornamental-fish.body": {
     "text": "[[fishing]]で獲得できる魚の一種。霊沼雲池で飼育できる。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.geo-crystalfly.name": {
-    "text": "岩晶蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.geo-crystalfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.geo-crystalfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、空中に漂う岩元素粒子が集まってできた、純粋な元素からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8353,24 +7849,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.phony-phlogiston-unihornfish.name": {
-    "text": "疑似燃素ツノ魚",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.phony-phlogiston-unihornfish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.phony-phlogiston-unihornfish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、一本角を持つユニークな魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.die-heilige-sinfonie.name": {
     "text": "祈聖シンフォニー",
     "sourceHash": null,
@@ -8461,24 +7939,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.severelk.name": {
-    "text": "北ヘラジカ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.severelk.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.severelk.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、背が高く温厚な動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.neatly-placed-books.name": {
     "text": "きちんと置かれた本",
     "sourceHash": null,
@@ -8493,24 +7953,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.neatly-placed-books.body": {
     "text": "原神 Wiki*の屋内調度品ページで器物に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lucklight-fly.name": {
-    "text": "吉光虫",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lucklight-fly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lucklight-fly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、層岩巨淵の地下にある奇石のエネルギーを吸収し、微かな光を放つ無害な生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -8619,24 +8061,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kinoko-spore.body": {
     "text": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「キノコンの胞子」「キノコンの蛍胞子」「キノコンの晶胞子」の3段階があり、キノコンを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shroomboar.name": {
-    "text": "キノシシ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shroomboar.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shroomboar.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、雨林に生息するイノシシとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9523,24 +8947,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.jadestone-turtle.name": {
-    "text": "玉璜ガメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.jadestone-turtle.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.jadestone-turtle.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、分厚い甲羅を持つ爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.far-north-birch-corner-counter.name": {
     "text": "極北樺のコーナーカウンター",
     "sourceHash": null,
@@ -9609,24 +9015,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.serpents-cave.body": {
     "text": "巨蛇岩穴は[[the-chasm-underground-mines|層岩巨淵・地下鉱区]]にある小地域である。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.malachitin-lumibug.name": {
-    "text": "玉光虫",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.malachitin-lumibug.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.malachitin-lumibug.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、玉の中に残る微弱なエネルギーを摂取して生命を維持する珍しい生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -9879,24 +9267,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gilded-chest.body": {
     "text": "ニコのオリジナル料理。材料はキノコ、獣肉、塩、豆腐。食べると、スタミナを130回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.golden-loach.name": {
-    "text": "金サンショウウオ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.golden-loach.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.golden-loach.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、伝説の宝玉を吐き出す淡水両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10243,24 +9613,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.qucusaurus-chick.name": {
-    "text": "クク仔竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.qucusaurus-chick.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.qucusaurus-chick.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼いクク竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.wolfhook.name": {
     "text": "ググプラム",
     "sourceHash": null,
@@ -10293,24 +9645,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.gugupuramu-no-juusu.body": {
     "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.qucusaurus.name": {
-    "text": "クク竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.qucusaurus.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.qucusaurus.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、大きくしなやかな翼を持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -10585,24 +9919,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.long-necked-rhino.name": {
-    "text": "クビナガライノ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.long-necked-rhino.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.long-necked-rhino.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、ナタに生息する、大きな身体を持つ獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.kubinashinokokuitao.name": {
     "text": "首無しのコクイタオ",
     "sourceHash": null,
@@ -10657,24 +9973,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.lord-of-the-hidden-depths-whisperer-of.name": {
-    "text": "昏き魘夢の主",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lord-of-the-hidden-depths-whisperer-of.summary": {
-    "text": "アビスに分類されるボス敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.lord-of-the-hidden-depths-whisperer-of.body": {
-    "text": "魔物図鑑でアビスに分類されるボスの敵。補助資料では、暗闇の裂け目からこちらの世界を窺う、アビスの魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.abyssal-bounty.name": {
     "text": "「暗き淵の獲物」",
     "sourceHash": null,
@@ -10707,42 +10005,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kuriimu.body": {
     "text": "牛乳から分離させた脂肪分で、食材加工で得られる材料。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chestnut-goat.name": {
-    "text": "栗皮ヤギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chestnut-goat.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chestnut-goat.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、光を放つ角と模様を除けば、テイワット大陸の他の地域で生息している羊と変わらないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.crystal-beetle.name": {
-    "text": "クリスタルビートル",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.crystal-beetle.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.crystal-beetle.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、活発な甲虫とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11049,24 +10311,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kuwasu.body": {
     "text": "チーム全員の攻撃力を300秒間114上げる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cerulean-doppeldrake.name": {
-    "text": "群青リュウノコ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cerulean-doppeldrake.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cerulean-doppeldrake.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、龍の末裔と噂される大型魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11413,24 +10657,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.winged-warrior-skymaster.name": {
-    "text": "結羽の勇士・空を統べる者",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-warrior-skymaster.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-warrior-skymaster.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、崖の上から来た勇士であり、険しい山々を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.winged-warrior-skysoarer.name": {
     "text": "結羽の勇士・空を舞う者",
     "sourceHash": null,
@@ -11445,24 +10671,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.winged-warrior-skysoarer.body": {
     "text": "崖の上から来た、険しい山々を見回る[[natlan|ナタ]]の部族の守護者。武器より自分の手を信じて戦い、軽やかな身のこなしが特徴とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-warrior-feathershedder.name": {
-    "text": "結羽の勇士・羽を削ぐ者",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-warrior-feathershedder.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-warrior-feathershedder.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、崖の上から来た勇士であり、険しい山々を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11535,78 +10743,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lunar-crystallize.body": {
     "text": "[[crystallize]]に関連する月反応。一部キャラクターはチーム内でこの反応を発動させられる。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonfin.name": {
-    "text": "月光魚",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonfin.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonfin.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、漆黒の海で明かりを放つ珍しいチョウチョウウオとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-jellyfish.name": {
-    "text": "月光クラゲ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-jellyfish.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-jellyfish.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、極めてシンプルな構造の原始生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-frostfin-whale.name": {
-    "text": "月光フロストフィンイルカ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-frostfin-whale.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-frostfin-whale.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、クーヴァキの影響を受けて変化した不思議な水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonlight-snowfin.name": {
-    "text": "ゲッコウマルウオ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonlight-snowfin.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonlight-snowfin.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、全身が丸みを帯びたスネージナヤの魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -11859,24 +10995,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.qiankun-mora-meat.body": {
     "text": "凝光のオリジナル料理。材料は獣肉、小麦粉。食べると、選んだキャラクターを復活させ、HP上限の10%を回復し、さらにHPを150回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sternshield-crab.name": {
-    "text": "堅盾重甲ヤドカニ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sternshield-crab.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sternshield-crab.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、巻貝や貝殻の中に住んでいるカニとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -12583,96 +11701,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.chimeric-armored-beast.name": {
-    "text": "合成獣・アーマービースト",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-armored-beast.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-armored-beast.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土でかつて盛んに行われていた生物錬金術の産物である、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-winged-elephant.name": {
-    "text": "合成獣・ウィングエレファント",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-winged-elephant.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-winged-elephant.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土でかつて盛んに行われていた生物錬金術の産物である、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-crocohoof.name": {
-    "text": "合成獣・クロコダイルビースト",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-crocohoof.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-crocohoof.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土の上でかつて盛んだった生物錬金の産物、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-skorp.name": {
-    "text": "合成獣・スコーピオンテイル",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-skorp.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-skorp.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、生物錬金の産物であり、非常に特殊な形態をした合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-burrowbeast.name": {
-    "text": "合成獣・バロウビースト",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-burrowbeast.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-burrowbeast.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、凍土でかつて盛んに行われていた生物錬金術の産物である、異種合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.synthetic-beast-flugel-leve.name": {
     "text": "合成獣・フリューゲルレーヴェ",
     "sourceHash": null,
@@ -12687,24 +11715,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.synthetic-beast-flugel-leve.body": {
     "text": "雷と風を使うフィールドBOSSで、Ver.7.0にて実装された。スレトモロスクから北西、あるいはザーリャ駅から南西に歩いた先におり、近くにワープポイントがある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-horned-bear.name": {
-    "text": "合成獣・ホーンベア",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-horned-bear.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chimeric-horned-bear.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、生物錬金術の産物であり、非常に特殊な成型を遂げた合成獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13123,42 +12133,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.glacial-warden.name": {
-    "text": "氷の番人",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.glacial-warden.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.glacial-warden.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、氷雪の中、愛のために生まれた雪の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.glaciomancer.name": {
-    "text": "氷の秘法師",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.glaciomancer.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.glaciomancer.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、氷雪の中、愛のために生まれた雪の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.cryo-specter.name": {
     "text": "氷フライム",
     "sourceHash": null,
@@ -13173,24 +12147,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.cryo-specter.body": {
     "text": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cryo-cicin.name": {
-    "text": "氷蛍",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cryo-cicin.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cryo-cicin.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、氷元素をわずかに導く小さな生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -13771,24 +12727,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.atapetra-conch.name": {
-    "text": "古代シーマイマイ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.atapetra-conch.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.atapetra-conch.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、ヘルメットのような形をしたホラガイとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.kodaishu-kachikachi-nezumi.name": {
     "text": "古代種・カチカチネズミ",
     "sourceHash": null,
@@ -13911,24 +12849,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.pine-amber.body": {
     "text": "ナド・クライで採集できる地域特産の樹脂の宝石。かつて一帯を覆った巨木の樹脂が結晶になったものとされる。厄影の沼地などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.amber-hunting-hound.name": {
-    "text": "琥珀ハウンド",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.amber-hunting-hound.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.amber-hunting-hound.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、人間の最良の友とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14077,42 +12997,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.koholasaur-whelp.name": {
-    "text": "コホラ仔竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.koholasaur-whelp.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.koholasaur-whelp.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼いコホラ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.koholasaurus.name": {
-    "text": "コホラ竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.koholasaurus.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.koholasaurus.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、丈夫なヒレと長いしっぽを持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.koholasaurus-warrior-reefsplitter.name": {
     "text": "コホラ竜戦士·裂礁のガトリング",
     "sourceHash": null,
@@ -14235,24 +13119,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.kome-manjuu.body": {
     "text": "米まんじゅうは回復系の通常料理で、美味しい品質では選択したキャラのHP上限の10%を回復し、さらにHPを1200回復する。材料は米x1と馬尾x1で、レシピは璃月港の「万民堂」で購入できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.common-axehead-fish.name": {
-    "text": "コモンアックスフィッシュ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.common-axehead-fish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.common-axehead-fish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ユニークな形をした魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -14613,24 +13479,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.logging-valley.body": {
     "text": "採樵の谷は[[the-chasm|層岩巨淵]]にある小地域である。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.veggie-mauler-shark.name": {
-    "text": "サイショクゲキオコザメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.veggie-mauler-shark.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.veggie-mauler-shark.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ナド・クライ水域を泳ぐハンターであり、凶暴な肉食魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15175,24 +14023,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.pseudoshark-unihornfish.name": {
-    "text": "サメモドキツノ魚",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pseudoshark-unihornfish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pseudoshark-unihornfish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、一本角を持つユニークな魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.samosa.name": {
     "text": "サモサ",
     "sourceHash": null,
@@ -15387,24 +14217,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sango-pearl.body": {
     "text": "[[inazuma]]で採れる育成素材。海祇島では珊瑚の上などに見つかる。珊瑚宮心海やゴローの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.coral-butterfly.name": {
-    "text": "珊瑚蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.coral-butterfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.coral-butterfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、珊瑚王蟲が渡りをするときの形態とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -15625,24 +14437,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.shaleshell.name": {
-    "text": "シェールガメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shaleshell.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shaleshell.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、山体や鉱洞の中に生息する、分厚い甲殻を持った爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.shemari-no-kage.name": {
     "text": "シェマリの陰",
     "sourceHash": null,
@@ -15769,24 +14563,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.magma-rapidfighting-fish.name": {
-    "text": "熾岩の闘流魚",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.magma-rapidfighting-fish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.magma-rapidfighting-fish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、名前に「魚」と入っているが、魚ではなく中型の両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.encompassing-gladness.name": {
     "text": "四喜円満",
     "sourceHash": null,
@@ -15819,24 +14595,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.porcelain-precept-vase.body": {
     "text": "原神 Wiki*の屋内調度品ページで盆栽に分類される調度品である。塵歌壺の邸宅内に配置して室内を装飾できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.violetgold-angler-gull.name": {
-    "text": "紫金オオズグロカモメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.violetgold-angler-gull.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.violetgold-angler-gull.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、フォンテーヌに生息する中型の鳥類で、紫金色の交じった風切羽を持っているとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16071,24 +14829,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.veiled-cloudchaser-frostnight-scion.body": {
     "text": "元素生命「霜夜の継霊者」のうち、高濃度の風元素にさらされて進化した形態。地上にほとんど足跡を残さず、風に乗る者とも呼ばれる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.foliar-swift-wayob-manifestation.name": {
-    "text": "疾葉·大霊の化身",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.foliar-swift-wayob-manifestation.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.foliar-swift-wayob-manifestation.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、部族「懸木の民」が信仰し崇拝する「大霊」は、トーテムと夜魂の力を借りて地上に顕現する存在であるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -16831,132 +15571,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.radiant-moonfly.name": {
-    "text": "集光の幻月蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-moonfly.summary": {
-    "text": "異種の魔獣に分類されるボス敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-moonfly.body": {
-    "text": "魔物図鑑で異種の魔獣に分類されるボスの敵。補助資料では、月下で舞う蝶のような姿をした魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-antelope.name": {
-    "text": "集光の幻羊",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-antelope.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-antelope.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-moongecko.name": {
-    "text": "集光の月ヤモリ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-moongecko.summary": {
-    "text": "異種の魔獣に分類されるボス敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-moongecko.body": {
-    "text": "魔物図鑑で異種の魔獣に分類されるボスの敵。補助資料では、月光を慕う古の魔物、岩層の深くに棲むヤモリとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-bladehorn.name": {
-    "text": "集光のブレイドライノ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-bladehorn.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-bladehorn.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-lunapod.name": {
-    "text": "集光の螺旋蛸",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-lunapod.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-lunapod.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-glacial-wolf.name": {
-    "text": "集光の凛狼",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-glacial-wolf.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.radiant-glacial-wolf.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、長い間古き月の力に浸されて独特な生態へと進化した魔獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.armored-crab.name": {
-    "text": "重甲ヤドカニ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.armored-crab.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.armored-crab.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、巻貝や貝殻の中に住んでいるカニとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.jukotsu-ramen.name": {
     "text": "獣骨ラーメン",
     "sourceHash": null,
@@ -17137,24 +15751,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.ancient-scarlet-plume-finch.name": {
-    "text": "朱羽ヤマガラ・古種",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-scarlet-plume-finch.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-scarlet-plume-finch.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、羽が炎のように見える古代種のヤマガラとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.landcruiser-battleship.name": {
     "text": "重量級陸巡艦「バトルシップ」",
     "sourceHash": null,
@@ -17299,24 +15895,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.rugged-elder-leshy.name": {
-    "text": "宿老の樹霊",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.rugged-elder-leshy.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.rugged-elder-leshy.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、林野に生息する木の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.shugosha-daten.name": {
     "text": "守護者・堕天",
     "sourceHash": null,
@@ -17349,24 +15927,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.defenders-will.body": {
     "text": "2セット効果で防御力が30%上がる[[artifact|聖遺物]]セット。4セット効果では、チーム内の自身のキャラクターの元素タイプが1種類ある毎に、自身にその元素の耐性が30%付く。注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hunters-ray.name": {
-    "text": "狩猟刀エイ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hunters-ray.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hunters-ray.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水刃を放つことができるエイとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17497,24 +16057,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.dualblaze-longplume-ibis.name": {
-    "text": "照羽トキ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dualblaze-longplume-ibis.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dualblaze-longplume-ibis.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、細長い翼を持った、威厳ある鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.majestic-hooked-beak.name": {
     "text": "茸王の鉤状のくちばし",
     "sourceHash": null,
@@ -17565,24 +16107,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.crystal-marrow.body": {
     "text": "[[inazuma]]で採れる育成素材。ヤシオリ島の大蛇の骨の周辺などで採集できる。早柚やアーロイの突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.kristall-bug.name": {
-    "text": "晶鉱虫",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.kristall-bug.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.kristall-bug.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、鉱洞付近でよく見られる甲虫とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -17875,24 +16399,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.cacaua-goat.name": {
-    "text": "ショコアトルヤギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cacaua-goat.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cacaua-goat.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、テイワット大陸の各地に生息する動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.beginners-wish.name": {
     "text": "初心者応援祈願",
     "sourceHash": null,
@@ -18073,24 +16579,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.tenebrous-mimiflora.name": {
-    "text": "深遠なるミミックフローラ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tenebrous-mimiflora.summary": {
-    "text": "アビスに分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tenebrous-mimiflora.body": {
-    "text": "魔物図鑑でアビスに分類される精鋭の敵。補助資料では、深邃暗晦の歪んだ異界からこの世に降臨したアビスの魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.sacred-sakura-cleansing-summary.name": {
     "text": "神櫻大祓要略",
     "sourceHash": null,
@@ -18105,24 +16593,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.sacred-sakura-cleansing-summary.body": {
     "text": "神櫻大祓に関する情報が書かれた任務アイテムで、神社の朱印のようなものが押されたページがある。Fandomの他言語表では日本語読みが Shin'ou Ooharae Youryaku と示されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.deep-sea-unagi.name": {
-    "text": "深海ウナギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.deep-sea-unagi.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.deep-sea-unagi.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、細長い、水陸両生の魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18267,60 +16737,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.vermillion-hereafter.body": {
     "text": "2セット効果で攻撃力+18%。4セット効果では、元素爆発を発動すると「潜光」を得て攻撃力+8%。HPを失うたびに攻撃力がさらに+10%、最大4回まで重なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-seeker.name": {
-    "text": "迅疾の勇士·シーカー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-seeker.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-seeker.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、懸木の里から来た勇士であり、森の渓谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-armed-courier.name": {
-    "text": "迅疾の勇士·重刃の伝達使",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-armed-courier.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-armed-courier.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、懸木の里から来た勇士であり、森の渓谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-storm-scout.name": {
-    "text": "迅疾の勇士·ストームスカウト",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-storm-scout.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.swiftstep-storm-scout.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、懸木の里から来た勇士であり、森の渓谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -18847,24 +17263,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.marrow-lizard.name": {
-    "text": "髄喰いトカゲ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.marrow-lizard.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.marrow-lizard.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、頭にとげが生えた小さなトカゲ、陰の多い草むらによく出現するとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.suikeitarupa.name": {
     "text": "水形タルパ",
     "sourceHash": null,
@@ -19131,24 +17529,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.suishouen.body": {
     "text": "水晶のような輝きと複雑な模様を持つグッピー類の魚。釣りで獲得でき、食材加工に使えるほか、各地の釣り協会でアイテムと交換できる場合がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hydro-crystalfly.name": {
-    "text": "水晶蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hydro-crystalfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hydro-crystalfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、空中に漂う水元素粒子が集まってできた、純粋な元素からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -19621,24 +18001,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.morozhound.name": {
-    "text": "スノーハウンド",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.morozhound.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.morozhound.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、人類の最高の友達とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.sunoopopurazai.name": {
     "text": "スノーポプラ材",
     "sourceHash": null,
@@ -19765,24 +18127,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.spinocrocodile.name": {
-    "text": "スピノクロコ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spinocrocodile.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spinocrocodile.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、太古の昔から沼と湖に生息している生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.birch-steamed-pork-ribs.name": {
     "text": "スペアリブの樺蒸し",
     "sourceHash": null,
@@ -19873,24 +18217,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.violet-ibis.name": {
-    "text": "スミレトキ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.violet-ibis.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.violet-ibis.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、広い翼と細い脚を持つ高貴優雅な鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.sumeru.name": {
     "text": "スメール",
     "sourceHash": null,
@@ -19977,24 +18303,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.slime-condensate.body": {
     "text": "キャラクターの突破素材や[[talent|天賦]]素材で、モンスター枠として使われる素材の系統。「[[slime|スライム]]の液体」「スライムの分泌物」「スライムのピュレ」の3段階があり、スライムを倒すと入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.slate-umbrellafinch.name": {
-    "text": "スレートカサガラ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.slate-umbrellafinch.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.slate-umbrellafinch.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、丸々とした体型の小鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -20701,24 +19009,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.sunny-loach.name": {
-    "text": "晴天サンショウウオ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sunny-loach.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sunny-loach.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、伝説の宝玉を吐き出す淡水両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.apprentices-notes.name": {
     "text": "生徒ノート",
     "sourceHash": null,
@@ -20877,24 +19167,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.starconch.body": {
     "text": "[[liyue]]で採れる育成素材。海岸の砂浜で拾える貝殻。タルタリヤや夜蘭の突破に使う。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.bluethunder-weasel.name": {
-    "text": "青雷イタチ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.bluethunder-weasel.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.bluethunder-weasel.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、層岩巨淵の坑道や洞窟の奥深くでみられる、地下に生息する賢いイタチの仲間とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -22123,24 +20395,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.dendro-crystalfly.name": {
-    "text": "草晶蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dendro-crystalfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dendro-crystalfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、空中に漂う草元素粒子が集まってできた、純粋な元素からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.beryl-conch.name": {
     "text": "蒼晶螺",
     "sourceHash": null,
@@ -22407,24 +20661,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.verdant-dew.body": {
     "text": "[[lunar-bloom|月開花]]反応を起こした後にチームへ提供される資源で、最大で3滴まで蓄えられる。一部のキャラクターは草露を消費したり天賦の特性を利用したりして、月開花反応ダメージを与えるなどの効果を発揮する。使い道はキャラクターによって異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.voywolf-hunter.name": {
-    "text": "蒼狼の追跡者",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.voywolf-hunter.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.voywolf-hunter.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、血に秘められた力をより多く受け継ぎ、極めて強くなった異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23127,42 +21363,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.takenoko.body": {
     "text": "料理や製作に関係する素材。野外で採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusk-sunfish.name": {
-    "text": "黄昏マンボウ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusk-sunfish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusk-sunfish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、温厚な性格をした、平たい中型の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusky-goat.name": {
-    "text": "黄昏ヤギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusky-goat.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusky-goat.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、光を放つ角と模様を除けば、テイワット大陸の他の地域で生息している羊と変わらないとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -23905,24 +22105,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.cherubic-sea-hare.name": {
-    "text": "チェルビックアプリシア",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cherubic-sea-hare.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cherubic-sea-hare.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、アンジェリックアプリシアの成体後の形態とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.fillet-blade.name": {
     "text": "チ虎魚の刀",
     "sourceHash": null,
@@ -24229,24 +22411,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.brownwing-falcon.name": {
-    "text": "茶羽鷹",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.brownwing-falcon.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.brownwing-falcon.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、鋭い目を持つ孤高な鷹とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.central-laboratory-ruins.name": {
     "text": "中央実験室跡地",
     "sourceHash": null,
@@ -24441,42 +22605,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.forged-sand-interrogator.body": {
     "text": "峡谷から来た、琉晶の山や川を見回る[[natlan|ナタ]]の部族の守護者。強烈な打撃を放つ棍棒を持ち、戦わない時は岩を砕いて宝石などを探している。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.forged-sand-shieldbreaker.name": {
-    "text": "鋳砂の勇士·シールドブレイカー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.forged-sand-shieldbreaker.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.forged-sand-shieldbreaker.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、峡谷から来た勇士であり、琉晶の山や川を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.forged-sand-javelineer.name": {
-    "text": "鋳砂の勇士·ジャベリニア",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.forged-sand-javelineer.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.forged-sand-javelineer.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、峡谷から来た勇士であり、琉晶の山や川を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -25255,24 +23383,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.moonglow-firefly.name": {
-    "text": "月蛍",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-firefly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.moonglow-firefly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、ナド・クライでよく見られる奇妙な生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.tsuki-wo-tsumugu-yoru-no-uta.name": {
     "text": "月を紡ぐ夜の歌",
     "sourceHash": null,
@@ -25305,24 +23415,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hymn-of-gathered-flame.body": {
     "text": "マーヴィカのオリジナル料理。材料は玉ねぎ、ジャガイモ、魚肉、グレインの実。食べると、チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中は自分のキャラクターにだけ効果がある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.rimehorn-deer.name": {
-    "text": "ツノシカ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.rimehorn-deer.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.rimehorn-deer.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、大きくて大人しい動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -26047,42 +24139,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.tepetlisaur-whelp.name": {
-    "text": "テペトル仔竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tepetlisaur-whelp.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tepetlisaur-whelp.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼いテペトル竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tepetlisaurus.name": {
-    "text": "テペトル竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tepetlisaurus.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tepetlisaurus.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、テペトル竜は、ドリルのような角と強靭な爪を持ち、山石や固体燃素の中を掘り進むことができるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.tepetlisaurus-warrior-rockbreaker-blade.name": {
     "text": "テペトル竜戦士·砕岩のブレード",
     "sourceHash": null,
@@ -26493,24 +24549,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.worldspan-fern.body": {
     "text": "週ボス「アペプのオアシス守護者」の報酬で得られる蕨の素材。アペプの体内のオアシスで摘んだ一本の蕨である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tent-tortoise.name": {
-    "text": "テントガメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tent-tortoise.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tent-tortoise.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、厚い甲羅を持つ爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -27343,24 +25381,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.chestnut-hunting-hound.name": {
-    "text": "栃栗ハウンド",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chestnut-hunting-hound.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chestnut-hunting-hound.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、人間の最良の友とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.twin-nephrite.name": {
     "text": "特級の宝玉",
     "sourceHash": null,
@@ -27505,24 +25525,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.flying-serpent.name": {
-    "text": "トビヘビ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flying-serpent.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flying-serpent.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、ある程度の浮遊ができる爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.tobaketsuzuku.name": {
     "text": "扉に通ずる対局",
     "sourceHash": null,
@@ -27555,24 +25557,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.tomato.body": {
     "text": "雑貨屋で買える真っ赤な果実で、甘酸っぱい汁を持つ食材。料理や合成、鍛造などの用途に使うため、探索のついでに集めておくと役立つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-firewalker-spoonbill.name": {
-    "text": "トモシビヘラサギ・古種",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-firewalker-spoonbill.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-firewalker-spoonbill.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、液体燃素の上で自由自在に泳ぐことができる鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28041,24 +26025,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.long-nights-oath.body": {
     "text": "2セット効果で落下攻撃ダメージが上昇する。4セット効果は落下攻撃、重撃または元素スキルが命中すると、落下攻撃を強化する効果を獲得する。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.long-eared-striker.name": {
-    "text": "長耳のストライカー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.long-eared-striker.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.long-eared-striker.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、普段は細い体をマントの下に隠し、密かに行動する異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28657,24 +26623,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.neon-mauler-shark.name": {
-    "text": "ネオンゲキオコザメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.neon-mauler-shark.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.neon-mauler-shark.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ナド・クライ水域を泳ぐハンターであり、凶暴な肉食魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.sunny-morning-sleep-in.name": {
     "text": "寝正月の初晴",
     "sourceHash": null,
@@ -28725,24 +26673,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.burning.body": {
     "text": "草元素と炎元素が接触すると発生する[[elemental-reaction|元素反応]]で、持続的に炎元素ダメージを与える。燃焼中は炎元素が付着し続けるため、草元素を追加で付着させると燃焼時間を延ばせる。燃えている敵や地面の草に密着すると味方もダメージを受ける点に注意がいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.phlogiston-aphid.name": {
-    "text": "燃素ミツムシ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.phlogiston-aphid.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.phlogiston-aphid.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、燃素を愛し炎の周りを舞い踊る不思議な生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -28945,60 +26875,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.blunthorn-rhino.name": {
-    "text": "ノロツノライノ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blunthorn-rhino.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blunthorn-rhino.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、ナタに生息するクビナガライノの近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.leisurely-otter.name": {
-    "text": "ノンビリラッコ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.leisurely-otter.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.leisurely-otter.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、水中に生息する珍しい生物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.burgundy-umbrellafinch.name": {
-    "text": "バーガンディカサガラ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.burgundy-umbrellafinch.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.burgundy-umbrellafinch.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、丸々とした体型の小鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.paato-dou-furyui.name": {
     "text": "パート・ドゥ・フリュイ",
     "sourceHash": null,
@@ -29013,24 +26889,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.paato-dou-furyui.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷NPCルイ」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blazing-axehead-fish.name": {
-    "text": "バーニングアックスフィッシュ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blazing-axehead-fish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.blazing-axehead-fish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ユニークな形をした魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29067,24 +26925,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.haabesuto-buun.body": {
     "text": "星4の料理。レシピの入手方法として「「豊穣の邦」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pale-furred-wolf.name": {
-    "text": "灰青オオカミ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pale-furred-wolf.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.pale-furred-wolf.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、北方の凍土のように厳かで凛々しい、荒野と森を駆け巡るハンターとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -29139,24 +26979,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dew-of-repudiation.body": {
     "text": "無相の水が落とすキャラクター育成素材。無相の水が凝縮した後に残る水玉で、他を強く拒む性質を持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.charcoal-snowfin.name": {
-    "text": "ハイマルウオ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.charcoal-snowfin.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.charcoal-snowfin.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、全身が丸みを帯びたスネージナヤの魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -30385,42 +28207,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.halberd-crest-bird.name": {
-    "text": "ハルバード·サイチョウ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.halberd-crest-bird.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.halberd-crest-bird.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、ナタに生息する中型の鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-halberd-knight.name": {
-    "text": "ハルバードの羽騎士",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-halberd-knight.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.winged-halberd-knight.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、双翼を持ち、空中を飛行できる風の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.caesareum-palace.name": {
     "text": "パレス・カエサレウム",
     "sourceHash": null,
@@ -30871,24 +28657,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.thornback-gecko.name": {
-    "text": "ヒカリトゲヤモリ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.thornback-gecko.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.thornback-gecko.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、身軽なヤモリとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.lightless-mass.name": {
     "text": "光なき一塊",
     "sourceHash": null,
@@ -31083,24 +28851,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.secret-source-automaton-hunter-seeker.body": {
     "text": "古代遺跡での採取作業のために作られたとされる機械。サンプルの捕獲や収集が主な目的で、戦闘機能は基礎的なものにとどまる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.secret-source-scout-sweeper.name": {
-    "text": "秘源装置・スカウトスイーパー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.secret-source-scout-sweeper.summary": {
-    "text": "生物図鑑で魚類の項目に載る小型の装置。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.secret-source-scout-sweeper.body": {
-    "text": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、魚のような形をした、機敏に動く小型の機械とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -31411,24 +29161,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.ledobug.name": {
-    "text": "氷魂虫",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ledobug.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ledobug.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、鉱洞付近でよく見られる羽虫とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.shimoyo-no-keireisha-hyosho.name": {
     "text": "霜夜の継霊者・氷晶",
     "sourceHash": null,
@@ -31443,24 +29175,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.shimoyo-no-keireisha-hyosho.body": {
     "text": "霜夜の継霊者は霜月の加護のもとで生まれたとされる元素生命で、馬のような強靭な四肢を持ち、[[nod-krai|ナド・クライ]]全域や霜月に現れる。氷晶は氷の玉や氷柱で攻撃し、「薄闇」状態は同元素の攻撃や月反応でゲージを溜めると解除できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cryo-crystalfly.name": {
-    "text": "氷晶蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cryo-crystalfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cryo-crystalfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、空中に漂う氷元素粒子が集まってできた、純粋な元素からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -31555,24 +29269,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.flatcrest-fulmar.name": {
-    "text": "平冠フルマカモメ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flatcrest-fulmar.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flatcrest-fulmar.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、フォンテーヌに生息する大型の海鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.piramida.name": {
     "text": "ピラミダ",
     "sourceHash": null,
@@ -31641,24 +29337,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.pirikara-mushi-manjuu.body": {
     "text": "ピリ辛蒸し饅頭は星4の通常料理で、レシピはイベント「韶光撫月」で入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.viridian-fantail-pigeon.name": {
-    "text": "ビリジアンクジャクバト",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.viridian-fantail-pigeon.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.viridian-fantail-pigeon.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、ビリジアンクジャクバトはハトと同属の近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -32959,24 +30637,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.anemo-crystalfly.name": {
-    "text": "風晶蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.anemo-crystalfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.anemo-crystalfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、空中に漂う風元素粒子が集まってできた、純粋な元素からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.fuushokuweneto.name": {
     "text": "風蝕ウェネト",
     "sourceHash": null,
@@ -33063,24 +30723,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fuujin-hyuttsupotto.body": {
     "text": "モンドの「望風海角」で会話してレシピを入手できる冒険系の料理。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.boot-weasel.name": {
-    "text": "ブーツイタチ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.boot-weasel.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.boot-weasel.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、器用で細長い、いたずら好きのトラブルメーカーとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -33535,24 +31177,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.adorned-unagi.name": {
-    "text": "藤紋陸ウナギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.adorned-unagi.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.adorned-unagi.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、細長い、水陸両生の魚類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.pushupanouta.name": {
     "text": "プシュパの歌",
     "sourceHash": null,
@@ -33697,24 +31321,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.flowfire-bird.name": {
-    "text": "浮燃ペンギン",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowfire-bird.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowfire-bird.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、二足歩行はできるが、飛ぶことはできない変わった鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.messenger.name": {
     "text": "文使い",
     "sourceHash": null,
@@ -33765,24 +31371,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fumetsu-no-fukusanbutsu.body": {
     "text": "炎と物理を使うフィールドBOSSで、Ver.7.0にて実装された。スネージナヤ・セントラルステーションの西を下った先にある洞窟の中にいる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.floating-ray.name": {
-    "text": "浮遊エイ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.floating-ray.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.floating-ray.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、非常に珍しい、空中を浮遊する生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -33877,24 +31465,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.flying-squirrel.name": {
-    "text": "フライングモモンガ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flying-squirrel.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flying-squirrel.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、独特な身体構造を持つ小型獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.furawaa-berii-kyandi.name": {
     "text": "フラワーベリーキャンディ",
     "sourceHash": null,
@@ -33927,24 +31497,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.furikasse-dou-puure.body": {
     "text": "星3の料理。レシピの入手方法として「フォンテーヌ廷「ホテル・ドゥボール」」が案内されている。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iridescent-starbloom-fish.name": {
-    "text": "プリズムスターフィッシュ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iridescent-starbloom-fish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.iridescent-starbloom-fish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、スネージナヤの水域を泳ぐ特殊な魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -33985,24 +31537,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.flowcurrent-bird.name": {
-    "text": "浮流ペンギン",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowcurrent-bird.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowcurrent-bird.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、二足歩行はできるが、飛ぶことはできない変わった鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.furui-shokan.name": {
     "text": "古い書巻",
     "sourceHash": null,
@@ -34017,24 +31551,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.furui-shokan.body": {
     "text": "世界任務「如是霊光一切示現」の完了後イベントで扱われる古い文献である。スケプティック団に代々伝わるものとされ、古く難解な文章のため内容を読み解きにくい。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frostpetal-starbloom-fish.name": {
-    "text": "ブルースターフィッシュ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frostpetal-starbloom-fish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frostpetal-starbloom-fish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、スネージナヤの水域を泳ぐ特殊な魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -34255,42 +31771,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.frosted-axehead-fish.name": {
-    "text": "フロストアックスフィッシュ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frosted-axehead-fish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frosted-axehead-fish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ユニークな形をした魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frostfin-whale.name": {
-    "text": "フロストフィンイルカ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frostfin-whale.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.frostfin-whale.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ほとんどの生き物にとって、フロストフィンイルカは凶暴な捕食者だが、人間に対しては違うとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.frostfairy-flower.name": {
     "text": "フロストフラワー",
     "sourceHash": null,
@@ -34395,24 +31875,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.lighter-than-air-pancake.body": {
     "text": "ノエルのオリジナル料理。材料はラズベリー、鳥の卵、小麦粉。食べると、選んだキャラクターを復活させ、HP上限の15%を回復し、さらにHPを550回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluff-fleece-goat.name": {
-    "text": "フワフワヤギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluff-fleece-goat.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluff-fleece-goat.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、テイワット大陸の各地に生息する動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -35065,24 +32527,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.hat-jellyfish.name": {
-    "text": "ボウシクラゲ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hat-jellyfish.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hat-jellyfish.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.lucky-snow-delight.name": {
     "text": "豊穣瑞雪餅",
     "sourceHash": null,
@@ -35151,60 +32595,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.wangshu-inn.body": {
     "text": "望舒旅館は荻花洲の高台に建つ大きな旅館。旅人の休憩所であると同時に、璃月の防衛拠点の一面も持つ。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.golden-weasel-thief.name": {
-    "text": "宝盗イタチ·黄金",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.golden-weasel-thief.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.golden-weasel-thief.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、神出鬼没な怪盗とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.amateur-weasel-thief.name": {
-    "text": "宝盗イタチ·新米",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.amateur-weasel-thief.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.amateur-weasel-thief.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、神出鬼没な怪盗とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hoarder-weasel-thief.name": {
-    "text": "宝盗イタチ·中堅",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hoarder-weasel-thief.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hoarder-weasel-thief.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、神出鬼没な怪盗とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -36433,24 +33823,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.white-sumpter-beast.name": {
-    "text": "ホワイト駄獣",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.white-sumpter-beast.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.white-sumpter-beast.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、白い体毛を持つ四足歩行の動物で、スメール駄獣の遠い親戚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.howaitoberii.name": {
     "text": "ホワイトベリー",
     "sourceHash": null,
@@ -36591,24 +33963,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.maaweotogenshairei.body": {
     "text": "マーウェと幻写霊は、ゲーム内の図鑑で読める書籍コレクションの一つ。マーウェと幻写霊を題材とする物語として紹介されている。各地の書店や建物、任務の報酬などで巻を集めて読み進める。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tiny-ironquill.name": {
-    "text": "マイクロカチカチネズミ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tiny-ironquill.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tiny-ironquill.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、かつて氷に閉ざされたことで、古代の血脈を留めることになったモコモコネズミとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -36789,24 +34143,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.makujou-kokushoku-jikkenshitsu.body": {
     "text": "幕状黒色物質収容実験室は[[yuugetsu-no-umi|遊月の海]]にある小地域である。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.furnace-shell-mountain-weasel.name": {
-    "text": "マグマイタチ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.furnace-shell-mountain-weasel.summary": {
-    "text": "異種の魔獣に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.furnace-shell-mountain-weasel.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される精鋭の敵。補助資料では、外界から隔絶された特殊な燃素環境で生息しているがために、特殊な姿を持つ古代種のイタチとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -37113,24 +34449,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.musk-reef.body": {
     "text": "マスク礁は[[galesong-hill|風唸りの丘]]にある小地域である。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.magenta-fantail-pigeon.name": {
-    "text": "マゼンタクジャクバト",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.magenta-fantail-pigeon.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.magenta-fantail-pigeon.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、マゼンタクジャクバトはハトと同属の近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -37585,24 +34903,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.ball-octopus.name": {
-    "text": "マンマルタコ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ball-octopus.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ball-octopus.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水弾を発射して狩りをする水生動物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.miitosoosurazania.name": {
     "text": "ミートソースラザニア",
     "sourceHash": null,
@@ -37797,24 +35097,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hydro-specter.body": {
     "text": "高濃度の元素から生まれ、空を浮遊する元素生物フライムの一種。ダメージを受けると怒りが蓄積し、満タンになると爆発する。注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hydro-cicin.name": {
-    "text": "水蛍",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hydro-cicin.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.hydro-cicin.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、水元素をわずかに導く小さな生き物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -38773,24 +36055,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.glittergray-hunting-hound.name": {
-    "text": "明灰ハウンド",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.glittergray-hunting-hound.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.glittergray-hunting-hound.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、人間の最良の友とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.brightcrown-canyon.name": {
     "text": "明冠峡谷",
     "sourceHash": null,
@@ -38859,24 +36123,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fullmoon-egg.body": {
     "text": "明月の玉子は星3の通常料理で、レシピは璃月港の「新月軒」で購入できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusk-bird.name": {
-    "text": "暝彩鳥",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusk-bird.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.dusk-bird.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、スメールの森に生息している鳥類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -39007,78 +36253,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.maintenance-mek-gold-leader.name": {
-    "text": "メンテマシナリー·黄金統率型",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-gold-leader.summary": {
-    "text": "生物図鑑で魚類の項目に載る小型の装置。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-gold-leader.body": {
-    "text": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-initial-configuration.name": {
-    "text": "メンテマシナリー·基礎能力型",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-initial-configuration.summary": {
-    "text": "生物図鑑で魚類の項目に載る小型の装置。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-initial-configuration.body": {
-    "text": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-water-body-cleaner.name": {
-    "text": "メンテマシナリー·水域清掃員",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-water-body-cleaner.summary": {
-    "text": "生物図鑑で魚類の項目に載る小型の装置。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-water-body-cleaner.body": {
-    "text": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-situation-controller.name": {
-    "text": "メンテマシナリー·態勢制御者",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-situation-controller.summary": {
-    "text": "生物図鑑で魚類の項目に載る小型の装置。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-situation-controller.body": {
-    "text": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.mentemashinariinosenkoutsurie.name": {
     "text": "メンテマシナリーの閃光釣り餌",
     "sourceHash": null,
@@ -39093,24 +36267,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.mentemashinariinosenkoutsurie.body": {
     "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-platinum-collection.name": {
-    "text": "メンテマシナリー·白金秘蔵型",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-platinum-collection.summary": {
-    "text": "生物図鑑で魚類の項目に載る小型の装置。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.maintenance-mek-platinum-collection.body": {
-    "text": "生物図鑑の魚類の項目に載る小型の装置。補助資料では、水中活動を行うクロックワークを助け、その稼働率を上げるために開発されたコンパクトな補助装置とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -39187,60 +36343,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.ferocious-warrior-grappler.name": {
-    "text": "猛進の勇士・グラップラー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-grappler.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-grappler.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、平原出身の戦士で、金色の田んぼを巡回する部族の守衛とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-human-ram.name": {
-    "text": "猛進の勇士・スマッシャー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-human-ram.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-human-ram.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、平原出身の戦士で、金色の田んぼを巡回する部族の守衛とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-wrestler.name": {
-    "text": "猛進の勇士・マイティガイ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-wrestler.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ferocious-warrior-wrestler.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、平原出身の戦士で、金色の田んぼを巡回する部族の守衛とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.crimson-witch-of-flames.name": {
     "text": "燃え盛る炎の魔女",
     "sourceHash": null,
@@ -39255,78 +36357,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.crimson-witch-of-flames.body": {
     "text": "[[artifact]]のセットの一つ。2セット効果は炎元素ダメージを強化する。4セット効果はセットごとに異なる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.alpaca.name": {
-    "text": "モコモコ駄獣",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.alpaca.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.alpaca.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、モコモコの四足獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluffahog.name": {
-    "text": "モコモコネズミ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluffahog.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluffahog.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、全身に棘がびっしりと生えた獣だが、腹部だけはとても柔らかいとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chic-badger.name": {
-    "text": "モサモサアナグマ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chic-badger.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.chic-badger.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、肩の上から下に伸びる二本の長い飾り毛にちなんで、モサモサアナグマと命名されたとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shaggy-sumpter-beast.name": {
-    "text": "モジャモジャ駄獣",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shaggy-sumpter-beast.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.shaggy-sumpter-beast.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、駄獣は人類の友達とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -39381,24 +36411,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.deep-fried-doublecrisp.body": {
     "text": "柔らかさと歯ごたえを両立させた、璃月の名物料理。材料は獣肉、鳥肉。食べると、チーム全員の会心率+6%〜12%、継続時間300秒。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fuzzbadger.name": {
-    "text": "モフモフアナグマ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fuzzbadger.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fuzzbadger.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、スネージナヤ内陸に生息する動物で、モサモサアナグマの近縁種とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -40177,24 +37189,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.fisher-of-hidden-depths.name": {
-    "text": "闇の漁師",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fisher-of-hidden-depths.summary": {
-    "text": "アビスに分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fisher-of-hidden-depths.body": {
-    "text": "魔物図鑑でアビスに分類される精鋭の敵。補助資料では、暗黒の裂け目を抜けて、異界から侵入してきたアビスの魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.yummy-yum-cha.name": {
     "text": "飲茶しようぜ！",
     "sourceHash": null,
@@ -40501,24 +37495,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.snow-weasel.name": {
-    "text": "雪隠れのイタチ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.snow-weasel.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.snow-weasel.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、器用で細長い、いたずら好きのトラブルメーカーとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.wings-of-concealing-snow.name": {
     "text": "雪隠れの翼",
     "sourceHash": null,
@@ -40551,24 +37527,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.snowrealm-okroshkas.body": {
     "text": "雪国スープは星3の通常料理で、レシピは「古獣の氷原」の精巧な宝箱から入手できる。効果や材料の詳細は、原神 Wiki*の料理ページのレシピ一覧で確認できた範囲に限られる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.polyarbear.name": {
-    "text": "ユキグマ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.polyarbear.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.polyarbear.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、極寒の環境下でも生存できる動物で、巨大な体と分厚い毛を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -40609,24 +37567,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.snowboar.name": {
-    "text": "雪のイノシシ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.snowboar.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.snowboar.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、極寒の地に住むイノシシは、暖かい地域の同種より厚い毛皮を持つとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.yukinokimi.name": {
     "text": "雪ノ君",
     "sourceHash": null,
@@ -40645,24 +37585,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.cream-snowfin.name": {
-    "text": "ユキマルウオ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cream-snowfin.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.cream-snowfin.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、全身が丸みを帯びたスネージナヤの魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.rust.name": {
     "text": "弓蔵",
     "sourceHash": null,
@@ -40677,42 +37599,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rust.body": {
     "text": "Ver.7.2 第1期の武器イベント[[wish|祈願]]「神鋳賦形」で出現確率アップの対象になった。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.yumkasaur-whelp.name": {
-    "text": "ユムカ仔竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.yumkasaur-whelp.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.yumkasaur-whelp.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼いユムカ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.yumkasaurus.name": {
-    "text": "ユムカ竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.yumkasaurus.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.yumkasaurus.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、強靭な後腿とふわふわのしっぽを持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -40879,42 +37765,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.eroding-avatar-of-lava.name": {
-    "text": "溶岩の像·土蝕者",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.eroding-avatar-of-lava.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.eroding-avatar-of-lava.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、熱を吸収し続けなければ活動状態を維持できない特異な魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluid-avatar-of-lava.name": {
-    "text": "溶岩の像·流燃体",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluid-avatar-of-lava.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.fluid-avatar-of-lava.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、熱を吸収し続けなければ活動状態を維持できない特異な魔物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.mt-yougou.name": {
     "text": "影向山",
     "sourceHash": null,
@@ -41005,24 +37855,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.bake-danuki.name": {
-    "text": "妖狸",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.bake-danuki.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.bake-danuki.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、気ままな性格で、神出鬼没な狸とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.wings-of-leisurely-moments.name": {
     "text": "余暇の翼",
     "sourceHash": null,
@@ -41095,24 +37927,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.nightgaze-crystal-eye.name": {
-    "text": "夜色デメニギス",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nightgaze-crystal-eye.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nightgaze-crystal-eye.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、ナド・クライ水域でよく見かける、水晶のように透き通った頭を持った、目立つ魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.chatter-of-joyful-nights.name": {
     "text": "「夜の歓談」",
     "sourceHash": null,
@@ -41127,24 +37941,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.chatter-of-joyful-nights.body": {
     "text": "ダリアのオリジナル料理。材料はミント、ラズベリー、ジャガイモ、エビのむき身。食べると、選んだキャラクターのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nochhornowl.name": {
-    "text": "ヨルミミズク",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nochhornowl.summary": {
-    "text": "生物図鑑で鳥類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.nochhornowl.body": {
-    "text": "生物図鑑に載る野生生物（鳥類）。補助資料では、スネージナヤに生息する鳥とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -41239,24 +38035,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.electro-crystalfly.name": {
-    "text": "雷晶蝶",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.electro-crystalfly.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.electro-crystalfly.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、空中に漂う雷元素粒子が集まってできた、純粋な元素からなる生命体とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.electroculus.name": {
     "text": "雷神の瞳",
     "sourceHash": null,
@@ -41289,78 +38067,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.storm-beads.body": {
     "text": "雷音権現が落とすキャラクター育成素材。雷音権現が残す、電気を秘めた数珠である。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaur-whelp.name": {
-    "text": "ライノ仔竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaur-whelp.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaur-whelp.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、幼いライノ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus.name": {
-    "text": "ライノ竜",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、火山周辺の野原を素早く駆け回る、硬い頭骨と強靭な体を持つ竜とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus-warrior-skybreaker.name": {
-    "text": "ライノ竜戦士・破空の響動",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus-warrior-skybreaker.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus-warrior-skybreaker.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、肥沃な土地に生まれ育ち、武勇が認められて竜冠を授かった逞しい戦士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus-warrior-spiritlight-chaser.name": {
-    "text": "ライノ竜戦士・霊明の追縛",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus-warrior-spiritlight-chaser.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.tatankasaurus-warrior-spiritlight-chaser.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、肥沃な土地に生まれ育ち、武勇が認められて竜冠を授かった逞しい戦士とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -41433,42 +38139,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.fading-twilight.body": {
     "text": "Lv.90の基礎攻撃力は565。同レベルで[[energy-recharge]]を30.6%伸ばせる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sunset-loach.name": {
-    "text": "落日サンショウウオ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sunset-loach.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.sunset-loach.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、伝説の宝玉を吐き出す淡水両生類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.desert-sumpter-beast.name": {
-    "text": "ラクラク駄獣",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.desert-sumpter-beast.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.desert-sumpter-beast.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、駄獣は人類の友達とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -41941,24 +38611,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.rishboland-tiger.name": {
-    "text": "リシュボラン虎",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.rishboland-tiger.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.rishboland-tiger.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、林に生息する猛獣で、森の王者でもあるとされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.ideal-circumstance.name": {
     "text": "「理想的状況」",
     "sourceHash": null,
@@ -42103,42 +38755,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.ancient-glazeback-turtle.name": {
-    "text": "琉彩ガメ・古種",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-glazeback-turtle.summary": {
-    "text": "生物図鑑で獣類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ancient-glazeback-turtle.body": {
-    "text": "生物図鑑に載る野生生物（獣類）。補助資料では、固体燃素結晶が背中の甲羅に堆積している爬虫類とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.quicksand-eel.name": {
-    "text": "流砂ウナギ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.quicksand-eel.summary": {
-    "text": "生物図鑑に載る野生生物の一つ。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.quicksand-eel.body": {
-    "text": "生物図鑑に載る野生生物。補助資料では、細長い両生類の魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.dragon-beard-noodles.name": {
     "text": "龍髭麺",
     "sourceHash": null,
@@ -42171,42 +38787,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.ryusho-no-shimyaku.body": {
     "text": "硫晶の支脈は[[tequemecan-valley|テケメカンの谷]]にある小地域である。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowing-blade-grease-saw.name": {
-    "text": "流刃の勇士·グリースソウ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowing-blade-grease-saw.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowing-blade-grease-saw.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、流泉の源から来た勇士であり、水域と岸辺を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowing-blade-harpoon-thrower.name": {
-    "text": "流刃の勇士·ジャベリックスロワー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowing-blade-harpoon-thrower.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.flowing-blade-harpoon-thrower.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、流泉の源から来た勇士であり、水域と岸辺を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -42297,24 +38877,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.dracolite.body": {
     "text": "ナタで採集できる地域特産の赤い晶石。燃素の多い場所に沈殿した物質が固まったもので、鱗のような形と大きなエネルギーを持つ。アトクパンの大地などで採集できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.domain-keeper.name": {
-    "text": "領域の番人",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.domain-keeper.summary": {
-    "text": "自律装置に分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.domain-keeper.body": {
-    "text": "魔物図鑑で自律装置に分類される精鋭の敵。補助資料では、原初の大いなる者から溢れ出た影の造物とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -42567,24 +39129,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.rinretsu-dairei-no-keshin.body": {
     "text": "大霊の化身は[[natlan|ナタ]]のトーテムを通じて顕現するワヨブの化身で、理性や意思疎通はなく防御機能を持つ。「試練の刻」ではパーティのエネルギーを没収し白いシールドを展開し、凛烈は試練の攻撃が4種類ある。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.channel-contact.name": {
-    "text": "ルートコネクター",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.channel-contact.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.channel-contact.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、ハンドキャノンを木の幹に偽装した狡猾な異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -42859,60 +39403,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.spiritspeaker-warrior-determinator.name": {
-    "text": "霊覚の勇士・掌意師",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-determinator.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-determinator.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士であり、霧に覆われた峡谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-psychokinetic.name": {
-    "text": "霊覚の勇士・念力師",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-psychokinetic.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-psychokinetic.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士であり、霧に覆われた峡谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-contemplator.name": {
-    "text": "霊覚の勇士・冥思師",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-contemplator.summary": {
-    "text": "その他人間勢力に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.spiritspeaker-warrior-contemplator.body": {
-    "text": "魔物図鑑でその他人間勢力に分類される敵。補助資料では、謎煙の中から来た勇士であり、霧に覆われた峡谷を巡回する部族の守護者とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.lingju-pass.name": {
     "text": "霊矩関",
     "sourceHash": null,
@@ -43093,24 +39583,6 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
-  "term.genshin.leomastiff-guard.name": {
-    "text": "レオマスティフ・ガード",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.leomastiff-guard.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.leomastiff-guard.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、普段は少し気だるげに見える犬類氏族の異怪の獣とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
   "term.genshin.seasoned-hunters-bow.name": {
     "text": "歴戦の狩猟弓",
     "sourceHash": null,
@@ -43233,24 +39705,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.hypostyle-desert.body": {
     "text": "列柱砂原は[[sumeru|スメール]]の砂漠地域。古代王キングデシェレトの遺跡やピラミッドが点在する。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ruby-starbloom-fish.name": {
-    "text": "レッドスターフィッシュ",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ruby-starbloom-fish.summary": {
-    "text": "生物図鑑で魚類に分類される野生生物。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.ruby-starbloom-fish.body": {
-    "text": "生物図鑑に載る野生生物（魚類）。補助資料では、スネージナヤの水域を泳ぐ特殊な魚とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -43665,60 +40119,6 @@ export const records: Record<string, TranslationRecord> = {
   },
   "term.genshin.waamunogijie.body": {
     "text": "釣りに使う餌。合成で入手できる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.wilderness-hunter.name": {
-    "text": "ワイルド・マッドウォーリアー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.wilderness-hunter.summary": {
-    "text": "アビスに分類される精鋭敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.wilderness-hunter.body": {
-    "text": "魔物図鑑でアビスに分類される精鋭の敵。補助資料では、漆黒の謎の霧と共に、荒野の凍土を彷徨う亡霊とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.wilderness-exile.name": {
-    "text": "ワイルド・ワンダラー",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.wilderness-exile.summary": {
-    "text": "アビスに分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.wilderness-exile.body": {
-    "text": "魔物図鑑でアビスに分類される敵。補助資料では、漆黒の謎の霧と共に、荒野の凍土を彷徨う亡霊とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.juvenile-tree-segment.name": {
-    "text": "若枝の木霊",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.juvenile-tree-segment.summary": {
-    "text": "異種の魔獣に分類される敵。",
-    "sourceHash": null,
-    "origin": "legacy",
-    "review": "pending"
-  },
-  "term.genshin.juvenile-tree-segment.body": {
-    "text": "魔物図鑑で異種の魔獣に分類される敵。補助資料では、林野に生息する木の精とされる。\n\n注：説明の一部は公式資料との照合が未了です（要確認）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
