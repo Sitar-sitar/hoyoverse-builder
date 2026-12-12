@@ -1,5 +1,9 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id":"guide.glossary.20261212.title","ja":"用語集の関連情報を追加","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261212.summary","ja":"書物の関連キャラクターと、用語どうしの関連を追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
+  {"id":"guide.glossary.20261212.change","ja":"スターレイルの書物13件に関連キャラクターを、ゼンレスゾーンゼロと原神の用語14件に関連用語を追加しました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["13","14"]},
+  {"id":"guide.glossary.20261212.rationale","ja":"書物の書き手や、イベントと称号のつながりをたどりやすくするため。","context":"用語集の追加更新 rationale","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261211b.title","ja":"用語集に600件を追加","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261211b.summary","ja":"崩壊：スターレイル・原神・ゼンレスゾーンゼロの用語を200件ずつ追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["200"]},
   {"id":"guide.glossary.20261211b.change","ja":"書物・料理・敵・イベント・称号など600件を追加し、収録数はスターレイル1668件、原神2237件、ゼンレスゾーンゼロ1432件になりました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["600","1668","2237","1432"]},
