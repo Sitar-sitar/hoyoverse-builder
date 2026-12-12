@@ -66,21 +66,56 @@ export function buildPlan(env) {
   return { mode, plans };
 }
 
-export async function verifyApi(plan, revision, fetcher = fetch) {
+const transient = error =>
+  error?.transient === true ||
+  error?.name === "TimeoutError" ||
+  error?.name === "AbortError" ||
+  error instanceof TypeError;
+
+export async function verifyApi(
+  plan,
+  revision,
+  fetcher = fetch,
+  {
+    attempts = 4,
+    delayMs = 10000,
+    sleep = ms => new Promise(resolve => setTimeout(resolve, ms)),
+  } = {}
+) {
   if (!/^[a-f0-9]{40}$/.test(revision ?? ""))
     throw new Error("A full release SHA is required");
-  const request = async endpoint => {
+  const fetchOnce = async endpoint => {
     const response = await fetcher(`${plan.api}${endpoint}`, {
       headers: { Origin: origin },
       redirect: "error",
       signal: AbortSignal.timeout(15000),
     });
+    if (response.status >= 500)
+      throw Object.assign(new Error(`API HTTP ${response.status}`), {
+        transient: true,
+      });
     if (
       !response.ok ||
       response.headers.get("access-control-allow-origin") !== origin
     )
       throw new Error("API HTTP/CORS gate failed");
     return response.json();
+  };
+  // A freshly deployed API can be slow or briefly unavailable on its first
+  // requests, so timeouts, network errors and 5xx are retried; gate failures
+  // (revision, maintenance, CORS, RPC errors) fail at once.
+  const request = async endpoint => {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        return await fetchOnce(endpoint);
+      } catch (error) {
+        if (!transient(error) || attempt >= attempts) throw error;
+        console.warn(
+          `API ${endpoint} attempt ${attempt}/${attempts} failed (${error.message}); retrying`
+        );
+        await sleep(delayMs);
+      }
+    }
   };
   const health = await request("/api/health");
   if (
