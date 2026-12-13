@@ -7,7 +7,7 @@
 - **種別**: 修正設計書
 - **対象バージョン**: 採番なし（実装ログの次 Phase で採番）
 - **前提コミット**: `bb26886`（origin/main、PR #296 で PR #295 を取り消した版、5,337語）。測定用の 5,937語データは `08dd7e0`（PR #295 のマージコミット。2026-12-13 に `d871971` から訂正。`d871971` は 5,337語）
-- **ステータス**: 承認済み（2026-12-13 利用者承認、段階1から実装）。**2026-12-13 追記の段階2b・2c（§1.6・§3.5・§4.5・§4.6・§6 PR 3・§7.2・§8.5・§9.1）は設計レビュー待ち。未確定事項 U-9〜U-15 は 2026-12-13 に利用者が推奨案で確定**（段階1・2・3の承認済み内容は、段階3の測定版の定義〔§7.2 の H・I〕と PR 番号を除き変えていない）
+- **ステータス**: 承認済み（2026-12-13 利用者承認、段階2b・2c から実装）。段階1・2は本番反映済み、段階3は段階2b・2c の後。2026-12-13 追記の段階2b・2c（§1.6・§3.5・§4.5・§4.6・§6 PR 3・§7.2・§8.5・§9.1）は、U-9〜U-15 を利用者が推奨案で確定し、設計レビュー（[設計レビュー_本番APIのメモリ不足OOMKilled対策_段階2b・2c_2026-12-13.md](設計レビュー_本番APIのメモリ不足OOMKilled対策_段階2b・2c_2026-12-13.md)、APPROVE）の指摘 m-1〜m-4・N-1〜N-4 を全件反映した（段階1・2・3の承認済み内容は、段階3の測定版の定義〔§7.2 の H・I〕と PR 番号を除き変えていない）
 - **関連**: 設計レビュー [設計レビュー_本番APIのメモリ不足OOMKilled対策_2026-12-13.md](設計レビュー_本番APIのメモリ不足OOMKilled対策_2026-12-13.md)（ラウンド1 REQUEST_CHANGES。指摘はすべて反映済み、変更履歴参照）/ [修正設計書_セキュリティ残課題P2P3_2026-10-20.md](修正設計書_セキュリティ残課題P2P3_2026-10-20.md)（§5.2 最悪時メモリ予算・U-6）/ [実装ログ.md](実装ログ.md)（2026-10-21 U-6）/ [northflank-production.md](northflank-production.md) / [運用管理台帳_Northflank設定_2026-10-05.md](運用管理台帳_Northflank設定_2026-10-05.md) / [実装設計書_ゲーム内用語集の基盤_2026-11-15.md](実装設計書_ゲーム内用語集の基盤_2026-11-15.md) / [修正設計書_運用安定化と保守性改善_2026-10-19.md](修正設計書_運用安定化と保守性改善_2026-10-19.md)（公開版 descriptor・公開後検査）
 
 ---
@@ -342,7 +342,7 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 
 - `scripts/build-api.mjs` の esbuild 呼び出しを `write: false` にし、出力（`result.outputFiles`）をメモリ上で受け取る。出力は `dist/index.js` の1つだけであることを確かめる（2つ以上・0個なら失敗）。
 - 出力の本文に `toAsciiSource(text)`（新しく export する純粋関数）をかけ、結果を `dist/index.js` に書き出す。`dist/` の作成と書き出しは `build-api.mjs` が行う（esbuild に任せない）。
-- 書き出した後、`node --check dist/index.js` を子プロセス（`process.execPath`）で実行し、構文として読めることを確かめる。失敗ならビルドを失敗させる。
+- 置き換えた本文はまず `dist/` の一時ファイル（例：`dist/index.js.tmp`）に書き、`node --check <一時ファイル>` を子プロセス（`process.execPath`）で実行して構文として読めることを確かめる。通ったら `dist/index.js` へ名前を変える。失敗したら一時ファイルを消してビルドを失敗させる（壊れた `dist/index.js` を残さない。設計レビュー N-1）。
 - 標準出力に1行出す：`API bundle is ASCII: <n> non-ASCII code units escaped`（Northflank のビルドログで確かめられるようにする）。
 
 #### 4.5.2 `toAsciiSource(text)` の仕様
@@ -373,10 +373,10 @@ esbuild は出力をすべて印字し直すので、トークンの間の空白
 #### 4.5.4 テスト（vitest。`server/buildApi.test.ts` に追加）
 
 - `toAsciiSource`：
-  - 正規表現 `/^[ぁ-ゖー]+$/`・`/[😀-😂]/u`・コメント・文字列を含む小さな本文を置き換えた結果が全 ASCII で、置き換え前後の正規表現が同じ文字列に同じ結果を返す（`new RegExp` で作り直して、ひらがな・カタカナ・BMP 外の文字・空文字列で比べる）。
+  - 正規表現 `/^[ぁ-ゖー]+$/`・`/[😀-😂]/u`・コメント・文字列を含む小さな本文を置き換えた結果が全 ASCII で、置き換え前後の正規表現が同じ文字列に同じ結果を返す。比べ方は2つ：`new RegExp` で作り直したもの、と、置き換えた `/…/flags` の文字列をリテラルとして評価したもの（`new Function("return " + s)()` 等。bundle の中ではリテラルとして読まれるため）。入力はひらがな・カタカナ・全角空白・BMP 外の文字・孤立サロゲート・空文字列。`v` フラグの例（例：`/[ぁ-ゖ]/v`）も1つ入れる（設計レビュー N-2）。
   - `\あ` を含む本文と、U+2028 を含む本文で失敗し、メッセージに行番号が入る。
   - ASCII だけの本文は変わらず、`escaped` が 0。
-- ソースの検査（タグ付きテンプレート）：`server/`・`shared/`・`content/` の `*.ts`（テストを除く。生成器が `JSON.stringify` で書くデータ生成物 `content/ja/**`・`content/translations/**` は除く）を TypeScript の `createSourceFile` で読み、タグ付きテンプレートのうち本文に非 ASCII を含むものが無いことを確かめる。見つかったときは、ファイルと行と「`\u` で書くか、タグを外す」の案内を出す。
+- ソースの検査（タグ付きテンプレート）：API bundle の入力になりうるファイル、すなわち `server/`・`shared/`・`content/`・`drizzle/` とリポジトリ直下の `*.ts`・`*.tsx`・`*.mts`（2026-12-13 時点の bundle の inputs には `drizzle/` の1ファイルとルートの `vite.config.ts` も入る。設計レビュー m-1）（テストを除く。生成器が `JSON.stringify` で書くデータ生成物 `content/ja/**`・`content/translations/**` は除く）を TypeScript の `createSourceFile` で読み、タグ付きテンプレートのうち本文に非 ASCII を含むものが無いことを確かめる。見つかったときは、ファイルと行と「`\u` で書くか、タグを外す」の案内を出す。
 - 既存の検査（段階2の §4.2.5）は変えない。
 
 #### 4.5.5 応答が変わらないことの確認
@@ -435,7 +435,7 @@ esbuild は出力をすべて印字し直すので、トークンの間の空白
 
 段階2b の後、API bundle の `canonicalSources` に `term.*` が無くなる。4モジュール（guides / teams / constellations / guideMetadata）が `term.*` を引くと、`ja()` は `Unknown content reference`、`localized()` / `triple()` は `Legacy translation missing` で例外になる（後者は段階2から既にそう）。次の3つで確かめる。
 
-1. **静的（vitest、全データ）**：`content/ja/glossary` の原文の ID はすべて `term.` で始まり、それ以外の原文には `term.` で始まる ID が無い。カタログの section のうち `legacy.glossary_*` 以外が参照する `textRef` の ID に `term.` で始まるものが無い。
+1. **静的（vitest、全データ）**：`content/ja/glossary` の原文の ID はすべて `term.` で始まり、それ以外の原文には `term.` で始まる ID が無い。カタログの section のうち `legacy.glossary_*` 以外が参照する `textRef` の ID に `term.` で始まるものが無い。あわせて、コードで ID を組み立てる変更に気づけるよう、`server/` のテスト以外のファイルで文字列 `term.` を含むのが `server/content/glossary.ts` だけであることを、ソースの文字列で確かめる（設計レビュー N-3）。
 2. **起動（ローカル）**：段階2b の bundle が起動する（section が参照する ID が欠ければ、起動時の検査で止まる）。
 3. **応答の一致（主な確認）**：§5 の bundle 比較。カタログに載っている全キャラの参照応答（3ゲーム全件）で、4モジュールの旧形式テキストをすべて通す。段階2の版（F）と段階2b の版で応答本文の SHA-256 が一致する。
 
@@ -450,7 +450,7 @@ esbuild は出力をすべて印字し直すので、トークンの間の空白
   - `PUBLIC_SOURCE_COUNT === reportCoverage(contentRepository(), "public").sourceCount`、`publicSourceCount() === PUBLIC_SOURCE_COUNT`。
   - `contentRevisionIssue` が、件数だけ食い違う本文でも `content:generate` を案内して失敗する。
 - §4.6.5 の1の静的テスト（置き場所は `server/content/repository.test.ts` か新しいテストファイル。実装時に決めてよい）。
-- manifest の前提：`server/`・`client/src/` のテスト以外のファイルで、`.activeSections` / `.plannedSections` を読んでいるのが `server/content/repository.ts` だけであることを、ソースの文字列で確かめる。
+- manifest の前提（設計レビュー m-2）：API の実行時に manifest から `contentRevision` と `readyLanguages` 以外を使わないことを確かめる。`server/` のテスト以外のファイル（`server/content/repository.ts` の定義は除く）で、`contentManifest()` の出現数と、`contentManifest\(\)\.(contentRevision|readyLanguages)\b` に当たる数が一致する（分割代入・スプレッド・変数への代入で使っていない）。`scripts/` は全データを読むので対象外。
 - 既存の `server/languageSettings.test.ts`（`adminSettings` の値が `reportCoverage` と同じ）はそのまま通ること。
 
 ## 5. 既存機能の非破壊（チェックリスト）
@@ -489,15 +489,15 @@ esbuild は出力をすべて印字し直すので、トークンの間の空白
 
 段階2c・2b（PR 3、2026-12-13 追記・設計レビュー待ち。段階2の公開から24時間 OOMKilled・再起動が無く、定常メモリを記録した後にマージする〔U-10〕。まとめ方と順番は §9.1 U-9）
 
-- 3-1 `scripts/build-api.mjs`（段階2c）：`write: false`、`toAsciiSource()` の export と書き出し、`node --check`、ログ行（§4.5.1・§4.5.2）。直接実行の判定の恒久策（§9.1 U-12）：引数 `--run` があるときだけビルドし、`package.json` の `build` / `build:api` の呼び出しを `node scripts/build-api.mjs --run` にする。
-- 3-2 `server/buildApi.test.ts`（段階2c）：§4.5.4 の `toAsciiSource` のテストとタグ付きテンプレートのソース検査。ここまでで `build:api` を実行し、`dist/index.js` が全 ASCII になることと、置き換えた数（2026-12-13 の `26f0f0c` で 976）を実装ログに書く。
+- 3-1 `scripts/build-api.mjs`（段階2c）：`write: false`、`toAsciiSource()` の export と書き出し、`node --check`、ログ行（§4.5.1・§4.5.2）。直接実行の判定の恒久策（§9.1 U-12）：引数 `--run` があるときだけビルドし、`package.json` の `build` / `build:api` の呼び出しを `node scripts/build-api.mjs --run` にする。あわせて、`process.argv[1]` のファイル名が `build-api.mjs` なのに `--run` が無いときは、使い方（`node scripts/build-api.mjs --run`）を出して終了コード1にする。vitest からの import では `argv[1]` が vitest 側なので当たらない（設計レビュー m-4）。
+- 3-2 `server/buildApi.test.ts`（段階2c）：§4.5.4 の `toAsciiSource` のテストとタグ付きテンプレートのソース検査。ここまでで `build:api` を実行し、`dist/index.js` が全 ASCII になることと、置き換えた数（2026-12-13 の `26f0f0c` で 976）を実装ログに書く。**ここでコミットを分ける**（§7.2 の測定版 J・K は、このコミットまでを重ねて作る。設計レビュー N-4）。
 - 3-3 `server/content/repository.ts`：`computeGeneratedContentValues()` を足し、`computeContentRevision()` をそれの包みにする（`buildSnapshot()` はまだ変えない）。
 - 3-4 `scripts/content/commands.ts`：生成ファイルの本文と照合に `PUBLIC_SOURCE_COUNT` を足す（§4.6.3）。
 - 3-5 `content:generate` を実行して `server/content/contentRevision.generated.ts` を2行にする。`content:check` が通ることと、`CONTENT_REVISION` と client manifest に差分が無いことを確かめる。
 - 3-6 `server/content/repository.ts`：`buildSnapshot()` が `PUBLIC_SOURCE_COUNT` を使う。JSDoc（§4.6.3）。
 - 3-7 `scripts/build-api.mjs`（段階2b）：置き換え規則の一覧、`isGlossaryJapaneseSource`、検査の拡張とログ行（§4.6.1・§4.6.2）、先頭の JSDoc に `content:check` が先に走る前提を書く（§4.6.4）。
 - 3-8 テスト：§4.6.6。
-- 3-9 文書：`docs/northflank-production.md`（段階2b・2c の効果、ビルドログで確かめる2行、非 ASCII を含むタグ付きテンプレートと `\` ＋非 ASCII がビルド・テストで止まること）。手順書は §6 末尾の「手順書（段階2b・2c）」のとおり。
+- 3-9 文書：`docs/northflank-production.md`（段階2b・2c の効果、ビルドログで確かめる2行、非 ASCII を含むタグ付きテンプレートと `\` ＋非 ASCII がビルド・テストで止まること）。`docs/northflank-production.md` と本設計書の測定手順（§7.2 手順2）にある `node scripts/build-api.mjs` は `--run` 付きに直す（設計レビュー m-4）。手順書は §6 末尾の「手順書（段階2b・2c）」のとおり。
 
 段階3（PR 4。当初の PR 3。段階2b・2c の公開から24時間 OOMKilled・再起動が無く、定常メモリを記録した後〔U-10〕。7日間の確認は並行して続ける）
 
@@ -549,11 +549,12 @@ esbuild は出力をすべて印字し直すので、トークンの間の空白
    - F：B＋段階1＋2、G：C＋段階1＋2
    - J：F＋2c、K：G＋2c（2026-12-13 追記）
    - L：J＋2b、M：K＋2b（2026-12-13 追記）
+   - J・K は PR 3 の 3-2 までのコミット、L・M は PR 3 の全コミットを重ねて作る（§6）。C（`08dd7e0`）を起点にする K・M は、段階2の G と同じく作業ツリーで `content:generate` を実行してから `build:api` を実行する（`contentRevision` と、M では `PUBLIC_SOURCE_COUNT` も変わる）。生成した値を実装ログに記録する（設計レビュー N-4）。
    - H：B＋段階1＋2＋2c＋2b＋3（＝L＋3）、I：C＋段階1＋2＋2c＋2b＋3（＝M＋3）。2026-12-13 に、段階2b・2c を段階3より先に入れる前提で定義を改めた（もとは B／C＋段階1＋2＋3）。（§9.1 U-9 で段階2b・2c を先にすることを確定）
    - ~~段階2b を行うことになった場合（§9 U-3）は、F・G にそれぞれ 2b を足したものも測る。~~ → 上の J〜M で測る。
    - 段階2c・2b の版（J〜M）では、bundle のサイズに加えて、`build-api.mjs` が出す置き換えた非 ASCII の数と、置き換えた用語集ファイルの数を記録する。待機時（手順5）の後にヒープスナップショットを1回取り、ソース文字列の大きさ（§1.6 の 52.1 MiB に当たるもの）を記録する（J・L の各1回でよい）。
    - 作り方の記録（N-2）：D〜I は、B（`bb26886`）または C（`08dd7e0`）を起点に各段階の実装コミットを重ねて作る。版ごとに、使った作業ツリー（`git worktree` 等。一時的なものでよい）、起点のコミット、重ねたコミット（cherry-pick した hash、または段階の PR のマージ後コミット）、衝突の有無と解消内容を実装ログに記録し、同じ版を作り直せるようにする。起点が `08dd7e0` の版は、B との間に用語集データ以外の差分が無いことを `git diff --stat` で確かめる。
-2. **ビルド**：各版で `build:api` と同じ手順で `dist/index.js` を作る（段階2以降は `scripts/build-api.mjs`）。bundle のサイズを記録する。
+2. **ビルド**：各版で `build:api` と同じ手順で `dist/index.js` を作る（段階2以降は `scripts/build-api.mjs`。段階2c・2b の版〔J〜M〕以降は `node scripts/build-api.mjs --run`）。bundle のサイズを記録する。
 3. **測定用の一時変更**：`server/db.ts` の `getDisplaySettingRows` を空配列を返すようにする。DB が無いと、`readLanguageSettings()` が `contentManifest()` に届く前に例外になり、測りたい処理が走らないため。測定が終わったら戻し、`git status` で差分が無いことを確かめる。
 4. **起動**：`API_ONLY=true`、DB 接続なし。その他の環境変数は 10/21 の隔離測定と同じ名前のものを使い、値（秘密値は除く）と Node の版を記録する。Node 22 の `node.exe --expose-gc` に、`process.memoryUsage()` を100 ms ごとに読んで最大値を記録する測定用 preload（`--import`）を付けて起動する。ポートはローカルの空きポートを使い、記録する。
 4a. **起動時のピーク**（段階2以降で必須。D-6）：要求を1つも送らずに、起動直後（`/api/health` が最初に 200 を返した時点）の maxRSS（`process.resourceUsage().maxRSS`、または preload が記録した最大 RSS）と、起動から30秒後の **GC をしない** RSS を記録する。手順5の `gc()` より前に読む。Windows の作業セットは待機中に OS が縮めるので、maxRSS を主に見る。Docker（本番と同じイメージ・`--memory=512000000b`）が使えるなら Linux でも測り、こちらを優先する。
@@ -632,22 +633,22 @@ P2P3 の U-6 と同じ考え方で決める。**本番の待機時メモリに�
 - 本番：段階1〜3を公開した後の待機時メモリ（7日間の最大）が **約387 MiB 以下**（488 − 101）。
 - 増える分の見込み：ローカル測定（Node 22）の I − H（5,937語と5,337語の待機時の差）を本番の待機時に足しても、上の基準を満たす。
   - 注記（N-2）：これは、ローカルの GC 後の値の差を、本番メトリクスの7日間の最大値（GC の時点を選べない値）に足すもので、性質の違う値を組み合わせた見積もりである。差は語数によって増える分の目安として使い、余裕がわずかなら安全側に判断する。Docker が使えるなら、本番と同じイメージ（Linux）で測った I − H を優先する。
-- 段階2の時点で G が基準に届かない見込みなら、段階3の前後で段階2b を行う（§9 U-3）。→ 2026-12-13：段階2の本番（397〜411 MiB）が基準を超えたので、段階2b・2c を追加した（§1.6）。
-- 「段階1〜3を公開した後」は、段階2b・2c を含めて「段階1・2・2c・2b・3を公開した後」と読む（2026-12-13 追記）。見込み：段階2の本番の待機時（約397〜411 MiB）に、ローカルの削減量（2c で RSS 約 −26、2b で約 −47 MiB。§1.6）をそのまま当てると約324〜338 MiB。性質の違う値を組み合わせた見積もりなので、判断は公開後の本番の7日間の最大で行う。
+- 段階2の時点で G が基準に届かない見込みなら、段階3の前後で段階2b を行う（§9 U-3）。→ 2026-12-13：段階2の本番（約390〜430 MiB、08:52 UTC に 397 MiB）が基準を超えたので、段階2b・2c を追加した（§1.6）。
+- 「段階1〜3を公開した後」は、段階2b・2c を含めて「段階1・2・2c・2b・3を公開した後」と読む（2026-12-13 追記）。見込み：段階2の本番の待機時（約390〜430 MiB。実装ログ Phase 82）に、ローカルの削減量（2c で RSS 約 −26、2b で約 −47 MiB。§1.6）をそのまま当てると約317〜357 MiB。性質の違う値を組み合わせた見積もりなので、判断は公開後の本番の7日間の最大で行う。
 - 段階1〜3（と、行った場合は 2b・2c）でも満たさない場合は、測定値を添えて、4a / 件数抑制 / JSON.parse 化の効果測定（§3.5）を利用者が改めて判断する（§9 U-5・§9.1 U-15。4b は D-5 で候補外）。
 
 ### 8.5 段階2b・2c（2026-12-13 追記・設計レビュー待ち）
 
 - [ ] §5 のチェックリストをすべて満たす。bundle の比較は、F と J（2c の効果）、J と L（2b の効果）の両方で、応答本文の SHA-256 が一致する。`contentRevision`・`catalogDigest`・`referenceDigest` と管理画面の「未翻訳の原文」数が変わらない。
-- [ ] `build:api` の出力 `dist/index.js` に非 ASCII が無く、ログに置き換えた数が出る。`node --check` が通る。
+- [ ] `build:api` の出力 `dist/index.js` に非 ASCII が無く、ログに置き換えた数が出る。`node --check` が通る。`--run` なしで `node scripts/build-api.mjs` を実行すると終了コード1になる。
 - [ ] metafile の検査（規則ごとの1〜3と4）が通り、用語集の翻訳8ファイルと日本語原文4ファイルが bundle に含まれず、入力4ファイルは含まれる。
-- [ ] §4.5.4・§4.6.6 のテストが vitest で通る（`toAsciiSource` の失敗系、タグ付きテンプレートの検査、パス判定の境界、`PUBLIC_SOURCE_COUNT` の一致と照合、`term.*` の静的確認、manifest の前提）。
+- [ ] §4.5.4・§4.6.6 のテストが vitest で通る（`toAsciiSource` の失敗系とリテラル評価での比較、タグ付きテンプレートの検査〔`drizzle/`・直下の `*.ts` を含む〕、パス判定の境界、`PUBLIC_SOURCE_COUNT` の一致と照合、`term.*` の静的確認〔データと `server/` のコード〕、manifest の前提〔`contentManifest()` の使い方〕）。
 - [ ] `content:generate` を1回実行した直後に `content:check` が通り、件数だけ食い違っても `content:generate` を案内して失敗する。
 - [ ] ローカル測定（Node 22、`--max-old-space-size=256`）で、待機時（GC後）の RSS と heapUsed が J は F より、K は G より、L は J より、M は K より下がる。削減量を実装ログに記録する（目安は §1.6：2c で heapUsed 約 −26 MiB、2b で約 −36 MiB。目安に届かなくても不合格にはしないが、理由を調べて記録する）。
 - [ ] 起動時のピーク（§7.2 手順4a の maxRSS）が、L は F より、M は G より下がる。起動時間が F・G より長くならない。
 - [ ] 一巡後のピーク RSS（`--max-old-space-size=256`）の絶対値が、L は F 以下、M は G 以下（§9.1 U-11）。ピーク時点の heapUsed も記録する。
 - [ ] Northflank のビルドログに、ASCII 化の行と、置き換えた用語集ファイル数の行（翻訳8・日本語原文4）が出ている。
-- [ ] 本番で公開から7日間、OOMKilled と予期しない再起動が無い。配備から30分以上たった後の定常メモリが、段階2の本番値（約397〜411 MiB）を下回る。公開直後・24時間後・7日後に記録する。
+- [ ] 本番で公開から7日間、OOMKilled と予期しない再起動が無い。配備から30分以上たった後の定常メモリの最大が **397 MiB**（段階2の本番の 08:52 UTC の値。実装ログ Phase 82）を下回る。公開直後・24時間後・7日後に記録する（設計レビュー m-3）。
 - [ ] 手順書（`content/glossary/README.md` の1行。§6 末尾）を更新し、`node scripts/check-skill-drift.mjs` が通る。
 
 ## 9. 確定事項（2026-12-13 利用者決定）
@@ -702,7 +703,7 @@ P2P3 の U-6 と同じ考え方で決める。**本番の待機時メモリに�
 | U-12 | `build-api.mjs` の「直接実行したときだけビルドする」判定の恒久策（段階2の実装レビュー m-1。判定が偽だと bundle を作らずに成功扱いになる） | (a) 運用（ビルドログの確認）だけ / (b) PR 3 で、`package.json` の呼び出しを `node scripts/build-api.mjs --run` にし、引数 `--run` があるときだけビルドする（vitest からの import では付かない） / (c) `realpathSync` と、Windows では大文字小文字を無視した比較に直す | **(b)**。判定が単純で、パスの表記に左右されない。段階2c でこのファイルを変えるので同じ PR に入れる。あわせて、§8.5 のビルドログの確認は続ける |
 | U-13 | 本番の `heap_size_limit` と比べる値（D-7。実装ログ Phase 82 の残課題(5)：`heap_size_limit` は young 世代を含み、ローカルの Node 22 で `--max-old-space-size=256` を付けても 304 MiB になる） | (a) D-7 のまま（256 MiB と比べる） / (b) 本番で確かめた `heap_size_limit` と同じ値になる `--max-old-space-size` をローカルで探し、その値で判定する（256 を付けたときの 304 MiB と ±32 MiB 以内なら 256 のままでよい） | **(b)**。比べる量をそろえる。確かめる手段は §7.3 のまま。§7.3 の「大きく違う」の判定はこれに改めた |
 | U-14 | 手順書の更新 | (a) 更新しない（手順は変わらない） / (b) `content/glossary/README.md` に「生成物は API bundle に入らず、検査は `content:check`」の1行を足す | **(b)**。API のコードから生成物を使おうとする変更を防ぐ。`common-rules-and-matrix.md` は変えない見込み（§6 末尾） |
-| U-15 | データを JSON にして `JSON.parse` で読む案（§3.5） | (a) 今回採る / (b) 今回は採らず、2b・2c・3の後も §8.4 に届かないとき、4a・件数抑制と並ぶ候補として効果の測定から判断する | **(b)**。影響範囲が大きく、効果が未測定。2b・2c で本番の待機時は約324〜338 MiB の見込み（§8.4） |
+| U-15 | データを JSON にして `JSON.parse` で読む案（§3.5） | (a) 今回採る / (b) 今回は採らず、2b・2c・3の後も §8.4 に届かないとき、4a・件数抑制と並ぶ候補として効果の測定から判断する | **(b)**。影響範囲が大きく、効果が未測定。2b・2c で本番の待機時は約317〜357 MiB の見込み（§8.4） |
 
 ---
 
@@ -717,3 +718,4 @@ P2P3 の U-6 と同じ考え方で決める。**本番の待機時メモリに�
 | 2026-12-13 | 段階2の開始にあたり追記（段階2の設計内容は不変）。§1.5 に段階1の本番結果（PR #298・`ca1a6cf` 配備後の新 pod 約465〜488 MiB、配備前約450 MiB より高い、原因は未検証の推定）を追加。D-5: 無料プランのまま運用し 4b を候補から外した（§2.1・§3.2・§3.3・§3.4・§7.5〔廃止〕・§8.1・§8.4・§9 U-5／R1-N-3 の注記）。D-6: 段階2の受入に起動時のピーク RSS（§7.2 手順4a）と本番 pod の定常メモリ（§7.3・§8.2）の基準を追加。D-7: 実装レビュー m-3（`heap_size_limit` が 256 MiB 未満または 288 MiB 超ならその値で測り直して判定に使う）と N-2（Docker の推定は `--memory=512000000b`）を §7.3 に反映。§9 に D-5〜D-7 を追加。 |
 | 2026-12-13 | **段階2b・2c を追記（設計レビュー待ち。利用者の指示）**。§1.6 に段階2の本番結果（PR #299・`26f0f0c`、約397〜411 MiB、OOMKilled なし、§8.4 の 387 MiB には未達）と追加調査（bundle のソース文字列 52.1 MiB が2バイト形式で常駐、非 ASCII 976 文字は正規表現4か所とコメント、esbuild 0.25.12 は `charset: "ascii"` を明示しても同じ、実験①②の効果）を追加。段階2c（`build-api.mjs` で出力の非 ASCII を `\uXXXX` に置き換え、`\` ＋非 ASCII と U+2028/2029 はビルド失敗、非 ASCII を含むタグ付きテンプレートは vitest のソース検査で禁止、`node --check`。§4.5）と、段階2b（U-3 の条件成立。plugin を置き換え規則の一覧に広げて `content/ja/glossary/*` を空にし、入力 `content/glossary/*` が inputs にあることも検査、`PUBLIC_SOURCE_COUNT` を `contentRevision.generated.ts` に生成して管理画面の値を保つ、manifest の `activeSections` の差は応答に出ないことをテストで固定、`term.*` 非参照の確認は静的テスト・起動・全キャラ応答の一致。§4.6）を追加。§2.1・§3.1・§3.3・§3.4・§3.5（方式の比較、JSON.parse 案は今回採らない）・§4.4・§5・§6（PR 3 を段階2c・2b、段階3を PR 4 に、手順書）・§7.2（測定版 J〜M、H・I の定義の改訂、ピーク時点の heapUsed）・§8.3・§8.4・§8.5（新設）を更新。§9.1 に U-9〜U-15（まとめ方、次の PR の時期、ピーク基準〔段階2の実装レビュー m-2〕、直接実行の判定〔同 m-1〕、`heap_size_limit` の比較値〔Phase 82 残課題(5)〕、README、JSON.parse 案）を推奨案付きで追加。承認済みの段階1・2・3の仕様は変えていない。 |
 | 2026-12-13 | 利用者が §9.1 の U-9〜U-15 をすべて推奨案で確定（「推奨案でレビューへ」）。§9.1 を確定事項に改め（列名「推奨」→「決定」）、本文の表記を確定に合わせた（§3.1 の7、§3.5、§6 の PR 3・PR 4 の着手条件〔U-10：前の段階の公開から24時間 OOMKilled・再起動なし、定常メモリを記録した後。7日間の確認は並行〕・3-1〔U-12：`--run` 引数〕・README〔U-14〕、§7.2 の H・I〔U-9〕、§7.3〔U-13：本番の `heap_size_limit` と同じ値になる `--max-old-space-size` で判定〕、§8.3・§8.4・§8.5〔U-11・U-15〕）。ステータスは追記分について設計レビュー待ちのまま。 |
+| 2026-12-13 | **段階2b・2c の設計レビュー（APPROVE、[設計レビュー](設計レビュー_本番APIのメモリ不足OOMKilled対策_段階2b・2c_2026-12-13.md)）の指摘を全件反映**（利用者の指示「反映して実装へ」）。m-1: タグ付きテンプレートのソース検査の範囲に `drizzle/` とリポジトリ直下の `*.ts`・`*.tsx`・`*.mts` を加えた（§4.5.4）。m-2: manifest の前提のテストを「`server/` で `contentManifest()` の後に続くのは `.contentRevision` か `.readyLanguages` だけ」に改めた（§4.6.6）。m-3: 段階2の本番値を実装ログ Phase 82 の値（約390〜430 MiB、08:52 UTC に 397 MiB）にそろえ、§8.5 の判定を「定常メモリの最大が 397 MiB を下回る」の1つにした。§8.4 と U-15 の見込みを約317〜357 MiB に直した。m-4: `--run` なしで直接実行したら終了コード1にし（§6 の 3-1）、`northflank-production.md` と測定手順の呼び出しを `--run` 付きにする（3-9・§7.2 手順2）、§8.5 に確認を追加。N-1: 一時ファイルに書いて `node --check` 後に名前を変える（§4.5.1）。N-2: 正規表現をリテラルとしても評価して比べ、`v` フラグの例を足した（§4.5.4）。N-3: `server/` で `term.` を含むのは `glossary.ts` だけ、の静的確認を足した（§4.6.5）。N-4: 3-2 の後でコミットを分け、K・M は `content:generate` を実行して値を記録する（§6・§7.2）。ステータスを「承認済み（2026-12-13 利用者承認、段階2b・2c から実装）」に変更。 |
