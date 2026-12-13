@@ -23,7 +23,7 @@ describe("repository content maintenance", () => {
     const text = contentRevisionFileText(revision);
     expect(text).toBe(`export const CONTENT_REVISION = "${revision}";\n`);
     expect(contentRevisionIssue(text, revision)).toBeUndefined();
-    expect(contentRevisionIssue(text.replace("\n", "\r\n"), revision)).toBeUndefined();
+    expect(contentRevisionIssue(text.replaceAll("\n", "\r\n"), revision)).toBeUndefined();
     expect(contentRevisionIssue(text, "b".repeat(64))).toBe("Content revision differs: run content:generate");
     expect(contentRevisionIssue(undefined, revision)).toBe("Content revision differs: run content:generate");
   });
