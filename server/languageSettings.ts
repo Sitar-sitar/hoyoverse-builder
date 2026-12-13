@@ -2,8 +2,7 @@ import { errorMessage } from "./content/errors";
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 import { APP_LANGUAGES, LANGUAGE_SETTINGS_KEY, normalizeEnabledLanguages, type AppLanguage } from "@shared/languages";
-import { contentManifest, contentRepository } from "./content/repository";
-import { reportCoverage } from "./content/coverage";
+import { contentManifest, publicSourceCount } from "./content/repository";
 import { getDisplaySettingRows, upsertDisplaySettings } from "./db";
 import { adminProcedure, publicProcedure, router } from "./_core/trpc";
 
@@ -27,8 +26,7 @@ export const languageSettingsRouter = router({
   adminSettings: adminProcedure.query(async (): Promise<{ enabledLanguages: AppLanguage[]; preparation?: { mode: "preparation"; unavailableSources: number } }> => {
     try {
       const settings = await readLanguageSettings();
-      const report = reportCoverage(contentRepository(), "public");
-      return { ...settings, preparation: { mode: "preparation", unavailableSources: report.sourceCount } };
+      return { ...settings, preparation: { mode: "preparation", unavailableSources: publicSourceCount() } };
     }
     catch { throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: errorMessage("admin.languageLoadFailed") }); }
   }),

@@ -2,6 +2,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 const mocks = vi.hoisted(() => ({ getDisplaySettingRows: vi.fn(), upsertDisplaySettings: vi.fn() }));
 vi.mock("./db", () => mocks);
 import { languageSettingsRouter } from "./languageSettings";
+import { contentRepository } from "./content/repository";
+import { reportCoverage } from "./content/coverage";
 const caller = (role?: string) => languageSettingsRouter.createCaller({ req: {}, res: {}, user: role ? { id: 1, openId: "owner", role } : null } as any);
 
 describe("公開言語設定", () => {
@@ -39,7 +41,7 @@ describe("公開言語設定", () => {
     expect(await caller().settings()).toEqual({ enabledLanguages: ["ja"] });
     for (const language of ["en", "zh-CN"] as const) await expect(caller("admin").publish({ enabledLanguages: ["ja", language] })).rejects.toMatchObject({ code: "PRECONDITION_FAILED" });
     expect(mocks.upsertDisplaySettings).not.toHaveBeenCalled();
-    expect(await caller("admin").adminSettings()).toMatchObject({ preparation: { mode: "preparation" } });
+    expect(await caller("admin").adminSettings()).toMatchObject({ preparation: { mode: "preparation", unavailableSources: reportCoverage(contentRepository(), "public").sourceCount } });
     mocks.upsertDisplaySettings.mockImplementation(async changes => {
       mocks.getDisplaySettingRows.mockResolvedValue(changes.map((change: any) => ({ settingKey: change.key, variant: change.variant })));
     });

@@ -1,10 +1,18 @@
 import { describe, expect, it, vi } from "vitest";
-import { contentManifest, contentRepository, plannedSections } from "./repository";
+import { contentManifest, contentRepository, plannedSections, publicSourceCount } from "./repository";
+import { reportCoverage } from "./coverage";
+import { CONTENT_MANIFEST } from "../../client/src/content/manifest";
 import { contentCommand } from "../../scripts/content/commands";
 import { adoptModule } from "../../scripts/content/adopt";
 import { createLegacyTexts } from "./legacyTexts";
 
 describe("repository content maintenance", () => {
+  it("memoizes the manifest and public source count for the process", () => {
+    expect(contentManifest()).toBe(contentManifest());
+    expect(publicSourceCount()).toBe(reportCoverage(contentRepository(), "public").sourceCount);
+    expect(contentManifest().contentRevision).toBe(CONTENT_MANIFEST.contentRevision);
+  }, 30_000);
+
   it("reports information gaps for all characters separately from untranslated source text", () => {
     const sections = plannedSections();
     expect(sections).toHaveLength(550);

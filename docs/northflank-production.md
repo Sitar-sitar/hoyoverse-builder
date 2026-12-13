@@ -23,6 +23,10 @@
 
 秘密値（DB URL、password、CA本文、GitHub App secret、session鍵）は文書・ログ・Issueへ保存しない。CLIENT_IP_SOURCE=northflank / NORTHFLANK_TRUSTED_PROXY_HOPS=1はこの配備で実測した値で、別環境へ流用しない。認証は[GitHub App認証ガイド](github-admin-auth.md)を参照する。
 
+### メモリの現状と監視の見方（Phase 81、2026-12-13）
+
+API は nf-compute-20（上限は約488 MiB）。2026-12-12 の用語集追加（PR #295、5,937語）のデプロイで OOMKilled が続いて停止し、PR #296 で取り消した。取り消し後も常時約410〜480 MiB で、起動から7時間後に再起動が1回あった。原因と対策は [修正設計書](修正設計書_本番APIのメモリ不足OOMKilled対策_2026-12-13.md)。段階1（`contentManifest()` と公開原文数のメモ化）はローカル測定済み（Node 22.24.0、5,337語の待機時 RSS 267 MiB・heapUsed 205 MiB は変更前と同じ、`languages.settings` 370 ms → 6 ms、一巡のピーク RSS 709 → 362 MiB。実装ログ Phase 81）で、**本番では未反映**。公開後は Northflank の `hoyoverse-api` のメトリクス（読み取りだけ）で、公開直後・24時間後・7日後のメモリの最小・最大、再起動回数、OOMKilled の有無を見る。用語集の再投入の判断基準は、段階1〜3の公開後に本番の待機時メモリの7日間最大が約387 MiB 以下であること（設計書 §8.4）。メモリが悪化して再起動が続く場合の緊急策（プラン増強・ヒープ上限・revert）は利用者が判断する。
+
 ### API の資源上限（Phase 60 B）
 
 新規UID照会作業は3ゲーム合計8件まで（待機なしで即時拒否、キャッシュヒットと同一UIDの共有は枠を消費しない）。GitHub OAuthのtoken交換とuser取得は各5秒で打ち切る。DBプールは10接続・非待機（11件目は即時失敗）・接続確立10秒。値はコード定数で、環境変数では変えない。

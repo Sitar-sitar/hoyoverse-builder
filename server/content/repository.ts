@@ -42,10 +42,30 @@ export function contentRepository() {
   return index;
 }
 
-export function contentManifest() {
+function buildSnapshot() {
   const index = contentRepository();
-  return { schemaVersion: 1 as const, contentRevision: contentDigest(index.catalog),
+  const manifest = { schemaVersion: 1 as const, contentRevision: contentDigest(index.catalog),
     translationMode: "preparation" as const, readyLanguages: ["ja"] as const,
     activeSections: index.catalog.sections.filter(section => section.visibility === "active").map(section => section.id).sort(),
     plannedSections: index.catalog.sections.filter(section => section.visibility === "planned").map(section => section.id).sort() };
+  // reportCoverage(index, "public").sourceCount と同じ条件（index.sources の Map の値を audience で絞る）。
+  const publicSourceCount = [...index.sources.values()].filter(source => source.audience === "public").length;
+  return { manifest, publicSourceCount };
+}
+
+// 小さな派生値（manifest と公開原文数）だけを保持する。索引本体は保持せず、作ったら捨てる。
+let cachedSnapshot: ReturnType<typeof buildSnapshot> | undefined;
+function snapshot() {
+  // 例外のときは何も入れない（次の呼び出しで作り直す）。
+  return cachedSnapshot ??= buildSnapshot();
+}
+
+/** プロセス内で1回だけ作る。戻り値（配列を含む）は共有されるため書き換えないこと。 */
+export function contentManifest() {
+  return snapshot().manifest;
+}
+
+/** 公開（audience が public）の原文数。管理画面の「未翻訳の原文」数に使う。 */
+export function publicSourceCount() {
+  return snapshot().publicSourceCount;
 }
