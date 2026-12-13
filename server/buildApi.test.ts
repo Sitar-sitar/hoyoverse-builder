@@ -2,7 +2,10 @@ import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import ts from "typescript";
 import { describe, expect, it } from "vitest";
-import { exclusionErrors, glossaryTranslationFiles, isGlossaryTranslation, toAsciiSource } from "../scripts/build-api.mjs";
+import {
+  exclusionErrors, glossaryInputErrors, glossaryInputFiles, glossaryJapaneseSourceFiles, glossaryTranslationFiles,
+  isGlossaryJapaneseSource, isGlossaryTranslation, toAsciiSource,
+} from "../scripts/build-api.mjs";
 
 /** API bundle から用語集の翻訳生成物を外す判定と検査（設計: 修正設計書_本番APIのメモリ不足OOMKilled対策 §4.2）。 */
 
@@ -54,6 +57,65 @@ describe("build-api glossary translation exclusion", () => {
   it("finds the eight generated glossary translations on disk", () => {
     expect(glossaryTranslationFiles()).toEqual(["en", "zh-CN"].flatMap(language =>
       ["categories", "genshin", "hsr", "zzz"].map(name => `content/translations/${language}/glossary_${name}.ts`)));
+  });
+});
+
+/** 用語集の日本語原文の生成物を API bundle から外す判定と検査（設計 §4.6.1・§4.6.2・§4.6.6）。 */
+describe("build-api glossary Japanese source exclusion", () => {
+  const rule = { name: "japanese-source", noun: "glossary Japanese source", matches: isGlossaryJapaneseSource, contents: "" };
+  const sourcesOnDisk = ["content/ja/glossary/hsr.ts", "content/ja/glossary/zzz.ts"];
+  const sourceInputs = ["content/catalog.ts", "content/glossary/hsr.ts", "content/ja/guides/batch33.ts", "empty-glossary-generated:content/ja/glossary/hsr.ts"];
+
+  it.each([
+    "content/ja/glossary/hsr.ts",
+    "content\\ja\\glossary\\categories.ts",
+  ])("targets %s", file => {
+    expect(isGlossaryJapaneseSource(file)).toBe(true);
+  });
+
+  it.each([
+    "content/glossary/hsr.ts",
+    "content/ja/guides/batch33.ts",
+    "content/ja/Glossary/hsr.ts",
+    "content/ja/glossary/sub/x.ts",
+    "content/translations/en/glossary_hsr.ts",
+  ])("keeps %s", file => {
+    expect(isGlossaryJapaneseSource(file)).toBe(false);
+  });
+
+  it("accepts a bundle where exactly the Japanese source files on disk were replaced", () => {
+    expect(exclusionErrors({ inputs: sourceInputs, replaced: sourcesOnDisk, onDisk: sourcesOnDisk, rule })).toEqual([]);
+  });
+
+  it("fails when a Japanese source file is still a bundle input", () => {
+    const errors = exclusionErrors({ inputs: [...sourceInputs, "content/ja/glossary/new.ts"], replaced: sourcesOnDisk, onDisk: sourcesOnDisk, rule });
+    expect(errors).toEqual([expect.stringContaining("check 1")]);
+  });
+
+  it("fails when a Japanese source file on disk was not replaced", () => {
+    const errors = exclusionErrors({ inputs: sourceInputs, replaced: sourcesOnDisk.slice(1), onDisk: sourcesOnDisk, rule });
+    expect(errors).toEqual([expect.stringContaining(`not replaced: ${sourcesOnDisk[0]}`)]);
+  });
+
+  it("fails when a file outside the Japanese source pattern was replaced, including the glossary inputs", () => {
+    const errors = exclusionErrors({ inputs: sourceInputs, replaced: [...sourcesOnDisk, "content/glossary/hsr.ts"], onDisk: sourcesOnDisk, rule });
+    expect(errors).toEqual([expect.stringContaining("check 2"), expect.stringContaining("check 3")]);
+  });
+
+  it("fails when there is no Japanese source file on disk", () => {
+    expect(exclusionErrors({ inputs: sourceInputs, replaced: [], onDisk: [], rule })).toEqual([expect.stringContaining("no glossary Japanese source files")]);
+  });
+
+  it("check 4: fails when a glossary input is missing from the bundle inputs", () => {
+    const required = ["content/glossary/hsr.ts", "content/glossary/zzz.ts"];
+    expect(glossaryInputErrors({ inputs: [...sourceInputs, "content/glossary/zzz.ts"], required })).toEqual([]);
+    expect(glossaryInputErrors({ inputs: sourceInputs, required })).toEqual([expect.stringContaining("check 4")]);
+    expect(glossaryInputErrors({ inputs: sourceInputs, required: [] })).toEqual([expect.stringContaining("check 4")]);
+  });
+
+  it("finds the four generated Japanese source files and four glossary inputs on disk", () => {
+    expect(glossaryJapaneseSourceFiles()).toEqual(["categories", "genshin", "hsr", "zzz"].map(name => `content/ja/glossary/${name}.ts`));
+    expect(glossaryInputFiles()).toEqual(["categories", "genshin", "hsr", "zzz"].map(name => `content/glossary/${name}.ts`));
   });
 });
 
