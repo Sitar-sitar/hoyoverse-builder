@@ -2,7 +2,7 @@ import { canonicalCatalog } from "../../content/catalog";
 import type { CoverageSection } from "../../shared/content/types";
 import { indexCatalog } from "./catalog";
 import { contentDigest } from "./hash";
-import { CONTENT_REVISION } from "./contentRevision.generated";
+import { CONTENT_REVISION, PUBLIC_SOURCE_COUNT } from "./contentRevision.generated";
 import { sourceIssues } from "./coverage";
 import { characterRecords, characterSources, validateCharacterRecords } from "../../content/characters";
 import { characterRefs } from "../../shared/content/walk";
@@ -43,9 +43,20 @@ export function contentRepository() {
   return index;
 }
 
+/**
+ * 全データのカタログから、content:generate が生成ファイルに書く値（contentRevision と公開原文数）を計算する。
+ * 呼ぶたびに索引を作る。スクリプトとテスト専用で、API の実行時には呼ばない。
+ */
+export function computeGeneratedContentValues() {
+  const index = contentRepository();
+  // reportCoverage(index, "public").sourceCount と同じ条件（index.sources の Map の値を audience で絞る）。
+  const publicSourceCount = [...index.sources.values()].filter(source => source.audience === "public").length;
+  return { contentRevision: contentDigest(index.catalog), publicSourceCount };
+}
+
 /** 全データのカタログから contentRevision を計算する（呼ぶたびに索引を作る）。スクリプトとテスト専用で、API の実行時には呼ばない。 */
 export function computeContentRevision() {
-  return contentDigest(contentRepository().catalog);
+  return computeGeneratedContentValues().contentRevision;
 }
 
 function buildSnapshot() {
@@ -54,9 +65,7 @@ function buildSnapshot() {
     translationMode: "preparation" as const, readyLanguages: ["ja"] as const,
     activeSections: index.catalog.sections.filter(section => section.visibility === "active").map(section => section.id).sort(),
     plannedSections: index.catalog.sections.filter(section => section.visibility === "planned").map(section => section.id).sort() };
-  // reportCoverage(index, "public").sourceCount と同じ条件（index.sources の Map の値を audience で絞る）。
-  const publicSourceCount = [...index.sources.values()].filter(source => source.audience === "public").length;
-  return { manifest, publicSourceCount };
+  return { manifest, publicSourceCount: PUBLIC_SOURCE_COUNT };
 }
 
 // 小さな派生値（manifest と公開原文数）だけを保持する。索引本体は保持せず、作ったら捨てる。
@@ -75,7 +84,10 @@ export function contentManifest() {
   return snapshot().manifest;
 }
 
-/** 公開（audience が public）の原文数。管理画面の「未翻訳の原文」数に使う。 */
+/**
+ * 公開（audience が public）の原文数。管理画面の「未翻訳の原文」数に使う。
+ * 全データで数えた生成値（PUBLIC_SOURCE_COUNT）。API bundle の索引には用語集の原文が無いため、実行時には数えない。
+ */
 export function publicSourceCount() {
   return snapshot().publicSourceCount;
 }
