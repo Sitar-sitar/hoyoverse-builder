@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
-import { contentManifest, contentRepository, plannedSections, publicSourceCount } from "./repository";
+import { computeContentRevision, contentManifest, contentRepository, plannedSections, publicSourceCount } from "./repository";
 import { reportCoverage } from "./coverage";
-import { CONTENT_MANIFEST } from "../../client/src/content/manifest";
-import { contentCommand } from "../../scripts/content/commands";
+import { CONTENT_REVISION } from "./contentRevision.generated";
+import { contentCommand, contentRevisionFileText, contentRevisionIssue } from "../../scripts/content/commands";
 import { adoptModule } from "../../scripts/content/adopt";
 import { createLegacyTexts } from "./legacyTexts";
 
@@ -10,8 +10,23 @@ describe("repository content maintenance", () => {
   it("memoizes the manifest and public source count for the process", () => {
     expect(contentManifest()).toBe(contentManifest());
     expect(publicSourceCount()).toBe(reportCoverage(contentRepository(), "public").sourceCount);
-    expect(contentManifest().contentRevision).toBe(CONTENT_MANIFEST.contentRevision);
   }, 30_000);
+
+  // 生成値が古いまま（content:generate 忘れ）なら失敗する。全カタログを走査するので期限を長めにする。
+  it("serves the generated content revision that matches the full catalog", () => {
+    expect(computeContentRevision()).toBe(CONTENT_REVISION);
+    expect(contentManifest().contentRevision).toBe(CONTENT_REVISION);
+  }, 60_000);
+
+  it("asks for content:generate when the generated revision file differs", () => {
+    const revision = "a".repeat(64);
+    const text = contentRevisionFileText(revision);
+    expect(text).toBe(`export const CONTENT_REVISION = "${revision}";\n`);
+    expect(contentRevisionIssue(text, revision)).toBeUndefined();
+    expect(contentRevisionIssue(text.replaceAll("\n", "\r\n"), revision)).toBeUndefined();
+    expect(contentRevisionIssue(text, "b".repeat(64))).toBe("Content revision differs: run content:generate");
+    expect(contentRevisionIssue(undefined, revision)).toBe("Content revision differs: run content:generate");
+  });
 
   it("reports information gaps for all characters separately from untranslated source text", () => {
     const sections = plannedSections();
