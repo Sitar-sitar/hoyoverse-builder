@@ -16,7 +16,7 @@
 - 次は**生成物**なので手で触らない（`pnpm glossary:sync` が作る）。
   - `content/ja/glossary/*.ts`（日本語原文）
   - `content/translations/en/glossary_*.ts`、`content/translations/zh-CN/glossary_*.ts`（翻訳レコード）
-  - `content/catalog.ts`、`client/src/content/manifest.ts`
+  - `content/catalog.ts`、`client/src/content/manifest.ts`、`server/content/contentRevision.generated.ts`
 - 用語が 1 件以上あるゲームだけ、画面のゲーム切替とヘッダーの「用語集」に出る。データを入れて `pnpm glossary:sync` を実行すれば、画面側のコードを触らずに有効になる。
 
 ## 2. コピーして使う雛形

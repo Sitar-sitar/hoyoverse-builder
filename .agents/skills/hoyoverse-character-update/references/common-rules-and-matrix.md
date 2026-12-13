@@ -38,7 +38,7 @@
 | コマンド | 代替コマンド | 生成・更新されるファイル（手編集禁止） |
 | --- | --- | --- |
 | `corepack pnpm content:catalog-index generate` | `node --import tsx scripts/content/catalogIndex.ts generate` | `content/catalog.ts` |
-| `corepack pnpm content:generate` | `node --import tsx scripts/content/commands.ts generate` | `client/src/content/manifest.ts`、`client/src/content/ui.generated.ts`、`client/src/content/ui.admin.generated.ts` |
+| `corepack pnpm content:generate` | `node --import tsx scripts/content/commands.ts generate` | `client/src/content/manifest.ts`、`client/src/content/ui.generated.ts`、`client/src/content/ui.admin.generated.ts`、`server/content/contentRevision.generated.ts` |
 | `corepack pnpm glossary:sync` | `node --import tsx scripts/content/glossary.ts sync` | `content/ja/glossary/*.ts`、`content/translations/{en,zh-CN}/glossary_*.ts`。内部で `content/catalog.ts` と manifest・UI 生成物も同期する |
 | `corepack pnpm content:baseline snapshot` | `node --import tsx scripts/content/baseline.ts snapshot` | `content/coverage/baseline.v1.json`。**意図した差分だけであることを確認してから、旧ファイル削除 → snapshot → compare PASS の順**で行う |
 
@@ -137,7 +137,7 @@
 
 ### 層 5. 自動生成物・baseline
 
-**A**: `content:catalog-index generate`（`content/catalog.ts`）→ `content:generate`（`client/src/content/` の生成物）。勢力連動があれば `glossary:sync`。`content/coverage/baseline.v1.json` は差分確認後に削除 → `snapshot` → `compare`。
+**A**: `content:catalog-index generate`（`content/catalog.ts`）→ `content:generate`（`client/src/content/` と `server/content/contentRevision.generated.ts` の生成物）。勢力連動があれば `glossary:sync`。`content/coverage/baseline.v1.json` は差分確認後に削除 → `snapshot` → `compare`。
 
 **B**: `content:generate`（新規ファイルを足したときは `content:catalog-index generate` も）。`content/coverage/baseline.v1.json` は差分確認後に再生成。
 
