@@ -68,6 +68,64 @@ describe("safeTrpcFetch", () => {
       safeTrpcFetch("https://example.test/api/trpc/build.glossaryIndex", undefined, implementation as unknown as typeof fetch, { timeoutMs: 10 }),
     ).rejects.toThrow("用語集の読み込みがタイムアウトしました。通信環境を確認して再試行してください。");
   });
+
+  // 設計: docs/修正設計書_外部コードレビュー対応3件_2026-12-13.md §4.3 / §7.2 #6
+  const abortingImplementation = () => vi.fn((_input: RequestInfo | URL, init?: RequestInit) => new Promise<Response>((_resolve, reject) => {
+    const rejectWithAbort = () => reject(new DOMException("The operation was aborted.", "AbortError"));
+    if (init?.signal?.aborted) rejectWithAbort();
+    init?.signal?.addEventListener("abort", rejectWithAbort, { once: true });
+  }));
+
+  it("timeoutMs 指定でも、呼び出し元の中断はタイムアウトの文言に変えず AbortError のまま投げる", async () => {
+    const controller = new AbortController();
+    const implementation = abortingImplementation();
+    const promise = safeTrpcFetch(
+      "https://example.test/api/trpc/build.glossaryIndex",
+      { signal: controller.signal },
+      implementation as unknown as typeof fetch,
+      { timeoutMs: 10_000 },
+    );
+    controller.abort();
+    const error = await promise.then(() => null, (cause: unknown) => cause);
+    expect(error).toBeInstanceOf(Error);
+    expect((error as Error).name).toBe("AbortError");
+    expect((error as Error).message).not.toContain("タイムアウト");
+  });
+
+  it("timeoutMs 未指定でも、呼び出し元の中断は接続失敗の文言に変えず AbortError のまま投げる", async () => {
+    const controller = new AbortController();
+    const implementation = abortingImplementation();
+    const promise = safeTrpcFetch(
+      "https://example.test/api/trpc/build.lookup",
+      { signal: controller.signal },
+      implementation as unknown as typeof fetch,
+    );
+    controller.abort();
+    const error = await promise.then(() => null, (cause: unknown) => cause);
+    expect(error).toBeInstanceOf(Error);
+    expect((error as Error).name).toBe("AbortError");
+    expect((error as Error).message).not.toContain("接続できませんでした");
+  });
+
+  it("タイムアウトと呼び出し元の中断が両方起きたときはタイムアウトの文言を優先する", async () => {
+    const timeoutController = new AbortController();
+    timeoutController.abort(new DOMException("Timed out", "TimeoutError"));
+    const timeoutSpy = vi.spyOn(AbortSignal, "timeout").mockReturnValue(timeoutController.signal);
+    try {
+      const callerController = new AbortController();
+      callerController.abort();
+      await expect(
+        safeTrpcFetch(
+          "https://example.test/api/trpc/build.glossaryIndex",
+          { signal: callerController.signal },
+          abortingImplementation() as unknown as typeof fetch,
+          { timeoutMs: 10_000 },
+        ),
+      ).rejects.toThrow("用語集の読み込みがタイムアウトしました。通信環境を確認して再試行してください。");
+    } finally {
+      timeoutSpy.mockRestore();
+    }
+  });
 });
 
 describe("httpBatchLink との組み合わせ", () => {
