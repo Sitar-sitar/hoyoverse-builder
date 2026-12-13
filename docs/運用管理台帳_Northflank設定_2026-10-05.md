@@ -501,3 +501,18 @@ Northflankの2026-10-30事故（公式報告 https://northflank.com/blog/inciden
 - 旧Job `hoyoverse-db-migrate` の接続情報は無効な値のまま。扱いは未判断。
 - API serviceのCI/CDが画面上ON。台帳上の「API CI/CD OFF」と異なるため、意図を確認する。
 - 長時間の安定性、本アプリの秘密値流出の有無は未確認。
+
+## 2026-12-13 プラン増強（4b）の費用の事前確認（一部未確認）
+
+メモリ不足対策（[修正設計書](修正設計書_本番APIのメモリ不足OOMKilled対策_2026-12-13.md) §7.5）の事前確認。設定は変えていない。出典は公開ページ（[料金表](https://northflank.com/pricing)、[資源プランの資料](https://northflank.com/docs/v1/application/billing/resource-plans-and-quotas)、2026-12-13 取得）。
+
+| プラン | vCPU | メモリ | 料金（USD） |
+| --- | --- | --- | --- |
+| nf-compute-20（現行） | 0.2 | 512 MB | 料金表に記載なし（単価からの試算で約 $5.40/月） |
+| nf-compute-50 | 0.5 | 1 GB | $0.01667/時、$12.00/月 |
+| nf-compute-100-1 | 1 | 1 GB | 料金表に記載なし（試算で約 $18.00/月） |
+| nf-compute-100-2 | 1 | 2 GB | $0.03333/時、$24.00/月 |
+
+- 試算は料金表の単価（$0.01667/vCPU・時、$0.00833/GB・時）を720時間に換算した値。請求は使用秒数の按分で、月末締め。
+- ビルド資源（nf-compute-400-16）は実行資源と別の設定。
+- 未確認（Chrome が未接続で管理画面を読めなかった）: 現在の無料（Free / Sandbox）枠で上位プランを選べるか（料金表は Sandbox の Vertical scaling を「Limited」とする）、支払い方法の登録の要否、プラン変更時の配備の挙動（API の配備は Recreate のため、更新時に短い受付停止がある前提で扱う）。
