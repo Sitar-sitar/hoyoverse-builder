@@ -1,5 +1,8 @@
+import { readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
+import ts from "typescript";
 import { describe, expect, it } from "vitest";
-import { exclusionErrors, glossaryTranslationFiles, isGlossaryTranslation } from "../scripts/build-api.mjs";
+import { exclusionErrors, glossaryTranslationFiles, isGlossaryTranslation, toAsciiSource } from "../scripts/build-api.mjs";
 
 /** API bundle から用語集の翻訳生成物を外す判定と検査（設計: 修正設計書_本番APIのメモリ不足OOMKilled対策 §4.2）。 */
 
@@ -52,4 +55,134 @@ describe("build-api glossary translation exclusion", () => {
     expect(glossaryTranslationFiles()).toEqual(["en", "zh-CN"].flatMap(language =>
       ["categories", "genshin", "hsr", "zzz"].map(name => `content/translations/${language}/glossary_${name}.ts`)));
   });
+});
+
+/** 置き換え後の本文（正規表現リテラル）を、bundle の中と同じくリテラルとして評価する。 */
+function evaluateLiteral(literal: string): RegExp {
+  return new Function(`return ${literal}`)() as RegExp;
+}
+
+describe("toAsciiSource (API bundle ASCII escaping, design §4.5)", () => {
+  const inputs = ["あ", "ア", "ー", "ぁ", "ゖ", "\u3000", "\t", "😀", "\uD800", "", "abc"];
+  it.each([
+    ["/^[ぁ-ゖー]+$/", ""],
+    ["/[ \\t\u3000]/", ""],
+    ["/[😀-😂]/", "u"],
+    ["/^(?:キャラクター|エージェント|avatar)\\s*#?\\d+$/", "i"],
+    ["/[ぁ-ゖ]/", "v"],
+  ])("keeps the meaning of %s (flags %s)", (source, flags) => {
+    const literal = `${source}${flags}`;
+    const { text, escaped } = toAsciiSource(literal);
+    expect(text).toMatch(/^[\x00-\x7f]*$/);
+    expect(escaped).toBeGreaterThan(0);
+    const original = new RegExp(source.slice(1, -1), flags);
+    const rebuilt = new RegExp(source.slice(1, -1).replace(/[^\x00-\x7f]/g, char => `\\u${char.charCodeAt(0).toString(16).padStart(4, "0")}`), flags);
+    const literalRegExp = evaluateLiteral(text);
+    for (const input of inputs) {
+      const expected = original.test(input);
+      expect(rebuilt.test(input)).toBe(expected);
+      expect(literalRegExp.test(input)).toBe(expected);
+    }
+  });
+
+  it("escapes non-ASCII in comments and surrogate pairs by code unit, in uppercase hex", () => {
+    const result = toAsciiSource("// あ😀\nconst a = 1;");
+    expect(result.text).toBe("// \\u3042\\uD83D\\uDE00\nconst a = 1;");
+    expect(result.escaped).toBe(3);
+  });
+
+  it("returns ASCII-only text unchanged with zero escapes", () => {
+    const text = "const a = \"\\u3042\";\n// ok\n";
+    expect(toAsciiSource(text)).toEqual({ text, escaped: 0 });
+    expect(toAsciiSource("")).toEqual({ text: "", escaped: 0 });
+  });
+
+  it("accepts an even number of backslashes before a non-ASCII character", () => {
+    expect(toAsciiSource("/\\\\あ/").text).toBe("/\\\\\\u3042/");
+  });
+
+  it("fails on a backslash followed by a non-ASCII character and reports the line", () => {
+    expect(() => toAsciiSource("const a = 1;\nconst b = /\\あ/;\n")).toThrow(/line 2, column 13/);
+    expect(() => toAsciiSource("\\😀")).toThrow("after a backslash");
+  });
+
+  it("fails on U+2028 and U+2029 and reports the line", () => {
+    expect(() => toAsciiSource("// a\nconst b = 1; // x\u2028y")).toThrow(/U\+2028.*line 2/);
+    expect(() => toAsciiSource("// \u2029")).toThrow("U+2029");
+  });
+
+  it("keeps the failure excerpt ASCII", () => {
+    try {
+      toAsciiSource("// あいう\\え");
+      expect.unreachable();
+    } catch (error) {
+      expect((error as Error).message).toMatch(/^[\x00-\x7f]*$/);
+    }
+  });
+});
+
+/**
+ * タグ付きテンプレート（String.raw 等）は esbuild が raw 値を保つため非 ASCII をそのまま出力し、置き換えると raw 値が変わる。
+ * 出力からは見分けられないので、API bundle の入力になりうるソースで禁止する（設計 §4.5.3・§4.5.4）。
+ */
+const repositoryRoot = path.resolve(import.meta.dirname, "..");
+const ROOT_DIRECTORIES = ["server", "shared", "content", "drizzle"];
+const SOURCE_FILE = /\.(ts|tsx|mts)$/;
+const TEST_FILE = /\.(test|spec)\.(ts|tsx|mts)$/;
+
+/** 生成器が JSON.stringify で書くデータ生成物は除く。 */
+function isGeneratedData(relative: string) {
+  return relative.startsWith("content/ja/") || relative.startsWith("content/translations/");
+}
+
+function bundleInputCandidates() {
+  const files: string[] = readdirSync(repositoryRoot, { withFileTypes: true })
+    .filter(entry => entry.isFile() && SOURCE_FILE.test(entry.name)).map(entry => entry.name);
+  const walk = (directory: string) => {
+    for (const entry of readdirSync(path.join(repositoryRoot, directory), { withFileTypes: true })) {
+      const relative = `${directory}/${entry.name}`;
+      if (entry.isDirectory()) walk(relative);
+      else if (SOURCE_FILE.test(entry.name)) files.push(relative);
+    }
+  };
+  ROOT_DIRECTORIES.forEach(walk);
+  return files.filter(file => !TEST_FILE.test(file) && !isGeneratedData(file)).sort();
+}
+
+/** 本文に非 ASCII を含むタグ付きテンプレートの位置（行）を返す。 */
+function nonAsciiTaggedTemplates(fileName: string, source: string): number[] {
+  if (!/[^\x00-\x7f]/.test(source)) return []; // 非 ASCII が無いファイルは構文解析を省く。
+  const file = ts.createSourceFile(fileName, source, ts.ScriptTarget.Latest, false);
+  const lines: number[] = [];
+  const visit = (node: ts.Node) => {
+    if (ts.isTaggedTemplateExpression(node) && /[^\x00-\x7f]/.test(node.template.getText(file))) {
+      lines.push(file.getLineAndCharacterOfPosition(node.getStart(file)).line + 1);
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(file);
+  return lines;
+}
+
+describe("tagged templates in API bundle sources", () => {
+  it("detects a tagged template with non-ASCII text and ignores plain templates", () => {
+    expect(nonAsciiTaggedTemplates("a.ts", "const a = 1;\nconst b = String.raw`あ${a}`;")).toEqual([2]);
+    expect(nonAsciiTaggedTemplates("a.ts", "const b = `あ${1}`; const c = tag`abc`; // あ")).toEqual([]);
+  });
+
+  it("covers server, shared, content, drizzle and root TypeScript files, excluding tests and generated data", () => {
+    const files = bundleInputCandidates();
+    expect(files).toContain("server/_core/index.ts");
+    expect(files).toContain("shared/content/glossary.ts");
+    expect(files).toContain("content/catalog.ts");
+    expect(files).toContain("vite.config.ts");
+    expect(files.some(file => file.startsWith("drizzle/"))).toBe(true);
+    expect(files.some(file => TEST_FILE.test(file) || isGeneratedData(file))).toBe(false);
+  });
+
+  it("has no tagged template containing non-ASCII text (write it with \\u escapes or drop the tag)", () => {
+    const found = bundleInputCandidates().flatMap(file =>
+      nonAsciiTaggedTemplates(file, readFileSync(path.join(repositoryRoot, file), "utf8")).map(line => `${file}:${line}`));
+    expect(found, "use \\u escapes instead of non-ASCII text, or remove the tag").toEqual([]);
+  }, 30_000);
 });
