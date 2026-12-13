@@ -7,8 +7,8 @@
 - **種別**: 修正設計書
 - **対象バージョン**: 採番なし（実装ログの次 Phase で採番）
 - **前提コミット**: `bb26886`（origin/main、PR #296 で PR #295 を取り消した版、5,337語）。測定用の 5,937語データは `d871971`（ブランチ `feat/glossary-add-600-20261211`、PR #295 相当）
-- **ステータス**: 設計レビュー待ち（2026-12-13、未確定事項 U-1〜U-8 は利用者が推奨案で確定。§9）
-- **関連**: [修正設計書_セキュリティ残課題P2P3_2026-10-20.md](修正設計書_セキュリティ残課題P2P3_2026-10-20.md)（§5.2 最悪時メモリ予算・U-6）/ [実装ログ.md](実装ログ.md)（2026-10-21 U-6）/ [northflank-production.md](northflank-production.md) / [運用管理台帳_Northflank設定_2026-10-05.md](運用管理台帳_Northflank設定_2026-10-05.md) / [実装設計書_ゲーム内用語集の基盤_2026-11-15.md](実装設計書_ゲーム内用語集の基盤_2026-11-15.md) / [修正設計書_運用安定化と保守性改善_2026-10-19.md](修正設計書_運用安定化と保守性改善_2026-10-19.md)（公開版 descriptor・公開後検査）
+- **ステータス**: 承認済み（2026-12-13 利用者承認、段階1から実装）
+- **関連**: 設計レビュー [設計レビュー_本番APIのメモリ不足OOMKilled対策_2026-12-13.md](設計レビュー_本番APIのメモリ不足OOMKilled対策_2026-12-13.md)（ラウンド1 REQUEST_CHANGES。指摘はすべて反映済み、変更履歴参照）/ [修正設計書_セキュリティ残課題P2P3_2026-10-20.md](修正設計書_セキュリティ残課題P2P3_2026-10-20.md)（§5.2 最悪時メモリ予算・U-6）/ [実装ログ.md](実装ログ.md)（2026-10-21 U-6）/ [northflank-production.md](northflank-production.md) / [運用管理台帳_Northflank設定_2026-10-05.md](運用管理台帳_Northflank設定_2026-10-05.md) / [実装設計書_ゲーム内用語集の基盤_2026-11-15.md](実装設計書_ゲーム内用語集の基盤_2026-11-15.md) / [修正設計書_運用安定化と保守性改善_2026-10-19.md](修正設計書_運用安定化と保守性改善_2026-10-19.md)（公開版 descriptor・公開後検査）
 
 ---
 
@@ -73,7 +73,7 @@
 
 ### 2.1 IN
 
-- **段階1**：`contentRepository()` / `contentManifest()` の結果をプロセス内で1回だけ作って使い回す。`adminSettings` の未翻訳原文数を、全件の翻訳状態判定をせずに数える。
+- **段階1**：`contentManifest()` の結果と公開原文数だけをプロセス内で1回だけ作って使い回す（索引本体は保持しない）。起動時に manifest を作る。`adminSettings` の未翻訳原文数を、全件の翻訳状態判定をせずに返す。
 - **段階2**：用語集の翻訳生成物（`content/translations/{en,zh-CN}/glossary_*` の4ファイル×2言語）を API bundle から外す。`contentRevision` はビルド前に計算した値を生成ファイルに書き、API はそれを返す。翻訳の検査は今までどおり `content:check`（tsx で全データを読む）で行う。
 - **段階3**：`guides.ts` / `teams.ts` / `constellations.ts` / `guideMetadata.ts` が別々に作っている旧形式テキスト索引（全原文・全翻訳のコピー）を、1つの共有インスタンスにまとめる。段階2の後に別 PR で行う（§9 U-4）。
 - 条件付き：段階2b（用語集の日本語原文生成物も API bundle から外す）は、段階2の測定で基準に届かないときだけ行う（§9 U-3）。段階4a（ヒープ上限）・4b（プラン増強）・用語集の件数を抑える案は、段階1〜3の後でも §8.4 に届かないときに改めて利用者が判断する（§9 U-5）。4b の費用は事前に確認しておく（§7.5）。
@@ -90,7 +90,7 @@
 
 ### 3.1 採用方針
 
-1. **段階1（最小変更・最優先）**：`repository.ts` に、作った結果を入れておくモジュール変数を置く。2回目以降はそれを返す。起動時の1回目で検査も済むので、検査の網羅性は今と同じ。
+1. **段階1（最小変更・最優先）**：`repository.ts` で、**小さな派生値だけ**をモジュール変数に入れて使い回す。入れるのは `contentManifest()` の結果（数 KB）と、`adminSettings` 用の公開原文数（数値1つ）。索引本体（`contentRepository()` の戻り値）はキャッシュせず、作ったら捨てる。起動時に `contentManifest()` を呼び、検査と manifest・原文数の計算を受け付け前に済ませる。検査の網羅性は今と同じ（設計レビュー M-1・m-4）。
 2. **段階2（待機時の削減）**：API のビルドを esbuild の CLI から小さなビルドスクリプトに替える。esbuild の plugin で、用語集翻訳の8ファイル（4モジュール×2言語）だけを空の `records` に置き換える。データファイル、生成器、tsx での実行・テストは変えない。`contentRevision` は `content:generate` が生成ファイルへ書き、`content:check` が全データで計算し直して一致を確かめる（クライアント用の `client/src/content/manifest.ts` と同じ仕組み）。現行値を保つ（§9 U-2）。
 3. **段階3（待機時の削減・挙動不変）**：4モジュールが別々に作っている旧形式テキスト索引を、新しいファイル `server/content/canonicalLegacyTexts.ts` で1回だけ作り、共有する。
 4. **進め方（§9 U-1・U-4 で確定）**：段階1 → 段階2 → 段階3 の順に、それぞれ別 PR・別デプロイにする。段階1だけでもピークと応答時間が大きく下がる見込みで、すぐ効く。段階2は bundle の作り方を変えるので、段階1の効果を本番で確かめてから入れる。段階3は小さいが、効果を分けて測るため段階2の後に入れる。各段階の後に §7 の手順で測る。
@@ -99,7 +99,8 @@
 
 | 案 | 内容 | 評価 |
 | --- | --- | --- |
-| 段階1：メモ化（採用） | 結果をモジュール変数に入れる | 変更は1ファイル。値は変わらない。ピークと応答時間の主因を取り除く |
+| 段階1：派生値（manifest・公開原文数）だけのメモ化（採用） | 小さな値だけをモジュール変数に入れ、索引本体は捨てる | 値は変わらない。ピークと応答時間の主因（要求ごとの作り直し）を取り除き、常駐量は増えない |
+| 段階1：索引全体のメモ化 | `contentRepository()` の戻り値をキャッシュする | ピーク対策の効果は同じだが、zod parse 済みのカタログ全体が常駐する。設計レビューの補助測定（Node 24・tsx・5,337語）で GC 後の heapUsed が約 +16 MiB、RSS が約 +13 MiB 増えた。本番の待機時がすでに目標を超えているため不採用（M-1） |
 | 段階1：起動時に manifest を作り、各所へ引数で渡す | 依存を明示できる | 呼び出し元を5か所以上直す。効果はメモ化と同じ。不採用 |
 | 段階2：esbuild plugin で API bundle だけ差し替える（採用） | 用語集翻訳8ファイル→空 | データと生成器はそのまま。差し替える対象が狭く、ビルド時に確かめられる（§4.2.2） |
 | 段階2：`content:catalog-index` の生成器を変え、用語集翻訳を別ファイルに分ける | API 用とスクリプト用で別のカタログを import | 生成器・`content:check`・スキル手順書（`common-rules-and-matrix.md`）への影響が大きい。不採用 |
@@ -121,75 +122,105 @@
 
 ### 3.4 トレードオフ・ロールバック
 
-- 段階1：キャッシュした索引を呼び出し側が書き換えると、以後の呼び出しにも影響する。現行の呼び出し元（§1.3 の表と `scripts/content/*`）は読み取りだけであることを実装時に確かめる（§4.1.3）。ロールバックは PR の revert だけ。
+- 段階1：キャッシュするのは manifest と原文数だけで、索引本体は今と同じく呼ぶたびに新しく作るため、戻り値の書き換えによる波及は起きない。manifest の戻り値（配列を含む）は書き換えないことを JSDoc に書く。待機時の常駐量は増えない見込みで、§8.1 の非悪化基準で確かめる。起動時に manifest を作る分、起動がわずかに遅くなる（設計レビューの補助測定で `contentDigest` 約 350 ms）。ロールバックは PR の revert だけ。
+- **ロールバック先も OOM が起きやすい（N-3）**：revert で戻る先（`bb26886` 相当）でも OOMKilled が起きている。どの段階の公開後でも、メモリが悪化して OOMKilled・再起動が続く場合の緊急策（4b のプラン増強の一時適用、4a のヒープ上限の一時指定、問題の段階の revert）の採否と範囲は、**利用者が判断する**。AI・実装者は、§7.5 で確かめた費用と、その時点のメトリクス（メモリ推移・OOMKilled 回数）を提示するところまで行い、利用者の明示の承認を得てから Northflank の設定変更・revert を行う。一時適用したプランを元に戻す時期も利用者が判断する。
 - 段階3：4モジュールが同じインスタンスを共有する。`createLegacyTexts` の戻り値は関数だけで、状態を持つのは移行専用の `beginLegacyTextCapture()`（通常の API 実行では無効）だけなので、共有しても結果は変わらない。ロールバックは revert だけ。
 - 段階2：tsx で動かす開発・テストの API と、本番 bundle の API で、カタログの翻訳の中身が異なる。差は用語集翻訳8ファイルだけで、実行時に誰も読まないことをビルド時の検査（§4.2.2）と起動確認で保証する。ロールバックは revert で、`contentRevision` の値は変わらないので公開後検査に影響しない。
 - 起動後の毎回の検査がなくなる：今は `languages.settings` を呼ぶたびに `assertGlossaryValid(today)` が走り、日付に依存する検査（`dataAsOf` が未来の日付）も毎回評価される。段階1以降は起動時の1回だけになる。検査は `content:check`・CI でも行うので許容する。
 
 ## 4. 詳細仕様・契約変更
 
-### 4.1 段階1：索引と manifest のメモ化
+### 4.1 段階1：manifest と公開原文数のメモ化（索引本体は保持しない）
 
 #### 4.1.1 `server/content/repository.ts`
 
-- 今の `contentRepository()` の本体を `buildContentRepository()` に名前を変え、export する（テストやスクリプトで作り直しが要るとき用）。
-- `contentRepository()` はモジュール変数 `cachedRepository` が未設定なら `buildContentRepository()` を呼んで入れ、設定済みならそれを返す。例外が出たときは何も入れず、例外をそのまま投げる（次の呼び出しで作り直す。今と同じ挙動）。
-- `contentManifest()` も同じように、作った結果を `cachedManifest` に入れて返す。`contentRevision` の計算（`contentDigest`）も1回だけになる。
-- 返り値の型・値は変えない。
-- 凍結（`Object.freeze`）はしない。深い凍結は全オブジェクトを走査して遅くなり、浅い凍結は効果が薄いため。代わりに「戻り値を書き換えない」ことを関数の JSDoc に書く。
+- `contentRepository()` は今のまま（呼ぶたびに作り直し、キャッシュしない）。スクリプト（`scripts/content/*`）とテストの挙動は変わらない。
+- 内部に、1回だけ作る小さなスナップショット `{ manifest, publicSourceCount }` を置く（モジュール変数 `cachedSnapshot`）。
+  - 未設定なら `contentRepository()` を1回呼んで索引を作り、そこから manifest（今の `contentManifest()` と同じ値。`contentRevision` は `contentDigest(index.catalog)`）と公開原文数を計算して入れる。**索引そのものはモジュール変数に入れず、関数を抜けたら GC の対象になる**（M-1）。
+  - 例外が出たときは何も入れず、例外をそのまま投げる（次の呼び出しで作り直す。今と同じ挙動）。
+- `contentManifest()` はスナップショットの `manifest` を返す。戻り値の型・値は変えない。戻り値を書き換えないことを JSDoc に書く（凍結はしない。値は小さいが、呼び出し元はすべて読み取りだけのため）。
+- 新しく `publicSourceCount()` を export し、スナップショットの値を返す。数え方は、索引の `sources`（**`index.sources` の Map の値。`catalog.sources` の配列ではない**）のうち `audience === "public"` の件数（N-1）。`reportCoverage(index, "public").sourceCount` と同じ条件（`coverage.ts` は `index.sources.values()` を audience で絞って数えている）。
 
 #### 4.1.2 `server/languageSettings.ts`
 
-- `adminSettings` の `reportCoverage(contentRepository(), "public").sourceCount` は、公開原文の件数しか使っていない。全原文×2言語の翻訳状態判定（`sourceHash` の計算を含む）をやめ、`contentRepository().sources` のうち `audience === "public"` の件数を数える。値は今と同じになる（`reportCoverage` の `sourceCount` は同じ条件で数えている）。
+- `adminSettings` の `reportCoverage(contentRepository(), "public").sourceCount` を `publicSourceCount()` に替える。全原文×2言語の翻訳状態判定（`sourceHash` の計算を含む）と索引の作り直しが無くなる。表示値は変わらない。
+- `reportCoverage` と `contentRepository` の import は、他で使っていなければ外す。
 - `readLanguageSettings()` と `publish` の `contentManifest().readyLanguages` は変えない（メモ化で軽くなる）。
 
-#### 4.1.3 テストへの影響と扱い
+#### 4.1.3 `server/_core/index.ts`（起動時の検査）
 
-- vitest はテストファイルごとにモジュールを読み込み直すので、ファイルをまたいでキャッシュは残らない。`server/glossaryRouter.test.ts` の `vi.mock("../content/glossary/hsr", …)` は、そのファイルの中ではモックされた入力で1回作られ、使い回される。今と同じ結果になる。
-- 同じファイルの中で入力を差し替えてから `contentRepository()` を呼び直すテストがあれば、`buildContentRepository()` を直接呼ぶ形に直す。2026-12-13 時点で確認した呼び出し元テスト（`repository.test.ts`、`catalogAcceptance.test.ts`、`characters.test.ts`、`improvementBacklog.test.ts`、`adoptUi.test.ts`、`glossaryRouter.test.ts`）には、入力の差し替えや戻り値の書き換えは見当たらなかった。実装時に `contentRepository()` / `contentManifest()` を呼ぶ全テスト・全スクリプトを grep して、もう一度確かめる。
-- キャッシュのリセット関数は作らない（必要になったら `buildContentRepository()` を使う）。
+- 起動時の `contentRepository();` を `contentManifest();` に替える（m-4）。中で索引を作って検査するので、構造が壊れていれば今と同じく受け付け前に止まる。あわせて manifest（`contentDigest` を含む）と公開原文数の計算もここで済み、デプロイ後の最初の `languages.settings` の要求に重い計算が残らない。
+- 段階2の後は `contentRevision` が生成値になるので `contentDigest` の計算は無くなるが、検査と原文数の計算のために、起動時の呼び出しはそのまま残す。
+
+#### 4.1.4 テストへの影響と扱い
+
+- `contentRepository()` は挙動を変えないので、これを呼ぶ既存テスト・スクリプトへの影響は無い。
+- キャッシュするのは `contentManifest()` / `publicSourceCount()` だけ。vitest はテストファイルごとにモジュールを読み込み直すので、ファイルをまたいでキャッシュは残らない。`server/glossaryRouter.test.ts` の `vi.mock("../content/glossary/hsr", …)` は、そのファイルの中ではモックされた入力で1回作られ、使い回される。今と同じ結果になる。
+- キャッシュのリセット関数は作らない。
 - 追加するテスト（`server/content/repository.test.ts`）：
-  - `contentRepository()` を2回呼ぶと同じオブジェクトが返る。`contentManifest()` も同じ。
-  - `contentManifest().contentRevision` が `client/src/content/manifest.ts` の `CONTENT_MANIFEST.contentRevision` と一致する（今は `content:check` だけが見ている）。
-- `server/languageSettings.test.ts`：`adminSettings` の `unavailableSources` が、変更前の `reportCoverage(...).sourceCount` と同じ値になること。
+  - `contentManifest()` を2回呼ぶと同じオブジェクトが返る。
+  - `publicSourceCount()` が `reportCoverage(contentRepository(), "public").sourceCount` と一致する。
+  - `contentManifest().contentRevision` が `client/src/content/manifest.ts` の `CONTENT_MANIFEST.contentRevision` と一致する（今は `content:check` だけが見ている）。段階2でこのテストは `computeContentRevision() === CONTENT_REVISION` に置き換える（§4.2.3、M-2）。
+- `server/languageSettings.test.ts`：`adminSettings` の `unavailableSources` が `reportCoverage(contentRepository(), "public").sourceCount` と同じ値になること。
 
 ### 4.2 段階2：用語集の翻訳生成物を API bundle から外す
 
 #### 4.2.1 外す対象と外し方
 
-- 対象は、パスが `content/translations/en/glossary_<name>.ts` と `content/translations/zh-CN/glossary_<name>.ts`（`<name>` は `categories` / `hsr` / `genshin` / `zzz`）の **8ファイルだけ**。`content/translations/*/ui_components_SiteHeader_glossary1.ts` のような、名前に `glossary` を含む UI 翻訳は対象外（パターンは `^glossary_` の先頭一致に限る）。
+- 対象は、**パターン**で決める（固定の一覧は持たない。m-1）。
+  - 判定するパス：リポジトリ直下からの相対パスで、区切りを `/` にそろえたもの（Windows の `\` も `/` に直す）。
+  - パターン：`^content/translations/(en|zh-CN)/glossary_[^/]+\.ts$`。**大文字小文字を区別する**。
+  - 2026-12-13 時点で当たるのは、`<name>` が `categories` / `hsr` / `genshin` / `zzz` の **8ファイル**（4モジュール×2言語）。用語集のゲームが増えて `glossary_<新>.ts` ができれば、自動的に対象に入る。
+  - `ui_components_SiteHeader_glossary1.ts`・`ui_pages_Glossary*.ts` のような、名前の途中に `glossary` / `Glossary` を含む UI 翻訳は対象外（ファイル名の先頭一致かつ大文字小文字を区別するため）。
 - 新しく `scripts/build-api.mjs` を置く（Node 標準と esbuild の JS API だけを使う）。中身は今の CLI と同じ設定（`server/_core/index.ts` を入口、`--platform=node --packages=external --bundle --format=esm --outdir=dist`）に plugin を1つ足したもの。
-  - plugin は `onResolve` で、解決後のパスが上の8ファイルに当たる import を、`export const records = {};` だけを返す仮想モジュールへ置き換える。
-- `package.json` の `build` / `build:api` の esbuild 部分を `node scripts/build-api.mjs` に替える。`pnpm content:check &&` を先に実行する順序は変えない。`Dockerfile.northflank`、`.github/workflows/*.yml`（`pnpm build:api` を呼ぶだけ）は変えない。
+  - plugin の `onResolve` は、指定子が `glossary_` を含む import だけを受け取る（`filter`）。esbuild が `onResolve` に渡すのは解決前の指定子（例：`./translations/en/glossary_hsr`）なので、`build.resolve()`（plugin 自身を再帰させない指定で）を使って実ファイルのパスに解決し、上のパターンで判定する。当たったものだけを、`export const records = {};` だけを返す仮想モジュール（namespace を分ける）へ置き換え、置き換えた実ファイルのパスを記録する。当たらなければ何もしない（esbuild の通常の解決に任せる）。
+  - 判定に使う関数（パスの正規化とパターン判定、§4.2.2 の検査）は `scripts/build-api.mjs` から export する。ビルドは、直接実行したときだけ動かす（`releaseManifest.ts` と同じく、import されても副作用を持たない）。
+- `package.json` の `build` / `build:api` の esbuild 部分を `node scripts/build-api.mjs` に替える。`pnpm content:check &&` を先に実行する順序は変えない。`Dockerfile.northflank`、`.github/workflows/*.yml`（`pnpm build:api` を呼ぶだけ）は変えない（テストは vitest で走らせるので workflow の追加も要らない。§4.2.5）。
 - 開発時の tsx 実行、vitest、`content:*` スクリプトは今までどおり全データを読む。翻訳の検査（`unknown-translation`、`report` / `export` / `ready`）は `content:check` と CI で行う。
 
 #### 4.2.2 ビルド時の検査（`scripts/build-api.mjs` の中で行う）
 
-- esbuild の `metafile` を有効にし、出力の `inputs` に次が成り立たなければビルドを失敗させる。
-  - 上の8ファイルが1つも含まれていない（置き換えが効いている）。
-  - 仮想モジュールへの置き換えがちょうど8件起きた（対象のファイル名が変わったり増えたりしたのに気づかずに通らない）。生成ファイルの名前が変わったときはここで失敗し、スクリプトの対象一覧を直す。
-- 用語集以外の `content/translations/*` は置き換えていない（置き換え件数で担保する）。
+esbuild の `metafile` を有効にし、次のどれかが成り立たなければビルドを失敗させる（終了コード1、どの検査で落ちたかを出力）。
+
+1. metafile の `inputs` のパスを正規化してパターンに当てたとき、**当たるものが1つも無い**（置き換えが効いている。新しく増えたファイルが黙って入ることも防ぐ）。
+2. ディスク上の `content/translations/en/` と `content/translations/zh-CN/` を読み、パターンに当たるファイルの集合を作る。plugin が置き換えたファイルの集合が、**これとちょうど一致する**（件数と中身の両方。ディスクの対象が0件のときも失敗させる）。
+3. 置き換えたファイルはすべてパターンに当たる（用語集以外の `content/translations/*` を置き換えていない）。
 
 #### 4.2.3 `contentRevision` の扱い（値は変えない）
 
 - 新しい生成ファイル `server/content/contentRevision.generated.ts` を置く。中身は `export const CONTENT_REVISION = "<64桁hex>";` だけ。
-- `scripts/content/commands.ts`
-  - `generate`：`computeContentRevision()`（＝ 今の `contentDigest(contentRepository().catalog)`。全データを読む tsx 上で計算）の値を、`client/src/content/manifest.ts` と `server/content/contentRevision.generated.ts` の両方に書く。
-  - `check`：`server/content/contentRevision.generated.ts` の値が `computeContentRevision()` と一致しなければ失敗する（`Content revision differs`）。クライアント manifest の照合は今のまま。
 - `server/content/repository.ts`
-  - `computeContentRevision()` を export する（全カタログのハッシュ。スクリプト専用）。
-  - `contentManifest().contentRevision` は `CONTENT_REVISION`（生成ファイルの値）を返す。API の実行時にはハッシュを計算しない。
+  - `computeContentRevision()` を export する。中身は `contentDigest(contentRepository().catalog)`（全カタログのハッシュ）で、呼ぶたびに計算する（キャッシュしない）。スクリプトとテスト専用で、API の実行時には呼ばない。
+  - `contentManifest().contentRevision` は `CONTENT_REVISION`（生成ファイルを読み込んだ時点の値）を返す。API の実行時にはハッシュを計算しない。
+- `scripts/content/commands.ts`（値の出どころを `computeContentRevision()` に固定する。M-2）
+  - `generatedManifestText()`：client manifest の `contentRevision` は、`contentManifest()` ではなく **`computeContentRevision()` から取る**。`contentManifest()` は生成ファイルを読み込んだ時点の古い値を返しうるため、生成器では使わない。その他の項目（`schemaVersion`・`translationMode`・`readyLanguages`・`glossaryGames`）は今のまま。
+  - `generate`：`computeContentRevision()` を1回計算し、その値で `server/content/contentRevision.generated.ts` と `client/src/content/manifest.ts` の両方を書く。1回の `generate` で両方が新しい値になる。
+  - `check`：**最初に** `server/content/contentRevision.generated.ts` の本文と、`computeContentRevision()` から作った本文を比べる。違えば `Content revision differs: run content:generate` で失敗する。続けて client manifest を、同じ `computeContentRevision()` の値から作った本文と比べる（今の照合と同じ形。全データでの計算値と直接比べる）。
+  - 照合と本文の生成は、文字列を受け取る純粋関数に切り出してテストする（§4.2.5）。
 - この結果、次の値はすべて今と同じになる。
   - API が返す `presentation.contentRevision`、用語集 DTO の `contentRevision`
   - `client/src/content/manifest.ts` の `contentRevision`（クライアントの `validPreparationManifest` と DTO の照合）
   - `scripts/content/releaseManifest.ts` が書く `release.json` の `contentRevision`・`catalogDigest`・`probes[].referenceDigest`
   - `scripts/monitor-production.mjs` の比較（descriptor と API 応答のダイジェスト）
-- 生成ファイルが古いままの場合（データを変えたのに `content:generate` を忘れた場合）は、`content:check` が失敗する。`build:api` と CI（`validate-api.yml`、`deploy-pages.yml`）は `content:check` を先に実行するので、古い値のまま配備されない。データ更新の手順は今と同じ（`content:generate` が1ファイル多く書くだけ）。
+- 生成ファイルが古いままの場合（データを変えたのに `content:generate` を忘れた場合）は、`content:check` が失敗する。`build:api` と CI（`validate-api.yml`、`deploy-pages.yml`）は `content:check` を先に実行するので、古い値のまま配備されない。データ更新の手順は今と同じで、`content:generate` を1回実行してから `content:check` を実行すれば通る（`generate` が1ファイル多く書くだけ）。`pnpm test` でも `computeContentRevision() === CONTENT_REVISION` のテストで気づける。
 
 #### 4.2.4 API 実行時の検査
 
-- 起動時の `contentRepository()` は残す。API bundle では用語集翻訳が空のカタログを検査することになる。翻訳が無いことはエラーにならない（`indexCatalog` は「原文の無い翻訳」だけを issue にする）ので、起動は今までどおり通る。
-- 段階2の後は、API の `contentRepository().catalog.translations` に用語集の翻訳が入らない。API の中でこれを読むのは `adminSettings` だけで、段階1で原文数だけを数える形にしたため、表示値は変わらない。
+- 起動時の `contentManifest()`（段階1、§4.1.3）は残す。中で索引を作り、検査と公開原文数の計算を行う。API bundle では用語集翻訳が空のカタログを検査することになる。翻訳が無いことはエラーにならない（`indexCatalog` は「原文の無い翻訳」だけを issue にする）ので、起動は今までどおり通る。
+- 段階2の後は、API の索引の `catalog.translations` に用語集の翻訳が入らない。公開原文数は `index.sources`（原文）だけから数えるので、翻訳を外しても値は変わらない。
+
+#### 4.2.5 テスト（段階2。vitest で実行し、CI の `pnpm test` に乗せる。m-2）
+
+vitest の `include` は `server/**` と `client/src/**` なので、テストは `server/` 配下に置き、`scripts/` のモジュールを import する。
+
+- `server/buildApi.test.ts`（新規）：`scripts/build-api.mjs` から export した判定関数を import して確かめる。
+  - パスの正規化とパターン判定：`content/translations/en/glossary_hsr.ts`・`content\translations\zh-CN\glossary_zzz.ts`（`\` 区切り）・`glossary_categories.ts` に当たり、`ui_components_SiteHeader_glossary1.ts`・`ui_pages_Glossary.ts`・`content/translations/en/Glossary_hsr.ts`（大文字）・`content/ja/glossary/hsr.ts` には当たらない。
+  - §4.2.2 の検査関数：入力（metafile の `inputs` のパス一覧、置き換えた集合、ディスク上の集合）を受け取る純粋関数として、正常系と、1〜3のそれぞれが崩れたとき（入力に残っている、ディスクにあるのに置き換えていない、対象外を置き換えた、ディスクの対象が0件）に失敗を返すこと。
+  - ディスク上の実際の対象が今は8ファイルであること（生成物の名前が変わったら気づけるように）。
+- `server/content/repository.test.ts`（段階1のテストを置き換え・追加）：
+  - `computeContentRevision() === CONTENT_REVISION`（生成値が古いと `pnpm test` でも失敗する。全カタログを走査するので期限を長めにする）。
+  - `contentManifest().contentRevision === CONTENT_REVISION`。
+- `scripts/content/commands.ts` の照合は、文字列を受け取る純粋関数（例：生成ファイルの本文を作る関数と、本文と計算値を比べてエラー文を返す関数）に切り出し、`server/content/repository.test.ts` または既存の `commands` を使うテストから、ファイルを書き換えずに確かめる：一致なら問題なし、不一致なら `content:generate` の実行を案内するエラー文になること。
 
 ### 4.3 段階3：旧形式テキスト索引の共有
 
@@ -208,7 +239,7 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 
 `createLegacyTexts` は中で `indexCatalog()` → zod の `parseCatalog()` を呼ぶため、全原文と全翻訳の検証済みコピーと、原文 ID の Map が呼び出しごとにできる。これが4組常駐している。
 
-他の `createLegacyTexts` 呼び出し（`server/batch17Parties.ts`、`server/buildAdvisor.ts`、`server/characterConstellations.ts`、`server/gameProviders.ts`、`server/batch23GenshinData.ts`、`server/content/history.ts`、`server/content/linkHistory.ts`）は、モジュールごとの小さな原文・翻訳だけを渡しているので対象外。
+他の `createLegacyTexts` 呼び出し（`server/batch17Parties.ts`、`server/buildAdvisor.ts`、`server/characterConstellations.ts`、`server/gameProviders.ts`、`server/batch23GenshinData.ts`、`server/content/history.ts`、`server/content/linkHistory.ts`）は、モジュールごとの小さな原文・翻訳だけを渡しているので対象外。別名で import して呼んでいる箇所（`server/buildAdvisor.ts`・`server/enkaFallback.ts`・`server/gameProviders.ts` の `createLegacyTexts as createXxxTexts` 形式）も、小さな原文か `{}` を渡しているだけなので対象外（m-6）。`canonicalTranslations` を import しているのは、今は上の4モジュールだけ。
 
 #### 4.3.2 変更
 
@@ -217,6 +248,7 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
   - モジュール読み込み時に1回だけ作る（ES モジュールは1プロセスで1回だけ評価される）。壊れた原文があれば今と同じく読み込み時に例外になる。
 - 4モジュールは自前の `createLegacyTexts(...)` をやめ、`canonicalLegacyTexts` を import して使う。それぞれの `canonicalSources` / `canonicalTranslations` の import は、他で使っていなければ外す（`guides.ts` は `knownSources` で `canonicalSources` を使うので残す）。
 - `legacyTexts.ts` は変えない。
+- 起動時の検査の順序がわずかに変わる（N-4）：`guideMetadata.ts` は今、`validateGuideMetadata()` を `createLegacyTexts` より先に実行している。共有モジュールを import すると、ES モジュールの import が先に評価されるため、共有インスタンスの作成（`createLegacyTexts`）が先になる。両方が壊れている場合に先に出るエラーが変わるだけで、どちらかが壊れていれば起動時に失敗することは変わらない。許容する。
 - 段階2の後に入れるので、API bundle では共有インスタンスも用語集翻訳が空のカタログから作られる（段階2と矛盾しない）。
 
 #### 4.3.3 値・契約
@@ -227,7 +259,7 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 #### 4.3.4 テスト
 
 - 追加：`server/content/canonicalLegacyTexts.test.ts`
-  - `server/` 配下（テストを除く）で `createLegacyTexts(` に `canonicalSources` を渡している箇所が、`canonicalLegacyTexts.ts` の1か所だけであることを、ソースの文字列を読んで確かめる。
+  - `server/` 配下（`*.test.ts` を除く）で `canonicalTranslations` を import しているファイルが `server/content/canonicalLegacyTexts.ts` だけであることを、ソースの文字列を読んで確かめる（m-6。`createLegacyTexts(` の呼び出しを探す方法は、別名 import と複数行の呼び出しを取りこぼすため使わない）。
   - 4モジュールの公開関数で作った結果（ガイド・PT・凸・ガイドメタデータ）が、変更前と同じであることは既存のテストと golden-snapshot で確かめる（新しいテストは作らない）。
 - 既存の `guides.test.ts` / `teams.test.ts` / `constellations.test.ts` / `guideMetadata.test.ts` / `presentation.test.ts` はそのまま通ること。
 
@@ -235,6 +267,7 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 
 - DB スキーマ：変更なし。
 - tRPC：入出力の形・値は変更なし（`languages.settings` / `languages.adminSettings` / `languages.publish` / 用語集 / カタログ / 照会）。
+- `server/content/repository.ts` の export が増える（段階1で `publicSourceCount()`、段階2で `computeContentRevision()`）。`contentRepository()` / `contentManifest()` の型・値は変わらない。
 - 生成ファイルが1つ増える（`server/content/contentRevision.generated.ts`。`content:generate` が書き、`content:check` が照合する）。
 - ビルドコマンドの中身が変わる（`build` / `build:api`）。出力先 `dist/index.js` と起動コマンドは同じ。
 
@@ -243,7 +276,11 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 - [ ] `contentRevision` の値が変更前のビルドと完全に一致する（同じデータで、変更前後の `release.json` 相当の `contentRevision`・`catalogDigest`・`referenceDigest` を比べる）。
 - [ ] 公開後検査（`scripts/monitor-production.mjs`）が `reason=ok` で通る。
 - [ ] クライアントの表示が「版不一致（revision）」の扱いに落ちない。
-- [ ] API の応答本文が変更前と同じ。キャラクターデータ面は `scripts/golden-snapshot.mjs compare` で差分なし（tsx 実行で全データを読むため、段階2の bundle 差し替えは対象外）。bundle での確認として、§7.2 の測定時に変更前後の `dist/index.js` へ同じ要求（カタログ、照会3ゲーム、用語集3ゲーム＋索引、更新履歴、`languages.settings`）を送り、応答本文の SHA-256 が一致することを確かめる。
+- [ ] API の応答本文が変更前と同じ。キャラクターデータ面は `scripts/golden-snapshot.mjs compare` で差分なし（tsx 実行で全データを読むため、段階2の bundle 差し替えは対象外）。bundle での確認として、§7.2 の測定時に変更前後の `dist/index.js` へ同じ要求を送り、応答本文の SHA-256 が一致することを確かめる（m-3）。送る要求は次のとおり。
+  - カタログ（`monitor-production.mjs` の `catalogPath()` と同じ要求）
+  - **カタログに載っている全キャラの参照応答（3ゲーム全件。`characterReference` の応答で、`monitor-production.mjs` の `referencePath(game, name)` と同じ形）**。PT（`teams.ts`）・凸（`constellations.ts`）の旧形式テキストをすべて通すため。ローカルなら数百件で済む
+  - 用語集3ゲーム（全文と索引）、更新履歴、`languages.settings`
+  - 外部 API が要る UID 照会は対象外（ここで言う「照会」は参照応答を指す）
 - [ ] 管理画面の言語設定で「未翻訳の原文」数が変わらない。
 - [ ] 起動時に構造が壊れたコンテンツを読んだら、今までどおり受け付け前に止まる。
 - [ ] `content:check` / `content:report` / `content:export` / `content:ready` / `content:backlog` の出力が変わらない（スクリプトは全データを読む）。
@@ -252,32 +289,35 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 
 段階1（PR 1）
 
-1. `server/content/repository.ts`：`buildContentRepository()` の切り出し、`contentRepository()` / `contentManifest()` のメモ化、JSDoc。
-2. `server/languageSettings.ts`：`adminSettings` の原文数の数え方。
-3. `server/content/repository.test.ts`、`server/languageSettings.test.ts`：§4.1.3 のテスト。
+1. `server/content/repository.ts`：スナップショット（manifest・公開原文数）のメモ化、`publicSourceCount()` の追加、JSDoc（§4.1.1）。
+2. `server/languageSettings.ts`：`adminSettings` を `publicSourceCount()` に替える（§4.1.2）。
+3. `server/_core/index.ts`：起動時の呼び出しを `contentManifest()` に替える（§4.1.3）。
+4. `server/content/repository.test.ts`、`server/languageSettings.test.ts`：§4.1.4 のテスト。
 
-段階2（PR 2）
+段階2（PR 2。生成ファイルを手で書かないよう、生成器を先に作る。m-5）
 
-4. `server/content/contentRevision.generated.ts`（新規・生成物）。
-5. `server/content/repository.ts`：`computeContentRevision()`、`contentManifest()` が生成値を返す。
-6. `scripts/content/commands.ts`：`generate` / `check` の追加分。
-7. `scripts/build-api.mjs`（新規）：esbuild 設定、置き換え plugin、metafile の検査。
-8. `package.json`：`build` / `build:api` の esbuild 部分の置き換え。
-9. テスト：`content:check` が生成値の不一致で失敗すること、`scripts/build-api.mjs` の対象判定（8ファイルに当たり、`ui_components_SiteHeader_glossary1` には当たらない）。
+5. 5a `server/content/repository.ts`：`computeContentRevision()` の export だけを足す（`contentManifest()` はまだ変えない）。
+6. `scripts/content/commands.ts`：`generatedManifestText()` の値の出どころ、`generate` / `check` の追加分、照合用の純粋関数（§4.2.3）。
+7. `content:generate` を実行して `server/content/contentRevision.generated.ts`（新規・生成物）を作る。`content:check` が通ることと、client manifest に差分が無いことを確かめる。
+8. 5b `server/content/repository.ts`：`contentManifest().contentRevision` が生成値を返すようにする。
+9. `scripts/build-api.mjs`（新規）：esbuild 設定、置き換え plugin、判定関数の export、metafile の検査（§4.2.1・§4.2.2）。
+10. `package.json`：`build` / `build:api` の esbuild 部分の置き換え。
+11. テスト：§4.2.5（`server/buildApi.test.ts` 新規、`server/content/repository.test.ts` の置き換え・追加、照合関数のテスト）。
+12. 手順書（必須。m-5）：`.agents/skills/hoyoverse-character-update/references/common-rules-and-matrix.md` の `content:generate` の行（生成物の列。2026-12-13 時点で41行目付近）に `server/content/contentRevision.generated.ts` を加え、A 列の説明（「`client/src/content/` の生成物」、140行目付近）も生成物が `server/content/` にも出ることがわかる書き方に直す。`content/glossary/README.md` の生成物の列挙（19行目付近、`client/src/content/manifest.ts` を挙げている箇所）にも同じファイルを加える。`node scripts/check-skill-drift.mjs` を必ず実行する。
 
 段階3（PR 3、段階2の本番確認の後）
 
-10. `server/content/canonicalLegacyTexts.ts`（新規）：共有インスタンス。
-11. `server/content/guides.ts`：共有インスタンスを使う。
-12. `server/content/teams.ts`：同上。
-13. `server/content/constellations.ts`：同上。
-14. `server/content/guideMetadata.ts`：同上。
-15. `server/content/canonicalLegacyTexts.test.ts`（新規）：§4.3.4 のテスト。
+13. `server/content/canonicalLegacyTexts.ts`（新規）：共有インスタンス。
+14. `server/content/guides.ts`：共有インスタンスを使う。
+15. `server/content/teams.ts`：同上。
+16. `server/content/constellations.ts`：同上。
+17. `server/content/guideMetadata.ts`：同上。
+18. `server/content/canonicalLegacyTexts.test.ts`（新規）：§4.3.4 のテスト。
 
 文書（各 PR）
 
 - `docs/実装ログ.md`（Phase の記録と締め）、`docs/設計書インデックス.md`（状態）、`docs/northflank-production.md`（メモリの現状と監視の見方を追記）。
-- AGENTS.md §3 の影響確認：`scripts/content/commands.ts` を変えるので `.agents/skills/hoyoverse-character-update/references/common-rules-and-matrix.md` の見直し要否を確認し、PR 本文に書く。`content:generate` が書くファイルが増えることを、手順書（`content/glossary/README.md` を含む）に書く必要があるか確認する。スキル・手順書を変えたら `node scripts/check-skill-drift.mjs` を実行する。
+- AGENTS.md §3 の影響確認を PR 本文に書く。段階2は `scripts/content/commands.ts` を変えるので、手順12の手順書更新を必須で行う（確認だけでは済ませない）。workflow（`.github/workflows/*.yml`）は変えないので、`implementation-validation.md` の見直しは対象外。
 
 ## 7. テスト・検証計画
 
@@ -308,6 +348,7 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
    - F：B＋段階1＋2、G：C＋段階1＋2
    - H：B＋段階1＋2＋3、I：C＋段階1＋2＋3
    - 段階2b を行うことになった場合（§9 U-3）は、F・G にそれぞれ 2b を足したものも測る。
+   - 作り方の記録（N-2）：D〜I は、B（`bb26886`）または C（`d871971`）を起点に各段階の実装コミットを重ねて作る。版ごとに、使った作業ツリー（`git worktree` 等。一時的なものでよい）、起点のコミット、重ねたコミット（cherry-pick した hash、または段階の PR のマージ後コミット）、衝突の有無と解消内容を実装ログに記録し、同じ版を作り直せるようにする。起点が `d871971` の版は、用語集データ以外の差分が無いことを `git diff --stat` で確かめる。
 2. **ビルド**：各版で `build:api` と同じ手順で `dist/index.js` を作る（段階2以降は `scripts/build-api.mjs`）。bundle のサイズを記録する。
 3. **測定用の一時変更**：`server/db.ts` の `getDisplaySettingRows` を空配列を返すようにする。DB が無いと、`readLanguageSettings()` が `contentManifest()` に届く前に例外になり、測りたい処理が走らないため。測定が終わったら戻し、`git status` で差分が無いことを確かめる。
 4. **起動**：`API_ONLY=true`、DB 接続なし。その他の環境変数は 10/21 の隔離測定と同じ名前のものを使い、値（秘密値は除く）と Node の版を記録する。Node 22 の `node.exe --expose-gc` に、`process.memoryUsage()` を100 ms ごとに読んで最大値を記録する測定用 preload（`--import`）を付けて起動する。ポートはローカルの空きポートを使い、記録する。
@@ -334,12 +375,15 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 2. プランを替えるときの配備の挙動（Recreate による短い受付停止の有無）と、ビルド資源（nf-compute-400-16）に影響がないことを確かめる。
 3. 結果を [運用管理台帳_Northflank設定_2026-10-05.md](運用管理台帳_Northflank設定_2026-10-05.md) に、確認日とともに追記する（秘密値・請求情報の詳細は書かない）。実装ログにも、確認したことを1行残す。
 4. 段階1〜3の後でも §8.4 に届かないときは、§7.2 の測定値と上の費用を並べて、4a / 4b / 件数抑制の採否を利用者に判断してもらう。
+5. どの段階の公開後でも OOMKilled・再起動が続く緊急時は、§3.4（N-3）のとおり、上の費用とその時点のメトリクスを利用者に提示し、利用者の判断と明示の承認を得てから、4b の一時適用・4a・revert のいずれかを行う。
 
 ## 8. 受け入れ条件
 
 ### 8.1 段階1
 
 - [ ] §5 のチェックリストをすべて満たす（特に `contentRevision`・`catalogDigest`・`referenceDigest` が変更前と同じ）。
+- [ ] **待機時が悪化しない（M-1）**：ローカル測定（Node 22）で、D の待機時（GC後）の heapUsed が B＋4 MiB 以下かつ RSS が B＋8 MiB 以下。E と C の比較も同じ基準。許容幅は測定のばらつき分で、索引全体を常駐させた場合の増加（補助測定で heapUsed 約 +16 MiB）は検出できる幅にしてある。
+- [ ] 起動時に manifest を作る（§4.1.3）ので、起動直後の最初の `languages.settings` の応答も 20 ms 以下（m-4）。
 - [ ] ローカル測定（Node 22、D・E）で、`languages.settings` の2回目以降の応答が 20 ms 以下。
 - [ ] ローカル測定（Node 22、D・E）で、一巡後のピーク RSS（ヒープ上限なし）が待機時＋64 MiB 以下。
 - [ ] ローカル測定（Node 22、D・E）で、10並列の最大応答が A（10/21版）の値を下回る。
@@ -351,8 +395,11 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 ### 8.2 段階2
 
 - [ ] §5 のチェックリストをすべて満たす。
-- [ ] `scripts/build-api.mjs` の metafile 検査が通り、用語集翻訳8ファイルが API bundle に含まれない。
-- [ ] `content:check` が、生成値と計算値が食い違うと失敗する（テストで確かめる）。
+- [ ] `scripts/build-api.mjs` の metafile 検査（§4.2.2 の1〜3）が通り、パターンに当たる用語集翻訳（2026-12-13 時点で8ファイル）が API bundle に含まれない。
+- [ ] §4.2.5 のテストが vitest で通る（パス判定の境界、検査関数の失敗系、生成値と計算値の一致、照合関数のエラー文）。
+- [ ] `content:generate` を1回実行した直後に `content:check` が通る（データを1件変えて試し、試した変更は戻す。M-2）。
+- [ ] `content:check` が、生成値と計算値が食い違うと `content:generate` の実行を案内して失敗する。
+- [ ] 手順書（`common-rules-and-matrix.md`・`content/glossary/README.md`）を更新し、`node scripts/check-skill-drift.mjs` が通る（m-5）。
 - [ ] ローカル測定（Node 22）で、F の bundle サイズと待機時 RSS（GC後）・heapUsed が D より下がり、G が E より下がる。削減量を実装ログに記録する。
 - [ ] 本番で公開から7日間、OOMKilled と予期しない再起動が無い。
 - [ ] G の値と §8.4 の基準を照らし、段階2b の要否（§9 U-3）を実装ログに記録する。
@@ -360,7 +407,7 @@ createLegacyTexts(canonicalSources, canonicalTranslations.en, canonicalTranslati
 ### 8.3 段階3
 
 - [ ] §5 のチェックリストをすべて満たす（golden-snapshot で差分なし、bundle への同じ要求で応答本文の SHA-256 が一致、`contentRevision`・`catalogDigest`・`referenceDigest` が変更前と同じ）。
-- [ ] §4.3.4 のテストが通り、`server/` 配下で `canonicalSources` を渡す `createLegacyTexts` 呼び出しが1か所だけになっている。
+- [ ] §4.3.4 のテストが通り、`server/` 配下（テスト以外）で `canonicalTranslations` を import しているのが `canonicalLegacyTexts.ts` だけになっている。
 - [ ] ローカル測定（Node 22）で、H の待機時 RSS（GC後）・heapUsed が F より下がり、I が G より下がる。削減量を実装ログに記録する。
 - [ ] 起動時間（プロセス開始から `/api/health` が 200 を返すまで）が F より長くならない。
 - [ ] 本番で公開から7日間、OOMKilled と予期しない再起動が無い。
@@ -371,6 +418,7 @@ P2P3 の U-6 と同じ考え方で決める。**本番の待機時メモリに�
 
 - 本番：段階1〜3を公開した後の待機時メモリ（7日間の最大）が **約387 MiB 以下**（488 − 101）。
 - 増える分の見込み：ローカル測定（Node 22）の I − H（5,937語と5,337語の待機時の差）を本番の待機時に足しても、上の基準を満たす。
+  - 注記（N-2）：これは、ローカルの GC 後の値の差を、本番メトリクスの7日間の最大値（GC の時点を選べない値）に足すもので、性質の違う値を組み合わせた見積もりである。差は語数によって増える分の目安として使い、余裕がわずかなら安全側に判断する。Docker が使えるなら、本番と同じイメージ（Linux）で測った I − H を優先する。
 - 段階2の時点で G が基準に届かない見込みなら、段階3の前後で段階2b を行う（§9 U-3）。
 - 段階1〜3（と、行った場合は 2b）でも満たさない場合は、§7.5 で確かめた費用と測定値を添えて、4a / 4b / 件数抑制を利用者が改めて判断する（§9 U-5）。
 
@@ -389,6 +437,13 @@ P2P3 の U-6 と同じ考え方で決める。**本番の待機時メモリに�
 | U-7 | ローカル測定の Node の版 | **判断は Node 22 での測定値**で行う。用意の方法は §7.2 手順0 |
 | U-8 | 本設計書を置くブランチ | **main から切った別ブランチへ移してからコミット**する（用語集データの PR と分ける）。移動とコミットはメインセッションが行う |
 
+設計レビュー ラウンド1 の指摘（M-1・M-2・m-1〜m-6・N-1〜N-4）は、2026-12-13 に利用者の判断ですべて反映した。そのうち判断を伴うものは次のとおり。
+
+| ID | 論点 | 決定内容 |
+| --- | --- | --- |
+| R1-M-1 | 段階1でキャッシュする対象 | **manifest と公開原文数だけを保持し、索引本体は捨てる**（レビューの推奨案）。あわせて待機時が悪化しない基準を §8.1 に加える |
+| R1-N-3 | 公開後に悪化したときの緊急策の判断者 | **利用者**。AI・実装者は費用とメトリクスを提示し、利用者の明示の承認後に 4b の一時適用・4a・revert を行う（§3.4・§7.5） |
+
 新しい未確定事項はない。段階2b を行うことになった場合と、§8.4 未達で 4a / 4b / 件数抑制を選ぶ場合は、そのときに本設計書へ追記して利用者の判断を得る。
 
 ---
@@ -399,3 +454,4 @@ P2P3 の U-6 と同じ考え方で決める。**本番の待機時メモリに�
 | --- | --- |
 | 2026-12-13 | 新規作成（ドラフト）。本番の OOMKilled（PR #295 デプロイ時と現行版）とローカル実測をもとに、段階1（索引のメモ化）・段階2（用語集翻訳生成物を API bundle から外し、`contentRevision` はビルド前に計算した値を使う）を対象とし、段階3以降を比較した。 |
 | 2026-12-13 | 利用者が U-1〜U-8 を推奨案で確定。§9 を「確定事項」に改め、ステータスを「設計レビュー待ち」に変更。段階3（旧形式テキスト索引の共有）を対象に加え、詳細仕様（§4.3、新規 `server/content/canonicalLegacyTexts.ts`）・実装順（§6）・測定ビルド H/I（§7.2）・受入（§8.3）を追加。段階2b は段階2の測定で基準未達のときだけ、4a/4b/件数抑制は段階1〜3で未達のときに改めて判断とした（§3.3）。Node 22 の用意方法（§7.2 手順0）と 4b 費用の事前確認手順（§7.5）を追加。再投入の判断基準を §8.4 へ移し、段階1〜3後の値（I − H）で判断するよう改めた。旧設計書の U-6 を「P2P3 の U-6」と表記して本書の U-6 と区別した。 |
+| 2026-12-13 | **設計レビュー ラウンド1 指摘反映**（[設計レビュー](設計レビュー_本番APIのメモリ不足OOMKilled対策_2026-12-13.md)、REQUEST_CHANGES。利用者の判断で全件反映）。M-1: 段階1は manifest と公開原文数だけを保持し、索引本体は捨てる方式に変更（§3.1・§3.2・§3.4・§4.1.1・§4.1.2）。待機時の非悪化基準（D・E の heapUsed が B・C＋4 MiB 以下、RSS が＋8 MiB 以下）を §8.1 に追加。M-2: `generatedManifestText()` と `check` の値の出どころを `computeContentRevision()` に固定し、`check` は生成ファイルを先に照合して `content:generate` を案内する。vitest に `computeContentRevision() === CONTENT_REVISION` を追加（§4.2.3・§4.2.5・§8.2）。m-1: 対象を固定一覧ではなくパターン（`/` に正規化・大文字小文字を区別）で決め、`build.resolve()` で解決後のパスを判定する。検査を「inputs にパターン一致が無い」「置き換えた集合とディスク上の集合が一致」「対象外を置き換えていない」の3つにした（§4.2.1・§4.2.2）。m-2: テストを vitest（`server/buildApi.test.ts` が `scripts/build-api.mjs` の export を import）で走らせ、workflow は変えない。照合は純粋関数にしてテストする（§4.2.5）。m-3: bundle の応答比較を、カタログに載っている全キャラの参照応答（3ゲーム全件）に広げ、UID 照会は対象外と明記（§5）。m-4: 起動時の呼び出しを `contentManifest()` に替え、manifest と原文数を受け付け前に作る（§4.1.3・§8.1）。m-5: 段階2の実装順を 5a → 6 → `content:generate` → 5b に改め、手順書（`common-rules-and-matrix.md`・`content/glossary/README.md`）の更新と `check-skill-drift` の実行を必須にした（§6）。m-6: 段階3のテストを「`canonicalTranslations` を import しているのは `canonicalLegacyTexts.ts` だけ」に変更し、別名 import の箇所も対象外であることを追記（§4.3.1・§4.3.4・§8.3）。N-1: 数える対象は `index.sources` の Map の値だと明記（§4.1.1）。N-2: 測定ビルド D〜I の作り方を記録すること、本番値とローカル差を足す見積もりの性質、Linux の値を優先することを追記（§7.2・§8.4）。N-3: 公開後に悪化したときの緊急策の判断者を利用者と定め、手順を §3.4・§7.5 に追記。N-4: 段階3で `guideMetadata.ts` の検査の順序が変わることを追記（§4.3.2）。§9 に R1-M-1・R1-N-3 の決定を追加。ステータスを「承認済み（2026-12-13 利用者承認、段階1から実装）」に変更。 |
