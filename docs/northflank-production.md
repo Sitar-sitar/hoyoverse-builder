@@ -27,7 +27,13 @@
 
 API は nf-compute-20（上限は約488 MiB）。2026-12-12 の用語集追加（PR #295、5,937語）のデプロイで OOMKilled が続いて停止し、PR #296 で取り消した。取り消し後も常時約410〜480 MiB で、起動から7時間後に再起動が1回あった。原因と対策は [修正設計書](修正設計書_本番APIのメモリ不足OOMKilled対策_2026-12-13.md)。段階1（`contentManifest()` と公開原文数のメモ化）はローカル測定済み（Node 22.24.0、5,337語の待機時 RSS 267 MiB・heapUsed 205 MiB は変更前と同じ、`languages.settings` 370 ms → 6 ms、一巡のピーク RSS 709 → 362 MiB。実装ログ Phase 81）で、2026-12-13 に本番へ反映した（配備直後の新 pod は約465〜488 MiB で、配備前の約450 MiB より高い）。公開後は Northflank の `hoyoverse-api` のメトリクス（読み取りだけ）で、公開直後・24時間後・7日後のメモリの最小・最大、再起動回数、OOMKilled の有無を見る。用語集の再投入の判断基準は、段階1〜3の公開後に本番の待機時メモリの7日間最大が約387 MiB 以下であること（設計書 §8.4）。メモリが悪化して再起動が続く場合の緊急策（ヒープ上限・revert。プラン増強は 2026-12-13 の利用者決定 D-5 でしない）は利用者が判断する。
 
-段階2（Phase 82、用語集の翻訳生成物を `scripts/build-api.mjs` で API bundle から外す）はローカル測定済みで**本番では未反映**（5,337語で bundle 36.3 → 26.1 MB、起動直後の maxRSS 360 → 279 MiB、待機時 RSS 265 → 219 MiB。`--max-old-space-size=256`、Windows・Node 22.24.0）。公開後は、配備から30分以上たった定常メモリが約450 MiB を下回るかも確かめる。
+段階2（Phase 82、用語集の翻訳生成物を `scripts/build-api.mjs` で API bundle から外す）はローカル測定済みで、2026-12-13 に本番へ反映した（PR #299、約390〜430 MiB、OOMKilled なし。ローカル測定は5,337語で bundle 36.3 → 26.1 MB、起動直後の maxRSS 360 → 279 MiB、待機時 RSS 265 → 219 MiB。`--max-old-space-size=256`、Windows・Node 22.24.0）。公開後は、配備から30分以上たった定常メモリが約450 MiB を下回るかも確かめる。
+
+段階2b・2c（Phase 83、`scripts/build-api.mjs`）はローカル実装・測定済みで**本番では未反映**。2c は esbuild の出力の非 ASCII（正規表現とコメントの976文字）を `\uXXXX` に置き換えて `dist/index.js` を全 ASCII にし、V8 がソース文字列を1バイト形式で持つようにする（ソース文字列 52.1 → 26.1 MiB）。2b は用語集の日本語原文の生成物（`content/ja/glossary/*`）も空にし、公開原文数は `content:generate` が書く `PUBLIC_SOURCE_COUNT` を返す（管理画面の値は変わらない）。5,337語のローカル測定（Windows・Node 22.24.0、`--max-old-space-size=256`、3回の中央値）は、待機時 RSS 220 → 194（2c）→ 156 MiB（2b）、heapUsed 160 → 134 → 97 MiB、起動直後の maxRSS 274 → 255 → 204 MiB、一巡のピーク RSS 303 → 291 → 243 MiB。公開後は、配備から30分以上たった定常メモリの最大が段階2の本番値 397 MiB を下回るかを確かめる。
+- ビルドログで確かめる2行：`API bundle is ASCII: <n> non-ASCII code units escaped`（2026-12-13 時点で 976）と、`API bundle built: 8 glossary translation files and 4 glossary Japanese source files left out`。
+- ビルドは `node scripts/build-api.mjs --run`（`pnpm build:api` が呼ぶ）。`--run` が無いと使い方を出して終了コード1になる。
+- 次はビルド・テストで止まる：`\` の直後の非 ASCII（置き換えると意味が変わる）、U+2028・U+2029、API bundle の入力になるソース（`server/`・`shared/`・`content/`・`drizzle/`・リポジトリ直下の `*.ts`）に非 ASCII を含むタグ付きテンプレート（`String.raw` 等。`\u` で書くかタグを外す）。
+- 用語集の原文の検査は `content:check` が全データで行う（API の起動時検査は用語集の原文を見ない）。`build:api` と CI は `content:check` を先に実行する。
 
 ### API の資源上限（Phase 60 B）
 
