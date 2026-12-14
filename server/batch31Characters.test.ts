@@ -57,8 +57,66 @@ describe("第31バッチの図鑑とUID診断", () => {
         comparisons: [{ key: "speed", current: 163 }],
       });
     } else {
-      expect(result.cacheExpiresAt).toBe(result.fetchedAt);
+      // 補完の失敗は MiHoMo の結果を 60 秒だけキャッシュする（設計 §4.1）。
+      expect(Date.parse(result.cacheExpiresAt) - Date.parse(result.fetchedAt)).toBe(60_000);
     }
+  });
+
+  // 設計: docs/修正設計書_外部コードレビュー対応3件_2026-12-13.md §7.2 #1
+  function stubAhaMissingEnkaDown(uid: string, mihomoCharacters: unknown[]) {
+    const fetchMock = vi.fn(async (input: string | URL | Request) => {
+      const url = String(input);
+      if (url.includes("api.mihomo.me")) return json({ player: { uid }, characters: mihomoCharacters });
+      if (url.includes("/api/hsr/uid/")) return new Response(null, { status: 503 });
+      if (url.endsWith("characters.json")) return json({ "1511": { name: "星神★アッハ" } });
+      if (url.endsWith(".json")) return json({ fixture: {} });
+      throw new Error(`Unexpected fixture request: ${url}`);
+    });
+    vi.stubGlobal("fetch", fetchMock);
+    const count = (part: string) => fetchMock.mock.calls.filter(([input]) => String(input).includes(part)).length;
+    return { mihomoCalls: () => count("api.mihomo.me"), enkaCalls: () => count("/api/hsr/uid/") };
+  }
+
+  describe("Enka補完の失敗時は60秒だけキャッシュする", () => {
+    afterEach(() => { vi.useRealTimers(); });
+
+    it("60秒以内の再照会は外部APIへ届かず、60秒後は再び両方を呼ぶ", async () => {
+      const uid = "831000006";
+      const calls = stubAhaMissingEnkaDown(uid, [{ id: "1310", name: "ホタル", statistics: [{ field: "spd", name: "速度", value: 149 }] }]);
+      const start = Date.now();
+      vi.useFakeTimers({ toFake: ["Date"] });
+      vi.setSystemTime(start);
+
+      const first = await caller.build.lookup({ game: "hsr", uid });
+      expect(first.dataSource).toBe("MiHoMo");
+      expect(first.characters.map(character => character.id)).toEqual(["1310"]);
+      expect(Date.parse(first.cacheExpiresAt) - Date.parse(first.fetchedAt)).toBe(60_000);
+      expect([calls.mihomoCalls(), calls.enkaCalls()]).toEqual([1, 1]);
+
+      vi.setSystemTime(start + 30_000);
+      const second = await caller.build.lookup({ game: "hsr", uid });
+      expect(second.cached).toBe(true);
+      expect([calls.mihomoCalls(), calls.enkaCalls()]).toEqual([1, 1]);
+
+      vi.setSystemTime(start + 61_000);
+      const third = await caller.build.lookup({ game: "hsr", uid });
+      expect(third.cached).toBe(false);
+      expect([calls.mihomoCalls(), calls.enkaCalls()]).toEqual([2, 2]);
+    });
+
+    it("最終値が欠けたキャラがいる場合は補完の失敗と重なってもキャッシュしない", async () => {
+      const uid = "831000007";
+      const calls = stubAhaMissingEnkaDown(uid, [
+        { id: "1310", name: "ホタル", statistics: [{ field: "spd", name: "速度", value: 149 }] },
+        { id: "1224", name: "欠け", properties: [{ field: "spd", name: "速度", value: 34, display: "34", percent: false }] },
+      ]);
+      const first = await caller.build.lookup({ game: "hsr", uid });
+      expect(first.dataSource).toBe("MiHoMo");
+      expect(first.characters.some(character => character.statsStatus === "unavailable")).toBe(true);
+      expect(first.cacheExpiresAt).toBe(first.fetchedAt);
+      await caller.build.lookup({ game: "hsr", uid });
+      expect(calls.mihomoCalls()).toBe(2);
+    });
   });
 
   it.each(["MiHoMo", "Enka"] as const)("星神★アッハの%s経路で公開値と個別ガイドを返す", async (provider) => {

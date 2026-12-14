@@ -14,6 +14,7 @@ const dbMocks = vi.hoisted(() => ({
   getUserByOpenId: vi.fn(),
   getDb: vi.fn(),
   listTranslationFeedback: vi.fn(),
+  updateTranslationFeedbackStatus: vi.fn(),
 }));
 vi.mock("./db", async importOriginal => ({ ...(await importOriginal<typeof import("./db")>()), ...dbMocks }));
 
@@ -92,6 +93,83 @@ describe("管理JWTの改ざん・不一致では管理resolverが呼ばれな�
       expect(dbMocks.upsertUser).not.toHaveBeenCalled();
     });
   }
+});
+
+/** 設計: docs/修正設計書_外部コードレビュー対応3件_2026-12-13.md §4.2 / §7.2 #4（Cookie → Bearer の候補順で検証する） */
+describe("CookieとBearerの候補順の検証", () => {
+  const tamper = async () => { const token = await sign(); return `${token.slice(0, -2)}${token.endsWith("AA") ? "BB" : "AA"}`; };
+  const invalidCookies: Array<[string, () => Promise<string>]> = [
+    ["改ざん", tamper],
+    ["別鍵", () => sign({ secret: "another-test-only-secret-0123456789abcd" })],
+    ["期限切れ", () => sign({ expiresAt: Math.floor(Date.now() / 1000) - 60 })],
+    ["形式の崩れ", async () => "not-a-jwt"],
+  ];
+
+  for (const [name, makeCookie] of invalidCookies) {
+    it(`無効なCookie（${name}）＋有効なBearer → 管理resolverが呼ばれる`, async () => {
+      const cookie = await makeCookie();
+      const bearer = await sign();
+      await expect(callAdmin({ cookie: `app_session_id=${cookie}`, authorization: `Bearer ${bearer}` })).resolves.toEqual([]);
+      expect(dbMocks.listTranslationFeedback).toHaveBeenCalledTimes(1);
+      expect(dbMocks.getUserByOpenId).toHaveBeenCalledTimes(1);
+    });
+  }
+
+  it("有効なCookie＋無効なBearer → 呼ばれる（従来どおり）", async () => {
+    const cookie = await sign();
+    await expect(callAdmin({ cookie: `app_session_id=${cookie}`, authorization: "Bearer not-a-jwt" })).resolves.toEqual([]);
+    expect(dbMocks.getUserByOpenId).toHaveBeenCalledTimes(1);
+  });
+
+  it("allowlist外のCookie＋有効なBearer → Bearerの管理者IDで1回だけ照会して呼ばれる", async () => {
+    const cookie = await sign({ githubId: "99999" });
+    const bearer = await sign();
+    await expect(callAdmin({ cookie: `app_session_id=${cookie}`, authorization: `Bearer ${bearer}` })).resolves.toEqual([]);
+    expect(dbMocks.getUserByOpenId).toHaveBeenCalledTimes(1);
+    expect(dbMocks.getUserByOpenId).toHaveBeenCalledWith(`github:${ADMIN_ID}`);
+  });
+
+  it("無効なCookie＋無効なBearer → FORBIDDEN。DBは一切呼ばれない", async () => {
+    const cookie = await tamper();
+    await expect(callAdmin({ cookie: `app_session_id=${cookie}`, authorization: "Bearer not-a-jwt" })).rejects.toMatchObject({ code: "FORBIDDEN" });
+    expect(dbMocks.getUserByOpenId).not.toHaveBeenCalled();
+    expect(dbMocks.upsertUser).not.toHaveBeenCalled();
+    expect(dbMocks.listTranslationFeedback).not.toHaveBeenCalled();
+  });
+
+  it("どちらも有効で別の管理者 → Cookie側のIDで1回だけ照会する（Cookie先）", async () => {
+    process.env.ADMIN_GITHUB_IDS = `${ADMIN_ID},67890`;
+    const cookie = await sign({ githubId: "67890" });
+    const bearer = await sign();
+    await expect(callAdmin({ cookie: `app_session_id=${cookie}`, authorization: `Bearer ${bearer}` })).resolves.toEqual([]);
+    expect(dbMocks.getUserByOpenId).toHaveBeenCalledTimes(1);
+    expect(dbMocks.getUserByOpenId).toHaveBeenCalledWith("github:67890");
+  });
+
+  describe("無効なCookie＋有効なBearerの admin mutation は Origin 検証の対象のまま", () => {
+    const PAGES = "https://sitar-sitar.github.io";
+    async function updateStatus(origin: string | undefined) {
+      const cookie = await tamper();
+      const bearer = await sign();
+      const headers: Record<string, string> = { cookie: `app_session_id=${cookie}`, authorization: `Bearer ${bearer}` };
+      if (origin !== undefined) headers.origin = origin;
+      const ctx = await createContext({ req: { headers } as never, res: {} as never, info: {} as never });
+      return appRouter.createCaller(ctx).feedback.updateStatus({ id: 1, status: "resolved" });
+    }
+
+    it("許可Originなら実行される", async () => {
+      dbMocks.updateTranslationFeedbackStatus.mockResolvedValue(true);
+      await expect(updateStatus(PAGES)).resolves.toEqual({ success: true });
+      expect(dbMocks.updateTranslationFeedbackStatus).toHaveBeenCalledTimes(1);
+    });
+
+    for (const [name, origin] of [["Origin欠落", undefined], ["Origin null", "null"], ["許可外Origin", "https://evil.example"]] as const) {
+      it(`${name}なら FORBIDDEN でresolverは動かない`, async () => {
+        await expect(updateStatus(origin)).rejects.toMatchObject({ code: "FORBIDDEN" });
+        expect(dbMocks.updateTranslationFeedbackStatus).not.toHaveBeenCalled();
+      });
+    }
+  });
 });
 
 type Handler = (req: unknown, res: unknown) => Promise<void> | void;

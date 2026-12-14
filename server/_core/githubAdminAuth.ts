@@ -233,13 +233,18 @@ async function createAdminBearerToken(record: AdminExchangeRecord) {
   }, ADMIN_BEARER_TTL_SECONDS);
 }
 
-function getSessionToken(req: Request) {
+/** 検証する候補を Cookie → Bearer の順に返す（空は除く）。設計: docs/修正設計書_外部コードレビュー対応3件_2026-12-13.md §4.2 */
+function getSessionTokenCandidates(req: Request): string[] {
+  const candidates: string[] = [];
   const cookieToken = parseCookieHeader(req.headers.cookie ?? "")[COOKIE_NAME];
-  if (cookieToken) return cookieToken;
+  if (cookieToken) candidates.push(cookieToken);
 
   const authorization = req.headers.authorization;
-  if (authorization?.startsWith("Bearer ")) return authorization.slice("Bearer ".length).trim();
-  return null;
+  if (authorization?.startsWith("Bearer ")) {
+    const bearerToken = authorization.slice("Bearer ".length).trim();
+    if (bearerToken) candidates.push(bearerToken);
+  }
+  return candidates;
 }
 
 async function verifyAdminSessionToken(token: string) {
@@ -263,12 +268,22 @@ async function verifyAdminSessionToken(token: string) {
 }
 
 export async function authenticateGitHubAdminRequest(req: Request) {
-  const token = getSessionToken(req);
-  if (!token || !hasGitHubAdminAllowlist()) return null;
+  const candidates = getSessionTokenCandidates(req);
+  if (candidates.length === 0 || !hasGitHubAdminAllowlist()) return null;
+
+  // 最初に検証を通った候補だけを使う。失敗（例外・null）は次の候補へ進む。
+  let claims: Awaited<ReturnType<typeof verifyAdminSessionToken>> = null;
+  for (const token of candidates) {
+    try {
+      claims = await verifyAdminSessionToken(token);
+    } catch {
+      claims = null;
+    }
+    if (claims) break;
+  }
+  if (!claims) return null;
 
   try {
-    const claims = await verifyAdminSessionToken(token);
-    if (!claims) return null;
 
     const openId = `github:${claims.githubId}`;
     let user = await db.getUserByOpenId(openId);

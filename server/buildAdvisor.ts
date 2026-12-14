@@ -631,6 +631,9 @@ function lookupTtl(ttlSeconds: number | null): number {
 
 // MiHoMo の公開応答に星神★アッハがまだ含まれない場合は、同じ UID の Enka から補う。
 const AHA_SOURCE_ID = "1511";
+// Enka 補完が失敗したときに MiHoMo の結果をキャッシュする期間。lookupTtl の下限・negative caching と同じ 60 秒。
+// 設計: docs/修正設計書_外部コードレビュー対応3件_2026-12-13.md §4.1
+const AHA_SUPPLEMENT_FAILURE_TTL_MS = 60_000;
 
 async function supplementAha(uid: string, characters: CharacterProfile[]) {
   if (characters.some(character => character.identity.sourceId === AHA_SOURCE_ID)) {
@@ -644,7 +647,7 @@ async function supplementAha(uid: string, characters: CharacterProfile[]) {
       ttl: lookupTtl(ttlSeconds),
     };
   } catch {
-    return { characters, ttl: 0 };
+    return { characters, ttl: AHA_SUPPLEMENT_FAILURE_TTL_MS };
   }
 }
 
@@ -685,7 +688,7 @@ async function requestMihomo(uid: string): Promise<BuildLookupResult> {
     const withSource = { ...normalized, characters, dataSource: "MiHoMo" as const };
     const fetchedAt = new Date().toISOString();
     // 一部のキャラクターだけ最終値が欠けている結果は、再取得で回復し得るためキャッシュへ入れない。
-    if (!ttl || characters.some((character) => character.statsStatus === "unavailable")) {
+    if (characters.some((character) => character.statsStatus === "unavailable")) {
       return { ...withSource, cached: false, fetchedAt, cacheExpiresAt: fetchedAt };
     }
     const expiresAt = lookupCache.set(uid, withSource, Math.min(ttl, lookupTtl(nullableNumber(asRecord(payload).ttl))));

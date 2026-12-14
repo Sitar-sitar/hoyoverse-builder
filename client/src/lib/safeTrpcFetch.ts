@@ -31,6 +31,9 @@ export async function safeTrpcFetch(
   try {
     response = await implementation(input, { ...(init ?? {}), ...(signal ? { signal } : {}), credentials: "include" });
   } catch (error) {
+    // 呼び出し元の中断（タイムアウト前）は文言に変換せずそのまま投げる。
+    if (init?.signal?.aborted && !timeoutSignal?.aborted) throw error;
+    // 以下の AbortError 判定は、呼び出し元の中断では上で除外されるため残余の保険（タイムアウト検出は timeoutSignal.aborted が担う）。
     if (timeoutSignal?.aborted || (options?.timeoutMs !== undefined && error instanceof Error && (error.name === "TimeoutError" || error.name === "AbortError"))) {
       throw new Error(uiText("ui.lib_safeTrpcFetch_literals1.literal4"));
     }
