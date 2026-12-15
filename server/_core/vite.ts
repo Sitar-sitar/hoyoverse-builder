@@ -3,10 +3,17 @@ import fs from "fs";
 import { randomUUID } from "crypto";
 import { type Server } from "http";
 import path from "path";
-import { createServer as createViteServer } from "vite";
-import viteConfig from "../../vite.config";
 
 export async function setupVite(app: Express, server: Server) {
+  // vite 本体と vite.config は開発時（setupVite を呼ぶとき）にしか使わないため、ここで初めて読み込む。
+  // ファイル先頭で静的 import すると、本番API（API_ONLY=true）でも起動時に vite が読み込まれて常駐してしまう。
+  const { createServer: createViteServer } = await import("vite");
+  // vite.config はパスを組み立てて動的 import する。文字列リテラルの動的 import だと、本番 bundle
+  // （esbuild・単一ファイル）で config 側の import（vite 本体とプラグイン）が bundle 先頭の静的 import に
+  // 巻き上げられ、結局は起動時に読み込まれてしまうため。
+  const configPath = path.resolve(import.meta.dirname, "../..", "vite.config.ts");
+  const { default: viteConfig } = await import(configPath);
+
   const serverOptions = {
     middlewareMode: true,
     hmr: { server },
