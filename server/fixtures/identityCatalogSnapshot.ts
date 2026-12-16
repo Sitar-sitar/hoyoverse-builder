@@ -101,3 +101,9 @@ ACTIVE_CATALOG_IDENTITIES.push(
   { game: "zzz", sourceId: "1601", providerName: "サンブリンガー", portrait: "/ui/zzz/IconRole1601.png" },
   { game: "zzz", sourceId: "1661", providerName: "ロビン", portrait: "/ui/zzz/IconRole1661.png" },
 );
+
+// 第34バッチ・Enka公開store（store/gi/avatars.json・locs.json、2026-12-16更新 6e70e46）で確認。genshin-db は Ver.7.3 未更新。
+ACTIVE_CATALOG_IDENTITIES.push(
+  { game: "genshin", sourceId: "10000149", providerName: "アナスターシャ", portrait: "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Anastasya.png" },
+  { game: "genshin", sourceId: "10000147", providerName: "ダニカ", portrait: "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Danica.png" },
+);

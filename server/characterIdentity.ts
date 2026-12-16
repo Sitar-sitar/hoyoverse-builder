@@ -1,5 +1,6 @@
 import { BATCH29_CHARACTER_METADATA, BATCH29_ZZZ_CHARACTER } from "../content/characterBatch29";
 import { BATCH30_CHARACTER_METADATA } from "../content/characterBatch30";
+import { BATCH34_CHARACTER_METADATA } from "../content/characterBatch34";
 import { BATCH23_GENSHIN_CHARACTERS } from "./batch23GenshinData";
 
 export type CharacterGameId = "hsr" | "genshin" | "zzz";
@@ -52,6 +53,7 @@ const CURATED_IDENTITIES: Partial<Record<CharacterGameId, Record<string, Curated
     "1661": { displayName: "ロビン", variantOf: null },
   },
   genshin: {
+    ...Object.fromEntries(Object.entries(BATCH34_CHARACTER_METADATA).map(([id, entry]) => [id, { displayName: entry.name, variantOf: null }])),
     ...Object.fromEntries(Object.entries(BATCH30_CHARACTER_METADATA).map(([id, entry]) => [id, { displayName: entry.name, variantOf: null }])),
     ...Object.fromEntries(Object.entries(BATCH29_CHARACTER_METADATA).map(([id, entry]) => [id, { displayName: entry.name, variantOf: null }])),
     ...Object.fromEntries(Object.entries(BATCH23_GENSHIN_CHARACTERS).map(([id, entry]) => [id, { displayName: entry.name, variantOf: null }])),

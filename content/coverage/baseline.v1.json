@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "sourceRevision": "dbd66e80141d4c4922bf95eaa413420ae692d679",
-  "characterCount": 275,
+  "characterCount": 277,
   "unresolved": [],
   "sections": {
-    "catalog": "b0946f48c1417d535c37ea6b6612c1cae5bcc8cc3d352cdeebef6554e2488ded",
-    "ledger": "00f10de73129530cf98c72b31f3e6921fe288479af9e20b9fe32981ec1602b4d",
-    "history": "c8a5347b4317c536292f4b2d8af5caefd504393feff81fa8df289ddb092cafe1"
+    "catalog": "452013698c54ad7b8b3f5b61a40333a61757053065c924f6a21d227b20f496f9",
+    "ledger": "67eaaba8d4f76554ccc0da749969d454833ee66d1379635842df5beb054105a4",
+    "history": "591f6ec635ba382079868e6e58b50c2ba4a79c46766d3b37f4794892711165ba"
   },
   "characters": {
     "hsr:1305": {
@@ -500,12 +500,12 @@
       "constellations": "f5af1b279c78950636bf1c0d689cd415248264d3a7059084427552e70759e73f"
     },
     "genshin:10000143": {
-      "reference": "14cf4df8d4a07002ffa969a3972dbf6273d68d1b5c749a9fd6d8de7f6cd9e3b3",
+      "reference": "90c0e18fac0d8f232e96be81759ae4c6c913432b994768cb021c9213ec71403a",
       "guide": "c0aa83c0baf4c4eb9e207d69deb1bf2a876ecb74fb4106925b4ebc7f89ccceba",
       "constellations": "dad0abe2b69a5a63d052bf8865783b6d025fe940eeadb6f35a522d30272f8006"
     },
     "genshin:10000140": {
-      "reference": "8c9f19e4e6eb1899583849ad6123df191379f5fc2ffd832d096e1b39bb5e29ab",
+      "reference": "3c80f59bf011a5810f94957e88601441a9bf43385cc4f6b06c9c18db3daf8915",
       "guide": "f5401e7145af1767999e12addec0aab57c4c880123b0898eb5b430986d552ae5",
       "constellations": "c6ed6a64712e8502e4d081d48823ce9f3acf54dacf903754f469b2bada1ffe66"
     },
@@ -950,7 +950,7 @@
       "constellations": "d963836f852a8726e461486fbcbd14610ff11106fd519c0231c9c6562deb2e96"
     },
     "genshin:10000058": {
-      "reference": "bc808d846f71b9f105fc85337acc97a17bddf0af89398680cba905dd388a2bd5",
+      "reference": "f118e8ab6b59d9e46e1f380f636d51034270fdf4fc82781f22c34eb12803494a",
       "guide": "c723e6f121d9564a4e8d5ea494858e2bd7160932cba415a1158b220d0d84228d",
       "constellations": "cfc63aa4e7e271e1680a12d490fb3331bae758307d02eaf332e877b68ef070c3"
     },
@@ -1005,7 +1005,7 @@
       "constellations": "29533057cd449dff6713b3d22fe0d41704c17842eb91f741aafe240b9fda9723"
     },
     "genshin:10000150": {
-      "reference": "b9fada626c67dadcaacd06ad191d796f6ccac910e810e3e62b050686e5a449ab",
+      "reference": "725f9950652645e9adfd38e0ed640f945d390a2a073cfaa72719b27352616737",
       "guide": "861c20cf7ea8b82ec0a934c6c55babbab8ac1247d0836278665d8099a3346053",
       "constellations": "efd1b2b9bdd82cbbf7024ac948e36dc52623d274938a0219bb964db92689a0ee"
     },
@@ -1055,14 +1055,24 @@
       "constellations": "1985d669ff02cf5f8d3c35ec88a52cacca2637b571d07c92c47e953509b7ed3b"
     },
     "genshin:10000136": {
-      "reference": "c708c1709bf835f29c54a5c4bbca3648df2274d22a0a3f831aa2e4c617152427",
+      "reference": "6640e781b2841e0a14214c7f0b4f81b6e34cca16c1d1ab2e09df6c2a6449ea45",
       "guide": "dae0353a1149087efed7d961077454788fdc95e4f9efb073bf2cac1671b3c1c5",
       "constellations": "97b7d3e886f69b6bbbe89bb85ea8088b7a2da971c86ed783759f915a5bd56ee3"
     },
     "genshin:10000137": {
-      "reference": "c0af874ae91c7460d31a32196ddd993e539db273776e082ecbf46736ae2b5182",
+      "reference": "718db3c337642f9b87d28d76654b71a99296483e101f1a0d16583a146e9a6522",
       "guide": "521cec4b07bc8af59f4b49d7a56896addbeab645eb06e008a7ac701751506ecd",
       "constellations": "bda41cd6a8dd0be25320be6d5cffd3bfd6471df378dac1196f59ae264652a566"
+    },
+    "genshin:10000149": {
+      "reference": "61c42b00076411f2350c127ac2cb0641a5b828e969597c1d1a0d87dfe4ff1429",
+      "guide": "fa7a48daeed66c16b51b155b9b14b4a3c807a12780180fbfeab5f41ca8656b08",
+      "constellations": "14daaca571ec6cb2a570c99faf84d3a4d05494b931a6a085c02ab2892bf8c4ef"
+    },
+    "genshin:10000147": {
+      "reference": "c91a0e4e00dfc0debae57eac79562634c46857c7ef3c8fff8baaab53c42c60d5",
+      "guide": "9d4d12a6f4e92f3efd11f8df0160a20edd447ae1199d13d4326aec7275cdc1da",
+      "constellations": "6476660ca43494ef6a528a4071949dba994bda4d4ebdb2365d11df850c300f29"
     },
     "zzz:1041": {
       "reference": "620c5d3e27a0f944f3a27abbc95be389285a2c2a0c3c2d38840c66c87a132abe",

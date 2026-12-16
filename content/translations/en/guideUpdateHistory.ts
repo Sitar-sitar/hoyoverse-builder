@@ -201,5 +201,29 @@ export const records: Record<string, TranslationRecord> = {
   "guide.batch33.b00035": {"text": "第33バッチ：銀狼Lv.999", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.batch33.b00036": {"text": "{v0}の個別ガイド・推奨編成・星魂を新規登録。", "sourceHash": null, "origin": "legacy", "review": "pending"},
   "guide.batch33.b00037": {"text": "独立キャラクターとして出典を照合した。", "sourceHash": null, "origin": "legacy", "review": "pending"},
-  "guide.batch33.b00038": {"text": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。", "sourceHash": null, "origin": "legacy", "review": "pending"}
+  "guide.batch33.b00038": {"text": "公開プロフィールの現在値と戦闘中の効果を分けて表示する。", "sourceHash": null, "origin": "legacy", "review": "pending"},
+  "guide.batch34.b00046": {
+  "text": "第34バッチ：新規キャラクター2名",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
+  "guide.batch34.b00047": {
+  "text": "{v0}の個別ビルド・凸・推奨編成を追加。",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
+  "guide.batch34.b00048": {
+  "text": "確認済みIDで原神Ver.7.3のアナスターシャ・ダニカを追加。戦闘中の補正は公開値へ加算しない。",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
+  "guide.batch34.b00049": {
+  "text": "更新日付き個別ガイドと公開ゲームデータを確認し、根拠のない数値目標は登録しない。",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+}
 };

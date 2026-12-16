@@ -308,4 +308,7 @@ export const INITIAL_PARTY_REFS: Readonly<Record<string, readonly string[]>> = {
   "zzz:セヴェリアン": ["team-zzz-セヴェリアン-b31-1", "team-zzz-セヴェリアン-b31-2", "team-zzz-セヴェリアン-b31-3"],
   "zzz:サンブリンガー": ["team-zzz-サンブリンガー-b32-1", "team-zzz-サンブリンガー-b32-2", "team-zzz-サンブリンガー-b32-3"],
   "zzz:ロビン": ["team-zzz-ロビン-b32-1", "team-zzz-ロビン-b32-2", "team-zzz-ロビン-b32-3"],
+  // 第34バッチ（2026-12-17）新キャラ初回登録。
+  "genshin:アナスターシャ": ["team-genshin-アナスターシャ-b34-1", "team-genshin-アナスターシャ-b34-2", "team-genshin-アナスターシャ-b34-3"],
+  "genshin:ダニカ": ["team-genshin-アナスターシャ-b34-1", "team-genshin-アナスターシャ-b34-3", "team-genshin-ダニカ-b34-1"],
 };

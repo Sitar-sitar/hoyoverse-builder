@@ -1268,6 +1268,18 @@
         "dataAsOf": "2026-11-05",
         "updatedAt": "2026-11-05",
         "sourceLabel": "Game8個別ガイド本文と固定revisionの公開ゲームデータを照合"
+      },
+      "アナスターシャ": {
+        "profileId": "curated:batch34:genshin:アナスターシャ",
+        "dataAsOf": "2026-12-16",
+        "updatedAt": "2026-12-17",
+        "sourceLabel": "Game8・GameWithの個別ガイド"
+      },
+      "ダニカ": {
+        "profileId": "curated:batch34:genshin:ダニカ",
+        "dataAsOf": "2026-12-16",
+        "updatedAt": "2026-12-17",
+        "sourceLabel": "Game8・GameWithの個別ガイド"
       }
     },
     "zzz": {

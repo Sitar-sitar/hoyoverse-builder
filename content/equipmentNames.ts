@@ -18,7 +18,7 @@ export interface EquipmentNameSource {
 export const EQUIPMENT_NAME_SOURCES: readonly EquipmentNameSource[] = [
   { game: "hsr", label: "Game8 崩壊スターレイル 遺物・オーナメント一覧", url: "https://game8.jp/houkaistarrail/523977", checkedAt: "2026-12-06" },
   { game: "zzz", label: "GameWith/Gamerch ゼンレスゾーンゼロ ディスク一覧", url: "https://gamerch.com/zenless/815003", checkedAt: "2026-12-06" },
-  { game: "genshin", label: "Game8 原神 聖遺物一覧", url: "https://game8.jp/genshin/350089", checkedAt: "2026-12-06" },
+  { game: "genshin", label: "Game8 原神 聖遺物一覧", url: "https://game8.jp/genshin/350089", checkedAt: "2026-12-17" },
 ];
 
 export const EQUIPMENT_NAME_MASTER = {
@@ -127,6 +127,7 @@ export const EQUIPMENT_NAME_MASTER = {
     "紅き翼の夜想曲",
   ],
   genshin: [
+    "創始の遺物",
     "炉炎溶錬の心",
     "紅血の証",
     "影に沈む幻",

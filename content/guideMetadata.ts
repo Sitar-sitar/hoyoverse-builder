@@ -5777,6 +5777,48 @@ export const records:GuideMetadataAuthoring[]=[
       "updatedAt",
       "sourceLabel"
     ]
+  },
+  {
+    "identityKey": "genshin:10000149",
+    "game": "genshin",
+    "name": {
+      "kind": "textRef",
+      "id": "character.genshin.10000149.name"
+    },
+    "profileId": "curated:batch34:genshin:アナスターシャ",
+    "dataAsOf": "2026-12-16",
+    "updatedAt": "2026-12-17",
+    "sourceLabel": {
+      "kind": "textRef",
+      "id": "guide.legacy.metadataMaster.b00038"
+    },
+    "legacyFieldOrder": [
+      "profileId",
+      "dataAsOf",
+      "updatedAt",
+      "sourceLabel"
+    ]
+  },
+  {
+    "identityKey": "genshin:10000147",
+    "game": "genshin",
+    "name": {
+      "kind": "textRef",
+      "id": "character.genshin.10000147.name"
+    },
+    "profileId": "curated:batch34:genshin:ダニカ",
+    "dataAsOf": "2026-12-16",
+    "updatedAt": "2026-12-17",
+    "sourceLabel": {
+      "kind": "textRef",
+      "id": "guide.legacy.metadataMaster.b00038"
+    },
+    "legacyFieldOrder": [
+      "profileId",
+      "dataAsOf",
+      "updatedAt",
+      "sourceLabel"
+    ]
   }
 ];
 export const defaults:Record<Game,GuideMetadataFields>={

@@ -1,5 +1,6 @@
 import { records as batch31Records } from "../content/constellationBatch31";
 import { records as batch33Records } from "../content/constellationBatch33";
+import { records as batch34Records } from "../content/constellationBatch34";
 import { records as batch32Records } from "../content/constellationBatch32";
 import { records as batch29Records } from "../content/constellationBatch29";
 import { records as batch30Records } from "../content/constellationBatch30";
@@ -80,6 +81,7 @@ const BATCH30_CONSTELLATIONS = projectConstellations(batch30Records);
 const BATCH31_CONSTELLATIONS = projectConstellations(batch31Records);
 const BATCH32_CONSTELLATIONS = projectConstellations(batch32Records);
 const BATCH33_CONSTELLATIONS = projectConstellations(batch33Records);
+const BATCH34_CONSTELLATIONS = projectConstellations(batch34Records);
 const CURATED: Record<string, CuratedEntry> = {
   ...BATCH23_GENSHIN_CONSTELLATIONS,
   ...projectConstellations(curatedRecords),
@@ -89,6 +91,7 @@ const CURATED: Record<string, CuratedEntry> = {
   ...BATCH31_CONSTELLATIONS,
   ...BATCH32_CONSTELLATIONS,
   ...BATCH33_CONSTELLATIONS,
+  ...BATCH34_CONSTELLATIONS,
 };
 
 const LABELS: Record<CharacterIdentity["game"], LocalizedText> = {
@@ -102,7 +105,7 @@ export function constellationProfileFor(
   rank: number | null
 ): ConstellationProfile {
   const blockedAddition =
-    Boolean(BATCH23_GENSHIN_CONSTELLATIONS[identity.key] || BATCH29_CONSTELLATIONS[identity.key] || BATCH30_CONSTELLATIONS[identity.key] || BATCH31_CONSTELLATIONS[identity.key] || BATCH32_CONSTELLATIONS[identity.key] || BATCH33_CONSTELLATIONS[identity.key]) &&
+    Boolean(BATCH23_GENSHIN_CONSTELLATIONS[identity.key] || BATCH29_CONSTELLATIONS[identity.key] || BATCH30_CONSTELLATIONS[identity.key] || BATCH31_CONSTELLATIONS[identity.key] || BATCH32_CONSTELLATIONS[identity.key] || BATCH33_CONSTELLATIONS[identity.key] || BATCH34_CONSTELLATIONS[identity.key]) &&
     (!identity.resolved || Boolean(identity.variantOf));
   const entry = blockedAddition
     ? undefined
