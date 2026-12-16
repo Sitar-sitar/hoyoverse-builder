@@ -104,7 +104,7 @@ Ver.7.3 後半（2027-01-06〜）はファルカ・ニコの復刻で、新キ�
 - 回帰: `server/batch34Characters.test.ts`（2名の最終 lookup/reference/history 一致、誤ID・派生・別ゲーム拒否、凸本文の数値・条件、PT参照順、277名台帳と連動漏れ0）。既存テストの件数期待値を277名・共有編成54件・履歴29件などへ更新（いずれも実データで値を確認してから更新）。
 - baseline: `content/coverage/baseline.v1.json` を削除→`content:baseline snapshot`→`compare` PASS。差分は characterCount・catalog・ledger・history セクション、新2名の追加、参加者6名（八重神子・オデット・ヴェスナ・ヴォジャニーツァ・ミティヤ・バレリー）の reference digest（図鑑の別欄）のみ。参加者のガイド・PT・凸 digest は不変。
 - ローカル検証（2026-12-17）: `content:catalog-index check`・`content:generate`・`content:check`（28,595 sources / 3,946 sections）成功、tsc 成功、Vitest 1113成功・3skip（156ファイル）、`node --test` 96成功、`check-skill-drift` OK、`build-api` 成功、Pages ビルド成功、`party-links --strict` 未対応0件、`audit-characters --offline` は P0 0名・P2 は既存のアーロイ・ピュロイスのみ、`git diff --check` 問題なし。
-- 未実施: ローカル画面（Chrome）での図鑑表示確認、実UID照会、本番反映（push・PR・マージは利用者承認後）。
+- 未実施: ローカル画面（Chrome）での図鑑表示確認、実UID照会。本番反映は下節のとおり完了。
 
 ## 独立監査（2026-12-17）
 
@@ -113,3 +113,10 @@ Ver.7.3 後半（2027-01-06〜）はファルカ・ニコの復刻で、新キ�
 - P0（出典根拠不備・公開サイトの誤情報・品質ゲート/PT連動違反）: **0件**。命ノ星座12段は Game8 と全文一致、GameWith との差はダニカC2の状態名1件のみ（上表）。装備・主ステ・武器・編成・ID・見送り理由はすべて出典と一致。
 - P1 1件（解消済み）: 英中 `characters_genshin.ts` に新2名のキャラ名レコードが無かった（依存マトリクス層1の必須変更）。日本語原文・pending で2件ずつ追加。
 - P2: (1) 本節の記録 → 本節で対応。(2) ダニカ編成のシールドの記述 → GameWith の解説に基づくことを上に明記。(3) ダニカ装備文の炉炎溶錬の心に条件が無い → 「他に炉炎溶錬の心 ×4の装備者がいない編成」を明記。(4) ポートレートURL（`UI_AvatarIcon_<名前>.png`）が404 → 既存のミティヤ・オデット等も同じで本バッチの範囲外。UID照会の表示はサイドアイコンを使う。
+
+## 本番反映（2026-12-17）
+
+- PR [#307](https://github.com/Sitar-sitar/hoyoverse-builder/pull/307)（実装コミット `d932352`、58ファイル）。CI（validate / CodeQL / Analyze）全 pass のうえ main へマージ（merge commit `50fb874087037216b081cf91b2792e407566c8ae`）。
+- デプロイ: Actions run `49840710461`（Deploy HoYoverse Builder to GitHub Pages）Success。CodeQL on main の run `49840706995` も Success。
+- 公開後検査: API `/api/health` の revision と Pages `release.json` の revision が `50fb874` で一致。`/api/trpc/build.reference` で両名のガイド・推奨PT4件・命ノ星座6段が返ることを確認し、`build.guideHistory` の characters・updateLedger にも両名の記録を確認（latestUpdatedAt 2026-12-17）。
+- 未検証のまま残るもの: ローカル／本番画面の目視確認、実UIDでの照会。
