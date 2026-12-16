@@ -172,11 +172,12 @@ export default function Glossary() {
   const entries = useMemo(() => (data?.entries ?? []).filter((entry) => (category === "all" || entry.category === category) && matches(entry, normalized)), [data, category, normalized]);
   // 絞り込み条件やゲームが変わったら、先頭の件数に戻す。
   useEffect(() => setListLimit(LIST_PAGE_SIZE), [game, category, normalized]);
-  // 選択中の用語が描画範囲の外にあっても、一覧からは消さない。
+  // 選択中の用語が描画範囲の外にあっても、一覧からは消さない。ただし描画範囲をその用語まで
+  // 広げると「先頭から150件ずつ」の意味が無くなるため、範囲外のときはその1件だけを末尾に足す。
   const selectedIndex = useMemo(() => (selectedId ? entries.findIndex((entry) => entry.id === selectedId || entry.id === data?.redirects[selectedId]) : -1), [entries, selectedId, data]);
-  const visibleLimit = Math.max(listLimit, selectedIndex + 1);
-  const visibleEntries = useMemo(() => entries.slice(0, visibleLimit), [entries, visibleLimit]);
-  const hiddenCount = entries.length - visibleEntries.length;
+  const visibleEntries = useMemo(() => entries.slice(0, listLimit), [entries, listLimit]);
+  const extraSelectedEntry = selectedIndex >= listLimit ? entries[selectedIndex] : undefined;
+  const hiddenCount = entries.length - visibleEntries.length - (extraSelectedEntry ? 1 : 0);
   const categoryLabel = useMemo(() => new Map((data?.categories ?? []).map((item) => [item.id, item.label])), [data]);
   const hrefFor = useCallback((id: string) => glossaryHref(game, id), [game]);
   const summaryFor = useCallback((id: string) => byId.get(id)?.summary, [byId]);
@@ -191,6 +192,19 @@ export default function Glossary() {
       }}>{item.name}</a>
     </li>
   );
+  const renderListEntry = (entry: (typeof entries)[number]) => (
+    <li key={entry.id} className="border-b border-stone-200">
+      <a href={hrefFor(entry.id)} aria-current={entry.id === selectedId ? "true" : undefined} onClick={(event) => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        navigate(entry.id);
+      }} className={cn("block px-2 py-3 hover:bg-stone-100", entry.id === selectedId && "bg-amber-50")}>
+        <span className="block font-serif text-base font-semibold text-stone-900">{entry.name}</span>
+        <span className="mt-1 block text-xs leading-5 text-stone-600">{entry.summary}</span>
+      </a>
+    </li>
+  );
+
   // 図鑑に無い関係者。API が古い（切り戻し中）と項目が無いので空にする。
   const others = selected?.otherCharacters ?? [];
 
@@ -304,22 +318,12 @@ export default function Glossary() {
               <p className="detail-mono mt-4 text-[10px] text-stone-500">{uiFormat("ui.pages_Glossary.dictionary1.count", { count: entries.length }, language)}</p>
               {entries.length ? (
                 <ul className="mt-2 border-t border-stone-300" data-testid="glossary-list">
-                  {visibleEntries.map((entry) => (
-                    <li key={entry.id} className="border-b border-stone-200">
-                      <a href={hrefFor(entry.id)} aria-current={entry.id === selectedId ? "true" : undefined} onClick={(event) => {
-                        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-                        event.preventDefault();
-                        navigate(entry.id);
-                      }} className={cn("block px-2 py-3 hover:bg-stone-100", entry.id === selectedId && "bg-amber-50")}>
-                        <span className="block font-serif text-base font-semibold text-stone-900">{entry.name}</span>
-                        <span className="mt-1 block text-xs leading-5 text-stone-600">{entry.summary}</span>
-                      </a>
-                    </li>
-                  ))}
+                  {visibleEntries.map(renderListEntry)}
+                  {extraSelectedEntry ? renderListEntry(extraSelectedEntry) : null}
                 </ul>
               ) : <p className="mt-4 text-sm text-stone-600">{copy.noMatch}</p>}
               {hiddenCount > 0 && (
-                <button type="button" data-testid="glossary-show-more" onClick={() => setListLimit(visibleLimit + LIST_PAGE_SIZE)} className="mt-3 min-h-10 w-full border border-stone-300 px-3 text-sm text-stone-700 hover:bg-stone-100">
+                <button type="button" data-testid="glossary-show-more" onClick={() => setListLimit(listLimit + LIST_PAGE_SIZE)} className="mt-3 min-h-10 w-full border border-stone-300 px-3 text-sm text-stone-700 hover:bg-stone-100">
                   {uiFormat("ui.pages_Glossary.dictionary1.showMore", { count: hiddenCount }, language)}
                 </button>
               )}

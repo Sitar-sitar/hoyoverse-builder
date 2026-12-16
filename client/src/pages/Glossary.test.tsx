@@ -108,8 +108,11 @@ describe("用語集の画面", () => {
     indexOverride = () => ({ isLoading: false, isError: false, refetch: () => undefined, data: { schemaVersion: 1, contentRevision: "rev", language: "ja", game: "hsr", categories: dto.categories, entries: many, redirects: {} } });
     renderAt("?game=hsr&term=bulk-250");
     const links = within(screen.getByTestId("glossary-list")).getAllByRole("link");
-    expect(links).toHaveLength(251);
-    expect(links[250]!.getAttribute("aria-current")).toBe("true");
+    // 先頭150件＋選択中の1件だけが描かれる（範囲をそこまで広げない）。
+    expect(links).toHaveLength(151);
+    expect(links[149]!.getAttribute("href")).toBe("/glossary?game=hsr&term=bulk-149");
+    expect(links[150]!.getAttribute("href")).toBe("/glossary?game=hsr&term=bulk-250");
+    expect(links[150]!.getAttribute("aria-current")).toBe("true");
   });
 
   it("ヘッダーに用語集が現在地として出て、一覧は五十音順のまま件数とカテゴリを示す", () => {
