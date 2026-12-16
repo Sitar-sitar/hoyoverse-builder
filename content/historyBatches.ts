@@ -1506,5 +1506,36 @@ export const historyBatches: HistoryBatchRecord[] = [
     "summaryBindings": {
       "v0": "characterName"
     }
+  },
+  {
+    "batch": 34,
+    "content": {
+      "eventId": "history.batch.34",
+      "date": "2026-12-17T09:00:00+09:00",
+      "title": {
+        "kind": "textRef",
+        "id": "guide.batch34.b00046"
+      },
+      "summary": {
+        "kind": "textRef",
+        "id": "guide.batch34.b00047"
+      },
+      "changes": [
+        {
+          "blockId": "history.batch34.change",
+          "text": {
+            "kind": "textRef",
+            "id": "guide.batch34.b00048"
+          }
+        }
+      ],
+      "rationale": {
+        "kind": "textRef",
+        "id": "guide.batch34.b00049"
+      }
+    },
+    "summaryBindings": {
+      "v0": "characterName"
+    }
   }
 ];

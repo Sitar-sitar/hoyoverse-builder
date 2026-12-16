@@ -72,4 +72,16 @@ export const records: Record<string, TranslationRecord> = {
   "origin": "legacy",
   "review": "pending"
 },
+  "character.genshin.10000149.name": {
+  "text": "アナスターシャ",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
+  "character.genshin.10000147.name": {
+  "text": "ダニカ",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
 };

@@ -646,3 +646,89 @@ for (const [key, skipped] of Object.entries(BATCH33_PARTY_SKIPS)) {
   const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
   entry.skipped = [...(entry.skipped ?? []), ...skipped];
 }
+
+// 第34バッチ：アナスターシャ（genshin:10000149）・ダニカ（genshin:10000147）。
+// ダニカは本人ガイドが挙げるアナスターシャ起点の2編成と自分起点の編成を表示する。参加者は本人ガイドの編成節を確認して見送り。
+CHARACTER_PARTIES["genshin:ダニカ"] = {
+  refs: [{ team: "team-genshin-アナスターシャ-b34-1" }, { team: "team-genshin-アナスターシャ-b34-3" }, { team: "team-genshin-ダニカ-b34-1" }],
+};
+const BATCH34_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = {
+  "genshin:アナスターシャ": [
+    {
+      "team": "team-genshin-ダニカ-b34-1",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はアナスターシャ主力星電導・ヴェスナ星拡散・ミティヤ星電導の3案で、ダニカ主力・バレリー入りは未掲載。本人起点の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793245",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "genshin:八重神子": [
+    {
+      "team": "team-genshin-アナスターシャ-b34-1",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・サンドローネ星電導＋月感電・ヴァレサ過負荷の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/395523",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "genshin:オデット": [
+    {
+      "team": "team-genshin-アナスターシャ-b34-1",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793984",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "team": "team-genshin-アナスターシャ-b34-2",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793984",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "team": "team-genshin-アナスターシャ-b34-3",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793984",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "team": "team-genshin-ダニカ-b34-1",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793984",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "genshin:ヴェスナ": [
+    {
+      "team": "team-genshin-アナスターシャ-b34-2",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はファルザン入り星拡散の2案（ヴォジャニーツァ有無）で、アナスターシャ入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793989",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "genshin:ヴォジャニーツァ": [
+    {
+      "team": "team-genshin-アナスターシャ-b34-2",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はヴェスナ星拡散（ファルザン入り）・スカーク凍結・サンドローネ星電導の3案で、アナスターシャ入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793983",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "genshin:ミティヤ": [
+    {
+      "team": "team-genshin-アナスターシャ-b34-3",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はバレリー入り主力・サンドローネ入りサブ・セノ入りサブの3案で、アナスターシャ・ダニカ入りは未掲載。本人起点の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/794011",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "genshin:バレリー": [
+    {
+      "team": "team-genshin-ダニカ-b34-1",
+      "reason": "本人ガイドの編成本文（2026-12-16更新）はミティヤ星電導・ヴァレサ過負荷などで、ダニカ・アナスターシャ入りは未掲載。本人起点の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/genshin/793988",
+      "checkedAt": "2026-12-17"
+    }
+  ]
+};
+for (const [key, skipped] of Object.entries(BATCH34_PARTY_SKIPS)) {
+  const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
+  entry.skipped = [...(entry.skipped ?? []), ...skipped];
+}

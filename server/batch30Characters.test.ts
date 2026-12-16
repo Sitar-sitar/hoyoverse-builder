@@ -167,10 +167,10 @@ describe("第30バッチ・2名の図鑑と最終API返却", () => {
     expect(BATCH30_CHARACTER_METADATA["10000136"]).toMatchObject({ element: "Electric", weaponType: "WEAPON_CATALYST" });
     expect(BATCH30_CHARACTER_METADATA["10000137"]).toMatchObject({ element: "Electric", weaponType: "WEAPON_SWORD_ONE_HAND" });
   });
-  it("270名の台帳と編成採否に漏れがない", () => {
+  it("第34バッチ後の277名の台帳と編成採否に漏れがない", () => {
     const ledger = characterUpdateLedger();
-    expect(ledger).toMatchObject({ total: 275, reviewed: 275, pending: 0, nextBatch: { id: 34, names: [] } });
-    expect(ledger.byGame.genshin).toEqual({ total: 123, reviewed: 123, pending: 0 });
+    expect(ledger).toMatchObject({ total: 277, reviewed: 277, pending: 0, nextBatch: { id: 35, names: [] } });
+    expect(ledger.byGame.genshin).toEqual({ total: 125, reviewed: 125, pending: 0 });
     expect(teamStoreIssues()).toEqual([]);
     expect(uncoveredLinks()).toEqual([]);
   });
