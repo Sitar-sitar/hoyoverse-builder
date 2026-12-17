@@ -46,3 +46,14 @@ Antigravity・Claude Code・Codex など、AI エージェントが共通で読�
 
 - スキル・手順書を変えたら `node scripts/check-skill-drift.mjs` を実行する（コード片のパス・`pnpm` コマンドの実在、絶対パス禁止、アダプタの正本参照を検査する。CI でも常時実行される）。
 - データ更新の検証ゲートは `common-rules-and-matrix.md` §1.4。`pnpm` が PATH に無い環境の代替コマンドは `content/glossary/README.md` §4。
+
+## 6. PR 作成後のレビュー
+
+Codex の自動レビューは使わない（2026-12-17〜）。PR を作成したら、マージ前に Antigravity で差分レビューを行う。レビューの観点と出力形式の正本は `.agents/rules/code-review.md`。
+
+- 起動: PR 作成後、ユーザーが Antigravity でこのリポジトリを開き、PR 番号を指定してレビューを依頼する。Antigravity は `gh pr view <番号>` と `gh pr diff <番号>` で本文と差分を読む。
+- 結果の置き場: Antigravity がレビュー結果を `gh pr comment <番号>` で PR コメントとして投稿する。
+- マージの目安: CI が成功しており、重要度「高」の指摘が残っていないこと。「中」「低」は、同じ PR で直すか後続 PR に回すかを PR コメントに書く。マージを決めるのはユーザー。
+- 指摘への対応: 実装した AI が修正コミットを同じ PR に追加する。「高」を直した場合は再レビューを依頼する。
+- 記録: `docs/実装ログ.md` の反映コミット欄に「Antigravity レビュー: 指摘なし」または「高 0・中 n 件（対応済み／後続 PR #xx）」と書く。レビューせずにマージした場合は「Antigravity レビュー未実施」と理由を書く。
+- §1 のサイト改修で親リポジトリの reviewer ロールがレビュー文書を作っていても、PR 後のこのレビューは省略しない。
