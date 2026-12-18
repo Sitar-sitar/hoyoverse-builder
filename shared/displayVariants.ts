@@ -20,6 +20,8 @@ export type DisplayVariantDefinition = {
   label: string;
   /** 影響する画面（管理画面の説明用） */
   screens: readonly string[];
+  /** 未保存・取得失敗・初回接続時の既定値（本番デザイン） */
+  defaultVariant: string;
   /** 先頭は必ず legacy */
   variants: readonly { id: string; label: string; description: string }[];
   /** プレビュー時に開く既定の画面 */
@@ -42,6 +44,7 @@ export const DISPLAY_VARIANTS: readonly DisplayVariantDefinition[] = [
     proposal: "D",
     label: "凸の6段表示",
     screens: ["UID照会", "キャラ図鑑"],
+    defaultVariant: "stepper",
     previewPath: "/characters",
     variants: [
       { id: LEGACY_VARIANT, label: "現行", description: "解放済みの効果をカードで並べ、未解放の効果は折りたたみで表示します。" },
@@ -53,6 +56,7 @@ export const DISPLAY_VARIANTS: readonly DisplayVariantDefinition[] = [
     proposal: "A",
     label: "目標の達成ゲージ",
     screens: ["UID照会"],
+    defaultVariant: "gauge",
     previewPath: "/",
     variants: [
       { id: LEGACY_VARIANT, label: "現行", description: "目標値を表（スマートフォンではカード）で並べ、次の強化をカードで表示します。" },
@@ -64,6 +68,7 @@ export const DISPLAY_VARIANTS: readonly DisplayVariantDefinition[] = [
     proposal: "C",
     label: "推奨PTの隊列",
     screens: ["UID照会", "キャラ図鑑"],
+    defaultVariant: "formation",
     previewPath: "/characters",
     variants: [
       { id: LEGACY_VARIANT, label: "現行", description: "UID照会は PLAN の切替とメンバーの2列カード、図鑑は全案を並べて表示します。" },
@@ -75,6 +80,7 @@ export const DISPLAY_VARIANTS: readonly DisplayVariantDefinition[] = [
     proposal: "F",
     label: "トップの3ゲーム入口",
     screens: ["UID照会"],
+    defaultVariant: "portal",
     previewPath: "/",
     variants: [
       { id: LEGACY_VARIANT, label: "現行", description: "「Build with Intention.」の見出しと、ゲーム切替付きの UID 照会フォームを表示します。" },
@@ -86,6 +92,7 @@ export const DISPLAY_VARIANTS: readonly DisplayVariantDefinition[] = [
     proposal: "E-1",
     label: "共通ヘッダーとゲーム別アクセント",
     screens: ["UID照会", "キャラ図鑑", "更新履歴", "翻訳フィードバック"],
+    defaultVariant: "unified",
     previewPath: "/characters",
     variants: [
       { id: LEGACY_VARIANT, label: "現行", description: "画面ごとのヘッダーと、UID照会の左下にキャラ図鑑への固定ボタンを表示します。" },
@@ -97,6 +104,7 @@ export const DISPLAY_VARIANTS: readonly DisplayVariantDefinition[] = [
     proposal: "B",
     label: "図鑑カード棚・詳細シート",
     screens: ["キャラ図鑑"],
+    defaultVariant: "shelf",
     previewPath: "/characters",
     variants: [
       { id: LEGACY_VARIANT, label: "現行", description: "左に名前の一覧、右に選んだキャラクターの詳細を並べ、最初のキャラクターを自動で選びます。" },
@@ -108,6 +116,7 @@ export const DISPLAY_VARIANTS: readonly DisplayVariantDefinition[] = [
     proposal: "E-2",
     label: "ダークテーマの切替",
     screens: ["UID照会", "キャラ図鑑", "更新履歴", "翻訳フィードバック"],
+    defaultVariant: "switchable",
     previewPath: "/",
     variants: [
       { id: LEGACY_VARIANT, label: "現行", description: "ライトテーマ固定で、テーマの切替は出しません。" },
@@ -136,6 +145,11 @@ export function isKnownDisplayVariant(key: string, variant: unknown): variant is
   return definitionByKey.get(key)?.variants.some((item) => item.id === variant) ?? false;
 }
 
+/** キーごとの既定バリアント（本番デザイン）を返す。未登録キーは legacy。 */
+export function defaultDisplayVariant(key: string): string {
+  return definitionByKey.get(key)?.defaultVariant ?? LEGACY_VARIANT;
+}
+
 function isPlainObject(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
@@ -162,10 +176,10 @@ export function resolveDisplayVariants(input: {
   const { published, cached, preview, isAdmin } = input;
   const result: DisplayVariants = {};
   for (const definition of DISPLAY_VARIANTS) {
-    const { key } = definition;
-    let value = LEGACY_VARIANT;
+    const { key, defaultVariant } = definition;
+    let value = defaultVariant;
     if (published.status === "success") {
-      // 取得に成功したスナップショットの欠落・無効値は legacy。過去のキャッシュへは戻らない。
+      // 取得に成功したスナップショットの欠落・無効値は既定値（本番デザイン）。過去のキャッシュへは戻らない。
       const candidate = published.variants[key];
       if (isKnownDisplayVariant(key, candidate)) value = candidate;
     } else if (published.status === "loading") {
@@ -181,6 +195,11 @@ export function resolveDisplayVariants(input: {
   return result;
 }
 
+/** 全登録キーを既定値（本番デザイン）にした値。 */
+export function defaultDisplayVariants(): DisplayVariants {
+  return Object.fromEntries(DISPLAY_VARIANTS.map((definition) => [definition.key, definition.defaultVariant]));
+}
+
 /** 全登録キーを legacy にした値。 */
 export function legacyDisplayVariants(): DisplayVariants {
   return Object.fromEntries(DISPLAY_VARIANTS.map((definition) => [definition.key, LEGACY_VARIANT]));
@@ -189,8 +208,8 @@ export function legacyDisplayVariants(): DisplayVariants {
 /** 2つの値の差分を登録表の順で返す（管理画面の確認とプレビュー帯の件数に使う）。 */
 export function diffDisplayVariants(from: DisplayVariants, to: DisplayVariants): DisplayVariantChange[] {
   return DISPLAY_VARIANTS.flatMap((definition) => {
-    const before = isKnownDisplayVariant(definition.key, from[definition.key]) ? from[definition.key] : LEGACY_VARIANT;
-    const after = isKnownDisplayVariant(definition.key, to[definition.key]) ? to[definition.key] : LEGACY_VARIANT;
+    const before = isKnownDisplayVariant(definition.key, from[definition.key]) ? from[definition.key] : definition.defaultVariant;
+    const after = isKnownDisplayVariant(definition.key, to[definition.key]) ? to[definition.key] : definition.defaultVariant;
     return before === after ? [] : [{ key: definition.key, from: before, to: after }];
   });
 }

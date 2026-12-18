@@ -76,21 +76,25 @@ function Router() {
   if (!ready) return <RouteFallback />;
 
   return (
-    <Suspense fallback={<RouteFallback />}>
-      <Switch>
-        <Route path={"/"} component={Home} />
-        <Route path={"/characters"} component={CharacterCatalog} />
-        <Route path={"/glossary"} component={Glossary} />
-        <Route path={"/updates"} component={GuideHistory} />
-        <Route path={"/feedback"} component={TranslationFeedback} />
-        <Route path={"/admin"} component={AdminHome} />
-        <Route path={"/admin/feedback"} component={FeedbackAdmin} />
-        <Route path={"/admin/display"} component={DisplaySettingsAdmin} />
-        <Route path={"/admin/languages"} component={LanguageSettingsAdmin} />
-        <Route path={"/404"} component={NotFound} />
-        <Route component={NotFound} />
-      </Switch>
-    </Suspense>
+    <>
+      <Suspense fallback={<RouteFallback />}>
+        <Switch>
+          <Route path={"/"} component={Home} />
+          <Route path={"/characters"} component={CharacterCatalog} />
+          <Route path={"/glossary"} component={Glossary} />
+          <Route path={"/updates"} component={GuideHistory} />
+          <Route path={"/feedback"} component={TranslationFeedback} />
+          <Route path={"/admin"} component={AdminHome} />
+          <Route path={"/admin/feedback"} component={FeedbackAdmin} />
+          <Route path={"/admin/display"} component={DisplaySettingsAdmin} />
+          <Route path={"/admin/languages"} component={LanguageSettingsAdmin} />
+          <Route path={"/404"} component={NotFound} />
+          <Route component={NotFound} />
+        </Switch>
+      </Suspense>
+      <PublicCatalogShortcut />
+      <CommandPaletteGate />
+    </>
   );
 }
 
@@ -112,9 +116,7 @@ function App() {
                 <MigrationPreviewBanner />
                 <DisplayPreviewBanner />
                 <Router />
-                <PublicCatalogShortcut />
                 <AdminLogoutGate />
-                <CommandPaletteGate />
               </TooltipProvider>
             </ThemeGate>
           </WouterRouter>

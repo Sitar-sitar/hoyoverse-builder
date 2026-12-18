@@ -178,12 +178,14 @@ describe("DisplaySettingsAdmin", () => {
     expect(within(dialog).getAllByRole("listitem").map((item) => item.textContent)).toEqual(["目標の達成ゲージ：現行 → 達成ゲージ"]);
   });
 
-  it("R2 応答に無い登録キーは現行として選択済みにする", () => {
+  it("R2 応答に無い登録キーは既定値（本番デザイン）として選択済みにする", () => {
     mocks.adminQuery = { data: { entries: [{ key: "progressionStepper", variant: "legacy", updatedAt: null }] }, isLoading: false, isError: false, refetch: vi.fn(async () => ({ data: entries("legacy"), isError: false })) };
     renderPage();
     const legacyRadios = screen.getAllByRole("radio", { name: /現行/ }) as HTMLInputElement[];
     expect(legacyRadios).toHaveLength(7);
-    expect(legacyRadios.every((radio) => radio.checked)).toBe(true);
+    expect(legacyRadios[0]!.checked).toBe(true);
+    expect(legacyRadios.slice(1).every((radio) => !radio.checked)).toBe(true);
+    expect((screen.getByRole("radio", { name: /達成ゲージ/ }) as HTMLInputElement).checked).toBe(true);
   });
 
   it("すべて現行に戻すは、公開中の差分だけを legacy にする", async () => {

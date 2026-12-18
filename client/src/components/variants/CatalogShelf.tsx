@@ -123,9 +123,9 @@ export default function CatalogShelf(props: CatalogShelfProps) {
     <section className="mt-8" style={accent} data-testid="catalog-shelf" data-game={game}>
       <div className="grid gap-3 border-b border-stone-300 pb-5 lg:grid-cols-[auto_minmax(0,1fr)] lg:items-end">
         <div>
-          <div className="grid grid-cols-3 gap-1 border border-stone-300 bg-stone-100/70 p-1">
+          <div className="grid grid-cols-3 gap-1 rounded-sm border border-stone-300 bg-stone-100/70 p-1">
             {(Object.keys(games) as ShelfGameId[]).map((id) => (
-              <button key={id} type="button" onClick={() => props.onGameChange(id)} aria-pressed={game === id} className={cn("min-h-11 px-4 text-[11px] font-semibold transition-colors", game === id ? "bg-stone-900 text-white" : "text-stone-600 hover:bg-stone-200")}>{games[id].short}</button>
+              <button key={id} type="button" onClick={() => props.onGameChange(id)} aria-pressed={game === id} className={cn("min-h-11 rounded-sm px-4 text-[11px] font-semibold transition-colors", game === id ? "bg-stone-900 text-white" : "text-stone-600 hover:bg-stone-200")}>{games[id].short}</button>
             ))}
           </div>
           <div className="mt-2 flex flex-wrap items-center gap-3">
@@ -134,7 +134,7 @@ export default function CatalogShelf(props: CatalogShelfProps) {
               type="button"
               onClick={props.onClearFilters}
               disabled={!props.hasActiveFilters}
-              className="detail-mono min-h-9 border border-stone-300 px-2.5 text-[11px] text-stone-700 transition-colors hover:border-stone-900 disabled:cursor-not-allowed disabled:opacity-45"
+              className="detail-mono min-h-9 rounded-sm border border-stone-300 px-2.5 text-[11px] text-stone-700 transition-colors hover:border-stone-900 disabled:cursor-not-allowed disabled:opacity-45"
             >
               {labels.clearFilters}
             </button>
@@ -144,23 +144,23 @@ export default function CatalogShelf(props: CatalogShelfProps) {
           <label className="relative block">
             <span className="sr-only">{labels.search}</span>
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400" />
-            <Input ref={props.searchRef} value={props.keyword} onChange={(event) => props.onKeywordChange(event.target.value)} placeholder={labels.search} className="h-11 rounded-none border-stone-400 bg-transparent pl-9 shadow-none focus-visible:ring-amber-700" />
+            <Input ref={props.searchRef} value={props.keyword} onChange={(event) => props.onKeywordChange(event.target.value)} placeholder={labels.search} className="h-11 rounded-sm border-stone-300 bg-card/60 pl-9 shadow-none focus-visible:ring-amber-700" />
           </label>
           <label className="grid gap-1 text-[11px] text-stone-600">{labels.statusFilter}
-            <select value={props.status} onChange={(event) => props.onStatusChange(event.target.value as ShelfStatusFilter)} className="h-9 border border-stone-400 bg-transparent px-2 text-sm text-stone-900">
+            <select value={props.status} onChange={(event) => props.onStatusChange(event.target.value as ShelfStatusFilter)} className="h-9 rounded-sm border border-stone-300 bg-card/60 px-2 text-sm text-stone-900">
               <option value="all">{labels.statusAll}</option>
               <option value="reviewed">{labels.reviewed}</option>
               <option value="pending">{labels.pending}</option>
             </select>
           </label>
           <label className="grid gap-1 text-[11px] text-stone-600">{labels.batchFilter}
-            <select value={props.batch === null ? "all" : String(props.batch)} onChange={(event) => props.onBatchChange(event.target.value === "all" ? null : Number(event.target.value))} className="h-9 border border-stone-400 bg-transparent px-2 text-sm text-stone-900">
+            <select value={props.batch === null ? "all" : String(props.batch)} onChange={(event) => props.onBatchChange(event.target.value === "all" ? null : Number(event.target.value))} className="h-9 rounded-sm border border-stone-300 bg-card/60 px-2 text-sm text-stone-900">
               <option value="all">{labels.batchAll}</option>
               {props.batchOptions.map((value) => <option key={value} value={value}>{labels.batch} {value}</option>)}
             </select>
           </label>
           <label className="grid gap-1 text-[11px] text-stone-600">{labels.sort}
-            <select value={props.sort} onChange={(event) => props.onSortChange(event.target.value as ShelfSort)} className="h-9 border border-stone-400 bg-transparent px-2 text-sm text-stone-900">
+            <select value={props.sort} onChange={(event) => props.onSortChange(event.target.value as ShelfSort)} className="h-9 rounded-sm border border-stone-300 bg-card/60 px-2 text-sm text-stone-900">
               <option value="catalog">{labels.sortCatalog}</option>
               <option value="batch">{labels.sortBatch}</option>
             </select>
@@ -168,17 +168,17 @@ export default function CatalogShelf(props: CatalogShelfProps) {
         </div>
       </div>
 
-      {props.notFound && <p role="status" className="mt-4 border-l-2 border-rose-700 bg-rose-50 px-3 py-2 text-sm text-rose-800">{labels.notFound}</p>}
+      {props.notFound && <p role="status" className="mt-4 rounded-sm border-l-2 border-rose-700 bg-rose-50 px-3 py-2 text-sm text-rose-800">{labels.notFound}</p>}
       {props.catalogState === "loading" && <div className="mt-6 flex items-center gap-2 text-sm text-stone-500"><Loader2 className="h-4 w-4 animate-spin" />{labels.loading}</div>}
-      {props.catalogState === "error" && <div className="mt-6 flex flex-wrap items-center gap-3 border border-rose-300 bg-rose-50 p-4 text-sm text-rose-800">{labels.catalogFailed}<button type="button" onClick={props.onCatalogRetry} className="inline-flex min-h-9 items-center gap-1 border border-rose-400 px-3 text-xs"><RotateCw className="h-3.5 w-3.5" />{labels.retry}</button></div>}
+      {props.catalogState === "error" && <div className="mt-6 flex flex-wrap items-center gap-3 rounded-sm border border-rose-300 bg-rose-50 p-4 text-sm text-rose-800">{labels.catalogFailed}<button type="button" onClick={props.onCatalogRetry} className="inline-flex min-h-9 items-center gap-1 rounded-sm border border-rose-400 px-3 text-xs"><RotateCw className="h-3.5 w-3.5" />{labels.retry}</button></div>}
       {props.catalogState === "ready" && entries.length === 0 && (
-        <div className="mt-6 border border-dashed border-stone-300 p-6 text-center">
+        <div className="mt-6 rounded-sm border border-dashed border-stone-300 p-6 text-center">
           <p className="text-sm text-stone-600">{labels.noMatch}</p>
           {props.hasActiveFilters && (
             <button
               type="button"
               onClick={props.onClearFilters}
-              className="mt-4 inline-flex min-h-11 items-center border border-stone-900 bg-stone-900 px-4 text-xs font-semibold text-stone-50 hover:bg-amber-900"
+              className="mt-4 inline-flex min-h-11 items-center rounded-sm border border-stone-900 bg-stone-900 px-4 text-xs font-semibold text-stone-50 hover:bg-amber-900"
             >
               {labels.clearFilters}
             </button>
@@ -186,10 +186,10 @@ export default function CatalogShelf(props: CatalogShelfProps) {
         </div>
       )}
 
-      <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" data-testid="catalog-shelf-cards">
+      <ul className="mt-6 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3" data-testid="catalog-shelf-cards">
         {entries.map((entry) => (
           <li key={`${entry.game}:${entry.name}`}>
-            <button type="button" data-shelf-card={entry.name} onClick={() => props.onSelect(entry.name)} aria-haspopup="dialog" className={cn("paper-card relative flex min-h-24 w-full flex-col justify-between overflow-hidden border px-4 py-3 pl-5 text-left transition-colors hover:border-stone-900", selectedName === entry.name ? "border-stone-900" : "border-stone-300")}>
+            <button type="button" data-shelf-card={entry.name} onClick={() => props.onSelect(entry.name)} aria-haspopup="dialog" className={cn("paper-card relative flex min-h-24 w-full flex-col justify-between overflow-hidden border px-4 py-3.5 pl-5 text-left transition-all hover:-translate-y-0.5 hover:border-stone-900 hover:shadow-md", selectedName === entry.name ? "border-stone-900" : "border-stone-300/90")}>
               <span className="absolute inset-y-0 left-0 w-1.5 bg-[var(--shelf-accent)]" aria-hidden="true" />
               <span className="font-serif text-lg font-semibold">{entry.name}</span>
               <span className={cn("detail-mono mt-2 text-[11px]", entry.status === "reviewed" ? "text-emerald-800" : "text-stone-500")}>
