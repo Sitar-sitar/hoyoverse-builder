@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState } from "react";
+import React, { createContext, useContext, useLayoutEffect, useState } from "react";
 
 /**
  * テーマの好み（利用者が選んだ値）と有効テーマ（実際に描く値）を分けて持つ
@@ -48,7 +48,7 @@ export function ThemeProvider({ children, switchable = false }: ThemeProviderPro
   const [preference, setPreference] = useState<Theme>(readThemePreference);
   const theme: Theme = switchable ? preference : "light";
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
   }, [theme]);
 

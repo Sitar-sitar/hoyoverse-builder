@@ -1,4 +1,4 @@
-import { DISPLAY_VARIANTS, LEGACY_VARIANT, isKnownDisplayVariant, sanitizeDisplaySettings, type DisplayVariants } from "@shared/displayVariants";
+import { DISPLAY_VARIANTS, defaultDisplayVariant, isKnownDisplayVariant, sanitizeDisplaySettings, type DisplayVariants } from "@shared/displayVariants";
 import { getDisplaySettingRows, upsertDisplaySettings } from "./db";
 import { logFailure } from "./_core/safeLog";
 
@@ -20,14 +20,16 @@ export function invalidateDisplaySettingsCache() {
   cache = null;
 }
 
-/** 公開用。例外を投げず、DB 未接続・取得失敗は全キー legacy（空のスナップショット）を返す（D5）。 */
+/** 公開用。例外を投げず、DB 未接続・取得失敗は空のスナップショット（既定の本番デザイン）を返す（D5）。 */
 export async function readPublicDisplaySettings(): Promise<PublicDisplaySettings> {
   if (cache && cache.expiresAt > Date.now()) return { variants: cache.variants, source: "database" };
   const startedGeneration = generation;
   try {
     const rows = await getDisplaySettingRows();
     const sanitized = sanitizeDisplaySettings(Object.fromEntries(rows.map((row) => [row.settingKey, row.variant])));
-    const variants = Object.fromEntries(Object.entries(sanitized).filter(([, variant]) => variant !== LEGACY_VARIANT));
+    const variants = Object.fromEntries(
+      Object.entries(sanitized).filter(([key, variant]) => variant !== defaultDisplayVariant(key)),
+    );
     if (startedGeneration === generation) {
       cache = { variants, expiresAt: Date.now() + DISPLAY_SETTINGS_CACHE_TTL_MS };
     }
@@ -38,7 +40,7 @@ export async function readPublicDisplaySettings(): Promise<PublicDisplaySettings
   }
 }
 
-/** 管理用。登録表の全キーを返す。取得失敗は呼び出し側へ投げる（全キー現行と誤表示しないため）。 */
+/** 管理用。登録表の全キーを返す。取得失敗は呼び出し側へ投げる（誤表示を防ぐため）。 */
 export async function readAdminDisplaySettings(): Promise<{ entries: AdminDisplaySettingEntry[] }> {
   const rows = await getDisplaySettingRows();
   const byKey = new Map(rows.map((row) => [row.settingKey, row]));
@@ -48,7 +50,7 @@ export async function readAdminDisplaySettings(): Promise<{ entries: AdminDispla
       const valid = row && isKnownDisplayVariant(definition.key, row.variant);
       return {
         key: definition.key,
-        variant: valid ? row.variant : LEGACY_VARIANT,
+        variant: valid ? row.variant : definition.defaultVariant,
         updatedAt: row?.updatedAt ? new Date(row.updatedAt).toISOString() : null,
       };
     }),

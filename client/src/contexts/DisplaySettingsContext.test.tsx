@@ -44,7 +44,7 @@ function Probe() {
   return (
     <div>
       <p data-testid="state" data-ready={String(settings.ready)} data-variant={settings.variants.progressionStepper} data-preview={String(settings.previewActive)} />
-      <button type="button" onClick={() => settings.setPreview({ progressionStepper: "stepper" })}>set-preview</button>
+      <button type="button" onClick={() => settings.setPreview({ progressionStepper: "legacy" })}>set-preview</button>
       <button type="button" onClick={settings.clearPreview}>clear-preview</button>
     </div>
   );
@@ -85,44 +85,44 @@ describe("DisplaySettingsProvider", () => {
   });
 
   describe("T9 公開値とキャッシュ（DR-01）", () => {
-    it("古い stepper キャッシュがあっても、取得に成功した空の公開値では legacy に戻る", async () => {
-      saveCache({ progressionStepper: "stepper" });
+    it("古い legacy キャッシュがあっても、取得に成功した空の公開値では既定値（stepper）に戻る", async () => {
+      saveCache({ progressionStepper: "legacy" });
       const response = deferred<unknown>();
       displayHandler = () => response.promise;
       renderProvider();
 
       expect(state().dataset.ready).toBe("true");
-      expect(state().dataset.variant).toBe("stepper");
+      expect(state().dataset.variant).toBe("legacy");
 
       response.resolve({ variants: {}, source: "database" });
       await flush();
-      expect(state().dataset.variant).toBe("legacy");
+      expect(state().dataset.variant).toBe("stepper");
       expect(JSON.parse(localStorage.getItem(DISPLAY_CACHE_STORAGE_KEY)!).variants).toEqual({});
     });
 
-    it("未知の値は legacy、取得失敗は legacy（キャッシュへ戻らない）", async () => {
+    it("未知の値は既定値、取得失敗は既定値（キャッシュへ戻らない）", async () => {
       displayHandler = async () => ({ variants: { progressionStepper: "hexagon" }, source: "database" });
       renderProvider();
       await flush();
-      expect(state().dataset.variant).toBe("legacy");
+      expect(state().dataset.variant).toBe("stepper");
       cleanup();
 
-      saveCache({ progressionStepper: "stepper" });
+      saveCache({ progressionStepper: "legacy" });
       displayHandler = async () => { throw new TypeError("network down"); };
       renderProvider();
       await flush();
       await flush();
       expect(state().dataset.ready).toBe("true");
-      expect(state().dataset.variant).toBe("legacy");
+      expect(state().dataset.variant).toBe("stepper");
     });
 
     it("期限切れ・破損したキャッシュは使わない", async () => {
       const response = deferred<unknown>();
       displayHandler = () => response.promise;
-      saveCache({ progressionStepper: "stepper" }, Date.now() - 25 * 60 * 60 * 1000);
+      saveCache({ progressionStepper: "legacy" }, Date.now() - 25 * 60 * 60 * 1000);
       renderProvider();
       expect(state().dataset.ready).toBe("false");
-      expect(state().dataset.variant).toBe("legacy");
+      expect(state().dataset.variant).toBe("stepper");
       cleanup();
 
       localStorage.setItem(DISPLAY_CACHE_STORAGE_KEY, "{broken");
@@ -132,7 +132,7 @@ describe("DisplaySettingsProvider", () => {
   });
 
   describe("T10 初回表示の待機（U11）", () => {
-    it("キャッシュ無しでは 600ms 直前まで待ち、直後に legacy で描き、その後の成功応答を適用する", async () => {
+    it("キャッシュ無しでは 600ms 直前まで待ち、直後に既定値（stepper）で描き、その後の成功応答を適用する", async () => {
       const response = deferred<unknown>();
       displayHandler = () => response.promise;
       renderProvider();
@@ -141,39 +141,39 @@ describe("DisplaySettingsProvider", () => {
       expect(state().dataset.ready).toBe("false");
       await flush(1);
       expect(state().dataset.ready).toBe("true");
-      expect(state().dataset.variant).toBe("legacy");
-
-      response.resolve({ variants: { progressionStepper: "stepper" }, source: "database" });
-      await flush();
       expect(state().dataset.variant).toBe("stepper");
+
+      response.resolve({ variants: { progressionStepper: "legacy" }, source: "database" });
+      await flush();
+      expect(state().dataset.variant).toBe("legacy");
       expect(state().dataset.ready).toBe("true");
     });
 
     it("600ms より前に取得できれば、その値で待機を解く", async () => {
-      displayHandler = async () => ({ variants: { progressionStepper: "stepper" }, source: "database" });
+      displayHandler = async () => ({ variants: { progressionStepper: "legacy" }, source: "database" });
       renderProvider();
       await flush(100);
       expect(state().dataset.ready).toBe("true");
-      expect(state().dataset.variant).toBe("stepper");
+      expect(state().dataset.variant).toBe("legacy");
     });
   });
 
   it("T11 再マウントせずに時間を進めると、公開値の変更を取得して表示が変わる（DR-02）", async () => {
     renderProvider();
     await flush();
-    expect(state().dataset.variant).toBe("legacy");
+    expect(state().dataset.variant).toBe("stepper");
 
-    displayHandler = async () => ({ variants: { progressionStepper: "stepper" }, source: "database" });
+    displayHandler = async () => ({ variants: { progressionStepper: "legacy" }, source: "database" });
     await flush(DISPLAY_REFETCH_INTERVAL_MS);
     // 再取得は間隔の終端で始まるため、応答の反映まで少し進める。
     await flush(100);
-    expect(state().dataset.variant).toBe("stepper");
+    expect(state().dataset.variant).toBe("legacy");
 
     displayHandler = async () => ({ variants: {}, source: "database" });
     await flush(DISPLAY_REFETCH_INTERVAL_MS);
     // 再取得は間隔の終端で始まるため、応答の反映まで少し進める。
     await flush(100);
-    expect(state().dataset.variant).toBe("legacy");
+    expect(state().dataset.variant).toBe("stepper");
   });
 
   describe("T12 プレビュー（U04・U05）", () => {
@@ -183,28 +183,28 @@ describe("DisplaySettingsProvider", () => {
       await flush();
 
       fireEvent.click(screen.getByText("set-preview"));
-      expect(state().dataset.variant).toBe("stepper");
+      expect(state().dataset.variant).toBe("legacy");
       expect(state().dataset.preview).toBe("true");
-      expect(JSON.parse(sessionStorage.getItem(DISPLAY_PREVIEW_STORAGE_KEY)!)).toEqual({ progressionStepper: "stepper" });
+      expect(JSON.parse(sessionStorage.getItem(DISPLAY_PREVIEW_STORAGE_KEY)!)).toEqual({ progressionStepper: "legacy" });
 
       fireEvent.click(screen.getByText("clear-preview"));
-      expect(state().dataset.variant).toBe("legacy");
+      expect(state().dataset.variant).toBe("stepper");
       expect(state().dataset.preview).toBe("false");
       expect(sessionStorage.getItem(DISPLAY_PREVIEW_STORAGE_KEY)).toBeNull();
     });
 
     it("非管理者と確定したら保存済みのプレビューを破棄し、適用もしない", async () => {
-      sessionStorage.setItem(DISPLAY_PREVIEW_STORAGE_KEY, JSON.stringify({ progressionStepper: "stepper" }));
+      sessionStorage.setItem(DISPLAY_PREVIEW_STORAGE_KEY, JSON.stringify({ progressionStepper: "legacy" }));
       authHandler = async () => ({ id: 2, openId: "viewer", role: "user", name: "viewer" });
       renderProvider();
-      expect(state().dataset.variant).not.toBe("stepper");
+      expect(state().dataset.variant).not.toBe("legacy");
       await flush();
-      expect(state().dataset.variant).toBe("legacy");
+      expect(state().dataset.variant).toBe("stepper");
       expect(sessionStorage.getItem(DISPLAY_PREVIEW_STORAGE_KEY)).toBeNull();
     });
 
     it("認証の取得中は、保存済みのプレビューを消さない", async () => {
-      sessionStorage.setItem(DISPLAY_PREVIEW_STORAGE_KEY, JSON.stringify({ progressionStepper: "stepper" }));
+      sessionStorage.setItem(DISPLAY_PREVIEW_STORAGE_KEY, JSON.stringify({ progressionStepper: "legacy" }));
       authHandler = () => new Promise(() => undefined);
       renderProvider();
       await flush(5_000);
@@ -214,15 +214,15 @@ describe("DisplaySettingsProvider", () => {
   });
 
   it.each(["getItem", "setItem", "removeItem"] as const)("T13 storage の %s が例外でも、認証フックと Provider が描画できる（DR-04）", async (method) => {
-    sessionStorage.setItem(DISPLAY_PREVIEW_STORAGE_KEY, JSON.stringify({ progressionStepper: "stepper" }));
+    sessionStorage.setItem(DISPLAY_PREVIEW_STORAGE_KEY, JSON.stringify({ progressionStepper: "legacy" }));
     vi.spyOn(Storage.prototype, method).mockImplementation(() => { throw new DOMException("blocked", "SecurityError"); });
     authHandler = async () => ({ id: 2, openId: "viewer", role: "user", name: "viewer" });
     renderProvider();
     await flush();
     await flush(DISPLAY_INITIAL_WAIT_MS);
     expect(state().dataset.ready).toBe("true");
-    expect(state().dataset.variant).toBe("legacy");
+    expect(state().dataset.variant).toBe("stepper");
     fireEvent.click(screen.getByText("clear-preview"));
-    expect(state().dataset.variant).toBe("legacy");
+    expect(state().dataset.variant).toBe("stepper");
   });
 });

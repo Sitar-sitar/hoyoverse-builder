@@ -192,7 +192,7 @@ export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tier
                     data-testid={`stat-gauge-status-${comparison.key}`}
                     data-status={rowStatus.status}
                     className={cn(
-                      "inline-flex items-center gap-1 border px-1.5 py-0.5 text-[11px] font-semibold",
+                      "inline-flex items-center gap-1 rounded-sm border px-1.5 py-0.5 text-[11px] font-semibold",
                       rowStatus.status === "achieved"
                         ? "border-emerald-700/30 bg-emerald-50 text-emerald-800"
                         : rowStatus.status === "near"
@@ -223,7 +223,7 @@ export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tier
                       type="button"
                       onClick={() => onSelectMetric(comparison.key)}
                       data-testid={`stat-gauge-jump-${comparison.key}`}
-                      className="inline-flex min-h-7 items-center gap-1 border border-stone-400 bg-stone-50 px-2 text-[11px] font-medium text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100"
+                      className="inline-flex min-h-7 items-center gap-1 rounded-sm border border-stone-300 bg-stone-50 px-2 text-[11px] font-medium text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100"
                     >
                       <ArrowDownRight className="h-3 w-3" aria-hidden="true" />
                       {gaugeUi.jumpToUpgrade}
@@ -239,11 +239,22 @@ export function StatGauge({ comparisons, baseComparisons, statsUnavailable, tier
                 aria-valuemax={maximum}
                 aria-valuenow={hasCurrent ? (comparison.current as number) : 0}
                 aria-valuetext={meterValueText}
-                className="relative mt-3 h-3 border border-stone-300 bg-stone-100"
+                className="relative mt-3 h-3 rounded-sm border border-stone-300 bg-stone-100"
                 data-testid="stat-gauge-bar"
               >
                 {currentPercent !== null && (
-                  <span aria-hidden="true" className="absolute inset-y-0 left-0 bg-amber-800/25" style={{ width: `${currentPercent}%` }} />
+                  <span
+                    aria-hidden="true"
+                    className={cn(
+                      "absolute inset-y-0 left-0 rounded-l-[1px]",
+                      rowStatus.status === "achieved"
+                        ? "bg-emerald-700/30"
+                        : rowStatus.status === "needsWork"
+                          ? "bg-rose-700/25"
+                          : "bg-amber-800/25",
+                    )}
+                    style={{ width: `${currentPercent}%` }}
+                  />
                 )}
                 {baseTargets && GAUGE_TIERS.map((tier) => (
                   <span

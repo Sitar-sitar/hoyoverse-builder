@@ -2,7 +2,8 @@ import { scopedStorageKey } from "@/lib/migrationPage";
 import { useAuth } from "@/_core/hooks/useAuth";
 import { trpc } from "@/lib/trpc";
 import {
-  LEGACY_VARIANT,
+  defaultDisplayVariant,
+  defaultDisplayVariants,
   parseDisplayCache,
   parseDisplayPreview,
   resolveDisplayVariants,
@@ -38,8 +39,8 @@ type DisplaySettingsContextValue = {
 };
 
 const DEFAULT_VALUE: DisplaySettingsContextValue = {
-  variants: {},
-  publishedVariants: {},
+  variants: defaultDisplayVariants(),
+  publishedVariants: defaultDisplayVariants(),
   ready: true,
   isAdmin: false,
   preview: null,
@@ -48,7 +49,7 @@ const DEFAULT_VALUE: DisplaySettingsContextValue = {
   clearPreview: () => undefined,
 };
 
-// Provider の外（ページ単体のテストなど）では全キー legacy として振る舞う。
+// Provider の外（ページ単体のテストなど）では既定値（本番デザイン）として振る舞う。
 const DisplaySettingsContext = createContext<DisplaySettingsContextValue>(DEFAULT_VALUE);
 
 function readStorage(storage: () => Storage, key: string) {
@@ -153,5 +154,5 @@ export function useDisplaySettings() {
 }
 
 export function useDisplayVariant(key: string) {
-  return useContext(DisplaySettingsContext).variants[key] ?? LEGACY_VARIANT;
+  return useContext(DisplaySettingsContext).variants[key] ?? defaultDisplayVariant(key);
 }

@@ -28,27 +28,37 @@ const publicContext = { req: {}, res: {}, user: null } as any;
 const adminContext = { req: {}, res: {}, user: { id: 1, openId: "owner", role: "admin" } } as any;
 const row = (settingKey: string, variant: string) => ({ settingKey, variant, updatedAt: new Date("2026-09-13T08:00:00.000Z") });
 
+const DEFAULT_VARIANTS = {
+  progressionStepper: "stepper",
+  statGauge: "gauge",
+  partyFormation: "formation",
+  topPortal: "portal",
+  siteChrome: "unified",
+  catalogShelf: "shelf",
+  colorTheme: "switchable",
+};
+
 describe("T1 表示バリアントの解決規則", () => {
-  it("取得成功時は公開スナップショットだけを使い、欠落は legacy（過去キャッシュへ戻らない）", () => {
-    const cached = { progressionStepper: "stepper" };
+  it("取得成功時は公開スナップショットだけを使い、欠落は既定値（本番デザイン、過去キャッシュへ戻らない）", () => {
+    const cached = { progressionStepper: "legacy" };
     expect(resolveDisplayVariants({ published: { status: "success", variants: {} }, cached, preview: null, isAdmin: false }))
-      .toEqual({ progressionStepper: "legacy", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
-    expect(resolveDisplayVariants({ published: { status: "success", variants: { progressionStepper: "stepper" } }, cached: null, preview: null, isAdmin: false }))
-      .toEqual({ progressionStepper: "stepper", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
+      .toEqual(DEFAULT_VARIANTS);
+    expect(resolveDisplayVariants({ published: { status: "success", variants: { progressionStepper: "legacy" } }, cached: null, preview: null, isAdmin: false }))
+      .toEqual({ ...DEFAULT_VARIANTS, progressionStepper: "legacy" });
   });
 
-  it("取得中は期限内キャッシュ、取得失敗は全キー legacy", () => {
-    const cached = { progressionStepper: "stepper" };
-    expect(resolveDisplayVariants({ published: { status: "loading" }, cached, preview: null, isAdmin: false })).toEqual({ progressionStepper: "stepper", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
-    expect(resolveDisplayVariants({ published: { status: "loading" }, cached: null, preview: null, isAdmin: false })).toEqual({ progressionStepper: "legacy", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
-    expect(resolveDisplayVariants({ published: { status: "error" }, cached, preview: null, isAdmin: false })).toEqual({ progressionStepper: "legacy", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
+  it("取得中は期限内キャッシュ、取得失敗は全キー既定値（本番デザイン）", () => {
+    const cached = { progressionStepper: "legacy" };
+    expect(resolveDisplayVariants({ published: { status: "loading" }, cached, preview: null, isAdmin: false })).toEqual({ ...DEFAULT_VARIANTS, progressionStepper: "legacy" });
+    expect(resolveDisplayVariants({ published: { status: "loading" }, cached: null, preview: null, isAdmin: false })).toEqual(DEFAULT_VARIANTS);
+    expect(resolveDisplayVariants({ published: { status: "error" }, cached, preview: null, isAdmin: false })).toEqual(DEFAULT_VARIANTS);
   });
 
   it("プレビューは管理者だけに適用し、取得失敗中も維持する", () => {
-    const preview = { progressionStepper: "stepper" };
-    expect(resolveDisplayVariants({ published: { status: "success", variants: {} }, cached: null, preview, isAdmin: false })).toEqual({ progressionStepper: "legacy", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
-    expect(resolveDisplayVariants({ published: { status: "success", variants: {} }, cached: null, preview, isAdmin: true })).toEqual({ progressionStepper: "stepper", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
-    expect(resolveDisplayVariants({ published: { status: "error" }, cached: null, preview, isAdmin: true })).toEqual({ progressionStepper: "stepper", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
+    const preview = { progressionStepper: "legacy" };
+    expect(resolveDisplayVariants({ published: { status: "success", variants: {} }, cached: null, preview, isAdmin: false })).toEqual(DEFAULT_VARIANTS);
+    expect(resolveDisplayVariants({ published: { status: "success", variants: {} }, cached: null, preview, isAdmin: true })).toEqual({ ...DEFAULT_VARIANTS, progressionStepper: "legacy" });
+    expect(resolveDisplayVariants({ published: { status: "error" }, cached: null, preview, isAdmin: true })).toEqual({ ...DEFAULT_VARIANTS, progressionStepper: "legacy" });
   });
 
   it("未知のキー・未知の値・プロトタイプ由来のキーは除外し、全登録キーが値を持つ", () => {
@@ -56,7 +66,7 @@ describe("T1 表示バリアントの解決規則", () => {
     expect(sanitizeDisplaySettings(Object.create({ progressionStepper: "stepper" }))).toEqual({});
     expect(sanitizeDisplaySettings(["stepper"])).toEqual({});
     expect(resolveDisplayVariants({ published: { status: "success", variants: { progressionStepper: "hexagon" } }, cached: null, preview: { progressionStepper: 1 as any }, isAdmin: true }))
-      .toEqual({ progressionStepper: "legacy", statGauge: "legacy", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
+      .toEqual(DEFAULT_VARIANTS);
   });
 
   it("キャッシュは24時間以内・正しい形だけを使い、プレビューは有効値が無ければ null", () => {
@@ -72,12 +82,12 @@ describe("T1 表示バリアントの解決規則", () => {
   });
 
   it("R2 キーごとに独立して解決し、別キーのバリアント名は受け付けない", () => {
-    expect(resolveDisplayVariants({ published: { status: "success", variants: { statGauge: "gauge" } }, cached: null, preview: { progressionStepper: "stepper" }, isAdmin: true }))
-      .toEqual({ progressionStepper: "stepper", statGauge: "gauge", partyFormation: "legacy", topPortal: "legacy", siteChrome: "legacy", catalogShelf: "legacy", colorTheme: "legacy" });
+    expect(resolveDisplayVariants({ published: { status: "success", variants: { statGauge: "legacy" } }, cached: null, preview: { progressionStepper: "legacy" }, isAdmin: true }))
+      .toEqual({ ...DEFAULT_VARIANTS, progressionStepper: "legacy", statGauge: "legacy" });
     expect(sanitizeDisplaySettings({ statGauge: "stepper", progressionStepper: "gauge" })).toEqual({});
   });
 
-  it("差分は登録表の順に、未知値を legacy とみなして返す", () => {
+  it("差分は登録表の順に、未知値を既定値とみなして返す", () => {
     expect(diffDisplayVariants({ progressionStepper: "legacy" }, { progressionStepper: "stepper" })).toEqual([{ key: "progressionStepper", from: "legacy", to: "stepper" }]);
     expect(diffDisplayVariants({ progressionStepper: "hexagon" }, {})).toEqual([]);
   });
@@ -93,20 +103,20 @@ describe("display API", () => {
   });
   afterEach(() => vi.restoreAllMocks());
 
-  it("T2 DB 未接続・取得失敗では例外を投げず、全キー legacy の既定値を返す", async () => {
+  it("T2 DB 未接続・取得失敗では例外を投げず、既定値（空のスナップショット）を返す", async () => {
     mocks.getDisplaySettingRows.mockRejectedValue(new Error("Display settings storage is unavailable"));
     await expect(appRouter.createCaller(publicContext).display.settings()).resolves.toEqual({ variants: {}, source: "default" });
   });
 
-  it("T3 登録表外の値と legacy 行は公開応答に出さない", async () => {
+  it("T3 登録表外の値と既定値行は公開応答に出さず、明示的な legacy 行は返す", async () => {
     mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "hexagon"), row("removedKey", "stepper")]);
     await expect(appRouter.createCaller(publicContext).display.settings()).resolves.toEqual({ variants: {}, source: "database" });
     invalidateDisplaySettingsCache();
-    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "legacy")]);
+    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "stepper")]);
     await expect(appRouter.createCaller(publicContext).display.settings()).resolves.toEqual({ variants: {}, source: "database" });
     invalidateDisplaySettingsCache();
-    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "stepper")]);
-    await expect(appRouter.createCaller(publicContext).display.settings()).resolves.toEqual({ variants: { progressionStepper: "stepper" }, source: "database" });
+    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "legacy")]);
+    await expect(appRouter.createCaller(publicContext).display.settings()).resolves.toEqual({ variants: { progressionStepper: "legacy" }, source: "database" });
   });
 
   it("T4 公開操作は管理者だけが行え、登録表外のキー・値・重複キーを拒否する", async () => {
@@ -136,11 +146,11 @@ describe("display API", () => {
     await expect(admin.display.adminSettings()).rejects.toMatchObject({ code: "INTERNAL_SERVER_ERROR" });
   });
 
-  it("管理用の取得は登録表の全キーを、未保存は legacy・更新日時 null で返す", async () => {
+  it("管理用の取得は登録表の全キーを、未保存は既定値・更新日時 null で返す", async () => {
     mocks.getDisplaySettingRows.mockResolvedValue([]);
-    await expect(appRouter.createCaller(adminContext).display.adminSettings()).resolves.toEqual({ entries: [{ key: "progressionStepper", variant: "legacy", updatedAt: null }, { key: "statGauge", variant: "legacy", updatedAt: null }, { key: "partyFormation", variant: "legacy", updatedAt: null }, { key: "topPortal", variant: "legacy", updatedAt: null }, { key: "siteChrome", variant: "legacy", updatedAt: null }, { key: "catalogShelf", variant: "legacy", updatedAt: null }, { key: "colorTheme", variant: "legacy", updatedAt: null }] });
-    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "stepper")]);
-    await expect(appRouter.createCaller(adminContext).display.adminSettings()).resolves.toEqual({ entries: [{ key: "progressionStepper", variant: "stepper", updatedAt: "2026-09-13T08:00:00.000Z" }, { key: "statGauge", variant: "legacy", updatedAt: null }, { key: "partyFormation", variant: "legacy", updatedAt: null }, { key: "topPortal", variant: "legacy", updatedAt: null }, { key: "siteChrome", variant: "legacy", updatedAt: null }, { key: "catalogShelf", variant: "legacy", updatedAt: null }, { key: "colorTheme", variant: "legacy", updatedAt: null }] });
+    await expect(appRouter.createCaller(adminContext).display.adminSettings()).resolves.toEqual({ entries: [{ key: "progressionStepper", variant: "stepper", updatedAt: null }, { key: "statGauge", variant: "gauge", updatedAt: null }, { key: "partyFormation", variant: "formation", updatedAt: null }, { key: "topPortal", variant: "portal", updatedAt: null }, { key: "siteChrome", variant: "unified", updatedAt: null }, { key: "catalogShelf", variant: "shelf", updatedAt: null }, { key: "colorTheme", variant: "switchable", updatedAt: null }] });
+    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "legacy")]);
+    await expect(appRouter.createCaller(adminContext).display.adminSettings()).resolves.toEqual({ entries: [{ key: "progressionStepper", variant: "legacy", updatedAt: "2026-09-13T08:00:00.000Z" }, { key: "statGauge", variant: "gauge", updatedAt: null }, { key: "partyFormation", variant: "formation", updatedAt: null }, { key: "topPortal", variant: "portal", updatedAt: null }, { key: "siteChrome", variant: "unified", updatedAt: null }, { key: "catalogShelf", variant: "shelf", updatedAt: null }, { key: "colorTheme", variant: "switchable", updatedAt: null }] });
   });
 
   it("T5 公開の成功でキャッシュを破棄し、新しい値を返す", async () => {
@@ -148,13 +158,13 @@ describe("display API", () => {
     mocks.getDisplaySettingRows.mockResolvedValue([]);
     await expect(caller.display.settings()).resolves.toEqual({ variants: {}, source: "database" });
     // キャッシュが効いている間は DB を読まない。
-    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "stepper")]);
+    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "legacy")]);
     await expect(caller.display.settings()).resolves.toEqual({ variants: {}, source: "database" });
 
     mocks.upsertDisplaySettings.mockResolvedValue(undefined);
-    await expect(caller.display.publish({ changes: [{ key: "progressionStepper", variant: "stepper" }] })).resolves.toEqual({ variants: { progressionStepper: "stepper" }, source: "database" });
-    expect(mocks.upsertDisplaySettings).toHaveBeenCalledWith([{ key: "progressionStepper", variant: "stepper" }]);
-    await expect(caller.display.settings()).resolves.toEqual({ variants: { progressionStepper: "stepper" }, source: "database" });
+    await expect(caller.display.publish({ changes: [{ key: "progressionStepper", variant: "legacy" }] })).resolves.toEqual({ variants: { progressionStepper: "legacy" }, source: "database" });
+    expect(mocks.upsertDisplaySettings).toHaveBeenCalledWith([{ key: "progressionStepper", variant: "legacy" }]);
+    await expect(caller.display.settings()).resolves.toEqual({ variants: { progressionStepper: "legacy" }, source: "database" });
   });
 
   it("T5 破棄より前に始まった読み取りの結果でキャッシュを埋め直さない", async () => {
@@ -166,8 +176,8 @@ describe("display API", () => {
     releaseStaleRead([]);
     await expect(staleRead).resolves.toEqual({ variants: {}, source: "database" });
 
-    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "stepper")]);
-    await expect(readPublicDisplaySettings()).resolves.toEqual({ variants: { progressionStepper: "stepper" }, source: "database" });
+    mocks.getDisplaySettingRows.mockResolvedValue([row("progressionStepper", "legacy")]);
+    await expect(readPublicDisplaySettings()).resolves.toEqual({ variants: { progressionStepper: "legacy" }, source: "database" });
   });
 
   it("保存後の再読み取りに失敗しても保存は成功扱いで、source: default を返す", async () => {

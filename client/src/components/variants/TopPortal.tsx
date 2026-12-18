@@ -121,15 +121,15 @@ export default function TopPortal({
   const form = (
     <form onSubmit={submit} className="mt-4" data-testid="portal-form">
       <div className="flex gap-2">
-        <Input ref={inputRef} value={uid} onChange={(event) => onUidChange(event.target.value.replace(/\D/g, ""))} inputMode="numeric" maxLength={10} placeholder={uidHint} aria-label={uiFormat("ui.components_variants_TopPortal_displayflow1.display1", {v0:String(gameName(game))})} aria-describedby={uidHintId} className="h-12 rounded-none border-stone-400 bg-stone-50/80 font-mono text-sm shadow-none focus-visible:ring-amber-700" />
-        <Button type="submit" disabled={!validUid || isFetching} className="h-12 rounded-none bg-stone-900 px-4 text-stone-50 hover:bg-amber-900"><Search className="h-4 w-4" /><span className="sr-only">{t("retrieve")}</span></Button>
+        <Input ref={inputRef} value={uid} onChange={(event) => onUidChange(event.target.value.replace(/\D/g, ""))} inputMode="numeric" maxLength={10} placeholder={uidHint} aria-label={uiFormat("ui.components_variants_TopPortal_displayflow1.display1", {v0:String(gameName(game))})} aria-describedby={uidHintId} className="h-11 rounded-sm border-stone-300 bg-stone-50/80 font-mono text-sm shadow-none focus-visible:ring-amber-700" />
+        <Button type="submit" disabled={!validUid || isFetching} className="h-11 rounded-sm bg-stone-900 px-4 text-stone-50 transition-colors hover:bg-amber-900"><Search className="h-4 w-4" /><span className="sr-only">{t("retrieve")}</span></Button>
       </div>
       <p id={uidHintId} className="mt-1.5 text-[11px] leading-4 text-stone-500">{digitHint}</p>
     </form>
   );
 
   const notes = (
-    <div className="mt-5 space-y-1 text-[11px] leading-5 text-stone-600" data-testid="portal-notes">
+    <div className="mt-6 space-y-1 text-[11px] leading-5 text-stone-600" data-testid="portal-notes">
       <p className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 shrink-0 text-emerald-800" />{t("publicOnly")}</p>
       <p>{t("uidSaved")}</p>
       <p>{t("thirdParty")}</p>
@@ -138,14 +138,14 @@ export default function TopPortal({
 
   return (
     <section data-testid="top-portal" data-collapsed={collapsed ? "true" : "false"}>
-      <div className="border-b border-stone-400 pb-6">
-        <h1 className="display-serif text-4xl font-bold tracking-[-.04em] text-stone-900 sm:text-6xl">{uiText("ui.components_variants_TopPortal_brand1.literal1")}</h1>
-        <p className="mt-3 font-serif text-base leading-7 text-stone-600 sm:text-lg">{t("portalSubtitle")}</p>
+      <div className="border-b border-stone-300 pb-6">
+        <h1 className="display-serif text-4xl font-bold tracking-[-.035em] text-stone-900 sm:text-6xl">{uiText("ui.components_variants_TopPortal_brand1.literal1")}</h1>
+        <p className="mt-3 max-w-2xl font-serif text-base leading-7 text-stone-600 sm:text-lg">{t("portalSubtitle")}</p>
       </div>
 
       {collapsed ? (
         <div className="mt-6" data-testid="portal-strip">
-          <div className="portal-panel flex flex-wrap items-center justify-between gap-3 border border-stone-300 px-4 py-3" style={accentStyle(game)} data-game={game}>
+          <div className="portal-panel paper-card flex flex-wrap items-center justify-between gap-3 border border-stone-300 px-4 py-3" style={accentStyle(game)} data-game={game}>
             <div className="flex items-center gap-3">
               <span className={cn("portal-deco h-6 w-6 shrink-0", `portal-deco-${game}`)} aria-hidden="true" />
               <p className="font-serif text-lg font-semibold">{gameName(game)}</p>
@@ -156,26 +156,26 @@ export default function TopPortal({
                   onClick={() => onCopyUid(uid)}
                   aria-label={portalUidHints[language].copyUid}
                   data-testid="portal-copy-uid"
-                  className="inline-flex h-7 w-7 items-center justify-center border border-stone-300 text-stone-600 hover:border-stone-900 hover:text-stone-900"
+                  className="inline-flex h-7 w-7 items-center justify-center rounded-sm border border-stone-300 text-stone-600 transition-colors hover:border-stone-900 hover:text-stone-900"
                 >
                   <Copy className="h-3.5 w-3.5" />
                 </button>
               )}
             </div>
-            <button type="button" onClick={() => choose(game)} className="detail-mono min-h-9 border border-stone-400 px-3 text-[11px] text-stone-800 hover:border-stone-900">{t("portalChangeUid")}</button>
+            <button type="button" onClick={() => choose(game)} className="detail-mono min-h-9 rounded-sm border border-stone-300 px-3 text-[11px] text-stone-800 transition-colors hover:border-stone-900">{t("portalChangeUid")}</button>
           </div>
-          <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t("portalOtherGames")}>
-            {PORTAL_GAME_ORDER.filter((id) => id !== game).map((id) => <button key={id} type="button" onClick={() => choose(id)} className="portal-panel detail-mono min-h-9 border border-stone-300 px-3 text-[11px] text-stone-700 hover:border-[var(--portal-accent)]" style={accentStyle(id)} data-game={id}>{PORTAL_GAMES[id].mark} / {gameName(id)}</button>)}
+          <div className="mt-2.5 flex flex-wrap gap-2" role="group" aria-label={t("portalOtherGames")}>
+            {PORTAL_GAME_ORDER.filter((id) => id !== game).map((id) => <button key={id} type="button" onClick={() => choose(id)} className="portal-panel detail-mono min-h-9 rounded-sm border border-stone-300 px-3 text-[11px] text-stone-700 transition-colors hover:border-[var(--portal-accent)]" style={accentStyle(id)} data-game={id}>{PORTAL_GAMES[id].mark} / {gameName(id)}</button>)}
           </div>
         </div>
       ) : (
-        <div className="mt-6 grid gap-4 lg:grid-cols-3">
+        <div className="mt-6 grid gap-5 lg:grid-cols-3">
           {PORTAL_GAME_ORDER.map((id) => {
             const active = id === game;
             const count = countOf(id);
             return (
-              <article key={id} data-testid={`portal-panel-${id}`} data-game={id} aria-current={active ? "true" : undefined} className={cn("portal-panel paper-card relative border p-5", active ? "border-[var(--portal-accent)]" : "border-stone-300")} style={accentStyle(id)}>
-                <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+              <article key={id} data-testid={`portal-panel-${id}`} data-game={id} aria-current={active ? "true" : undefined} className={cn("portal-panel paper-card relative border p-6", active ? "border-[var(--portal-accent)] shadow-md" : "border-stone-300/90 hover:border-stone-400")} style={accentStyle(id)}>
+                <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[inherit]" aria-hidden="true">
                   <span className={cn("portal-deco", `portal-deco-${id}`)} />
                 </div>
                 <p className="detail-mono relative text-[11px] text-[var(--portal-accent)]">{PORTAL_GAMES[id].mark}</p>
@@ -183,8 +183,8 @@ export default function TopPortal({
                 <p className="relative mt-2 text-xs leading-5 text-stone-600">{t(PORTAL_GAMES[id].set)} / {t(PORTAL_GAMES[id].equipment)}</p>
                 <p className="relative mt-3 text-sm text-stone-700"><span className="detail-mono mr-2 text-[11px] text-stone-500">{t("portalCatalogCount")}</span><span className="font-semibold" data-testid={`portal-count-${id}`}>{count === undefined ? "—" : count}</span></p>
                 <div className="relative mt-4 flex flex-wrap gap-2">
-                  <button type="button" onClick={() => choose(id)} aria-pressed={active} className={cn("min-h-10 border px-3 text-xs font-semibold transition-colors", active ? "border-stone-900 bg-stone-900 text-stone-50" : "border-stone-400 text-stone-800 hover:border-stone-900")}>{t("portalLookup")}</button>
-                  <Link href={`/characters?game=${id}`} className="inline-flex min-h-10 items-center border border-stone-400 px-3 text-xs font-semibold text-stone-800 hover:border-stone-900">{t("portalCatalog")}</Link>
+                  <button type="button" onClick={() => choose(id)} aria-pressed={active} className={cn("min-h-10 rounded-sm border px-3.5 text-xs font-semibold transition-colors", active ? "border-stone-900 bg-stone-900 text-stone-50" : "border-stone-300 text-stone-800 hover:border-stone-900")}>{t("portalLookup")}</button>
+                  <Link href={`/characters?game=${id}`} className="inline-flex min-h-10 items-center rounded-sm border border-stone-300 px-3.5 text-xs font-semibold text-stone-800 transition-colors hover:border-stone-900">{t("portalCatalog")}</Link>
                 </div>
                 {active && (
                   <div className="relative">
@@ -203,13 +203,13 @@ export default function TopPortal({
                       />
                     )}
                     {onTrySample && (
-                      <div className="mt-3 border-t border-stone-200 pt-2.5">
+                      <div className="mt-3.5 border-t border-stone-200 pt-3">
                         <button
                           type="button"
                           onClick={onTrySample}
                           disabled={isLoadingSample || isFetching}
                           data-testid="portal-try-sample"
-                          className="inline-flex min-h-9 items-center gap-1.5 border border-stone-400 px-3 text-xs font-medium text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100 disabled:opacity-50"
+                          className="inline-flex min-h-9 items-center gap-1.5 rounded-sm border border-stone-300 px-3 text-xs font-medium text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100 disabled:opacity-50"
                         >
                           <Sparkles className="h-3.5 w-3.5 text-amber-800" />
                           {isLoadingSample ? portalUidHints[language].loadingSample : portalUidHints[language].trySampleButton}

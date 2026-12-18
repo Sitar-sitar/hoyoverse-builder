@@ -55,11 +55,11 @@ export default function SiteHeader({ activePage, game, children }: SiteHeaderPro
   }
 
   return (
-    <header className="container pt-6 sm:pt-8" data-testid="site-header" onKeyDown={closeWithEscape}>
-      <div className="border-y border-stone-400 py-3" style={{ borderTopColor: "var(--game-accent, var(--site-accent-fallback, #92400e))" }}>
+    <header className="container pt-5 sm:pt-7" data-testid="site-header" onKeyDown={closeWithEscape}>
+      <div className="border-t-2 border-b border-stone-300 py-3.5" style={{ borderTopColor: "var(--game-accent, var(--site-accent-fallback, #92400e))" }}>
         <div className="flex items-center justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
-            <Link href="/" className="display-serif text-lg font-bold tracking-[-.02em] text-stone-900">{uiText("ui.components_SiteHeader_brand1.literal1")}</Link>
+            <Link href="/" className="display-serif text-lg font-bold tracking-[-.02em] text-stone-900 transition-opacity hover:opacity-80">{uiText("ui.components_SiteHeader_brand1.literal1")}</Link>
             {game && <p className="detail-mono truncate text-[11px] text-[var(--game-accent,var(--site-accent-fallback,#92400e))]" data-testid="site-header-game">{GAME_MARKS[game].mark} / {t(GAME_MARKS[game].name)}</p>}
           </div>
           <div className="flex items-center gap-2">
@@ -68,7 +68,7 @@ export default function SiteHeader({ activePage, game, children }: SiteHeaderPro
               data-testid="global-search-trigger"
               aria-label={uiText("ui.components_SiteHeader_glossary1.search.buttonAria")}
               onClick={openCommandPalette}
-              className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 border border-stone-400 bg-transparent px-2.5 text-xs text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 sm:min-h-9 sm:min-w-0"
+              className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-sm border border-stone-300 bg-card/60 px-2.5 text-xs text-stone-800 transition-colors hover:border-stone-900 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 sm:min-h-9 sm:min-w-0"
             >
               <Search className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span className="hidden sm:inline">{uiText("ui.components_SiteHeader_glossary1.search.button")}</span>
@@ -81,18 +81,18 @@ export default function SiteHeader({ activePage, game, children }: SiteHeaderPro
               </kbd>
             </button>
             {children}
-            <button ref={buttonRef} type="button" className="inline-flex h-9 w-9 items-center justify-center border border-stone-400 text-stone-800 lg:hidden" aria-expanded={open} aria-controls={menuId} aria-label={open ? t("siteMenuClose") : t("siteMenu")} onClick={() => setOpen((value) => !value)}>
+            <button ref={buttonRef} type="button" className="inline-flex h-9 w-9 items-center justify-center rounded-sm border border-stone-300 text-stone-800 transition-colors hover:border-stone-900 lg:hidden" aria-expanded={open} aria-controls={menuId} aria-label={open ? t("siteMenuClose") : t("siteMenu")} onClick={() => setOpen((value) => !value)}>
               {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
           </div>
         </div>
-        <nav id={menuId} aria-label={t("siteNavLabel")} className={cn("mt-3 border-t border-stone-300 pt-3 lg:mt-2 lg:block lg:border-t-0 lg:pt-0", open ? "block" : "hidden")}>
-          <ul className="flex flex-col gap-1 lg:flex-row lg:flex-wrap lg:gap-5">
+        <nav id={menuId} aria-label={t("siteNavLabel")} className={cn("mt-3 border-t border-stone-200 pt-3 lg:mt-2.5 lg:block lg:border-t-0 lg:pt-0", open ? "block" : "hidden")}>
+          <ul className="flex flex-col gap-1 lg:flex-row lg:flex-wrap lg:gap-6">
             {items.map((item) => {
               const current = item.page === activePage;
               return (
                 <li key={item.page}>
-                  <Link href={item.href} onClick={() => setOpen(false)} aria-current={current ? "page" : undefined} className={cn("detail-mono inline-flex min-h-9 items-center text-[11px] underline-offset-4 hover:underline", current ? "font-semibold text-stone-900 underline decoration-[var(--game-accent,var(--site-accent-fallback,#92400e))] decoration-2" : "text-stone-600")}>
+                  <Link href={item.href} onClick={() => setOpen(false)} aria-current={current ? "page" : undefined} className={cn("detail-mono inline-flex min-h-9 items-center text-[11px] underline-offset-4 transition-colors hover:text-stone-900 hover:underline", current ? "font-semibold text-stone-900 underline decoration-[var(--game-accent,var(--site-accent-fallback,#92400e))] decoration-2" : "text-stone-600")}>
                     {item.label}
                   </Link>
                 </li>
