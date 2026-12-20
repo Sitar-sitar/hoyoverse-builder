@@ -25,7 +25,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22.24.0
+          node-version-file: .node-version
 
       - name: Confirm build job has no OIDC token access
         run: test -z "${ACTIONS_ID_TOKEN_REQUEST_URL:-}"
@@ -52,7 +52,7 @@ jobs:
         run: node --test scripts/pages.test.mjs scripts/wait-production-api.test.mjs scripts/verify-party-appearances.test.mjs
 
       - name: Test release descriptor and production monitor
-        run: node --test scripts/monitor-production.test.mjs scripts/release-contract.test.mjs scripts/audit-gate.test.mjs
+        run: node --test scripts/monitor-production.test.mjs scripts/release-contract.test.mjs scripts/audit-gate.test.mjs scripts/node-version.test.mjs
 
       - name: Type check
         run: pnpm check
@@ -103,7 +103,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22.24.0
+          node-version-file: .node-version
       - name: Recheck API immediately before publication
         env:
           HOYOVERSE_PAGES_MODE: ${{ vars.HOYOVERSE_PAGES_MODE }}
