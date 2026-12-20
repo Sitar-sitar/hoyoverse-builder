@@ -17,11 +17,14 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22.24.0
+          node-version-file: .node-version
 
       # 依存を使わない検査なので、pnpm install より前に置いて早く失敗させる。
       - name: Check skill drift
         run: node scripts/check-skill-drift.mjs
+
+      - name: Check Node.js version consistency
+        run: node --test scripts/node-version.test.mjs
 
       - name: Enable Corepack
         run: corepack enable

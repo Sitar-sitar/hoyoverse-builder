@@ -42,7 +42,7 @@ corepack pnpm content:generate              # manifest・UI生成物の再生成
 corepack pnpm content:check                 # 構造・参照・UI迂回・生成物一致
 corepack pnpm check                         # 型
 corepack pnpm test                          # vitest 全件（baseline 比較・連動ゲートを含む）
-node --test scripts/pages.test.mjs scripts/wait-production-api.test.mjs scripts/verify-party-appearances.test.mjs scripts/monitor-production.test.mjs scripts/release-contract.test.mjs scripts/audit-gate.test.mjs scripts/check-skill-drift.test.mjs
+node --test scripts/pages.test.mjs scripts/wait-production-api.test.mjs scripts/verify-party-appearances.test.mjs scripts/monitor-production.test.mjs scripts/release-contract.test.mjs scripts/audit-gate.test.mjs scripts/check-skill-drift.test.mjs scripts/node-version.test.mjs
 node scripts/check-skill-drift.mjs          # スキル・手順書のパス/script 実在・絶対パス禁止・アダプタ検査
 corepack pnpm build:api
 corepack pnpm exec vite build --config vite.pages.config.ts
