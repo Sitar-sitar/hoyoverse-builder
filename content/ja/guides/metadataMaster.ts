@@ -409,5 +409,14 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "guide.legacy.metadataMaster.b00039",
+    "ja": "Game8・GameWith・Prydwenの個別ガイドと公開ゲームデータ",
+    "context": "第35バッチの公開ガイド",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

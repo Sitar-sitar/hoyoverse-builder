@@ -33,7 +33,7 @@ describe("shared team authoring refs", () => {
     );
   });
   it("supplies one shared definition without exposing ref/identity metadata in the legacy model", () => {
-    expect(teamRecords).toHaveLength(726);
+    expect(teamRecords).toHaveLength(730);
     const projected = projectTeams(teamRecords);
     for (const team of projected) {
       expect(TEAM_STORE.byId.get(team.id)).toEqual(team);
@@ -52,7 +52,7 @@ describe("shared team authoring refs", () => {
         )
       ).toBe(true);
     }
-    expect(teamSections()).toHaveLength(726);
+    expect(teamSections()).toHaveLength(730);
     expect(unresolvedTeamMembers().length).toBeGreaterThan(0);
     expect(
       unresolvedTeamMembers().every(

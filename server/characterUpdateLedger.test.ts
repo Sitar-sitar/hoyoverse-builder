@@ -31,17 +31,17 @@ const BATCH_16_MEMBERS = [
 ] as const;
 
 describe("全キャラクター更新台帳", () => {
-  it("全277件を重複なく追跡し、第34バッチ後も未精査0件を返す", () => {
+  it("全279件を重複なく追跡し、第35バッチ後も未精査0件を返す", () => {
     const ledger = characterUpdateLedger();
-    expect(ledger.total).toBe(277);
-    expect(ledger.reviewed).toBe(277);
+    expect(ledger.total).toBe(279);
+    expect(ledger.reviewed).toBe(279);
     expect(ledger.pending).toBe(0);
     expect(ledger.byGame).toEqual({
-      hsr: { total: 88, reviewed: 88, pending: 0 },
+      hsr: { total: 90, reviewed: 90, pending: 0 },
       genshin: { total: 125, reviewed: 125, pending: 0 },
       zzz: { total: 64, reviewed: 64, pending: 0 },
     });
-    expect(ledger.nextBatch.id).toBe(35);
+    expect(ledger.nextBatch.id).toBe(36);
     expect(new Set(ledger.entries.map((entry) => `${entry.game}:${entry.name}`)).size).toBe(ledger.total);
     expect(ledger.nextBatch.names).toEqual([]);
   });

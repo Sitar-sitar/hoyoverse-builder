@@ -107,3 +107,9 @@ ACTIVE_CATALOG_IDENTITIES.push(
   { game: "genshin", sourceId: "10000149", providerName: "アナスターシャ", portrait: "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Anastasya.png" },
   { game: "genshin", sourceId: "10000147", providerName: "ダニカ", portrait: "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Danica.png" },
 );
+
+// 第35バッチ・HSR Ver.4.8（2026-12-23）ゼンレスゾーンゼロコラボ。sr.yatta.moe/api/v2/jp/avatar?vh=48F0 と Enka 画像配信（HTTP 200）で確認。StarRailRes は Ver.4.8 未更新。
+ACTIVE_CATALOG_IDENTITIES.push(
+  { game: "hsr", sourceId: "1514", providerName: "エレン", portrait: "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1514.png" },
+  { game: "hsr", sourceId: "1515", providerName: "アストラ・ヤオ", portrait: "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1515.png" },
+);

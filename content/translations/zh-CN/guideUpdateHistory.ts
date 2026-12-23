@@ -225,5 +225,29 @@ export const records: Record<string, TranslationRecord> = {
   "sourceHash": null,
   "origin": "legacy",
   "review": "pending"
+},
+  "guide.batch35.b00081": {
+  "text": "第35バッチ：崩壊：スターレイル Ver.4.8 コラボキャラを追加",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
+  "guide.batch35.b00082": {
+  "text": "{v0}の個別ビルド・星魂・推奨編成を追加。",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
+  "guide.batch35.b00083": {
+  "text": "確認済みIDで崩壊：スターレイル Ver.4.8のエレン・アストラ・ヤオを追加。戦闘中の補正は公開値へ加算しない。",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
+},
+  "guide.batch35.b00084": {
+  "text": "更新日付き個別ガイドと公開ゲームデータを確認し、根拠のない数値目標は登録しない。",
+  "sourceHash": null,
+  "origin": "legacy",
+  "review": "pending"
 }
 };

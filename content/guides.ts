@@ -1,6 +1,7 @@
 import { records as batch31 } from "./guideDefinitions_batch31";
 import { records as batch33 } from "./guideDefinitions_batch33";
 import { records as batch34 } from "./guideDefinitions_batch34";
+import { records as batch35 } from "./guideDefinitions_batch35";
 import { records as batch32 } from "./guideDefinitions_batch32";
 import { records as batch29 } from "./guideDefinitions_batch29";
 import { records as batch30 } from "./guideDefinitions_batch30";
@@ -31,7 +32,7 @@ export const guideRecords = [
   ...profiles,
   ...batch17,
   ...batch23,
-  ...batch28, ...batch29, ...batch30, ...batch31, ...batch32, ...batch33, ...batch34,
+  ...batch28, ...batch29, ...batch30, ...batch31, ...batch32, ...batch33, ...batch34, ...batch35,
 ];
 export function validateGuides(records: GuideAuthoringRecord[]) {
   const ids = new Set<string>(),
@@ -91,7 +92,7 @@ export function validateGuides(records: GuideAuthoringRecord[]) {
         }),
     });
     if (
-      !/^guide\.authoring\.guideDefinitions_(hsr|providers|profiles|batch17|batch23|batch28|batch29|batch30|batch31|batch32|batch33|batch34)\.b\d{5}$/.test(
+      !/^guide\.authoring\.guideDefinitions_(hsr|providers|profiles|batch17|batch23|batch28|batch29|batch30|batch31|batch32|batch33|batch34|batch35)\.b\d{5}$/.test(
         record.guideId
       ) ||
       ids.has(record.guideId) ||

@@ -1,6 +1,7 @@
 import { teams as batch31 } from "./teamBatch31";
 import { teams as batch33 } from "./teamBatch33";
 import { teams as batch34 } from "./teamBatch34";
+import { teams as batch35 } from "./teamBatch35";
 import { teams as batch32 } from "./teamBatch32";
 import {teams as batch29} from "./teamBatch29";
 import {teams as batch30} from "./teamBatch30";
@@ -25,7 +26,7 @@ export const teamRecords: TeamAuthoring[] = [
   ...batch26,
   ...batch27,
   ...batch23,
-  ...batch28, ...batch29, ...batch30, ...batch31, ...batch32, ...batch33, ...batch34,
+  ...batch28, ...batch29, ...batch30, ...batch31, ...batch32, ...batch33, ...batch34, ...batch35,
   ...legacy,
 ];
 const ignore = (_value: unknown): TextRef[] => [];

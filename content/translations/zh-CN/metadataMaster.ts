@@ -30,5 +30,6 @@ export const records:Record<string,TranslationRecord>={
   "origin": "legacy",
   "review": "pending"
 },
-  "guide.legacy.metadataMaster.b00038": { "text": "Game8・GameWithの個別ガイド", "sourceHash": null, "origin": "legacy", "review": "pending" }
+  "guide.legacy.metadataMaster.b00038": { "text": "Game8・GameWithの個別ガイド", "sourceHash": null, "origin": "legacy", "review": "pending" },
+  "guide.legacy.metadataMaster.b00039": { "text": "Game8・GameWith・Prydwenの個別ガイドと公開ゲームデータ", "sourceHash": null, "origin": "legacy", "review": "pending" }
 };
