@@ -69,4 +69,5 @@
 - ビルド: `build:api` 成功（`dist/index.js` 18.7mb・ASCIIエスケープ済み）、Pages ビルド（`VITE_API_BASE_URL=https://api.example.invalid`）成功（11.75s）。
 - `audit-characters.mjs --offline`: 精査済み 279/279（HSR 90・原神 125・ZZZ 64）、P0/P1/P3 0名、P2 2名（アーロイ・ピュロイス）、経路一致不一致 0件、整合性警告なし。
 - 公開リポジトリ衛生確認: 追加・変更行に絶対パス・ユーザー名・秘密情報なし。
-- 未実施: 実UIDでの照会、ローカル／本番画面の目視確認、PR 作成後の Antigravity 差分レビュー。
+- PR 作成後レビュー・本番反映: PR #320（Antigravity レビュー: 高 0・中 0・低 2）を `main` へマージ（`a3c5136`）。`Deploy HoYoverse Builder to GitHub Pages` run `51368007953` 成功、API `/api/health`・Pages `release.json` の一致、新2名の `build.reference`・`build.guideHistory`、ZZZ の同名 `エレン`・`アストラ` との分離を確認済み。
+- 未実施: 実UIDでの照会、ローカル／本番画面の目視確認。
