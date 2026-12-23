@@ -732,3 +732,102 @@ for (const [key, skipped] of Object.entries(BATCH34_PARTY_SKIPS)) {
   const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
   entry.skipped = [...(entry.skipped ?? []), ...skipped];
 }
+
+// 第35バッチ（2026-12-23）HSR Ver.4.8。アストラ・ヤオはエレン起点の共有編成を第1枠に参照する。
+CHARACTER_PARTIES["hsr:アストラ・ヤオ"] = {
+  refs: [
+    { team: "team-hsr-エレン-b35-1" },
+    { team: "team-hsr-アストラ・ヤオ-b35-1" },
+    { team: "team-hsr-アストラ・ヤオ-b35-2" },
+  ],
+  skipped: [
+    {
+      team: "team-hsr-エレン-b35-2",
+      reason: "本人ガイドの編成節（2026-12-23更新）はエレン・水着ロビン、丹恒・飲月、アグライアの3案で、千冶・刃入りは未掲載のため3枠制限で見送る。",
+      sourceUrl: "https://game8.jp/houkaistarrail/837101",
+      checkedAt: "2026-12-23",
+    },
+  ],
+};
+
+// 第35バッチ共有編成の既存参加者（全7名）の見送り理由。2026-12-23に各本人ガイドの編成節を本文確認済み。
+const BATCH35_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = {
+  "hsr:ロビン・夏空の歌": [
+    {
+      team: "team-hsr-エレン-b35-1",
+      reason: "本人ガイドの編成節（2026-12-23更新）は追加攻撃・セイバーギルガメッシュ・アグライアの3案で、エレン・アストラ編成は未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://gamewith.jp/houkaistarrail/article/show/565891",
+      checkedAt: "2026-12-23",
+    },
+  ],
+  "hsr:千冶・刃": [
+    {
+      team: "team-hsr-エレン-b35-2",
+      reason: "本人ガイドの編成節（2026-12-23更新）は不死途・黄泉とのWアタッカー2案で、エレン・アストラ編成は未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/776920",
+      checkedAt: "2026-12-23",
+    },
+  ],
+  "hsr:フォフォ": [
+    {
+      team: "team-hsr-エレン-b35-1",
+      reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/556584",
+      checkedAt: "2026-12-23",
+    },
+    {
+      team: "team-hsr-エレン-b35-2",
+      reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/556584",
+      checkedAt: "2026-12-23",
+    },
+    {
+      team: "team-hsr-アストラ・ヤオ-b35-1",
+      reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/556584",
+      checkedAt: "2026-12-23",
+    },
+    {
+      team: "team-hsr-アストラ・ヤオ-b35-2",
+      reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/556584",
+      checkedAt: "2026-12-23",
+    },
+  ],
+  "hsr:丹恒・飲月": [
+    {
+      team: "team-hsr-アストラ・ヤオ-b35-1",
+      reason: "本人ガイドの編成節（2026-12-17更新）は花火・ロビン・夏空の歌・丹恒・騰荒の構成で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/539586",
+      checkedAt: "2026-12-23",
+    },
+  ],
+  "hsr:花火": [
+    {
+      team: "team-hsr-アストラ・ヤオ-b35-1",
+      reason: "本人ガイドの編成節（2026-12-15更新）はアーチャー・火花中心の2案で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/582378",
+      checkedAt: "2026-12-23",
+    },
+  ],
+  "hsr:アグライア": [
+    {
+      team: "team-hsr-アストラ・ヤオ-b35-2",
+      reason: "本人ガイドの編成節（2026-12-15更新）はキュレネ・ロビン・夏空の歌・フォフォの理想編成で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/654563",
+      checkedAt: "2026-12-23",
+    },
+  ],
+  "hsr:キュレネ": [
+    {
+      team: "team-hsr-アストラ・ヤオ-b35-2",
+      reason: "本人ガイドの編成節（2026-12-23更新）は黄金裔7案（アグライア案はサンデー・丹恒・騰荒）で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/717664",
+      checkedAt: "2026-12-23",
+    },
+  ],
+};
+for (const [key, skipped] of Object.entries(BATCH35_PARTY_SKIPS)) {
+  const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
+  entry.skipped = [...(entry.skipped ?? []), ...skipped];
+}

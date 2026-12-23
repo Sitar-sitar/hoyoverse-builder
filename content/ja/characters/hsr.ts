@@ -794,6 +794,24 @@ export const sources: SourceText[] = [
     "protectedTokens": [
       "999"
     ]
+  },
+  {
+    "id": "character.hsr.1514.name",
+    "ja": "エレン",
+    "context": "batch35 hsr:1514 Japanese catalog name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "character.hsr.1515.name",
+    "ja": "アストラ・ヤオ",
+    "context": "batch35 hsr:1515 Japanese catalog name",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];
 export const records: Array<CharacterContent & {order:number}> = [
@@ -3414,6 +3432,66 @@ export const records: Array<CharacterContent & {order:number}> = [
     "name": {
       "kind": "textRef",
       "id": "character.hsr.1506.name"
+    },
+    "elementKey": null,
+    "roleKey": null,
+    "introduction": {
+      "status": "notCollected",
+      "reason": "独立した紹介文が未登録",
+      "requiredKinds": [
+        "introduction"
+      ]
+    },
+    "skills": {
+      "status": "notCollected",
+      "reason": "通常スキルの独立した詳細データは現行カタログに未登録。種類・派生技・効果数値の個別確認が必要。",
+      "requiredKinds": [
+        "basic",
+        "skill",
+        "ultimate",
+        "talent",
+        "technique",
+        "traces"
+      ]
+    }
+  },
+  {
+    "identityKey": "hsr:1514",
+    "game": "hsr",
+    "order": 89,
+    "name": {
+      "kind": "textRef",
+      "id": "character.hsr.1514.name"
+    },
+    "elementKey": null,
+    "roleKey": null,
+    "introduction": {
+      "status": "notCollected",
+      "reason": "独立した紹介文が未登録",
+      "requiredKinds": [
+        "introduction"
+      ]
+    },
+    "skills": {
+      "status": "notCollected",
+      "reason": "通常スキルの独立した詳細データは現行カタログに未登録。種類・派生技・効果数値の個別確認が必要。",
+      "requiredKinds": [
+        "basic",
+        "skill",
+        "ultimate",
+        "talent",
+        "technique",
+        "traces"
+      ]
+    }
+  },
+  {
+    "identityKey": "hsr:1515",
+    "game": "hsr",
+    "order": 90,
+    "name": {
+      "kind": "textRef",
+      "id": "character.hsr.1515.name"
     },
     "elementKey": null,
     "roleKey": null,

@@ -311,4 +311,7 @@ export const INITIAL_PARTY_REFS: Readonly<Record<string, readonly string[]>> = {
   // 第34バッチ（2026-12-17）新キャラ初回登録。
   "genshin:アナスターシャ": ["team-genshin-アナスターシャ-b34-1", "team-genshin-アナスターシャ-b34-2", "team-genshin-アナスターシャ-b34-3"],
   "genshin:ダニカ": ["team-genshin-アナスターシャ-b34-1", "team-genshin-アナスターシャ-b34-3", "team-genshin-ダニカ-b34-1"],
+  // 第35バッチ（2026-12-23）新キャラ初回登録。
+  "hsr:エレン": ["team-hsr-エレン-b35-1", "team-hsr-エレン-b35-2"],
+  "hsr:アストラ・ヤオ": ["team-hsr-エレン-b35-1", "team-hsr-アストラ・ヤオ-b35-1", "team-hsr-アストラ・ヤオ-b35-2"],
 };

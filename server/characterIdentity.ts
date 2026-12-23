@@ -26,6 +26,8 @@ type CuratedIdentity = Pick<CharacterIdentity, "displayName" | "variantOf">;
 const CURATED_IDENTITIES: Partial<Record<CharacterGameId, Record<string, CuratedIdentity>>> = {
   hsr: {
     "1511": { displayName: "星神★アッハ", variantOf: null },
+    "1514": { displayName: "エレン", variantOf: null },
+    "1515": { displayName: "アストラ・ヤオ", variantOf: null },
     "1014": { displayName: "セイバー", variantOf: null },
     "1310": { displayName: "ホタル", variantOf: null },
     "1407": { displayName: "キャストリス", variantOf: null },

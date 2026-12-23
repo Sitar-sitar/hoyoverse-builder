@@ -1,5 +1,6 @@
 import { teams as batch31Teams } from "../../content/teamBatch31";
 import { teams as batch33Teams } from "../../content/teamBatch33";
+import { teams as batch35Teams } from "../../content/teamBatch35";
 import { teams as batch32Teams } from "../../content/teamBatch32";
 import {BATCH29_TEAMS} from "./batch29Teams";
 import {BATCH30_TEAMS} from "./batch30Teams";
@@ -20,6 +21,7 @@ export const SHARED_TEAMS = [
   ...projectTeams(batch31Teams),
   ...projectTeams(batch32Teams),
   ...projectTeams(batch33Teams),
+  ...projectTeams(batch35Teams),
   ...BATCH34_TEAMS,
   ...projectTeams(teams),
 ];

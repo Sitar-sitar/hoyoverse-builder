@@ -240,16 +240,16 @@ describe("第29バッチ・11名の図鑑と最終API返却", () => {
     expect(alias.partyRecommendations?.options).toEqual([]);
     expect(alias.constellations?.dataStatus).toBe("preparing");
   });
-  it("第34バッチ後の277名の台帳と編成採否に漏れがない", () => {
+  it("第35バッチ後の279名の台帳と編成採否に漏れがない", () => {
     const ledger = characterUpdateLedger();
     expect(ledger).toMatchObject({
-      total: 277,
-      reviewed: 277,
+      total: 279,
+      reviewed: 279,
       pending: 0,
-      nextBatch: { id: 35, names: [] },
+      nextBatch: { id: 36, names: [] },
     });
     expect(ledger.byGame).toEqual({
-      hsr: { total: 88, reviewed: 88, pending: 0 },
+      hsr: { total: 90, reviewed: 90, pending: 0 },
       genshin: { total: 125, reviewed: 125, pending: 0 },
       zzz: { total: 64, reviewed: 64, pending: 0 },
     });

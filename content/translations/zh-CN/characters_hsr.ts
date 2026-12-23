@@ -12,4 +12,16 @@ export const records: Record<string, TranslationRecord> = {
     "origin": "legacy",
     "review": "pending"
   },
+  "character.hsr.1514.name": {
+    "text": "艾莲",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
+  "character.hsr.1515.name": {
+    "text": "耀嘉音",
+    "sourceHash": null,
+    "origin": "legacy",
+    "review": "pending"
+  },
 };

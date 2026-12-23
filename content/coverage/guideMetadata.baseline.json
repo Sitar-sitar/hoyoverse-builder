@@ -528,6 +528,18 @@
         "dataAsOf": "2026-12-06",
         "updatedAt": "2026-12-06",
         "sourceLabel": "Game8・GameWithの個別ガイド"
+      },
+      "エレン": {
+        "profileId": "curated:batch35:hsr:エレン",
+        "dataAsOf": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "sourceLabel": "Game8・GameWith・Prydwenの個別ガイドと公開ゲームデータ"
+      },
+      "アストラ・ヤオ": {
+        "profileId": "curated:batch35:hsr:アストラ・ヤオ",
+        "dataAsOf": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "sourceLabel": "Game8・GameWith・Prydwenの個別ガイドと公開ゲームデータ"
       }
     },
     "genshin": {

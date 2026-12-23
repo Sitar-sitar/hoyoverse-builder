@@ -3854,5 +3854,48 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+  {
+    "id": "guide.batch35.b00081",
+    "ja": "第35バッチ：崩壊：スターレイル Ver.4.8 コラボキャラを追加",
+    "context": "batch35 history title",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "35",
+      "4.8"
+    ]
+  },
+  {
+    "id": "guide.batch35.b00082",
+    "ja": "{v0}の個別ビルド・星魂・推奨編成を追加。",
+    "context": "batch35 history summary",
+    "audience": "public",
+    "placeholders": {
+      "v0": "string"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+  {
+    "id": "guide.batch35.b00083",
+    "ja": "確認済みIDで崩壊：スターレイル Ver.4.8のエレン・アストラ・ヤオを追加。戦闘中の補正は公開値へ加算しない。",
+    "context": "batch35 history change",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": [
+      "4.8"
+    ]
+  },
+  {
+    "id": "guide.batch35.b00084",
+    "ja": "更新日付き個別ガイドと公開ゲームデータを確認し、根拠のない数値目標は登録しない。",
+    "context": "batch35 history rationale",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": []
   }
 ];

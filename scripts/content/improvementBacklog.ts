@@ -1,6 +1,7 @@
 import { records as batch31Guides } from "../../content/guideDefinitions_batch31";
 import { records as batch33Guides } from "../../content/guideDefinitions_batch33";
 import { records as batch34Guides } from "../../content/guideDefinitions_batch34";
+import { records as batch35Guides } from "../../content/guideDefinitions_batch35";
 import { records as batch32Guides } from "../../content/guideDefinitions_batch32";
 import { records as batch29Guides } from "../../content/guideDefinitions_batch29";
 import { records as batch30Guides } from "../../content/guideDefinitions_batch30";
@@ -43,6 +44,7 @@ export const GUIDE_MODULES = [
   ["content/guideDefinitions_batch32.ts", batch32Guides],
   ["content/guideDefinitions_batch33.ts", batch33Guides],
   ["content/guideDefinitions_batch34.ts", batch34Guides],
+  ["content/guideDefinitions_batch35.ts", batch35Guides],
 ] as const;
 
 function git(args: string[]) {

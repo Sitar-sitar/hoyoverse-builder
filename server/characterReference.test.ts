@@ -5,12 +5,12 @@ import { HSR_RUNTIME_PATHS } from "./characterGuideCatalog";
 import { catalogSourceIdFor } from "./characterConstellations";
 
 describe("character reference catalog", () => {
-  it("全277キャラクターをゲーム別に公開する（第34バッチでアナスターシャ・ダニカを追加）", () => {
+  it("全279キャラクターをゲーム別に公開する（第35バッチでエレン・アストラ・ヤオを追加）", () => {
     const catalog = characterReferenceCatalog();
-    expect(catalog.total).toBe(277);
-    expect(catalog.reviewed).toBe(277);
+    expect(catalog.total).toBe(279);
+    expect(catalog.reviewed).toBe(279);
     expect(catalog.pending).toBe(0);
-    expect(catalog.games.hsr).toHaveLength(88);
+    expect(catalog.games.hsr).toHaveLength(90);
     expect(catalog.games.genshin).toHaveLength(125);
     expect(catalog.games.zzz).toHaveLength(64);
     for (const game of ["hsr", "genshin", "zzz"] as const) {

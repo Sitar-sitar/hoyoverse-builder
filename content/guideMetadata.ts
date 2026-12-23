@@ -5779,6 +5779,48 @@ export const records:GuideMetadataAuthoring[]=[
     ]
   },
   {
+    "identityKey": "hsr:1514",
+    "game": "hsr",
+    "name": {
+      "kind": "textRef",
+      "id": "character.hsr.1514.name"
+    },
+    "profileId": "curated:batch35:hsr:エレン",
+    "dataAsOf": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "sourceLabel": {
+      "kind": "textRef",
+      "id": "guide.legacy.metadataMaster.b00039"
+    },
+    "legacyFieldOrder": [
+      "profileId",
+      "dataAsOf",
+      "updatedAt",
+      "sourceLabel"
+    ]
+  },
+  {
+    "identityKey": "hsr:1515",
+    "game": "hsr",
+    "name": {
+      "kind": "textRef",
+      "id": "character.hsr.1515.name"
+    },
+    "profileId": "curated:batch35:hsr:アストラ・ヤオ",
+    "dataAsOf": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "sourceLabel": {
+      "kind": "textRef",
+      "id": "guide.legacy.metadataMaster.b00039"
+    },
+    "legacyFieldOrder": [
+      "profileId",
+      "dataAsOf",
+      "updatedAt",
+      "sourceLabel"
+    ]
+  },
+  {
     "identityKey": "genshin:10000149",
     "game": "genshin",
     "name": {

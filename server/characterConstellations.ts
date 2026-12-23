@@ -1,6 +1,7 @@
 import { records as batch31Records } from "../content/constellationBatch31";
 import { records as batch33Records } from "../content/constellationBatch33";
 import { records as batch34Records } from "../content/constellationBatch34";
+import { records as batch35Records } from "../content/constellationBatch35";
 import { records as batch32Records } from "../content/constellationBatch32";
 import { records as batch29Records } from "../content/constellationBatch29";
 import { records as batch30Records } from "../content/constellationBatch30";
@@ -82,6 +83,7 @@ const BATCH31_CONSTELLATIONS = projectConstellations(batch31Records);
 const BATCH32_CONSTELLATIONS = projectConstellations(batch32Records);
 const BATCH33_CONSTELLATIONS = projectConstellations(batch33Records);
 const BATCH34_CONSTELLATIONS = projectConstellations(batch34Records);
+const BATCH35_CONSTELLATIONS = projectConstellations(batch35Records);
 const CURATED: Record<string, CuratedEntry> = {
   ...BATCH23_GENSHIN_CONSTELLATIONS,
   ...projectConstellations(curatedRecords),
@@ -92,6 +94,7 @@ const CURATED: Record<string, CuratedEntry> = {
   ...BATCH32_CONSTELLATIONS,
   ...BATCH33_CONSTELLATIONS,
   ...BATCH34_CONSTELLATIONS,
+  ...BATCH35_CONSTELLATIONS,
 };
 
 const LABELS: Record<CharacterIdentity["game"], LocalizedText> = {
