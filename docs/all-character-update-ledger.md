@@ -4,7 +4,7 @@
 
 集計の正本は [`server/characterUpdateLedger.ts`](../server/characterUpdateLedger.ts)。本ファイルはその要約であり、値が食い違う場合はコード側を正とする。
 
-2026-12-23: [第35バッチ](batch-35-research-notes.md)で崩壊：スターレイル Ver.4.8（ゼンレスゾーンゼロコラボ）のエレン（`hsr:1514`）・アストラ・ヤオ（`hsr:1515`）を追加（277→279名）。個別ガイド2件（数値目標なし）、星魂12段（JP/EN/CNとも公開ゲームデータ・Game8・GameWith照合）、共有PT4件、既存参加者の見送り11件（7名＋アストラ・ヤオ本人1件）。StarRailResがVer.4.8未更新のためIDは`sr.yatta.moe`（`vh=48F0`）とEnka画像配信（HTTP 200）で確認。次回採番36。ローカル検証完了・未公開。実UIDは未検証。
+2026-12-23: [第35バッチ](batch-35-research-notes.md)で崩壊：スターレイル Ver.4.8（ゼンレスゾーンゼロコラボ）のエレン（`hsr:1514`）・アストラ・ヤオ（`hsr:1515`）を追加（277→279名）。個別ガイド2件（数値目標なし）、星魂12段（JP/EN/CNとも公開ゲームデータ・Game8・GameWith照合）、共有PT4件、既存参加者の見送り11件（7名＋アストラ・ヤオ本人1件）。StarRailResがVer.4.8未更新のためIDは`sr.yatta.moe`（`vh=48F0`）とEnka画像配信（HTTP 200）で確認。次回採番36。本番反映済み（PR #320、API/Pages `a3c5136`、公開後検査で新2名のガイド・推奨PT・星魂・更新履歴・ZZZ分離を確認）。実UIDは未検証。
 
 2026-12-17: [第34バッチ](batch-34-research-notes.md)で原神Ver.7.3のアナスターシャ（`genshin:10000149`）・ダニカ（`genshin:10000147`）を追加（275→277名）。個別ガイド2件、命ノ星座12段（Game8・GameWithの本文一致）、共有PT4件、既存参加者の見送り10件。genshin-db が Ver.7.3 未更新のため、ID は Enka 公開 store で確認。次回採番35。本番反映済み（PR #307、API/Pages `50fb874`、公開後検査で新2名のガイド・推奨PT・命ノ星座・更新履歴を確認）。実UIDは未検証。
 
@@ -50,7 +50,7 @@
 | 第29バッチ | 11 | ロクシー・原神10名 | [batch-29](batch-29-research-notes.md)。実装・本番公開済み（PR #159、`a5665fd`）、公開11名/66段一致・Chrome代表表示確認、実UID未検証 |
 | 第30バッチ | 2 | ミティヤ（genshin:10000136）、バレリー（genshin:10000137） | [batch-30](batch-30-research-notes.md)。実装・本番公開済み（PR #167、`1793181`、公開後検査reason=ok）、図鑑表示・実UID未検証 |
 | 第34バッチ | 2 | アナスターシャ（genshin:10000149）、ダニカ（genshin:10000147） | [batch-34](batch-34-research-notes.md)。実装・検証済み、公開状態は実装ログ Phase 85、実UID未検証 |
-| 第35バッチ | 2 | エレン（hsr:1514）、アストラ・ヤオ（hsr:1515） | [batch-35](batch-35-research-notes.md)。ローカル検証完了・未公開（実装ログ Phase 87）、実UID未検証 |
+| 第35バッチ | 2 | エレン（hsr:1514）、アストラ・ヤオ（hsr:1515） | [batch-35](batch-35-research-notes.md)。本番反映済み（PR #320、`a3c5136`、実装ログ Phase 87）、実UID未検証 |
 
 ## 公開済みバッチ
 
