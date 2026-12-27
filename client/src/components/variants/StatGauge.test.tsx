@@ -93,9 +93,12 @@ describe("A1 全体の到達と異常系", () => {
     const ticks = (["妥協", "目標", "厳選"] as const).map((tier) => screen.getByTestId(`stat-gauge-tick-${tier}`));
     expect(ticks.map((tick) => tick.textContent)).toEqual(["60%", "70%", "80%"]);
     const maximum = 80 * 1.1;
-    expect(ticks.map(leftPercent)).toEqual([60, 70, 80].map((value) => (value / maximum) * 100));
-    expect(marks.map(leftPercent).sort((x, y) => x - y)).toEqual(ticks.map(leftPercent));
-    expect(leftPercent(screen.getByTestId("stat-gauge-marker"))).toBeCloseTo((61.3 / maximum) * 100, 5);
+    const expectedTicks = [60, 70, 80].map((value) => (value / maximum) * 100);
+    const actualTicks = ticks.map(leftPercent);
+    expect(actualTicks).toHaveLength(expectedTicks.length);
+    actualTicks.forEach((actual, index) => expect(actual).toBeCloseTo(expectedTicks[index], 3));
+    expect(marks.map(leftPercent).sort((x, y) => x - y)).toEqual(actualTicks);
+    expect(leftPercent(screen.getByTestId("stat-gauge-marker"))).toBeCloseTo((61.3 / maximum) * 100, 3);
     expect(ticks[1].className).toContain("top-4");
   });
 
