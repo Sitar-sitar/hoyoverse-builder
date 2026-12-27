@@ -19,7 +19,7 @@ updates:
       interval: weekly
     open-pull-requests-limit: 10
     # Phase 62で見送ったメジャー更新。ignoreはsecurity updatesにも効くが、修正は通常同じメジャー内で出る。
-    # wouter（patches/wouter@3.7.1.patch）とesbuild（0.x）はignoreせずグループから外し、単独PRで判断する。
+    # esbuild（0.x）はignoreせずグループから外し、単独PRで判断する（wouterのパッチは削除済み）。
     # 設計: docs/修正設計書_開発依存の脆弱性解消とDependabot整理_2026-10-21.md §4.3
     ignore:
       - dependency-name: "express"
