@@ -70,7 +70,7 @@
     "sonner": "^2.0.8",
     "superjson": "^2.2.7",
     "tailwind-merge": "^3.7.3",
-    "wouter": "^3.3.5",
+    "wouter": "^3.13.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -100,12 +100,9 @@
   },
   "packageManager": "pnpm@10.34.7+sha512.ba98abc585539933375b5971f4bc6d6c73a1b4b7edc4a879e7d102fe5423d1e02309d67c60a11f04955093a96e521ad9c3b138cdd654ca5be563f378b3ae48bd",
   "pnpm": {
-    "patchedDependencies": {
-      "wouter@3.7.1": "patches/wouter@3.7.1.patch"
-    },
     "overrides": {
       "@esbuild-kit/core-utils>esbuild": "0.25.12",
-      "@tailwindcss/typography>postcss-selector-parser": "7.1.6",
+      "@tailwindcss/typography>postcss-selector-parser": "7.1.8",
       "tailwindcss>nanoid": "3.3.7"
     }
   }
