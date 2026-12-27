@@ -1,5 +1,5 @@
 import { COOKIE_NAME } from "@shared/const";
-import { parse as parseCookieHeader } from "cookie";
+import { parseCookie as parseCookieHeader } from "cookie";
 import { createHash, randomBytes } from "crypto";
 import { sql } from "drizzle-orm";
 import type { Express, Request, Response } from "express";

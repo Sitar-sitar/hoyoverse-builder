@@ -28,6 +28,11 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "vitest"
         update-types: ["version-update:semver-major"]
+      # Node.js 24 LTS（.node-version / Dockerfile.northflank）と packageManager（pnpm 10系）に合わせるためメジャー更新を抑止する。
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "pnpm"
+        update-types: ["version-update:semver-major"]
     groups:
       frontend-ui:
         patterns:
