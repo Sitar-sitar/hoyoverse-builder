@@ -54,10 +54,11 @@ describe("初期参照から全表示参照を再生する（PT-05・PT-06）", 
     const catalog = { hsr: CHARACTER_GUIDE_CATALOG.hsr, genshin: [...CHARACTER_GUIDE_CATALOG.genshin.filter(name => name !== owner), owner], zzz: CHARACTER_GUIDE_CATALOG.zzz };
     const withoutOwner = Object.fromEntries(Object.entries(INITIAL_PARTY_REFS).filter(([key]) => key !== `genshin:${owner}`));
     const skipped = TEAM_STORE.teams.filter(team => team.shared && team.id !== initialId && team.members.some(member => member.name.ja === owner)).map(team => ({ team: team.id, reason: "初回登録の否定例で表示を1案に限定", sourceUrl: team.sourceUrl, checkedAt: team.dataAsOf }));
-    const s = { catalog, initialRefs: withoutOwner, parties: { ...CHARACTER_PARTIES, [`genshin:${owner}`]: { refs: [{ team: initialId }], skipped } } };
+    const recordsWithoutOwner = PARTY_LINK_RECORDS.filter(r => !(r.game === "genshin" && r.owner === owner));
+    const s = { catalog, initialRefs: withoutOwner, records: recordsWithoutOwner, parties: { ...CHARACTER_PARTIES, [`genshin:${owner}`]: { refs: [{ team: initialId }], skipped } } };
     expect(replayIssues(s)).toContainEqual(expect.stringMatching(/^E6.*オデット/));
     expect(teamStoreIssues({ ...s, initialRefs: { ...INITIAL_PARTY_REFS, [`genshin:${owner}`]: [initialId] } })).toEqual([]);
-    expect(linkRecordsFor("genshin", owner)).toEqual([]);
+    expect(linkRecordsFor("genshin", owner, recordsWithoutOwner)).toEqual([]);
   });
 
   it("初回見送りから後日採用した古い編成は、記録漏れを検出し正しい追加・除外記録で通る", () => {

@@ -85,29 +85,29 @@ describe("推奨PTの連動ゲート（Phase 2）", () => {
 
   it("旧形式の編成を後続バッチで共有化すると、参加者全員の記録が揃うまで失敗する（PT-04）", () => {
     // 実データの共有化済みキャラに依存しない反例。初期参照にある旧IDと別の構成を使う。
-    const legacy: Team = { ...TEAM_STORE.byId.get("curated-hsr-爻光-3")!,
-      members: ["爻光", "火花", "パール", "フォフォ"].map((name) => ({ name: text(name), role: text("支援") })),
-      targetSummary: text("爻光の公開値は変更しない。") };
-    const converted: Team = { ...legacy, id: "team-hsr-爻光-b25-1", shared: true, batch: 25, sourceBatch: 16,
+    const legacy: Team = { ...TEAM_STORE.byId.get("curated-hsr-火花-2")!,
+      members: ["火花", "爻光", "パール", "フォフォ"].map((name) => ({ name: text(name), role: text("支援") })),
+      targetSummary: text("火花の公開値は変更しない。") };
+    const converted: Team = { ...legacy, id: "team-hsr-火花-b25-1", shared: true, batch: 25, sourceBatch: 16,
       targetSummary: text("編成・遺物・星魂の戦闘中効果は公開プロフィールへ加算しない。") };
     const base = TEAM_STORE.teams.filter((team) => team.id !== legacy.id);
     expect(teamStoreIssues({ store: buildTeamStore([...base, { ...converted, targetSummary: legacy.targetSummary }]) }).some((issue) => issue.startsWith("D14"))).toBe(true);
     const store = buildTeamStore([...base, converted]);
     const batches = { ...PARTY_LINK_BATCHES, 25: { ...B24, batch: 25 } };
-    expect(owners(uncoveredLinks({ store, batches }))).toEqual(["火花", "パール", "フォフォ"].sort());
+    expect(owners(uncoveredLinks({ store, batches }))).toEqual(["爻光", "パール", "フォフォ"].sort());
     expect(teamStoreIssues({ store, batches }).some((issue) => issue.startsWith("B2"))).toBe(true);
-    const sparkleRefs = refsFor("hsr", "火花");
-    const dropped = sparkleRefs.slice(2).map((ref) => ref.team);
+    const yaoguangRefs = refsFor("hsr", "爻光");
+    const dropped = yaoguangRefs.slice(2).map((ref) => ref.team);
     const skip = { team: converted.id, reason: "個別ガイドの編成節に記載なし", sourceUrl: "https://example.com/team", checkedAt: "2026-10-20" };
     const parties: Record<string, CharacterPartyEntry> = { ...CHARACTER_PARTIES,
-      "hsr:爻光": { ...CHARACTER_PARTIES["hsr:爻光"], refs: [...refsFor("hsr", "爻光").slice(0, 2), { team: converted.id }] },
-      "hsr:火花": { refs: [...sparkleRefs.slice(0, 2), { team: converted.id }], skipped: [{ ...skip, team: dropped[0]! }] },
+      "hsr:火花": { ...CHARACTER_PARTIES["hsr:火花"], refs: refsFor("hsr", "火花").map((ref) => ref.team === legacy.id ? { team: converted.id } : ref) },
+      "hsr:爻光": { ...CHARACTER_PARTIES["hsr:爻光"], refs: [...yaoguangRefs.slice(0, 2), { team: converted.id }], skipped: [...(CHARACTER_PARTIES["hsr:爻光"]?.skipped ?? []), { ...skip, team: dropped[0]! }] },
       "hsr:パール": { ...CHARACTER_PARTIES["hsr:パール"], skipped: [...(CHARACTER_PARTIES["hsr:パール"]?.skipped ?? []), skip] },
       "hsr:フォフォ": { ...CHARACTER_PARTIES["hsr:フォフォ"], skipped: [...(CHARACTER_PARTIES["hsr:フォフォ"]?.skipped ?? []), skip] },
     };
     const records: PartyLinkRecord[] = [...PARTY_LINK_RECORDS,
-      { batch: 25, game: "hsr", owner: "爻光", added: [converted.id], removed: [legacy.id] },
-      { batch: 25, game: "hsr", owner: "火花", added: [converted.id], removed: dropped }];
+      { batch: 25, game: "hsr", owner: "火花", added: [converted.id], removed: [legacy.id] },
+      { batch: 25, game: "hsr", owner: "爻光", added: [converted.id], removed: dropped }];
     expect(teamStoreIssues({ store, batches, parties }).some((issue) => issue.startsWith("B7/E2"))).toBe(true);
     expect(uncoveredLinks({ store, batches, parties, records })).toEqual([]);
     expect(teamStoreIssues({ store, batches, parties, records })).toEqual([]);

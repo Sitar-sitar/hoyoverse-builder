@@ -49,17 +49,17 @@ describe("catalog-only appearances", () => {
       caller.build.reference({ game: "hsr", name: "unknown" })
     ).rejects.toMatchObject({ code: "NOT_FOUND" });
   });
-  it("known current candidates are 54 characters and 95 cards; all 279 have arrays", () => {
+  it("known current candidates are 52 characters and 91 cards; all 279 have arrays", () => {
     const references = Object.values(characterReferenceCatalog().games)
       .flat()
       .map(({ game, name }) => characterReferenceFor(game, name)!);
     expect(references).toHaveLength(279);
     expect(references.filter(ref => ref.partyAppearances.length)).toHaveLength(
-      54
+      52
     );
     expect(
       references.reduce((sum, ref) => sum + ref.partyAppearances.length, 0)
-    ).toBe(95);
+    ).toBe(91);
     expect(partyAppearancesFor("hsr", "ホタル")).toEqual([]);
     expect(characterReferenceFor("hsr", "unknown")).toBeNull();
   });

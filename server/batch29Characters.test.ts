@@ -246,7 +246,7 @@ describe("第29バッチ・11名の図鑑と最終API返却", () => {
       total: 279,
       reviewed: 279,
       pending: 0,
-      nextBatch: { id: 36, names: [] },
+      nextBatch: { id: 37, names: [] },
     });
     expect(ledger.byGame).toEqual({
       hsr: { total: 90, reviewed: 90, pending: 0 },

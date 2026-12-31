@@ -41,7 +41,7 @@ describe("全キャラクター更新台帳", () => {
       genshin: { total: 125, reviewed: 125, pending: 0 },
       zzz: { total: 64, reviewed: 64, pending: 0 },
     });
-    expect(ledger.nextBatch.id).toBe(36);
+    expect(ledger.nextBatch.id).toBe(37);
     expect(new Set(ledger.entries.map((entry) => `${entry.game}:${entry.name}`)).size).toBe(ledger.total);
     expect(ledger.nextBatch.names).toEqual([]);
   });

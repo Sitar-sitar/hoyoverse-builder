@@ -305,5 +305,40 @@ export const linkHistoryRecords: LinkHistoryContent[] = [
       "v1": "addedCount",
       "v2": "removedCount"
     }
+  },
+  {
+    "batch": 36,
+    "date": "2026-12-31T10:30:00+09:00",
+    "updatedAt": "2026-12-31",
+    "sourceNote": {
+      "kind": "textRef",
+      "id": "guide.legacy.parties_linkRecords.b00045"
+    },
+    "title": {
+      "kind": "textRef",
+      "id": "guide.legacy.parties_linkRecords.b00046"
+    },
+    "summary": {
+      "kind": "textRef",
+      "id": "guide.legacy.parties_linkRecords.b00047"
+    },
+    "changes": [
+      {
+        "blockId": "history.partyLink.batch36",
+        "text": {
+          "kind": "textRef",
+          "id": "guide.legacy.parties_linkRecords.b00048"
+        }
+      }
+    ],
+    "rationale": {
+      "kind": "textRef",
+      "id": "guide.legacy.parties_linkRecords.b00049"
+    },
+    "summaryBindings": {
+      "v0": "characterName",
+      "v1": "addedCount",
+      "v2": "removedCount"
+    }
   }
 ];

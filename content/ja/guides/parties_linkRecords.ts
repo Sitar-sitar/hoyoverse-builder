@@ -476,5 +476,54 @@ export const sources: SourceText[] = [
     "placeholders": {},
     "dependencies": [],
     "protectedTokens": []
+  },
+{
+    "id": "guide.legacy.parties_linkRecords.b00045",
+    "ja": "第36バッチ：3作品の最新キャラ入り推奨編成を各本人ガイドで再照合",
+    "context": "batch36 party link history",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["36", "3"]
+  },
+{
+    "id": "guide.legacy.parties_linkRecords.b00046",
+    "ja": "第36バッチ：推奨編成の連動更新",
+    "context": "batch36 party link history",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["36"]
+  },
+{
+    "id": "guide.legacy.parties_linkRecords.b00047",
+    "ja": "{v0}の推奨編成を{v1}件追加し、{v2}件を採用枠から外した。",
+    "context": "batch36 party link history",
+    "audience": "public",
+    "placeholders": {
+      "v0": "string",
+      "v1": "number",
+      "v2": "number"
+    },
+    "dependencies": [],
+    "protectedTokens": []
+  },
+{
+    "id": "guide.legacy.parties_linkRecords.b00048",
+    "ja": "本人ガイドで同じ実名構成を確認できた6名（爻光・パール・緋英・オデット・ヴェスナ・ロビン）の採用枠を更新。旧編成マスタとビルド・凸・数値目標は保持する。",
+    "context": "batch36 party link history",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["6"]
+  },
+{
+    "id": "guide.legacy.parties_linkRecords.b00049",
+    "ja": "最新キャラ実装後の本人ガイド更新を3作品横断で確認し、一致した構成を採用、未掲載や3枠超過の構成は見送りとして記録する。",
+    "context": "batch36 party link history",
+    "audience": "public",
+    "placeholders": {},
+    "dependencies": [],
+    "protectedTokens": ["3"]
   }
 ];

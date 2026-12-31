@@ -1,5 +1,10 @@
 import type { SourceText } from "../../../shared/content/types";
 const block0: SourceText[] = [
+  {"id":"guide.site.20261231.title","ja":"銀狼Lv.999の最新化と3ゲームの推奨編成見直し","context":"データ更新履歴 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["999","3"]},
+  {"id":"guide.site.20261231.summary","ja":"銀狼Lv.999のビルド・星魂記載を最新化し、3ゲームの最新キャラ入り推奨編成を既存キャラ側へ連動更新しました。","context":"データ更新履歴 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["999","3"]},
+  {"id":"guide.site.20261231.change1","ja":"崩壊：スターレイルの銀狼Lv.999（hsr:1506）について、2026-12-30時点のGame8・2026-12-25時点のGameWithに合わせて代替光円錐・妥協ステータス目安・星魂6凸の耐性低下追記と更新日を最新化しました。","context":"データ更新履歴 change1","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["999","1506","2026","12","30","8","25","6"]},
+  {"id":"guide.site.20261231.change2","ja":"3ゲームの最新キャラを含む共有編成を各本人ガイドで再照合し、6名（スターレイル：爻光・パール・緋英、原神：オデット・ヴェスナ、ゼンレスゾーンゼロ：ロビン）の推奨編成枠を更新しました。","context":"データ更新履歴 change2","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["3","6"]},
+  {"id":"guide.site.20261231.rationale","ja":"最新キャラ実装後の本人ガイド更新を反映し、銀狼Lv.999と関連キャラの推奨編成を最新状態に保つため。","context":"データ更新履歴 rationale","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["999"]},
   {"id":"guide.glossary.20261212.title","ja":"用語集の関連情報を追加","context":"用語集の追加更新 title","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261212.summary","ja":"書物の関連キャラクターと、用語どうしの関連を追加しました。","context":"用語集の追加更新 summary","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":[]},
   {"id":"guide.glossary.20261212.change","ja":"スターレイルの書物13件に関連キャラクターを、ゼンレスゾーンゼロと原神の用語14件に関連用語を追加しました。ゼンレスゾーンゼロのイベント6件は、物語の主役を基準に関連キャラクターを見直しました。","context":"用語集の追加更新 change","audience":"public","placeholders":{},"dependencies":[],"protectedTokens":["13","14","6"]},

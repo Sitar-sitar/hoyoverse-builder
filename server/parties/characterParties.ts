@@ -35,11 +35,11 @@ export const CHARACTER_PARTIES: Record<string, CharacterPartyEntry> = {
     { team: "curated-genshin-ヴォジャニーツァ-2", viewId: "curated-genshin-エスコフィエ-batch23-ヴォジャニーツァ-2" },
   ] },
   // 第24バッチ（2026-10-03）。初期参照は固定したまま、変更をlinkRecordsへ追記。
-  "hsr:パール": {"refs":[{"team":"team-hsr-パール-b24-1"},{"team":"team-hsr-パール-b24-2"}]},
+  "hsr:パール": {"refs":[{"team":"team-hsr-星神★アッハ-b31-1"},{"team":"team-hsr-パール-b24-1"},{"team":"team-hsr-パール-b24-2"}]},
   "hsr:アベンチュリン・波と戯れる夏": {"refs":[{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-1"},{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-2"}],"skipped":[{"team":"team-hsr-ロビン・夏空の歌-b27-1","reason":"本人ガイドの固定編成と既存の表示枠を照合。起点ガイドの構成差を保持し、今回は本人側の採用を見送る。共有編成は図鑑の別欄で確認できる。","sourceUrl":"https://gamewith.jp/houkaistarrail/article/show/565894","checkedAt":"2026-10-09"}]},
-  "hsr:緋英": {"refs":[{"team":"team-hsr-パール-b24-2"}]},
+  "hsr:緋英": {"refs":[{"team":"team-hsr-パール-b24-2"},{"team":"team-hsr-銀狼Lv.999-b33-1"}]},
   "hsr:火花": {"refs":[{"team":"curated-hsr-火花-1"},{"team":"curated-hsr-火花-2"},{"team":"team-hsr-パール-b24-1"}]},
-  "hsr:爻光": {"refs":[{"team":"team-hsr-パール-b24-2"},{"team":"team-hsr-パール-b24-1"},{"team":"curated-hsr-爻光-3"}],"skipped":[{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-2","reason":"本人ガイドは銀狼・火花、緋英・主人公、アーチャーの3系統を掲載。新しいパール入り2案と既存のアーチャー案を優先し、本文に同じ4名構成がない夏アベンチュリン案は3枠制限で見送る。","sourceUrl":"https://game8.jp/houkaistarrail/754019","checkedAt":"2026-10-03"}]},
+  "hsr:爻光": {"refs":[{"team":"team-hsr-星神★アッハ-b31-1"},{"team":"team-hsr-パール-b24-2"},{"team":"team-hsr-パール-b24-1"}],"skipped":[{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-2","reason":"本人ガイドは銀狼・火花、緋英・主人公、アーチャーの3系統を掲載。新しいパール入り2案と既存のアーチャー案を優先し、本文に同じ4名構成がない夏アベンチュリン案は3枠制限で見送る。","sourceUrl":"https://game8.jp/houkaistarrail/754019","checkedAt":"2026-10-03"}]},
   "hsr:不死途": {"refs":[{"team":"team-hsr-千冶・刃-b25-1"},{"team":"team-hsr-不死途-b25-1"},{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-1"}],"skipped":[{"team":"team-hsr-ロビン・夏空の歌-b27-1","reason":"本人ガイドの固定編成と既存の表示枠を照合。起点ガイドの構成差を保持し、今回は本人側の採用を見送る。共有編成は図鑑の別欄で確認できる。","sourceUrl":"https://gamewith.jp/houkaistarrail/article/show/544454","checkedAt":"2026-10-09"}]},
   "hsr:千冶・刃": {"refs":[{"team":"team-hsr-千冶・刃-b25-1"},{"team":"team-hsr-千冶・刃-b25-2"},{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-1"}]},
   "hsr:ヒアンシー": {"refs":[{"team":"curated-hsr-ヒアンシー-1"},{"team":"curated-hsr-ヒアンシー-2"},{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-1"}],"skipped":[{"team":"team-hsr-アベンチュリン・波と戯れる夏-b24-2","reason":"本人ガイドのHP消費・記憶軸の第1・第2案を維持し、千冶・刃のHP支援とも合う追加攻撃案を第3枠に採用。本文に同じ4名構成がない愉悦キャリー案は3枠制限で見送る。","sourceUrl":"https://game8.jp/houkaistarrail/677023","checkedAt":"2026-10-03"},{"team":"team-hsr-千冶・刃-b25-1","reason":"本人ガイドの記憶2案と前回採用の夏アベンチュリン追加攻撃案を維持。千冶・刃とのHP相性は確認したが、4件目となる不死途・トリビー案は3枠制限で見送る。","sourceUrl":"https://game8.jp/houkaistarrail/677023","checkedAt":"2026-10-03"},{"team":"team-hsr-千冶・刃-b25-2","reason":"本人ガイドの記憶2案と夏アベンチュリン案を優先。黄泉との相性は確認したが、別の回転支援案は3枠制限で見送る。","sourceUrl":"https://game8.jp/houkaistarrail/677023","checkedAt":"2026-10-03"},{"team":"team-hsr-ロビン・夏空の歌-b27-1","reason":"本人ガイドの固定編成と既存の表示枠を照合。起点ガイドの構成差を保持し、今回は本人側の採用を見送る。共有編成は図鑑の別欄で確認できる。","sourceUrl":"https://gamewith.jp/houkaistarrail/article/show/490758","checkedAt":"2026-10-09"},{"team":"team-hsr-ロビン・夏空の歌-b27-3","reason":"本人ガイドの固定編成と既存の表示枠を照合。起点ガイドの構成差を保持し、今回は本人側の採用を見送る。共有編成は図鑑の別欄で確認できる。","sourceUrl":"https://gamewith.jp/houkaistarrail/article/show/490758","checkedAt":"2026-10-09"}]},
@@ -123,6 +123,9 @@ export const CHARACTER_PARTIES: Record<string, CharacterPartyEntry> = {
     },
     {
       "team": "team-genshin-アリョーシャ-b29-1"
+    },
+    {
+      "team": "team-genshin-アナスターシャ-b34-2"
     }
   ],
   "skipped": [
@@ -468,22 +471,6 @@ for (const [key, skipped] of Object.entries(BATCH30_PARTY_SKIPS)) {
 }
 
 const BATCH31_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = {
-  "hsr:爻光": [
-    {
-      "team": "team-hsr-星神★アッハ-b31-1",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/houkaistarrail/816234",
-      "checkedAt": "2026-11-11"
-    }
-  ],
-  "hsr:パール": [
-    {
-      "team": "team-hsr-星神★アッハ-b31-1",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/houkaistarrail/816234",
-      "checkedAt": "2026-11-11"
-    }
-  ],
   "zzz:ダイアリン": [
     {
       "team": "team-zzz-セヴェリアン-b31-1",
@@ -540,87 +527,67 @@ const BATCH32_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipp
   "zzz:ロクシー": [
     {
       "team": "team-zzz-サンブリンガー-b32-1",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/zenless/783042",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-30更新）はクラレッタ・リナ、千夏・シグリッド、ニコ・パイロイス等で、サンブリンガー・ロビン入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783049",
+      "checkedAt": "2026-12-31"
     },
     {
       "team": "team-zzz-ロビン-b32-2",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-30更新）はクラレッタ・リナ等で、ロビン入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783049",
+      "checkedAt": "2026-12-31"
     },
     {
       "team": "team-zzz-ロビン-b32-3",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-30更新）にヴェリナ・ロビン入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783049",
+      "checkedAt": "2026-12-31"
     }
   ],
   "zzz:ノルムー": [
     {
       "team": "team-zzz-サンブリンガー-b32-2",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-30更新）にサンブリンガー・ロビン入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/760639",
+      "checkedAt": "2026-12-31"
     }
   ],
   "zzz:クラレッタ": [
     {
       "team": "team-zzz-ロビン-b32-1",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-31更新）はノルムー・リナ、クレタ・リナ、アンビー・ニコの3系統で、サンブリンガー・ロビン入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783047",
+      "checkedAt": "2026-12-31"
     },
     {
       "team": "team-zzz-ロビン-b32-2",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-31更新）はノルムー・リナ等で、ロビン・ロクシー入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783047",
+      "checkedAt": "2026-12-31"
     }
   ],
   "zzz:「トリガー」": [
     {
       "team": "team-zzz-サンブリンガー-b32-3",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/zenless/783042",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-30更新）にサンブリンガー・ロビン入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/665774",
+      "checkedAt": "2026-12-31"
     }
   ],
   "zzz:ヴェリナ": [
     {
       "team": "team-zzz-ロビン-b32-3",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/582696",
-      "checkedAt": "2026-12-04"
-    }
-  ],
-  "zzz:ロビン": [
-    {
-      "team": "team-zzz-サンブリンガー-b32-1",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/zenless/783042",
-      "checkedAt": "2026-12-04"
-    },
-    {
-      "team": "team-zzz-サンブリンガー-b32-2",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
-      "checkedAt": "2026-12-04"
-    },
-    {
-      "team": "team-zzz-サンブリンガー-b32-3",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/zenless/783042",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-30更新）にロビン・ロクシー入りは未掲載。既存の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/760640",
+      "checkedAt": "2026-12-31"
     }
   ],
   "zzz:サンブリンガー": [
     {
       "team": "team-zzz-ロビン-b32-1",
-      "reason": "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。",
-      "sourceUrl": "https://gamewith.jp/zenless/article/show/560579",
-      "checkedAt": "2026-12-04"
+      "reason": "本人ガイドの編成節（2026-12-31更新）はロクシー・ロビン、ノルムー・ロビン、トリガー・ロビンの3系統で、クラレッタ・ロビン入りは未掲載。本人起点の採用枠を保持する。",
+      "sourceUrl": "https://game8.jp/zenless/783042",
+      "checkedAt": "2026-12-31"
     }
   ]
 };
@@ -633,22 +600,31 @@ for (const [key, skipped] of Object.entries(BATCH32_PARTY_SKIPS)) {
 CHARACTER_PARTIES["hsr:銀狼Lv.999"] = {
   refs: [{ team: "team-hsr-星神★アッハ-b31-1" }, { team: "team-hsr-銀狼Lv.999-b33-1" }, { team: "team-hsr-パール-b24-1" }],
 };
-const BATCH33_SKIP_REASON = "新キャラ起点の編成。参加者本人の個別ガイドとの照合まで既存の採用枠を保持する。";
-const BATCH33_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = Object.fromEntries(
-  ["パール", "爻光", "緋英"].map((owner) => [`hsr:${owner}`, [{
-    team: "team-hsr-銀狼Lv.999-b33-1",
-    reason: BATCH33_SKIP_REASON,
-    sourceUrl: "https://gamewith.jp/houkaistarrail/article/show/572184",
-    checkedAt: "2026-12-06",
-  }]]),
-);
+const BATCH33_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = {
+  "hsr:パール": [
+    {
+      team: "team-hsr-銀狼Lv.999-b33-1",
+      reason: "本人ガイドの編成節（GameWith 2026-12-25・Game8 2026-12-30更新）は銀狼Lv.999・星神★アッハ・爻光、火花・爻光、緋英・爻光等で、銀狼Lv.999＋緋英の同時編成は未掲載。既存の採用枠を保持する。",
+      sourceUrl: "https://gamewith.jp/houkaistarrail/article/show/572184",
+      checkedAt: "2026-12-31",
+    },
+  ],
+  "hsr:爻光": [
+    {
+      team: "team-hsr-銀狼Lv.999-b33-1",
+      reason: "本人ガイドの編成節（2026-12-30更新）は銀狼Lv.999・星神★アッハ・パール等を掲載し、銀狼Lv.999＋緋英の同時編成は未掲載。既存の採用枠を保持する。",
+      sourceUrl: "https://game8.jp/houkaistarrail/754019",
+      checkedAt: "2026-12-31",
+    },
+  ],
+};
 for (const [key, skipped] of Object.entries(BATCH33_PARTY_SKIPS)) {
   const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
   entry.skipped = [...(entry.skipped ?? []), ...skipped];
 }
 
 // 第34バッチ：アナスターシャ（genshin:10000149）・ダニカ（genshin:10000147）。
-// ダニカは本人ガイドが挙げるアナスターシャ起点の2編成と自分起点の編成を表示する。参加者は本人ガイドの編成節を確認して見送り。
+// ダニカは本人ガイドが挙げるアナスターシャ起点の2編成と自分起点の編成を表示する。参加者は本人ガイドの編成節を確認して見送り（ヴェスナ・オデットのb34-2は第36バッチで採用）。
 CHARACTER_PARTIES["genshin:ダニカ"] = {
   refs: [{ team: "team-genshin-アナスターシャ-b34-1" }, { team: "team-genshin-アナスターシャ-b34-3" }, { team: "team-genshin-ダニカ-b34-1" }],
 };
@@ -656,75 +632,61 @@ const BATCH34_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipp
   "genshin:アナスターシャ": [
     {
       "team": "team-genshin-ダニカ-b34-1",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はアナスターシャ主力星電導・ヴェスナ星拡散・ミティヤ星電導の3案で、ダニカ主力・バレリー入りは未掲載。本人起点の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-31更新）はアナスターシャ主力星電導・ヴェスナ星拡散・ミティヤ星電導の3案で、ダニカ主力・バレリー入りは未掲載。本人起点の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/793245",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     }
   ],
   "genshin:八重神子": [
     {
       "team": "team-genshin-アナスターシャ-b34-1",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・サンドローネ星電導＋月感電・ヴァレサ過負荷の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-28更新）はサンドローネ星電導・サンドローネ星電導＋月感電・ヴァレサ過負荷の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/395523",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     }
   ],
   "genshin:オデット": [
     {
       "team": "team-genshin-アナスターシャ-b34-1",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-31更新）はサンドローネ・八重神子・ダニカ、ヴェスナ・アナスターシャ・ヴォジャニーツァ、ミティヤ・アナスターシャ・バレリーの3案で、アナスターシャ主力・八重神子・ダニカ構成は未掲載。既存の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/793984",
-      "checkedAt": "2026-12-17"
-    },
-    {
-      "team": "team-genshin-アナスターシャ-b34-2",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/genshin/793984",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     },
     {
       "team": "team-genshin-アナスターシャ-b34-3",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-31更新）のミティヤ案はバレリー入りで、ダニカ入りの4名構成は未掲載。既存の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/793984",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     },
     {
       "team": "team-genshin-ダニカ-b34-1",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はサンドローネ星電導・ヴェスナ星拡散（ファルザン入り）・ミティヤ星電導の3案で、アナスターシャ・ダニカ入りは未掲載。既存の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-31更新）にダニカ・アナスターシャ・バレリーの同時編成は未掲載。既存の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/793984",
-      "checkedAt": "2026-12-17"
-    }
-  ],
-  "genshin:ヴェスナ": [
-    {
-      "team": "team-genshin-アナスターシャ-b34-2",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はファルザン入り星拡散の2案（ヴォジャニーツァ有無）で、アナスターシャ入りは未掲載。既存の採用枠を保持する。",
-      "sourceUrl": "https://game8.jp/genshin/793989",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     }
   ],
   "genshin:ヴォジャニーツァ": [
     {
       "team": "team-genshin-アナスターシャ-b34-2",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はヴェスナ星拡散（ファルザン入り）・スカーク凍結・サンドローネ星電導の3案で、アナスターシャ入りは未掲載。既存の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-31更新）はヴェスナ星拡散（ファルザン入り）・スカーク凍結・サンドローネ星電導の3案で、アナスターシャ入りは未掲載。既存の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/793983",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     }
   ],
   "genshin:ミティヤ": [
     {
       "team": "team-genshin-アナスターシャ-b34-3",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はバレリー入り主力・サンドローネ入りサブ・セノ入りサブの3案で、アナスターシャ・ダニカ入りは未掲載。本人起点の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-30更新）はバレリー入り主力・サンドローネ入りサブ・セノ入りサブの3案で、アナスターシャ・ダニカ入りは未掲載。本人起点の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/794011",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     }
   ],
   "genshin:バレリー": [
     {
       "team": "team-genshin-ダニカ-b34-1",
-      "reason": "本人ガイドの編成本文（2026-12-16更新）はミティヤ星電導・ヴァレサ過負荷などで、ダニカ・アナスターシャ入りは未掲載。本人起点の採用枠を保持する。",
+      "reason": "本人ガイドの編成本文（2026-12-30更新）はミティヤ星電導・ヴァレサ過負荷などで、ダニカ・アナスターシャ入りは未掲載。本人起点の採用枠を保持する。",
       "sourceUrl": "https://game8.jp/genshin/793988",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-31"
     }
   ]
 };
@@ -750,22 +712,22 @@ CHARACTER_PARTIES["hsr:アストラ・ヤオ"] = {
   ],
 };
 
-// 第35バッチ共有編成の既存参加者（全7名）の見送り理由。2026-12-23に各本人ガイドの編成節を本文確認済み。
+// 第35バッチ共有編成の既存参加者（全7名）の見送り理由。2026-12-31に各本人ガイドの編成節を再確認済み。
 const BATCH35_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipped"]>> = {
   "hsr:ロビン・夏空の歌": [
     {
       team: "team-hsr-エレン-b35-1",
-      reason: "本人ガイドの編成節（2026-12-23更新）は追加攻撃・セイバーギルガメッシュ・アグライアの3案で、エレン・アストラ編成は未掲載。既存の表示枠を保持する。",
+      reason: "本人ガイドの編成節（GameWith 2026-12-25・Game8 2026-12-30更新）は追加攻撃・セイバーギルガメッシュ・アグライア等で、エレン・アストラ編成は未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://gamewith.jp/houkaistarrail/article/show/565891",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
   ],
   "hsr:千冶・刃": [
     {
       team: "team-hsr-エレン-b35-2",
-      reason: "本人ガイドの編成節（2026-12-23更新）は不死途・黄泉とのWアタッカー2案で、エレン・アストラ編成は未掲載。既存の表示枠を保持する。",
+      reason: "本人ガイドの編成節（2026-12-29更新）は不死途・黄泉とのWアタッカー2案で、エレン・アストラ編成は未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/776920",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
   ],
   "hsr:フォフォ": [
@@ -773,25 +735,25 @@ const BATCH35_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipp
       team: "team-hsr-エレン-b35-1",
       reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/556584",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
     {
       team: "team-hsr-エレン-b35-2",
       reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/556584",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
     {
       team: "team-hsr-アストラ・ヤオ-b35-1",
       reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/556584",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
     {
       team: "team-hsr-アストラ・ヤオ-b35-2",
       reason: "本人ガイドの編成節（2026-12-15更新）は銀狼Lv.999・火花・爻光との1案で、Ver.4.8コラボ編成は未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/556584",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
   ],
   "hsr:丹恒・飲月": [
@@ -799,7 +761,7 @@ const BATCH35_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipp
       team: "team-hsr-アストラ・ヤオ-b35-1",
       reason: "本人ガイドの編成節（2026-12-17更新）は花火・ロビン・夏空の歌・丹恒・騰荒の構成で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/539586",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
   ],
   "hsr:花火": [
@@ -807,7 +769,7 @@ const BATCH35_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipp
       team: "team-hsr-アストラ・ヤオ-b35-1",
       reason: "本人ガイドの編成節（2026-12-15更新）はアーチャー・火花中心の2案で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/582378",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
   ],
   "hsr:アグライア": [
@@ -815,15 +777,15 @@ const BATCH35_PARTY_SKIPS: Record<string, NonNullable<CharacterPartyEntry["skipp
       team: "team-hsr-アストラ・ヤオ-b35-2",
       reason: "本人ガイドの編成節（2026-12-15更新）はキュレネ・ロビン・夏空の歌・フォフォの理想編成で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/654563",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
   ],
   "hsr:キュレネ": [
     {
       team: "team-hsr-アストラ・ヤオ-b35-2",
-      reason: "本人ガイドの編成節（2026-12-23更新）は黄金裔7案（アグライア案はサンデー・丹恒・騰荒）で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
+      reason: "本人ガイドの編成節（2026-12-30更新）は黄金裔7案（アグライア案はサンデー・丹恒・騰荒）で、アストラ・ヤオ入りは未掲載。既存の表示枠を保持する。",
       sourceUrl: "https://game8.jp/houkaistarrail/717664",
-      checkedAt: "2026-12-23",
+      checkedAt: "2026-12-31",
     },
   ],
 };
@@ -831,3 +793,29 @@ for (const [key, skipped] of Object.entries(BATCH35_PARTY_SKIPS)) {
   const entry = CHARACTER_PARTIES[key] ?? (CHARACTER_PARTIES[key] = {});
   entry.skipped = [...(entry.skipped ?? []), ...skipped];
 }
+
+// 第36バッチ（2026-12-31）：3作品横断の最新キャラ入り推奨編成連動更新。
+// ヴェスナは本人ガイド（2026-12-31更新）第1案のアナスターシャ入り星拡散を採用。
+CHARACTER_PARTIES["genshin:ヴェスナ"] = {
+  refs: [
+    { team: "team-genshin-アナスターシャ-b34-2" },
+    { team: "curated-genshin-ヴェスナ-1" },
+    { team: "curated-genshin-ヴェスナ-2" },
+  ],
+};
+// ロビンは本人ガイド（2026-12-30更新）で掲載されたサンブリンガー・ロクシー案とサンブリンガー・ノルムー案を採用し、トリガー入りは3枠制限で見送る。
+CHARACTER_PARTIES["zzz:ロビン"] = {
+  refs: [
+    { team: "team-zzz-サンブリンガー-b32-1" },
+    { team: "team-zzz-ロビン-b32-2" },
+    { team: "team-zzz-サンブリンガー-b32-2" },
+  ],
+  skipped: [
+    {
+      team: "team-zzz-サンブリンガー-b32-3",
+      reason: "本人ガイド（2026-12-30更新）はサンブリンガー・ロクシー、クラレッタ・ロクシー、サンブリンガー・ノルムー、サンブリンガー・トリガーを掲載。上位3案を優先し、トリガー入りは3枠制限で見送る。共有編成は図鑑の別欄で確認できる。",
+      sourceUrl: "https://game8.jp/zenless/835813",
+      checkedAt: "2026-12-31",
+    },
+  ],
+};
