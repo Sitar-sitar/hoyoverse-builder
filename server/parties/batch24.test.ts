@@ -54,15 +54,18 @@ describe("第24バッチ共有化の最終API応答", () => {
     expect(character.partyRecommendations.options.every((option) => option.targetChanges.length === 0)).toBe(true);
     const history = await api.build.guideHistory();
     const entry = history.characters.find((item) => item.game === "hsr" && item.name === name)!;
-    expect(entry.updatedAt).toBe(name === "ロビン・夏空の歌" ? "2026-10-09" : "2026-10-03");
-    expect(entry.events.some((event) => event.title.includes("第24バッチ"))).toBe(true);
-    expect(entry.events[0]!.changes).toContain("ビルド・装備・凸・公開現在値は変更しない");
+    expect(entry.updatedAt).toBe(
+      ["パール", "緋英", "爻光"].includes(name) ? "2026-12-31" : name === "ロビン・夏空の歌" ? "2026-10-09" : "2026-10-03",
+    );
+    const batch24Event = entry.events.find((event) => event.title.includes("第24バッチ"));
+    expect(batch24Event).toBeDefined();
+    expect(batch24Event!.changes).toContain("ビルド・装備・凸・公開現在値は変更しない");
   });
 
   it("緋英の重複を1マスタへ統合し、旧3案の除外を初期参照から追跡できる", () => {
     const p2 = BATCH24_TEAMS[1]!;
     expect(TEAM_STORE.teams.filter((team) => rosterKey("hsr", team.members) === rosterKey("hsr", p2.members))).toHaveLength(1);
-    expect(partyRecommendationsFor("hsr", "緋英").options.map((option) => option.id)).toEqual([`${p2.id}@緋英`]);
+    expect(partyRecommendationsFor("hsr", "緋英").options.map((option) => option.id)).toEqual([`${p2.id}@緋英`, "team-hsr-銀狼Lv.999-b33-1@緋英"]);
     expect(INITIAL_PARTY_REFS["hsr:緋英"]).toEqual(["batch15-hsr-緋英-1", "batch15-hsr-緋英-2", "batch15-hsr-緋英-3"]);
     const record = PARTY_LINK_RECORDS.find((entry) => entry.batch === 24 && entry.owner === "緋英")!;
     expect(record.removed).toEqual(INITIAL_PARTY_REFS["hsr:緋英"]);

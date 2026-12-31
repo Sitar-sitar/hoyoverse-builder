@@ -46,9 +46,9 @@ export const KNOWN_ROLE_CONTRADICTIONS: readonly string[] = [
 
 /** 推奨PTに残る汎用ロール文言の上限（ラベル別）。減る方向にだけ更新する。 */
 export const GENERIC_ROLE_LIMITS: Readonly<Record<string, number>> = {
-  "主力・副火力": 498,
-  "支援・反応": 526,
-  "耐久・補助": 375,
+  "主力・副火力": 497,
+  "支援・反応": 525,
+  "耐久・補助": 374,
   "相性枠": 156,
   "反応・火力支援": 66
 };

@@ -75,8 +75,8 @@ export const teams: TeamAuthoring[] = [
       "id": "guide.batch33.b00032"
     },
     "gameVersion": "4.7",
-    "dataAsOf": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "dataAsOf": "2026-12-30",
+    "updatedAt": "2026-12-31",
     "sourceLabel": {
       "kind": "textRef",
       "id": "guide.legacy.metadataMaster.b00038"
@@ -89,7 +89,7 @@ export const teams: TeamAuthoring[] = [
           "id": "guide.batch33.b00033"
         },
         "url": "https://gamewith.jp/houkaistarrail/548332",
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-31",
         "status": "watching",
         "note": {
           "kind": "textRef",

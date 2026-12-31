@@ -19,12 +19,12 @@ describe("推奨PT影響レビュー", () => {
   it("第30バッチ登録後も過去と新規の言及済みPTをカタログ名で洗い出せる", () => {
     const report = partyImpactFor("genshin", "オデット");
     expect(report.selfStatus).toBe("curated");
-    // 第34バッチで共有編成4件（オデット入り）とダニカの他起点参照2件が加わり 17→23。
-    expect(report.mentioned).toHaveLength(23);
+    // 第34バッチで共有編成4件（オデット入り）とダニカの他起点参照2件が加わり 17→23、第36バッチでヴェスナがアナスターシャ編成を採用し 23→24。
+    expect(report.mentioned).toHaveLength(24);
     expect(report.mentioned.filter((entry) => entry.owner === "ミティヤ")).toHaveLength(3);
     expect(report.mentioned.filter((entry) => entry.owner === "バレリー")).toHaveLength(1);
     expect(report.mentioned.filter((entry) => entry.owner === "イファ")).toHaveLength(2);
-    expect(report.mentioned.filter((entry) => entry.owner === "ヴェスナ")).toHaveLength(2);
+    expect(report.mentioned.filter((entry) => entry.owner === "ヴェスナ")).toHaveLength(3);
     expect(report.mentioned.filter((entry) => entry.owner === "ヴォジャニーツァ")).toHaveLength(1);
     expect(report.mentioned.filter((entry) => entry.owner === "ファルザン")).toHaveLength(2);
     expect(report.mentioned.filter((entry) => entry.owner === "ディオナ")).toHaveLength(1);
@@ -64,7 +64,7 @@ describe("推奨PT影響レビュー", () => {
   it("Markdown はチェックリスト形式で出力する", () => {
     const markdown = formatPartyImpactMarkdown(partyImpactFor("genshin", "オデット"));
     expect(markdown).toContain("### genshin:オデット の推奨PT影響レビュー");
-    expect(markdown).toContain("#### 言及済みPT（23件");
-    expect(markdown.match(/^- \[ \] /gm)?.length).toBe(23);
+    expect(markdown).toContain("#### 言及済みPT（24件");
+    expect(markdown.match(/^- \[ \] /gm)?.length).toBe(24);
   });
 });

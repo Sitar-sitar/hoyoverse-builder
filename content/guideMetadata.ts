@@ -5765,8 +5765,8 @@ export const records:GuideMetadataAuthoring[]=[
       "id": "character.hsr.1506.name"
     },
     "profileId": "curated:batch33:hsr:銀狼Lv.999",
-    "dataAsOf": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "dataAsOf": "2026-12-30",
+    "updatedAt": "2026-12-31",
     "sourceLabel": {
       "kind": "textRef",
       "id": "guide.legacy.metadataMaster.b00038"

@@ -177,11 +177,16 @@ describe("第21バッチ", () => {
     ]);
     expect(reference?.guide.targetContext).toContain("公開プロフィールへ加算しない");
     expect(reference?.partyRecommendations.options.map((option) => option.members.map((member) => member.name.ja))).toEqual([
+      [name, "星神★アッハ", "銀狼Lv.999", "爻光"],
       [name, "銀狼Lv.999", "火花", "爻光"],
       [name, "緋英", "愉悦主人公", "爻光"],
     ]);
     reference?.partyRecommendations.options.forEach((option) => {
       expect(option.targetChanges).toEqual([]);
+      if (option.id.startsWith("team-hsr-星神★アッハ-b31-")) {
+        expect(option.gameVersion).toBe("4.7");
+        return;
+      }
       // 共通データセットの Ver.4.4 表記・4.4編成議論の出典を持ち込まず、役割は位置ではなく明示する。
       expect(option.gameVersion).toBe("4.6");
       expect(option.communitySources.map((source) => source.url)).toEqual(["https://game8.jp/houkaistarrail/759885"]);

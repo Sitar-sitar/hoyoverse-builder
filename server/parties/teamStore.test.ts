@@ -52,7 +52,7 @@ describe("編成マスタ（Phase 1）", () => {
 
   it("ホタルは明示参照、未指定キャラは保存順の現行IDを既定参照する", () => {
     expect(refsFor("hsr", "ホタル").map((ref) => ref.team)).toEqual(["team-hsr-ホタル-b26-1","team-hsr-ホタル-b26-2","team-hsr-ホタル-b26-3"]);
-    expect(refsFor("genshin", "ヴェスナ").map((ref) => ref.team)).toEqual(["curated-genshin-ヴェスナ-1", "curated-genshin-ヴェスナ-2"]);
+    expect(refsFor("genshin", "ヴォジャニーツァ").map((ref) => ref.team)).toEqual(["curated-genshin-ヴォジャニーツァ-1", "curated-genshin-ヴォジャニーツァ-2"]);
     expect(refsFor("hsr", "存在しない名前")).toEqual([]);
   });
 

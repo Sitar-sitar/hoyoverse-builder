@@ -169,7 +169,7 @@ describe("第30バッチ・2名の図鑑と最終API返却", () => {
   });
   it("第35バッチ後の279名の台帳と編成採否に漏れがない", () => {
     const ledger = characterUpdateLedger();
-    expect(ledger).toMatchObject({ total: 279, reviewed: 279, pending: 0, nextBatch: { id: 36, names: [] } });
+    expect(ledger).toMatchObject({ total: 279, reviewed: 279, pending: 0, nextBatch: { id: 37, names: [] } });
     expect(ledger.byGame.genshin).toEqual({ total: 125, reviewed: 125, pending: 0 });
     expect(teamStoreIssues()).toEqual([]);
     expect(uncoveredLinks()).toEqual([]);

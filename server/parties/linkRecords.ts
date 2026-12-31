@@ -56,6 +56,13 @@ export const PARTY_LINK_RECORDS: readonly PartyLinkRecord[] = [
   {"batch":29,"game":"genshin","owner":"コロンビーナ","added":["team-genshin-リンネア-b29-1"],"removed":["curated-genshin-コロンビーナ-2"]},
   {"batch":29,"game":"genshin","owner":"ベネット","added":["team-genshin-ファルカ-b29-1"],"removed":["curated-genshin-ベネット-3"]},
   {"batch":29,"game":"zzz","owner":"クラレッタ","added":["team-zzz-ロクシー-b29-1"],"removed":["team-zzz-クラレッタ-b27-3"]},
+  // 第36バッチ（2026-12-31）：3作品横断の最新キャラ入り推奨編成連動更新。過去記録は追記専用として保持。
+  {"batch":36,"game":"hsr","owner":"爻光","added":["team-hsr-星神★アッハ-b31-1"],"removed":["curated-hsr-爻光-3"]},
+  {"batch":36,"game":"hsr","owner":"パール","added":["team-hsr-星神★アッハ-b31-1"],"removed":[]},
+  {"batch":36,"game":"hsr","owner":"緋英","added":["team-hsr-銀狼Lv.999-b33-1"],"removed":[]},
+  {"batch":36,"game":"genshin","owner":"オデット","added":["team-genshin-アナスターシャ-b34-2"],"removed":[]},
+  {"batch":36,"game":"genshin","owner":"ヴェスナ","added":["team-genshin-アナスターシャ-b34-2"],"removed":[]},
+  {"batch":36,"game":"zzz","owner":"ロビン","added":["team-zzz-サンブリンガー-b32-1","team-zzz-サンブリンガー-b32-2"],"removed":["team-zzz-ロビン-b32-1","team-zzz-ロビン-b32-3"]},
 ];
 
 export type LinkRecordEntry = { def: PartyLinkBatch; record: PartyLinkRecord };

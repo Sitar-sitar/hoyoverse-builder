@@ -173,8 +173,8 @@ export const records: GuideAuthoringRecord[] =  [
       }
     ],
     "metadata": {
-      "dataAsOf": "2026-12-06",
-      "updatedAt": "2026-12-06"
+      "dataAsOf": "2026-12-30",
+      "updatedAt": "2026-12-31"
     },
     "legacyShape": {
       "fields": [

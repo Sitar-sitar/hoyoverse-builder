@@ -67,7 +67,7 @@ export const records: Record<string, TranslationRecord> = {
     "review": "pending"
   },
   "guide.batch33.b00025": {
-    "text": "強化通常攻撃の間、与える愉悦ダメージが50%上昇する。敵が戦闘に入る時に「禁忌の弱点」状態を付与し、この状態の敵は全属性の弱点を持ち、全属性の基礎耐性が0まで下がる。",
+    "text": "強化通常攻撃の間、与える愉悦ダメージが50%上昇する。敵が戦闘に入る時に「禁忌の弱点」状態を付与し、この状態の敵は全属性の弱点を持ち、全属性の基礎耐性が0まで下がる（すでに基礎耐性が0の場合、代わりにその属性耐性-20%）。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"
@@ -121,7 +121,7 @@ export const records: Record<string, TranslationRecord> = {
     "review": "pending"
   },
   "guide.batch33.b00034": {
-    "text": "GameWithは火花入りの同型編成を挙げ、緋英入りは未掲載。緋英の枠は本文の例示であり、採用メンバーは日本語の個別ガイドの掲載例を使用。",
+    "text": "GameWith（2026-12-25更新）は星神★アッハ入りの理想編成と火花入りの編成を挙げ、緋英入りは未掲載。緋英入りはGame8の掲載例を使用。",
     "sourceHash": null,
     "origin": "legacy",
     "review": "pending"

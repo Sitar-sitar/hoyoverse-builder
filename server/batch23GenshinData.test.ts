@@ -65,15 +65,20 @@ describe("第23バッチ・原神 Ver.7.1 の図鑑と最終API返却", () => {
     const history = await caller.build.guideHistory();
     const entry = history.characters.find((item) => item.game === "genshin" && item.name === name)!;
     expect(entry.profileId).toBe(character.guide.profileId);
-    expect(entry.updatedAt).toBe("2026-10-01");
+    expect(entry.updatedAt).toBe(name === "ヴェスナ" ? "2026-12-31" : "2026-10-01");
     expect(entry.events.some((event) => event.title.startsWith("第23バッチ"))).toBe(true);
     expect(reference.batch).toBe(23);
     for (const option of character.partyRecommendations!.options) {
       expect(option.members).toHaveLength(4);
       expect(option.members.some((member) => member.name.ja === name)).toBe(true);
       expect(option.targetChanges).toEqual([]);
-      expect(option.gameVersion).toBe("7.1");
-      expect(option.updatedAt).toBe("2026-10-01");
+      if (option.id.startsWith("team-genshin-アナスターシャ-b34-")) {
+        expect(option.gameVersion).toBe("7.3");
+        expect(option.updatedAt).toBe("2026-12-17");
+      } else {
+        expect(option.gameVersion).toBe("7.1");
+        expect(option.updatedAt).toBe("2026-10-01");
+      }
       expect(option.members.every((member) => member.role.en && member.role["zh-CN"])).toBe(true);
     }
   });
